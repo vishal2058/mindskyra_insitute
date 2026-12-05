@@ -34,7 +34,8 @@ ORG = {"@type": "EducationalOrganization", "name": "MindSkyra Institute", "url":
        "address": {"@type": "PostalAddress", "addressLocality": "Uttam Nagar, Pune", "addressRegion": "Maharashtra", "addressCountry": "IN"}}
 
 
-def page(title, desc, keywords, canonical, body, schemas, og_type='website'):
+def page(title, desc, keywords, canonical, body, schemas, og_type='website', og_img=None):
+    og_img = og_img or SITE + '/assets/og-cover.jpg'
     ld = ''.join('<script type="application/ld+json">%s</script>' % json.dumps(s, ensure_ascii=False) for s in schemas)
     return f'''<!DOCTYPE html>
 <html lang="en">
@@ -49,7 +50,8 @@ def page(title, desc, keywords, canonical, body, schemas, og_type='website'):
 <meta name="theme-color" content="#090c38">
 <meta property="og:type" content="{og_type}"><meta property="og:site_name" content="MindSkyra Institute">
 <meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}">
-<meta property="og:url" content="{canonical}"><meta property="og:image" content="{SITE}/assets/og-cover.jpg"><meta property="og:locale" content="en_IN">
+<meta property="og:url" content="{canonical}"><meta property="og:image" content="{og_img}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_IN">
+<meta name="twitter:image" content="{og_img}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="{FAVICON}">
 {FONTS}
@@ -79,6 +81,11 @@ function checkDpp(){{var qs=document.querySelectorAll('.q'),s=0;qs.forEach(funct
 q.querySelectorAll('label').forEach(function(l,i){{l.classList.toggle('right',i===a);var inp=l.querySelector('input');l.classList.toggle('wrong',inp.checked&&i!==a);if(inp.checked&&i===a)s++;}});}});
 var el=document.getElementById('score');if(el)el.textContent='Score: '+s+' / '+qs.length;}}
 function resetDpp(){{document.querySelectorAll('.q').forEach(function(q){{q.classList.remove('done');q.querySelectorAll('input').forEach(function(i){{i.checked=false}});q.querySelectorAll('label').forEach(function(l){{l.classList.remove('right','wrong')}})}});var el=document.getElementById('score');if(el)el.textContent='';}}
+/* WhatsApp share + copy link — always uses this page's real address */
+function pageUrl(){{var c=document.querySelector('link[rel=canonical]');var u=location.href.split('#')[0];return (location.hostname.indexOf('mindskyra')>-1||!c)?u:c.href;}}
+function shareWA(b){{var t=b.getAttribute('data-msg')+'\\n'+pageUrl();location.href='https://wa.me/?text='+encodeURIComponent(t);}}
+function copyLink(b){{var u=pageUrl(),done=function(){{var o=b.textContent;b.textContent='✓ Link copied';setTimeout(function(){{b.textContent=o}},1800)}};
+if(navigator.clipboard&&window.isSecureContext){{navigator.clipboard.writeText(u).then(done,function(){{prompt('Copy this link:',u)}})}}else{{prompt('Copy this link:',u)}}}}
 /* open answers before printing so the PDF contains them */
 window.addEventListener('beforeprint',function(){{document.querySelectorAll('details').forEach(function(d){{d.open=true}})}});
 </script>
@@ -107,6 +114,62 @@ def chapter_url(c, s, ch, absolute=True):
 def is_ready(ch):
     return bool(ch.get('file')) and os.path.exists(os.path.join(SRC, 'chapters', ch['file']))
 
+
+# ───────── social preview images (WhatsApp / Facebook thumbnail) ─────────
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+FDIR = os.path.join(SRC, 'fonts')
+def font(w, size): return ImageFont.truetype(os.path.join(FDIR, f'outfit-latin-{w}-normal.woff'), size)
+
+def wrap(d, text, f, maxw):
+    words, lines, cur = text.split(), [], ''
+    for w in words:
+        t = (cur + ' ' + w).strip()
+        if d.textlength(t, font=f) <= maxw: cur = t
+        else: lines.append(cur); cur = w
+    lines.append(cur); return lines
+
+def make_og(title, subtitle, out, tag='FREE NOTES'):
+    W, H = 1200, 630
+    im = Image.new('RGB', (W, H)); px = im.load()
+    for y in range(H):                       # navy → violet gradient
+        for x in range(0, W, 2):
+            t = x / W * .7 + y / H * .3
+            c = (int(9 + 40 * t), int(12 + 16 * t), int(56 + 90 * t)); px[x, y] = c
+            if x + 1 < W: px[x + 1, y] = c
+    glow = Image.new('L', (W, H), 0); ImageDraw.Draw(glow).ellipse((700, -200, 1400, 500), fill=150)
+    im = Image.composite(Image.new('RGB', (W, H), (124, 58, 237)), im, glow.filter(ImageFilter.GaussianBlur(120)))
+    hero = os.path.join(ROOT, 'assets', 'hero-students.webp')
+    if os.path.exists(hero):                  # students photo on the right
+        ph = Image.open(hero).convert('RGBA'); ph = ph.resize((int(ph.width * 520 / ph.height), 520))
+        a = ph.split()[3].point(lambda v: int(v * .9)); ph.putalpha(a)
+        im.paste(ph, (W - ph.width + 140, H - 520), ph)
+        shade = Image.new('L', (W, H), 0); sd = ImageDraw.Draw(shade)
+        for x in range(W):
+            sd.line([(x, 0), (x, H)], fill=max(0, min(255, int(255 * (1 - (x - 520) / 260)))) if x > 520 else 255)
+        base = Image.new('RGB', (W, H), (12, 15, 70)); im = Image.composite(im, im, shade)
+    d = ImageDraw.Draw(im)
+    # logo
+    lx, ly, s = 60, 52, 1.05
+    pts = [(2,46),(16,4),(21,4),(32,26),(43,4),(48,4),(62,46),(50,46),(44,24),(36,40),(28,40),(20,24),(14,46)]
+    d.polygon([(lx + x * s, ly + y * s) for x, y in pts], fill=(124, 92, 255))
+    d.text((lx + 82, ly - 2), 'MindSkyra Institute', font=font(800, 36), fill='white')
+    d.text((lx + 84, ly + 40), 'Learn · Practice · Excel', font=font(600, 20), fill=(196, 181, 253))
+    # tag pill
+    f = font(800, 22); tw = d.textlength(tag, font=f)
+    d.rounded_rectangle((60, 170, 60 + tw + 36, 214), radius=22, fill=(245, 179, 1)); d.text((78, 177), tag, font=f, fill=(27, 19, 0))
+    # title
+    f = font(800, 64 if len(title) < 22 else 54); y = 236
+    for line in wrap(d, title, f, 520)[:3]:
+        d.text((60, y), line, font=f, fill='white'); y += f.size + 8
+    for line in wrap(d, subtitle, font(600, 27), 450)[:3]:
+        d.text((60, y + 14), line, font=font(600, 27), fill=(221, 214, 254)); y += 36
+    d.rounded_rectangle((60, H - 84, 470, H - 36), radius=14, fill=(255, 255, 255))
+    d.text((80, H - 77), 'mindskyra.com  ·  Uttam Nagar, Pune', font=font(600, 22), fill=(20, 26, 94))
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    im.save(out, 'JPEG', quality=86, optimize=True, progressive=True)
+
+make_og('Learn · Practice · Excel with MindSkyra', 'Coaching for Class 7–12 · SSC · CBSE · Science (PCM/PCB)', os.path.join(ROOT, 'assets', 'og-cover.jpg'), 'ADMISSIONS OPEN')
+make_og('Free Library', 'Notes · DPP · Important Questions for Maharashtra Board', os.path.join(ROOT, 'free-library', 'og', 'free-library.jpg'))
 
 urls = [(SITE + '/free-library.html', '0.9')]
 
@@ -148,7 +211,9 @@ for c in DATA['classes']:
                       f'<a href="/free-library/{c["slug"]}.html"><small>← Back to</small><b>All {E(c["name"])} chapters</b></a>')
             pager += (f'<a href="{chapter_url(c, s, next_, False)}" style="text-align:right"><small>Next chapter →</small><b>{E(next_["title"])}</b></a>' if next_ else '')
             pager += '</div>'
-            share = f'https://wa.me/?text={html.escape("Free notes, DPP & important questions: " + ch["title"] + " (Class 10) – " + url)}'
+            og = f'{SITE}/free-library/og/{c["slug"]}-{s["slug"]}-{ch["slug"]}.jpg'
+            make_og(f'{ch["title"]}', f'Class 10 · {s["short"]} · Chapter {ch["n"]} · Notes, DPP & Important Questions', os.path.join(ROOT, og.replace(SITE + '/', '')))
+            share_msg = f'📘 *{ch["title"]} – Class 10 Notes, DPP & Important Questions*\n{c["board"]} · {s["short"]} Chapter {ch["n"]}\n\nFree from MindSkyra Institute 👇'
             body = f'''
 <section class="hero"><div class="wrap">
   {crumbs_html(items)}
@@ -157,7 +222,8 @@ for c in DATA['classes']:
   <div class="chips"><span>Class 10</span><span>{E(c["board"])}</span><span>{E(s["short"])} · Ch {ch["n"]}</span><span>100% Free</span></div>
   <div class="acts">
     <button class="btn b1" onclick="window.print()">⬇ Download PDF</button>
-    <a class="btn b3" href="{share}" target="_blank" rel="noopener">Share on WhatsApp</a>
+    <button class="btn b3" data-msg="{E(share_msg)}" onclick="shareWA(this)">Share on WhatsApp</button>
+    <button class="btn b2" onclick="copyLink(this)">🔗 Copy Link</button>
     <a class="btn b2" href="#dpp">Start DPP</a>
   </div>
 </div></section>
@@ -185,7 +251,7 @@ for c in DATA['classes']:
                                 "mainEntity": [{"@type": "Question", "name": x['q'], "acceptedAnswer": {"@type": "Answer", "text": x['a']}} for x in ch['important']]})
             out = os.path.join(ROOT, chapter_url(c, s, ch, False).lstrip('/'))
             os.makedirs(os.path.dirname(out), exist_ok=True)
-            open(out, 'w', encoding='utf-8').write(page(title, ch['description'], ch['keywords'], url, body, schemas, 'article'))
+            open(out, 'w', encoding='utf-8').write(page(title, ch['description'], ch['keywords'], url, body, schemas, 'article', og))
             urls.append((url, '0.8'))
             print('chapter  ', out.replace(ROOT, ''))
 
@@ -232,7 +298,7 @@ body = f'''<section class="hero"><div class="wrap">{crumbs_html(items)}<h1>MindS
 open(os.path.join(ROOT, 'free-library.html'), 'w', encoding='utf-8').write(
     page('Free Notes, DPP & Important Questions for Maharashtra Board SSC & HSC | MindSkyra Free Library', desc,
          'free notes maharashtra board, ssc notes free, hsc notes free, class 10 notes maharashtra board, class 12 science notes, free dpp, important questions board exam, mindskyra free library',
-         url, body, [crumbs_schema(items), {"@context": "https://schema.org", "@type": "CollectionPage", "name": "MindSkyra Free Library", "url": url, "description": desc, "publisher": ORG}]))
+         url, body, [crumbs_schema(items), {"@context": "https://schema.org", "@type": "CollectionPage", "name": "MindSkyra Free Library", "url": url, "description": desc, "publisher": ORG}], 'website', SITE + '/free-library/og/free-library.jpg'))
 print('library  ', '/free-library.html')
 
 # ───────── sitemap ─────────

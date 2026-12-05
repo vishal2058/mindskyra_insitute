@@ -11,7 +11,8 @@
 <meta name="theme-color" content="#090c38">
 <meta property="og:type" content="article"><meta property="og:site_name" content="MindSkyra Institute">
 <meta property="og:title" content="Gravitation Class 10 Notes, DPP &amp; Important Questions | Maharashtra Board Science 1 Chapter 1 | MindSkyra"><meta property="og:description" content="Gravitation Class 10 notes for Maharashtra Board SSC Science 1 Chapter 1 — Kepler&#x27;s laws, Newton&#x27;s law of gravitation, g, free fall, escape velocity, solved numericals, free DPP with answers and important board questions.">
-<meta property="og:url" content="https://www.mindskyra.com/free-library/ssc-class-10/science-1-gravitation.html"><meta property="og:image" content="https://www.mindskyra.com/assets/og-cover.jpg"><meta property="og:locale" content="en_IN">
+<meta property="og:url" content="https://www.mindskyra.com/free-library/ssc-class-10/science-1-gravitation.html"><meta property="og:image" content="https://www.mindskyra.com/free-library/og/ssc-class-10-science-1-gravitation.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_IN">
+<meta name="twitter:image" content="https://www.mindskyra.com/free-library/og/ssc-class-10-science-1-gravitation.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1450'/%3E%3Cpath d='M12 48 L24 16 L32 34 L40 16 L52 48 L44 48 L39 33 L32 48 L25 33 L20 48 Z' fill='%237c3aed'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -35,7 +36,11 @@
   <div class="chips"><span>Class 10</span><span>Maharashtra State Board (SSC)</span><span>Science 1 · Ch 1</span><span>100% Free</span></div>
   <div class="acts">
     <button class="btn b1" onclick="window.print()">⬇ Download PDF</button>
-    <a class="btn b3" href="https://wa.me/?text=Free notes, DPP &amp; important questions: Gravitation (Class 10) – https://www.mindskyra.com/free-library/ssc-class-10/science-1-gravitation.html" target="_blank" rel="noopener">Share on WhatsApp</a>
+    <button class="btn b3" data-msg="📘 *Gravitation – Class 10 Notes, DPP &amp; Important Questions*
+Maharashtra State Board (SSC) · Science 1 Chapter 1
+
+Free from MindSkyra Institute 👇" onclick="shareWA(this)">Share on WhatsApp</button>
+    <button class="btn b2" onclick="copyLink(this)">🔗 Copy Link</button>
     <a class="btn b2" href="#dpp">Start DPP</a>
   </div>
 </div></section>
@@ -151,6 +156,11 @@ function checkDpp(){var qs=document.querySelectorAll('.q'),s=0;qs.forEach(functi
 q.querySelectorAll('label').forEach(function(l,i){l.classList.toggle('right',i===a);var inp=l.querySelector('input');l.classList.toggle('wrong',inp.checked&&i!==a);if(inp.checked&&i===a)s++;});});
 var el=document.getElementById('score');if(el)el.textContent='Score: '+s+' / '+qs.length;}
 function resetDpp(){document.querySelectorAll('.q').forEach(function(q){q.classList.remove('done');q.querySelectorAll('input').forEach(function(i){i.checked=false});q.querySelectorAll('label').forEach(function(l){l.classList.remove('right','wrong')})});var el=document.getElementById('score');if(el)el.textContent='';}
+/* WhatsApp share + copy link — always uses this page's real address */
+function pageUrl(){var c=document.querySelector('link[rel=canonical]');var u=location.href.split('#')[0];return (location.hostname.indexOf('mindskyra')>-1||!c)?u:c.href;}
+function shareWA(b){var t=b.getAttribute('data-msg')+'\n'+pageUrl();location.href='https://wa.me/?text='+encodeURIComponent(t);}
+function copyLink(b){var u=pageUrl(),done=function(){var o=b.textContent;b.textContent='✓ Link copied';setTimeout(function(){b.textContent=o},1800)};
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(u).then(done,function(){prompt('Copy this link:',u)})}else{prompt('Copy this link:',u)}}
 /* open answers before printing so the PDF contains them */
 window.addEventListener('beforeprint',function(){document.querySelectorAll('details').forEach(function(d){d.open=true})});
 </script>
