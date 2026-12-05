@@ -61,7 +61,12 @@ def page(title, desc, keywords, canonical, body, schemas, og_type='website'):
   <a class="lg" href="/">{LOGO}<span><b>MindSkyra</b><small>FREE LIBRARY</small></span></a>
   <nav class="tn"><a href="/">Home</a><a href="/free-library.html">Free Library</a><a href="/#courses">Courses</a><a class="cta" href="/login.html?role=student">Student Login</a></nav>
 </div></header>
+<!-- print-only branding (shows in the downloaded PDF) -->
+<div class="pr-head" aria-hidden="true">{LOGO.replace('id="mg"', 'id="mg3"').replace('url(#mg)', 'url(#mg3)')}<div><b>MindSkyra Institute</b><span>Learn · Practice · Excel — Free Library</span></div>
+  <div class="pr-contact">{SITE.replace("https://", "")}<br>WhatsApp: +91 70586 23898<br>Uttam Nagar, Pune</div></div>
+<div class="pr-mark" aria-hidden="true">{LOGO.replace('id="mg"', 'id="mg2"').replace('url(#mg)', 'url(#mg2)')}<span>MindSkyra</span></div>
 {body}
+<div class="pr-foot" aria-hidden="true"><b>MindSkyra Institute</b> · Uttam Nagar, Pune · {SITE.replace("https://", "")} · WhatsApp +91 70586 23898<br>Free notes, DPPs &amp; important questions for every chapter — visit our Free Library.</div>
 <footer><div class="wrap"><span>© {datetime.date.today().year} MindSkyra Institute, Uttam Nagar, Pune · Free notes for Maharashtra Board students</span>
 <span><a href="/">Home</a> · <a href="/free-library.html">Free Library</a> · <a href="https://wa.me/{WA}">WhatsApp</a></span></div></footer>
 <script>
@@ -166,7 +171,6 @@ for c in DATA['classes']:
     {pager}
     <div class="cta-box"><div><h3>Want weekly tests &amp; doubt solving?</h3><p>Join MindSkyra Institute, Uttam Nagar, Pune — classroom &amp; online batches for Class 7–12.</p></div>
       <a class="btn" href="/#contact">Book a Free Demo →</a></div>
-    <p class="print-foot">MindSkyra Institute · Uttam Nagar, Pune · {SITE.replace("https://", "")} · WhatsApp +91 70586 23898</p>
   </article>
 </div>'''
             schemas = [crumbs_schema(items),
