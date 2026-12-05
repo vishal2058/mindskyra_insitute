@@ -213,8 +213,8 @@
         .qa-ic svg { width:24px; height:24px; }
         .qa.green .qa-ic { background:linear-gradient(145deg,#34D399,#059669); } .qa.blue .qa-ic { background:linear-gradient(145deg,#60A5FA,#2563EB); }
         .qa.purple .qa-ic { background:linear-gradient(145deg,#A78BFA,#6D28D9); } .qa.orange .qa-ic { background:linear-gradient(145deg,#FDBA74,#EA580C); }
-        .qa-t { font-size:1rem; font-weight:800; color:var(--text); line-height:1.15; }
-        .qa-v { font-size:1.45rem; font-weight:800; color:var(--text); letter-spacing:-0.02em; line-height:1.05; white-space:nowrap; }
+        .qa-t { font-size:.86rem; font-weight:700; color:var(--text2); line-height:1.2; margin-top:4px; }
+        .qa-v { overflow:hidden; text-overflow:clip; font-size:1.3rem; font-weight:800; color:var(--text); letter-spacing:-0.02em; line-height:1.1; white-space:nowrap; margin-top:-2px; }
         .qa-s { display:flex; align-items:center; justify-content:space-between; gap:4px; font-size:.8rem; font-weight:700; color:var(--text2); }
         .qa-s svg { width:15px; height:15px; flex-shrink:0; }
 
@@ -376,6 +376,7 @@
         }
         @media (prefers-reduced-motion:reduce){ *, *::before, *::after { animation:none !important; transition:none !important; } }
         @media (max-width:767px){
+            .qa-v { font-size:.92rem; margin-top:0; }
             input, select, textarea { font-size:16px !important; }
             .select-sm { font-size:14px !important; }
             .card.p-5, .glass.p-5 { padding:15px; }
@@ -385,9 +386,8 @@
             .acad-sub { font-size:.88rem; }
             .pring { width:96px; height:96px; }
             .qa { padding:12px 9px 10px; border-radius:18px; gap:8px; }
-            .qa-ic { width:42px; height:42px; } .qa-ic svg { width:21px; height:21px; }
+            .qa-ic { width:38px; height:38px; } .qa-ic svg { width:19px; height:19px; }
             .qa-t { font-size:.86rem; }
-            .qa-v { font-size:1.45rem; font-weight:800; color:var(--text); letter-spacing:-0.02em; line-height:1.05; white-space:nowrap; }
         .qa-s { font-size:.68rem; }
             .wt-ic { display:flex; color:var(--accent); } .wt-ic svg { width:22px; height:22px; }
         .wt { font-size:.95rem; }
@@ -398,8 +398,7 @@
             .bld { top:34px; right:-14px; height:118px; width:56%; }
             .qa-grid { gap:8px !important; }
             .qa { padding:11px 8px 9px; }
-            .qa-t { font-size:.8rem; letter-spacing:-0.01em; }
-            .qa-v { font-size:1.45rem; font-weight:800; color:var(--text); letter-spacing:-0.02em; line-height:1.05; white-space:nowrap; }
+            .qa-t { font-size:.7rem; letter-spacing:0; margin-top:6px; }
         .qa-s { font-size:.66rem; line-height:1.25; }
             .wv { font-size:1.55rem; }
             .vbars { height:118px; gap:6px; }
@@ -415,7 +414,7 @@
         }
         @media (max-width:380px){
             .content { padding-left:12px; padding-right:12px; }
-            .qa-t { font-size:.76rem; } .qa-v { font-size:.92rem; }
+            .qa-t { font-size:.64rem; } .qa-v { font-size:.8rem; }
             .acad-val { font-size:1.9rem; }
             .pring { width:84px; height:84px; }
             .wv { font-size:1.35rem; }
@@ -664,10 +663,10 @@
                 </div>
 
                 <div class="lg:col-span-7 grid grid-cols-4 gap-2.5 lg:gap-4 qa-grid">
-                    <button class="qa green tap fade-up" style="animation-delay:.04s" onclick="navigateTo('fees')"><span class="qa-ic"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1" d="M3 8a2 2 0 012-2h13a1 1 0 011 1v2M3 8v10a2 2 0 002 2h14a1 1 0 001-1v-3M3 8l14-4m4 8h-4a2 2 0 000 4h4v-4z"/></svg></span><span class="qa-t">Fees</span><span class="qa-v" id="qaFeesVal">—</span><span class="qa-s"><span id="qaFeesSub">Due</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span></button>
-                    <button class="qa blue tap fade-up" style="animation-delay:.08s" onclick="navigateTo('attendance')"><span class="qa-ic"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 3v3m8-3v3M4 9h16M5 6h14a1 1 0 011 1v12a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1zm4 8l2 2 4-4"/></svg></span><span class="qa-t">Attendance</span><span class="qa-v" id="qaAttVal">—</span><span class="qa-s"><span id="qaAttSub">Present</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span></button>
-                    <button class="qa purple tap fade-up" style="animation-delay:.12s" onclick="navigateTo('testseries')"><span class="qa-ic"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="4" y="12" width="4" height="8" rx="1.2"/><rect x="10" y="7" width="4" height="13" rx="1.2"/><rect x="16" y="3" width="4" height="17" rx="1.2"/></svg></span><span class="qa-t">Test Marks</span><span class="qa-v" id="qaTestVal">—</span><span class="qa-s"><span id="qaTestSub">Average</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span></button>
-                    <button class="qa orange tap fade-up" style="animation-delay:.16s" onclick="navigateTo('dashboard','streakCard')"><span class="qa-ic"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></span><span class="qa-t">Daily Stats</span><span class="qa-v" id="qaStatVal">—</span><span class="qa-s"><span id="qaStatSub">Today</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span></button>
+                    <button class="qa green tap fade-up" style="animation-delay:.04s" onclick="navigateTo('fees')"><span class="qa-ic"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1" d="M3 8a2 2 0 012-2h13a1 1 0 011 1v2M3 8v10a2 2 0 002 2h14a1 1 0 001-1v-3M3 8l14-4m4 8h-4a2 2 0 000 4h4v-4z"/></svg></span><span class="qa-t">Fees Due</span><span class="qa-v" id="qaFeesVal">—</span><span id="qaFeesSub" hidden></span></button>
+                    <button class="qa blue tap fade-up" style="animation-delay:.08s" onclick="navigateTo('attendance')"><span class="qa-ic"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 3v3m8-3v3M4 9h16M5 6h14a1 1 0 011 1v12a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1zm4 8l2 2 4-4"/></svg></span><span class="qa-t">Attendance</span><span class="qa-v" id="qaAttVal">—</span><span id="qaAttSub" hidden></span></button>
+                    <button class="qa purple tap fade-up" style="animation-delay:.12s" onclick="navigateTo('testseries')"><span class="qa-ic"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="4" y="12" width="4" height="8" rx="1.2"/><rect x="10" y="7" width="4" height="13" rx="1.2"/><rect x="16" y="3" width="4" height="17" rx="1.2"/></svg></span><span class="qa-t">Test Marks</span><span class="qa-v" id="qaTestVal">—</span><span id="qaTestSub" hidden></span></button>
+                    <button class="qa orange tap fade-up" style="animation-delay:.16s" onclick="navigateTo('dashboard','streakCard')"><span class="qa-ic"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></span><span class="qa-t">Streak</span><span class="qa-v" id="qaStatVal">—</span><span id="qaStatSub" hidden></span></button>
                 </div>
             </div>
 
@@ -3001,12 +3000,12 @@ function renderOverall() {
 
 
 // ── Numbers on the four quick tiles ──
-function _inrShort(v) { v = Number(v || 0); if (v >= 100000) return '₹' + +(v / 100000).toFixed(1) + 'L'; if (v >= 10000 && window.innerWidth < 640) return '₹' + +(v / 1000).toFixed(1) + 'k'; return '₹' + v.toLocaleString('en-IN'); }
+function _inrShort(v) { v = Number(v || 0); if (v >= 100000) return '₹' + +(v / 100000).toFixed(1) + 'L'; return '₹' + v.toLocaleString('en-IN'); }
 function renderQuickStats() {
     if (studentData) {
         const { base, net, paid, remaining } = getFeeBreakdown();
         const total = net || base;
-        if (total && remaining <= 0) { _setText('qaFeesVal', 'Paid ✓'); _setText('qaFeesSub', 'All clear'); }
+        if (total && remaining <= 0) { _setText('qaFeesVal', '₹0'); _setText('qaFeesSub', 'All clear'); }
         else { _setText('qaFeesVal', total ? _inrShort(remaining) : '—'); _setText('qaFeesSub', total ? 'Due' : 'Pay / View'); }
     }
     const recs = allAttendanceRecords || [];
@@ -3018,7 +3017,7 @@ function renderQuickStats() {
     _setText('qaTestSub', graded.length ? graded.length + ' test' + (graded.length > 1 ? 's' : '') : 'No marks');
     let today = 0; try { today = todayTotal(); } catch (e) {}
     let streak = 0; try { streak = calcStreak(); } catch (e) {}
-    _setText('qaStatVal', today < 60 ? '0m' : fmtHr(today).replace(/ \d+m$/, m => window.innerWidth < 400 ? '' : m));
+    _setText('qaStatVal', streak + (streak === 1 ? ' day' : ' days'));
     _setText('qaStatSub', streak ? '🔥 ' + streak + ' days' : 'Today');
 }
 
