@@ -1768,10 +1768,35 @@ footer a:hover{color:#fff}
     if (c.email){ $$('a[href^="mailto:"]').forEach(function(a){ a.href = 'mailto:' + c.email; a.innerHTML = a.innerHTML.replace(/[\w.+-]+@[\w-]+\.[\w.]+/, esc(c.email)); }); }
   }
 
+  function toppers(list){
+    var tp = (list||[]).filter(function(t){ return t.visible !== false && t.name; });
+    var grid = document.getElementById('topGrid'); if (!grid || !tp.length) return;   // none added yet → keep the cards written above
+    grid.innerHTML = tp.map(function(t){
+      var photo = t.photoId ? 'https://lh3.googleusercontent.com/d/' + encodeURIComponent(t.photoId) + '=w600' : (t.photoUrl || '');
+      var subj = (t.maths ? '<span>Maths ' + esc(t.maths) + '</span>' : '') + (t.science ? '<span>Science ' + esc(t.science) + '</span>' : '');
+      return '<article class="topper rv in" data-cls="' + esc(t.cls) + '">' +
+        '<div class="ph' + (photo ? '' : ' noimg') + '">' + (photo ? '<img src="' + esc(photo) + '" alt="' + esc(t.name) + ' – MindSkyra Institute Class ' + esc(t.cls) + ' result" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add(\'noimg\')">' : '') +
+        '<span class="ini"><svg><use href="#i-person"/></svg></span>' + (t.rank ? '<span class="rank">' + esc(t.rank) + '</span>' : '') +
+        '<div class="score"><div><b>' + esc(t.percent) + '%</b><small>' + esc(t.board) + '</small></div></div></div>' +
+        '<div class="info"><h3>' + esc(t.name) + '</h3><div class="meta">Class ' + esc(t.cls) + ' · ' + esc(t.board) + (t.year ? ' · ' + esc(t.year) : '') + '</div>' +
+        (subj ? '<div class="subj">' + subj + '</div>' : '') + '</div></article>';
+    }).join('');
+    var bar = $('#results .res-filter');
+    if (bar){
+      var classes = tp.map(function(t){ return String(t.cls); }).filter(function(c, i, a){ return c && a.indexOf(c) === i; }).sort(function(a, b){ return a - b; });
+      bar.innerHTML = '<button class="on" data-f="all">All</button>' + classes.map(function(c){ return '<button data-f="' + esc(c) + '">Class ' + esc(c) + '</button>'; }).join('');
+      bar.style.display = classes.length > 1 ? '' : 'none';
+      $$('button', bar).forEach(function(b){ b.onclick = function(){
+        $$('button', bar).forEach(function(x){ x.classList.remove('on'); }); b.classList.add('on');
+        $$('.topper', grid).forEach(function(card){ card.style.display = (b.dataset.f === 'all' || card.dataset.cls === b.dataset.f) ? '' : 'none'; });
+      }; });
+    }
+  }
+
   function apply(d){
     if (!d) return;
     [function(){ stats(d.stats); }, function(){ ticker(d.updates); }, function(){ banner(d.banner); }, function(){ fees(d.fees); },
-     function(){ boards(d.boards); }, function(){ reviews(d.testimonials); }, function(){ contact(d.contact); }]
+     function(){ boards(d.boards); }, function(){ toppers(d.toppers); }, function(){ reviews(d.testimonials); }, function(){ contact(d.contact); }]
       .forEach(function(fn){ try { fn(); } catch(e){ console.warn('[site content]', e); } });
   }
 

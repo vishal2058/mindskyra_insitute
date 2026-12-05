@@ -1288,6 +1288,11 @@ We're launching weekend doubt-solving sessions for Class {class} starting this S
                             <div class="overflow-x-auto"><table class="w-full text-sm"><thead class="bg-gray-50"><tr><th class="th">Class</th><th class="th">Regular</th><th class="th">CBSE</th></tr></thead><tbody id="siFeesPreview"></tbody></table></div>
                         </div>
                         <div class="card p-5">
+                            <div class="flex items-center justify-between mb-1"><h3 class="card-title">🏆 Toppers (homepage "Our Toppers, Our Pride")</h3><button onclick="openSiteItem('toppers')" class="px-3 py-1.5 rounded-lg btn-soft text-xs font-semibold">+ Add topper</button></div>
+                            <p class="text-xs text-gray-500 mb-3">Photo goes to your Google Drive. Saving a topper publishes it to the website straight away.</p>
+                            <div id="siToppersList" class="grid grid-cols-1 sm:grid-cols-2 gap-2"></div>
+                        </div>
+                        <div class="card p-5">
                             <div class="flex items-center justify-between mb-3"><h3 class="card-title">⭐ Testimonials / reviews</h3><button onclick="openSiteItem('testimonials')" class="px-3 py-1.5 rounded-lg btn-soft text-xs font-semibold">+ Add review</button></div>
                             <p class="text-xs text-gray-500 mb-3">Only add reviews real students or parents actually gave you.</p>
                             <div id="siTestimonialsList" class="space-y-2"></div>
@@ -4625,7 +4630,7 @@ async function noteToTeacher(id){
 var DEFAULT_SITE = {
     stats:{ students:500, teachers:15, rating:4.9, reviews:120, years:5, successRate:95, toppers:50, suffix:'+', live:false },
     banner:{ active:false, text:'', cta:'Enroll now', link:'#admission', style:'purple', until:'' },
-    updates:[], testimonials:[],
+    updates:[], testimonials:[], toppers:[],
     boards:{ regular:{enabled:true, classes:CLASS_LIST.slice(), description:'Maharashtra State Board (SSC/HSC)'}, cbse:{enabled:false, classes:['9','10'], description:'NCERT-based CBSE curriculum'}, icse:{enabled:false, classes:[], description:''} },
     fees:{ show:false, mode:'base', note:'' },
     contact:{ phone:'', whatsapp:'', email:'', address:'', timings:'' }
@@ -4637,7 +4642,7 @@ async function loadSiteContent(){
         siteData = JSON.parse(JSON.stringify(DEFAULT_SITE));
         ['stats','banner','fees','contact'].forEach(k => Object.assign(siteData[k], d[k]||{}));
         if (d.boards) Object.keys(siteData.boards).forEach(b => Object.assign(siteData.boards[b], d.boards[b]||{}));
-        siteData.updates = d.updates || []; siteData.testimonials = d.testimonials || [];
+        siteData.updates = d.updates || []; siteData.testimonials = d.testimonials || []; siteData.toppers = d.toppers || [];
         const t = tsToDate(d.updatedAt);
         document.getElementById('siteLastPublished').textContent = t ? 'Last published '+t.toLocaleString('en-IN') : 'Not published yet';
     } catch(e){ console.warn(e); siteData = JSON.parse(JSON.stringify(DEFAULT_SITE)); }
@@ -4669,7 +4674,20 @@ function readSiteForm(){
     document.querySelectorAll('.siBoardDesc').forEach(el => s.boards[el.dataset.board].description = el.value.trim());
     Object.keys(s.boards).forEach(k => s.boards[k].classes = [...document.querySelectorAll(`.siBoardCls.active[data-board="${k}"]`)].map(c=>c.dataset.v));
 }
+function topperPhoto(x){ return x.photoId ? `https://lh3.googleusercontent.com/d/${x.photoId}=w600` : (x.photoUrl || ''); }
+function renderToppersList(){
+    const el = document.getElementById('siToppersList'); if (!el) return;
+    const t = siteData.toppers || [];
+    el.innerHTML = t.length ? t.map((x,i) => `<div class="flex items-center gap-3 p-2.5 rounded-xl border border-gray-100 ${x.visible===false?'opacity-50':''}">
+        <div class="w-14 h-14 rounded-xl overflow-hidden bg-gradient-to-br from-violet-500 to-indigo-800 flex-shrink-0 flex items-center justify-center text-white font-bold">${topperPhoto(x)?`<img src="${esc(topperPhoto(x))}" class="w-full h-full object-cover" referrerpolicy="no-referrer" onerror="this.remove()">`:''}${esc((x.name||'?')[0])}</div>
+        <div class="flex-1 min-w-0"><div class="font-semibold text-sm truncate">${esc(x.name)} <span class="text-purple-700">${esc(x.percent)}%</span></div>
+            <div class="text-xs text-gray-500">Class ${esc(x.cls)} · ${esc(x.board)} · ${esc(x.year||'')}</div>
+            <div class="text-[11px] text-gray-500">Maths ${esc(x.maths||'—')} · Science ${esc(x.science||'—')}${x.rank?' · '+esc(x.rank):''}</div></div>
+        <div class="flex flex-col gap-0.5"><button onclick="moveSiteItem('toppers',${i},-1)" class="icon-btn-sm">↑</button><button onclick="openSiteItem('toppers',${i})" class="icon-btn-sm">✏️</button><button onclick="deleteSiteItem('toppers',${i})" class="icon-btn-sm text-red-500">🗑</button></div></div>`).join('')
+        : '<div class="text-sm text-gray-400 sm:col-span-2">No toppers yet. Until you add one, the homepage keeps its current topper cards.</div>';
+}
 function renderSiteLists(){
+    renderToppersList();
     const u = siteData.updates;
     document.getElementById('siUpdatesList').innerHTML = u.length ? u.map((x,i)=>`<div class="flex items-start gap-3 p-3 rounded-xl border border-gray-100 ${x.active===false?'opacity-50':''}">
         <span class="stage-chip bg-purple-100 text-purple-800 mt-0.5">${esc(x.tag||'News')}</span>
@@ -4692,9 +4710,31 @@ function renderSiteFees(){
 }
 function openSiteItem(kind, idx){
     const isNew = idx===undefined || idx===null;
-    const item = isNew ? (kind==='updates'?{title:'',text:'',tag:'New',date:ymd(),link:'',active:true}:{name:'',role:'',text:'',rating:5,visible:true}) : siteData[kind][idx];
+    const blank = { updates:{title:'',text:'',tag:'New',date:ymd(),link:'',active:true}, testimonials:{name:'',role:'',text:'',rating:5,visible:true},
+                    toppers:{name:'',cls:'10',board:'SSC',year:String(new Date().getFullYear()),percent:'',maths:'',science:'',rank:'',photoId:'',photoUrl:'',visible:true} };
+    const item = isNew ? blank[kind] : siteData[kind][idx];
     document.getElementById('siteItemKind').value=kind; document.getElementById('siteItemIndex').value=isNew?'':idx;
-    document.getElementById('siteItemTitle').textContent = (isNew?'Add ':'Edit ') + (kind==='updates'?'update':'review');
+    document.getElementById('siteItemTitle').textContent = (isNew?'Add ':'Edit ') + ({updates:'update', testimonials:'review', toppers:'topper'}[kind]);
+    if (kind==='toppers'){
+        _topperFile = null;
+        document.getElementById('siteItemFields').innerHTML = `
+        <div class="flex items-center gap-4">
+            <div id="tpPrev" class="w-24 h-24 rounded-2xl overflow-hidden bg-gradient-to-br from-violet-500 to-indigo-800 flex items-center justify-center text-white text-xs flex-shrink-0">${topperPhoto(item)?`<img src="${esc(topperPhoto(item))}" class="w-full h-full object-cover" referrerpolicy="no-referrer">`:'No photo'}</div>
+            <div class="flex-1"><label class="lbl">Photo (square works best)</label><input type="file" id="tpFile" accept="image/*" class="text-sm" onchange="pickTopperPhoto(this)"><p class="text-[11px] text-gray-400 mt-1">Resized automatically, then saved to your Google Drive.</p></div>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+            <div class="col-span-2"><label class="lbl">Student name</label><input id="tpName" class="inp" value="${esc(item.name)}" placeholder="Riddhi Shah"></div>
+            <div><label class="lbl">Class</label><select id="tpCls" class="inp">${['10','12','9','11','8','7'].map(c=>`<option ${String(item.cls)===c?'selected':''}>${c}</option>`).join('')}</select></div>
+            <div><label class="lbl">Board</label><select id="tpBoard" class="inp">${['SSC','CBSE','HSC','ICSE'].map(b=>`<option ${item.board===b?'selected':''}>${b}</option>`).join('')}</select></div>
+            <div><label class="lbl">Percentage %</label><input id="tpPct" type="number" step="0.01" min="0" max="100" class="inp" value="${esc(item.percent)}" placeholder="94.6"></div>
+            <div><label class="lbl">Year</label><input id="tpYear" class="inp" value="${esc(item.year)}"></div>
+            <div><label class="lbl">Maths marks</label><input id="tpMaths" class="inp" value="${esc(item.maths)}" placeholder="98"></div>
+            <div><label class="lbl">Science marks</label><input id="tpSci" class="inp" value="${esc(item.science)}" placeholder="95"></div>
+            <div class="col-span-2"><label class="lbl">Badge (optional)</label><input id="tpRank" class="inp" value="${esc(item.rank)}" placeholder="Rank 1 / Institute Topper"></div>
+        </div>
+        <label class="flex items-center gap-2 text-sm"><input type="checkbox" id="tpVisible" ${item.visible!==false?'checked':''} class="w-4 h-4"> Show on website</label>`;
+        openModal('siteItemModal'); return;
+    }
     document.getElementById('siteItemFields').innerHTML = kind==='updates' ? `
         <div><label class="lbl">Title</label><input id="sfTitle" class="inp" value="${esc(item.title)}" placeholder="CBSE Class 10 batch launched!"></div>
         <div><label class="lbl">Details</label><textarea id="sfText" rows="3" class="inp">${esc(item.text)}</textarea></div>
@@ -4707,7 +4747,62 @@ function openSiteItem(kind, idx){
         <label class="flex items-center gap-2 text-sm"><input type="checkbox" id="sfVisible" ${item.visible!==false?'checked':''} class="w-4 h-4"> Show on website</label>`;
     openModal('siteItemModal');
 }
-function saveSiteItem(){
+var _topperFile = null;
+function pickTopperPhoto(inp){
+    const f = inp.files[0]; if (!f) return;
+    if (!/^image\//.test(f.type)) { showToast('Choose an image file','warning'); inp.value=''; return; }
+    _topperFile = f;
+    const u = URL.createObjectURL(f);
+    document.getElementById('tpPrev').innerHTML = `<img src="${u}" class="w-full h-full object-cover">`;
+}
+function shrinkImage(file, max=700){
+    return new Promise((res, rej) => {
+        const img = new Image(), u = URL.createObjectURL(file);
+        img.onload = () => {
+            const k = Math.min(1, max / Math.max(img.width, img.height));
+            const c = document.createElement('canvas'); c.width = Math.round(img.width*k); c.height = Math.round(img.height*k);
+            c.getContext('2d').drawImage(img, 0, 0, c.width, c.height); URL.revokeObjectURL(u);
+            res(c.toDataURL('image/jpeg', 0.85).split(',')[1]);
+        };
+        img.onerror = () => rej(new Error('Could not read the image'));
+        img.src = u;
+    });
+}
+// Uploads to Google Drive through the same Apps Script used for study material
+// (folder: Website / Toppers / Photos). Falls back to the payment-proof upload if needed.
+async function uploadTopperPhoto(file, name){
+    const b64 = await shrinkImage(file);
+    const fileName = 'topper_' + (name||'student').replace(/[^a-z0-9]+/gi,'_').toLowerCase() + '_' + Date.now() + '.jpg';
+    let r = null;
+    try {
+        const st = await gasPost({action:'createCourseStructure', className:'Website', subjectName:'Toppers', chapterName:'Photos'});
+        const folderId = st.structure?.notes || st.structure?.dpp || st.structure?.videos;
+        if (folderId) r = await gasPost({action:'uploadContent', folderId, file:b64, fileName, mimeType:'image/jpeg', contentType:'notes', metadata:{title:'Topper photo', uploadedBy:currentAdmin.uid}});
+    } catch(e){ console.warn('topper upload (content):', e.message); }
+    if (!r || !r.fileId) r = await gasPost({action:'uploadPaymentProof', file:b64, fileName, mimeType:'image/jpeg', studentId:'website-toppers', amount:0});
+    return { photoId: r.fileId || '', photoUrl: r.directUrl || r.url || '' };
+}
+async function saveSiteItem(){
+    if (document.getElementById('siteItemKind').value === 'toppers') return saveTopper();
+    return saveSiteItemBasic();
+}
+async function saveTopper(){
+    const idx = document.getElementById('siteItemIndex').value, v = id => document.getElementById(id).value.trim();
+    const old = idx==='' ? {} : siteData.toppers[Number(idx)];
+    const item = { name:v('tpName'), cls:v('tpCls'), board:v('tpBoard'), percent:v('tpPct'), year:v('tpYear'), maths:v('tpMaths'), science:v('tpSci'), rank:v('tpRank'),
+                   visible:document.getElementById('tpVisible').checked, photoId:old.photoId||'', photoUrl:old.photoUrl||'' };
+    if (!item.name || !item.percent){ showToast('Name and percentage are required','warning'); return; }
+    const btn = document.querySelector('#siteItemModal .btn-primary'); btn.disabled = true; btn.textContent = _topperFile ? 'Uploading photo…' : 'Saving…';
+    try {
+        if (_topperFile) Object.assign(item, await uploadTopperPhoto(_topperFile, item.name));
+        if (idx==='') siteData.toppers.push(item); else siteData.toppers[Number(idx)] = item;
+        _topperFile = null;
+        closeModal('siteItemModal'); renderSiteLists(); renderSitePreview();
+        await publishSite();
+    } catch(e){ console.error(e); showToast('Photo upload failed: '+e.message,'error'); }
+    finally { btn.disabled = false; btn.textContent = 'Save item'; }
+}
+function saveSiteItemBasic(){
     const kind=document.getElementById('siteItemKind').value, idx=document.getElementById('siteItemIndex').value, v=id=>document.getElementById(id);
     const item = kind==='updates'
         ? {title:v('sfTitle').value.trim(), text:v('sfText').value.trim(), tag:v('sfTag').value, date:v('sfDate').value, link:v('sfLink').value.trim(), active:v('sfActive').checked}
@@ -4717,8 +4812,8 @@ function saveSiteItem(){
     closeModal('siteItemModal'); renderSiteLists(); renderSitePreview();
     showToast('Saved — press Publish to make it live','info');
 }
-function deleteSiteItem(kind,i){ if(!confirm('Remove this item?')) return; siteData[kind].splice(i,1); renderSiteLists(); renderSitePreview(); }
-function moveSiteItem(kind,i,dir){ const a=siteData[kind], j=i+dir; if(j<0||j>=a.length) return; [a[i],a[j]]=[a[j],a[i]]; renderSiteLists(); renderSitePreview(); }
+function deleteSiteItem(kind,i){ if(!confirm('Remove this item?')) return; siteData[kind].splice(i,1); renderSiteLists(); renderSitePreview(); if (kind==='toppers') publishSite(); }
+function moveSiteItem(kind,i,dir){ const a=siteData[kind], j=i+dir; if(j<0||j>=a.length) return; [a[i],a[j]]=[a[j],a[i]]; renderSiteLists(); renderSitePreview(); if (kind==='toppers') publishSite(); }
 function liveCounts(){
     return { students:_studentsCache.filter(s=>s.data.isActive!==false).length, teachers:_teachersCache.length?_teachersCache.filter(t=>t.isApproved).length:Number(document.getElementById('totalTeachers').textContent)||0 };
 }
