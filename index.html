@@ -868,7 +868,7 @@ footer a:hover{color:#fff}
     </nav>
     <div class="nav-cta">
       <a class="btn btn-sm btn-outline-w" href="login.html?role=student"><svg><use href="#i-user"/></svg> Student Login</a>
-      <a class="btn btn-sm btn-primary" href="login.html?role=parent">Parent / Guardian Login</a>
+      <a class="btn btn-sm btn-primary" href="/free-library.html">Free Study Resources</a>
       <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
         <svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
@@ -917,7 +917,7 @@ footer a:hover{color:#fff}
   </nav>
   <div class="dr-foot">
     <a class="btn btn-primary" href="login.html?role=student"><svg><use href="#i-user"/></svg> Student Login</a>
-    <a class="btn btn-glass" href="login.html?role=parent"><svg><use href="#i-team"/></svg> Parent / Guardian Login</a>
+    <a class="btn btn-glass" href="/free-library.html"><svg><use href="#i-book"/></svg> Free Study Resources</a>
     <div class="dr-quick">
       <a href="tel:+917058623898"><svg><use href="#i-phone"/></svg>Call</a>
       <a href="https://wa.me/917058623898" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>WhatsApp</a>
@@ -940,7 +940,7 @@ footer a:hover{color:#fff}
         <p class="hero-lead d-only" style="margin-top:28px">Comprehensive &amp; structured coaching in Uttam Nagar, Pune for<br><b>Classes 7 – 12</b><span class="sep">|</span><b>SSC</b><span class="sep">|</span><b>CBSE</b><span class="sep">|</span><b>Science (PCM/PCB)</b></p>
         <div class="hero-btns d-only">
           <a class="btn btn-primary" href="login.html?role=student"><svg><use href="#i-user"/></svg> Student Login <svg><use href="#i-arrow"/></svg></a>
-          <a class="btn btn-outline-w" href="login.html?role=parent"><svg><use href="#i-team"/></svg> Parent Login</a>
+          <a class="btn btn-outline-w" href="/free-library.html"><svg><use href="#i-book"/></svg> Free Study Resources</a>
         </div>
       </div>
 
@@ -977,7 +977,7 @@ footer a:hover{color:#fff}
       <div class="m-chips">Classes 7 – 12<span class="sep">|</span>SSC<span class="sep">|</span>CBSE<span class="sep">|</span>Science</div>
       <div class="m-btns">
         <a class="btn btn-primary" href="login.html?role=student">Student Login</a>
-        <a class="btn btn-outline-w" href="login.html?role=parent">Parent Login</a>
+        <a class="btn btn-outline-w" href="/free-library.html">Free Study Resources</a>
       </div>
       <div class="tiles">
         <a class="tile" href="#courses"><svg style="color:#4f46e5"><use href="#i-cap"/></svg>Classes</a>
@@ -1508,6 +1508,7 @@ footer a:hover{color:#fff}
                  https://developers.google.com/maps/documentation/places/web-service/place-id)
      Google returns up to 5 reviews (its "most relevant"), plus your live rating & total count.  */
   var GOOGLE_REVIEWS = { apiKey: '', placeId: '' };
+  window.__gReviewsOn = !!(GOOGLE_REVIEWS.apiKey && GOOGLE_REVIEWS.placeId);   // admin reviews/rating are used only when Google is off
 
   function gStars(n){ n = Math.round(n||0); return '★★★★★'.slice(0,n) + '☆☆☆☆☆'.slice(0,5-n); }
   function esc(t){ var d=document.createElement('div'); d.textContent = t==null?'':String(t); return d.innerHTML; }
@@ -1571,14 +1572,14 @@ footer a:hover{color:#fff}
       '*Class:* ' + encodeURIComponent(f['class'].value) + '%0A' +
       '*Board:* ' + encodeURIComponent(f.board.value) +
       (f.message.value.trim() ? '%0A*Message:* ' + encodeURIComponent(f.message.value.trim()) : '');
-    window.open('https://wa.me/' + WA + '?text=' + msg, '_blank', 'noopener');
+    window.open('https://wa.me/' + (window.__msWA || WA) + '?text=' + msg, '_blank', 'noopener');
     f.reset();
   });
 
   document.getElementById('yr').textContent = new Date().getFullYear();
 
   /* ── Skyra chat ── */
-  var R = {
+  var R = window.__skyraR = {
     hi:"Hi! I'm Skyra 👋 I can help with courses, fees, tests, demo classes or contact details. What would you like to know?",
     courses:"We teach Class 7 to 12:\n\n📘 Classes 7–8 — SSC / CBSE foundation\n📗 Classes 9–10 — SSC / CBSE board preparation\n📕 Classes 11–12 Science — PCM / PCB + JEE Main, NEET & MHT-CET foundation\n🎯 Crash & Revision batches before boards\n\nWhich class is your child in?",
     fees:"Annual fees:\n\n• Class 7 — ₹14,000\n• Class 8 — ₹15,000\n• Class 9 — ₹18,000\n• Class 10 — ₹22,500\n• Class 11 Science — ₹45,000\n• Class 12 Science — ₹48,000\n\nEMI available · 15% sibling discount · merit scholarships.",
@@ -1619,6 +1620,168 @@ footer a:hover{color:#fff}
   document.getElementById('ctSend').addEventListener('click', function(){ send(); });
   inp.addEventListener('keydown', function(e){ if(e.key === 'Enter') send(); });
   document.querySelectorAll('.ct-quick button').forEach(function(b){ b.addEventListener('click', function(){ send(b.dataset.q); }); });
+})();
+</script>
+
+<!-- ═════ LIVE CONTENT FROM ADMIN PANEL ═════════════════════════════════
+     Reads siteContent/public (Admin → Website → Publish). Public read, no login,
+     no Firebase SDK: one small request, cached for instant loads on the next visit.
+     If the request fails, the page simply keeps the content written above. -->
+<script>
+(function(){
+  var URL = 'https://firestore.googleapis.com/v1/projects/mind-skyra-institute/databases/(default)/documents/siteContent/public?key=AIzaSyB5TTCXCD74IUeLmM7bynlgCUvcmcM6rTw';
+  var BOARD = { regular:'SSC / State Board', cbse:'CBSE', icse:'ICSE' };
+  function $(q, r){ return (r||document).querySelector(q); }
+  function $$(q, r){ return Array.prototype.slice.call((r||document).querySelectorAll(q)); }
+  function esc(t){ var d=document.createElement('div'); d.textContent = t==null?'':String(t); return d.innerHTML; }
+  function inr(n){ return Number(n||0).toLocaleString('en-IN'); }
+  function digits(p){ var x=String(p||'').replace(/\D/g,''); return x.length===10 ? '91'+x : x; }
+  function pretty(p){ var x=digits(p); return x.length===12 ? '+91 '+x.slice(2,7)+' '+x.slice(7) : '+'+x; }
+  function val(v){
+    if (!v) return null;
+    if ('stringValue' in v) return v.stringValue;
+    if ('integerValue' in v) return Number(v.integerValue);
+    if ('doubleValue' in v) return v.doubleValue;
+    if ('booleanValue' in v) return v.booleanValue;
+    if ('timestampValue' in v) return v.timestampValue;
+    if ('mapValue' in v){ var o={}, f=v.mapValue.fields||{}; for (var k in f) o[k]=val(f[k]); return o; }
+    if ('arrayValue' in v) return (v.arrayValue.values||[]).map(val);
+    return null;
+  }
+
+  function stats(st){
+    if (!st) return;
+    var suf = st.suffix || '';
+    var cells = $$('.stats .st b');
+    var stu = $('.stats [data-count]');
+    if (stu && st.students){
+      stu.dataset.count = st.students; stu.dataset.suffix = suf;
+      var put = function(){ stu.textContent = inr(st.students) + suf; };
+      put(); setTimeout(put, 1600);   // the count-up animation may already be running with the old number
+    }
+    if (cells[1] && st.years) cells[1].textContent = st.years + '+ Years';
+    if (cells[2] && st.successRate){ cells[2].textContent = st.successRate + '%+'; }
+    var big = $('.rs .big b'); if (big && st.successRate && big.firstChild) big.firstChild.nodeValue = st.successRate + '%+';
+    if (!window.__gReviewsOn && st.rating){
+      $$('[data-g="rating"]').forEach(function(e){ e.textContent = Number(st.rating).toFixed(1); });
+      $$('[data-g="stars"]').forEach(function(e){ var n=Math.round(st.rating); e.textContent = '★★★★★'.slice(0,n) + '☆☆☆☆☆'.slice(0,5-n); });
+      if (st.reviews) $$('[data-g="count"]').forEach(function(e){ e.textContent = inr(st.reviews); });
+    }
+  }
+
+  function ticker(updates){
+    var ups = (updates||[]).filter(function(u){ return u.active !== false && u.title; });
+    var tr = $('.tk-track'); if (!tr || !ups.length) return;
+    var one = ups.map(function(u){ return '<span>' + (u.tag ? '<b style="color:var(--gold)">' + esc(u.tag) + ':</b> ' : '') + esc(u.title) + '</span>'; }).join('');
+    tr.innerHTML = one + one;   // doubled for the seamless loop
+  }
+
+  function banner(b){
+    var el = document.getElementById('msBanner');
+    var today = new Date().toISOString().slice(0,10);
+    var show = b && b.active && b.text && (!b.until || b.until >= today);
+    try { if (show && sessionStorage.getItem('msBannerX') === b.text) show = false; } catch(e){}
+    if (!show){ if (el) el.remove(); return; }
+    var bg = { purple:'linear-gradient(90deg,#4c1d95,#6d28d9)', orange:'linear-gradient(90deg,#c2410c,#ea580c)', green:'linear-gradient(90deg,#15803d,#16a34a)', red:'linear-gradient(90deg,#b91c1c,#dc2626)' }[b.style] || 'linear-gradient(90deg,#4c1d95,#6d28d9)';
+    if (!el){ el = document.createElement('div'); el.id = 'msBanner'; var m = document.getElementById('main'); m.insertBefore(el, m.firstChild); }
+    el.style.cssText = 'position:relative;z-index:5;background:'+bg+';color:#fff;font-weight:600;font-size:14px;padding:10px 44px 10px 16px;text-align:center;line-height:1.4';
+    el.innerHTML = '<span>' + esc(b.text) + '</span>' +
+      (b.cta ? ' <a href="' + esc(b.link || '#contact') + '" style="display:inline-block;margin-left:10px;background:#fff;color:#4c1d95;padding:4px 14px;border-radius:999px;font-weight:700;text-decoration:none">' + esc(b.cta) + '</a>' : '') +
+      '<button aria-label="Close" style="position:absolute;right:10px;top:50%;transform:translateY(-50%);background:none;border:0;color:#fff;font-size:20px;cursor:pointer">×</button>';
+    el.querySelector('button').onclick = function(){ try { sessionStorage.setItem('msBannerX', b.text); } catch(e){} el.remove(); };
+  }
+
+  var feeBoard = 'regular';
+  function fees(f){
+    var grid = $('#fees .fee-grid'); if (!grid || !f || !f.show) return;
+    var hasCbse = f.cbse && Object.keys(f.cbse).length > 0;
+    var sw = document.getElementById('msFeeSwitch');
+    if (hasCbse && !sw){
+      sw = document.createElement('div'); sw.id = 'msFeeSwitch';
+      sw.style.cssText = 'display:flex;justify-content:center;gap:8px;margin:-10px 0 24px';
+      grid.parentNode.insertBefore(sw, grid);
+    }
+    if (sw){
+      if (!hasCbse){ sw.remove(); feeBoard = 'regular'; }
+      else {
+        sw.innerHTML = ['regular','cbse'].map(function(k){ var on = k===feeBoard;
+          return '<button data-b="'+k+'" style="padding:9px 20px;border-radius:999px;font-weight:700;font-size:14px;cursor:pointer;border:1.5px solid '+(on?'var(--violet)':'var(--line)')+';background:'+(on?'var(--violet)':'#fff')+';color:'+(on?'#fff':'var(--text)')+'">'+BOARD[k]+'</button>'; }).join('');
+        $$('button', sw).forEach(function(btn){ btn.onclick = function(){ feeBoard = btn.dataset.b; fees(f); }; });
+      }
+    }
+    var src = f[feeBoard] || {}, lines = [];
+    $$('.fee', grid).forEach(function(card){
+      var h = $('h3', card), m = h && h.textContent.match(/\d+/); if (!m) return;
+      var c = m[0], x = src[c], amt = $('.amt', card), on = $('.on', card), bd = $('.bd', card);
+      if (!card.dataset.bd0 && bd) card.dataset.bd0 = bd.textContent;
+      if (bd) bd.textContent = feeBoard === 'cbse' ? 'CBSE' + (/board/i.test(card.dataset.bd0) ? ' · Board Year' : '') : card.dataset.bd0;
+      if (!x){ if (amt) amt.innerHTML = '<small style="font-size:16px">Fee on request</small>'; if (on) on.style.display = 'none'; return; }
+      if (amt) amt.innerHTML = '₹' + inr(x.base) + ' <small>/ year</small>';
+      if (on){
+        if (f.mode === 'split'){ on.style.display = ''; on.innerHTML = 'Online: <b>₹' + inr(x.online || x.base) + '</b> · Offline: <b>₹' + inr(x.offline || x.base) + '</b>'; }
+        else on.style.display = 'none';
+      }
+      lines.push('• ' + h.textContent.trim() + ' — ₹' + inr(x.base));
+    });
+    if (f.note){ var n = $('#fees .fee-note'); if (n) n.textContent = '* ' + f.note; }
+    if (window.__skyraR && lines.length) window.__skyraR.fees = 'Annual fees (' + BOARD[feeBoard] + '):\n\n' + lines.join('\n') + (f.note ? '\n\n' + f.note : '') + '\n\nWant the details for your child? Tap WhatsApp and we\'ll help.';
+  }
+
+  function boards(bs){
+    var list = ['regular','cbse','icse'].filter(function(k){ return bs && bs[k] && bs[k].enabled; });
+    var box = document.getElementById('msBoards');
+    if (!list.length){ if (box) box.remove(); return; }
+    var host = $('#courses .wrap'); if (!host) return;
+    if (!box){ box = document.createElement('div'); box.id = 'msBoards'; box.style.cssText = 'margin-top:40px'; host.appendChild(box); }
+    box.innerHTML = '<div class="sec-head" style="margin-bottom:18px"><span class="eyebrow">Curriculum</span><h2 style="margin:0">Boards We Teach</h2></div>' +
+      '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px">' + list.map(function(k){
+        var b = bs[k], cls = (b.classes||[]).map(Number).filter(Boolean).sort(function(a,c){return a-c;});
+        var range = cls.length ? 'Class ' + cls[0] + (cls.length > 1 ? ' – ' + cls[cls.length-1] : '') : '';
+        var accent = k === 'cbse' ? '#ea580c' : k === 'icse' ? '#0d9488' : 'var(--violet)';
+        return '<div style="background:#fff;border:1px solid var(--line);border-top:4px solid '+accent+';border-radius:18px;padding:22px">' +
+          '<div style="font-family:Outfit,sans-serif;font-weight:800;font-size:20px;color:var(--ink)">' + BOARD[k] + '</div>' +
+          (range ? '<div style="display:inline-block;margin-top:8px;font-size:13px;font-weight:700;color:'+accent+';background:#f7f6ff;padding:4px 12px;border-radius:999px">' + range + '</div>' : '') +
+          (b.description ? '<p style="margin-top:10px;color:var(--text);font-size:15px">' + esc(b.description) + '</p>' : '') +
+          '<a href="#contact" style="display:inline-block;margin-top:12px;font-weight:700;color:'+accent+';text-decoration:none">Enquire →</a></div>';
+      }).join('') + '</div>';
+  }
+
+  function reviews(ts){
+    if (window.__gReviewsOn) return;                  // live Google reviews take priority
+    var list = (ts||[]).filter(function(t){ return t.visible !== false && t.text; });
+    var track = document.getElementById('revTrack'); if (!track || !list.length) return;
+    var cta = $$('.cta-rev', track).map(function(e){ return e.outerHTML; }).join('');
+    track.innerHTML = list.map(function(t){
+      var n = Math.round(t.rating||5);
+      return '<div class="rev"><div class="rev-top"><div class="av">' + esc((t.name||'?').charAt(0)) + '</div><div><b>' + esc(t.name) + '</b><div><span class="stars">' + '★★★★★'.slice(0,n) + '☆☆☆☆☆'.slice(0,5-n) + '</span><span class="when">' + esc(t.role||'') + '</span></div></div></div><p>' + esc(t.text) + '</p></div>';
+    }).join('') + cta;
+    var sm = $('#reviews h2 small'); if (sm) sm.textContent = '(Parents & Students)';
+    var gp = $('#reviews .g-pow'); if (gp) gp.style.display = 'none';
+  }
+
+  function contact(c){
+    if (!c) return;
+    if (c.phone){ var tel = digits(c.phone);
+      $$('a[href^="tel:"]').forEach(function(a){ a.href = 'tel:+' + tel; if (/\+?91[\s\d]{10,}/.test(a.textContent)) a.innerHTML = a.innerHTML.replace(/\+?91[\s\d]{10,13}/, pretty(c.phone)); }); }
+    if (c.whatsapp){ var wa = digits(c.whatsapp); window.__msWA = wa;
+      $$('a[href*="wa.me/"]').forEach(function(a){ a.href = a.href.replace(/wa\.me\/\d+/, 'wa.me/' + wa); }); }
+    if (c.email){ $$('a[href^="mailto:"]').forEach(function(a){ a.href = 'mailto:' + c.email; a.innerHTML = a.innerHTML.replace(/[\w.+-]+@[\w-]+\.[\w.]+/, esc(c.email)); }); }
+  }
+
+  function apply(d){
+    if (!d) return;
+    [function(){ stats(d.stats); }, function(){ ticker(d.updates); }, function(){ banner(d.banner); }, function(){ fees(d.fees); },
+     function(){ boards(d.boards); }, function(){ reviews(d.testimonials); }, function(){ contact(d.contact); }]
+      .forEach(function(fn){ try { fn(); } catch(e){ console.warn('[site content]', e); } });
+  }
+
+  try { var cached = localStorage.getItem('msSiteContent'); if (cached) apply(JSON.parse(cached)); } catch(e){}
+  fetch(URL).then(function(r){ return r.ok ? r.json() : null; }).then(function(j){
+    if (!j || !j.fields) return;
+    var d = val({ mapValue: { fields: j.fields } });
+    try { localStorage.setItem('msSiteContent', JSON.stringify(d)); } catch(e){}
+    apply(d);
+  }).catch(function(e){ console.warn('[site content] not loaded:', e.message); });
 })();
 </script>
 </body>
