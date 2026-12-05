@@ -231,6 +231,23 @@ table.t{width:100%;border-collapse:collapse;font-size:.85rem}
 .kpis span{font-size:.8rem;color:var(--ink3)}
 @media(max-width:640px){.kpis{grid-template-columns:1fr 1fr}.kpis div:nth-child(3){border-left:none}.kpis div:nth-child(n+3){border-top:1px solid var(--line)}}
 
+/* leaderboard */
+.podium{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:16px;align-items:end}
+.pod{background:var(--surface);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:18px 12px 16px;text-align:center;cursor:pointer}
+.pod.r1{order:2;padding-top:26px;border-color:var(--gold);box-shadow:0 10px 30px rgba(245,179,1,.18)}
+.pod.r2{order:1}.pod.r3{order:3}
+.pod .medal{width:44px;height:44px;border-radius:50%;margin:0 auto 10px;display:flex;align-items:center;justify-content:center;font:800 1.1rem 'Outfit',system-ui,sans-serif;color:#fff}
+.pod.r1 .medal{width:54px;height:54px;font-size:1.3rem}
+.m1{background:linear-gradient(135deg,#F5B301,#E09A00)}.m2{background:linear-gradient(135deg,#B8BECB,#8E96A8)}.m3{background:linear-gradient(135deg,#D9A07A,#B9774C)}
+.pod b{display:block;font-weight:700;font-size:.95rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pod .fig{font-size:1.6rem;font-weight:700;margin:4px 0 2px}
+.pod span{font-size:.76rem;color:var(--ink3)}
+@media(max-width:520px){.podium{gap:8px}.pod{padding:14px 6px 12px}.pod .fig{font-size:1.25rem}.pod b{font-size:.84rem}}
+.rk{width:30px;height:30px;border-radius:9px;display:flex;align-items:center;justify-content:center;font:700 .88rem 'Outfit',system-ui,sans-serif;color:var(--ink2);background:var(--sunk);flex-shrink:0}
+.rk.m1{background:linear-gradient(135deg,#F5B301,#E09A00);color:#fff}.rk.m2{background:linear-gradient(135deg,#B8BECB,#8E96A8);color:#fff}.rk.m3{background:linear-gradient(135deg,#D9A07A,#B9774C);color:#fff}
+.mv{font:600 .72rem 'Outfit',system-ui,sans-serif;display:block;text-align:right}
+.it.off{opacity:.6}
+
 /* dialog */
 #dlg{position:fixed;inset:0;z-index:200;display:none;background:rgba(8,11,38,.55);backdrop-filter:blur(4px);align-items:flex-end;justify-content:center}
 #dlg.on{display:flex}
@@ -380,6 +397,7 @@ const IC = {
   back:'M15 18l-6-6 6-6',
   ext:'M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3',
   tick:'M20 6 9 17l-5-5',
+  trophy:'M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3',
   star:'M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z',
   alert:'M12 9v4M12 17h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z'
 };
@@ -388,7 +406,7 @@ const ic = (n, s = 18, w = 1.9) => `<svg class="ic" width="${s}" height="${s}" v
 /* ════════════ STATE & HELPERS ════════════ */
 const S = { me:null, classDocs:[], classes:[], subjects:[], chapters:[], content:[], tests:[], students:[],
   cls: localStorage.getItem('msk_cls') || '', page:'home', arg:'', cache:{},
-  subj:'', attTab:'mark', attDate:'', attSubj:'', att:{}, attDoc:{}, regMonth:'', regSubj:'', rFrom:'', rTo:'', rSubj:'', q:'', sort:'name', up:null };
+  subj:'', attTab:'mark', attDate:'', attSubj:'', att:{}, attDoc:{}, regMonth:'', regSubj:'', rFrom:'', rTo:'', rSubj:'', q:'', sort:'name', up:null, lbP:'term', lbSub:'' };
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
 const ymd = (d = new Date()) => d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
@@ -528,11 +546,11 @@ async function sync(){ toast('Refreshing data…'); await loadAll(); render(); t
 const PAGES = {
   home:{t:'Today', i:'home'}, att:{t:'Attendance', i:'check'}, syl:{t:'Syllabus & content', i:'book'}, upload:{t:'Upload', i:'upload'},
   tests:{t:'Tests & marks', i:'clip'}, students:{t:'Students', i:'users'}, student:{t:'Student report', i:'users', hide:1},
-  reports:{t:'Class report', i:'chart'}, feedback:{t:'Feedback', i:'chat'}, classes:{t:'Classes & data check', i:'layers'}
+  board:{t:'Leaderboard', i:'trophy'}, reports:{t:'Class report', i:'chart'}, feedback:{t:'Feedback', i:'chat'}, classes:{t:'Classes & data check', i:'layers'}
 };
 function buildNav(){
   const b = p => `<button data-p="${p}" onclick="go('${p}')">${ic(PAGES[p].i,19)}${PAGES[p].t}</button>`;
-  $('sideNav').innerHTML = ['home','att','syl','upload','tests'].map(b).join('') + '<div class="grp">Students & reports</div>' + ['students','reports','feedback'].map(b).join('')
+  $('sideNav').innerHTML = ['home','att','syl','upload','tests'].map(b).join('') + '<div class="grp">Students & reports</div>' + ['board','students','reports','feedback'].map(b).join('')
     + '<div class="grp">Setup</div>' + b('classes') + `<button onclick="sync()">${ic('sync',19)}Refresh data</button>`;
   document.querySelectorAll('.side .me .tbtn')[0].innerHTML = ic('moon',18);
   document.querySelectorAll('.side .me .tbtn')[1].innerHTML = ic('out',18);
@@ -541,7 +559,7 @@ function buildNav(){
 }
 function moreMenu(){
   const r = (p, sub) => `<div class="it click" onclick="closeDlg();go('${p}')"><div class="tile t-notes" style="background:var(--indbg);color:var(--ind)">${ic(PAGES[p].i)}</div><div class="tx"><b>${PAGES[p].t}</b><span>${sub}</span></div>${ic('chev',16)}</div>`;
-  openDlg('More', `<div style="margin:-8px -18px 0">${r('upload','Notes, videos and DPPs')}${r('students','Add, edit and view reports')}${r('reports','Attendance, marks and syllabus')}${r('feedback','Weekly feedback for students')}${r('classes','Add classes, load syllabus, fix data')}
+  openDlg('More', `<div style="margin:-8px -18px 0">${r('board','Test rankings for this class')}${r('upload','Notes, videos and DPPs')}${r('students','Add, edit and view reports')}${r('reports','Attendance, marks and syllabus')}${r('feedback','Weekly feedback for students')}${r('classes','Add classes, load syllabus, fix data')}
     <div class="it click" onclick="closeDlg();sync()"><div class="tile" style="background:var(--sunk)">${ic('sync')}</div><div class="tx"><b>Refresh data</b><span>Load the latest from Firebase</span></div></div>
     <div class="it click" onclick="toggleTheme()"><div class="tile" style="background:var(--sunk)">${ic('moon')}</div><div class="tx"><b>Dark mode</b><span>Switch light / dark</span></div></div>
     <div class="it click" onclick="signOut()"><div class="tile" style="background:var(--badbg);color:var(--bad)">${ic('out')}</div><div class="tx"><b>Sign out</b><span>${esc(S.me?.name||'')}</span></div></div></div>`);
@@ -563,7 +581,7 @@ function render(){
   document.querySelectorAll('[data-p]').forEach(b => b.classList.toggle('on', b.dataset.p === p || (p === 'student' && b.dataset.p === 'students') || (!['home','att','syl','tests'].includes(p) && b.dataset.p === 'more' && innerWidth < 960)));
   $('topT').textContent = PAGES[p].t; $('topS').textContent = S.cls ? clsLabel(S.cls) : '';
   if (!S.classes.length && p !== 'classes') { $('main').innerHTML = head('Welcome', 'Start by adding your first class') + `<div class="panel">${empty('layers','No classes yet','Add Class 10, 11 or 12 to begin.', `<button class="btn b-pri" onclick="go('classes')">${ic('plus')}Add a class</button>`)}</div>`; return; }
-  ({home:pHome, att:pAtt, syl:pSyl, upload:pUpload, tests:pTests, students:pStudents, student:pStudent, reports:pReports, feedback:pFeedback, classes:pClasses})[p]();
+  ({home:pHome, att:pAtt, syl:pSyl, upload:pUpload, tests:pTests, students:pStudents, student:pStudent, board:pBoard, reports:pReports, feedback:pFeedback, classes:pClasses})[p]();
 }
 const head = (t, sub, acts = '') => `<div class="ph"><div class="t"><h1>${t}</h1>${sub ? `<p>${sub}</p>` : ''}</div>${acts ? `<div class="acts">${acts}</div>` : ''}</div>`;
 
@@ -604,11 +622,18 @@ async function pHome(){
   </div>
   <div class="cols">
     <div class="panel"><div class="panel-h"><h2>Today's attendance</h2><button class="btn b-sm b-out" onclick="go('att')">Mark</button></div><div id="hAtt">${skel(2)}</div></div>
+    <div class="panel"><div class="panel-h"><h2>Leaderboard</h2><small>this month</small><button class="btn b-sm b-out" onclick="S.lbP='month';go('board')">Open</button></div><div id="hLb">${skel(3)}</div></div>
+  </div>
+  <div class="cols">
     <div class="panel"><div class="panel-h"><h2>Recent uploads</h2><button class="btn b-sm b-out" onclick="go('upload')">Upload</button></div>${S.content.filter(c => String(c.class) === S.cls).slice(0,5).map(c => contentRow(c)).join('') || empty('upload','Nothing uploaded yet')}</div>
   </div>`;
   const data = await cdata(); if (S.page !== 'home') return;
   const today = data.att.filter(a => a.date === ymd());
   const g = {}; today.forEach(a => (g[a.subject || 'General'] ||= []).push(a));
+  { const [f, t] = lbRange('month'), L = leaderboard(data, f, t);
+    const top = L.rows.filter(r => r.taken).slice(0, 3);
+    $('hLb').innerHTML = top.length ? top.map(r => `<div class="it click" onclick="go('student','${r.s.id}')"><span class="rk m${r.rank}">${r.rank}</span><div class="tx"><b>${esc(sname(r.s))}</b><span>${r.taken}/${L.held} tests · avg ${r.avg}%</span></div><span class="pct ${tone(r.score)}">${r.score}%</span></div>`).join('')
+      : empty('trophy', 'No graded tests this month', 'Rankings appear once marks are entered.', `<button class="btn b-pri b-sm" onclick="testForm()">New test</button>`); }
   $('hAtt').innerHTML = Object.keys(g).length ? Object.entries(g).map(([k, l]) => { const s = attOf(l);
     return `<div class="it"><div class="tx"><b>${esc(k)}</b><span>${s.p} present, ${s.l} late, ${s.a} absent</span></div><span class="pct ${tone(s.pct)}">${s.pct}%</span></div>`; }).join('')
     : empty('check', 'Not marked yet today', '', `<button class="btn b-pri b-sm" onclick="go('att')">Mark attendance</button>`);
@@ -1152,10 +1177,12 @@ async function pStudent(){
   if (S.page !== 'student') return;
   fbs.sort((a,b) => ms(b.createdAt) - ms(a.createdAt));
   const body = studentReport(s, data, fbs);
+  const [lf, lt] = lbRange('term'), LB = leaderboard(data, lf, lt), me = LB.rows.find(r => r.s.id === s.id);
+  const rankTxt = me?.rank ? ` · Rank ${me.rank} of ${LB.rows.filter(r => r.taken).length} this year` : '';
   $('main').innerHTML = `<button class="btn b-out b-sm" style="margin-bottom:14px" onclick="history.length > 1 ? history.back() : go('students')">${ic('back',16)}Students</button>` +
-    head(esc(sname(s)), `${esc(clsLabel(sclass(s)))}${sroll(s) ? ' · Roll '+esc(sroll(s)) : ''}${s.phone ? ' · '+esc(s.phone) : ''}`,
+    head(esc(sname(s)), `${esc(clsLabel(sclass(s)))}${sroll(s) ? ' · Roll '+esc(sroll(s)) : ''}${s.phone ? ' · '+esc(s.phone) : ''}${rankTxt}`,
       `<button class="btn b-out" onclick="delStu('${s.id}').then(()=>{if(!S.students.some(x=>x.id==='${s.id}'))go('students')})">${ic('trash')}Remove</button><button class="btn b-out" onclick="stuForm('${s.id}')">${ic('edit')}Edit</button><button class="btn b-out" onclick="fbForm('${s.id}')">${ic('chat')}Feedback</button><button class="btn b-pri" id="pBtn">${ic('print')}Print report</button>`) + body;
-  $('pBtn').onclick = () => doPrint(`Student report · ${sname(s)}`, `<p style="margin-bottom:12px">${esc(clsLabel(sclass(s)))}${sroll(s) ? ' · Roll '+esc(sroll(s)) : ''}</p>` + body);
+  $('pBtn').onclick = () => doPrint(`Student report · ${sname(s)}`, `<p style="margin-bottom:12px">${esc(clsLabel(sclass(s)))}${sroll(s) ? ' · Roll '+esc(sroll(s)) : ''}${rankTxt}</p>` + body);
 }
 function studentReport(s, data, fbs){
   const att = data.att.filter(a => a.studentId === s.id), A = attOf(att), mk = marksOf(s.id, data), T = avgP(mk), g = bySubject(mk);
@@ -1174,6 +1201,86 @@ function studentReport(s, data, fbs){
   <div class="panel"><div class="panel-h"><h2>Test results</h2><small>${mk.length} tests</small></div>${mk.length ? `<div class="tblw"><table class="t"><thead><tr><th>Test</th><th>Subject</th><th>Date</th><th class="n">Marks</th><th class="n">Score</th></tr></thead><tbody>${mk.map(m => `<tr><td><b>${esc(m.t.title)}</b></td><td>${esc(m.t.subjectName||'')}</td><td>${fmt(m.t.testDate)}</td><td class="n">${m.marksObtained} / ${m.t.maxMarks}</td><td class="n ${tone(m.p)}"><b>${Math.round(m.p)}%</b></td></tr>`).join('')}</tbody></table></div>` : empty('clip','No marks yet')}</div>
   <div class="panel"><div class="panel-h"><h2>Teacher feedback</h2><small>${fbs.length}</small></div>${fbs.length ? fbs.map(f => fbRow(f, true)).join('') : empty('chat','No feedback yet')}</div>
   <div class="panel"><div class="panel-h"><h2>Syllabus covered in class</h2><small>${done} of ${chs.length} chapters</small></div>${sylPanel(sclass(s), false)}</div>`;
+}
+
+/* ════════════ LEADERBOARD ════════════
+   Score = total marks scored ÷ total maximum marks of every test held in the period.
+   A missed test counts as 0, so regular test-takers with good marks rise to the top.
+   Ties: higher average on tests taken, then more tests taken. No tests taken → listed last, unranked. */
+const tDay = t => typeof t.testDate === 'string' ? t.testDate : ymd(toDate(t.testDate) || toDate(t.createdAt) || new Date(0));
+const termStart = (d = new Date()) => ymd(new Date(d.getMonth() >= 5 ? d.getFullYear() : d.getFullYear()-1, 5, 1));
+function lbRange(k, prev){
+  const d = new Date();
+  if (k === 'week') { const ws = toDate(weekStart()); if (!prev) return [ymd(ws), ymd(d)]; const a = new Date(ws); a.setDate(a.getDate()-7); const b = new Date(ws); b.setDate(b.getDate()-1); return [ymd(a), ymd(b)]; }
+  if (k === 'month') { if (!prev) return [ym()+'-01', ymd(d)]; const a = new Date(d.getFullYear(), d.getMonth()-1, 1), b = new Date(d.getFullYear(), d.getMonth(), 0); return [ymd(a), ymd(b)]; }
+  if (k === 'term') return prev ? null : [termStart(), ymd(d)];
+  return prev ? null : ['0000-00-00', '9999-12-31'];
+}
+function leaderboard(data, from, to, subj = ''){
+  const graded = new Set(data.marks.filter(m => typeof m.marksObtained === 'number').map(m => m.testId));   // tests without any marks yet don't count
+  const tests = cTests().filter(t => t.maxMarks > 0 && graded.has(t.id) && tDay(t) >= from && tDay(t) <= to && (!subj || t.subjectName === subj));
+  const ids = new Map(tests.map(t => [t.id, t])), maxAll = tests.reduce((a, t) => a + +t.maxMarks, 0);
+  const rows = cStudents().map(s => {
+    const m = data.marks.filter(x => x.studentId === s.id && ids.has(x.testId) && typeof x.marksObtained === 'number');
+    const got = m.reduce((a, x) => a + x.marksObtained, 0), max = m.reduce((a, x) => a + +ids.get(x.testId).maxMarks, 0);
+    return { s, taken:m.length, got, avg: max ? Math.round(got / max * 100) : null, best: m.length ? Math.round(Math.max(...m.map(x => x.marksObtained / ids.get(x.testId).maxMarks * 100))) : null,
+      score: maxAll ? Math.round(got / maxAll * 1000) / 10 : 0 };
+  });
+  rows.sort((a, b) => (!!b.taken - !!a.taken) || b.score - a.score || (b.avg ?? -1) - (a.avg ?? -1) || b.taken - a.taken || sname(a.s).localeCompare(sname(b.s)));
+  let rank = 0; rows.forEach((r, i) => { if (!r.taken) { r.rank = null; return; } const p = rows[i-1];
+    rank = p && p.taken && p.score === r.score && p.avg === r.avg ? p.rank : i + 1; r.rank = rank; });
+  return { tests, held:tests.length, rows };
+}
+async function pBoard(){
+  const subs = [...new Set(cTests().map(t => t.subjectName).filter(Boolean))];
+  if (S.lbSub && !subs.includes(S.lbSub)) S.lbSub = '';
+  const P = {week:'This week', month:'This month', term:'This year', all:'All time'};
+  $('main').innerHTML = head('Leaderboard', `${esc(clsLabel(S.cls))} · ranked automatically from test marks`, `<button class="btn b-out" onclick="printBoard()">${ic('print')}Print</button><button class="btn b-pri" onclick="testForm()">${ic('plus')}New test</button>`) + `
+  <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:flex-start"><div class="seg">${Object.entries(P).map(([k, l]) => `<button class="${S.lbP===k?'on':''}" onclick="S.lbP='${k}';pBoard()">${l}</button>`).join('')}</div>
+    ${subs.length > 1 ? `<select class="in" style="width:auto;min-width:160px" onchange="S.lbSub=this.value;pBoard()"><option value="">All subjects</option>${subs.map(n => `<option ${n===S.lbSub?'selected':''}>${esc(n)}</option>`).join('')}</select>` : ''}</div>
+  <div id="lb">${skel(6)}</div>`;
+  const data = await cdata(); if (S.page !== 'board') return;
+  const [f, t] = lbRange(S.lbP), L = leaderboard(data, f, t, S.lbSub), pr = lbRange(S.lbP, true);
+  const prevRank = {}; if (pr) leaderboard(data, pr[0], pr[1], S.lbSub).rows.forEach(r => { if (r.rank) prevRank[r.s.id] = r.rank; });
+  const ranked = L.rows.filter(r => r.taken), studs = L.rows.length;
+  if (!L.held) { $('lb').innerHTML = `<div class="panel">${empty('trophy', `No graded tests ${P[S.lbP].toLowerCase()}`, 'The leaderboard fills in as soon as marks are entered for a test.', `<button class="btn b-pri" onclick="testForm()">${ic('plus')}New test</button>`)}</div>` + weeklyPanel(data); return; }
+  const avgAll = ranked.length ? Math.round(ranked.reduce((a, r) => a + r.score, 0) / ranked.length) : 0;
+  const fullAtt = ranked.filter(r => r.taken === L.held).length;
+  const mv = r => { if (!pr || !r.rank) return ''; const o = prevRank[r.s.id]; if (!o) return '<span class="mv" style="color:var(--ind)">new</span>';
+    const d = o - r.rank; return d > 0 ? `<span class="mv ok">▲ ${d}</span>` : d < 0 ? `<span class="mv bad">▼ ${-d}</span>` : '<span class="mv muted">–</span>'; };
+  const pod = ranked.slice(0, 3);
+  $('lb').innerHTML = `
+  <div class="kpis"><div><div class="fig">${L.held}</div><span>Test${L.held>1?'s':''} held · ${P[S.lbP].toLowerCase()}</span></div><div><div class="fig">${ranked.length}<small class="muted" style="font-size:1rem">/${studs}</small></div><span>Students who took a test</span></div>
+    <div><div class="fig ${tone(avgAll)}">${avgAll}%</div><span>Class average score</span></div><div><div class="fig">${fullAtt}</div><span>Took every test</span></div></div>
+  ${pod.length ? `<div class="podium">${pod.map(r => `<div class="pod r${Math.min(r.rank,3)}" onclick="go('student','${r.s.id}')"><div class="medal m${Math.min(r.rank,3)}">${r.rank}</div><b>${esc(sname(r.s))}</b><div class="fig ${tone(r.score)}">${r.score}%</div><span>${r.taken}/${L.held} tests · avg ${r.avg}%</span></div>`).join('')}</div>` : ''}
+  <div class="panel"><div class="panel-h"><h2>Rankings</h2><small>score = marks scored ÷ marks of all ${L.held} graded test${L.held>1?'s':''} · a missed test counts as 0</small></div>
+    ${L.rows.map(r => `<div class="it click ${r.taken ? '' : 'off'}" onclick="go('student','${r.s.id}')">
+      <span class="rk ${r.rank && r.rank <= 3 ? 'm'+r.rank : ''}">${r.rank ?? '–'}</span><div class="av" style="width:32px;height:32px;font-size:.76rem">${esc(initials(sname(r.s)))}</div>
+      <div class="tx"><b>${esc(sname(r.s))}</b><span>${r.taken ? `${r.taken} of ${L.held} tests · ${r.got} marks · avg ${r.avg}% · best ${r.best}%` : 'No tests taken in this period'}</span>
+        <div class="bar" style="margin-top:6px;max-width:220px;height:5px" title="Tests taken"><i style="width:${pc(r.taken, L.held)}%;background:var(--ind)"></i></div></div>
+      <div style="min-width:58px;text-align:right"><div class="pct ${r.taken ? tone(r.score) : 'muted'}" style="min-width:0">${r.taken ? r.score+'%' : '—'}</div>${mv(r)}</div></div>`).join('')}
+  </div>
+  <div class="cols">
+    <div class="panel" style="align-self:start"><div class="panel-h"><h2>Tests in this period</h2><small>${L.held}</small></div>${L.tests.map(tt => {
+      const g = data.marks.filter(m => m.testId === tt.id && typeof m.marksObtained === 'number'), top = [...g].sort((a, b) => b.marksObtained - a.marksObtained)[0], av = g.length ? pc(g.reduce((a, m) => a + m.marksObtained, 0) / g.length, tt.maxMarks) : null;
+      return `<div class="it click" onclick="marksDlg('${tt.id}')"><div class="tile t-test">${ic('clip')}</div><div class="tx"><b>${esc(tt.title)}</b><span>${esc(tt.subjectName||'')} · ${fmt(tt.testDate,{day:'numeric',month:'short'})} · ${g.length}/${studs} took it${top ? ' · top: '+esc(top.studentName)+' ('+top.marksObtained+'/'+tt.maxMarks+')' : ''}</span></div><span class="pct ${av!==null?tone(av):'muted'}">${av!==null ? av+'%' : '—'}</span></div>`; }).join('')}</div>
+    ${weeklyPanel(data)}
+  </div>`;
+}
+/* weekly test activity: tests held each week (last 8 weeks) and the week's topper */
+function weeklyPanel(data){
+  const weeks = []; for (let i = 7; i >= 0; i--) { const d = toDate(weekStart()); d.setDate(d.getDate() - 7*i); const e = new Date(d); e.setDate(e.getDate() + 6); weeks.push([ymd(d), ymd(e)]); }
+  const W = weeks.map(([a, b]) => { const L = leaderboard(data, a, b, S.lbSub); return { a, held:L.held, top:L.rows.find(r => r.rank === 1) }; });
+  const mx = Math.max(1, ...W.map(w => w.held));
+  return `<div class="panel" style="align-self:start"><div class="panel-h"><h2>Weekly tests</h2><small>last 8 weeks</small></div>
+    <div class="panel-b"><div class="vbars" style="height:120px">${W.map(w => `<div class="c"><i style="height:${w.held ? Math.max(8, w.held / mx * 100) : 0}%">${w.held ? `<em>${w.held}</em>` : ''}</i><span>${fmt(w.a,{day:'numeric',month:'short'})}</span></div>`).join('')}</div>
+    <p class="muted" style="margin-top:8px">${W.reduce((a, w) => a + w.held, 0)} tests in 8 weeks · about ${(W.reduce((a, w) => a + w.held, 0) / 8).toFixed(1)} a week</p></div>
+    ${W.filter(w => w.top).reverse().slice(0, 5).map(w => `<div class="it"><span class="rk m1">${ic('trophy',15,2.2)}</span><div class="tx"><b>${esc(sname(w.top.s))}</b><span>Top in week of ${fmt(w.a,{day:'numeric',month:'short'})} · ${w.held} test${w.held>1?'s':''}</span></div><span class="pct ${tone(w.top.score)}">${w.top.score}%</span></div>`).join('')}
+  </div>`;
+}
+function printBoard(){
+  const P = {week:'This week', month:'This month', term:'This year', all:'All time'};
+  doPrint(`Leaderboard · ${clsLabel(S.cls)} · ${P[S.lbP]}${S.lbSub ? ' · '+S.lbSub : ''}`, $('lb').innerHTML);
 }
 
 /* ════════════ CLASS REPORT ════════════ */
