@@ -1,0 +1,494 @@
+{
+ "chapter": "Sound",
+ "math": true,
+ "total": 26,
+ "topics": [
+  {
+   "id": "sound-waves",
+   "title": "Sound Waves: Nature & Basic Terms",
+   "notes": "<p>Sound is a <b>longitudinal mechanical wave</b> — it needs a medium and travels as compressions and rarefactions. It cannot travel through vacuum.</p>\n<ul><li>$v=f\\lambda$. Human hearing: about $20\\ \\text{Hz}$ to $20\\ \\text{kHz}$; below is <b>infrasonic</b>, above is <b>ultrasonic</b>.</li>\n<li>Speed order: solids &gt; liquids &gt; gases.</li></ul>",
+   "formulas": [
+    [
+     "Wave relation",
+     "v=f\\lambda"
+    ],
+    [
+     "Audible range",
+     "20\\ \\text{Hz}\\ \\text{to}\\ 20\\ \\text{kHz}"
+    ],
+    [
+     "Echo condition",
+     "d_{\\min}=\\dfrac{v\\times0.1\\ \\text{s}}{2}\\approx17\\ \\text{m}"
+    ]
+   ],
+   "tip": "Sound needs a medium; light does not. That is why we see lightning before we hear thunder.",
+   "qs": [
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Sound waves in air are",
+     "o": [
+      "electromagnetic",
+      "transverse",
+      "both transverse and longitudinal",
+      "longitudinal"
+     ],
+     "a": 3,
+     "exp": [
+      "Air particles vibrate along the direction of travel, forming compressions and rarefactions"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A sound wave of frequency $170\\ \\text{Hz}$ travels at $340\\ \\text{m/s}$. Its wavelength is",
+     "o": [
+      "$0.5\\ \\text{m}$",
+      "$2\\ \\text{m}$",
+      "$5.78\\ \\text{m}$",
+      "$170\\ \\text{m}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\lambda=\\dfrac vf=\\dfrac{340}{170}=2\\ \\text{m}$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "To hear a distinct echo (persistence of hearing $0.1\\ \\text{s}$, $v=340\\ \\text{m/s}$), the reflecting surface must be at least",
+     "o": [
+      "$3.4\\ \\text{m}$ away",
+      "$34\\ \\text{m}$ away",
+      "$17\\ \\text{m}$ away",
+      "$8.5\\ \\text{m}$ away"
+     ],
+     "a": 2,
+     "exp": [
+      "Sound must travel $2d$ in at least $0.1\\ \\text{s}$",
+      "$d=\\dfrac{340\\times0.1}{2}=17\\ \\text{m}$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Sound cannot travel through",
+     "o": [
+      "air",
+      "water",
+      "vacuum",
+      "steel"
+     ],
+     "a": 2,
+     "exp": [
+      "It is a mechanical wave and needs a material medium"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (M)",
+     "q": "Waves travel at $10\\ \\text{m/s}$ and their crests are $40\\ \\text{m}$ apart. The frequency is",
+     "o": [
+      "$0.25\\ \\text{Hz}$",
+      "$400\\ \\text{Hz}$",
+      "$4\\ \\text{Hz}$",
+      "$0.4\\ \\text{Hz}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$f=\\dfrac v\\lambda=\\dfrac{10}{40}=0.25\\ \\text{Hz}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "speed-of-sound",
+   "title": "Speed of Sound: Newton’s Formula & Laplace’s Correction",
+   "notes": "<p>Newton assumed isothermal compressions: $v=\\sqrt{P/\\rho}$ ≈ $280\\ \\text{m/s}$ in air — too low. <b>Laplace</b> pointed out that compressions are rapid, i.e. <b>adiabatic</b>: $v=\\sqrt{\\gamma P/\\rho}$ ≈ $332\\ \\text{m/s}$ at 0 °C.</p>\n<ul><li>$v\\propto\\sqrt T$ (kelvin); about $+0.6\\ \\text{m/s}$ per °C.</li><li>Pressure has <b>no effect</b> at constant temperature ($P/\\rho$ stays constant).</li>\n<li>Humidity increases the speed (moist air is less dense).</li></ul>",
+   "formulas": [
+    [
+     "Newton’s formula",
+     "v=\\sqrt{\\dfrac P\\rho}"
+    ],
+    [
+     "Laplace’s correction",
+     "v=\\sqrt{\\dfrac{\\gamma P}{\\rho}}=\\sqrt{\\dfrac{\\gamma RT}{M}}"
+    ],
+    [
+     "Temperature",
+     "\\dfrac{v_1}{v_2}=\\sqrt{\\dfrac{T_1}{T_2}}"
+    ],
+    [
+     "Near room temperature",
+     "v_t\\approx v_0+0.61\\,t"
+    ]
+   ],
+   "tip": "Speed of sound depends on temperature and humidity — but not on pressure at fixed temperature.",
+   "qs": [
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Laplace corrected Newton’s formula for the speed of sound by assuming that the compressions and rarefactions are",
+     "o": [
+      "isobaric",
+      "isothermal",
+      "adiabatic",
+      "isochoric"
+     ],
+     "a": 2,
+     "exp": [
+      "They happen too fast for heat to flow, so $PV^\\gamma$ is constant",
+      "This multiplies Newton’s value by $\\sqrt\\gamma$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The temperature at which the speed of sound in air is double its value at $0^\\circ\\text{C}$ is",
+     "o": [
+      "$819^\\circ\\text{C}$",
+      "$546^\\circ\\text{C}$",
+      "$273^\\circ\\text{C}$",
+      "$1092^\\circ\\text{C}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$v\\propto\\sqrt T$: double speed needs $T=4\\times273=1092\\ \\text{K}$",
+      "$1092-273=819^\\circ\\text{C}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (M)",
+     "q": "When the humidity of air increases, the speed of sound",
+     "o": [
+      "increases",
+      "decreases",
+      "is unchanged",
+      "first increases then decreases"
+     ],
+     "a": 0,
+     "exp": [
+      "Water vapour is lighter than air, so density falls and $v=\\sqrt{\\gamma P/\\rho}$ rises"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "At constant temperature, if the pressure of air is doubled, the speed of sound",
+     "o": [
+      "doubles",
+      "remains the same",
+      "increases by $\\sqrt2$",
+      "halves"
+     ],
+     "a": 1,
+     "exp": [
+      "$P$ and $\\rho$ change together, so $P/\\rho$ is constant"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E)",
+     "q": "Two monatomic gases at the same temperature have molar masses $M_1$ and $M_2$. The ratio of the speeds of sound in them is",
+     "o": [
+      "$1$",
+      "$\\dfrac{M_2}{M_1}$",
+      "$\\sqrt{\\dfrac{M_2}{M_1}}$",
+      "$\\sqrt{\\dfrac{M_1}{M_2}}$"
+     ],
+     "a": 2,
+     "exp": [
+      "Same $\\gamma$ and $T$: $v\\propto\\dfrac{1}{\\sqrt M}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M)",
+     "q": "Air in a closed rigid box is heated from $27^\\circ\\text{C}$ to $927^\\circ\\text{C}$. The speed of sound in it becomes",
+     "o": [
+      "unchanged",
+      "4 times",
+      "2 times",
+      "$\\sqrt2$ times"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\sqrt{\\dfrac{1200}{300}}=2$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Newton’s formula gives the speed of sound in air at STP as about",
+     "o": [
+      "$3\\times10^8\\ \\text{m/s}$",
+      "$1500\\ \\text{m/s}$",
+      "$332\\ \\text{m/s}$",
+      "$280\\ \\text{m/s}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$v=\\sqrt{\\dfrac{1.013\\times10^5}{1.293}}\\approx280\\ \\text{m/s}$ — about 16% too low"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "intensity-loudness",
+   "title": "Intensity, Loudness & Decibel",
+   "notes": "<p>Intensity is energy per second per unit area: $I\\propto A^2f^2$. From a point source it spreads over a sphere: $I\\propto\\dfrac{1}{r^2}$, so amplitude $\\propto\\dfrac1r$.</p>\n<p>Loudness in decibels: $\\beta=10\\log_{10}\\dfrac{I}{I_0}$, $I_0=10^{-12}\\ \\text{W/m}^2$. Every ×10 in intensity adds $10\\ \\text{dB}$.</p>",
+   "formulas": [
+    [
+     "Intensity",
+     "I=\\dfrac{P}{4\\pi r^2}\\propto A^2f^2"
+    ],
+    [
+     "Sound level",
+     "\\beta=10\\log_{10}\\dfrac{I}{I_0}\\ \\text{dB}"
+    ],
+    [
+     "Change in level",
+     "\\Delta\\beta=10\\log_{10}\\dfrac{I_2}{I_1}"
+    ]
+   ],
+   "tip": "×10 intensity = +10 dB. ×2 distance = ¼ intensity = ½ amplitude.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "For sound from a point source, the amplitude at distance $r$ is proportional to",
+     "o": [
+      "$r$",
+      "$\\dfrac{1}{r^2}$",
+      "$\\dfrac{1}{\\sqrt r}$",
+      "$\\dfrac1r$"
+     ],
+     "a": 3,
+     "exp": [
+      "$I\\propto\\dfrac{1}{r^2}$ and $I\\propto A^2$, so $A\\propto\\dfrac1r$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The intensity of a sound increases 100 times. Its loudness increases by",
+     "o": [
+      "$10\\ \\text{dB}$",
+      "$100\\ \\text{dB}$",
+      "$20\\ \\text{dB}$",
+      "$2\\ \\text{dB}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$10\\log_{10}100=20\\ \\text{dB}$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The distance from a point source of sound is doubled. The intensity becomes",
+     "o": [
+      "double",
+      "unchanged",
+      "half",
+      "one-fourth"
+     ],
+     "a": 3,
+     "exp": [
+      "$I\\propto\\dfrac1{r^2}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (M)",
+     "q": "Two sources of frequencies $n$ and $\\dfrac n4$ emit sound of equal energy. If the first has amplitude $A$, the second has amplitude",
+     "o": [
+      "$16A$",
+      "$4A$",
+      "$\\dfrac A4$",
+      "$2A$"
+     ],
+     "a": 1,
+     "exp": [
+      "$I\\propto A^2f^2$; equal energy means $Af$ is the same",
+      "$A'=A\\times4$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The sound level at a point is $60\\ \\text{dB}$. The intensity there is ($I_0=10^{-12}\\ \\text{W/m}^2$)",
+     "o": [
+      "$10^{-6}\\ \\text{W/m}^2$",
+      "$10^{-5}\\ \\text{W/m}^2$",
+      "$10^{-4}\\ \\text{W/m}^2$",
+      "$60\\times10^{-12}\\ \\text{W/m}^2$"
+     ],
+     "a": 0,
+     "exp": [
+      "$10\\log\\dfrac{I}{10^{-12}}=60\\Rightarrow\\dfrac{I}{10^{-12}}=10^6$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "doppler",
+   "title": "Doppler Effect",
+   "notes": "<p>When a source and an observer move relative to each other, the observed frequency changes:</p>\n<p>$f'=f\\,\\dfrac{v\\pm v_o}{v\\mp v_s}$ — use <b>+</b> in the numerator if the observer moves towards the source, and <b>−</b> in the denominator if the source moves towards the observer.</p>\n<p>There is no Doppler shift if the motion is perpendicular to the line joining them, or if the medium alone moves.</p>",
+   "formulas": [
+    [
+     "General formula",
+     "f'=f\\,\\dfrac{v\\pm v_o}{v\\mp v_s}"
+    ],
+    [
+     "Source approaching",
+     "f'=f\\dfrac{v}{v-v_s}"
+    ],
+    [
+     "Observer approaching",
+     "f'=f\\dfrac{v+v_o}{v}"
+    ],
+    [
+     "Approach / recede ratio",
+     "\\dfrac{f_a}{f_r}=\\dfrac{v+v_s}{v-v_s}"
+    ]
+   ],
+   "tip": "Moving <b>towards</b> → higher pitch. Source on the bottom, observer on the top of the fraction.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 12 May (M)",
+     "q": "A source of $680\\ \\text{Hz}$ approaches a stationary observer at $20\\ \\text{m/s}$ ($v=340\\ \\text{m/s}$). The frequency heard is",
+     "o": [
+      "$640\\ \\text{Hz}$",
+      "$700\\ \\text{Hz}$",
+      "$722.5\\ \\text{Hz}$",
+      "$720\\ \\text{Hz}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$f'=680\\times\\dfrac{340}{340-20}=680\\times\\dfrac{340}{320}=722.5\\ \\text{Hz}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 27 Apr (E)",
+     "q": "A car horn sounds as the car passes a stationary observer. The frequencies heard while it approaches and recedes are in the ratio $6:5$ ($v=330\\ \\text{m/s}$). The car’s speed is",
+     "o": [
+      "$60\\ \\text{m/s}$",
+      "$30\\ \\text{m/s}$",
+      "$55\\ \\text{m/s}$",
+      "$33\\ \\text{m/s}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\dfrac{v+v_s}{v-v_s}=\\dfrac65\\Rightarrow5v+5v_s=6v-6v_s$",
+      "$11v_s=v\\Rightarrow v_s=30\\ \\text{m/s}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "An observer moves at speed $v_o$ towards and then away from a stationary source of frequency $f$. The difference between the two frequencies heard is",
+     "o": [
+      "$\\dfrac{2fv}{v_o}$",
+      "$\\dfrac{2fv_o}{v}$",
+      "zero",
+      "$\\dfrac{fv_o}{v}$"
+     ],
+     "a": 1,
+     "exp": [
+      "Towards: $f\\dfrac{v+v_o}{v}$; away: $f\\dfrac{v-v_o}{v}$",
+      "Difference $=\\dfrac{2fv_o}{v}$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A source and an observer move in the same direction along a line at the same speed $\\dfrac v{10}$, with the observer ahead. The frequency heard is",
+     "o": [
+      "equal to $f$",
+      "$1.22f$",
+      "$1.1f$",
+      "$0.9f$"
+     ],
+     "a": 0,
+     "exp": [
+      "$f'=f\\,\\dfrac{v-v/10}{v-v/10}=f$",
+      "Moving together at the same speed, there is no relative motion"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (E)",
+     "q": "A source moves away from a stationary observer. The observer hears half the real frequency when the source’s speed equals",
+     "o": [
+      "twice the speed of sound",
+      "the speed of sound",
+      "one-tenth the speed of sound",
+      "half the speed of sound"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\dfrac{v}{v+v_s}=\\dfrac12\\Rightarrow v_s=v$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A source moves in a circle around an observer at its centre. The observer hears",
+     "o": [
+      "a lower frequency",
+      "a higher frequency",
+      "a frequency that keeps rising",
+      "no change in frequency"
+     ],
+     "a": 3,
+     "exp": [
+      "The source’s velocity is always perpendicular to the line joining them",
+      "No component towards or away → no Doppler shift"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reflection-echo",
+   "title": "Reflection of Sound, Echo & SONAR",
+   "notes": "<p>Sound reflects like light. An <b>echo</b> is a reflected sound heard separately; it needs a round-trip time of at least $0.1\\ \\text{s}$.</p>\n<p><b>SONAR</b> uses ultrasonic pulses: depth $=\\dfrac{vt}{2}$, where $t$ is the round-trip time.</p>",
+   "formulas": [
+    [
+     "Echo distance",
+     "d=\\dfrac{vt}{2}"
+    ],
+    [
+     "Two cliffs (echoes at t₁, t₂)",
+     "D=\\dfrac{v(t_1+t_2)}{2}"
+    ]
+   ],
+   "tip": "Always halve the echo time — sound goes there and back.",
+   "qs": [
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "An echo from a building is heard $1.5\\ \\text{s}$ after a clap ($v=340\\ \\text{m/s}$). The building is",
+     "o": [
+      "$510\\ \\text{m}$ away",
+      "$255\\ \\text{m}$ away",
+      "$227\\ \\text{m}$ away",
+      "$170\\ \\text{m}$ away"
+     ],
+     "a": 1,
+     "exp": [
+      "$d=\\dfrac{vt}2=\\dfrac{340\\times1.5}{2}=255\\ \\text{m}$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A ship’s SONAR pulse returns after $2\\ \\text{s}$. If sound travels at $1500\\ \\text{m/s}$ in sea water, the depth is",
+     "o": [
+      "$1500\\ \\text{m}$",
+      "$750\\ \\text{m}$",
+      "$3000\\ \\text{m}$",
+      "$6000\\ \\text{m}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$d=\\dfrac{1500\\times2}{2}=1500\\ \\text{m}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "A person between two parallel cliffs fires a gun and hears echoes after $1\\ \\text{s}$ and $2\\ \\text{s}$ ($v=340\\ \\text{m/s}$). The distance between the cliffs is",
+     "o": [
+      "$510\\ \\text{m}$",
+      "$340\\ \\text{m}$",
+      "$680\\ \\text{m}$",
+      "$1020\\ \\text{m}$"
+     ],
+     "a": 0,
+     "exp": [
+      "Distances: $\\dfrac{340\\times1}2=170\\ \\text{m}$ and $\\dfrac{340\\times2}2=340\\ \\text{m}$",
+      "Total $=510\\ \\text{m}$"
+     ]
+    }
+   ]
+  }
+ ]
+}

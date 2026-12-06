@@ -1,0 +1,606 @@
+{
+ "chapter": "Gravitation",
+ "math": true,
+ "total": 34,
+ "topics": [
+  {
+   "id": "law-kepler",
+   "title": "Newton’s Law of Gravitation & Kepler’s Laws",
+   "notes": "<p>Every two masses attract with $F=\\dfrac{Gm_1m_2}{r^2}$, $\\ G=6.67\\times10^{-11}\\ \\text{N m}^2/\\text{kg}^2$.</p>\n<h4>Kepler’s laws</h4><ul><li>Orbits are ellipses with the Sun at a focus.</li><li>Equal areas in equal times — a planet moves <b>fastest at perihelion</b> (closest point), because angular momentum is conserved.</li>\n<li>$T^2\\propto r^3$.</li></ul>",
+   "formulas": [
+    [
+     "Law of gravitation",
+     "F=\\dfrac{Gm_1m_2}{r^2}"
+    ],
+    [
+     "Kepler’s third law",
+     "T^2\\propto r^3"
+    ],
+    [
+     "Areal velocity",
+     "\\dfrac{dA}{dt}=\\dfrac{L}{2m}=\\text{constant}"
+    ],
+    [
+     "If force ∝ 1/rⁿ",
+     "T^2\\propto r^{\\,n+1}"
+    ]
+   ],
+   "tip": "Kepler’s third law: radius × 4 → period × 8.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2024 · 9 May (M)",
+     "q": "The periods of two satellites are in the ratio $8:1$. The ratio of their orbit radii is",
+     "o": [
+      "$2:1$",
+      "$8:1$",
+      "$4:1$",
+      "$64:1$"
+     ],
+     "a": 2,
+     "exp": [
+      "$r^3\\propto T^2$: $r\\propto64^{1/3}=4$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (E)",
+     "q": "The radius of a satellite’s orbit is made one-fourth. Its period becomes",
+     "o": [
+      "$\\dfrac18$ of the original",
+      "$\\dfrac1{16}$ of the original",
+      "$\\dfrac14$ of the original",
+      "$\\dfrac12$ of the original"
+     ],
+     "a": 0,
+     "exp": [
+      "$T\\propto r^{3/2}=\\left(\\tfrac14\\right)^{3/2}=\\dfrac18$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (M)",
+     "q": "If the gravitational force varied as $\\dfrac1{r^n}$, the period of a circular orbit would be proportional to",
+     "o": [
+      "$r^{n/2}$",
+      "$r^{n+1}$",
+      "$r^{(n-1)/2}$",
+      "$r^{(n+1)/2}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\dfrac{mv^2}{r}\\propto\\dfrac1{r^n}\\Rightarrow v\\propto r^{(1-n)/2}$",
+      "$T=\\dfrac{2\\pi r}{v}\\propto r^{(n+1)/2}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 7 Aug (M)",
+     "q": "A planet in an elliptical orbit has its maximum kinetic energy",
+     "o": [
+      "at the farthest point",
+      "at the point closest to the Sun (perihelion)",
+      "at the ends of the minor axis",
+      "everywhere equally"
+     ],
+     "a": 1,
+     "exp": [
+      "Angular momentum $mvr$ is constant, so $v$ is largest where $r$ is smallest"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 9 May (M)",
+     "q": "A point mass is placed at the centre of a uniform ring. The net gravitational force on it is",
+     "o": [
+      "$\\dfrac{GMm}{R^2}$",
+      "zero",
+      "$\\dfrac{GMm}{2R^2}$",
+      "maximum"
+     ],
+     "a": 1,
+     "exp": [
+      "By symmetry, pulls from opposite parts of the ring cancel"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (M)",
+     "q": "The angular momentum of a planet of mass $m$ in a circular orbit of radius $r$ round the Sun (mass $M$) is proportional to",
+     "o": [
+      "$r$",
+      "$\\dfrac{1}{\\sqrt r}$",
+      "$\\sqrt r$",
+      "$r^{3/2}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$L=mvr=m\\sqrt{\\dfrac{GM}{r}}\\,r=m\\sqrt{GMr}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g-variation",
+   "title": "Acceleration due to Gravity & Its Variation",
+   "notes": "<p>At the surface $g=\\dfrac{GM}{R^2}=\\dfrac43\\pi G\\rho R$.</p>\n<ul><li><b>Height</b> $h$: $g_h=g\\dfrac{R^2}{(R+h)^2}\\approx g\\left(1-\\dfrac{2h}{R}\\right)$ for $h\\ll R$.</li><li><b>Depth</b> $d$: $g_d=g\\left(1-\\dfrac dR\\right)$ — zero at the centre.</li>\n<li><b>Rotation</b>: at the equator $g'=g-R\\omega^2$; at the poles $g$ is unchanged. So $g$ is greater at the poles.</li></ul>",
+   "formulas": [
+    [
+     "Surface",
+     "g=\\dfrac{GM}{R^2}=\\tfrac43\\pi G\\rho R"
+    ],
+    [
+     "Height",
+     "g_h=\\dfrac{gR^2}{(R+h)^2}\\approx g\\left(1-\\dfrac{2h}R\\right)"
+    ],
+    [
+     "Depth",
+     "g_d=g\\left(1-\\dfrac dR\\right)"
+    ],
+    [
+     "Latitude λ",
+     "g_\\lambda=g-R\\omega^2\\cos^2\\lambda"
+    ],
+    [
+     "Weightless at equator",
+     "\\omega=\\sqrt{\\dfrac gR}"
+    ]
+   ],
+   "tip": "Height: $1-\\dfrac{2h}R$. Depth: $1-\\dfrac dR$. So $g$ falls twice as fast going up.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2024 · 16 May (E)",
+     "q": "A body weighs $72\\ \\text{N}$ on the earth’s surface. At a height of $\\dfrac R2$ it weighs",
+     "o": [
+      "$18\\ \\text{N}$",
+      "$36\\ \\text{N}$",
+      "$48\\ \\text{N}$",
+      "$32\\ \\text{N}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\dfrac{g_h}g=\\left(\\dfrac{R}{1.5R}\\right)^2=\\dfrac49$",
+      "$72\\times\\dfrac49=32\\ \\text{N}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (E)",
+     "q": "The value of $g$ at a depth $\\dfrac R3$ below the surface is",
+     "o": [
+      "$\\dfrac{2g}{3}$",
+      "$\\dfrac g3$",
+      "$\\dfrac{g}{9}$",
+      "$\\dfrac{4g}{9}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$g\\left(1-\\dfrac13\\right)=\\dfrac{2g}3$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E)",
+     "q": "$g$ at a depth of $90\\ \\text{km}$ equals $g$ at a small height $h$ above the surface. Then $h$ is",
+     "o": [
+      "$90\\ \\text{km}$",
+      "$180\\ \\text{km}$",
+      "$30\\ \\text{km}$",
+      "$45\\ \\text{km}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$1-\\dfrac dR=1-\\dfrac{2h}R\\Rightarrow h=\\dfrac d2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 11 Aug (E)",
+     "q": "A body weighs $500\\ \\text{N}$ on the surface. Its weight at a depth of $\\dfrac R2$ is",
+     "o": [
+      "$250\\ \\text{N}$",
+      "$125\\ \\text{N}$",
+      "$375\\ \\text{N}$",
+      "$500\\ \\text{N}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$g\\left(1-\\dfrac12\\right)=\\dfrac g2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (M)",
+     "q": "A planet has three times the earth’s density but the same $g$ at its surface. Its radius is",
+     "o": [
+      "$\\dfrac R3$",
+      "$R$",
+      "$3R$",
+      "$\\dfrac{R}{9}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$g\\propto\\rho R$; same $g$ needs $R\\propto\\dfrac1\\rho$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 11 May (M)",
+     "q": "For a body at the equator to feel weightless, the earth would have to spin with angular speed about ($R=6.4\\times10^6\\ \\text{m}$, $g=10$)",
+     "o": [
+      "$7.3\\times10^{-5}\\ \\text{rad/s}$",
+      "$4\\times10^{-4}\\ \\text{rad/s}$",
+      "$1.25\\ \\text{rad/s}$",
+      "$1.25\\times10^{-3}\\ \\text{rad/s}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$R\\omega^2=g\\Rightarrow\\omega=\\sqrt{\\dfrac{10}{6.4\\times10^6}}=1.25\\times10^{-3}\\ \\text{rad/s}$",
+      "(A day would then last only about 1.4 hours)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 10 Aug (M)",
+     "q": "The value of $g$ is",
+     "o": [
+      "zero at the poles",
+      "greater at the poles than at the equator",
+      "the same everywhere on the surface",
+      "greater at the equator than at the poles"
+     ],
+     "a": 1,
+     "exp": [
+      "Earth is flattened at the poles (smaller $R$) and there is no rotational effect there"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (E)",
+     "q": "A pendulum is taken to a height equal to the earth’s radius. Its period becomes",
+     "o": [
+      "half",
+      "$\\sqrt2$ times",
+      "4 times",
+      "2 times"
+     ],
+     "a": 3,
+     "exp": [
+      "$g_h=\\dfrac g4$",
+      "$T\\propto\\dfrac1{\\sqrt g}\\Rightarrow$ doubles"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (E)",
+     "q": "At what height above the surface does $g$ decrease by $1\\%$? ($R=6400\\ \\text{km}$)",
+     "o": [
+      "$64\\ \\text{km}$",
+      "$32\\ \\text{km}$",
+      "$16\\ \\text{km}$",
+      "$3.2\\ \\text{km}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\dfrac{2h}{R}=0.01\\Rightarrow h=0.005\\times6400=32\\ \\text{km}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (M)",
+     "q": "A body’s weights in a deep mine, at sea level and on a mountain top are $W_1$, $W_2$ and $W_3$. Then",
+     "o": [
+      "$W_1=W_2=W_3$",
+      "$W_3>W_2>W_1$",
+      "$W_2>W_1$ and $W_2>W_3$",
+      "$W_1>W_2>W_3$"
+     ],
+     "a": 2,
+     "exp": [
+      "$g$ is maximum at the surface and decreases both above and below it"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "potential-escape",
+   "title": "Gravitational Potential Energy & Escape Velocity",
+   "notes": "<p>Potential energy of $m$ at distance $r$: $U=-\\dfrac{GMm}{r}$ (zero at infinity). Raising a body from the surface to height $h$ needs $\\dfrac{GMmh}{R(R+h)}$ (≈ $mgh$ for small $h$).</p>\n<p><b>Escape velocity</b> $v_e=\\sqrt{\\dfrac{2GM}{R}}=\\sqrt{2gR}\\approx11.2\\ \\text{km/s}$ — independent of the mass and direction of the body.</p>",
+   "formulas": [
+    [
+     "Potential energy",
+     "U=-\\dfrac{GMm}{r}"
+    ],
+    [
+     "PE gained to height h",
+     "\\Delta U=\\dfrac{mgh}{1+h/R}"
+    ],
+    [
+     "Escape velocity",
+     "v_e=\\sqrt{\\dfrac{2GM}{R}}=\\sqrt{2gR}"
+    ],
+    [
+     "Height for speed v = k vₑ",
+     "h=\\dfrac{k^2R}{1-k^2}"
+    ]
+   ],
+   "tip": "Escape velocity = $\\sqrt2$ × orbital velocity near the surface.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (E)",
+     "q": "The escape velocity of a body from the earth does <b>not</b> depend on",
+     "o": [
+      "the mass of the earth",
+      "the value of $g$",
+      "the mass of the body",
+      "the radius of the earth"
+     ],
+     "a": 2,
+     "exp": [
+      "$v_e=\\sqrt{\\dfrac{2GM}{R}}$ — the body’s mass cancels out"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 7 Aug (M)",
+     "q": "A planet has 6 times the earth’s mass and twice its radius. Its escape velocity is ($v_e$ = earth’s value)",
+     "o": [
+      "$\\sqrt3\\,v_e$",
+      "$3v_e$",
+      "$\\sqrt6\\,v_e$",
+      "$\\sqrt2\\,v_e$"
+     ],
+     "a": 0,
+     "exp": [
+      "$v\\propto\\sqrt{\\dfrac MR}=\\sqrt{\\dfrac62}=\\sqrt3$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 9 May (E)",
+     "q": "A planet has the same density as the earth but twice its radius. Its escape velocity is",
+     "o": [
+      "$v_e$",
+      "$\\sqrt2\\,v_e$",
+      "$4v_e$",
+      "$2v_e$"
+     ],
+     "a": 3,
+     "exp": [
+      "$v_e=\\sqrt{\\tfrac83\\pi G\\rho}\\,R\\propto R$ for equal density"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (M)",
+     "q": "A body is projected vertically with half the escape velocity. It rises to a height of",
+     "o": [
+      "$\\dfrac R4$",
+      "$\\dfrac R3$",
+      "$R$",
+      "$\\dfrac R2$"
+     ],
+     "a": 1,
+     "exp": [
+      "$h=\\dfrac{k^2R}{1-k^2}$ with $k=\\dfrac12$",
+      "$h=\\dfrac{R/4}{3/4}=\\dfrac R3$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "A body is projected upward with kinetic energy equal to half of that needed to escape. It rises to a height of",
+     "o": [
+      "$\\dfrac R2$",
+      "$2R$",
+      "$R$",
+      "$\\dfrac R4$"
+     ],
+     "a": 2,
+     "exp": [
+      "KE $=\\dfrac12\\cdot\\dfrac{GMm}{R}$, so $v=\\dfrac{v_e}{\\sqrt2}$, $k^2=\\dfrac12$",
+      "$h=\\dfrac{R/2}{1/2}=R$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (E)",
+     "q": "The increase in potential energy when a body of mass $m$ is raised from the surface to a height equal to $R$ is",
+     "o": [
+      "$mgR$",
+      "$\\dfrac12mgR$",
+      "$2mgR$",
+      "$\\dfrac14mgR$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\Delta U=\\dfrac{mgh}{1+h/R}=\\dfrac{mgR}{2}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 11 May (M)",
+     "q": "A body is released from rest at a height $3R$ above the surface. Its kinetic energy on reaching the surface is",
+     "o": [
+      "$3mgR$",
+      "$\\dfrac34mgR$",
+      "$\\dfrac14mgR$",
+      "$\\dfrac13mgR$"
+     ],
+     "a": 1,
+     "exp": [
+      "$KE=GMm\\left(\\dfrac1R-\\dfrac1{4R}\\right)=\\dfrac34\\dfrac{GMm}{R}$",
+      "$=\\dfrac34mgR$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The escape velocity from the earth is about",
+     "o": [
+      "$7.9\\ \\text{km/s}$",
+      "$11.2\\ \\text{km/s}$",
+      "$1.1\\ \\text{km/s}$",
+      "$3\\times10^5\\ \\text{km/s}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$v_e=\\sqrt{2gR}=\\sqrt{2\\times9.8\\times6.4\\times10^6}\\approx11.2\\ \\text{km/s}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "satellites",
+   "title": "Satellites, Orbital Energy & Weightlessness",
+   "notes": "<ul><li>Orbital speed $v_o=\\sqrt{\\dfrac{GM}{r}}$; near the surface ≈ $7.9\\ \\text{km/s}$, period ≈ 84 min.</li>\n<li>Energies: $K=\\dfrac{GMm}{2r}$, $U=-\\dfrac{GMm}{r}$, $E=-\\dfrac{GMm}{2r}$ — so $K=-E$ and $U=2E$.</li>\n<li>Geostationary satellite: period 24 h, height ≈ 36,000 km, above the equator.</li>\n<li>Astronauts feel weightless because they and the satellite are in free fall together.</li></ul>",
+   "formulas": [
+    [
+     "Orbital speed",
+     "v_o=\\sqrt{\\dfrac{GM}{r}}=\\sqrt{\\dfrac{gR^2}{R+h}}"
+    ],
+    [
+     "Period",
+     "T=2\\pi\\sqrt{\\dfrac{r^3}{GM}}"
+    ],
+    [
+     "Near-surface period",
+     "T=\\sqrt{\\dfrac{3\\pi}{G\\rho}}"
+    ],
+    [
+     "Energies",
+     "K=\\dfrac{GMm}{2r},\\quad U=-\\dfrac{GMm}{r},\\quad E=-\\dfrac{GMm}{2r}"
+    ],
+    [
+     "Angular momentum",
+     "L=m\\sqrt{GMr}"
+    ]
+   ],
+   "tip": "Remember $K:U:E=1:-2:-1$ for any circular orbit.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (E)",
+     "q": "The period of a satellite orbiting just above the surface of a planet depends only on the planet’s",
+     "o": [
+      "mass and radius separately",
+      "density",
+      "mass",
+      "radius"
+     ],
+     "a": 1,
+     "exp": [
+      "$T=2\\pi\\sqrt{\\dfrac{R^3}{GM}}$ with $M=\\tfrac43\\pi R^3\\rho$",
+      "$T=\\sqrt{\\dfrac{3\\pi}{G\\rho}}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 10 May (M)",
+     "q": "For a satellite in a circular orbit, the ratio of potential energy to kinetic energy is",
+     "o": [
+      "$-1$",
+      "$-\\dfrac12$",
+      "$2$",
+      "$-2$"
+     ],
+     "a": 3,
+     "exp": [
+      "$U=-\\dfrac{GMm}{r}$, $\\ K=\\dfrac{GMm}{2r}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "A satellite of mass $m$ orbits at a height $3R$ above the earth. Its kinetic energy is",
+     "o": [
+      "$\\dfrac{mgR}{6}$",
+      "$\\dfrac{mgR}{2}$",
+      "$\\dfrac{mgR}{4}$",
+      "$\\dfrac{mgR}{8}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$r=4R$: $K=\\dfrac{GMm}{2(4R)}=\\dfrac{GMm}{8R}$",
+      "$GM=gR^2\\Rightarrow K=\\dfrac{mgR}8$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "The minimum energy needed to launch a satellite of mass $m$ from the surface into a circular orbit at height $R$ is",
+     "o": [
+      "$mgR$",
+      "$\\dfrac12mgR$",
+      "$\\dfrac14mgR$",
+      "$\\dfrac34mgR$"
+     ],
+     "a": 3,
+     "exp": [
+      "$E_{\\text{orbit}}-E_{\\text{surface}}=-\\dfrac{GMm}{4R}-\\left(-\\dfrac{GMm}{R}\\right)=\\dfrac34\\dfrac{GMm}{R}$",
+      "$=\\dfrac34mgR$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 11 May (E)",
+     "q": "The period of a geostationary satellite is",
+     "o": [
+      "$365\\ \\text{days}$",
+      "$84\\ \\text{min}$",
+      "$12\\ \\text{h}$",
+      "$24\\ \\text{h}$"
+     ],
+     "a": 3,
+     "exp": [
+      "It must turn with the earth, so its period equals one day"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 9 May (M)",
+     "q": "Two satellites of equal mass orbit at radii $r$ and $2r$. The ratio of their total energies $E_1:E_2$ is",
+     "o": [
+      "$1:4$",
+      "$1:2$",
+      "$2:1$",
+      "$4:1$"
+     ],
+     "a": 2,
+     "exp": [
+      "$E=-\\dfrac{GMm}{2r}\\propto\\dfrac1r$",
+      "$E_1:E_2=2:1$ (the inner one is more negative — more tightly bound)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (M)",
+     "q": "The angular momentum of a satellite of mass $m$ in an orbit of radius $r$ round a planet of mass $M$ is",
+     "o": [
+      "$m\\sqrt{GMr}$",
+      "$\\sqrt{GMmr}$",
+      "$mGMr$",
+      "$m\\sqrt{\\dfrac{GM}{r}}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$L=mvr$ with $v=\\sqrt{\\dfrac{GM}{r}}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 9 May (M)",
+     "q": "A seconds pendulum is taken inside an orbiting satellite. Its period becomes",
+     "o": [
+      "2 s",
+      "infinite (it does not oscillate)",
+      "zero",
+      "1 s"
+     ],
+     "a": 1,
+     "exp": [
+      "Everything is in free fall: $g_{\\text{eff}}=0$, so $T=2\\pi\\sqrt{L/0}\\to\\infty$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Astronauts in an orbiting spacecraft feel weightless because",
+     "o": [
+      "they and the spacecraft fall freely together",
+      "the spacecraft is outside the earth’s field",
+      "there is no gravity in space",
+      "the earth’s gravity is balanced by the moon’s"
+     ],
+     "a": 0,
+     "exp": [
+      "Gravity is still about 90% of its surface value at typical heights; the floor simply does not push on them"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 5 Aug (M)",
+     "q": "Satellites A and B orbit at radii $r$ and $4r$. If A moves at speed $v$, B moves at",
+     "o": [
+      "$2v$",
+      "$4v$",
+      "$\\dfrac v2$",
+      "$\\dfrac v4$"
+     ],
+     "a": 2,
+     "exp": [
+      "$v\\propto\\dfrac{1}{\\sqrt r}$: $\\dfrac{1}{\\sqrt4}=\\dfrac12$"
+     ]
+    }
+   ]
+  }
+ ]
+}

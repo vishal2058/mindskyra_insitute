@@ -48,6 +48,8 @@ def page(title, desc, keywords, canonical, body, schemas, og_type='website', og_
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="{canonical}">
 <meta name="theme-color" content="#090c38">
+<meta name="color-scheme" content="light dark">
+<script>(function(){{try{{var t=localStorage.getItem('msk-theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t)}}catch(e){{}}}})();</script>
 <meta property="og:type" content="{og_type}"><meta property="og:site_name" content="MindSkyra Institute">
 <meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}">
 <meta property="og:url" content="{canonical}"><meta property="og:image" content="{og_img}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_IN">
@@ -61,7 +63,7 @@ def page(title, desc, keywords, canonical, body, schemas, og_type='website', og_
 <body class="{body_class}">
 <header class="top"><div class="wrap">
   <a class="lg" href="/">{LOGO}<span><b>MindSkyra</b><small>FREE LIBRARY</small></span></a>
-  <nav class="tn"><a href="/">Home</a><a href="/free-library.html">Free Library</a><a href="/#courses">Courses</a><a class="cta" href="/login.html?role=student">Student Login</a></nav>
+  <nav class="tn"><a href="/">Home</a><a href="/free-library.html">Free Library</a><a href="/#courses">Courses</a><button class="theme-t" type="button" onclick="toggleTheme()" aria-label="Switch between dark and light mode" title="Dark / light mode"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8 6 18M18 6l1.8-1.8"/></svg></button><a class="cta" href="/login.html?role=student">Student Login</a></nav>
 </div></header>
 <!-- print-only branding (shows in the downloaded PDF) -->
 <div class="pr-head" aria-hidden="true">{LOGO.replace('id="mg"', 'id="mg3"').replace('url(#mg)', 'url(#mg3)')}<div><b>MindSkyra Institute</b><span>Learn · Practice · Excel — Free Library</span></div>
@@ -69,8 +71,11 @@ def page(title, desc, keywords, canonical, body, schemas, og_type='website', og_
 <div class="pr-mark" aria-hidden="true">{LOGO.replace('id="mg"', 'id="mg2"').replace('url(#mg)', 'url(#mg2)')}<span>MindSkyra</span></div>
 {body}
 <div class="pr-foot" aria-hidden="true"><b>MindSkyra Institute</b> · Uttam Nagar, Pune · {SITE.replace("https://", "")} · WhatsApp +91 70586 23898<br>Free notes, DPPs &amp; important questions for every chapter — visit our Free Library.</div>
-<footer><div class="wrap"><span>© {datetime.date.today().year} MindSkyra Institute, Uttam Nagar, Pune · Free notes for Maharashtra Board students</span>
-<span><a href="/">Home</a> · <a href="/free-library.html">Free Library</a> · <a href="https://wa.me/{WA}">WhatsApp</a></span></div></footer>
+<footer><div class="wrap fgrid2">
+<div><b class="fh">MindSkyra Institute</b><p>Coaching classes for Class 7–12 (SSC, CBSE, HSC Science) with MHT-CET, JEE &amp; NEET preparation — Uttam Nagar, Pune, and online across India.</p></div>
+<div><b class="fh">Free Library</b><a href="/free-library/hsc-class-12-pcm.html">Class 12 PCM · MHT-CET PYQs</a><a href="/free-library/hsc-class-11-pcm.html">Class 11 PCM · MHT-CET PYQs</a><a href="/free-library/ssc-class-10.html">SSC Class 10 Notes</a></div>
+<div><b class="fh">Exam guides</b><a href="/mhtcet.html">MHT-CET Guide</a><a href="/jee.html">JEE Main Guide</a><a href="/#contact">Book a free demo</a><a href="https://wa.me/{WA}">WhatsApp us</a></div>
+</div><div class="wrap fcopy">© {datetime.date.today().year} MindSkyra Institute, Uttam Nagar, Pune · Free MHT-CET PYQs, notes &amp; formulas for Maharashtra Board students</div></footer>
 <script>
 /* table-of-contents highlight */
 (function(){{var l=[].slice.call(document.querySelectorAll('.toc a'));if(!l.length||!('IntersectionObserver' in window))return;
@@ -86,6 +91,8 @@ function pageUrl(){{var c=document.querySelector('link[rel=canonical]');var u=lo
 function shareWA(b){{var t=b.getAttribute('data-msg')+'\\n'+pageUrl();location.href='https://wa.me/?text='+encodeURIComponent(t);}}
 function copyLink(b){{var u=pageUrl(),done=function(){{var o=b.textContent;b.textContent='✓ Link copied';setTimeout(function(){{b.textContent=o}},1800)}};
 if(navigator.clipboard&&window.isSecureContext){{navigator.clipboard.writeText(u).then(done,function(){{prompt('Copy this link:',u)}})}}else{{prompt('Copy this link:',u)}}}}
+/* dark / light mode */
+function toggleTheme(){{var d=document.documentElement,t=d.getAttribute('data-theme')==='dark'?'light':'dark';d.setAttribute('data-theme',t);try{{localStorage.setItem('msk-theme',t)}}catch(e){{}}}}
 /* open answers before printing so the PDF contains them */
 window.addEventListener('beforeprint',function(){{document.querySelectorAll('details').forEach(function(d){{d.open=true}})}});
 </script>
@@ -242,6 +249,22 @@ def build_practice(c, s, ch, ready, idx):
     pager += '</div>'
     og = f'{SITE}/free-library/og/{c["slug"]}-{s["slug"]}-{ch["slug"]}.jpg'
     make_og(ch['title'], f'{lvl} {s["short"]} · Ch {ch["n"]} · {total} MHT-CET PYQs with solutions', os.path.join(ROOT, og.replace(SITE + '/', '')), 'FREE PYQs')
+    # chapter at a glance (weightage, size, time, topic jump-links)
+    wt = ch.get('weightage')
+    mins = max(10, round(total * 1.5 / 5) * 5)
+    glance = ('<div class="glance"><div class="g-head"><b>Chapter at a glance</b>' +
+              (f'<span class="wt wt-{wt.lower().replace(" ", "-")}">MHT-CET weightage: {E(wt)}</span>' if wt else '') + '</div>'
+              f'<div class="g-stats"><div><b>{len(topics)}</b><span>topics</span></div><div><b>{total}</b><span>PYQs</span></div>'
+              f'<div><b>{sum(len(t["formulas"]) for t in topics)}</b><span>formulas</span></div><div><b>~{mins}</b><span>minutes</span></div></div>'
+              '<div class="g-topics">' + ''.join(f'<a href="#{t["id"]}"><i>{i + 1:02d}</i>{E(t["title"])}</a>' for i, t in enumerate(topics)) + '</div></div>')
+    # related chapters (internal links help students and search engines)
+    others = [(cc, x) for x in s['chapters'] if is_ready(x) and x is not ch for cc in [c]]
+    related = ''
+    if others:
+        related = ('<section class="related"><h2>More ' + E(c.get('level', '')) + ' ' + E(s['name']) + ' chapters</h2><div class="grid">' +
+                   ''.join(f'<a class="card" href="{chapter_url(c, s, x, False)}"><div class="n">Chapter {x["n"]}' +
+                           (f' · {E(x["weightage"])}' if x.get('weightage') else '') + f'</div><h3>{E(x["title"])}</h3><p>MHT-CET PYQs · formulas · solutions</p></a>'
+                           for _, x in others) + '</div></section>')
     share_msg = f'🎯 *{ch["title"]} – {total} MHT-CET PYQs with solutions*\n{lvl} {s["short"]} Chapter {ch["n"]} · formulas + topic-wise practice\n\nFree from MindSkyra Institute 👇'
     body = f'''
 <section class="hero"><div class="wrap">
@@ -265,6 +288,7 @@ def build_practice(c, s, ch, ready, idx):
 <div class="wrap ch" data-practice="{E(c["slug"] + "-" + s["slug"] + "-" + ch["slug"])}">
   <aside class="toc"><b>Topics</b><ol>{toc}</ol></aside>
   <article class="content">
+    {glance}
     <div class="howto">
       <div><b><span>1</span>Read the concept</b><p>A short, simple summary of each topic — no heavy theory.</p></div>
       <div><b><span>2</span>Revise formulas</b><p>Every formula used in the questions, in one place.</p></div>
@@ -275,6 +299,7 @@ def build_practice(c, s, ch, ready, idx):
     {secs}
     <section class="result" id="result"><h2>Your result</h2><div class="big" id="resBig">0 / {total}</div><p id="resMsg"></p><div class="rows" id="resRows"></div></section>
     {pager}
+    {related}
     <div class="cta-box"><div><h3>Preparing for MHT-CET &amp; HSC boards?</h3><p>Join MindSkyra Institute, Uttam Nagar, Pune — weekly CET tests, doubt solving and classroom &amp; online batches.</p></div>
       <a class="btn" href="/#contact">Book a Free Demo →</a></div>
   </article>
@@ -293,7 +318,7 @@ def build_practice(c, s, ch, ready, idx):
     body = mb.finish(body)
     katex_css = '<link rel="stylesheet" href="/free-library/katex/katex.min.css">\n' if mb.items else ''
     open(out, 'w', encoding='utf-8').write(page(title, ch['description'], ch['keywords'], url, body, schemas, 'article', og,
-                                                katex_css + '<link rel="stylesheet" href="/free-library/practice.css">\n', 'pq'))
+                                                katex_css + '<link rel="stylesheet" href="/free-library/practice.css">\n', ('pq ' + c.get('theme', '')).strip()))
     urls.append((url, '0.8'))
     print('practice ', out.replace(ROOT, ''))
 
@@ -395,10 +420,16 @@ for c in DATA['classes']:
                 u = chapter_url(c, s, ch, False)
                 listed.append((ch['title'], SITE + u))
                 what = c.get('card_label', 'Notes · DPP · Important Qs')
-                cards += f'<a class="card" href="{u}"><span class="tag free">FREE</span><div class="n">Chapter {ch["n"]}</div><h3>{E(ch["title"])}</h3><p>{E(what)}</p></a>'
+                wtag = f' · {E(ch["weightage"])}' if ch.get('weightage') else ''
+                cards += f'<a class="card" href="{u}"><span class="tag free">FREE</span><div class="n">Chapter {ch["n"]}{wtag}</div><h3>{E(ch["title"])}</h3><p>{E(what)}</p></a>'
             else:
                 cards += f'<div class="card soon"><span class="tag soon">SOON</span><div class="n">Chapter {ch["n"]}</div><h3>{E(ch["title"])}</h3><p>Coming soon</p></div>'
-        blocks += f'<div class="subj"><h2>{E(s["name"])} <span>{len(s["chapters"])} chapters</span></h2><div class="grid">{cards}</div></div>'
+        if not s['chapters']:
+            cards = f'<div class="card soon wide"><span class="tag soon">SOON</span><div class="n">{E(s["name"])}</div><h3>Chapter-wise MHT-CET PYQs coming soon</h3><p>We are preparing formulas, concepts and solved PYQs for every {E(s["name"])} chapter.</p></div>'
+            blocks += f'<div class="subj"><h2>{E(s["name"])}</h2><div class="grid">{cards}</div></div>'
+            continue
+        live = sum(1 for ch in s['chapters'] if is_ready(ch))
+        blocks += f'<div class="subj"><h2>{E(s["name"])} <span>{live} of {len(s["chapters"])} chapters live</span></h2><div class="grid">{cards}</div></div>'
     title = c.get('page_title') or f'{c["name"]} Notes, DPP & Important Questions – All Subjects | Maharashtra Board | MindSkyra'
     body = f'''<section class="hero"><div class="wrap">{crumbs_html(items)}<h1>{E(c.get("h1") or c["name"] + " – Free Notes, DPP & Important Questions")}</h1>
 <p class="lead">{E(c["blurb"])}</p><div class="chips"><span>{E(c["board"])}</span><span>Chapter-wise</span><span>100% Free</span></div></div></section>
@@ -406,28 +437,49 @@ for c in DATA['classes']:
     schemas = [crumbs_schema(items), {"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "url": url, "description": c['blurb'], "publisher": ORG,
                                       "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "url": u} for i, (n, u) in enumerate(listed)]}}]
     open(os.path.join(ROOT, 'free-library', c['slug'] + '.html'), 'w', encoding='utf-8').write(
-        page(title, c['blurb'], c.get('keywords') or f'{c["name"].lower()} notes, {c["name"].lower()} maharashtra board notes, ssc class 10 science notes, ssc class 10 maths notes, class 10 dpp, class 10 important questions', url, body, schemas))
+        page(title, c['blurb'], c.get('keywords') or f'{c["name"].lower()} notes, {c["name"].lower()} maharashtra board notes, ssc class 10 science notes, ssc class 10 maths notes, class 10 dpp, class 10 important questions', url, body, schemas,
+             body_class=c.get('theme', '')))
     urls.append((url, '0.85'))
     print('class    ', '/free-library/' + c['slug'] + '.html')
 
 # ───────── library home ─────────
-cls_cards = ''.join(f'<a class="card" href="/free-library/{c["slug"]}.html"><span class="tag free">FREE</span><div class="n">{E(c["board"])}</div><h3>{E(c["name"])}</h3><p>{E(c["blurb"])}</p></a>' for c in DATA['classes'])
-cls_cards += ''.join(f'<div class="card soon"><span class="tag soon">SOON</span><div class="n">{b}</div><h3>{n}</h3><p>Notes, DPPs &amp; important questions</p></div>'
-                     for n, b in [('SSC Class 9', 'Maharashtra State Board'), ('HSC Class 11 Science', 'PCM / PCB'), ('CBSE Class 10', 'CBSE')])
-guides = ('<a class="card" href="/jee.html"><div class="n">Exam Guide</div><h3>JEE Main</h3><p>Pattern, syllabus &amp; preparation</p></a>'
-          '<a class="card" href="/mhtcet.html"><div class="n">Exam Guide</div><h3>MHT-CET</h3><p>Pattern, syllabus &amp; preparation</p></a>'
+SOON = [{"name": "CBSE Class 10", "board": "CBSE", "order": 9.9}, {"name": "SSC Class 9", "board": "Maharashtra State Board (SSC)", "order": 9}]
+entries = sorted([dict(c, live=True) for c in DATA['classes']] + SOON, key=lambda c: -c['order'])
+cls_cards = ''
+for c in entries:
+    if c.get('live'):
+        n_live = sum(1 for s_ in c['subjects'] for ch in s_['chapters'] if is_ready(ch))
+        cls_cards += (f'<a class="card cls {E(c.get("theme", ""))}" href="/free-library/{c["slug"]}.html"><span class="tag free">FREE</span><div class="n">{E(c["board"])}</div>'
+                      f'<h3>{E(c["name"])}</h3><p>{E(c["blurb"])}</p><span class="cnt-live">{n_live} chapter{'s' if n_live != 1 else ''} live →</span></a>')
+    else:
+        cls_cards += f'<div class="card soon"><span class="tag soon">SOON</span><div class="n">{E(c["board"])}</div><h3>{E(c["name"])}</h3><p>Notes, DPPs &amp; important questions</p></div>'
+guides = ('<a class="card" href="/mhtcet.html"><div class="n">Exam Guide</div><h3>MHT-CET</h3><p>Pattern, syllabus &amp; preparation</p></a>'
+          '<a class="card" href="/jee.html"><div class="n">Exam Guide</div><h3>JEE Main</h3><p>Pattern, syllabus &amp; preparation</p></a>'
           '<a class="card" href="https://mindskyra-institute.vercel.app/"><div class="n">Board Strategy</div><h3>Class 10 SSC Board Hack</h3><p>Key questions &amp; strategy</p></a>')
+FAQ = [
+ ("Is the MindSkyra Free Library really free?", "Yes. Every chapter page — concepts, formulas and solved MHT-CET previous year questions — is free to use, with no login, no ads and no sign-up."),
+ ("Which classes does the Free Library cover?", "HSC Class 12 Science (PCM), HSC Class 11 Science (PCM) and SSC Class 10 for the Maharashtra State Board. Class 9 and CBSE Class 10 are coming next."),
+ ("Are these real MHT-CET previous year questions?", "MHT-CET is an online exam and official papers are not published. Our questions are rebuilt from student-reported papers of each session, tagged with the exam date and shift, and solved step by step by our teachers."),
+ ("Does the site work in dark mode?", "Yes. Use the moon / sun button at the top of any Free Library page to switch between dark and light mode. Your choice is remembered on your device."),
+ ("Where is MindSkyra Institute located?", "MindSkyra Institute is in Uttam Nagar, Pune (near NDA Road, serving Shivane, Warje and Kothrud). We run classroom batches for Class 7–12 and online batches across India. You can book a free demo class from our home page or on WhatsApp."),
+]
+faq_html = ''.join(f'<details class="iq"><summary>{E(q)}</summary><p>{E(a)}</p></details>' for q, a in FAQ)
 url = SITE + '/free-library.html'
 items = [('Home', SITE + '/'), ('Free Library', url)]
-desc = 'Free chapter-wise notes, DPPs, formula sheets and important board questions for Maharashtra Board SSC & HSC students — by MindSkyra Institute, Uttam Nagar, Pune.'
-body = f'''<section class="hero"><div class="wrap">{crumbs_html(items)}<h1>MindSkyra Free Library</h1>
-<p class="lead">{desc}</p><div class="chips"><span>Maharashtra Board</span><span>SSC &amp; HSC</span><span>Notes · DPP · Important Qs</span><span>100% Free</span></div></div></section>
-<section class="sec"><div class="wrap"><h2>Choose your class</h2><p class="sub">Simple notes written by our teachers, with practice problems for every chapter.</p><div class="grid">{cls_cards}</div></div></section>
-<section class="sec" style="background:var(--bg2)"><div class="wrap"><h2>Exam guides</h2><p class="sub">Everything about competitive and board exams.</p><div class="grid">{guides}</div></div></section>'''
+desc = 'Free MHT-CET previous year questions with step-by-step solutions, formulas and chapter-wise notes for Maharashtra Board HSC Class 12 & 11 (PCM) and SSC Class 10 — by MindSkyra Institute, coaching classes in Uttam Nagar, Pune.'
+body = f"""<section class="hero"><div class="wrap">{crumbs_html(items)}<h1>MindSkyra Free Library</h1>
+<p class="lead">{desc}</p><div class="chips"><span>Class 12 · 11 · 10 · 9</span><span>MHT-CET PYQs</span><span>Dark mode</span><span>100% Free</span></div></div></section>
+<section class="sec"><div class="wrap"><h2>Choose your class</h2><p class="sub">Start with your class — chapter-wise concepts, formulas and solved previous year questions.</p><div class="grid cls-grid">{cls_cards}</div></div></section>
+<section class="sec" style="background:var(--bg2)"><div class="wrap"><h2>Exam guides</h2><p class="sub">Everything about competitive and board exams.</p><div class="grid">{guides}</div></div></section>
+<section class="sec"><div class="wrap faq"><h2>Frequently asked questions</h2>{faq_html}</div></section>"""
+home_schemas = [crumbs_schema(items),
+                {"@context": "https://schema.org", "@type": "CollectionPage", "name": "MindSkyra Free Library", "url": url, "description": desc, "publisher": ORG},
+                {"@context": "https://schema.org", "@type": "WebSite", "name": "MindSkyra Institute", "alternateName": "MindSkyra Free Library", "url": SITE + "/", "inLanguage": "en-IN", "publisher": ORG},
+                {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]}]
 open(os.path.join(ROOT, 'free-library.html'), 'w', encoding='utf-8').write(
-    page('Free Notes, DPP & Important Questions for Maharashtra Board SSC & HSC | MindSkyra Free Library', desc,
-         'free notes maharashtra board, ssc notes free, hsc notes free, class 10 notes maharashtra board, class 12 science notes, free dpp, important questions board exam, mindskyra free library',
-         url, body, [crumbs_schema(items), {"@context": "https://schema.org", "@type": "CollectionPage", "name": "MindSkyra Free Library", "url": url, "description": desc, "publisher": ORG}], 'website', SITE + '/free-library/og/free-library.jpg'))
+    page('Free MHT-CET PYQs with Solutions, Formulas & Notes – Class 12, 11, 10 | MindSkyra Free Library, Pune', desc,
+         'mht cet pyq chapter wise, mht cet previous year questions with solutions, free study material class 12 science, class 11 physics mcq, maharashtra board notes free, best coaching classes in uttam nagar pune, best coaching institute pune, mindskyra free library',
+         url, body, home_schemas, 'website', SITE + '/free-library/og/free-library.jpg'))
 print('library  ', '/free-library.html')
 
 # ───────── sitemap ─────────

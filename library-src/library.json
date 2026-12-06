@@ -4,6 +4,7 @@
     {
       "slug": "ssc-class-10",
       "name": "SSC Class 10",
+      "order": 10,
       "board": "Maharashtra State Board (SSC)",
       "blurb": "Free chapter-wise notes, DPPs and important questions for Maharashtra Board SSC Class 10 — Science 1, Science 2, Algebra and Geometry.",
       "subjects": [
@@ -91,6 +92,7 @@
     {
       "slug": "hsc-class-12-pcm",
       "name": "HSC Class 12 Science (PCM)",
+      "order": 12,
       "level": "Class 12",
       "board": "Maharashtra State Board (HSC)",
       "blurb": "Free chapter-wise MHT-CET previous year questions with simple solutions, formulas and topic-wise practice for Maharashtra Board HSC Class 12 — Physics, Chemistry and Maths.",
@@ -105,19 +107,19 @@
             {"n": 1, "slug": "rotational-dynamics", "title": "Rotational Dynamics", "practice": "hsc-12-physics-ch1-rotational-dynamics.json",
              "description": "Rotational Dynamics MHT-CET previous year questions with solutions — Maharashtra Board HSC Class 12 Physics Chapter 1. Topic-wise formulas and PYQs on circular motion, banking of roads, conical pendulum, vertical circle, moment of inertia, theorems, angular momentum and rolling motion. Free, no login.",
              "keywords": "rotational dynamics mht cet pyq, rotational dynamics mht cet questions, rotational dynamics class 12 mcq, rotational dynamics formulas, moment of inertia mht cet questions, circular motion mht cet pyq, banking of roads mht cet, rolling motion mcq, class 12 physics chapter 1 maharashtra board, mht cet physics previous year questions chapter wise"},
-            {"n": 2, "slug": "mechanical-properties-of-fluids", "title": "Mechanical Properties of Fluids", "practice": "hsc-12-physics-ch2-mechanical-properties-of-fluids.json",
+            {"n": 2, "slug": "mechanical-properties-of-fluids", "weightage": "Very High", "title": "Mechanical Properties of Fluids", "practice": "hsc-12-physics-ch2-mechanical-properties-of-fluids.json",
              "description": "Mechanical Properties of Fluids MHT-CET previous year questions with step-by-step solutions \u2014 Maharashtra Board HSC Class 12 Physics Chapter 2. Formulas and PYQs on pressure, Pascal's law, surface tension, excess pressure, capillarity, viscosity, terminal velocity and Bernoulli's principle.",
              "keywords": "mechanical properties of fluids mht cet pyq, surface tension mht cet questions, capillary rise mcq, terminal velocity mcq, bernoulli theorem mcq, class 12 physics chapter 2 maharashtra board"},
-            {"n": 3, "slug": "kinetic-theory-of-gases-and-radiation", "title": "Kinetic Theory of Gases and Radiation", "practice": "hsc-12-physics-ch3-kinetic-theory-of-gases-and-radiation.json",
+            {"n": 3, "slug": "kinetic-theory-of-gases-and-radiation", "weightage": "High", "title": "Kinetic Theory of Gases and Radiation", "practice": "hsc-12-physics-ch3-kinetic-theory-of-gases-and-radiation.json",
              "description": "Kinetic Theory of Gases and Radiation MHT-CET previous year questions with step-by-step solutions \u2014 Maharashtra Board HSC Class 12 Physics Chapter 3. Formulas and PYQs on rms speed, degrees of freedom, specific heats, black body radiation, Wien's and Stefan's laws.",
              "keywords": "kinetic theory of gases mht cet pyq, rms speed mcq, specific heat gas mcq, stefan law mcq, wien displacement law mcq, black body radiation mht cet, class 12 physics chapter 3 maharashtra board"},
-            {"n": 4, "slug": "thermodynamics", "title": "Thermodynamics", "practice": "hsc-12-physics-ch4-thermodynamics.json",
+            {"n": 4, "slug": "thermodynamics", "weightage": "High", "title": "Thermodynamics", "practice": "hsc-12-physics-ch4-thermodynamics.json",
              "description": "Thermodynamics MHT-CET previous year questions with step-by-step solutions \u2014 Maharashtra Board HSC Class 12 Physics Chapter 4. Formulas and PYQs on first law, isothermal, isobaric, isochoric and adiabatic processes, cyclic processes, Carnot engine and refrigerator.",
              "keywords": "thermodynamics mht cet pyq, adiabatic process mcq, carnot engine mcq, first law of thermodynamics mcq, class 12 physics chapter 4 maharashtra board"},
-            {"n": 5, "slug": "oscillations", "title": "Oscillations", "practice": "hsc-12-physics-ch5-oscillations.json",
+            {"n": 5, "slug": "oscillations", "weightage": "Very High", "title": "Oscillations", "practice": "hsc-12-physics-ch5-oscillations.json",
              "description": "Oscillations MHT-CET previous year questions with step-by-step solutions \u2014 Maharashtra Board HSC Class 12 Physics Chapter 5. Formulas and PYQs on SHM equations, velocity and acceleration, energy in SHM, spring-mass systems and simple pendulum.",
              "keywords": "oscillations mht cet pyq, shm mht cet questions, simple pendulum mcq, spring mass system mcq, energy in shm mcq, class 12 physics chapter 5 maharashtra board"},
-            {"n": 6, "slug": "superposition-of-waves", "title": "Superposition of Waves", "practice": "hsc-12-physics-ch6-superposition-of-waves.json",
+            {"n": 6, "slug": "superposition-of-waves", "weightage": "Very High", "title": "Superposition of Waves", "practice": "hsc-12-physics-ch6-superposition-of-waves.json",
              "description": "Superposition of Waves MHT-CET previous year questions with step-by-step solutions \u2014 Maharashtra Board HSC Class 12 Physics Chapter 6. Formulas and PYQs on progressive waves, beats, stationary waves, sonometer, organ pipes, resonance tube and Doppler effect.",
              "keywords": "superposition of waves mht cet pyq, organ pipe mht cet questions, beats mcq, stationary waves mcq, sonometer mcq, doppler effect mcq, class 12 physics chapter 6 maharashtra board"},
             {"n": 7, "slug": "wave-optics", "title": "Wave Optics", "practice": "hsc-12-physics-ch7-wave-optics.json",
@@ -193,6 +195,131 @@
             {"n": 7, "slug": "probability-distributions", "title": "Probability Distributions"},
             {"n": 8, "slug": "binomial-distribution", "title": "Binomial Distribution"}
           ]
+        }
+      ]
+    },
+    {
+      "slug": "hsc-class-11-pcm",
+      "name": "HSC Class 11 Science (PCM)",
+      "order": 11,
+      "level": "Class 11",
+      "theme": "c11",
+      "board": "Maharashtra State Board (HSC)",
+      "blurb": "Free chapter-wise MHT-CET previous year questions with step-by-step solutions, formulas and clear concepts for Maharashtra Board HSC Class 11 — build your CET foundation from the first year.",
+      "h1": "HSC Class 11 PCM – Free MHT-CET PYQs & Formulas",
+      "page_title": "HSC Class 11 PCM – Chapter-wise MHT-CET PYQs with Solutions & Formulas | Maharashtra Board | MindSkyra",
+      "card_label": "Concepts · Formulas · MHT-CET PYQs",
+      "keywords": "class 11 mht cet pyq, class 11 physics mcq maharashtra board, hsc class 11 pcm free notes, mht cet class 11 syllabus questions, class 11 physics chapter wise questions with solutions",
+      "subjects": [
+        {
+          "slug": "physics",
+          "name": "Physics",
+          "short": "Physics",
+          "chapters": [
+            {
+              "n": 1,
+              "slug": "units-and-measurements",
+              "title": "Units and Measurements",
+              "practice": "hsc-11-physics-ch1-units-and-measurements.json",
+              "description": "Units and Measurements MHT-CET previous year questions with step-by-step solutions — Maharashtra Board HSC Class 11 Physics Chapter 1. Formulas and PYQs on dimensions, dimensional analysis, errors and significant figures.",
+              "keywords": "units and dimensions mht cet pyq, dimensional formula mcq, errors in measurement mcq, percentage error questions, class 11 physics chapter 1 maharashtra board"
+            },
+            {
+              "n": 2,
+              "slug": "mathematical-methods",
+              "title": "Mathematical Methods",
+              "practice": "hsc-11-physics-ch2-mathematical-methods.json",
+              "description": "Mathematical Methods (vectors) MHT-CET previous year questions with step-by-step solutions — Maharashtra Board HSC Class 11 Physics Chapter 2. Formulas and PYQs on vector addition, dot product, cross product and calculus basics.",
+              "keywords": "vectors mht cet pyq, vector addition mcq, dot product cross product mcq, mathematical methods class 11 physics, class 11 physics chapter 2 maharashtra board"
+            },
+            {
+              "n": 3,
+              "slug": "motion-in-a-plane",
+              "title": "Motion in a Plane",
+              "practice": "hsc-11-physics-ch3-motion-in-a-plane.json",
+              "weightage": "Very High",
+              "description": "Motion in a Plane MHT-CET previous year questions with step-by-step solutions — Maharashtra Board HSC Class 11 Physics Chapter 3. Formulas and PYQs on equations of motion, graphs, relative velocity, projectile motion and circular motion.",
+              "keywords": "motion in a plane mht cet pyq, projectile motion mcq, kinematics mht cet questions, relative velocity mcq, class 11 physics chapter 3 maharashtra board"
+            },
+            {
+              "n": 4,
+              "slug": "laws-of-motion",
+              "title": "Laws of Motion",
+              "practice": "hsc-11-physics-ch4-laws-of-motion.json",
+              "weightage": "Very High",
+              "description": "Laws of Motion MHT-CET previous year questions with step-by-step solutions — Maharashtra Board HSC Class 11 Physics Chapter 4. Formulas and PYQs on Newton's laws, impulse, apparent weight in a lift, connected bodies and friction.",
+              "keywords": "laws of motion mht cet pyq, newton laws mcq, friction mcq, apparent weight lift mcq, impulse momentum mcq, class 11 physics chapter 4 maharashtra board"
+            },
+            {
+              "n": 5,
+              "slug": "gravitation",
+              "title": "Gravitation",
+              "practice": "hsc-11-physics-ch5-gravitation.json",
+              "weightage": "Very High",
+              "description": "Gravitation MHT-CET previous year questions with step-by-step solutions — Maharashtra Board HSC Class 11 Physics Chapter 5. Formulas and PYQs on Kepler's laws, variation of g, escape velocity, satellites and orbital energy.",
+              "keywords": "gravitation mht cet pyq, escape velocity mcq, satellite mcq, acceleration due to gravity mcq, kepler laws mcq, class 11 physics chapter 5 maharashtra board"
+            },
+            {
+              "n": 6,
+              "slug": "mechanical-properties-of-solids",
+              "title": "Mechanical Properties of Solids"
+            },
+            {
+              "n": 7,
+              "slug": "thermal-properties-of-matter",
+              "title": "Thermal Properties of Matter"
+            },
+            {
+              "n": 8,
+              "slug": "sound",
+              "title": "Sound",
+              "practice": "hsc-11-physics-ch8-sound.json",
+              "description": "Sound MHT-CET previous year questions with step-by-step solutions — Maharashtra Board HSC Class 11 Physics Chapter 8. Formulas and PYQs on speed of sound, Laplace correction, intensity and decibel, Doppler effect and echo.",
+              "keywords": "sound mht cet pyq, speed of sound mcq, doppler effect mcq, decibel intensity mcq, echo sonar mcq, class 11 physics chapter 8 maharashtra board"
+            },
+            {
+              "n": 9,
+              "slug": "optics",
+              "title": "Optics"
+            },
+            {
+              "n": 10,
+              "slug": "electrostatics",
+              "title": "Electrostatics"
+            },
+            {
+              "n": 11,
+              "slug": "electric-current-through-conductors",
+              "title": "Electric Current Through Conductors"
+            },
+            {
+              "n": 12,
+              "slug": "magnetism",
+              "title": "Magnetism"
+            },
+            {
+              "n": 13,
+              "slug": "electromagnetic-waves-and-communication-system",
+              "title": "Electromagnetic Waves and Communication System"
+            },
+            {
+              "n": 14,
+              "slug": "semiconductors",
+              "title": "Semiconductors"
+            }
+          ]
+        },
+        {
+          "slug": "chemistry",
+          "name": "Chemistry",
+          "short": "Chemistry",
+          "chapters": []
+        },
+        {
+          "slug": "maths",
+          "name": "Mathematics & Statistics",
+          "short": "Maths",
+          "chapters": []
         }
       ]
     }

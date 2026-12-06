@@ -1,0 +1,593 @@
+{
+ "chapter": "Laws of Motion",
+ "math": true,
+ "total": 32,
+ "topics": [
+  {
+   "id": "newtons-laws",
+   "title": "Newton’s Laws, Inertia & Frames of Reference",
+   "notes": "<ul><li><b>First law (inertia):</b> a body keeps its state of rest or uniform motion unless a net external force acts. A frame where this holds is an <b>inertial frame</b>.</li>\n<li><b>Second law:</b> $\\vec F=\\dfrac{d\\vec p}{dt}=m\\vec a$.</li><li><b>Third law:</b> forces come in equal and opposite pairs acting on <b>different</b> bodies.</li></ul>\n<p>Contact forces: normal reaction, friction, tension, spring force. Non-contact: gravitational, electric, magnetic.</p>",
+   "formulas": [
+    [
+     "Second law",
+     "\\vec F=\\dfrac{d\\vec p}{dt}=m\\vec a"
+    ],
+    [
+     "Equilibrium",
+     "\\sum\\vec F=0\\Rightarrow\\vec v=\\text{constant}"
+    ],
+    [
+     "From position",
+     "a=\\dfrac{d^2x}{dt^2},\\quad F=ma"
+    ]
+   ],
+   "tip": "Uniform velocity always means zero net force — no matter how big the individual forces are.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (M)",
+     "q": "For a person in an inertial frame of reference,",
+     "o": [
+      "pseudo forces must always be added",
+      "Newton’s first law fails",
+      "a body with no net force on it moves with constant velocity",
+      "every body accelerates"
+     ],
+     "a": 2,
+     "exp": [
+      "An inertial frame is one where Newton’s first law holds"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2019 · 2 May (E)",
+     "q": "An aircraft flies horizontally with uniform velocity. The net force on it is",
+     "o": [
+      "directed forward",
+      "zero",
+      "equal to its weight",
+      "equal to engine thrust"
+     ],
+     "a": 1,
+     "exp": [
+      "Uniform velocity means zero acceleration",
+      "Lift balances weight and thrust balances drag"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (E)",
+     "q": "Which of the following is <b>not</b> a contact force?",
+     "o": [
+      "tension",
+      "gravitational force",
+      "friction",
+      "normal reaction"
+     ],
+     "a": 1,
+     "exp": [
+      "Gravity acts at a distance without contact"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 15 Oct (M)",
+     "q": "A $5\\ \\text{kg}$ body moves as $x=t^3$ (SI units). The force on it at $t=5\\ \\text{s}$ is",
+     "o": [
+      "$75\\ \\text{N}$",
+      "$125\\ \\text{N}$",
+      "$30\\ \\text{N}$",
+      "$150\\ \\text{N}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$a=\\dfrac{d^2x}{dt^2}=6t=30\\ \\text{m/s}^2$",
+      "$F=5\\times30=150\\ \\text{N}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (E)",
+     "q": "Two forces of $3\\ \\text{N}$ each act on a body of mass $\\sqrt3\\ \\text{kg}$ at $60^\\circ$ to each other. Its acceleration is",
+     "o": [
+      "$6\\ \\text{m/s}^2$",
+      "$1.5\\ \\text{m/s}^2$",
+      "$3\\ \\text{m/s}^2$",
+      "$\\sqrt3\\ \\text{m/s}^2$"
+     ],
+     "a": 2,
+     "exp": [
+      "Resultant $=2\\times3\\cos30^\\circ=3\\sqrt3\\ \\text{N}$",
+      "$a=\\dfrac{3\\sqrt3}{\\sqrt3}=3\\ \\text{m/s}^2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2008",
+     "q": "A driver suddenly sees a wide wall straight ahead. To avoid hitting it, it is better to",
+     "o": [
+      "accelerate",
+      "brake and turn at the same time",
+      "turn sharply in a circle",
+      "apply the brakes and stop straight"
+     ],
+     "a": 3,
+     "exp": [
+      "With friction force $f$: stopping distance $=\\dfrac{mv^2}{2f}$, turning radius $=\\dfrac{mv^2}{f}$",
+      "Turning needs twice the distance"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "According to Newton’s third law, action and reaction forces",
+     "o": [
+      "are unequal in magnitude",
+      "act on different bodies, so they never cancel",
+      "act on the same body and cancel",
+      "act in the same direction"
+     ],
+     "a": 1,
+     "exp": [
+      "Equal and opposite, but on two different bodies"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "momentum-impulse",
+   "title": "Momentum, Impulse & Conservation",
+   "notes": "<p><b>Impulse</b> = force × time = change in momentum. It equals the area under a force–time graph.</p>\n<p>A stream of bodies (bullets, balls) hitting or leaving something exerts an average force $F=n\\,\\Delta p$, where $n$ is the number per second.</p>\n<p>With no external force, total momentum is conserved — e.g. gun recoil: $m_bv_b=M_gV_g$.</p>",
+   "formulas": [
+    [
+     "Impulse",
+     "J=F\\,\\Delta t=\\Delta p"
+    ],
+    [
+     "Force from a stream",
+     "F=n\\,m\\,\\Delta v"
+    ],
+    [
+     "Recoil",
+     "MV=mv"
+    ],
+    [
+     "Rebound",
+     "\\Delta p=m(v_1+v_2)"
+    ]
+   ],
+   "tip": "Rebound doubles the momentum change: $\\Delta p=2mv$ for equal speeds.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "A $150\\ \\text{g}$ ball coming at $20\\ \\text{m/s}$ is hit straight back at $30\\ \\text{m/s}$. The impulse given by the bat is",
+     "o": [
+      "$3\\ \\text{N s}$",
+      "$4.5\\ \\text{N s}$",
+      "$1.5\\ \\text{N s}$",
+      "$7.5\\ \\text{N s}$"
+     ],
+     "a": 3,
+     "exp": [
+      "Velocity reverses: $\\Delta p=m(v_1+v_2)=0.15\\times50$",
+      "$=7.5\\ \\text{N s}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M)",
+     "q": "A machine gun fires $35\\ \\text{g}$ bullets at $420\\ \\text{m/s}$. The gunner can hold back a force of $147\\ \\text{N}$. The maximum number of bullets fired per second is",
+     "o": [
+      "$5$",
+      "$14$",
+      "$10$",
+      "$7$"
+     ],
+     "a": 2,
+     "exp": [
+      "$F=nmv\\Rightarrow n=\\dfrac{147}{0.035\\times420}=10$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (E)",
+     "q": "Each second, 100 balls of $50\\ \\text{g}$ strike a wall at $10\\ \\text{m/s}$ and rebound with the same speed. The force on the wall is",
+     "o": [
+      "$5\\ \\text{N}$",
+      "$200\\ \\text{N}$",
+      "$100\\ \\text{N}$",
+      "$50\\ \\text{N}$"
+     ],
+     "a": 2,
+     "exp": [
+      "Each ball: $\\Delta p=0.05\\times20=1\\ \\text{N s}$",
+      "$F=100\\times1=100\\ \\text{N}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (E)",
+     "q": "The area under a force–time graph gives",
+     "o": [
+      "work done",
+      "power",
+      "acceleration",
+      "impulse (change in momentum)"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\int F\\,dt=\\Delta p$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A $5\\ \\text{kg}$ gun fires a $50\\ \\text{g}$ bullet at $400\\ \\text{m/s}$. The recoil speed of the gun is",
+     "o": [
+      "$40\\ \\text{m/s}$",
+      "$4\\ \\text{m/s}$",
+      "$0.4\\ \\text{m/s}$",
+      "$2\\ \\text{m/s}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$MV=mv\\Rightarrow V=\\dfrac{0.05\\times400}{5}=4\\ \\text{m/s}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (M)",
+     "q": "A bullet of mass $20\\ \\text{g}$ moving at $500\\ \\text{m/s}$ stops in a block in $0.01\\ \\text{s}$. The average force on the bullet is",
+     "o": [
+      "$500\\ \\text{N}$",
+      "$10000\\ \\text{N}$",
+      "$1000\\ \\text{N}$",
+      "$100\\ \\text{N}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$F=\\dfrac{\\Delta p}{\\Delta t}=\\dfrac{0.02\\times500}{0.01}=1000\\ \\text{N}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lift",
+   "title": "Apparent Weight in a Lift",
+   "notes": "<p>A weighing scale reads the normal reaction $N$, not the true weight.</p>\n<ul><li>Accelerating <b>up</b> (or slowing while going down): $N=m(g+a)$ — you feel heavier.</li><li>Accelerating <b>down</b>: $N=m(g-a)$ — lighter. In free fall ($a=g$) the reading is zero.</li>\n<li>Uniform velocity: $N=mg$.</li></ul>",
+   "formulas": [
+    [
+     "Going up / down",
+     "N=m(g\\pm a)"
+    ],
+    [
+     "Cable tension",
+     "T=M(g+a)\\ \\ (\\text{accelerating up})"
+    ],
+    [
+     "Free fall",
+     "N=0"
+    ]
+   ],
+   "tip": "Only acceleration matters in lift questions — not the direction of motion.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2021 · 20 Sep (M)",
+     "q": "A man’s apparent weight is $620\\ \\text{N}$ in a lift accelerating up and $340\\ \\text{N}$ when it accelerates down at the same rate. His true weight is",
+     "o": [
+      "$960\\ \\text{N}$",
+      "$480\\ \\text{N}$",
+      "$280\\ \\text{N}$",
+      "$620\\ \\text{N}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$m(g+a)=620$ and $m(g-a)=340$",
+      "Adding: $2mg=960\\Rightarrow mg=480\\ \\text{N}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 2 May (E)",
+     "q": "A $200\\ \\text{kg}$ lift accelerates upward at $2\\ \\text{m/s}^2$. The tension in the cable is ($g=9.8$)",
+     "o": [
+      "$1960\\ \\text{N}$",
+      "$2360\\ \\text{N}$",
+      "$400\\ \\text{N}$",
+      "$1560\\ \\text{N}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$T=m(g+a)=200\\times11.8=2360\\ \\text{N}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (E)",
+     "q": "A spring balance in a freely falling lift carries a body of mass $m$. It reads",
+     "o": [
+      "zero",
+      "$\\dfrac{mg}2$",
+      "$mg$",
+      "$2mg$"
+     ],
+     "a": 0,
+     "exp": [
+      "$N=m(g-g)=0$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 4 May (E)",
+     "q": "A man’s apparent weight in a lift moving down is $\\dfrac34$ of his weight at rest. The lift’s acceleration is",
+     "o": [
+      "$\\dfrac g4$ upward",
+      "$\\dfrac{3g}4$ downward",
+      "$\\dfrac g4$ downward",
+      "$\\dfrac g3$ downward"
+     ],
+     "a": 2,
+     "exp": [
+      "$m(g-a)=\\dfrac34mg\\Rightarrow a=\\dfrac g4$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (M)",
+     "q": "A lift moves upward with uniform velocity. A man in it weighs $600\\ \\text{N}$ at rest. The scale reads",
+     "o": [
+      "zero",
+      "$600\\ \\text{N}$",
+      "more than $600\\ \\text{N}$",
+      "less than $600\\ \\text{N}$"
+     ],
+     "a": 1,
+     "exp": [
+      "Uniform velocity → no acceleration → $N=mg$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "connected-bodies",
+   "title": "Connected Bodies & Pulleys",
+   "notes": "<p>Treat the whole system together to find the common acceleration $a=\\dfrac{F_{\\text{net}}}{\\text{total mass}}$, then isolate one body to find the force between them.</p>\n<p><b>Atwood machine</b> (masses $m_1>m_2$ over a light pulley): $a=\\dfrac{(m_1-m_2)g}{m_1+m_2}$, $\\ T=\\dfrac{2m_1m_2g}{m_1+m_2}$.</p>",
+   "formulas": [
+    [
+     "Common acceleration",
+     "a=\\dfrac{F}{m_1+m_2+\\cdots}"
+    ],
+    [
+     "Atwood machine",
+     "a=\\dfrac{(m_1-m_2)g}{m_1+m_2},\\quad T=\\dfrac{2m_1m_2g}{m_1+m_2}"
+    ],
+    [
+     "Contact force on block 2",
+     "N=m_2a"
+    ]
+   ],
+   "tip": "System first (find $a$), then one body (find the internal force).",
+   "qs": [
+    {
+     "tag": "MHT-CET 2024 · 3 May (M)",
+     "q": "Blocks of $6\\ \\text{kg}$ and $4\\ \\text{kg}$ in contact on a smooth floor are pushed by $5\\ \\text{N}$ applied to the $6\\ \\text{kg}$ block. The force on the $4\\ \\text{kg}$ block is",
+     "o": [
+      "$3\\ \\text{N}$",
+      "$0.5\\ \\text{N}$",
+      "$5\\ \\text{N}$",
+      "$2\\ \\text{N}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$a=\\dfrac{5}{10}=0.5\\ \\text{m/s}^2$",
+      "$N=4\\times0.5=2\\ \\text{N}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E)",
+     "q": "Blocks of masses $m$, $2m$, $3m$ are tied in a line on a smooth floor and pulled by force $F$ applied to $3m$. The ratio of tensions (between $m$ and $2m$) : (between $2m$ and $3m$) is",
+     "o": [
+      "$1:2$",
+      "$2:3$",
+      "$3:1$",
+      "$1:3$"
+     ],
+     "a": 3,
+     "exp": [
+      "$a=\\dfrac{F}{6m}$",
+      "$T_1=m a=\\dfrac F6$; $\\ T_2=3m\\,a=\\dfrac F2$; ratio $1:3$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E)",
+     "q": "Two masses on an Atwood machine accelerate at $\\dfrac g8$. The ratio of the masses is",
+     "o": [
+      "$8:7$",
+      "$9:7$",
+      "$9:8$",
+      "$4:3$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\dfrac{m_1-m_2}{m_1+m_2}=\\dfrac18\\Rightarrow8m_1-8m_2=m_1+m_2$",
+      "$7m_1=9m_2\\Rightarrow m_1:m_2=9:7$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Masses of $5\\ \\text{kg}$ and $3\\ \\text{kg}$ hang over a light frictionless pulley. The tension in the string is",
+     "o": [
+      "$\\dfrac{g}{4}$",
+      "$2g$",
+      "$\\dfrac{15g}{4}$",
+      "$8g$"
+     ],
+     "a": 2,
+     "exp": [
+      "$T=\\dfrac{2m_1m_2g}{m_1+m_2}=\\dfrac{2\\times5\\times3}{8}g=\\dfrac{15g}{4}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 2 May (M)",
+     "q": "Two identical blocks of mass $M$ hang over a pulley. A small mass $m$ is added to one side. The acceleration is",
+     "o": [
+      "$\\dfrac{mg}{M}$",
+      "$\\dfrac{mg}{2M+m}$",
+      "$\\dfrac{(M+m)g}{2M+m}$",
+      "$\\dfrac{mg}{2M}$"
+     ],
+     "a": 1,
+     "exp": [
+      "Net force $=mg$; total mass $=2M+m$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M)",
+     "q": "A block of mass $m$ is pulled by a uniform rope of mass $\\dfrac m2$ with force $F$ applied at the free end on a smooth floor. The tension at the middle of the rope is",
+     "o": [
+      "$\\dfrac{2F}{3}$",
+      "$\\dfrac{5F}{6}$",
+      "$\\dfrac{F}{2}$",
+      "$F$"
+     ],
+     "a": 1,
+     "exp": [
+      "$a=\\dfrac{F}{3m/2}=\\dfrac{2F}{3m}$",
+      "Middle point pulls the block plus half the rope: $T=\\left(m+\\dfrac m4\\right)a=\\dfrac{5m}{4}\\cdot\\dfrac{2F}{3m}=\\dfrac{5F}{6}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "friction",
+   "title": "Friction",
+   "notes": "<ul><li><b>Static friction</b> adjusts to match the applied force, up to a limit $\\mu_sN$. Once sliding, <b>kinetic friction</b> $\\mu_kN$ acts (with $\\mu_k<\\mu_s$).</li>\n<li>On a level road, braking distance $\\dfrac{v^2}{2\\mu g}$ is independent of mass.</li>\n<li><b>Angle of repose</b>: a block just starts sliding when $\\tan\\theta=\\mu$.</li></ul>",
+   "formulas": [
+    [
+     "Limiting friction",
+     "f_{\\max}=\\mu_sN"
+    ],
+    [
+     "Deceleration on level ground",
+     "a=\\mu g"
+    ],
+    [
+     "Angle of repose",
+     "\\tan\\theta=\\mu"
+    ],
+    [
+     "Sliding down an incline",
+     "a=g(\\sin\\theta-\\mu\\cos\\theta)"
+    ],
+    [
+     "Plumb line in accelerating car",
+     "\\tan\\theta=\\dfrac ag"
+    ]
+   ],
+   "tip": "Before using $\\mu_kN$, check whether the body actually moves: friction never exceeds the applied force at rest.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "A block sliding on ice at $10\\ \\text{m/s}$ stops after $50\\ \\text{m}$ because of friction. The coefficient of friction is ($g=10$)",
+     "o": [
+      "$0.1$",
+      "$0.2$",
+      "$0.5$",
+      "$0.05$"
+     ],
+     "a": 0,
+     "exp": [
+      "$a=\\dfrac{v^2}{2s}=\\dfrac{100}{100}=1\\ \\text{m/s}^2$",
+      "$\\mu=\\dfrac ag=0.1$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 7 Aug (M)",
+     "q": "A loaded truck and an empty truck move at the same speed on the same road and brake with locked wheels. Compared with the empty truck, the loaded truck stops in",
+     "o": [
+      "the same distance",
+      "a longer distance",
+      "half the distance",
+      "a shorter distance"
+     ],
+     "a": 0,
+     "exp": [
+      "$a=\\mu g$ does not depend on mass, so $s=\\dfrac{v^2}{2\\mu g}$ is the same"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 12 Oct (E)",
+     "q": "A $4\\ \\text{kg}$ block rests on a floor ($\\mu_s=0.5$, $\\mu_k=0.4$, $g=10$). A horizontal force of $15\\ \\text{N}$ is applied. The friction force is",
+     "o": [
+      "$15\\ \\text{N}$",
+      "$20\\ \\text{N}$",
+      "$16\\ \\text{N}$",
+      "zero"
+     ],
+     "a": 0,
+     "exp": [
+      "Limiting friction $=0.5\\times40=20\\ \\text{N}>15\\ \\text{N}$",
+      "The block stays at rest; static friction equals the applied $15\\ \\text{N}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2012",
+     "q": "A body takes $n$ times as long to slide down a rough incline of angle $\\theta$ as down a smooth one of the same angle. The coefficient of friction is",
+     "o": [
+      "$\\dfrac{\\tan\\theta}{n^2}$",
+      "$\\tan\\theta\\left(1-n^2\\right)$",
+      "$\\tan\\theta\\left(1-\\dfrac1{n^2}\\right)$",
+      "$\\tan\\theta\\,(n^2-1)$"
+     ],
+     "a": 2,
+     "exp": [
+      "Same distance: $a\\propto\\dfrac1{t^2}$, so $g(\\sin\\theta-\\mu\\cos\\theta)=\\dfrac{g\\sin\\theta}{n^2}$",
+      "$\\mu=\\tan\\theta\\left(1-\\dfrac1{n^2}\\right)$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2012",
+     "q": "A plumb line hangs in a car accelerating at $a$ on a level road. It makes an angle with the vertical of",
+     "o": [
+      "$\\tan^{-1}\\dfrac ag$",
+      "$\\sin^{-1}\\dfrac ag$",
+      "zero",
+      "$\\tan^{-1}\\dfrac ga$"
+     ],
+     "a": 0,
+     "exp": [
+      "$T\\sin\\theta=ma$, $T\\cos\\theta=mg$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 16 Oct (E)",
+     "q": "A block of mass $m$ with momentum $p$ slides on a rough horizontal floor (coefficient $\\mu$). It stops after a distance",
+     "o": [
+      "$\\dfrac{p^2}{\\mu m^2g}$",
+      "$\\dfrac{p^2}{2\\mu mg}$",
+      "$\\dfrac{p^2}{2\\mu m^2g}$",
+      "$\\dfrac{p}{\\mu mg}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$v=\\dfrac pm$, deceleration $\\mu g$",
+      "$s=\\dfrac{v^2}{2\\mu g}=\\dfrac{p^2}{2\\mu m^2g}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 15 Oct (E)",
+     "q": "A block of mass $m$ slides on a rough horizontal surface (coefficient $\\mu$). The total force exerted by the surface on it is",
+     "o": [
+      "$mg$",
+      "$mg(1+\\mu)$",
+      "$mg\\sqrt{1+\\mu^2}$",
+      "$\\mu mg$"
+     ],
+     "a": 2,
+     "exp": [
+      "Normal $mg$ and friction $\\mu mg$ are perpendicular",
+      "Resultant $=\\sqrt{(mg)^2+(\\mu mg)^2}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2012",
+     "q": "A rope can bear only $\\dfrac23$ of a fireman’s weight. To slide down it safely, his minimum downward acceleration must be",
+     "o": [
+      "$\\dfrac g3$",
+      "$\\dfrac g2$",
+      "zero",
+      "$\\dfrac{2g}3$"
+     ],
+     "a": 0,
+     "exp": [
+      "$m(g-a)\\le\\dfrac23mg\\Rightarrow a\\ge\\dfrac g3$"
+     ]
+    }
+   ]
+  }
+ ]
+}

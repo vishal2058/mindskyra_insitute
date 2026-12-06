@@ -1,0 +1,579 @@
+{
+ "chapter": "Units and Measurements",
+ "math": true,
+ "total": 32,
+ "topics": [
+  {
+   "id": "units-dimensions",
+   "title": "Units & Dimensional Formulae",
+   "notes": "<h4>Base quantities</h4><p>Seven SI base units: metre, kilogram, second, ampere, kelvin, mole, candela. Every other quantity is written in terms of them.</p>\n<h4>Dimensional formula</h4><p>Shows how a quantity depends on mass $[\\text{M}]$, length $[\\text{L}]$, time $[\\text{T}]$, current $[\\text{A}]$ and temperature $[\\text{K}]$. Quantities with the same dimensions (work, energy, torque) can still be different physical quantities.</p>",
+   "formulas": [
+    [
+     "Force",
+     "[\\text{M}^1\\text{L}^1\\text{T}^{-2}]"
+    ],
+    [
+     "Energy, work, torque",
+     "[\\text{M}^1\\text{L}^2\\text{T}^{-2}]"
+    ],
+    [
+     "Planck’s constant, angular momentum",
+     "[\\text{M}^1\\text{L}^2\\text{T}^{-1}]"
+    ],
+    [
+     "Pressure, stress",
+     "[\\text{M}^1\\text{L}^{-1}\\text{T}^{-2}]"
+    ],
+    [
+     "Inductance",
+     "[\\text{M}^1\\text{L}^2\\text{T}^{-2}\\text{A}^{-2}]"
+    ],
+    [
+     "L/R, RC",
+     "[\\text{T}]\\ \\ (\\text{time})"
+    ],
+    [
+     "Gravitational constant G",
+     "[\\text{M}^{-1}\\text{L}^3\\text{T}^{-2}]"
+    ]
+   ],
+   "tip": "Learn 6 anchors: force, energy, pressure, $h$, $G$ and charge $[\\text{AT}]$. Most dimension questions reduce to these.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2022 · 11 Aug (M)",
+     "q": "In Boyle’s law, the product $PV$ has the dimensions of",
+     "o": [
+      "energy, $[\\text{M}^1\\text{L}^2\\text{T}^{-2}]$",
+      "momentum, $[\\text{M}^1\\text{L}^1\\text{T}^{-1}]$",
+      "force, $[\\text{M}^1\\text{L}^1\\text{T}^{-2}]$",
+      "power, $[\\text{M}^1\\text{L}^2\\text{T}^{-3}]$"
+     ],
+     "a": 0,
+     "exp": [
+      "$[P][V]=[\\text{M}\\text{L}^{-1}\\text{T}^{-2}][\\text{L}^3]=[\\text{M}\\text{L}^2\\text{T}^{-2}]$",
+      "That is work or energy (unit: joule)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (E)",
+     "q": "The SI unit of $\\dfrac LR$ ($L$ = inductance, $R$ = resistance) is",
+     "o": [
+      "hertz",
+      "second",
+      "ohm",
+      "henry"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\dfrac{L}{R}$ is the time constant of an LR circuit",
+      "$\\dfrac{\\Omega\\,\\text{s}}{\\Omega}=\\text{s}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 13 Oct (M)",
+     "q": "The dimensions of Planck’s constant are the same as those of",
+     "o": [
+      "linear momentum",
+      "energy",
+      "power",
+      "angular momentum"
+     ],
+     "a": 3,
+     "exp": [
+      "$h=\\dfrac E\\nu\\Rightarrow[\\text{M}\\text{L}^2\\text{T}^{-2}][\\text{T}]=[\\text{M}\\text{L}^2\\text{T}^{-1}]$",
+      "Angular momentum $mvr$ has the same dimensions"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2019 · 2 May (E)",
+     "q": "The dimensions of $\\dfrac{h}{I}$ ($h$ = Planck’s constant, $I$ = moment of inertia) are",
+     "o": [
+      "$[\\text{M}^0\\text{L}^0\\text{T}^{-1}]$",
+      "$[\\text{M}^0\\text{L}^0\\text{T}^{1}]$",
+      "$[\\text{M}^1\\text{L}^2\\text{T}^{-1}]$",
+      "$[\\text{M}^1\\text{L}^0\\text{T}^{-1}]$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\dfrac{[\\text{M}\\text{L}^2\\text{T}^{-1}]}{[\\text{M}\\text{L}^2]}=[\\text{T}^{-1}]$ — same as frequency"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 12 Oct (E)",
+     "q": "The dimensional formula of magnetic intensity $H$ is",
+     "o": [
+      "$[\\text{M}^1\\text{T}^{-2}\\text{A}^{-1}]$",
+      "$[\\text{L}^{1}\\text{A}^1]$",
+      "$[\\text{L}^{2}\\text{A}^1]$",
+      "$[\\text{L}^{-1}\\text{A}^1]$"
+     ],
+     "a": 3,
+     "exp": [
+      "Unit of $H$ is A/m"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2019 · 2 May (M)",
+     "q": "The dimensions of gyromagnetic ratio $\\dfrac{e}{2m}$ are",
+     "o": [
+      "$[\\text{M}^{1}\\text{T}^{-1}\\text{A}^1]$",
+      "$[\\text{M}^{-1}\\text{T}^{-1}\\text{A}^1]$",
+      "$[\\text{M}^{-1}\\text{T}^1\\text{A}^1]$",
+      "$[\\text{M}^{-1}\\text{L}^{1}\\text{A}^1]$"
+     ],
+     "a": 2,
+     "exp": [
+      "Charge $=[\\text{A}\\text{T}]$, divided by mass $[\\text{M}]$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2019 · 2 May (E)",
+     "q": "The dimensional formula of self- or mutual inductance is",
+     "o": [
+      "$[\\text{M}^1\\text{L}^2\\text{T}^{-2}\\text{A}^{-2}]$",
+      "$[\\text{M}^1\\text{L}^1\\text{T}^{-2}\\text{A}^{-2}]$",
+      "$[\\text{M}^1\\text{L}^2\\text{T}^{-3}\\text{A}^{-2}]$",
+      "$[\\text{M}^1\\text{L}^2\\text{T}^{-2}\\text{A}^{-1}]$"
+     ],
+     "a": 0,
+     "exp": [
+      "$U=\\tfrac12LI^2\\Rightarrow L=\\dfrac{[\\text{M}\\text{L}^2\\text{T}^{-2}]}{[\\text{A}^2]}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 19 Oct (E)",
+     "q": "The dimensions of Wien’s constant $b$ ($\\lambda_mT=b$) are",
+     "o": [
+      "$[\\text{L}^1\\text{K}^1]$",
+      "$[\\text{L}^1\\text{K}^{-1}]$",
+      "$[\\text{M}^1\\text{T}^{-3}\\text{K}^{-4}]$",
+      "$[\\text{L}^{-1}\\text{K}^{1}]$"
+     ],
+     "a": 0,
+     "exp": [
+      "Wavelength × temperature $=[\\text{L}][\\text{K}]$",
+      "(Stefan’s constant is $[\\text{M}\\text{T}^{-3}\\text{K}^{-4}]$)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (E)",
+     "q": "Which of the following is <b>not</b> a unit of magnetic dipole moment?",
+     "o": [
+      "$\\text{J T}^{-1}$",
+      "$\\text{A m}^{-2}$",
+      "$\\text{N m T}^{-1}$",
+      "$\\text{A m}^{2}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$m=IA$ gives $\\text{A m}^2$; $U=-mB$ gives $\\text{J/T}$ $(=\\text{N m/T})$",
+      "$\\text{A m}^{-2}$ is a unit of current density"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dimensional-analysis",
+   "title": "Applications of Dimensional Analysis",
+   "notes": "<ul><li><b>Principle of homogeneity:</b> every term added or subtracted in an equation must have the same dimensions.</li>\n<li><b>Uses:</b> check equations, convert units, find how a quantity depends on others.</li>\n<li><b>Limits:</b> cannot find pure-number constants (like $2\\pi$), and cannot handle trigonometric, exponential or log relations, or sums of terms.</li></ul>",
+   "formulas": [
+    [
+     "Homogeneity",
+     "[A]=[B]\\ \\text{in}\\ A=B+C"
+    ],
+    [
+     "Arguments of sin, exp, log",
+     "\\text{must be dimensionless}"
+    ],
+    [
+     "Planck time",
+     "t_P=\\sqrt{\\dfrac{hG}{c^5}}"
+    ]
+   ],
+   "tip": "Anything inside sin, cos, log or exp must be dimensionless — a quick way to find unknown constants.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2020 · 12 Oct (E)",
+     "q": "Which combination of $h$, $G$ and $c$ has the dimensions of time?",
+     "o": [
+      "$\\dfrac{hG}{c^3}$",
+      "$\\sqrt{\\dfrac{hc}{G}}$",
+      "$\\sqrt{\\dfrac{Gc}{h^3}}$",
+      "$\\sqrt{\\dfrac{hG}{c^5}}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$[hG]=[\\text{M}\\text{L}^2\\text{T}^{-1}][\\text{M}^{-1}\\text{L}^3\\text{T}^{-2}]=[\\text{L}^5\\text{T}^{-3}]$",
+      "Divide by $[c^5]=[\\text{L}^5\\text{T}^{-5}]$: $[\\text{T}^2]$; square root gives $[\\text{T}]$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 14 Oct (M)",
+     "q": "In Cauchy’s formula $n=A+\\dfrac{B}{\\lambda^2}$ ($n$ = refractive index), the dimensions of $B$ are",
+     "o": [
+      "$[\\text{L}]$",
+      "dimensionless",
+      "$[\\text{L}^{-2}]$",
+      "$[\\text{L}^2]$"
+     ],
+     "a": 3,
+     "exp": [
+      "$n$ is dimensionless, so $\\dfrac B{\\lambda^2}$ must be too",
+      "$[B]=[\\lambda^2]=[\\text{L}^2]$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (M)",
+     "q": "In $P=\\dfrac{a-t^2}{bx}$ ($P$ = pressure, $x$ = distance, $t$ = time), the dimensions of $\\dfrac ab$ are",
+     "o": [
+      "$[\\text{M}^1\\text{L}^{-1}\\text{T}^{-2}]$",
+      "$[\\text{M}^1\\text{T}^{-2}]$",
+      "$[\\text{M}^1\\text{L}^1\\text{T}^{-2}]$",
+      "$[\\text{M}^0\\text{L}^0\\text{T}^2]$"
+     ],
+     "a": 1,
+     "exp": [
+      "$[a]=[t^2]=[\\text{T}^2]$; $\\ [b]=\\dfrac{[\\text{T}^2]}{[P][x]}=\\dfrac{\\text{T}^2}{\\text{M}\\text{L}^{-1}\\text{T}^{-2}\\cdot\\text{L}}=[\\text{M}^{-1}\\text{T}^4]$",
+      "$\\dfrac ab=[\\text{T}^2][\\text{M}\\text{T}^{-4}]=[\\text{M}\\text{T}^{-2}]$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 16 Oct (M)",
+     "q": "A force is given by $F=at+bt^2$ ($t$ = time). The dimensions of $b$ are",
+     "o": [
+      "$[\\text{M}^1\\text{L}^1\\text{T}^{0}]$",
+      "$[\\text{M}^1\\text{L}^1\\text{T}^{-3}]$",
+      "$[\\text{M}^1\\text{L}^1\\text{T}^{-2}]$",
+      "$[\\text{M}^1\\text{L}^1\\text{T}^{-4}]$"
+     ],
+     "a": 3,
+     "exp": [
+      "$[bt^2]=[F]\\Rightarrow[b]=\\dfrac{[\\text{M}\\text{L}\\text{T}^{-2}]}{[\\text{T}^2]}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 13 Oct (M)",
+     "q": "The quantity $\\dfrac{GM}{R}$ ($G$ gravitational constant, $M$ mass, $R$ distance) has the dimensions of",
+     "o": [
+      "force",
+      "acceleration",
+      "(speed)$^2$",
+      "energy"
+     ],
+     "a": 2,
+     "exp": [
+      "$[\\text{M}^{-1}\\text{L}^3\\text{T}^{-2}][\\text{M}][\\text{L}^{-1}]=[\\text{L}^2\\text{T}^{-2}]$",
+      "(Escape speed $=\\sqrt{2GM/R}$ fits this)"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Dimensional analysis <b>cannot</b> be used to",
+     "o": [
+      "find the value of a dimensionless constant such as $2\\pi$",
+      "find how a quantity depends on others",
+      "convert units from one system to another",
+      "check the correctness of an equation"
+     ],
+     "a": 0,
+     "exp": [
+      "Pure numbers have no dimensions, so they are invisible to the method"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 15 Oct (M)",
+     "q": "Which pair has the same dimensions?",
+     "o": [
+      "pressure and force",
+      "momentum and energy",
+      "force and power",
+      "work and torque"
+     ],
+     "a": 3,
+     "exp": [
+      "Both are $[\\text{M}\\text{L}^2\\text{T}^{-2}]$, though torque is a vector and work a scalar"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "errors",
+   "title": "Errors & Combination of Errors",
+   "notes": "<ul><li><b>Absolute error</b> $\\Delta a$; <b>relative error</b> $\\dfrac{\\Delta a}{a}$; <b>percentage error</b> $\\dfrac{\\Delta a}{a}\\times100$.</li>\n<li><b>Systematic errors</b> (zero error, faulty instrument) have a definite cause and sign. <b>Random errors</b> are unpredictable fluctuations; repeating and averaging reduces them.</li></ul>\n<h4>Combining errors</h4><ul><li>Sum or difference: absolute errors <b>add</b>.</li><li>Product, quotient or power: percentage errors add, each multiplied by its power.</li></ul>",
+   "formulas": [
+    [
+     "Sum / difference",
+     "Z=A\\pm B\\Rightarrow\\Delta Z=\\Delta A+\\Delta B"
+    ],
+    [
+     "Product / quotient",
+     "\\dfrac{\\Delta Z}{Z}=\\dfrac{\\Delta A}{A}+\\dfrac{\\Delta B}{B}"
+    ],
+    [
+     "Powers",
+     "Z=\\dfrac{A^pB^q}{C^r}\\Rightarrow\\dfrac{\\Delta Z}{Z}=p\\dfrac{\\Delta A}{A}+q\\dfrac{\\Delta B}{B}+r\\dfrac{\\Delta C}{C}"
+    ],
+    [
+     "Pendulum",
+     "g=\\dfrac{4\\pi^2L}{T^2}\\Rightarrow\\dfrac{\\Delta g}{g}=\\dfrac{\\Delta L}{L}+2\\dfrac{\\Delta T}{T}"
+    ]
+   ],
+   "tip": "Add absolute errors for $\\pm$; add (power × percentage) errors for $\\times$, $\\div$ and powers.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (E)",
+     "q": "The errors in measuring the side and mass of a cube are $3\\%$ and $4\\%$. The maximum error in its density is",
+     "o": [
+      "$7\\%$",
+      "$1\\%$",
+      "$10\\%$",
+      "$13\\%$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\rho=\\dfrac{m}{l^3}$",
+      "$4\\%+3\\times3\\%=13\\%$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "Errors in measuring the mass, radius and length of a wire are $1\\%$, $2\\%$ and $1\\%$. The maximum error in its density is",
+     "o": [
+      "$6\\%$",
+      "$8\\%$",
+      "$4\\%$",
+      "$5\\%$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\rho=\\dfrac{m}{\\pi r^2l}$",
+      "$1\\%+2\\times2\\%+1\\%=6\\%$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M)",
+     "q": "The errors in mass and speed of a body are $2\\%$ and $3\\%$. The maximum error in its kinetic energy is",
+     "o": [
+      "$8\\%$",
+      "$6\\%$",
+      "$5\\%$",
+      "$11\\%$"
+     ],
+     "a": 0,
+     "exp": [
+      "$K=\\tfrac12mv^2$: $2\\%+2\\times3\\%=8\\%$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (M)",
+     "q": "The momentum of a body is measured with an error of $2\\%$. The error in its kinetic energy (mass exact) is",
+     "o": [
+      "$4\\%$",
+      "$8\\%$",
+      "$2\\%$",
+      "$1\\%$"
+     ],
+     "a": 0,
+     "exp": [
+      "$K=\\dfrac{p^2}{2m}$",
+      "Error $=2\\times2\\%=4\\%$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (E)",
+     "q": "The radius of a sphere is measured with an error of $2\\%$. The error in its volume is",
+     "o": [
+      "$2\\%$",
+      "$8\\%$",
+      "$4\\%$",
+      "$6\\%$"
+     ],
+     "a": 3,
+     "exp": [
+      "$V\\propto r^3\\Rightarrow3\\times2\\%$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (M)",
+     "q": "The volume of a sphere is measured with an error of $6\\%$. The error in its surface area is",
+     "o": [
+      "$12\\%$",
+      "$2\\%$",
+      "$4\\%$",
+      "$6\\%$"
+     ],
+     "a": 2,
+     "exp": [
+      "$3\\dfrac{\\Delta r}{r}=6\\%\\Rightarrow\\dfrac{\\Delta r}r=2\\%$",
+      "Area $\\propto r^2\\Rightarrow4\\%$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (E)",
+     "q": "Pressure on a square plate is $P=\\dfrac{F}{L^2}$. Errors in $F$ and $L$ are $4\\%$ and $2\\%$. The error in $P$ is",
+     "o": [
+      "$2\\%$",
+      "$10\\%$",
+      "$6\\%$",
+      "$8\\%$"
+     ],
+     "a": 3,
+     "exp": [
+      "$4\\%+2\\times2\\%=8\\%$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (E)",
+     "q": "In a pendulum experiment, the length is measured with $1\\%$ error and the period with $2\\%$ error. The error in $g$ is",
+     "o": [
+      "$3\\%$",
+      "$5\\%$",
+      "$4\\%$",
+      "$1\\%$"
+     ],
+     "a": 1,
+     "exp": [
+      "$g=\\dfrac{4\\pi^2L}{T^2}$",
+      "$1\\%+2\\times2\\%=5\\%$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (E)",
+     "q": "Voltage and current are measured with errors of $3\\%$ and $2\\%$. The maximum error in the resistance $R=\\dfrac VI$ is",
+     "o": [
+      "$1\\%$",
+      "$6\\%$",
+      "$1.5\\%$",
+      "$5\\%$"
+     ],
+     "a": 3,
+     "exp": [
+      "For a quotient, percentage errors add: $3\\%+2\\%$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M)",
+     "q": "Two resistances $(100\\pm3)\\ \\Omega$ and $(200\\pm4)\\ \\Omega$ are joined in series. The percentage error in the total is about",
+     "o": [
+      "$7\\%$",
+      "$2.3\\%$",
+      "$3.5\\%$",
+      "$1.2\\%$"
+     ],
+     "a": 1,
+     "exp": [
+      "Sum: $300\\pm7\\ \\Omega$ (absolute errors add)",
+      "$\\dfrac{7}{300}\\times100\\approx2.3\\%$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (E)",
+     "q": "Temperatures are measured as $(20.0\\pm0.5)^\\circ\\text{C}$ and $(50.0\\pm0.5)^\\circ\\text{C}$. The temperature rise is",
+     "o": [
+      "$(30.0\\pm0)^\\circ\\text{C}$",
+      "$(30.0\\pm1.0)^\\circ\\text{C}$",
+      "$(30.0\\pm0.5)^\\circ\\text{C}$",
+      "$(30.0\\pm0.25)^\\circ\\text{C}$"
+     ],
+     "a": 1,
+     "exp": [
+      "For a difference, absolute errors add: $0.5+0.5=1.0$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (M)",
+     "q": "Which of these is a random error?",
+     "o": [
+      "Small unpredictable variations in repeated readings",
+      "A stopwatch that always runs slow",
+      "A wrongly calibrated thermometer",
+      "Zero error of a screw gauge"
+     ],
+     "a": 0,
+     "exp": [
+      "Random errors have no fixed cause or sign; averaging many readings reduces them",
+      "The others are systematic"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (M)",
+     "q": "The time for 100 oscillations is measured as $200\\ \\text{s}$ with a watch of least count $0.1\\ \\text{s}$; the length is exact. The percentage error in $g$ is",
+     "o": [
+      "$1\\%$",
+      "$0.2\\%$",
+      "$0.05\\%$",
+      "$0.1\\%$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\dfrac{\\Delta T}{T}=\\dfrac{0.1}{200}=0.05\\%$",
+      "$\\dfrac{\\Delta g}g=2\\times0.05\\%=0.1\\%$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "significant-figures",
+   "title": "Significant Figures & Instruments",
+   "notes": "<ul><li>All non-zero digits are significant; zeros between them are significant; leading zeros are not; trailing zeros after a decimal point are.</li>\n<li>In × and ÷, keep as many significant figures as the <b>least</b> precise factor.</li>\n<li><b>Vernier least count</b> = 1 MSD − 1 VSD.</li></ul>",
+   "formulas": [
+    [
+     "Vernier least count",
+     "\\text{LC}=1\\ \\text{MSD}-1\\ \\text{VSD}"
+    ],
+    [
+     "Screw gauge least count",
+     "\\text{LC}=\\dfrac{\\text{pitch}}{\\text{no. of circular divisions}}"
+    ]
+   ],
+   "tip": "Results can never be more precise than the least precise measurement.",
+   "qs": [
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The number of significant figures in $0.004500$ is",
+     "o": [
+      "$3$",
+      "$6$",
+      "$7$",
+      "$4$"
+     ],
+     "a": 3,
+     "exp": [
+      "Leading zeros are not significant; trailing zeros after the decimal point are",
+      "Significant digits: 4, 5, 0, 0"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "10 divisions of a vernier scale coincide with 9 main-scale divisions of $1\\ \\text{mm}$ each. The least count is",
+     "o": [
+      "$0.01\\ \\text{mm}$",
+      "$0.1\\ \\text{mm}$",
+      "$1\\ \\text{mm}$",
+      "$0.9\\ \\text{mm}$"
+     ],
+     "a": 1,
+     "exp": [
+      "1 VSD $=0.9\\ \\text{mm}$",
+      "LC $=1-0.9=0.1\\ \\text{mm}$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The product $2.5\\times1.25$ with correct significant figures is",
+     "o": [
+      "$3$",
+      "$3.12$",
+      "$3.1$",
+      "$3.125$"
+     ],
+     "a": 2,
+     "exp": [
+      "Exact product $3.125$; the least precise factor has 2 significant figures",
+      "Round to $3.1$"
+     ]
+    }
+   ]
+  }
+ ]
+}
