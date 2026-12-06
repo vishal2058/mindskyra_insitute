@@ -1547,7 +1547,7 @@ footer a:hover{color:#fff}
     var all = mapsUrl || (pid ? 'https://www.google.com/maps/place/?q=place_id:' + pid : 'https://www.google.com/search?q=MindSkyra+Institute+Uttam+Nagar+Pune+reviews');
     document.getElementById('gRateLink').href = all;
     document.getElementById('gAll').href = all;
-    document.getElementById('gWrite').href = pid ? 'https://search.google.com/local/writereview?placeid=' + pid : all;
+    document.getElementById('gWrite').href = pid ? 'https://search.google.com/local/writereview?placeid=' + pid : '/review.html';
     return all;
   }
   function gFallback(){
