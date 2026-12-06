@@ -560,6 +560,11 @@ section{padding:76px 0}
 .fac h3{font-size:17px}
 .fac .sub{font-weight:700;font-size:13.5px;color:var(--violet)}
 .fac .q{font-size:13.5px;color:var(--muted)}
+.fac .st8{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:3px 9px;border-radius:999px;margin-bottom:6px}
+.fac .st8.done{background:#dcfce7;color:#166534}
+.fac .st8.ing{background:#fef3c7;color:#92400e}
+.fac .st8.co{background:#e0e7ff;color:#3730a3}
+.res-note{text-align:center;font-size:14px;color:var(--muted);margin-top:14px}
 .fac-note{margin-top:28px;text-align:center;font-size:15.5px;color:var(--text);max-width:760px;margin-left:auto;margin-right:auto}
 
 /* ── Library ── */
@@ -1013,9 +1018,9 @@ footer a:hover{color:#fff}
 <!-- ═════ STATS ═════ -->
 <div class="stats">
   <div class="wrap stats-grid">
-    <div class="st"><svg><use href="#i-users"/></svg><div><b data-count="1000" data-suffix="+" data-fmt="1">1,000+</b><span>Students</span></div></div>
+    <div class="st"><svg><use href="#i-users"/></svg><div><b data-count="350" data-suffix="+">350+</b><span>Students</span></div></div>
     <div class="st"><svg><use href="#i-cap"/></svg><div><b>3+ Years</b><span>of Academic Excellence</span></div></div>
-    <div class="st"><svg><use href="#i-medal"/></svg><div><b>90%+</b><span>Board Result (10th &amp; 12th)</span></div></div>
+    <div class="st"><svg><use href="#i-medal"/></svg><div><b>100%</b><span>Board Pass Result (10th &amp; 12th)</span></div></div>
     <div class="st"><svg style="width:40px"><use href="#i-g"/></svg><div><b><span data-g="rating">4.9</span>/5</b><span>Google Rating</span></div></div>
     <div class="st"><svg><use href="#i-pin"/></svg><div><b style="font-size:18px">Uttam Nagar, Pune</b><span>(Offline + Digital Learning)</span></div></div>
   </div>
@@ -1069,7 +1074,7 @@ footer a:hover{color:#fff}
 
     <div class="rs rv">
       <h3>🏆 Our Results Speak</h3>
-      <div class="big"><svg viewBox="0 0 30 70"><use href="#i-laurel"/></svg><b>90%+<small>Board Result</small></b><svg viewBox="0 0 30 70" style="transform:scaleX(-1)"><use href="#i-laurel"/></svg></div>
+      <div class="big"><svg viewBox="0 0 30 70"><use href="#i-laurel"/></svg><b>100%<small>Board Pass Result</small></b><svg viewBox="0 0 30 70" style="transform:scaleX(-1)"><use href="#i-laurel"/></svg></div>
       <p>Consistent Performers<br>in SSC &amp; HSC (Science)</p>
       <!-- ✏️ topper face thumbnails: assets/toppers/topper1.jpg … -->
       <div class="faces">
@@ -1209,10 +1214,11 @@ footer a:hover{color:#fff}
     </div>
 
     <div class="res-band rv">
-      <div><b>XX+</b><span>Students scored 90% &amp; above</span></div>
-      <div><b>XX+</b><span>Students scored 80% &amp; above</span></div>
+      <div><b>5</b><span>Students scored 90% &amp; above</span></div>
+      <div><b>25+</b><span>Students scored 80% &amp; above</span></div>
       <div><b>100%</b><span>Students passed the board exam</span></div>
     </div>
+    <p class="res-note rv">Board results of the last 3 years · we keep batches small, so every number is a real student.</p>
   </div>
 </section>
 
@@ -1256,16 +1262,16 @@ footer a:hover{color:#fff}
     <div class="sec-head center rv">
       <span class="eyebrow">Our Faculty</span>
       <h2>Young, Dedicated <span class="u">Mentors</span></h2>
-      <p>A close-knit team of engineers, engineering students and a pre-medical mentor who remember how hard these exams feel — and teach the way they wish they had been taught.</p>
+      <p>A close-knit team of engineers, engineering and medical students who remember how hard these exams feel — and teach the way they wish they had been taught.</p>
     </div>
     <!-- Photos go in assets/faculty/faculty1.jpg … faculty6.jpg (initials show until then) -->
     <div class="fac-grid">
-      <div class="fac rv"><div class="av">VP<img src="assets/faculty/faculty1.jpg" alt="Vishal Prajapati" loading="lazy" onerror="this.remove()"></div><div><h3>Vishal Prajapati</h3><div class="sub">B.Tech · Computer Science (AI)</div><div class="q">Engineer</div></div></div>
-      <div class="fac rv"><div class="av">JS<img src="assets/faculty/faculty2.jpg" alt="Jatin Singh" loading="lazy" onerror="this.remove()"></div><div><h3>Jatin Singh</h3><div class="sub">Mechanical Engineering</div><div class="q">Final year (pursuing)</div></div></div>
-      <div class="fac rv"><div class="av">VB<img src="assets/faculty/faculty3.jpg" alt="Vishal Bhavdane" loading="lazy" onerror="this.remove()"></div><div><h3>Vishal Bhavdane</h3><div class="sub">Computer Science Engineering</div><div class="q">4th year (pursuing)</div></div></div>
-      <div class="fac rv"><div class="av">MP<img src="assets/faculty/faculty4.jpg" alt="Madhu Prajapati" loading="lazy" onerror="this.remove()"></div><div><h3>Madhu Prajapati</h3><div class="sub">Pre-medical</div><div class="q">Pursuing BMS</div></div></div>
-      <div class="fac rv"><div class="av">V<img src="assets/faculty/faculty5.jpg" alt="Vijayasree Ma'am" loading="lazy" onerror="this.remove()"></div><div><h3>Vijayasree Ma'am</h3><div class="sub">AI &amp; Data Science</div><div class="q">Engineer</div></div></div>
-      <div class="fac rv"><div class="av">VS<img src="assets/faculty/faculty6.jpg" alt="Varun Singh" loading="lazy" onerror="this.remove()"></div><div><h3>Varun Singh</h3><div class="sub">Co-Faculty</div><div class="q">Class 12 student</div></div></div>
+      <div class="fac rv"><div class="av">VP<img src="assets/faculty/faculty1.jpg" alt="Vishal Prajapati" loading="lazy" onerror="this.remove()"></div><div><span class="st8 done">Completed</span><h3>Vishal Prajapati</h3><div class="sub">Computer Engineer</div><div class="q">B.Tech Computer Science · AI specialisation</div></div></div>
+      <div class="fac rv"><div class="av">V<img src="assets/faculty/faculty5.jpg" alt="Vijayasree Ma'am" loading="lazy" onerror="this.remove()"></div><div><span class="st8 done">Completed</span><h3>Vijayasree Ma'am</h3><div class="sub">AI &amp; Data Science Engineer</div><div class="q">B.Tech Artificial Intelligence &amp; Data Science</div></div></div>
+      <div class="fac rv"><div class="av">JS<img src="assets/faculty/faculty2.jpg" alt="Jatin Singh" loading="lazy" onerror="this.remove()"></div><div><span class="st8 ing">Pursuing</span><h3>Jatin Singh</h3><div class="sub">Mechanical Engineering</div><div class="q">Final year</div></div></div>
+      <div class="fac rv"><div class="av">VB<img src="assets/faculty/faculty3.jpg" alt="Vishal Bhavdane" loading="lazy" onerror="this.remove()"></div><div><span class="st8 ing">Pursuing</span><h3>Vishal Bhavdane</h3><div class="sub">Computer Engineering</div><div class="q">4th year</div></div></div>
+      <div class="fac rv"><div class="av">MP<img src="assets/faculty/faculty4.jpg" alt="Pre-Dr. Madhu Prajapati" loading="lazy" onerror="this.remove()"></div><div><span class="st8 ing">Pursuing</span><h3>Pre-Dr. Madhu Prajapati</h3><div class="sub">BAMS</div><div class="q">Bachelor of Ayurvedic Medicine &amp; Surgery</div></div></div>
+      <div class="fac rv"><div class="av">VS<img src="assets/faculty/faculty6.jpg" alt="Varun Singh" loading="lazy" onerror="this.remove()"></div><div><span class="st8 co">Student Mentor</span><h3>Varun Singh</h3><div class="sub">Co-Faculty</div><div class="q">Class 12 student · teaching at MindSkyra for 1 year</div></div></div>
     </div>
   </div>
 </section>
@@ -1598,7 +1604,7 @@ footer a:hover{color:#fff}
     demo:"Great! 🎉 Scroll to the 'Book a Free Demo Class' form, or WhatsApp us at +91 70586 23898 — we'll confirm a slot for your child.",
     contact:"📞 +91 70586 23898\n💬 WhatsApp: +91 70586 23898\n📧 support@mindskyra.com\n📍 Uttam Nagar, Pune, Maharashtra",
     dash:"Students can log in at the Student Dashboard (login.html) to see marks, schedule and study material.",
-    faculty:"Our faculty: Vishal Prajapati (B.Tech, Computer Science – AI), Jatin Singh (Mechanical Engineering, final year), Vishal Bhavdane (Computer Science, 4th year), Madhu Prajapati (pre-medical, pursuing BMS), Vijayasree Ma'am (AI & Data Science engineer) and co-faculty Varun Singh. Small batches mean personal attention for every student.",
+    faculty:"Our faculty:\n\n✅ Vishal Prajapati — Computer Engineer (B.Tech CS, AI specialisation)\n✅ Vijayasree Ma\'am — AI & Data Science Engineer\n📘 Jatin Singh — Mechanical Engineering, final year\n📘 Vishal Bhavdane — Computer Engineering, 4th year\n📘 Pre-Dr. Madhu Prajapati — pursuing BAMS\n🤝 Varun Singh — Co-Faculty, Class 12 student, teaching with us for 1 year\n\nSmall batches mean personal attention for every student.",
     def:"I can help with courses, fees, tests, demo classes or contact details. For anything else, WhatsApp us at +91 70586 23898 😊"
   };
   function pick(m){
@@ -1671,8 +1677,7 @@ footer a:hover{color:#fff}
       put(); setTimeout(put, 1600);   // the count-up animation may already be running with the old number
     }
     if (cells[1] && st.years) cells[1].textContent = st.years + '+ Years';
-    if (cells[2] && st.successRate){ cells[2].textContent = st.successRate + '%+'; }
-    var big = $('.rs .big b'); if (big && st.successRate && big.firstChild) big.firstChild.nodeValue = st.successRate + '%+';
+    // Board pass result (100%) is fixed in the HTML — real data, not overridden by admin settings
     if (!window.__gReviewsOn && st.rating){
       $$('[data-g="rating"]').forEach(function(e){ e.textContent = Number(st.rating).toFixed(1); });
       $$('[data-g="stars"]').forEach(function(e){ var n=Math.round(st.rating); e.textContent = '★★★★★'.slice(0,n) + '☆☆☆☆☆'.slice(0,5-n); });
