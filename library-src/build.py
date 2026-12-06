@@ -123,6 +123,26 @@ def rich(t):
     return RICH.sub(r'<\1\2>', E(t))
 
 
+# ── math: $...$ / $$...$$ rendered once per build with KaTeX (node library-src/katex-render.js) ──
+import subprocess
+MATH = re.compile(r'\$\$(.+?)\$\$|\$(.+?)\$', re.S)
+class MathBatch:
+    def __init__(self): self.items = []
+    def fmt(self, t, raw=False):
+        # escape the text parts (unless raw HTML), keep math parts as placeholders
+        out, pos = [], 0
+        for m in MATH.finditer(t):
+            txt = t[pos:m.start()]; out.append(txt if raw else rich(txt))
+            self.items.append(m.group(0)); out.append('\x00%d\x00' % (len(self.items) - 1)); pos = m.end()
+        txt = t[pos:]; out.append(txt if raw else rich(txt))
+        return ''.join(out)
+    def finish(self, html_):
+        if not self.items: return html_
+        done = json.loads(subprocess.run(['node', os.path.join(SRC, 'katex-render.js')], input=json.dumps(self.items),
+                                         capture_output=True, text=True, check=True).stdout)
+        return re.sub('\x00(\\d+)\x00', lambda m: done[int(m.group(1))], html_)
+
+
 # ───────── social preview images (WhatsApp / Facebook thumbnail) ─────────
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 FDIR = os.path.join(SRC, 'fonts')
@@ -184,6 +204,7 @@ urls = [(SITE + '/free-library.html', '0.9')]
 # ───────── practice (PYQ) chapter pages — Class 12 / MHT-CET ─────────
 def build_practice(c, s, ch, ready, idx):
     data = json.load(open(os.path.join(SRC, 'practice', ch['practice']), encoding='utf-8'))
+    mb = MathBatch(); fm = mb.fmt
     lvl = c.get('level', 'Class 12')
     url = chapter_url(c, s, ch)
     total = data['total']; topics = data['topics']
@@ -194,18 +215,22 @@ def build_practice(c, s, ch, ready, idx):
     toc += '<li><a href="#result"><span>Your result</span></a></li>'
     secs, qn = '', 0
     for ti, t in enumerate(topics):
-        fc = ''.join(f'<div class="fcard"><small>{E(a)}</small><b>{rich(b)}</b></div>' for a, b in t['formulas'])
+        latex = data.get('math', False)   # True when formulas are written in LaTeX
+        fc = ''.join(f'<div class="fcard"><small>{E(a)}</small><div class="fm">{fm("$$" + b + "$$") if latex else rich(b)}</div></div>' for a, b in t['formulas'])
         qh = ''
         for q in t['qs']:
             qn += 1
-            opts = ''.join(f'<button class="opt" type="button" aria-pressed="false"><span class="l">{"ABCD"[i]}</span><span>{rich(o)}</span></button>' for i, o in enumerate(q['o']))
+            opts = ''.join(f'<button class="opt" type="button" aria-pressed="false"><span class="l">{"ABCD"[i]}</span><span class="ot">{fm(o)}</span></button>' for i, o in enumerate(q['o']))
+            exp = q['exp']
+            exp_html = (f'<p class="exp">{fm(exp)}</p>' if isinstance(exp, str) else
+                        '<div class="exp"><ol class="steps">' + ''.join(f'<li>{fm(x)}</li>' for x in exp) + '</ol></div>')
             pr = ' pr' if q['tag'].startswith('Practice') else ''
             qh += (f'<div class="qc" id="q{qn}" data-a="{q["a"]}" data-n="{qn}"><div class="qtop"><span class="qn">Q{qn}</span><span class="src{pr}">{E(q["tag"])}</span></div>'
-                   f'<p class="qt">{rich(q["q"])}</p><div class="opts" role="group" aria-label="Options for question {qn}">{opts}</div>'
-                   f'<div class="fb" aria-live="polite"><div class="msg"></div><p class="exp">{rich(q["exp"])}</p><button class="again" type="button">↺ Try this question again</button></div></div>')
-        tip = f'<div class="tip"><i>💡</i><div><b>CET tip:</b> {rich(t["tip"])}</div></div>' if t.get('tip') else ''
+                   f'<p class="qt">{fm(q["q"])}</p><div class="opts" role="group" aria-label="Options for question {qn}">{opts}</div>'
+                   f'<div class="fb" aria-live="polite"><div class="msg"></div><div class="exl">Explanation</div>{exp_html}<button class="again" type="button">↺ Try this question again</button></div></div>')
+        tip = f'<div class="tip"><i>💡</i><div><b>CET tip:</b> {fm(t["tip"])}</div></div>' if t.get('tip') else ''
         secs += (f'<section class="topic" id="{t["id"]}" data-title="{E(t["title"])}"><div class="thead"><span class="tn">Topic {ti + 1}</span><h2>{E(t["title"])}</h2><span class="cnt">{len(t["qs"])} questions</span></div>'
-                 f'<h3 class="sub-h">Concept in short</h3><div class="notes">{t["notes"]}</div>'
+                 f'<h3 class="sub-h">Concept in short</h3><div class="notes">{fm(t["notes"], raw=True)}</div>'
                  f'<h3 class="sub-h">Formulas to remember</h3><div class="fgrid">{fc}</div>{tip}'
                  f'<h3 class="sub-h">MHT-CET previous year questions</h3>{qh}<div class="tscore" role="status"></div></section>')
     prev_ = ready[idx - 1] if idx > 0 else None
@@ -265,8 +290,10 @@ def build_practice(c, s, ch, ready, idx):
                 "teaches": ch['title'], "dateModified": TODAY, "provider": ORG, "publisher": ORG}]
     out = os.path.join(ROOT, chapter_url(c, s, ch, False).lstrip('/'))
     os.makedirs(os.path.dirname(out), exist_ok=True)
+    body = mb.finish(body)
+    katex_css = '<link rel="stylesheet" href="/free-library/katex/katex.min.css">\n' if mb.items else ''
     open(out, 'w', encoding='utf-8').write(page(title, ch['description'], ch['keywords'], url, body, schemas, 'article', og,
-                                                '<link rel="stylesheet" href="/free-library/practice.css">\n', 'pq'))
+                                                katex_css + '<link rel="stylesheet" href="/free-library/practice.css">\n', 'pq'))
     urls.append((url, '0.8'))
     print('practice ', out.replace(ROOT, ''))
 

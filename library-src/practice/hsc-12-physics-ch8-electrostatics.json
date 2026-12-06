@@ -1,0 +1,1862 @@
+{
+ "chapter": "Electrostatics",
+ "math": true,
+ "total": 99,
+ "topics": [
+  {
+   "id": "coulombs-law",
+   "title": "Electric Charge & Coulomb’s Law",
+   "notes": "<p>Like charges repel and unlike charges attract. Charge is <b>quantised</b> ($q = ne$) and <b>conserved</b>. The force between two point charges acts along the line joining them and follows an inverse-square law.</p>\n<p>In a medium of dielectric constant $K$, the force becomes $K$ times smaller than in air.</p>",
+   "formulas": [
+    [
+     "Coulomb’s law (air)",
+     "F=\\dfrac{1}{4\\pi\\varepsilon_0}\\,\\dfrac{q_1q_2}{r^2}"
+    ],
+    [
+     "Constant",
+     "k=\\dfrac{1}{4\\pi\\varepsilon_0}=9\\times10^{9}\\ \\text{N m}^2/\\text{C}^2"
+    ],
+    [
+     "In a medium",
+     "F_m=\\dfrac{F_{\\text{air}}}{K}"
+    ],
+    [
+     "Same force in a medium",
+     "r_m=\\dfrac{r}{\\sqrt K}"
+    ],
+    [
+     "Quantisation",
+     "q=ne,\\quad e=1.6\\times10^{-19}\\ \\text{C}"
+    ],
+    [
+     "Touching identical spheres",
+     "q_{\\text{each}}=\\dfrac{q_1+q_2}{2}"
+    ]
+   ],
+   "tip": "In ‘touching spheres’ questions, share the charge step by step. In ‘equilibrium’ questions, the third charge sits nearer the smaller charge.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M)",
+     "q": "The force between two point charges is $F$. If one charge is doubled and the distance between them is halved, the new force is",
+     "o": [
+      "$16F$",
+      "$2F$",
+      "$4F$",
+      "$8F$"
+     ],
+     "a": 3,
+     "exp": [
+      "$F\\propto \\dfrac{q_1q_2}{r^2}$",
+      "New force $=F\\times\\dfrac{2}{(1/2)^2}=F\\times 2\\times4=8F$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 3 May (M)",
+     "q": "Two charges kept at distance $r$ in air exert force $F$. They are placed in a medium of dielectric constant $K$. To get the same force $F$, their separation must be",
+     "o": [
+      "$Kr$",
+      "$\\dfrac{r}{\\sqrt K}$",
+      "$r\\sqrt K$",
+      "$\\dfrac{r}{K}$"
+     ],
+     "a": 1,
+     "exp": [
+      "In the medium, $F=\\dfrac{kq_1q_2}{K\\,r_m^2}$",
+      "Equating with $\\dfrac{kq_1q_2}{r^2}$ gives $r_m^2=\\dfrac{r^2}{K}$, so $r_m=\\dfrac{r}{\\sqrt K}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 8 Aug (M)",
+     "q": "The force between two charges is $80\\ \\text{N}$ in air and $20\\ \\text{N}$ in a medium, at the same distance. The relative permittivity of the medium is",
+     "o": [
+      "$16$",
+      "$\\dfrac14$",
+      "$2$",
+      "$4$"
+     ],
+     "a": 3,
+     "exp": [
+      "$K=\\dfrac{F_{\\text{air}}}{F_{\\text{medium}}}=\\dfrac{80}{20}=4$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 7 Aug (E)",
+     "q": "Two identical metal spheres A and B, each with charge $q$, repel with force $F$. A third identical uncharged sphere C touches A, then B, and is removed. The new force between A and B is",
+     "o": [
+      "$\\dfrac{F}{4}$",
+      "$\\dfrac{3F}{4}$",
+      "$\\dfrac{F}{2}$",
+      "$\\dfrac{3F}{8}$"
+     ],
+     "a": 3,
+     "exp": [
+      "C touches A: both get $\\dfrac{q}{2}$",
+      "C touches B: both get $\\dfrac{1}{2}\\left(\\dfrac q2+q\\right)=\\dfrac{3q}{4}$",
+      "New force $\\propto \\dfrac q2\\times\\dfrac{3q}{4}=\\dfrac38 q^2$, so $F'=\\dfrac{3F}{8}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 23 Sep (M)",
+     "q": "In a hydrogen atom the electron is $0.53\\ \\text{Å}$ from the proton. The electrostatic force between them is about",
+     "o": [
+      "$4.1\\times10^{-8}\\ \\text{N}$",
+      "$8.2\\times10^{-8}\\ \\text{N}$",
+      "$2.3\\times10^{-8}\\ \\text{N}$",
+      "$8.2\\times10^{-10}\\ \\text{N}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$F=\\dfrac{ke^2}{r^2}=\\dfrac{9\\times10^{9}\\times(1.6\\times10^{-19})^2}{(0.53\\times10^{-10})^2}$",
+      "$F=\\dfrac{2.304\\times10^{-28}}{2.81\\times10^{-21}}\\approx 8.2\\times10^{-8}\\ \\text{N}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 21 Sep (E)",
+     "q": "A polythene piece rubbed with wool gets a charge of $-3.2\\times10^{-7}\\ \\text{C}$. The number of electrons transferred to it is",
+     "o": [
+      "$2\\times10^{12}$",
+      "$2\\times10^{11}$",
+      "$5\\times10^{12}$",
+      "$3.2\\times10^{12}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$n=\\dfrac{q}{e}=\\dfrac{3.2\\times10^{-7}}{1.6\\times10^{-19}}=2\\times10^{12}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 11 Aug (M)",
+     "q": "Charges $+q$ and $+4q$ are fixed a distance $d$ apart. A third charge placed on the line joining them is in equilibrium. It must be at",
+     "o": [
+      "$\\dfrac d3$ from $+4q$",
+      "$\\dfrac d2$ from each",
+      "$\\dfrac d3$ from $+q$",
+      "$\\dfrac{2d}{3}$ from $+q$"
+     ],
+     "a": 2,
+     "exp": [
+      "Let the distance from $+q$ be $x$. Forces balance: $\\dfrac{q}{x^2}=\\dfrac{4q}{(d-x)^2}$",
+      "$d-x=2x\\Rightarrow x=\\dfrac d3$ (nearer the smaller charge)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 22 Sep (M)",
+     "q": "Two equal charges $Q$ are separated by distance $r$. A charge $q$ is placed at the midpoint so that the whole system is in equilibrium. Then $q$ is",
+     "o": [
+      "$+\\dfrac Q4$",
+      "$-\\dfrac Q8$",
+      "$-\\dfrac Q4$",
+      "$-\\dfrac Q2$"
+     ],
+     "a": 2,
+     "exp": [
+      "For the end charge: $\\dfrac{kQ\\cdot Q}{r^2}+\\dfrac{kQ\\cdot q}{(r/2)^2}=0$",
+      "$Q+4q=0\\Rightarrow q=-\\dfrac Q4$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "electric-field",
+   "title": "Electric Field & Field Lines",
+   "notes": "<p>The <b>electric field</b> at a point is the force on a unit positive test charge: $\\vec E=\\vec F/q_0$. Its SI unit is N/C (or V/m).</p>\n<p><b>Field lines</b> start on positive charges and end on negative charges, never cross each other, never form closed loops, and are crowded where the field is strong.</p>",
+   "formulas": [
+    [
+     "Field of a point charge",
+     "E=\\dfrac{1}{4\\pi\\varepsilon_0}\\,\\dfrac{q}{r^2}"
+    ],
+    [
+     "Force on a charge",
+     "\\vec F=q\\vec E,\\quad a=\\dfrac{qE}{m}"
+    ],
+    [
+     "Uniform field between plates",
+     "E=\\dfrac{V}{d}"
+    ],
+    [
+     "Ring / arc of charge",
+     "E_{\\text{semicircle}}=\\dfrac{2k\\lambda}{R}=\\dfrac{\\lambda}{2\\pi\\varepsilon_0R}"
+    ],
+    [
+     "Charged bob in horizontal field",
+     "g_{\\text{eff}}=\\sqrt{g^2+\\left(\\dfrac{qE}{m}\\right)^2}"
+    ]
+   ],
+   "tip": "Zero-field point: for like charges it lies <b>between</b> them, nearer the smaller one; for unlike charges it lies <b>outside</b>, beyond the smaller one.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "An electron and a proton are placed in the same uniform electric field. The ratio of their accelerations $a_e : a_p$ is about",
+     "o": [
+      "$1836 : 1$",
+      "$1 : 1$",
+      "$43 : 1$",
+      "$1 : 1836$"
+     ],
+     "a": 0,
+     "exp": [
+      "Same charge magnitude, so same force $eE$",
+      "$a=\\dfrac{eE}{m}\\Rightarrow \\dfrac{a_e}{a_p}=\\dfrac{m_p}{m_e}\\approx1836$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (M)",
+     "q": "Charges $+q$ and $+4q$ are at $x=0$ and $x=3\\ \\text{m}$. The electric field is zero at",
+     "o": [
+      "$x=1.5\\ \\text{m}$",
+      "$x=0.75\\ \\text{m}$",
+      "$x=2\\ \\text{m}$",
+      "$x=1\\ \\text{m}$"
+     ],
+     "a": 3,
+     "exp": [
+      "Between like charges: $\\dfrac{q}{x^2}=\\dfrac{4q}{(3-x)^2}$",
+      "$3-x=2x\\Rightarrow x=1\\ \\text{m}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 9 May (E)",
+     "q": "Three equal charges $q$ are placed at the corners of an equilateral triangle. The electric field at its centroid is",
+     "o": [
+      "$\\dfrac{kq}{r^2}$",
+      "$\\dfrac{\\sqrt3\\,kq}{r^2}$",
+      "zero",
+      "$\\dfrac{3kq}{r^2}$"
+     ],
+     "a": 2,
+     "exp": [
+      "The three fields have equal size and are $120^\\circ$ apart",
+      "Their vector sum is zero"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (M)",
+     "q": "Which of the following is <b>not</b> a property of electric field lines?",
+     "o": [
+      "They start on positive and end on negative charges",
+      "They form closed loops",
+      "They are crowded where the field is strong",
+      "They never intersect each other"
+     ],
+     "a": 1,
+     "exp": [
+      "Electrostatic field lines start and end on charges, so they never form closed loops",
+      "(Magnetic field lines do form closed loops.)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (M)",
+     "q": "A thin wire bent into a semicircle of radius $R$ carries uniform linear charge density $\\lambda$. The field at the centre is",
+     "o": [
+      "zero",
+      "$\\dfrac{\\lambda}{2\\pi\\varepsilon_0 R}$",
+      "$\\dfrac{\\lambda}{\\pi\\varepsilon_0 R}$",
+      "$\\dfrac{\\lambda}{4\\pi\\varepsilon_0 R}$"
+     ],
+     "a": 1,
+     "exp": [
+      "Components along the diameter cancel; the perpendicular parts add",
+      "$E=\\dfrac{2k\\lambda}{R}=\\dfrac{\\lambda}{2\\pi\\varepsilon_0R}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 11 May (M)",
+     "q": "A simple pendulum of length $l$ has a bob of mass $m$ and charge $q$. It swings in a uniform horizontal electric field $E$. Its period is",
+     "o": [
+      "$2\\pi\\sqrt{\\dfrac lg}$",
+      "$2\\pi\\sqrt{\\dfrac{l}{g-qE/m}}$",
+      "$2\\pi\\sqrt{\\dfrac{l}{g+qE/m}}$",
+      "$2\\pi\\sqrt{\\dfrac{l}{\\sqrt{g^2+(qE/m)^2}}}$"
+     ],
+     "a": 3,
+     "exp": [
+      "Gravity ($g$, down) and electric force ($qE/m$, sideways) are perpendicular",
+      "$g_{\\text{eff}}=\\sqrt{g^2+(qE/m)^2}$ and $T=2\\pi\\sqrt{l/g_{\\text{eff}}}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (M)",
+     "q": "A particle carrying charge $1.6\\times10^{-19}\\ \\text{C}$ stays suspended between two horizontal plates $8\\ \\text{cm}$ apart with $980\\ \\text{V}$ across them. Its mass is about $(g=9.8\\ \\text{m/s}^2)$",
+     "o": [
+      "$1.6\\times10^{-16}\\ \\text{kg}$",
+      "$2\\times10^{-14}\\ \\text{kg}$",
+      "$2\\times10^{-16}\\ \\text{kg}$",
+      "$5\\times10^{-17}\\ \\text{kg}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$E=\\dfrac Vd=\\dfrac{980}{0.08}=12250\\ \\text{V/m}$",
+      "$qE=mg\\Rightarrow m=\\dfrac{1.6\\times10^{-19}\\times12250}{9.8}=2\\times10^{-16}\\ \\text{kg}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 8 Aug (E)",
+     "q": "A particle of mass $m$ and charge $q$ is between two parallel plates with potential difference $V$ and separation $d$. Its acceleration is",
+     "o": [
+      "$\\dfrac{qV}{md}$",
+      "$\\dfrac{qd}{mV}$",
+      "$\\dfrac{qVd}{m}$",
+      "$\\dfrac{mV}{qd}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$E=\\dfrac Vd$ and $F=qE$",
+      "$a=\\dfrac Fm=\\dfrac{qV}{md}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gauss-law",
+   "title": "Electric Flux & Gauss’s Law",
+   "notes": "<p><b>Electric flux</b> measures how many field lines pass through a surface: $\\phi=\\vec E\\cdot\\vec A=EA\\cos\\theta$.</p>\n<p><b>Gauss’s law:</b> the total flux through any closed surface equals the enclosed charge divided by $\\varepsilon_0$. It does <b>not</b> depend on the size or shape of the surface, or on charges outside it.</p>",
+   "formulas": [
+    [
+     "Flux through a flat area",
+     "\\phi=EA\\cos\\theta"
+    ],
+    [
+     "Gauss’s law",
+     "\\oint \\vec E\\cdot d\\vec A=\\dfrac{q_{\\text{in}}}{\\varepsilon_0}"
+    ],
+    [
+     "Charge at centre of a cube",
+     "\\phi_{\\text{one face}}=\\dfrac{q}{6\\varepsilon_0}"
+    ],
+    [
+     "Charge at a corner of a cube",
+     "\\phi_{\\text{cube}}=\\dfrac{q}{8\\varepsilon_0}"
+    ],
+    [
+     "Unit of flux",
+     "\\text{N m}^2/\\text{C}\\ \\ \\text{or}\\ \\ \\text{V m}"
+    ],
+    [
+     "Permittivity of free space",
+     "\\varepsilon_0=8.85\\times10^{-12}\\ \\text{C}^2/\\text{N m}^2"
+    ]
+   ],
+   "tip": "Flux through a closed surface never depends on its size or shape. If a question changes only the radius, the answer is “no change”.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (E)",
+     "q": "A charge $q$ is at the centre of a cube. The flux through two opposite faces together is",
+     "o": [
+      "$\\dfrac{q}{6\\varepsilon_0}$",
+      "$\\dfrac{q}{3\\varepsilon_0}$",
+      "$\\dfrac{q}{\\varepsilon_0}$",
+      "$\\dfrac{2q}{\\varepsilon_0}$"
+     ],
+     "a": 1,
+     "exp": [
+      "Total flux $=\\dfrac{q}{\\varepsilon_0}$, shared equally by 6 faces",
+      "Two faces: $2\\times\\dfrac{q}{6\\varepsilon_0}=\\dfrac{q}{3\\varepsilon_0}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2007",
+     "q": "A charge $q$ is placed at one corner of a cube. The total flux through the cube is",
+     "o": [
+      "$\\dfrac{q}{6\\varepsilon_0}$",
+      "$\\dfrac{q}{24\\varepsilon_0}$",
+      "$\\dfrac{q}{\\varepsilon_0}$",
+      "$\\dfrac{q}{8\\varepsilon_0}$"
+     ],
+     "a": 3,
+     "exp": [
+      "8 such cubes would surround the corner completely",
+      "So one cube gets $\\dfrac18\\cdot\\dfrac{q}{\\varepsilon_0}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 9 May (E)",
+     "q": "A point charge is at the centre of a spherical Gaussian surface. If the radius of the sphere is doubled, the flux through it",
+     "o": [
+      "becomes half",
+      "becomes double",
+      "becomes four times",
+      "remains the same"
+     ],
+     "a": 3,
+     "exp": [
+      "Flux $=\\dfrac{q_{\\text{in}}}{\\varepsilon_0}$ depends only on the enclosed charge, not on the size of the surface"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 7 Aug (M)",
+     "q": "A charge $q$ is at the centre of a balloon. As the balloon is blown up (still enclosing the charge), the total flux through its surface",
+     "o": [
+      "decreases",
+      "becomes zero",
+      "stays $\\dfrac{q}{\\varepsilon_0}$",
+      "increases"
+     ],
+     "a": 2,
+     "exp": [
+      "The enclosed charge does not change",
+      "So by Gauss’s law the flux stays $q/\\varepsilon_0$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 9 May (M)",
+     "q": "The flux entering a closed surface is $8000\\ \\text{V m}$ and the flux leaving it is $4000\\ \\text{V m}$. The charge enclosed is $(\\varepsilon_0=8.85\\times10^{-12})$",
+     "o": [
+      "$+1.06\\times10^{-7}\\ \\text{C}$",
+      "$-3.54\\times10^{-8}\\ \\text{C}$",
+      "$+3.54\\times10^{-8}\\ \\text{C}$",
+      "$-1.06\\times10^{-7}\\ \\text{C}$"
+     ],
+     "a": 1,
+     "exp": [
+      "Net outward flux $=4000-8000=-4000\\ \\text{V m}$",
+      "$q=\\varepsilon_0\\phi=8.85\\times10^{-12}\\times(-4000)=-3.54\\times10^{-8}\\ \\text{C}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "A uniform field of $200\\ \\text{N/C}$ passes through a square of side $10\\ \\text{cm}$. The normal to the square makes $60^\\circ$ with the field. The flux through the square is",
+     "o": [
+      "$2\\ \\text{N m}^2/\\text{C}$",
+      "zero",
+      "$1\\ \\text{N m}^2/\\text{C}$",
+      "$\\sqrt3\\ \\text{N m}^2/\\text{C}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$A=(0.1)^2=0.01\\ \\text{m}^2$",
+      "$\\phi=EA\\cos60^\\circ=200\\times0.01\\times\\dfrac12=1\\ \\text{N m}^2/\\text{C}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 5 Aug (M)",
+     "q": "A hollow cylinder is placed in a uniform field parallel to its axis. The flux through its curved surface is",
+     "o": [
+      "$2\\pi RLE$",
+      "zero",
+      "$2\\pi R^2E$",
+      "$\\pi R^2E$"
+     ],
+     "a": 1,
+     "exp": [
+      "On the curved surface, the area vector is perpendicular to $\\vec E$",
+      "$\\cos90^\\circ=0$, so the flux is zero"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (E)",
+     "q": "A sphere of diameter $3.5\\ \\text{cm}$ carries charge $8.85\\ \\mu\\text{C}$. The total flux coming out of its surface is",
+     "o": [
+      "$10^{5}\\ \\text{N m}^2/\\text{C}$",
+      "$10^{-6}\\ \\text{N m}^2/\\text{C}$",
+      "$3.5\\times10^{6}\\ \\text{N m}^2/\\text{C}$",
+      "$10^{6}\\ \\text{N m}^2/\\text{C}$"
+     ],
+     "a": 3,
+     "exp": [
+      "The size of the sphere does not matter",
+      "$\\phi=\\dfrac{q}{\\varepsilon_0}=\\dfrac{8.85\\times10^{-6}}{8.85\\times10^{-12}}=10^{6}\\ \\text{N m}^2/\\text{C}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gauss-applications",
+   "title": "Applications of Gauss’s Law",
+   "notes": "<p>Gauss’s law quickly gives the field of symmetric charge distributions:</p>\n<ul><li><b>Infinite line</b> of charge: field falls as $1/r$.</li><li><b>Infinite plane sheet</b>: field is the same at every distance.</li>\n<li><b>Charged spherical shell / conductor</b>: zero inside; outside it behaves like a point charge at the centre.</li>\n<li><b>Uniformly charged solid sphere</b>: field grows as $r$ inside, falls as $1/r^2$ outside.</li></ul>",
+   "formulas": [
+    [
+     "Infinite line charge",
+     "E=\\dfrac{\\lambda}{2\\pi\\varepsilon_0 r}"
+    ],
+    [
+     "Infinite plane sheet",
+     "E=\\dfrac{\\sigma}{2\\varepsilon_0}"
+    ],
+    [
+     "Just outside a conductor",
+     "E=\\dfrac{\\sigma}{\\varepsilon_0}"
+    ],
+    [
+     "Shell / conducting sphere",
+     "E_{\\text{in}}=0,\\quad E_{\\text{out}}=\\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{Q}{r^2}"
+    ],
+    [
+     "Solid sphere (volume charge)",
+     "E_{\\text{in}}=\\dfrac{\\rho r}{3\\varepsilon_0},\\quad E_{\\text{surface}}=\\dfrac{\\rho R}{3\\varepsilon_0}"
+    ],
+    [
+     "Sphere in terms of σ",
+     "E=\\dfrac{\\sigma R^2}{\\varepsilon_0 r^2}\\ \\ (r\\ge R)"
+    ]
+   ],
+   "tip": "Sheet: $\\sigma/2\\varepsilon_0$. Conductor surface: $\\sigma/\\varepsilon_0$. Mixing these two up is the most common mistake.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2018",
+     "q": "The field due to a uniformly charged infinite thin sheet (surface density $\\sigma$) at distance $r$ from it is",
+     "o": [
+      "$\\dfrac{\\sigma}{2\\varepsilon_0 r^2}$",
+      "$\\dfrac{\\sigma}{2\\varepsilon_0 r}$",
+      "$\\dfrac{\\sigma}{\\varepsilon_0}$, independent of $r$",
+      "$\\dfrac{\\sigma}{2\\varepsilon_0}$, independent of $r$"
+     ],
+     "a": 3,
+     "exp": [
+      "Gauss’s law with a cylinder through the sheet: $2EA=\\dfrac{\\sigma A}{\\varepsilon_0}$",
+      "$E=\\dfrac{\\sigma}{2\\varepsilon_0}$ — the distance cancels out"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (E)",
+     "q": "For the same surface charge density, the ratio of the field just outside a charged conductor to that near an infinite charged sheet is",
+     "o": [
+      "$1 : 1$",
+      "$4 : 1$",
+      "$2 : 1$",
+      "$1 : 2$"
+     ],
+     "a": 2,
+     "exp": [
+      "Conductor: $\\dfrac{\\sigma}{\\varepsilon_0}$. Sheet: $\\dfrac{\\sigma}{2\\varepsilon_0}$",
+      "Ratio $=2:1$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 21 Sep (E)",
+     "q": "A hollow charged sphere of radius $r$ has field $E$ at its surface. The field at a distance $3r$ from its centre is",
+     "o": [
+      "$\\dfrac E9$",
+      "$3E$",
+      "zero",
+      "$\\dfrac E3$"
+     ],
+     "a": 0,
+     "exp": [
+      "Outside, $E\\propto\\dfrac{1}{r^2}$",
+      "At $3r$: $E\\times\\dfrac{1}{3^2}=\\dfrac E9$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (E)",
+     "q": "A long straight wire produces a field of $9\\times10^{4}\\ \\text{N/C}$ at $2\\ \\text{cm}$ from it. The linear charge density is",
+     "o": [
+      "$2\\times10^{-7}\\ \\text{C/m}$",
+      "$5\\times10^{-8}\\ \\text{C/m}$",
+      "$1\\times10^{-7}\\ \\text{C/m}$",
+      "$1\\times10^{-6}\\ \\text{C/m}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$E=\\dfrac{2k\\lambda}{r}\\Rightarrow\\lambda=\\dfrac{Er}{2k}$",
+      "$\\lambda=\\dfrac{9\\times10^{4}\\times0.02}{2\\times9\\times10^{9}}=1\\times10^{-7}\\ \\text{C/m}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (M)",
+     "q": "A solid non-conducting sphere of radius $R$ has uniform volume charge density $\\rho$. The field at its surface is",
+     "o": [
+      "$\\dfrac{\\rho R^2}{3\\varepsilon_0}$",
+      "$\\dfrac{\\rho R}{\\varepsilon_0}$",
+      "$\\dfrac{\\rho R}{3\\varepsilon_0}$",
+      "zero"
+     ],
+     "a": 2,
+     "exp": [
+      "$Q=\\rho\\cdot\\dfrac43\\pi R^3$ and $E=\\dfrac{Q}{4\\pi\\varepsilon_0R^2}$",
+      "$E=\\dfrac{\\rho R}{3\\varepsilon_0}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (M)",
+     "q": "Inside a long uniformly charged solid cylinder, the field at distance $r$ from the axis is proportional to",
+     "o": [
+      "$r^2$",
+      "$\\dfrac1{r^2}$",
+      "$r$",
+      "$\\dfrac1r$"
+     ],
+     "a": 2,
+     "exp": [
+      "Charge inside a Gaussian cylinder of radius $r$: $\\rho\\pi r^2L$",
+      "$E(2\\pi rL)=\\dfrac{\\rho\\pi r^2L}{\\varepsilon_0}\\Rightarrow E=\\dfrac{\\rho r}{2\\varepsilon_0}\\propto r$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (M)",
+     "q": "A conducting sphere of radius $R$ carries charge $Q$. At its centre, the electric field and potential are",
+     "o": [
+      "$E=0,\\ V=\\dfrac{Q}{4\\pi\\varepsilon_0R}$",
+      "$E=\\dfrac{Q}{4\\pi\\varepsilon_0R^2},\\ V=0$",
+      "$E=0,\\ V=0$",
+      "$E=\\dfrac{Q}{4\\pi\\varepsilon_0R^2},\\ V=\\dfrac{Q}{4\\pi\\varepsilon_0R}$"
+     ],
+     "a": 0,
+     "exp": [
+      "Field inside a conductor is zero",
+      "So the potential inside equals the surface potential $\\dfrac{kQ}{R}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 16 Oct (M)",
+     "q": "A charged sphere of radius $R$ produces field $E$ at distance $r$ from its centre ($r>R$). Its surface charge density is",
+     "o": [
+      "$\\dfrac{\\varepsilon_0 E R^2}{r^2}$",
+      "$\\varepsilon_0E$",
+      "$\\dfrac{\\varepsilon_0 E r^2}{R^2}$",
+      "$\\dfrac{E r^2}{\\varepsilon_0R^2}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$E=\\dfrac{\\sigma\\cdot4\\pi R^2}{4\\pi\\varepsilon_0r^2}=\\dfrac{\\sigma R^2}{\\varepsilon_0r^2}$",
+      "$\\sigma=\\dfrac{\\varepsilon_0Er^2}{R^2}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "potential",
+   "title": "Electric Potential & Potential Difference",
+   "notes": "<p><b>Potential</b> at a point is the work done per unit charge to bring a positive test charge from infinity to that point. It is a <b>scalar</b>, so potentials from several charges simply add (with sign).</p>\n<p>No work is done in moving a charge along an <b>equipotential surface</b>. The field points from higher to lower potential: $E=-\\dfrac{dV}{dr}$.</p>",
+   "formulas": [
+    [
+     "Point charge",
+     "V=\\dfrac{1}{4\\pi\\varepsilon_0}\\,\\dfrac{q}{r}"
+    ],
+    [
+     "Work by external agent",
+     "W=q\\,(V_B-V_A)"
+    ],
+    [
+     "Field from potential",
+     "E_x=-\\dfrac{\\partial V}{\\partial x},\\ E_y=-\\dfrac{\\partial V}{\\partial y}"
+    ],
+    [
+     "Uniform field",
+     "V_A-V_B=E\\,d"
+    ],
+    [
+     "n drops combine into one",
+     "V_{\\text{big}}=n^{2/3}V,\\quad q_{\\text{big}}=nq"
+    ]
+   ],
+   "tip": "Potential is a scalar: add with signs, no vectors needed. Field is a vector: always check directions.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (E)",
+     "q": "27 identical charged drops, each at potential $V$, combine into one big drop. The potential of the big drop is",
+     "o": [
+      "$27V$",
+      "$3V$",
+      "$V$",
+      "$9V$"
+     ],
+     "a": 3,
+     "exp": [
+      "Charge becomes $27q$; volume $\\times27$ means radius $\\times3$",
+      "$V_{\\text{big}}=\\dfrac{k(27q)}{3r}=9V$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (M)",
+     "q": "$n$ identical drops, each at potential $V$, merge into a single drop. Its potential is",
+     "o": [
+      "$nV$",
+      "$n^{2/3}V$",
+      "$n^{1/3}V$",
+      "$n^{4/3}V$"
+     ],
+     "a": 1,
+     "exp": [
+      "Charge $\\times n$, radius $\\times n^{1/3}$",
+      "$V\\propto\\dfrac qr\\Rightarrow V_{\\text{big}}=\\dfrac{n}{n^{1/3}}V=n^{2/3}V$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (M)",
+     "q": "Charges of $1\\ \\mu\\text{C}$ each are placed at the six corners of a regular hexagon of side $6\\ \\text{cm}$. The potential at its centre is",
+     "o": [
+      "$5.4\\times10^{5}\\ \\text{V}$",
+      "$1.5\\times10^{5}\\ \\text{V}$",
+      "zero",
+      "$9\\times10^{5}\\ \\text{V}$"
+     ],
+     "a": 3,
+     "exp": [
+      "Each corner is $6\\ \\text{cm}$ from the centre",
+      "$V=6\\times\\dfrac{kq}{a}=6\\times\\dfrac{9\\times10^{9}\\times10^{-6}}{0.06}=9\\times10^{5}\\ \\text{V}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (M)",
+     "q": "Two charges, each $-q$, are a distance $d$ apart. The potential at the midpoint is",
+     "o": [
+      "$-\\dfrac{q}{4\\pi\\varepsilon_0 d}$",
+      "zero",
+      "$-\\dfrac{q}{2\\pi\\varepsilon_0 d}$",
+      "$-\\dfrac{q}{\\pi\\varepsilon_0 d}$"
+     ],
+     "a": 3,
+     "exp": [
+      "Each is at $d/2$: $V=2\\times\\dfrac{k(-q)}{d/2}=-\\dfrac{4kq}{d}$",
+      "$-\\dfrac{4q}{4\\pi\\varepsilon_0d}=-\\dfrac{q}{\\pi\\varepsilon_0d}$ (potentials add — they do not cancel)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (E)",
+     "q": "Charges $+2\\ \\mu\\text{C}$ at A and $-1\\ \\mu\\text{C}$ at B are $1\\ \\text{m}$ apart. The point between them where the potential is zero is at a distance from A of",
+     "o": [
+      "$\\dfrac23\\ \\text{m}$",
+      "$\\dfrac12\\ \\text{m}$",
+      "$\\dfrac13\\ \\text{m}$",
+      "$\\dfrac34\\ \\text{m}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\dfrac{k(2)}{x}+\\dfrac{k(-1)}{1-x}=0$",
+      "$2(1-x)=x\\Rightarrow x=\\dfrac23\\ \\text{m}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 2 May (M)",
+     "q": "The work done in moving a $2\\ \\mu\\text{C}$ charge from a point at $10\\ \\text{V}$ to a point at $60\\ \\text{V}$ is",
+     "o": [
+      "$5\\times10^{-5}\\ \\text{J}$",
+      "$1.2\\times10^{-4}\\ \\text{J}$",
+      "$2\\times10^{-5}\\ \\text{J}$",
+      "$1\\times10^{-4}\\ \\text{J}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$W=q(V_B-V_A)=2\\times10^{-6}\\times(60-10)=1\\times10^{-4}\\ \\text{J}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (E)",
+     "q": "The potential in a region is $V=5x^2+10y$ volt ($x,y$ in metre). The magnitude of the field at $(1,\\,1)$ is",
+     "o": [
+      "$10\\sqrt2\\ \\text{V/m}$",
+      "$15\\ \\text{V/m}$",
+      "$20\\ \\text{V/m}$",
+      "$10\\ \\text{V/m}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$E_x=-\\dfrac{\\partial V}{\\partial x}=-10x=-10$, $\\ E_y=-\\dfrac{\\partial V}{\\partial y}=-10$",
+      "$|E|=\\sqrt{10^2+10^2}=10\\sqrt2\\ \\text{V/m}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 4 May (E)",
+     "q": "A charge $Q$ is at the centre of a square. The work done in carrying a charge $q$ from one corner to the opposite corner is",
+     "o": [
+      "zero",
+      "$\\dfrac{kQq}{a}$",
+      "$\\dfrac{kQq}{\\sqrt2\\,a}$",
+      "$\\dfrac{2kQq}{a}$"
+     ],
+     "a": 0,
+     "exp": [
+      "All corners are at the same distance from $Q$, so they have the same potential",
+      "$W=q\\,\\Delta V=0$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (E)",
+     "q": "The work done in moving a charge along an equipotential surface is",
+     "o": [
+      "zero",
+      "always negative",
+      "always positive",
+      "equal to $qV$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\Delta V=0$ along an equipotential, so $W=q\\Delta V=0$",
+      "The field is perpendicular to the surface, so the force does no work"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 24 Sep (M)",
+     "q": "In a uniform field of $100\\ \\text{V/m}$ along the $x$-axis, point A is at $x=0$ and B at $x=2\\ \\text{m}$. Then $V_A-V_B$ is",
+     "o": [
+      "$-200\\ \\text{V}$",
+      "zero",
+      "$50\\ \\text{V}$",
+      "$200\\ \\text{V}$"
+     ],
+     "a": 3,
+     "exp": [
+      "Potential falls along the field direction",
+      "$V_A-V_B=Ed=100\\times2=200\\ \\text{V}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "potential-energy",
+   "title": "Electric Potential Energy",
+   "notes": "<p>The <b>potential energy</b> of a system of charges is the work needed to assemble it from infinity. For a group of charges, add $\\dfrac{kq_iq_j}{r_{ij}}$ for <b>every pair</b> once.</p>\n<p>When a charge is accelerated through a potential difference $V$, it gains kinetic energy $qV$.</p>",
+   "formulas": [
+    [
+     "Two charges",
+     "U=\\dfrac{1}{4\\pi\\varepsilon_0}\\,\\dfrac{q_1q_2}{r}"
+    ],
+    [
+     "System of charges",
+     "U=\\sum_{\\text{pairs}}\\dfrac{kq_iq_j}{r_{ij}}"
+    ],
+    [
+     "Accelerated through V",
+     "\\tfrac12mv^2=qV\\ \\Rightarrow\\ v=\\sqrt{\\dfrac{2qV}{m}}"
+    ],
+    [
+     "1 electron-volt",
+     "1\\ \\text{eV}=1.6\\times10^{-19}\\ \\text{J}"
+    ],
+    [
+     "Distance of closest approach",
+     "r_0=\\dfrac{1}{4\\pi\\varepsilon_0}\\,\\dfrac{(2e)(Ze)}{K}"
+    ]
+   ],
+   "tip": "Count pairs, not charges: 3 charges → 3 pairs, 4 charges → 6 pairs.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (E)",
+     "q": "Three equal charges $q$ are at the corners of an equilateral triangle of side $a$. The potential energy of the system is",
+     "o": [
+      "$\\dfrac{3q^2}{4\\pi\\varepsilon_0 a^2}$",
+      "$\\dfrac{q^2}{4\\pi\\varepsilon_0 a}$",
+      "$\\dfrac{3q^2}{4\\pi\\varepsilon_0 a}$",
+      "zero"
+     ],
+     "a": 2,
+     "exp": [
+      "There are 3 pairs, each at distance $a$",
+      "$U=3\\times\\dfrac{kq^2}{a}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (E)",
+     "q": "Charges $q$, $q$ and $Q$ are at the corners of an equilateral triangle. The potential energy of the system is zero when $Q$ is",
+     "o": [
+      "$-q$",
+      "$-2q$",
+      "$-\\dfrac q2$",
+      "$+\\dfrac q2$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\dfrac{k}{a}\\,(q\\cdot q+qQ+qQ)=0$",
+      "$q^2+2qQ=0\\Rightarrow Q=-\\dfrac q2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (E)",
+     "q": "In a right-angled isosceles triangle with equal sides $a$, charges $+q$ are at the two ends of the hypotenuse and $Q$ is at the right-angle corner. The energy of the system is zero when $Q$ is",
+     "o": [
+      "$-2q$",
+      "$-\\dfrac{q}{\\sqrt2}$",
+      "$-\\sqrt2\\,q$",
+      "$-\\dfrac{q}{2\\sqrt2}$"
+     ],
+     "a": 3,
+     "exp": [
+      "Hypotenuse $=a\\sqrt2$: $\\ \\dfrac{kq^2}{a\\sqrt2}+2\\cdot\\dfrac{kqQ}{a}=0$",
+      "$Q=-\\dfrac{q}{2\\sqrt2}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 11 May (M)",
+     "q": "Two charges $q$ are a distance $r$ apart, and a charge $Q$ is placed midway between them. The potential energy of the system is zero if $Q$ is",
+     "o": [
+      "$-\\dfrac q2$",
+      "$+\\dfrac q4$",
+      "$-q$",
+      "$-\\dfrac q4$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\dfrac{kq^2}{r}+2\\cdot\\dfrac{kqQ}{r/2}=0$",
+      "$q+4Q=0\\Rightarrow Q=-\\dfrac q4$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M)",
+     "q": "Three charges $q$ are at the corners of an equilateral triangle of side $a$. If the side is made $2a$, the potential energy of the system",
+     "o": [
+      "increases by $\\dfrac{3kq^2}{2a}$",
+      "does not change",
+      "decreases by $\\dfrac{3kq^2}{2a}$",
+      "decreases by $\\dfrac{3kq^2}{a}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$U_i=\\dfrac{3kq^2}{a}$, $\\ U_f=\\dfrac{3kq^2}{2a}$",
+      "Change $=-\\dfrac{3kq^2}{2a}$ (like charges move apart, so energy falls)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 11 May (E)",
+     "q": "An electron starting from rest is accelerated through $100\\ \\text{V}$. Its speed becomes about $(e/m=1.76\\times10^{11}\\ \\text{C/kg})$",
+     "o": [
+      "$5.9\\times10^{5}\\ \\text{m/s}$",
+      "$5.9\\times10^{6}\\ \\text{m/s}$",
+      "$1.9\\times10^{6}\\ \\text{m/s}$",
+      "$3.5\\times10^{13}\\ \\text{m/s}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$v=\\sqrt{2\\,\\dfrac em\\,V}=\\sqrt{2\\times1.76\\times10^{11}\\times100}$",
+      "$v=\\sqrt{3.52\\times10^{13}}\\approx5.9\\times10^{6}\\ \\text{m/s}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 22 Sep (E)",
+     "q": "Two particles of equal mass with charges $q$ and $4q$ are accelerated from rest through the same potential difference. The ratio of their speeds is",
+     "o": [
+      "$2 : 1$",
+      "$1 : 2$",
+      "$1 : 16$",
+      "$1 : 4$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\tfrac12mv^2=qV\\Rightarrow v\\propto\\sqrt q$",
+      "$\\sqrt{q}:\\sqrt{4q}=1:2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (E)",
+     "q": "An $\\alpha$-particle of kinetic energy $K$ moves head-on towards a nucleus of charge $Ze$. Its distance of closest approach is",
+     "o": [
+      "$\\dfrac{Ze^2}{8\\pi\\varepsilon_0K}$",
+      "$\\dfrac{4Ze^2}{4\\pi\\varepsilon_0K}$",
+      "$\\dfrac{2Ze^2}{4\\pi\\varepsilon_0K}$",
+      "$\\dfrac{Ze^2}{4\\pi\\varepsilon_0K}$"
+     ],
+     "a": 2,
+     "exp": [
+      "At the closest point, all KE becomes PE: $K=\\dfrac{k(2e)(Ze)}{r_0}$",
+      "$r_0=\\dfrac{2Ze^2}{4\\pi\\varepsilon_0K}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dipole",
+   "title": "Electric Dipole",
+   "notes": "<p>An <b>electric dipole</b> is a pair of equal and opposite charges $\\pm q$ separated by $2a$. Its dipole moment $\\vec p=q(2\\vec a)$ points from $-q$ to $+q$.</p>\n<p>In a <b>uniform</b> field a dipole feels <b>zero net force</b> but a <b>torque</b> that tries to align it with the field. It has least energy when aligned ($\\theta=0^\\circ$) and most when anti-aligned ($\\theta=180^\\circ$).</p>",
+   "formulas": [
+    [
+     "Dipole moment",
+     "p=q\\,(2a)"
+    ],
+    [
+     "Axial field / equatorial field",
+     "E_{\\text{ax}}=\\dfrac{2kp}{r^3},\\qquad E_{\\text{eq}}=\\dfrac{kp}{r^3}"
+    ],
+    [
+     "Potential on axis",
+     "V=\\dfrac{kp}{r^2}\\ \\ (\\text{zero on the equator})"
+    ],
+    [
+     "Torque",
+     "\\tau=pE\\sin\\theta"
+    ],
+    [
+     "Potential energy",
+     "U=-pE\\cos\\theta"
+    ],
+    [
+     "Work to rotate from θ₁ to θ₂",
+     "W=pE\\,(\\cos\\theta_1-\\cos\\theta_2)"
+    ]
+   ],
+   "tip": "Remember the pattern: potential $\\propto 1/r^2$, field $\\propto 1/r^3$, axial field = 2 × equatorial field.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2024 · 10 May (E)",
+     "q": "The potential at a point on the axis of a short dipole, at distance $r$, is proportional to",
+     "o": [
+      "$\\dfrac{1}{r^3}$",
+      "$\\dfrac1r$",
+      "$\\dfrac{1}{r^2}$",
+      "$r$"
+     ],
+     "a": 2,
+     "exp": [
+      "$V=\\dfrac{kp\\cos\\theta}{r^2}$; on the axis $\\cos\\theta=1$",
+      "So $V\\propto\\dfrac{1}{r^2}$ (the field goes as $1/r^3$)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (E)",
+     "q": "At the same distance from a short dipole, the ratio of the axial field to the equatorial field is",
+     "o": [
+      "$1 : 2$",
+      "$2 : 1$",
+      "$1 : 1$",
+      "$4 : 1$"
+     ],
+     "a": 1,
+     "exp": [
+      "$E_{\\text{ax}}=\\dfrac{2kp}{r^3}$, $\\ E_{\\text{eq}}=\\dfrac{kp}{r^3}$",
+      "Ratio $=2:1$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M)",
+     "q": "A dipole of length $2\\ \\text{cm}$ is at $30^\\circ$ to a field of $2\\times10^{5}\\ \\text{N/C}$ and feels a torque of $8\\ \\text{N m}$. The charge on the dipole is",
+     "o": [
+      "$2\\times10^{-3}\\ \\text{C}$",
+      "$4\\times10^{-3}\\ \\text{C}$",
+      "$4\\times10^{-4}\\ \\text{C}$",
+      "$8\\times10^{-3}\\ \\text{C}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\tau=q(2a)E\\sin\\theta$",
+      "$q=\\dfrac{8}{0.02\\times2\\times10^{5}\\times\\frac12}=\\dfrac{8}{2000}=4\\times10^{-3}\\ \\text{C}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 10 May (M)",
+     "q": "A dipole of moment $4\\times10^{-9}\\ \\text{C m}$ is in a uniform field of $5\\times10^{4}\\ \\text{N/C}$. The maximum torque on it is",
+     "o": [
+      "$2\\times10^{-5}\\ \\text{N m}$",
+      "$1.25\\times10^{-13}\\ \\text{N m}$",
+      "$2\\times10^{-4}\\ \\text{N m}$",
+      "zero"
+     ],
+     "a": 2,
+     "exp": [
+      "Maximum torque at $\\theta=90^\\circ$: $\\tau_{\\max}=pE$",
+      "$4\\times10^{-9}\\times5\\times10^{4}=2\\times10^{-4}\\ \\text{N m}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "The potential energy of a dipole in a uniform electric field is maximum when the angle between $\\vec p$ and $\\vec E$ is",
+     "o": [
+      "$90^\\circ$",
+      "$180^\\circ$",
+      "$45^\\circ$",
+      "$0^\\circ$"
+     ],
+     "a": 1,
+     "exp": [
+      "$U=-pE\\cos\\theta$",
+      "Largest when $\\cos\\theta=-1$, i.e. $\\theta=180^\\circ$ (unstable equilibrium)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 3 May (M)",
+     "q": "The work done in rotating a dipole of moment $p$ from the direction of a uniform field $E$ to the opposite direction is",
+     "o": [
+      "$2pE$",
+      "$-2pE$",
+      "zero",
+      "$pE$"
+     ],
+     "a": 0,
+     "exp": [
+      "$W=pE(\\cos0^\\circ-\\cos180^\\circ)=pE(1-(-1))=2pE$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 20 Sep (M)",
+     "q": "A dipole is placed at an angle to a uniform electric field. It experiences",
+     "o": [
+      "neither a force nor a torque",
+      "a torque but no net force",
+      "a net force but no torque",
+      "both a net force and a torque"
+     ],
+     "a": 1,
+     "exp": [
+      "Forces $+qE$ and $-qE$ are equal and opposite, so the net force is zero",
+      "They act at different points, so they form a couple (torque)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (M)",
+     "q": "The axial field of a short dipole at distance $r_1$ equals its equatorial field at distance $r_2$. Then $r_1 : r_2$ is",
+     "o": [
+      "$\\sqrt2 : 1$",
+      "$1 : 2^{1/3}$",
+      "$2 : 1$",
+      "$2^{1/3} : 1$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\dfrac{2kp}{r_1^3}=\\dfrac{kp}{r_2^3}$",
+      "$\\dfrac{r_1^3}{r_2^3}=2\\Rightarrow r_1:r_2=2^{1/3}:1$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2019 · 3 May (M)",
+     "q": "The dimensional formula of electric dipole moment is",
+     "o": [
+      "$[\\text{L}^{-1}\\text{T}^1\\text{A}^1]$",
+      "$[\\text{M}^1\\text{L}^1\\text{T}^{-3}\\text{A}^{-1}]$",
+      "$[\\text{L}^1\\text{T}^1\\text{A}^1]$",
+      "$[\\text{L}^2\\text{T}^1\\text{A}^1]$"
+     ],
+     "a": 2,
+     "exp": [
+      "$p=q\\times d$ and $q=It$",
+      "$[p]=[\\text{A T}][\\text{L}]=[\\text{L}^1\\text{T}^1\\text{A}^1]$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "conductors",
+   "title": "Conductors, Charge Distribution & Van de Graaff",
+   "notes": "<p>In electrostatic equilibrium, a conductor has <b>zero field inside</b>, all excess charge on its <b>outer surface</b>, and the <b>same potential</b> everywhere. The field just outside is perpendicular to the surface.</p>\n<p>Charge density is highest where the surface is most curved (sharp points) — this <b>action of points</b> (corona discharge) and the fact that charge moves to the outer surface are the principles of the <b>Van de Graaff generator</b>.</p>",
+   "formulas": [
+    [
+     "Conductor surface",
+     "E=\\dfrac{\\sigma}{\\varepsilon_0},\\quad E_{\\text{inside}}=0"
+    ],
+    [
+     "Spheres joined by a wire (same V)",
+     "\\dfrac{Q_1}{Q_2}=\\dfrac{r_1}{r_2},\\qquad \\dfrac{\\sigma_1}{\\sigma_2}=\\dfrac{r_2}{r_1}"
+    ],
+    [
+     "Maximum charge on a sphere in air",
+     "Q_{\\max}=4\\pi\\varepsilon_0R^2E_{\\text{breakdown}}"
+    ],
+    [
+     "Dielectric strength of air",
+     "\\approx3\\times10^{6}\\ \\text{V/m}"
+    ]
+   ],
+   "tip": "Joined spheres: charge ∝ radius, but surface density ∝ 1/radius — smaller sphere, denser charge.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2021 · 22 Sep (E)",
+     "q": "Two charged spheres of radii $r_1$ and $r_2$ are at the same potential. The ratio of their surface charge densities $\\sigma_1:\\sigma_2$ is",
+     "o": [
+      "$r_1 : r_2$",
+      "$r_2 : r_1$",
+      "$r_2^2 : r_1^2$",
+      "$r_1^2 : r_2^2$"
+     ],
+     "a": 1,
+     "exp": [
+      "$V=\\dfrac{kQ}{r}=\\dfrac{\\sigma r}{\\varepsilon_0}$; same $V$ means $\\sigma r$ is the same",
+      "So $\\sigma\\propto\\dfrac1r$: $\\ \\sigma_1:\\sigma_2=r_2:r_1$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (M)",
+     "q": "Two conducting spheres of radii $1\\ \\text{cm}$ and $3\\ \\text{cm}$ are charged and joined by a thin wire. The ratio of their charges is",
+     "o": [
+      "$3 : 1$",
+      "$1 : 1$",
+      "$1 : 9$",
+      "$1 : 3$"
+     ],
+     "a": 3,
+     "exp": [
+      "Joined spheres reach the same potential: $\\dfrac{Q_1}{r_1}=\\dfrac{Q_2}{r_2}$",
+      "$Q_1:Q_2=r_1:r_2=1:3$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 4 May (M)",
+     "q": "A sphere of radius $R$ with charge $Q$ is touched to an uncharged sphere of radius $R/2$ (far apart otherwise). The charge on the smaller sphere becomes",
+     "o": [
+      "$\\dfrac Q2$",
+      "$\\dfrac Q4$",
+      "$\\dfrac Q3$",
+      "$\\dfrac{2Q}{3}$"
+     ],
+     "a": 2,
+     "exp": [
+      "Charge divides in the ratio of radii: $R : \\dfrac R2=2:1$",
+      "Smaller sphere gets $\\dfrac13Q$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (M)",
+     "q": "Which statement about a charged conductor in electrostatic equilibrium is <b>wrong</b>?",
+     "o": [
+      "The field just outside is normal to the surface",
+      "Its surface is an equipotential",
+      "Excess charge resides on its outer surface",
+      "The field inside the conductor is non-zero"
+     ],
+     "a": 3,
+     "exp": [
+      "Free electrons would move if there were any field inside",
+      "So in equilibrium $E_{\\text{inside}}=0$; the other three statements are true"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 9 May (E)",
+     "q": "The Van de Graaff generator works on the principle of",
+     "o": [
+      "photoelectric emission",
+      "action of points and charge residing on the outer surface of a conductor",
+      "electromagnetic induction",
+      "the heating effect of current"
+     ],
+     "a": 1,
+     "exp": [
+      "Sharp combs spray charge onto a moving belt (action of points / corona discharge)",
+      "The charge moves to the outer surface of the hollow dome, building a very high potential"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 7 Aug (E)",
+     "q": "A conducting sphere of radius $3\\ \\text{cm}$ is in air (dielectric strength $3\\times10^{6}\\ \\text{V/m}$). The maximum charge it can hold is",
+     "o": [
+      "$9\\times10^{-7}\\ \\text{C}$",
+      "$1\\times10^{-7}\\ \\text{C}$",
+      "$3\\times10^{-5}\\ \\text{C}$",
+      "$3\\times10^{-7}\\ \\text{C}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$E_{\\text{surface}}=\\dfrac{kQ}{R^2}\\le3\\times10^{6}$",
+      "$Q=\\dfrac{R^2E}{k}=\\dfrac{(0.03)^2\\times3\\times10^{6}}{9\\times10^{9}}=3\\times10^{-7}\\ \\text{C}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 20 Sep (M)",
+     "q": "A point charge $q$ is at the centre of an uncharged conducting spherical shell of inner radius $a$ and outer radius $b$. The charge densities on the inner and outer surfaces are",
+     "o": [
+      "$+\\dfrac{q}{4\\pi a^2}$ and $-\\dfrac{q}{4\\pi b^2}$",
+      "zero and $\\dfrac{q}{4\\pi b^2}$",
+      "$-\\dfrac{q}{4\\pi a^2}$ and zero",
+      "$-\\dfrac{q}{4\\pi a^2}$ and $+\\dfrac{q}{4\\pi b^2}$"
+     ],
+     "a": 3,
+     "exp": [
+      "Field inside the metal is zero, so the inner surface gets $-q$",
+      "The shell is neutral, so the outer surface gets $+q$; divide each by its area"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 8 Aug (E)",
+     "q": "A solid metal sphere and a hollow metal sphere of the same radius are given equal charges. Then",
+     "o": [
+      "the solid sphere has higher potential",
+      "both have the same potential",
+      "the hollow sphere holds less charge",
+      "the hollow sphere has higher potential"
+     ],
+     "a": 1,
+     "exp": [
+      "In both cases the charge sits on the outer surface",
+      "So both behave identically: $V=\\dfrac{kQ}{R}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dielectrics",
+   "title": "Dielectrics & Polarisation",
+   "notes": "<p>A <b>dielectric</b> is an insulator. In a field its molecules become (or line up as) tiny dipoles — this is <b>polarisation</b>. The induced surface charges set up a field opposite to the applied one, so the field inside is reduced by the factor $K$.</p>\n<p><b>Polar molecules</b> (H₂O, HCl, NH₃) have a permanent dipole moment, but their random orientation gives zero net moment without a field. <b>Non-polar</b> molecules (O₂, N₂, CO₂, CH₄) have none until a field is applied.</p>",
+   "formulas": [
+    [
+     "Dielectric constant",
+     "K=\\dfrac{\\varepsilon}{\\varepsilon_0}=\\dfrac{E_0}{E}=1+\\chi"
+    ],
+    [
+     "Field inside a dielectric",
+     "E=\\dfrac{E_0}{K}"
+    ],
+    [
+     "Polarisation",
+     "P=\\dfrac{\\text{dipole moment}}{\\text{volume}}=\\chi\\,\\varepsilon_0E\\quad(\\text{C/m}^2)"
+    ],
+    [
+     "Induced (bound) charge",
+     "\\sigma_b=\\sigma\\left(1-\\dfrac1K\\right)"
+    ]
+   ],
+   "tip": "Polar or not? Ask whether the shape is symmetric. Symmetric (CO₂, CH₄, O₂) → non-polar. Bent or lopsided (H₂O, NH₃, HCl) → polar.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (E)",
+     "q": "Which of the following molecules is polar?",
+     "o": [
+      "$\\text{H}_2\\text{O}$",
+      "$\\text{CH}_4$",
+      "$\\text{O}_2$",
+      "$\\text{CO}_2$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\text{H}_2\\text{O}$ is bent, so the bond dipoles do not cancel",
+      "$\\text{CO}_2$ is linear and $\\text{CH}_4$ is symmetric, so their moments cancel; $\\text{O}_2$ has no bond dipole"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E)",
+     "q": "Which statement about polar molecules is <b>wrong</b>?",
+     "o": [
+      "In a field the dipoles tend to align with it",
+      "Without a field the net dipole moment of the material is zero",
+      "Each molecule has zero dipole moment when no field is applied",
+      "Each molecule has a permanent dipole moment"
+     ],
+     "a": 2,
+     "exp": [
+      "Polar molecules always have their own dipole moment",
+      "Only the <b>net</b> moment of the material is zero without a field, because of random orientation"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (M)",
+     "q": "A slab of dielectric constant $K$ is placed in a uniform field $E_0$ (perpendicular to its faces). The field inside the slab is",
+     "o": [
+      "$\\dfrac{E_0}{K}$",
+      "$E_0$",
+      "zero",
+      "$KE_0$"
+     ],
+     "a": 0,
+     "exp": [
+      "The induced charges on the slab faces oppose the applied field",
+      "The field is reduced by the factor $K$: $E=E_0/K$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2019 · 3 May (M)",
+     "q": "The dimensional formula of electric polarisation is",
+     "o": [
+      "$[\\text{M}^1\\text{L}^{-2}\\text{T}^1\\text{A}^1]$",
+      "$[\\text{L}^{1}\\text{T}^1\\text{A}^1]$",
+      "$[\\text{L}^{-2}\\text{T}^1\\text{A}^1]$",
+      "$[\\text{L}^{-1}\\text{T}^1\\text{A}^1]$"
+     ],
+     "a": 2,
+     "exp": [
+      "Polarisation = dipole moment per unit volume, unit C/m²",
+      "$[\\text{A T}][\\text{L}^{-2}]=[\\text{L}^{-2}\\text{T}^1\\text{A}^1]$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A capacitor plate has charge density $\\sigma$ and the gap is filled with a dielectric of constant $K=4$. The induced charge density on the dielectric surface is",
+     "o": [
+      "$\\dfrac{\\sigma}{4}$",
+      "$\\sigma$",
+      "$4\\sigma$",
+      "$\\dfrac{3\\sigma}{4}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\sigma_b=\\sigma\\left(1-\\dfrac1K\\right)=\\sigma\\left(1-\\dfrac14\\right)=\\dfrac{3\\sigma}{4}$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The dielectric constant of a medium is $K$. Its electric susceptibility is",
+     "o": [
+      "$K$",
+      "$\\dfrac1K$",
+      "$K-1$",
+      "$K+1$"
+     ],
+     "a": 2,
+     "exp": [
+      "$K=1+\\chi$, so $\\chi=K-1$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "capacitance",
+   "title": "Capacitors & Capacitance",
+   "notes": "<p>A <b>capacitor</b> stores charge and energy. Its capacitance $C=Q/V$ depends only on its geometry and the medium between the plates, not on $Q$ or $V$. Unit: farad (F).</p>\n<p>Filling the gap with a dielectric multiplies the capacitance by $K$. A slab of thickness $t$ (less than the gap) acts as if it reduced the gap by $t(1-1/K)$. A <b>metal</b> slab behaves like $K=\\infty$.</p>",
+   "formulas": [
+    [
+     "Definition",
+     "C=\\dfrac QV"
+    ],
+    [
+     "Parallel-plate capacitor",
+     "C=\\dfrac{\\varepsilon_0KA}{d}"
+    ],
+    [
+     "Isolated sphere",
+     "C=4\\pi\\varepsilon_0R"
+    ],
+    [
+     "Dielectric slab of thickness t",
+     "C=\\dfrac{\\varepsilon_0A}{d-t+\\dfrac tK}"
+    ],
+    [
+     "Metal slab of thickness t",
+     "C=\\dfrac{\\varepsilon_0A}{d-t}"
+    ],
+    [
+     "Two dielectrics side by side",
+     "C=\\dfrac{\\varepsilon_0A}{2d}\\,(K_1+K_2)"
+    ]
+   ],
+   "tip": "Slab in series with the gap → use $d-t+t/K$. Slabs side by side → add them like parallel capacitors.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (E)",
+     "q": "Treating the Earth as a conducting sphere of radius $6400\\ \\text{km}$, its capacitance is about",
+     "o": [
+      "$711\\ \\mu\\text{F}$",
+      "$1\\ \\text{F}$",
+      "$7.11\\ \\mu\\text{F}$",
+      "$71.1\\ \\text{mF}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$C=4\\pi\\varepsilon_0R=\\dfrac Rk=\\dfrac{6.4\\times10^{6}}{9\\times10^{9}}$",
+      "$C\\approx7.11\\times10^{-4}\\ \\text{F}=711\\ \\mu\\text{F}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 3 May (M)",
+     "q": "The plates of a parallel-plate capacitor are circular. If their radius is doubled and the separation is halved, the capacitance becomes",
+     "o": [
+      "$4$ times",
+      "$8$ times",
+      "$2$ times",
+      "unchanged"
+     ],
+     "a": 1,
+     "exp": [
+      "$C\\propto\\dfrac{A}{d}\\propto\\dfrac{r^2}{d}$",
+      "$\\dfrac{2^2}{1/2}=8$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (E)",
+     "q": "A capacitor has plate area $50\\ \\text{cm}^2$ and separation $3\\ \\text{mm}$. A slab $1\\ \\text{mm}$ thick with $K=4$ is placed between the plates. The capacitance is about",
+     "o": [
+      "$14.8\\ \\text{pF}$",
+      "$59\\ \\text{pF}$",
+      "$29.5\\ \\text{pF}$",
+      "$19.7\\ \\text{pF}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$C=\\dfrac{\\varepsilon_0A}{d-t+t/K}=\\dfrac{8.85\\times10^{-12}\\times50\\times10^{-4}}{(3-1+0.25)\\times10^{-3}}$",
+      "$C=\\dfrac{4.43\\times10^{-14}}{2.25\\times10^{-3}}\\approx1.97\\times10^{-11}\\ \\text{F}=19.7\\ \\text{pF}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 4 May (M)",
+     "q": "A capacitor has plate area $40\\ \\text{cm}^2$ and separation $2\\ \\text{mm}$. A slab $1\\ \\text{mm}$ thick with $K=5$ is inserted. The capacitance is about",
+     "o": [
+      "$88.5\\ \\text{pF}$",
+      "$17.7\\ \\text{pF}$",
+      "$29.5\\ \\text{pF}$",
+      "$35.4\\ \\text{pF}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$d-t+\\dfrac tK=(2-1+0.2)\\ \\text{mm}=1.2\\ \\text{mm}$",
+      "$C=\\dfrac{8.85\\times10^{-12}\\times40\\times10^{-4}}{1.2\\times10^{-3}}\\approx2.95\\times10^{-11}\\ \\text{F}=29.5\\ \\text{pF}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (M)",
+     "q": "Half the gap of an air capacitor (thickness $d/2$, full plate area) is filled with a dielectric of constant $K$. The ratio of new to old capacitance is",
+     "o": [
+      "$\\dfrac{2K}{K+1}$",
+      "$\\dfrac{K+1}{2K}$",
+      "$K$",
+      "$\\dfrac{K+1}{2}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$C'=\\dfrac{\\varepsilon_0A}{\\frac d2+\\frac{d}{2K}}=\\dfrac{\\varepsilon_0A}{d}\\cdot\\dfrac{2K}{K+1}$",
+      "So $\\dfrac{C'}{C}=\\dfrac{2K}{K+1}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (M)",
+     "q": "A metal sheet of thickness $d/2$ is inserted between the plates of an air capacitor (separation $d$). The ratio of new to old capacitance is",
+     "o": [
+      "$4$",
+      "$2$",
+      "$1$",
+      "$\\dfrac12$"
+     ],
+     "a": 1,
+     "exp": [
+      "A metal slab simply removes its thickness from the gap",
+      "$C'=\\dfrac{\\varepsilon_0A}{d-d/2}=2C$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (E)",
+     "q": "The plate area of an air capacitor is divided into two equal halves filled with dielectrics $K_1$ and $K_2$ (side by side, each across the full gap $d$). The capacitance is",
+     "o": [
+      "$\\dfrac{\\varepsilon_0A}{d}\\cdot\\dfrac{K_1K_2}{K_1+K_2}$",
+      "$\\dfrac{\\varepsilon_0A}{2d}(K_1+K_2)$",
+      "$\\dfrac{\\varepsilon_0A}{d}(K_1+K_2)$",
+      "$\\dfrac{2\\varepsilon_0A}{d}\\cdot\\dfrac{K_1K_2}{K_1+K_2}$"
+     ],
+     "a": 1,
+     "exp": [
+      "Side by side = two capacitors in parallel, each of area $A/2$",
+      "$C=\\dfrac{K_1\\varepsilon_0A}{2d}+\\dfrac{K_2\\varepsilon_0A}{2d}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (E)",
+     "q": "An air capacitor is filled with a dielectric of $K=8$ and its capacitance becomes 16 times. The new plate separation is",
+     "o": [
+      "$d$",
+      "$2d$",
+      "$\\dfrac d2$",
+      "$\\dfrac d4$"
+     ],
+     "a": 2,
+     "exp": [
+      "$C'=\\dfrac{8\\varepsilon_0A}{d'}=16\\,\\dfrac{\\varepsilon_0A}{d}$",
+      "$d'=\\dfrac d2$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "combinations",
+   "title": "Combination of Capacitors",
+   "notes": "<p><b>Series:</b> same charge on each capacitor; voltages add; the smallest capacitor takes the largest voltage. <b>Parallel:</b> same voltage; charges add.</p>\n<p>When charged capacitors are joined, <b>charge is conserved</b> but some energy is always lost as heat (and radiation) in the connecting wires.</p>",
+   "formulas": [
+    [
+     "Series",
+     "\\dfrac1{C_s}=\\dfrac1{C_1}+\\dfrac1{C_2}+\\cdots"
+    ],
+    [
+     "Parallel",
+     "C_p=C_1+C_2+\\cdots"
+    ],
+    [
+     "Voltage across C₁ in series",
+     "V_1=\\dfrac{C_2}{C_1+C_2}\\,V"
+    ],
+    [
+     "Common potential",
+     "V=\\dfrac{C_1V_1+C_2V_2}{C_1+C_2}"
+    ],
+    [
+     "Energy lost on joining",
+     "\\Delta U=\\dfrac{C_1C_2}{2(C_1+C_2)}\\,(V_1-V_2)^2"
+    ],
+    [
+     "n identical capacitors",
+     "C_s=\\dfrac Cn,\\qquad C_p=nC"
+    ]
+   ],
+   "tip": "Series → same Q, V ∝ 1/C. Parallel → same V, Q ∝ C. Joining charged capacitors → conserve Q, never energy.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 14 May (E)",
+     "q": "A $20\\ \\mu\\text{F}$ capacitor charged to $500\\ \\text{V}$ is connected in parallel with an uncharged $30\\ \\mu\\text{F}$ capacitor. The common potential is",
+     "o": [
+      "$500\\ \\text{V}$",
+      "$250\\ \\text{V}$",
+      "$200\\ \\text{V}$",
+      "$300\\ \\text{V}$"
+     ],
+     "a": 2,
+     "exp": [
+      "Charge is conserved: $Q=20\\times500=10000\\ \\mu\\text{C}$",
+      "$V=\\dfrac{10000}{20+30}=200\\ \\text{V}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (E)",
+     "q": "Capacitors of $100\\ \\mu\\text{F}$ at $20\\ \\text{V}$ and $50\\ \\mu\\text{F}$ at $40\\ \\text{V}$ are joined in parallel (positive to positive). The common potential is",
+     "o": [
+      "$30\\ \\text{V}$",
+      "$26.7\\ \\text{V}$",
+      "$20\\ \\text{V}$",
+      "$33.3\\ \\text{V}$"
+     ],
+     "a": 1,
+     "exp": [
+      "Total charge $=100(20)+50(40)=4000\\ \\mu\\text{C}$",
+      "$V=\\dfrac{4000}{150}\\approx26.7\\ \\text{V}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (E)",
+     "q": "Capacitors $C_1$ and $C_2$ are in series across a supply $V$. The potential difference across $C_1$ is",
+     "o": [
+      "$\\dfrac{C_2V}{C_1+C_2}$",
+      "$\\dfrac{(C_1+C_2)V}{C_1}$",
+      "$\\dfrac{C_1V}{C_1+C_2}$",
+      "$\\dfrac{C_1C_2V}{C_1+C_2}$"
+     ],
+     "a": 0,
+     "exp": [
+      "Same charge: $Q=\\dfrac{C_1C_2}{C_1+C_2}V$",
+      "$V_1=\\dfrac{Q}{C_1}=\\dfrac{C_2V}{C_1+C_2}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E)",
+     "q": "Three identical capacitors are connected first in series and then in parallel across the same supply. The ratio of energies stored (series : parallel) is",
+     "o": [
+      "$1 : 9$",
+      "$1 : 3$",
+      "$3 : 1$",
+      "$9 : 1$"
+     ],
+     "a": 0,
+     "exp": [
+      "$C_s=\\dfrac C3$, $\\ C_p=3C$; with the same $V$, $U\\propto C$",
+      "$\\dfrac{C/3}{3C}=\\dfrac19$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 9 May (E)",
+     "q": "Four identical capacitors store the same energy in series (voltage $V_s$) as in parallel (voltage $V_p$). Then $V_s : V_p$ is",
+     "o": [
+      "$16 : 1$",
+      "$4 : 1$",
+      "$1 : 4$",
+      "$2 : 1$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\tfrac12\\cdot\\dfrac C4\\,V_s^2=\\tfrac12\\cdot4C\\,V_p^2$",
+      "$V_s^2=16V_p^2\\Rightarrow V_s:V_p=4:1$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (M)",
+     "q": "Seven capacitors of $2\\ \\mu\\text{F}$ each are to give a total of $\\dfrac{10}{11}\\ \\mu\\text{F}$. The arrangement is",
+     "o": [
+      "4 in parallel, connected in series with the other 3 (in parallel)",
+      "all 7 in series",
+      "5 in series, connected in parallel with the other 2",
+      "5 in parallel, connected in series with the other 2 (in series)"
+     ],
+     "a": 3,
+     "exp": [
+      "5 in parallel give $10\\ \\mu\\text{F}$; 2 in series give $1\\ \\mu\\text{F}$",
+      "$10$ and $1$ in series: $\\dfrac{10\\times1}{10+1}=\\dfrac{10}{11}\\ \\mu\\text{F}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 11 May (M)",
+     "q": "Two identical capacitors $C$, charged to $V_1$ and $V_2$, are joined (positive to positive). The loss of energy is",
+     "o": [
+      "$\\dfrac C2(V_1-V_2)^2$",
+      "$\\dfrac C4(V_1^2-V_2^2)$",
+      "$\\dfrac C4(V_1-V_2)^2$",
+      "$C(V_1-V_2)^2$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\Delta U=\\dfrac{C_1C_2}{2(C_1+C_2)}(V_1-V_2)^2$",
+      "With $C_1=C_2=C$: $\\dfrac{C^2}{4C}(V_1-V_2)^2=\\dfrac C4(V_1-V_2)^2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 9 May (M)",
+     "q": "A capacitor $C$ at potential $V$ and another $3C$ at $3V$ are joined in parallel with opposite plates connected. The final energy stored is",
+     "o": [
+      "$14CV^2$",
+      "$2CV^2$",
+      "$4CV^2$",
+      "$8CV^2$"
+     ],
+     "a": 3,
+     "exp": [
+      "Charges $CV$ and $9CV$ partly cancel: net $8CV$ on $4C$",
+      "$V'=2V$, so $U=\\tfrac12(4C)(2V)^2=8CV^2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 11 Aug (M)",
+     "q": "$n$ identical capacitors are charged in parallel to voltage $V$, then disconnected and reconnected in series (+ to −). The total voltage of the combination is",
+     "o": [
+      "$n^2V$",
+      "$\\dfrac Vn$",
+      "$V$",
+      "$nV$"
+     ],
+     "a": 3,
+     "exp": [
+      "Each capacitor still has voltage $V$",
+      "In series, voltages add: $nV$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (M)",
+     "q": "Capacitors of $1$, $2$ and $3\\ \\mu\\text{F}$ are in series across a battery. The ratio of the voltages across them is",
+     "o": [
+      "$3 : 2 : 1$",
+      "$1 : 2 : 3$",
+      "$2 : 3 : 6$",
+      "$6 : 3 : 2$"
+     ],
+     "a": 3,
+     "exp": [
+      "Same charge, so $V\\propto\\dfrac1C$",
+      "$1:\\dfrac12:\\dfrac13=6:3:2$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "energy",
+   "title": "Energy Stored in a Capacitor",
+   "notes": "<p>Charging a capacitor stores energy in the electric field between its plates. If the battery is <b>disconnected</b>, the charge $Q$ stays fixed; if it stays <b>connected</b>, the voltage $V$ stays fixed. Decide which one is constant first.</p>",
+   "formulas": [
+    [
+     "Energy stored",
+     "U=\\tfrac12CV^2=\\dfrac{Q^2}{2C}=\\tfrac12QV"
+    ],
+    [
+     "Energy density",
+     "u=\\tfrac12\\varepsilon_0E^2"
+    ],
+    [
+     "Force between plates",
+     "F=\\dfrac{Q^2}{2\\varepsilon_0A}=\\tfrac12QE"
+    ],
+    [
+     "Dielectric inserted, battery removed",
+     "C\\to KC,\\ V\\to\\dfrac VK,\\ U\\to\\dfrac UK"
+    ],
+    [
+     "Dielectric inserted, battery connected",
+     "C\\to KC,\\ Q\\to KQ,\\ U\\to KU"
+    ]
+   ],
+   "tip": "First ask: is the battery connected (V fixed) or removed (Q fixed)? That one decision solves almost every energy question.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M)",
+     "q": "A capacitor with charge $Q$ stores energy $W$. If the charge is increased to $3Q$, the energy becomes",
+     "o": [
+      "$3W$",
+      "$9W$",
+      "$6W$",
+      "$\\dfrac W3$"
+     ],
+     "a": 1,
+     "exp": [
+      "$U=\\dfrac{Q^2}{2C}\\propto Q^2$",
+      "$3^2=9$, so $9W$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (E)",
+     "q": "When the charge on a capacitor is increased by $2\\ \\text{C}$, its energy increases by $44\\%$. The original charge is",
+     "o": [
+      "$12\\ \\text{C}$",
+      "$5\\ \\text{C}$",
+      "$20\\ \\text{C}$",
+      "$10\\ \\text{C}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\dfrac{(Q+2)^2}{Q^2}=1.44\\Rightarrow\\dfrac{Q+2}{Q}=1.2$",
+      "$Q+2=1.2Q\\Rightarrow Q=10\\ \\text{C}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 10 May (M)",
+     "q": "The energy density between the plates of a charged air capacitor with field $E$ is",
+     "o": [
+      "$\\tfrac12\\varepsilon_0E^2$",
+      "$\\dfrac{E^2}{2\\varepsilon_0}$",
+      "$\\tfrac12\\varepsilon_0E$",
+      "$\\varepsilon_0E^2$"
+     ],
+     "a": 0,
+     "exp": [
+      "$U=\\tfrac12CV^2=\\tfrac12\\dfrac{\\varepsilon_0A}{d}(Ed)^2=\\tfrac12\\varepsilon_0E^2(Ad)$",
+      "Dividing by the volume $Ad$: $u=\\tfrac12\\varepsilon_0E^2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 11 Aug (E)",
+     "q": "A capacitor of capacitance $C$, plate separation $d$, is charged to potential $V$. The force of attraction between its plates is",
+     "o": [
+      "$\\dfrac{CV}{2d}$",
+      "$\\dfrac{CV^2}{d}$",
+      "$\\dfrac{CV^2}{2d}$",
+      "$\\dfrac{C^2V^2}{2d}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$F=\\tfrac12QE$, with $Q=CV$ and $E=\\dfrac Vd$",
+      "$F=\\tfrac12\\,CV\\cdot\\dfrac Vd=\\dfrac{CV^2}{2d}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 10 May (M)",
+     "q": "An isolated capacitor $C$ has charge $Q$. Its plates are slowly pulled apart to three times the original separation. The work done is",
+     "o": [
+      "$\\dfrac{Q^2}{2C}$",
+      "$\\dfrac{Q^2}{3C}$",
+      "$\\dfrac{3Q^2}{2C}$",
+      "$\\dfrac{Q^2}{C}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$Q$ is fixed and $C\\to C/3$, so $U=\\dfrac{Q^2}{2C}\\to\\dfrac{3Q^2}{2C}$",
+      "$W=\\Delta U=\\dfrac{3Q^2}{2C}-\\dfrac{Q^2}{2C}=\\dfrac{Q^2}{C}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 3 May (E)",
+     "q": "A charged capacitor is disconnected from the battery and its plate separation is increased. Which statement is <b>incorrect</b>?",
+     "o": [
+      "The charge stays the same",
+      "The potential difference increases",
+      "The capacitance decreases",
+      "The field between the plates increases"
+     ],
+     "a": 3,
+     "exp": [
+      "$Q$ is fixed and $E=\\dfrac{\\sigma}{\\varepsilon_0}=\\dfrac{Q}{\\varepsilon_0A}$ does not depend on $d$",
+      "So the field stays the same; $C$ falls and $V=Ed$ rises"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 9 May (M)",
+     "q": "A charged capacitor stores energy $U$ and is disconnected from the battery. A dielectric slab of constant $K$ is then inserted to fill the gap. The new energy is",
+     "o": [
+      "$K^2U$",
+      "$\\dfrac UK$",
+      "$KU$",
+      "$U$"
+     ],
+     "a": 1,
+     "exp": [
+      "Battery disconnected → $Q$ constant, $C\\to KC$",
+      "$U=\\dfrac{Q^2}{2C}\\to\\dfrac{Q^2}{2KC}=\\dfrac UK$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 2 May (E)",
+     "q": "The work done in charging a capacitor from $5\\ \\text{V}$ to $10\\ \\text{V}$ is $W$. The work needed to charge it further from $10\\ \\text{V}$ to $15\\ \\text{V}$ is",
+     "o": [
+      "$\\dfrac{3W}{5}$",
+      "$2W$",
+      "$W$",
+      "$\\dfrac{5W}{3}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$W=\\tfrac12C(10^2-5^2)=\\tfrac12C(75)$",
+      "$W'=\\tfrac12C(15^2-10^2)=\\tfrac12C(125)=\\dfrac{125}{75}W=\\dfrac{5W}{3}$"
+     ]
+    }
+   ]
+  }
+ ]
+}

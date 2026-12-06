@@ -43,10 +43,12 @@ body.pq{background:#fbfaff}
 .notes{font-size:16px}
 .notes ul{margin-top:6px}
 .sub-h{font-family:'Outfit',sans-serif;font-size:13px!important;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:var(--violet2);margin:20px 0 10px!important}
-.fgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
-.fcard{border-radius:14px;padding:12px 14px;background:linear-gradient(135deg,#f7f4ff,#efe9ff);border:1px solid #e2d9ff}
-.fcard small{display:block;font-size:12.5px;font-weight:600;color:var(--muted);margin-bottom:3px}
-.fcard b{font-family:'Outfit',sans-serif;font-size:17px;color:var(--violet2);font-weight:700;line-height:1.45;overflow-wrap:anywhere}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.fcard{border-radius:14px;padding:12px 16px 10px;background:#fff;border:1px solid #e6e2f6;border-left:4px solid #8b5cf6;display:flex;flex-direction:column;gap:2px}
+.fcard small{display:block;font-size:12px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;color:#7a7799}
+.fcard .fm{color:#1a1d3d;font-size:16.5px;line-height:1.6;font-weight:500;overflow-x:auto;overflow-y:hidden}
+.fcard .fm .katex-display{margin:.35em 0 .15em;text-align:left}
+.fcard .fm .katex-display>.katex{text-align:left}
 .tip{display:flex;gap:10px;background:#fffaeb;border:1px solid #fde8a8;border-radius:14px;padding:12px 14px;margin:16px 0 4px;font-size:15px;color:#5b4708}
 .tip i{font-style:normal;font-size:18px;line-height:1.4}
 /* question card */
@@ -56,9 +58,10 @@ body.pq{background:#fbfaff}
 .qn{font-family:'Outfit',sans-serif;font-weight:800;font-size:13px;color:var(--violet2);background:var(--soft);padding:3px 10px;border-radius:8px}
 .src{font-size:12px;font-weight:700;color:#0f5f8a;background:#e8f5fd;border:1px solid #c5e6f9;padding:3px 10px;border-radius:20px}
 .src.pr{color:#6b6f93;background:#f3f2f8;border-color:#e4e2ee}
-.qt{font-weight:600;color:var(--ink);font-size:16.5px!important;margin-bottom:12px!important;line-height:1.6}
+.qt{font-weight:500;color:#1a1d3d;font-size:17px!important;margin-bottom:14px!important;line-height:1.75;letter-spacing:.05px}
 .opts{display:grid;gap:9px}
-.opt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:#fff;border:1.5px solid #e4e1f3;border-radius:14px;padding:12px 14px;min-height:52px;cursor:pointer;font-size:16px;color:var(--text);transition:.18s;-webkit-tap-highlight-color:transparent}
+.opt{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:#fff;border:1.5px solid #e4e1f3;border-radius:14px;padding:11px 14px;min-height:54px;cursor:pointer;font-size:16.5px;line-height:1.55;color:#22264a;transition:.18s;-webkit-tap-highlight-color:transparent}
+.opt .ot{flex:1;min-width:0;overflow-x:auto;overflow-y:hidden;padding:2px 0}
 .opt .l{flex:none;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;font-family:'Outfit',sans-serif;font-weight:800;font-size:14px;background:#f1eefc;color:var(--violet2);transition:.18s}
 .opt:hover:not([disabled]){border-color:#b9a8ff;background:#faf8ff;transform:translateX(2px)}
 .opt:focus-visible{outline:3px solid #c4b5fd;outline-offset:2px}
@@ -77,8 +80,11 @@ body.pq{background:#fbfaff}
 .fb .msg{font-family:'Outfit',sans-serif;font-weight:800;font-size:16px;margin-bottom:4px}
 .qc.ok .fb .msg{color:var(--ok)}
 .qc.bad .fb .msg{color:var(--oops)}
-.fb .exp{color:var(--text);margin:0!important;font-size:15.5px!important}
-.fb .exp::before{content:'Explanation  ';font-weight:800;color:var(--ink)}
+.fb .exl{font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#6b6f93;margin:4px 0 6px}
+.fb .exp{color:#2a2e52;margin:0!important;font-size:16px!important;line-height:1.75}
+.steps{list-style:none;padding:0!important;margin:0!important;counter-reset:st}
+.steps li{position:relative;padding:3px 0 3px 34px!important;margin:0 0 6px!important;font-size:16px!important;line-height:1.75;counter-increment:st;overflow-x:auto;overflow-y:hidden}
+.steps li::before{content:counter(st);position:absolute;left:0;top:6px;width:22px;height:22px;border-radius:50%;background:#fff;border:1.5px solid #d6ccff;color:var(--violet2);font:800 12px/19px 'Outfit',sans-serif;text-align:center}
 .fb .again{margin-top:8px;background:none;border:0;color:var(--violet2);font-weight:700;font-size:14px;cursor:pointer;padding:4px 0;text-decoration:underline;text-underline-offset:3px}
 @keyframes pop{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
 .tscore{display:none;align-items:center;gap:10px;margin-top:14px;padding:12px 16px;border-radius:14px;background:var(--soft);font-family:'Outfit',sans-serif;font-weight:700;color:var(--ink)}
@@ -110,3 +116,12 @@ body.mistakes .empty-m.show{display:block}
   .opt.ans{font-weight:800;border-color:#16a34a}
   .fcard{break-inside:avoid}
 }
+
+/* math typography (KaTeX) */
+.pq .katex{font-size:1.1em;color:inherit}
+.pq .qt .katex,.pq .opt .katex{font-size:1.12em}
+.pq .katex .mfrac .frac-line{border-bottom-width:.06em}
+.opt.right .katex,.opt.wrong .katex{color:inherit}
+.notes p,.notes li{line-height:1.8}
+@media(max-width:640px){.qt{font-size:16.5px!important}.pq .katex{font-size:1.06em}.fcard .fm{font-size:15.5px}}
+@media print{.steps li::before{border-color:#999}}
