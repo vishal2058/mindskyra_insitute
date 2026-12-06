@@ -1,0 +1,887 @@
+{
+ "chapter": "Superposition of Waves",
+ "math": true,
+ "total": 50,
+ "topics": [
+  {
+   "id": "progressive-waves",
+   "title": "Progressive Waves & Wave Equation",
+   "notes": "<p>A progressive wave $y=A\\sin(\\omega t-kx)$ travels with speed $v=\\dfrac\\omega k=f\\lambda$. Here $\\omega=2\\pi f$ and $k=\\dfrac{2\\pi}{\\lambda}$.</p>\n<ul><li>Phase difference between two points: $\\Delta\\phi=\\dfrac{2\\pi}{\\lambda}\\Delta x$; at one point over time $t$: $\\Delta\\phi=2\\pi ft$.</li>\n<li>Maximum particle speed is $A\\omega$ — different from the wave speed.</li><li>On a string: $v=\\sqrt{T/\\mu}$.</li></ul>",
+   "formulas": [
+    [
+     "Wave equation",
+     "y=A\\sin(\\omega t-kx)"
+    ],
+    [
+     "Wave speed",
+     "v=f\\lambda=\\dfrac\\omega k"
+    ],
+    [
+     "Phase difference",
+     "\\Delta\\phi=\\dfrac{2\\pi}{\\lambda}\\Delta x"
+    ],
+    [
+     "Speed on a string",
+     "v=\\sqrt{\\dfrac{T}{\\mu}}"
+    ],
+    [
+     "Max particle speed / wave speed",
+     "\\dfrac{A\\omega}{v}=kA=\\dfrac{2\\pi A}{\\lambda}"
+    ]
+   ],
+   "tip": "Wave speed ($f\\lambda$) and particle speed ($A\\omega$) are different things — read the question carefully.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (E)",
+     "q": "A wave is $y=0.02\\sin(100\\pi t-2\\pi x)$ (SI units). Its speed is",
+     "o": [
+      "$200\\ \\text{m/s}$",
+      "$25\\ \\text{m/s}$",
+      "$50\\ \\text{m/s}$",
+      "$100\\ \\text{m/s}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\omega=100\\pi$, $\\ k=2\\pi$",
+      "$v=\\dfrac\\omega k=50\\ \\text{m/s}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 5 May (E)",
+     "q": "A wave of $500\\ \\text{Hz}$ travels at $360\\ \\text{m/s}$. The distance between two points with a phase difference of $\\dfrac\\pi3$ is",
+     "o": [
+      "$0.24\\ \\text{m}$",
+      "$0.36\\ \\text{m}$",
+      "$0.06\\ \\text{m}$",
+      "$0.12\\ \\text{m}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\lambda=\\dfrac{360}{500}=0.72\\ \\text{m}$",
+      "$\\Delta x=\\dfrac{\\lambda}{2\\pi}\\cdot\\dfrac\\pi3=\\dfrac{\\lambda}6=0.12\\ \\text{m}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "For a $50\\ \\text{Hz}$ wave, the change in phase at a point in $0.01\\ \\text{s}$ is",
+     "o": [
+      "$2\\pi$",
+      "$\\dfrac\\pi4$",
+      "$\\dfrac\\pi2$",
+      "$\\pi$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\Delta\\phi=2\\pi ft=2\\pi\\times50\\times0.01=\\pi$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M)",
+     "q": "For a progressive wave, the wave speed equals the maximum particle speed. The wavelength is ($A$ = amplitude)",
+     "o": [
+      "$2\\pi A$",
+      "$A$",
+      "$\\pi A$",
+      "$\\dfrac{A}{2\\pi}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$A\\omega=\\dfrac\\omega k\\Rightarrow k=\\dfrac1A$",
+      "$\\lambda=\\dfrac{2\\pi}{k}=2\\pi A$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M)",
+     "q": "An observer counts $54$ waves per minute passing a point; the wavelength is $10\\ \\text{m}$. The wave speed is",
+     "o": [
+      "$540\\ \\text{m/s}$",
+      "$90\\ \\text{m/s}$",
+      "$9\\ \\text{m/s}$",
+      "$5.4\\ \\text{m/s}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$f=\\dfrac{54}{60}=0.9\\ \\text{Hz}$",
+      "$v=f\\lambda=9\\ \\text{m/s}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (M)",
+     "q": "Waves travel at $10\\ \\text{m/s}$ with crests $40\\ \\text{m}$ apart. The time between successive crests striking an anchored boat is",
+     "o": [
+      "$4\\ \\text{s}$",
+      "$0.25\\ \\text{s}$",
+      "$400\\ \\text{s}$",
+      "$40\\ \\text{s}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$T=\\dfrac\\lambda v=\\dfrac{40}{10}=4\\ \\text{s}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (M)",
+     "q": "To make the wave speed on a stretched wire three times larger, the tension must be increased by",
+     "o": [
+      "$200\\%$",
+      "$900\\%$",
+      "$800\\%$",
+      "$300\\%$"
+     ],
+     "a": 2,
+     "exp": [
+      "$v\\propto\\sqrt T$: speed ×3 needs tension ×9",
+      "Increase $=9-1=8$ times the original $=800\\%$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (E)",
+     "q": "To raise the frequency of a stretched string by $40\\%$ (same length and mode), the tension must increase by",
+     "o": [
+      "$80\\%$",
+      "$40\\%$",
+      "$96\\%$",
+      "$18\\%$"
+     ],
+     "a": 2,
+     "exp": [
+      "$f\\propto\\sqrt T\\Rightarrow T\\propto f^2$",
+      "$1.4^2=1.96$ → increase of $96\\%$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (E)",
+     "q": "A uniform rope hangs from a ceiling. The ratio of the wave speed at its top to that at a point one-quarter of the length above its bottom is",
+     "o": [
+      "$2:1$",
+      "$\\sqrt2:1$",
+      "$4:1$",
+      "$1:2$"
+     ],
+     "a": 0,
+     "exp": [
+      "Tension at height $y$ above the bottom $\\propto y$, so $v\\propto\\sqrt y$",
+      "$\\sqrt{L}:\\sqrt{L/4}=2:1$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "beats-interference",
+   "title": "Superposition, Interference & Beats",
+   "notes": "<p>When waves overlap, displacements add (principle of superposition).</p>\n<ul><li><b>Interference</b> (same frequency): resultant amplitude $2A\\cos\\dfrac\\phi2$; $I_{\\max}/I_{\\min}=\\left(\\dfrac{a_1+a_2}{a_1-a_2}\\right)^2$.</li>\n<li><b>Beats</b> (slightly different frequencies): loudness rises and falls $|f_1-f_2|$ times per second. Time between maxima $=\\dfrac1{|f_1-f_2|}$.</li>\n<li>Loading a tuning fork with wax <b>lowers</b> its frequency; filing it <b>raises</b> it.</li></ul>",
+   "formulas": [
+    [
+     "Beat frequency",
+     "f_b=|f_1-f_2|"
+    ],
+    [
+     "Max/min intensity",
+     "\\dfrac{I_{\\max}}{I_{\\min}}=\\left(\\dfrac{a_1+a_2}{a_1-a_2}\\right)^2"
+    ],
+    [
+     "Resultant amplitude",
+     "A_R=2A\\cos\\dfrac\\phi2"
+    ],
+    [
+     "Beats from wavelengths",
+     "f_b=v\\left(\\dfrac1{\\lambda_1}-\\dfrac1{\\lambda_2}\\right)"
+    ]
+   ],
+   "tip": "Wax lowers a fork’s frequency. If beats then decrease, the fork was the higher one.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M)",
+     "q": "Tuning forks of $256\\ \\text{Hz}$ and $258\\ \\text{Hz}$ are sounded together. The time between successive maxima of loudness is",
+     "o": [
+      "$2\\ \\text{s}$",
+      "$0.25\\ \\text{s}$",
+      "$1\\ \\text{s}$",
+      "$0.5\\ \\text{s}$"
+     ],
+     "a": 3,
+     "exp": [
+      "Beats $=2\\ \\text{per second}$",
+      "Interval $=\\dfrac12\\ \\text{s}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (E)",
+     "q": "Two sound waves of wavelengths $50\\ \\text{cm}$ and $50.5\\ \\text{cm}$ produce $6$ beats per second. The speed of sound is about",
+     "o": [
+      "$330\\ \\text{m/s}$",
+      "$303\\ \\text{m/s}$",
+      "$345\\ \\text{m/s}$",
+      "$300\\ \\text{m/s}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$v\\left(\\dfrac{1}{0.5}-\\dfrac{1}{0.505}\\right)=6$",
+      "$v\\times0.0198=6\\Rightarrow v\\approx303\\ \\text{m/s}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "33 tuning forks are arranged in increasing frequency; each gives 4 beats per second with the next. The last fork is an octave of the first. The first fork’s frequency is",
+     "o": [
+      "$64\\ \\text{Hz}$",
+      "$132\\ \\text{Hz}$",
+      "$128\\ \\text{Hz}$",
+      "$256\\ \\text{Hz}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$f_{33}=f_1+32\\times4=f_1+128$",
+      "Octave: $2f_1=f_1+128\\Rightarrow f_1=128\\ \\text{Hz}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 27 Apr (E)",
+     "q": "Two waves of amplitudes $3$ and $5$ units interfere. The ratio of maximum to minimum intensity is",
+     "o": [
+      "$64:1$",
+      "$25:9$",
+      "$4:1$",
+      "$16:1$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\dfrac{(5+3)^2}{(5-3)^2}=\\dfrac{64}{4}=16$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (E)",
+     "q": "Beats are produced when two sound waves have",
+     "o": [
+      "the same frequency but different amplitudes",
+      "slightly different frequencies",
+      "very different frequencies",
+      "exactly the same frequency"
+     ],
+     "a": 1,
+     "exp": [
+      "A small frequency difference makes the phase drift slowly, so loudness waxes and wanes"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E)",
+     "q": "Two sound waves of the same amplitude $A$ and wavelength $\\lambda$ meet with a path difference of $\\dfrac\\lambda3$. The resultant amplitude is",
+     "o": [
+      "zero",
+      "$2A$",
+      "$\\sqrt3A$",
+      "$A$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\phi=\\dfrac{2\\pi}{3}$",
+      "$A_R=2A\\cos\\dfrac\\pi3=A$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Fork A gives 5 beats/s with fork B of $256\\ \\text{Hz}$. When A is loaded with a little wax, the beats fall to 3 per second. The original frequency of A is",
+     "o": [
+      "$253\\ \\text{Hz}$",
+      "$259\\ \\text{Hz}$",
+      "$261\\ \\text{Hz}$",
+      "$251\\ \\text{Hz}$"
+     ],
+     "a": 2,
+     "exp": [
+      "A is $251$ or $261\\ \\text{Hz}$; wax lowers A’s frequency",
+      "Beats fall only if A was above B: $261\\to259$ gives 3 beats"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M)",
+     "q": "Two sources of equal amplitude produce intensities whose loudest and softest values are heard alternately 4 times a second. This means",
+     "o": [
+      "their frequencies differ by 4 Hz",
+      "their frequencies differ by 8 Hz",
+      "their amplitudes differ",
+      "their frequencies differ by 2 Hz"
+     ],
+     "a": 0,
+     "exp": [
+      "Number of beats per second = difference in frequencies"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "strings",
+   "title": "Stationary Waves & Vibrating Strings",
+   "notes": "<p>Two identical waves moving opposite ways form a <b>stationary wave</b>: nodes (no motion) and antinodes (maximum motion). Adjacent nodes are $\\lambda/2$ apart; node to antinode $\\lambda/4$. All particles between two nodes move in phase.</p>\n<p>A string fixed at both ends vibrates in modes $f_n=\\dfrac{n}{2L}\\sqrt{\\dfrac T\\mu}$ — all harmonics. The $p$-th overtone is the $(p+1)$-th harmonic, with $p+2$ nodes and $p+1$ antinodes.</p>",
+   "formulas": [
+    [
+     "Modes of a string",
+     "f_n=\\dfrac{n}{2L}\\sqrt{\\dfrac T\\mu},\\quad n=1,2,3\\dots"
+    ],
+    [
+     "Wire of density ρ, diameter D",
+     "f=\\dfrac{1}{LD}\\sqrt{\\dfrac{T}{\\pi\\rho}}"
+    ],
+    [
+     "Node–antinode distance",
+     "\\dfrac\\lambda4"
+    ],
+    [
+     "Consecutive resonances",
+     "f_1=f_{n+1}-f_n"
+    ]
+   ],
+   "tip": "$p$-th overtone of a string = $(p+1)$-th harmonic.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "Two wires of the same material have lengths $L$ and $3L$ and radii $2r$ and $r$, under equal tension. The ratio of their fundamental frequencies is",
+     "o": [
+      "$1:6$",
+      "$6:1$",
+      "$3:2$",
+      "$2:3$"
+     ],
+     "a": 2,
+     "exp": [
+      "$f\\propto\\dfrac{1}{Lr}$ (same $T$ and density)",
+      "$\\dfrac{f_1}{f_2}=\\dfrac{3L\\cdot r}{L\\cdot2r}=\\dfrac32$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (M)",
+     "q": "For a sonometer wire, the tension and length are both tripled and the diameter is doubled. The frequency becomes",
+     "o": [
+      "$\\dfrac{\\sqrt3f}{2}$",
+      "$\\dfrac{f}{3}$",
+      "$\\dfrac f6$",
+      "$\\dfrac{f}{2\\sqrt3}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$f\\propto\\dfrac{\\sqrt T}{LD}$",
+      "$\\dfrac{\\sqrt3}{3\\times2}=\\dfrac{1}{2\\sqrt3}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "A sonometer wire vibrates with 5 antinodes with load $M_1$ and with 3 antinodes with load $M_2$, at the same frequency. The ratio $M_2:M_1$ is",
+     "o": [
+      "$25:9$",
+      "$5:3$",
+      "$3:5$",
+      "$9:25$"
+     ],
+     "a": 0,
+     "exp": [
+      "$f=\\dfrac{n}{2L}\\sqrt{\\dfrac{Mg}{\\mu}}$ fixed $\\Rightarrow\\sqrt M\\propto\\dfrac1n$",
+      "$\\dfrac{M_2}{M_1}=\\dfrac{5^2}{3^2}=\\dfrac{25}{9}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E)",
+     "q": "A wire fixed at both ends resonates at $320\\ \\text{Hz}$ and next at $400\\ \\text{Hz}$. Its fundamental frequency is",
+     "o": [
+      "$720\\ \\text{Hz}$",
+      "$160\\ \\text{Hz}$",
+      "$40\\ \\text{Hz}$",
+      "$80\\ \\text{Hz}$"
+     ],
+     "a": 3,
+     "exp": [
+      "Consecutive harmonics differ by the fundamental: $400-320=80\\ \\text{Hz}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "A string fixed at both ends vibrates with $n$ nodes (including the ends). Its length is",
+     "o": [
+      "$(n-1)\\dfrac\\lambda2$",
+      "$n\\dfrac\\lambda2$",
+      "$n\\lambda$",
+      "$(n+1)\\dfrac\\lambda2$"
+     ],
+     "a": 0,
+     "exp": [
+      "$n$ nodes make $n-1$ loops, each $\\dfrac\\lambda2$ long"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "A sonometer wire vibrates in its third overtone. The numbers of nodes and antinodes are",
+     "o": [
+      "4 nodes and 3 antinodes",
+      "3 nodes and 4 antinodes",
+      "5 nodes and 4 antinodes",
+      "4 nodes and 4 antinodes"
+     ],
+     "a": 2,
+     "exp": [
+      "Third overtone = 4th harmonic = 4 loops",
+      "4 antinodes and $4+1=5$ nodes"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (E)",
+     "q": "A tuning fork gives 4 beats/s with a $40\\ \\text{cm}$ sonometer wire, and also 4 beats/s when the wire is shortened to $39\\ \\text{cm}$. The fork’s frequency is",
+     "o": [
+      "$256\\ \\text{Hz}$",
+      "$320\\ \\text{Hz}$",
+      "$312\\ \\text{Hz}$",
+      "$316\\ \\text{Hz}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$f\\propto\\dfrac1L$: $40\\ \\text{cm}$ gives $n-4$, $39\\ \\text{cm}$ gives $n+4$",
+      "$\\dfrac{n-4}{n+4}=\\dfrac{39}{40}\\Rightarrow n=316\\ \\text{Hz}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (E)",
+     "q": "A sonometer resonates at $50\\ \\text{cm}$ with a bob hanging in air, and at $45\\ \\text{cm}$ when the bob is fully immersed in water (same fork). The relative density of the bob is about",
+     "o": [
+      "$2.5$",
+      "$5.26$",
+      "$10$",
+      "$1.11$"
+     ],
+     "a": 1,
+     "exp": [
+      "$L\\propto\\sqrt{T}$: $\\dfrac{W}{W-U}=\\left(\\dfrac{50}{45}\\right)^2=\\dfrac{100}{81}$",
+      "$\\dfrac UW=\\dfrac{19}{100}$ → relative density $=\\dfrac{W}{U}=\\dfrac{100}{19}\\approx5.26$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "In a stationary wave, the distance between a node and the nearest antinode is",
+     "o": [
+      "$\\dfrac\\lambda2$",
+      "$\\lambda$",
+      "$\\dfrac{\\lambda}{8}$",
+      "$\\dfrac\\lambda4$"
+     ],
+     "a": 3,
+     "exp": [
+      "Nodes are $\\dfrac\\lambda2$ apart and antinodes lie midway"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (M)",
+     "q": "In a stationary wave, all particles between two adjacent nodes have the same",
+     "o": [
+      "amplitude",
+      "energy",
+      "maximum speed",
+      "phase"
+     ],
+     "a": 3,
+     "exp": [
+      "Within one loop all particles move up and down together",
+      "Their amplitudes differ (zero at nodes, maximum at the antinode)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pipes",
+   "title": "Organ Pipes & Resonance Tube",
+   "notes": "<ul><li><b>Open pipe</b> (antinodes at both ends): all harmonics, $f_n=\\dfrac{nv}{2L}$.</li>\n<li><b>Closed pipe</b> (node at the closed end): only odd harmonics, $f_n=\\dfrac{(2n-1)v}{4L}$. Its $p$-th overtone is the $(2p+1)$-th harmonic.</li>\n<li>Same length: open-pipe fundamental is twice the closed-pipe fundamental.</li>\n<li><b>Resonance tube:</b> successive resonating lengths $l_1$, $l_2$ give $\\lambda=2(l_2-l_1)$ and end correction $e=\\dfrac{l_2-3l_1}{2}$ (≈ $0.3d$).</li></ul>",
+   "formulas": [
+    [
+     "Open pipe",
+     "f_n=\\dfrac{nv}{2L}"
+    ],
+    [
+     "Closed pipe",
+     "f_n=\\dfrac{(2n-1)v}{4L}"
+    ],
+    [
+     "With end correction",
+     "L_{\\text{eff}}=L+0.3d\\ (\\text{closed}),\\ L+0.6d\\ (\\text{open})"
+    ],
+    [
+     "Resonance tube",
+     "\\lambda=2(l_2-l_1),\\qquad e=\\dfrac{l_2-3l_1}{2}"
+    ]
+   ],
+   "tip": "Closed pipe ↔ odd harmonics only; its $p$-th overtone is the $(2p+1)$-th harmonic.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (E)",
+     "q": "A pipe closed at one end has fundamental frequency $150\\ \\text{Hz}$. If it is opened at both ends, its fundamental becomes",
+     "o": [
+      "$150\\ \\text{Hz}$",
+      "$75\\ \\text{Hz}$",
+      "$450\\ \\text{Hz}$",
+      "$300\\ \\text{Hz}$"
+     ],
+     "a": 3,
+     "exp": [
+      "Closed: $\\dfrac{v}{4L}$; open: $\\dfrac{v}{2L}$ — twice as much"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 27 Apr (E)",
+     "q": "The ratio of the first overtone of an open pipe to that of a closed pipe of the same length is",
+     "o": [
+      "$1:2$",
+      "$2:1$",
+      "$3:4$",
+      "$4:3$"
+     ],
+     "a": 3,
+     "exp": [
+      "Open 1st overtone: $\\dfrac{2v}{2L}=\\dfrac vL$. Closed 1st overtone: $\\dfrac{3v}{4L}$",
+      "Ratio $=1:\\dfrac34=4:3$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "The first overtone of a closed pipe is in unison with the third overtone of an open pipe. The ratio of their lengths (closed : open) is",
+     "o": [
+      "$1:2$",
+      "$3:4$",
+      "$8:3$",
+      "$3:8$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\dfrac{3v}{4L_c}=\\dfrac{4v}{2L_o}$",
+      "$\\dfrac{L_c}{L_o}=\\dfrac{3}{8}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 5 May (E)",
+     "q": "A closed pipe has fundamental $1500\\ \\text{Hz}$. A person can hear up to $19.5\\ \\text{kHz}$. The number of overtones he can hear is",
+     "o": [
+      "$12$",
+      "$13$",
+      "$7$",
+      "$6$"
+     ],
+     "a": 3,
+     "exp": [
+      "Closed pipe: $1500\\times(2n-1)\\le19500\\Rightarrow2n-1\\le13$",
+      "Harmonics 1, 3, …, 13 → 7 tones, i.e. 6 overtones"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E)",
+     "q": "A closed pipe of fundamental $f$ is cut into two equal halves. The fundamentals of the closed half and the open half are",
+     "o": [
+      "$2f$ and $4f$",
+      "$4f$ and $2f$",
+      "$2f$ and $2f$",
+      "$f$ and $2f$"
+     ],
+     "a": 0,
+     "exp": [
+      "Closed half: $\\dfrac{v}{4(L/2)}=2f$",
+      "Open half: $\\dfrac{v}{2(L/2)}=\\dfrac vL=4f$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (E)",
+     "q": "An open pipe is dipped vertically into water to half its length. Compared with before, its fundamental frequency",
+     "o": [
+      "becomes four times",
+      "halves",
+      "doubles",
+      "stays the same"
+     ],
+     "a": 3,
+     "exp": [
+      "It becomes a closed pipe of length $\\dfrac L2$: $f=\\dfrac{v}{4(L/2)}=\\dfrac v{2L}$",
+      "That equals the open pipe’s original fundamental"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (M)",
+     "q": "With a $512\\ \\text{Hz}$ fork, a resonance tube resonates at $16\\ \\text{cm}$ and $50\\ \\text{cm}$. The speed of sound and the end correction are",
+     "o": [
+      "$348\\ \\text{m/s}$ and $1\\ \\text{cm}$",
+      "$512\\ \\text{m/s}$ and $1\\ \\text{cm}$",
+      "$174\\ \\text{m/s}$ and $1\\ \\text{cm}$",
+      "$348\\ \\text{m/s}$ and $2\\ \\text{cm}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\lambda=2(50-16)=68\\ \\text{cm}\\Rightarrow v=512\\times0.68\\approx348\\ \\text{m/s}$",
+      "$e=\\dfrac{50-3\\times16}{2}=1\\ \\text{cm}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (E)",
+     "q": "An air column closed at one end resonates with a $415\\ \\text{Hz}$ fork ($v=332\\ \\text{m/s}$). Which length will <b>not</b> resonate?",
+     "o": [
+      "$100\\ \\text{cm}$",
+      "$40\\ \\text{cm}$",
+      "$60\\ \\text{cm}$",
+      "$20\\ \\text{cm}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\lambda=\\dfrac{332}{415}=0.8\\ \\text{m}$; resonance at $\\dfrac\\lambda4,\\dfrac{3\\lambda}4,\\dfrac{5\\lambda}{4}$",
+      "i.e. $20, 60, 100\\ \\text{cm}$ — not $40\\ \\text{cm}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (E)",
+     "q": "A closed pipe vibrates in its fourth overtone. The numbers of nodes and antinodes inside it are",
+     "o": [
+      "5 nodes and 5 antinodes",
+      "4 nodes and 4 antinodes",
+      "5 nodes and 4 antinodes",
+      "4 nodes and 5 antinodes"
+     ],
+     "a": 0,
+     "exp": [
+      "4th overtone of a closed pipe $=9$th harmonic $\\Rightarrow L=\\dfrac{9\\lambda}{4}$",
+      "That holds 5 nodes and 5 antinodes"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (E)",
+     "q": "Comparing a pipe open at both ends with one closed at one end (same length), the open pipe",
+     "o": [
+      "has half the fundamental",
+      "has only odd harmonics",
+      "has the same fundamental",
+      "has twice the fundamental and all harmonics"
+     ],
+     "a": 3,
+     "exp": [
+      "Open: $\\dfrac{v}{2L}$ with all harmonics. Closed: $\\dfrac{v}{4L}$ with odd harmonics only"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sound-doppler",
+   "title": "Speed of Sound & Doppler Effect",
+   "notes": "<p>Speed of sound in a gas $v=\\sqrt{\\dfrac{\\gamma RT}{M}}$: it rises with temperature ($v\\propto\\sqrt T$) and humidity (moist air is lighter), and does not depend on pressure at constant temperature.</p>\n<p><b>Doppler effect:</b> $f'=f\\,\\dfrac{v\\pm v_o}{v\\mp v_s}$ — use the upper signs when source and observer approach each other.</p>",
+   "formulas": [
+    [
+     "Speed in a gas",
+     "v=\\sqrt{\\dfrac{\\gamma RT}{M}}"
+    ],
+    [
+     "Doppler effect",
+     "f'=f\\,\\dfrac{v+v_o}{v-v_s}\\ \\ (\\text{approaching})"
+    ],
+    [
+     "Echo",
+     "2d=vt"
+    ]
+   ],
+   "tip": "Doppler sign rule: anything moving <b>towards</b> the other raises the frequency.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (M)",
+     "q": "At the same temperature, the ratio of the speed of sound in helium ($\\gamma=\\tfrac53$, $M=4$) to that in nitrogen ($\\gamma=\\tfrac75$, $M=28$) is",
+     "o": [
+      "$\\dfrac{5}{3}$",
+      "$\\dfrac{5}{\\sqrt3}$",
+      "$\\sqrt7$",
+      "$\\dfrac{\\sqrt3}{5}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$v\\propto\\sqrt{\\dfrac\\gamma M}$: $\\sqrt{\\dfrac{5/3}{4}\\cdot\\dfrac{28}{7/5}}=\\sqrt{\\dfrac{5}{12}\\times20}$",
+      "$=\\sqrt{\\dfrac{25}{3}}=\\dfrac{5}{\\sqrt3}\\approx2.89$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (M)",
+     "q": "As the humidity of air increases, the speed of sound",
+     "o": [
+      "becomes zero",
+      "decreases",
+      "stays the same",
+      "increases"
+     ],
+     "a": 3,
+     "exp": [
+      "Water vapour is lighter than dry air, so the density falls",
+      "$v\\propto\\dfrac1{\\sqrt\\rho}$ rises"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The temperature of air rises from $27^\\circ\\text{C}$ to $127^\\circ\\text{C}$. The speed of sound becomes",
+     "o": [
+      "unchanged",
+      "$\\dfrac{2}{\\sqrt3}$ times",
+      "$\\dfrac43$ times",
+      "$\\dfrac{\\sqrt3}{2}$ times"
+     ],
+     "a": 1,
+     "exp": [
+      "$v\\propto\\sqrt T$: $\\sqrt{\\dfrac{400}{300}}=\\dfrac{2}{\\sqrt3}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M)",
+     "q": "A whistle of $500\\ \\text{Hz}$ approaches a stationary observer at $30\\ \\text{m/s}$ ($v=330\\ \\text{m/s}$). The observed frequency is",
+     "o": [
+      "$550\\ \\text{Hz}$",
+      "$500\\ \\text{Hz}$",
+      "$458\\ \\text{Hz}$",
+      "$545\\ \\text{Hz}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$f'=500\\times\\dfrac{330}{330-30}=500\\times\\dfrac{330}{300}=550\\ \\text{Hz}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (M)",
+     "q": "An observer moves towards a stationary source at one-tenth the speed of sound. The apparent frequency increases by",
+     "o": [
+      "$11.1\\%$",
+      "$10\\%$",
+      "$9\\%$",
+      "$20\\%$"
+     ],
+     "a": 1,
+     "exp": [
+      "$f'=f\\,\\dfrac{v+v/10}{v}=1.1f$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (E)",
+     "q": "A source moves away from a stationary observer. The observer hears half the original frequency when the source speed is",
+     "o": [
+      "equal to the speed of sound",
+      "twice the speed of sound",
+      "half the speed of sound",
+      "one-third the speed of sound"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\dfrac{v}{v+v_s}=\\dfrac12\\Rightarrow v_s=v$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (E)",
+     "q": "Two trains approach each other, each at $30\\ \\text{m/s}$. One sounds a $300\\ \\text{Hz}$ whistle ($v=330\\ \\text{m/s}$). A passenger in the other train hears",
+     "o": [
+      "$330\\ \\text{Hz}$",
+      "$327\\ \\text{Hz}$",
+      "$360\\ \\text{Hz}$",
+      "$250\\ \\text{Hz}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$f'=300\\times\\dfrac{330+30}{330-30}=300\\times\\dfrac{360}{300}=360\\ \\text{Hz}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (E)",
+     "q": "A source moving at one-tenth the speed of sound passes a stationary observer. The ratio of the frequencies heard while approaching and while receding is",
+     "o": [
+      "$9:11$",
+      "$11:9$",
+      "$11:10$",
+      "$10:9$"
+     ],
+     "a": 1,
+     "exp": [
+      "Approaching: $\\dfrac{v}{0.9v}$; receding: $\\dfrac{v}{1.1v}$",
+      "Ratio $=\\dfrac{1.1}{0.9}=\\dfrac{11}{9}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E)",
+     "q": "A gun is fired between two parallel cliffs. Echoes are heard after $1\\ \\text{s}$ and $3\\ \\text{s}$ ($v=330\\ \\text{m/s}$). The distance between the cliffs is",
+     "o": [
+      "$495\\ \\text{m}$",
+      "$1320\\ \\text{m}$",
+      "$660\\ \\text{m}$",
+      "$330\\ \\text{m}$"
+     ],
+     "a": 2,
+     "exp": [
+      "Distances to cliffs: $\\dfrac{330\\times1}{2}=165\\ \\text{m}$ and $\\dfrac{330\\times3}{2}=495\\ \\text{m}$",
+      "Total $=660\\ \\text{m}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sound-characteristics",
+   "title": "Characteristics of Sound",
+   "notes": "<ul><li><b>Pitch</b> depends on frequency.</li><li><b>Loudness</b> depends on intensity (∝ amplitude² × frequency²).</li>\n<li><b>Quality (timbre)</b> depends on the number and strength of overtones (the waveform).</li></ul>\n<p>Musical instruments: string (sitar, violin), wind (flute, shehnai) and percussion (tabla, drum).</p>",
+   "formulas": [
+    [
+     "Intensity",
+     "I\\propto A^2f^2"
+    ],
+    [
+     "Equal energy, different frequencies",
+     "A_1f_1=A_2f_2"
+    ]
+   ],
+   "tip": "Pitch ↔ frequency, loudness ↔ amplitude, quality ↔ overtones.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (M)",
+     "q": "Match correctly: pitch, loudness and quality of a sound depend respectively on",
+     "o": [
+      "overtones, frequency, intensity",
+      "frequency, overtones, intensity",
+      "frequency, intensity, overtones",
+      "intensity, frequency, overtones"
+     ],
+     "a": 2,
+     "exp": [
+      "Pitch ↔ frequency; loudness ↔ intensity; quality ↔ harmonics present"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (M)",
+     "q": "Which statement about pitch is <b>wrong</b>?",
+     "o": [
+      "Pitch depends on the amplitude of the wave",
+      "A woman’s voice usually has higher pitch than a man’s",
+      "Pitch depends on frequency",
+      "A shrill sound has high pitch"
+     ],
+     "a": 0,
+     "exp": [
+      "Amplitude affects loudness, not pitch"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M)",
+     "q": "Which of these is <b>not</b> a percussion instrument?",
+     "o": [
+      "Flute",
+      "Tabla",
+      "Mridangam",
+      "Drum"
+     ],
+     "a": 0,
+     "exp": [
+      "A flute is a wind instrument — the air column vibrates"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (M)",
+     "q": "Instruments P (frequency $n$) and Q (frequency $n/4$) send out sound of equal energy. If P’s amplitude is $A$, Q’s amplitude is",
+     "o": [
+      "$16A$",
+      "$\\dfrac A4$",
+      "$4A$",
+      "$2A$"
+     ],
+     "a": 2,
+     "exp": [
+      "Energy $\\propto A^2f^2$; equal energy means $Af$ is the same",
+      "$A_Q=A\\times\\dfrac{n}{n/4}=4A$"
+     ]
+    }
+   ]
+  }
+ ]
+}

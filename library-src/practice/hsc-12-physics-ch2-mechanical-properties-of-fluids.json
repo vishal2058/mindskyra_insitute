@@ -1,0 +1,836 @@
+{
+ "chapter": "Mechanical Properties of Fluids",
+ "math": true,
+ "total": 46,
+ "topics": [
+  {
+   "id": "pressure-buoyancy",
+   "title": "Pressure, Pascal’s Law & Buoyancy",
+   "notes": "<h4>Pressure in a liquid</h4><p>At depth $h$: $P=P_0+\\rho gh$. It acts equally in all directions and depends only on depth, not on the shape of the vessel.</p>\n<h4>Pascal’s law</h4><p>Pressure applied to an enclosed liquid is transmitted equally everywhere. In a hydraulic press, $\\dfrac{F_1}{A_1}=\\dfrac{F_2}{A_2}$, so a small force lifts a big load.</p>\n<h4>Floating</h4><p>A floating body displaces liquid equal to its own weight. A body floating at the interface of two liquids balances its weight with the buoyancy from both.</p>",
+   "formulas": [
+    [
+     "Pressure at depth",
+     "P=P_0+\\rho gh"
+    ],
+    [
+     "Hydraulic press",
+     "\\dfrac{F_1}{A_1}=\\dfrac{F_2}{A_2}\\Rightarrow\\dfrac{F_2}{F_1}=\\left(\\dfrac{d_2}{d_1}\\right)^2"
+    ],
+    [
+     "Floating body",
+     "\\rho_{\\text{body}}V=\\rho_{\\text{liq}}V_{\\text{sub}}"
+    ],
+    [
+     "Bubble rising (Boyle)",
+     "(P_0+\\rho gh)V_1=P_0V_2"
+    ],
+    [
+     "1 atm",
+     "\\approx1.013\\times10^{5}\\ \\text{Pa}\\approx10\\ \\text{m of water}"
+    ]
+   ],
+   "tip": "Hydraulic press: force ratio = area ratio = (diameter ratio)².",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "The pistons of a hydraulic press have diameters $2\\ \\text{cm}$ and $20\\ \\text{cm}$. The ratio of the forces on the large and small pistons is",
+     "o": [
+      "$10:1$",
+      "$1:100$",
+      "$100:1$",
+      "$1000:1$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\dfrac{F_2}{F_1}=\\dfrac{A_2}{A_1}=\\left(\\dfrac{20}{2}\\right)^2=100$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M)",
+     "q": "A force of $50\\ \\text{N}$ acts on the small piston ($10\\ \\text{cm}^2$) of a hydraulic press. The force on the large piston ($1000\\ \\text{cm}^2$) is",
+     "o": [
+      "$5000\\ \\text{N}$",
+      "$0.5\\ \\text{N}$",
+      "$500\\ \\text{N}$",
+      "$50000\\ \\text{N}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$F_2=F_1\\dfrac{A_2}{A_1}=50\\times100=5000\\ \\text{N}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M)",
+     "q": "A hydraulic lift must support a car of weight $16000\\ \\text{N}$ using a pressure of $2\\times10^{5}\\ \\text{Pa}$. The piston area needed is",
+     "o": [
+      "$0.008\\ \\text{m}^2$",
+      "$0.08\\ \\text{m}^2$",
+      "$12.5\\ \\text{m}^2$",
+      "$0.8\\ \\text{m}^2$"
+     ],
+     "a": 1,
+     "exp": [
+      "$A=\\dfrac FP=\\dfrac{16000}{2\\times10^{5}}=0.08\\ \\text{m}^2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (E)",
+     "q": "An air bubble rising from the bottom of a lake doubles its diameter at the surface. If atmospheric pressure equals $10\\ \\text{m}$ of water, the lake is about (temperature constant)",
+     "o": [
+      "$70\\ \\text{m}$ deep",
+      "$10\\ \\text{m}$ deep",
+      "$30\\ \\text{m}$ deep",
+      "$80\\ \\text{m}$ deep"
+     ],
+     "a": 0,
+     "exp": [
+      "Diameter ×2 → volume ×8, so pressure at the bottom $=8$ atm",
+      "Water above gives $7$ atm $=70\\ \\text{m}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M)",
+     "q": "A sphere floats at the interface of oil ($800\\ \\text{kg/m}^3$) and mercury ($13600\\ \\text{kg/m}^3$) with one-quarter of its volume in mercury. Its density is",
+     "o": [
+      "$4600\\ \\text{kg/m}^3$",
+      "$7200\\ \\text{kg/m}^3$",
+      "$3400\\ \\text{kg/m}^3$",
+      "$4000\\ \\text{kg/m}^3$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\rho=\\tfrac14(13600)+\\tfrac34(800)=3400+600=4000\\ \\text{kg/m}^3$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The pressure at the bottom of a $5\\ \\text{m}$ deep tank of water, open to air ($P_0=10^5\\ \\text{Pa}$, $g=10$), is",
+     "o": [
+      "$1.5\\times10^{5}\\ \\text{Pa}$",
+      "$5\\times10^{5}\\ \\text{Pa}$",
+      "$1\\times10^{5}\\ \\text{Pa}$",
+      "$5\\times10^{4}\\ \\text{Pa}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$P=P_0+\\rho gh=10^5+1000\\times10\\times5=1.5\\times10^5\\ \\text{Pa}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "surface-tension",
+   "title": "Surface Tension & Surface Energy",
+   "notes": "<h4>Surface tension</h4><p>Force per unit length along the surface: $T=F/l$ (N/m). Equivalently, work per unit increase in area (J/m²). It <b>decreases</b> as temperature rises.</p>\n<h4>Count the surfaces</h4><p>A drop has <b>one</b> surface; a soap bubble or a soap film has <b>two</b>.</p>\n<h4>Splitting and merging drops</h4><p>Volume is conserved: $R^3=nr^3$. Splitting increases total area (needs work); merging decreases it (releases energy). Surface energy of $n$ small drops : one big drop $=n^{1/3}:1$.</p>",
+   "formulas": [
+    [
+     "Definition",
+     "T=\\dfrac Fl=\\dfrac{W}{\\Delta A}"
+    ],
+    [
+     "Film or bubble (two surfaces)",
+     "W=2T\\,\\Delta A"
+    ],
+    [
+     "Splitting into n drops",
+     "W=4\\pi R^2T\\left(n^{1/3}-1\\right)"
+    ],
+    [
+     "Blowing a bubble (r₁ → r₂)",
+     "W=8\\pi T\\left(r_2^2-r_1^2\\right)"
+    ],
+    [
+     "Floating needle (max radius)",
+     "\\pi r^2\\rho g=2T\\Rightarrow r=\\sqrt{\\dfrac{2T}{\\pi\\rho g}}"
+    ]
+   ],
+   "tip": "Bubble or film → two surfaces → put a factor 2. Drop → one surface.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (M)",
+     "q": "A drop of radius $R$ is broken into 64 identical droplets. The work done is",
+     "o": [
+      "$12\\pi R^2T$",
+      "$4\\pi R^2T$",
+      "$16\\pi R^2T$",
+      "$64\\pi R^2T$"
+     ],
+     "a": 0,
+     "exp": [
+      "$r=\\dfrac R4$ (since $64r^3=R^3$)",
+      "$\\Delta A=4\\pi\\left(64\\cdot\\dfrac{R^2}{16}-R^2\\right)=12\\pi R^2$, so $W=12\\pi R^2T$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (E)",
+     "q": "1000 identical small drops merge into one big drop. The ratio of the surface energy of the big drop to the total surface energy of the small drops is",
+     "o": [
+      "$1:10$",
+      "$1:1000$",
+      "$1:100$",
+      "$10:1$"
+     ],
+     "a": 0,
+     "exp": [
+      "$R=10r$; big drop area $4\\pi(10r)^2=400\\pi r^2$",
+      "Small drops: $1000\\times4\\pi r^2=4000\\pi r^2$. Ratio $=1:10$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (E)",
+     "q": "A drop with surface energy $E$ is sprayed into 512 identical droplets. Their total surface energy is",
+     "o": [
+      "$E$",
+      "$8E$",
+      "$64E$",
+      "$512E$"
+     ],
+     "a": 1,
+     "exp": [
+      "Total area grows by $n^{1/3}=\\sqrt[3]{512}=8$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (M)",
+     "q": "Two identical drops merge into one. The ratio of the surface energy of the new drop to the total surface energy of the two drops is",
+     "o": [
+      "$1:2$",
+      "$2^{-1/3}:1$",
+      "$1:1$",
+      "$2^{1/3}:1$"
+     ],
+     "a": 1,
+     "exp": [
+      "$R=2^{1/3}r$; new area $=4\\pi r^2\\cdot2^{2/3}$",
+      "Ratio $=\\dfrac{2^{2/3}}{2}=2^{-1/3}\\approx0.79$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (E)",
+     "q": "The work done in blowing a soap bubble from diameter $d$ to diameter $D$ (surface tension $T$) is",
+     "o": [
+      "$8\\pi T(D^2-d^2)$",
+      "$2\\pi T(D^2-d^2)$",
+      "$\\pi T(D^2-d^2)$",
+      "$4\\pi T(D^2-d^2)$"
+     ],
+     "a": 1,
+     "exp": [
+      "Two surfaces: $W=2T\\cdot4\\pi(R^2-r^2)$ with $R=\\dfrac D2$, $r=\\dfrac d2$",
+      "$W=8\\pi T\\cdot\\dfrac{D^2-d^2}{4}=2\\pi T(D^2-d^2)$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M)",
+     "q": "Increasing the area of a soap film by $50\\ \\text{cm}^2$ needs $3\\times10^{-4}\\ \\text{J}$ of work. The surface tension is",
+     "o": [
+      "$0.06\\ \\text{N/m}$",
+      "$0.03\\ \\text{N/m}$",
+      "$0.015\\ \\text{N/m}$",
+      "$0.3\\ \\text{N/m}$"
+     ],
+     "a": 1,
+     "exp": [
+      "A film has two surfaces: $W=2T\\Delta A$",
+      "$T=\\dfrac{3\\times10^{-4}}{2\\times5\\times10^{-3}}=0.03\\ \\text{N/m}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (E)",
+     "q": "A soap film is formed on a square wire frame of side $l$. The force of surface tension on one side of the frame is",
+     "o": [
+      "$4Tl$",
+      "$Tl$",
+      "$8Tl$",
+      "$2Tl$"
+     ],
+     "a": 3,
+     "exp": [
+      "The film has two surfaces, each pulling with $Tl$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "A greased steel needle of radius $r$ just floats on water. The largest radius for which this is possible is",
+     "o": [
+      "$\\sqrt{\\dfrac{4T}{\\pi\\rho g}}$",
+      "$\\sqrt{\\dfrac{T}{\\pi\\rho g}}$",
+      "$\\sqrt{\\dfrac{2T}{\\pi\\rho g}}$",
+      "$\\dfrac{2T}{\\pi\\rho g}$"
+     ],
+     "a": 2,
+     "exp": [
+      "Surface tension acts along both sides: upward force per length $=2T$",
+      "Weight per length $=\\pi r^2\\rho g$; equate: $r=\\sqrt{\\dfrac{2T}{\\pi\\rho g}}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (E)",
+     "q": "As the temperature of a liquid rises, its surface tension",
+     "o": [
+      "first increases then decreases",
+      "stays constant",
+      "increases",
+      "decreases"
+     ],
+     "a": 3,
+     "exp": [
+      "Intermolecular attraction weakens with temperature",
+      "It becomes zero at the critical temperature"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "A molecule lies deep inside a liquid, its sphere of influence fully within the liquid. The net cohesive force on it is",
+     "o": [
+      "zero",
+      "equal to its weight",
+      "directed upward",
+      "directed downward"
+     ],
+     "a": 0,
+     "exp": [
+      "It is pulled equally in all directions",
+      "(A surface molecule feels a net inward pull — the origin of surface tension.)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "excess-pressure",
+   "title": "Excess Pressure in Drops & Bubbles",
+   "notes": "<p>Because of surface tension, the pressure inside a curved surface is higher on the concave side.</p>\n<ul><li>Liquid drop or air bubble inside a liquid (one surface): $\\Delta P=\\dfrac{2T}{r}$.</li><li>Soap bubble in air (two surfaces): $\\Delta P=\\dfrac{4T}{r}$.</li></ul>\n<p>Smaller bubbles have <b>higher</b> pressure — if two bubbles are joined, the smaller one shrinks into the larger.</p>",
+   "formulas": [
+    [
+     "Drop",
+     "\\Delta P=\\dfrac{2T}{r}"
+    ],
+    [
+     "Soap bubble",
+     "\\Delta P=\\dfrac{4T}{r}"
+    ],
+    [
+     "Two bubbles combine (isothermal, vacuum)",
+     "R=\\sqrt{r_1^2+r_2^2}"
+    ],
+    [
+     "Volume ratio from pressure ratio",
+     "\\dfrac{V_1}{V_2}=\\left(\\dfrac{\\Delta P_2}{\\Delta P_1}\\right)^3"
+    ]
+   ],
+   "tip": "Smaller radius → larger excess pressure. Soap bubble uses $4T/r$, a drop $2T/r$.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "A drop is split into 8 identical droplets. The excess pressure inside each droplet compared with the original drop is",
+     "o": [
+      "one-eighth",
+      "8 times",
+      "double",
+      "half"
+     ],
+     "a": 2,
+     "exp": [
+      "$r=\\dfrac R2$ and $\\Delta P\\propto\\dfrac1r$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (E)",
+     "q": "The excess pressures inside two soap bubbles are in the ratio $1:2$. The ratio of their volumes is",
+     "o": [
+      "$1:8$",
+      "$4:1$",
+      "$2:1$",
+      "$8:1$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\Delta P\\propto\\dfrac1r\\Rightarrow r_1:r_2=2:1$",
+      "$V\\propto r^3\\Rightarrow8:1$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (E)",
+     "q": "The excess pressures inside two water drops are in the ratio $2:1$. The ratio of their masses is",
+     "o": [
+      "$1:4$",
+      "$1:2$",
+      "$1:8$",
+      "$8:1$"
+     ],
+     "a": 2,
+     "exp": [
+      "$r_1:r_2=1:2$",
+      "Mass $\\propto r^3$: $1:8$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (E)",
+     "q": "Two soap bubbles of radii $3\\ \\text{cm}$ and $4\\ \\text{cm}$ combine in vacuum under isothermal conditions. The radius of the new bubble is",
+     "o": [
+      "$7\\ \\text{cm}$",
+      "$3.5\\ \\text{cm}$",
+      "$4.5\\ \\text{cm}$",
+      "$5\\ \\text{cm}$"
+     ],
+     "a": 3,
+     "exp": [
+      "Surface energy is conserved: $R^2=r_1^2+r_2^2$",
+      "$R=\\sqrt{9+16}=5\\ \\text{cm}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (M)",
+     "q": "The excess pressure inside a soap bubble of radius $2\\ \\text{cm}$ is $4\\ \\text{Pa}$. The surface tension is",
+     "o": [
+      "$0.02\\ \\text{N/m}$",
+      "$0.04\\ \\text{N/m}$",
+      "$0.08\\ \\text{N/m}$",
+      "$0.01\\ \\text{N/m}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\Delta P=\\dfrac{4T}{r}\\Rightarrow T=\\dfrac{4\\times0.02}{4}=0.02\\ \\text{N/m}$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Two soap bubbles of different sizes are connected by a tube. Then",
+     "o": [
+      "nothing happens",
+      "both reach the same size",
+      "the smaller bubble shrinks and the larger one grows",
+      "the larger shrinks and the smaller grows"
+     ],
+     "a": 2,
+     "exp": [
+      "The smaller bubble has the higher pressure ($4T/r$)",
+      "Air flows from it into the larger bubble"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "capillarity",
+   "title": "Capillary Rise & Angle of Contact",
+   "notes": "<p>In a narrow tube a liquid rises (or falls) by $h=\\dfrac{2T\\cos\\theta}{r\\rho g}$ (Jurin’s law), so $h\\propto\\dfrac1r$ and $h\\propto\\dfrac1g$.</p>\n<ul><li><b>Acute</b> contact angle (water–glass): concave meniscus, liquid rises.</li><li><b>Obtuse</b> angle (mercury–glass): convex meniscus, liquid is depressed.</li>\n<li>If the tube is too short, the liquid does <b>not</b> overflow — the meniscus just becomes flatter.</li><li>In free fall ($g_{\\text{eff}}=0$), the liquid rises to the top of the tube.</li></ul>",
+   "formulas": [
+    [
+     "Jurin’s law",
+     "h=\\dfrac{2T\\cos\\theta}{r\\rho g}"
+    ],
+    [
+     "Mass of liquid raised",
+     "m=\\dfrac{2\\pi rT\\cos\\theta}{g}\\propto r"
+    ],
+    [
+     "Short tube",
+     "hR=\\text{constant}"
+    ]
+   ],
+   "tip": "Capillary rise is inversely proportional to both radius and $g$.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "Water rises to height $h$ in a capillary on the earth. On the moon ($g_m=g/6$), the same tube shows a rise of",
+     "o": [
+      "$\\sqrt6\\,h$",
+      "$\\dfrac h6$",
+      "$6h$",
+      "$h$"
+     ],
+     "a": 2,
+     "exp": [
+      "$h\\propto\\dfrac1g$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "A capillary tube dipped in water is inside a freely falling lift. The water",
+     "o": [
+      "rises to the usual height $h$",
+      "does not rise at all",
+      "rises to half the usual height",
+      "rises to the top of the tube"
+     ],
+     "a": 3,
+     "exp": [
+      "In free fall $g_{\\text{eff}}=0$, so $h=\\dfrac{2T\\cos\\theta}{r\\rho g_{\\text{eff}}}$ has no limit within the tube"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "Water rises to $h$ in a capillary. In another capillary with one-quarter the cross-sectional area, it rises to",
+     "o": [
+      "$\\dfrac h2$",
+      "$\\dfrac h4$",
+      "$4h$",
+      "$2h$"
+     ],
+     "a": 3,
+     "exp": [
+      "Area $\\times\\tfrac14$ → radius $\\times\\tfrac12$",
+      "$h\\propto\\dfrac1r\\Rightarrow2h$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (E)",
+     "q": "A capillary of radius $r$ lifts water of mass $m$. A capillary of radius $2r$ lifts a mass of",
+     "o": [
+      "$2m$",
+      "$4m$",
+      "$m$",
+      "$\\dfrac m2$"
+     ],
+     "a": 0,
+     "exp": [
+      "$m=\\pi r^2h\\rho$ with $h\\propto\\dfrac1r$, so $m\\propto r$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 5 May (E)",
+     "q": "Mercury in a glass capillary forms a convex meniscus because its angle of contact is",
+     "o": [
+      "obtuse",
+      "zero",
+      "exactly $90^\\circ$",
+      "acute"
+     ],
+     "a": 0,
+     "exp": [
+      "Cohesion of mercury exceeds its adhesion to glass",
+      "So $\\theta>90^\\circ$ and the level is depressed"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Water would rise $8\\ \\text{cm}$ in a capillary, but the tube projects only $5\\ \\text{cm}$ above the water. Then the water",
+     "o": [
+      "overflows like a fountain",
+      "rises to the top and its meniscus becomes flatter",
+      "rises only $3\\ \\text{cm}$",
+      "does not rise"
+     ],
+     "a": 1,
+     "exp": [
+      "$hR$ stays constant: the meniscus radius increases",
+      "Surface tension cannot push water out of the top"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Water rises $4\\ \\text{cm}$ in a capillary. In a capillary of double the radius it rises",
+     "o": [
+      "$2\\ \\text{cm}$",
+      "$1\\ \\text{cm}$",
+      "$4\\ \\text{cm}$",
+      "$8\\ \\text{cm}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$h\\propto\\dfrac1r$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E)",
+     "q": "The free surface of a liquid in contact with a solid is curved because",
+     "o": [
+      "of gravity alone",
+      "the liquid is incompressible",
+      "cohesive and adhesive forces are unequal",
+      "of viscosity"
+     ],
+     "a": 2,
+     "exp": [
+      "The resultant of cohesion and adhesion is not vertical",
+      "The surface sets perpendicular to it, so it curves"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "viscosity",
+   "title": "Viscosity, Stokes’ Law & Terminal Velocity",
+   "notes": "<p><b>Viscosity</b> is internal friction between fluid layers: $F=\\eta A\\dfrac{dv}{dx}$.</p>\n<p><b>Stokes’ law:</b> a small sphere moving slowly through a fluid feels $F=6\\pi\\eta rv$. A falling sphere speeds up until weight = buoyancy + viscous drag, then falls at a constant <b>terminal velocity</b> $v_t\\propto r^2$.</p>\n<p><b>Reynolds number</b> decides the flow: below about 2000 it is streamline (laminar); above about 3000 turbulent.</p>",
+   "formulas": [
+    [
+     "Stokes’ law",
+     "F=6\\pi\\eta rv"
+    ],
+    [
+     "Terminal velocity",
+     "v_t=\\dfrac{2r^2(\\rho-\\sigma)g}{9\\eta}"
+    ],
+    [
+     "n drops merge",
+     "R=n^{1/3}r\\Rightarrow v_t'=n^{2/3}v_t"
+    ],
+    [
+     "Reynolds number",
+     "R_e=\\dfrac{\\rho vD}{\\eta}"
+    ]
+   ],
+   "tip": "Merging drops: radius × $n^{1/3}$, terminal velocity × $n^{2/3}$.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (M)",
+     "q": "Eight identical rain drops falling with terminal speed $v$ merge into one drop. The new terminal speed is",
+     "o": [
+      "$2v$",
+      "$v$",
+      "$8v$",
+      "$4v$"
+     ],
+     "a": 3,
+     "exp": [
+      "$R=8^{1/3}r=2r$",
+      "$v_t\\propto r^2\\Rightarrow4v$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (M)",
+     "q": "125 identical drops, each with terminal velocity $v$, combine into one. Its terminal velocity is",
+     "o": [
+      "$125v$",
+      "$625v$",
+      "$25v$",
+      "$5v$"
+     ],
+     "a": 2,
+     "exp": [
+      "$v'=n^{2/3}v=125^{2/3}v=25v$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M)",
+     "q": "Two spheres of the same material have masses $M$ and $8M$. The ratio of their terminal velocities in a liquid is",
+     "o": [
+      "$1:8$",
+      "$1:64$",
+      "$1:2$",
+      "$1:4$"
+     ],
+     "a": 3,
+     "exp": [
+      "Mass ×8 → radius ×2",
+      "$v_t\\propto r^2\\Rightarrow1:4$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "Gold ($19.3\\ \\text{g/cm}^3$) and silver ($10.5\\ \\text{g/cm}^3$) spheres of equal radius fall through a liquid of density $1.5\\ \\text{g/cm}^3$. The ratio of their terminal speeds is about",
+     "o": [
+      "$1:2$",
+      "$3.7:1$",
+      "$1.84:1$",
+      "$2:1$"
+     ],
+     "a": 3,
+     "exp": [
+      "$v_t\\propto(\\rho-\\sigma)$",
+      "$\\dfrac{19.3-1.5}{10.5-1.5}=\\dfrac{17.8}{9}\\approx1.98$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E)",
+     "q": "A small sphere is dropped from rest into a long column of viscous liquid. Its velocity–time graph",
+     "o": [
+      "rises and then falls to zero",
+      "rises linearly forever",
+      "rises and then becomes constant",
+      "is constant from the start"
+     ],
+     "a": 2,
+     "exp": [
+      "Drag grows with speed until it balances the net weight",
+      "After that the sphere moves at terminal velocity"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (M)",
+     "q": "For flow of a liquid through a pipe, a Reynolds number of about $5000$ indicates",
+     "o": [
+      "flow only by capillarity",
+      "no flow",
+      "turbulent flow",
+      "streamline flow"
+     ],
+     "a": 2,
+     "exp": [
+      "$R_e>3000$ → turbulent; $R_e<2000$ → laminar"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A sphere of radius $r$ falling through a viscous liquid reaches terminal velocity when",
+     "o": [
+      "weight equals buoyancy plus viscous force",
+      "weight equals viscous force only, ignoring buoyancy",
+      "viscous force equals zero",
+      "buoyancy equals zero"
+     ],
+     "a": 0,
+     "exp": [
+      "Net force becomes zero, so acceleration stops"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The terminal velocity of a small sphere is proportional to",
+     "o": [
+      "the inverse of its radius",
+      "its radius",
+      "the cube of its radius",
+      "the square of its radius"
+     ],
+     "a": 3,
+     "exp": [
+      "$v_t=\\dfrac{2r^2(\\rho-\\sigma)g}{9\\eta}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bernoulli",
+   "title": "Equation of Continuity & Bernoulli’s Principle",
+   "notes": "<p><b>Continuity:</b> for an incompressible fluid $A_1v_1=A_2v_2$ — the fluid speeds up where the pipe narrows.</p>\n<p><b>Bernoulli:</b> along a streamline $P+\\tfrac12\\rho v^2+\\rho gh$ is constant. Faster flow → lower pressure (aeroplane lift, roofs blown off in storms).</p>\n<p><b>Torricelli:</b> liquid leaves a hole at depth $h$ with speed $\\sqrt{2gh}$.</p>",
+   "formulas": [
+    [
+     "Continuity",
+     "A_1v_1=A_2v_2"
+    ],
+    [
+     "Bernoulli",
+     "P+\\tfrac12\\rho v^2+\\rho gh=\\text{constant}"
+    ],
+    [
+     "Efflux speed",
+     "v=\\sqrt{2gh}"
+    ],
+    [
+     "Lift on a roof",
+     "F=\\tfrac12\\rho_{\\text{air}}v^2A"
+    ]
+   ],
+   "tip": "Narrow pipe → faster flow → lower pressure. That one chain explains most Bernoulli questions.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (E)",
+     "q": "Water flows at $2\\ \\text{m/s}$ where a pipe’s radius is $20\\ \\text{cm}$. Its speed where the radius is $10\\ \\text{cm}$ is",
+     "o": [
+      "$1\\ \\text{m/s}$",
+      "$16\\ \\text{m/s}$",
+      "$4\\ \\text{m/s}$",
+      "$8\\ \\text{m/s}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$v\\propto\\dfrac1{r^2}$: $2\\times\\left(\\dfrac{20}{10}\\right)^2=8\\ \\text{m/s}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "Water flows out of a small hole $5\\ \\text{m}$ below the water surface in a large tank. The speed of efflux is ($g=10$)",
+     "o": [
+      "$50\\ \\text{m/s}$",
+      "$10\\ \\text{m/s}$",
+      "$7\\ \\text{m/s}$",
+      "$5\\ \\text{m/s}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$v=\\sqrt{2gh}=\\sqrt{100}=10\\ \\text{m/s}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 27 Apr (E)",
+     "q": "In a horizontal pipe, the speed of water at point B is three times that at A, where the speed is $v$ and pressure $P$. The pressure at B is",
+     "o": [
+      "$P-9\\rho v^2$",
+      "$P+4\\rho v^2$",
+      "$P-4\\rho v^2$",
+      "$P-\\tfrac12\\rho v^2$"
+     ],
+     "a": 2,
+     "exp": [
+      "$P_B=P-\\tfrac12\\rho\\left((3v)^2-v^2\\right)=P-\\tfrac12\\rho(8v^2)$",
+      "$P_B=P-4\\rho v^2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (M)",
+     "q": "Wind blows at $40\\ \\text{m/s}$ over a flat roof of area $250\\ \\text{m}^2$. Taking air density $1.2\\ \\text{kg/m}^3$, the upward force on the roof is",
+     "o": [
+      "$4.8\\times10^{5}\\ \\text{N}$",
+      "$2.4\\times10^{5}\\ \\text{N}$",
+      "$1.2\\times10^{4}\\ \\text{N}$",
+      "$1.2\\times10^{5}\\ \\text{N}$"
+     ],
+     "a": 1,
+     "exp": [
+      "Pressure drop $=\\tfrac12\\rho v^2=\\tfrac12\\times1.2\\times1600=960\\ \\text{Pa}$",
+      "$F=960\\times250=2.4\\times10^{5}\\ \\text{N}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E)",
+     "q": "A horizontal pipe has diameters in the ratio $1:2$ at its two ends. The ratio of the kinetic energy per unit volume of the water at the narrow end to that at the wide end is",
+     "o": [
+      "$4:1$",
+      "$16:1$",
+      "$1:16$",
+      "$2:1$"
+     ],
+     "a": 1,
+     "exp": [
+      "$v\\propto\\dfrac1{d^2}$: speeds $4:1$",
+      "KE per volume $=\\tfrac12\\rho v^2$: $16:1$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 5 May (E)",
+     "q": "A square hole and a circular hole of radius $r$ at the same depth let out water at equal rates. The side of the square is",
+     "o": [
+      "$\\dfrac{r}{\\sqrt\\pi}$",
+      "$2r$",
+      "$\\pi r$",
+      "$r\\sqrt\\pi$"
+     ],
+     "a": 3,
+     "exp": [
+      "Same depth → same speed, so the areas must be equal",
+      "$a^2=\\pi r^2\\Rightarrow a=r\\sqrt\\pi$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "Water flows at $1\\ \\text{m/s}$ in a pipe of diameter $2\\ \\text{cm}$. To make it leave a nozzle at $4\\ \\text{m/s}$, the nozzle diameter should be",
+     "o": [
+      "$1.5\\ \\text{cm}$",
+      "$1\\ \\text{cm}$",
+      "$0.5\\ \\text{cm}$",
+      "$4\\ \\text{cm}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$v\\propto\\dfrac1{d^2}$: $d^2=\\dfrac{4\\ \\text{cm}^2}{4}=1\\ \\text{cm}^2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (E)",
+     "q": "A tap is $20\\ \\text{m}$ below the water level of an overhead tank. The speed of water coming out of the open tap is ($g=10$)",
+     "o": [
+      "$10\\ \\text{m/s}$",
+      "$20\\ \\text{m/s}$",
+      "$40\\ \\text{m/s}$",
+      "$14\\ \\text{m/s}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$v=\\sqrt{2gh}=\\sqrt{400}=20\\ \\text{m/s}$"
+     ]
+    }
+   ]
+  }
+ ]
+}

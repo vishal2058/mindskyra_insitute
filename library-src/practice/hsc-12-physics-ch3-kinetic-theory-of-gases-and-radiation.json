@@ -1,0 +1,714 @@
+{
+ "chapter": "Kinetic Theory of Gases and Radiation",
+ "math": true,
+ "total": 40,
+ "topics": [
+  {
+   "id": "kinetic-theory",
+   "title": "Kinetic Theory: Pressure, RMS Speed & Temperature",
+   "notes": "<p>Gas pressure comes from molecules hitting the walls: $P=\\tfrac13\\rho v_{\\text{rms}}^2$. Temperature measures the average kinetic energy of molecules.</p>\n<ul><li>$v_{\\text{rms}}=\\sqrt{\\dfrac{3RT}{M}}\\propto\\sqrt{\\dfrac TM}$ — doubles only if $T$ becomes 4 times.</li>\n<li>Average translational KE per molecule $=\\tfrac32kT$ — depends <b>only on temperature</b>, not on the gas.</li>\n<li>In an isothermal change, $v_{\\text{rms}}$ does not change.</li></ul>",
+   "formulas": [
+    [
+     "Pressure",
+     "P=\\tfrac13\\rho v_{\\text{rms}}^2=\\tfrac13\\dfrac{N}{V}mv_{\\text{rms}}^2"
+    ],
+    [
+     "RMS speed",
+     "v_{\\text{rms}}=\\sqrt{\\dfrac{3RT}{M}}=\\sqrt{\\dfrac{3P}{\\rho}}"
+    ],
+    [
+     "KE per molecule",
+     "\\bar E=\\tfrac32k_BT"
+    ],
+    [
+     "KE per mole",
+     "E=\\tfrac32RT"
+    ],
+    [
+     "RMS from speeds",
+     "v_{\\text{rms}}=\\sqrt{\\dfrac{\\sum v^2}{N}}"
+    ]
+   ],
+   "tip": "$v_{\\text{rms}}\\propto\\sqrt T$ but KE $\\propto T$. Always convert to kelvin first.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "The rms speed of gas molecules is proportional to",
+     "o": [
+      "$\\sqrt{\\dfrac MT}$",
+      "$\\dfrac TM$",
+      "$\\sqrt{TM}$",
+      "$\\sqrt{\\dfrac TM}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$v_{\\text{rms}}=\\sqrt{\\dfrac{3RT}{M}}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (E)",
+     "q": "At what temperature will hydrogen ($M=2$) have the same rms speed as oxygen ($M=32$) at $27^\\circ\\text{C}$?",
+     "o": [
+      "$37.5\\ \\text{K}$",
+      "$4800\\ \\text{K}$",
+      "$150\\ \\text{K}$",
+      "$18.75\\ \\text{K}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\dfrac{T_H}{2}=\\dfrac{300}{32}$",
+      "$T_H=\\dfrac{600}{32}=18.75\\ \\text{K}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "The mean kinetic energy of gas molecules at $27^\\circ\\text{C}$ is $E$. At $327^\\circ\\text{C}$ it is",
+     "o": [
+      "$4E$",
+      "$12E$",
+      "$\\sqrt2E$",
+      "$2E$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\bar E\\propto T$: $\\dfrac{600}{300}=2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M)",
+     "q": "At what temperature is the average kinetic energy of gas molecules half its value at $27^\\circ\\text{C}$?",
+     "o": [
+      "$-123^\\circ\\text{C}$",
+      "$13.5^\\circ\\text{C}$",
+      "$-150^\\circ\\text{C}$",
+      "$150^\\circ\\text{C}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$T=\\dfrac{300}{2}=150\\ \\text{K}$",
+      "$150-273=-123^\\circ\\text{C}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M)",
+     "q": "Hydrogen is heated at constant pressure until its volume doubles. Its rms speed becomes",
+     "o": [
+      "2 times",
+      "unchanged",
+      "4 times",
+      "$\\sqrt2$ times"
+     ],
+     "a": 3,
+     "exp": [
+      "Constant pressure: $V\\propto T$, so $T$ doubles",
+      "$v_{\\text{rms}}\\propto\\sqrt T\\Rightarrow\\sqrt2$ times"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (E)",
+     "q": "An ideal gas is compressed isothermally. The rms speed of its molecules",
+     "o": [
+      "increases",
+      "decreases",
+      "becomes zero",
+      "remains the same"
+     ],
+     "a": 3,
+     "exp": [
+      "$v_{\\text{rms}}$ depends only on temperature (for a given gas)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M)",
+     "q": "Seven molecules have speeds $1, 2, 3, 4, 5, 6, 7$ units. The ratio of rms speed to average speed is",
+     "o": [
+      "$\\dfrac{\\sqrt5}{2}$",
+      "$1$",
+      "$\\dfrac{2}{\\sqrt5}$",
+      "$\\sqrt2$"
+     ],
+     "a": 0,
+     "exp": [
+      "$v_{\\text{avg}}=\\dfrac{28}{7}=4$; $\\ v_{\\text{rms}}=\\sqrt{\\dfrac{140}{7}}=\\sqrt{20}$",
+      "Ratio $=\\dfrac{\\sqrt{20}}{4}=\\dfrac{\\sqrt5}{2}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "To double the average translational kinetic energy of gas molecules, the absolute temperature must be",
+     "o": [
+      "made four times",
+      "made $\\sqrt2$ times",
+      "halved",
+      "doubled"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\bar E=\\tfrac32kT\\propto T$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (M)",
+     "q": "In a closed container of fixed volume, the average force exerted by gas molecules on the walls is proportional to",
+     "o": [
+      "the square of temperature",
+      "the inverse of temperature",
+      "the square root of temperature",
+      "the absolute temperature"
+     ],
+     "a": 3,
+     "exp": [
+      "At constant volume $P\\propto T$, and force $=P\\times$ area"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The pressure of a gas in terms of its density $\\rho$ and rms speed is",
+     "o": [
+      "$\\tfrac13\\rho v_{\\text{rms}}^2$",
+      "$\\tfrac12\\rho v_{\\text{rms}}^2$",
+      "$\\rho v_{\\text{rms}}^2$",
+      "$\\tfrac23\\rho v_{\\text{rms}}^2$"
+     ],
+     "a": 0,
+     "exp": [
+      "From kinetic theory: $P=\\tfrac13\\rho v_{\\text{rms}}^2$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "specific-heats",
+   "title": "Degrees of Freedom, Specific Heats & Internal Energy",
+   "notes": "<p>By the <b>law of equipartition</b>, each degree of freedom carries $\\tfrac12kT$ per molecule.</p>\n<ul><li>Monatomic: $f=3$, $\\gamma=\\tfrac53$. Rigid diatomic: $f=5$, $\\gamma=\\tfrac75$. Non-rigid (vibrating) diatomic: $f=7$, $\\gamma=\\tfrac97$.</li>\n<li>$C_v=\\tfrac f2R$, $C_p=C_v+R$ (Mayer’s relation), $\\gamma=1+\\dfrac2f$.</li>\n<li>Internal energy of an ideal gas depends only on temperature: $U=\\tfrac f2nRT=\\tfrac f2PV$.</li></ul>",
+   "formulas": [
+    [
+     "Equipartition",
+     "U=\\tfrac f2\\,nRT"
+    ],
+    [
+     "Specific heats",
+     "C_v=\\tfrac f2R,\\quad C_p=C_v+R"
+    ],
+    [
+     "Ratio",
+     "\\gamma=\\dfrac{C_p}{C_v}=1+\\dfrac2f"
+    ],
+    [
+     "Heat at constant P / V",
+     "Q_p=nC_p\\Delta T,\\quad Q_v=nC_v\\Delta T"
+    ]
+   ],
+   "tip": "Monatomic 3 → γ = 5/3; diatomic 5 → 7/5; vibrating diatomic 7 → 9/7.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "For a non-rigid (vibrating) diatomic gas, $\\gamma=C_p/C_v$ is",
+     "o": [
+      "$\\dfrac75$",
+      "$\\dfrac97$",
+      "$\\dfrac53$",
+      "$\\dfrac43$"
+     ],
+     "a": 1,
+     "exp": [
+      "$f=7$ (3 translational + 2 rotational + 2 vibrational)",
+      "$\\gamma=1+\\dfrac27=\\dfrac97$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "A gas has $\\gamma=1.4$. Its molecules have degrees of freedom",
+     "o": [
+      "$6$",
+      "$7$",
+      "$5$",
+      "$3$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\gamma=1+\\dfrac2f\\Rightarrow f=\\dfrac{2}{0.4}=5$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "An ideal gas has molar heat capacity at constant pressure $C_p=\\dfrac{7R}{2}$. Its molecules are",
+     "o": [
+      "non-rigid diatomic",
+      "triatomic",
+      "diatomic (rigid)",
+      "monatomic"
+     ],
+     "a": 2,
+     "exp": [
+      "$C_v=C_p-R=\\dfrac{5R}2\\Rightarrow f=5$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (E)",
+     "q": "A diatomic gas absorbs $310\\ \\text{J}$ when heated at constant pressure. For the same rise in temperature at constant volume, the heat needed is about",
+     "o": [
+      "$221\\ \\text{J}$",
+      "$434\\ \\text{J}$",
+      "$310\\ \\text{J}$",
+      "$186\\ \\text{J}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\dfrac{Q_v}{Q_p}=\\dfrac{C_v}{C_p}=\\dfrac57$",
+      "$Q_v=310\\times\\dfrac57\\approx221\\ \\text{J}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "The heat needed to raise $2$ moles of nitrogen by $10\\ \\text{K}$ at constant pressure is ($R=8.31$)",
+     "o": [
+      "$166.2\\ \\text{J}$",
+      "$581.7\\ \\text{J}$",
+      "$415.5\\ \\text{J}$",
+      "$249.3\\ \\text{J}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$Q=nC_p\\Delta T=2\\times\\dfrac72\\times8.31\\times10$",
+      "$Q=581.7\\ \\text{J}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M)",
+     "q": "Six moles of oxygen are heated at constant volume through $10\\ \\text{K}$. The increase in internal energy is about ($R=8.31$)",
+     "o": [
+      "$748\\ \\text{J}$",
+      "$499\\ \\text{J}$",
+      "$1246\\ \\text{J}$",
+      "$1745\\ \\text{J}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\Delta U=nC_v\\Delta T=6\\times\\dfrac52\\times8.31\\times10\\approx1246\\ \\text{J}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "The internal energy of the (diatomic) air in a room of volume $V$ at pressure $P$ is",
+     "o": [
+      "$\\dfrac32PV$",
+      "$PV$",
+      "$\\dfrac52PV$",
+      "$\\dfrac72PV$"
+     ],
+     "a": 2,
+     "exp": [
+      "$U=\\tfrac52nRT=\\tfrac52PV$ (it does not depend on the temperature separately)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "A rigid diatomic gas is heated at constant pressure. The fraction of the heat supplied that increases its internal energy is",
+     "o": [
+      "$\\dfrac35$",
+      "$\\dfrac27$",
+      "$\\dfrac57$",
+      "$\\dfrac25$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\dfrac{\\Delta U}{Q}=\\dfrac{C_v}{C_p}=\\dfrac{5}{7}$ (the other $\\dfrac27$ is work)"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "According to the law of equipartition of energy, the energy associated with each degree of freedom per molecule is",
+     "o": [
+      "$\\tfrac32k_BT$",
+      "$\\tfrac12RT$",
+      "$k_BT$",
+      "$\\tfrac12k_BT$"
+     ],
+     "a": 3,
+     "exp": [
+      "Each quadratic term in the energy averages $\\tfrac12k_BT$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M)",
+     "q": "The difference between the principal specific heats of an ideal gas ($C_p-C_v$, per mole) equals",
+     "o": [
+      "$\\gamma R$",
+      "zero",
+      "$\\dfrac R2$",
+      "$R$"
+     ],
+     "a": 3,
+     "exp": [
+      "Mayer’s relation: $C_p-C_v=R$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gas-laws",
+   "title": "Gas Laws & Mean Free Path",
+   "notes": "<p>Ideal gas equation: $PV=nRT=Nk_BT$. Boyle ($PV$ const at fixed $T$) and Charles ($V\\propto T$ at fixed $P$) are special cases.</p>\n<p><b>Mean free path</b> — average distance between collisions: $\\lambda=\\dfrac{1}{\\sqrt2\\,\\pi d^2n}$. It increases at lower pressure.</p>",
+   "formulas": [
+    [
+     "Ideal gas equation",
+     "PV=nRT=Nk_BT"
+    ],
+    [
+     "Density",
+     "\\rho=\\dfrac{PM}{RT}"
+    ],
+    [
+     "Mean free path",
+     "\\lambda=\\dfrac{1}{\\sqrt2\\,\\pi d^2n}=\\dfrac{k_BT}{\\sqrt2\\,\\pi d^2P}"
+    ]
+   ],
+   "tip": "Compare states with ratios: $\\dfrac{P_1V_1}{n_1T_1}=\\dfrac{P_2V_2}{n_2T_2}$.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (E)",
+     "q": "Gas leaks from a cylinder at constant temperature, and its pressure falls from $4\\ \\text{atm}$ to $3\\ \\text{atm}$. The fraction of the gas that leaked is",
+     "o": [
+      "$\\dfrac34$",
+      "$\\dfrac13$",
+      "$\\dfrac12$",
+      "$\\dfrac14$"
+     ],
+     "a": 3,
+     "exp": [
+      "Same $V$ and $T$: $n\\propto P$",
+      "Leaked $=\\dfrac{4-3}{4}=\\dfrac14$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "Half the gas in a closed vessel is let out, and the rest is heated from $300\\ \\text{K}$ to $600\\ \\text{K}$. The new pressure compared with the original is",
+     "o": [
+      "the same",
+      "four times",
+      "half",
+      "double"
+     ],
+     "a": 0,
+     "exp": [
+      "$P\\propto nT$: $\\dfrac12\\times2=1$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (E)",
+     "q": "A balloon has volume $V$ at $27^\\circ\\text{C}$. At constant pressure, its volume at $127^\\circ\\text{C}$ is",
+     "o": [
+      "$\\dfrac{3V}{4}$",
+      "$\\dfrac{4V}{3}$",
+      "$\\dfrac{127V}{27}$",
+      "$2V$"
+     ],
+     "a": 1,
+     "exp": [
+      "$V\\propto T$: $\\dfrac{400}{300}V$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (M)",
+     "q": "For a gas at constant pressure, the ratio of density at $T_2$ to density at $T_1$ is",
+     "o": [
+      "$1$",
+      "$\\sqrt{\\dfrac{T_1}{T_2}}$",
+      "$\\dfrac{T_1}{T_2}$",
+      "$\\dfrac{T_2}{T_1}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\rho=\\dfrac{PM}{RT}\\propto\\dfrac1T$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M)",
+     "q": "At constant temperature, the pressure of a gas is reduced to half. Its volume",
+     "o": [
+      "becomes four times",
+      "doubles",
+      "halves",
+      "stays the same"
+     ],
+     "a": 1,
+     "exp": [
+      "Boyle’s law: $PV=\\text{constant}$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "If the pressure of a gas is halved at constant temperature, its mean free path",
+     "o": [
+      "stays the same",
+      "becomes four times",
+      "doubles",
+      "halves"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\lambda\\propto\\dfrac{T}{P}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "radiation-basics",
+   "title": "Radiation: Absorption, Black Body & Kirchhoff’s Law",
+   "notes": "<p>Radiation falling on a body is partly absorbed ($a$), reflected ($r$) and transmitted ($t$): $a+r+t=1$.</p>\n<ul><li>A <b>perfectly black body</b> absorbs all radiation ($a=1$). A cavity with a small hole (Ferry’s black body) is a good model. A hot black body glows — it does not look black.</li>\n<li><b>Kirchhoff’s law:</b> at a given temperature, $\\dfrac{e}{a}$ is the same for all bodies; good absorbers are good emitters ($e=a$).</li></ul>",
+   "formulas": [
+    [
+     "Coefficients",
+     "a+r+t=1"
+    ],
+    [
+     "Emissivity",
+     "e=\\dfrac{E}{E_b}"
+    ],
+    [
+     "Kirchhoff’s law",
+     "\\dfrac{E}{a}=E_b\\Rightarrow e=a"
+    ]
+   ],
+   "tip": "Black body: $a=1$, $e=1$ — the best absorber and the best emitter.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 13 May (E)",
+     "q": "Of $100\\ \\text{J}$ of radiant energy falling on a body, $25\\ \\text{J}$ is reflected and $15\\ \\text{J}$ is transmitted. Its coefficient of absorption is",
+     "o": [
+      "$0.6$",
+      "$0.25$",
+      "$0.4$",
+      "$0.15$"
+     ],
+     "a": 0,
+     "exp": [
+      "$a=1-r-t=1-0.25-0.15=0.6$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "Which statement about a perfectly black body is <b>incorrect</b>?",
+     "o": [
+      "Its absorption coefficient is 1",
+      "It always looks black, even when very hot",
+      "It absorbs all radiation falling on it",
+      "It is the best possible emitter at any temperature"
+     ],
+     "a": 1,
+     "exp": [
+      "A hot black body emits strongly and glows (e.g. the Sun is nearly a black body)"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "According to Kirchhoff’s law of radiation, a body that is a good absorber of a wavelength is",
+     "o": [
+      "also a good emitter of that wavelength",
+      "a good reflector of that wavelength",
+      "a poor emitter of that wavelength",
+      "transparent to that wavelength"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\dfrac{E}{a}$ is the same for all bodies at a given temperature, so $e=a$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "Two bodies with emissivities $e_1=0.5$ and $e_2=0.8$ emit the same power per unit area. The ratio of their absolute temperatures $T_1:T_2$ is",
+     "o": [
+      "$\\left(\\dfrac58\\right)^{1/4}$",
+      "$\\sqrt{\\dfrac85}$",
+      "$\\dfrac85$",
+      "$\\left(\\dfrac{8}{5}\\right)^{1/4}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$e_1T_1^4=e_2T_2^4$",
+      "$\\dfrac{T_1}{T_2}=\\left(\\dfrac{e_2}{e_1}\\right)^{1/4}=\\left(\\dfrac{0.8}{0.5}\\right)^{1/4}$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For a perfect reflector, the coefficients of absorption and reflection are",
+     "o": [
+      "$a=1,\\ r=0$",
+      "$a=0,\\ r=1$",
+      "$a=0.5,\\ r=0.5$",
+      "$a=0,\\ r=0$"
+     ],
+     "a": 1,
+     "exp": [
+      "It reflects everything and absorbs nothing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "radiation-laws",
+   "title": "Wien’s Law, Stefan’s Law & Newton’s Law of Cooling",
+   "notes": "<ul><li><b>Wien’s law:</b> the peak wavelength shifts to shorter values as temperature rises: $\\lambda_mT=b$, $b=2.898\\times10^{-3}\\ \\text{m K}$.</li>\n<li><b>Stefan–Boltzmann law:</b> power radiated $P=e\\sigma AT^4$. Net loss to surroundings: $e\\sigma A(T^4-T_0^4)$.</li>\n<li><b>Newton’s law of cooling</b> (small differences): rate of cooling ∝ (body temperature − surroundings).</li></ul>",
+   "formulas": [
+    [
+     "Wien’s law",
+     "\\lambda_mT=b=2.898\\times10^{-3}\\ \\text{m K}"
+    ],
+    [
+     "Stefan’s law",
+     "P=e\\sigma AT^4"
+    ],
+    [
+     "Net loss",
+     "P=e\\sigma A\\left(T^4-T_0^4\\right)"
+    ],
+    [
+     "Newton’s cooling (average form)",
+     "\\dfrac{T_1-T_2}{t}=k\\left(\\dfrac{T_1+T_2}{2}-T_0\\right)"
+    ],
+    [
+     "Stefan’s constant",
+     "\\sigma=5.67\\times10^{-8}\\ \\text{W m}^{-2}\\text{K}^{-4}"
+    ]
+   ],
+   "tip": "Wien: $\\lambda_m\\propto1/T$. Stefan: $P\\propto AT^4$. Combine them for ‘peak shift → power’ questions.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "The power radiated by a black body becomes 16 times. Its wavelength of maximum emission becomes",
+     "o": [
+      "double",
+      "one-sixteenth",
+      "one-fourth",
+      "half"
+     ],
+     "a": 3,
+     "exp": [
+      "$P\\propto T^4$: power ×16 → $T$ ×2",
+      "$\\lambda_m\\propto\\dfrac1T\\Rightarrow$ halved"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "The absolute temperature of a black body rises by $50\\%$. The radiated power increases by about",
+     "o": [
+      "$406\\%$",
+      "$506\\%$",
+      "$50\\%$",
+      "$225\\%$"
+     ],
+     "a": 0,
+     "exp": [
+      "$(1.5)^4=5.06$",
+      "Increase $=5.06-1=4.06$ times $\\approx406\\%$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (E)",
+     "q": "A star at the same surface temperature as the Sun radiates $10^4$ times as much power. The ratio of its radius to the Sun’s is",
+     "o": [
+      "$1000$",
+      "$100$",
+      "$10^4$",
+      "$10$"
+     ],
+     "a": 1,
+     "exp": [
+      "$P\\propto R^2T^4$ with equal $T$",
+      "$R^2=10^4\\Rightarrow R=100\\,R_{\\text{sun}}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M)",
+     "q": "Two black spheres radiate equal power. Their absolute temperatures are in the ratio $2:1$. The ratio of their radii is",
+     "o": [
+      "$4:1$",
+      "$1:4$",
+      "$1:16$",
+      "$1:2$"
+     ],
+     "a": 1,
+     "exp": [
+      "$R^2T^4$ equal: $R\\propto\\dfrac{1}{T^2}$",
+      "$R_1:R_2=1:4$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "The peak wavelength of a black body shifts from $\\lambda$ to $\\dfrac{3\\lambda}{4}$. Its radiated power increases by a factor of",
+     "o": [
+      "$\\dfrac{81}{256}$",
+      "$\\dfrac43$",
+      "$\\dfrac{16}{9}$",
+      "$\\dfrac{256}{81}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$T\\propto\\dfrac1{\\lambda_m}$: $T$ ×$\\dfrac43$",
+      "$P\\propto T^4$: $\\left(\\dfrac43\\right)^4=\\dfrac{256}{81}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "The peak wavelengths of two stars are $350\\ \\text{nm}$ and $700\\ \\text{nm}$. The ratio of their surface temperatures is",
+     "o": [
+      "$4:1$",
+      "$1:2$",
+      "$16:1$",
+      "$2:1$"
+     ],
+     "a": 3,
+     "exp": [
+      "$T\\propto\\dfrac{1}{\\lambda_m}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "The sides of a rectangular black surface are halved and its absolute temperature is doubled. The energy it radiates per second becomes",
+     "o": [
+      "4 times",
+      "16 times",
+      "8 times",
+      "same"
+     ],
+     "a": 0,
+     "exp": [
+      "Area ×$\\dfrac14$, $T^4$ ×16",
+      "Net ×4"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E)",
+     "q": "A black sphere in surroundings at $300\\ \\text{K}$ is at $400\\ \\text{K}$ and later at $600\\ \\text{K}$. The ratio of its net rates of heat loss (400 K : 600 K) is",
+     "o": [
+      "$4:9$",
+      "$16:81$",
+      "$35:243$",
+      "$1:3$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\propto(T^4-300^4)$: $400^4-300^4=175\\times10^8$; $600^4-300^4=1215\\times10^8$",
+      "$\\dfrac{175}{1215}=\\dfrac{35}{243}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E)",
+     "q": "A body cools from $60^\\circ\\text{C}$ to $50^\\circ\\text{C}$ in $10\\ \\text{min}$ in surroundings at $25^\\circ\\text{C}$. Its temperature after the next $10\\ \\text{min}$ is about",
+     "o": [
+      "$42.9^\\circ\\text{C}$",
+      "$45^\\circ\\text{C}$",
+      "$40^\\circ\\text{C}$",
+      "$38.3^\\circ\\text{C}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\dfrac{10}{10}=k(55-25)\\Rightarrow k=\\dfrac1{30}$",
+      "$\\dfrac{50-T}{10}=\\dfrac{1}{30}\\left(\\dfrac{50+T}{2}-25\\right)\\Rightarrow50-T=\\dfrac T6\\Rightarrow T\\approx42.9^\\circ\\text{C}$"
+     ]
+    }
+   ]
+  }
+ ]
+}

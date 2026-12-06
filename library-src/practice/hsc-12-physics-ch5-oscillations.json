@@ -1,0 +1,815 @@
+{
+ "chapter": "Oscillations",
+ "math": true,
+ "total": 45,
+ "topics": [
+  {
+   "id": "shm-basics",
+   "title": "SHM: Equation, Phase & Period",
+   "notes": "<p>In <b>simple harmonic motion</b> the restoring force (and acceleration) is proportional to displacement and directed towards the mean position: $a=-\\omega^2x$.</p>\n<ul><li>Displacement $x=A\\sin(\\omega t+\\alpha)$; $\\omega=\\dfrac{2\\pi}{T}$.</li><li>Velocity leads displacement by $\\dfrac\\pi2$; acceleration is opposite to displacement (phase difference $\\pi$).</li>\n<li>From the equation $\\dfrac{d^2x}{dt^2}+\\omega^2x=0$, read off $\\omega$ directly.</li></ul>",
+   "formulas": [
+    [
+     "Defining equation",
+     "a=-\\omega^2x,\\qquad \\dfrac{d^2x}{dt^2}+\\omega^2x=0"
+    ],
+    [
+     "Displacement",
+     "x=A\\sin(\\omega t+\\alpha)"
+    ],
+    [
+     "Period",
+     "T=\\dfrac{2\\pi}{\\omega}"
+    ],
+    [
+     "Phase change in time t",
+     "\\Delta\\phi=\\dfrac{2\\pi t}{T}"
+    ]
+   ],
+   "tip": "From the mean position use $\\sin$; from an extreme use $\\cos$.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "A particle obeys $\\dfrac{d^2x}{dt^2}+16x=0$. Its period is",
+     "o": [
+      "$8\\pi\\ \\text{s}$",
+      "$\\dfrac\\pi4\\ \\text{s}$",
+      "$\\dfrac\\pi2\\ \\text{s}$",
+      "$\\pi\\ \\text{s}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\omega^2=16\\Rightarrow\\omega=4\\ \\text{rad/s}$",
+      "$T=\\dfrac{2\\pi}{4}=\\dfrac\\pi2\\ \\text{s}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (E)",
+     "q": "The acceleration of a particle is $a=-\\pi^2x$. Its period is",
+     "o": [
+      "$\\pi\\ \\text{s}$",
+      "$2\\ \\text{s}$",
+      "$\\dfrac12\\ \\text{s}$",
+      "$1\\ \\text{s}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\omega=\\pi$",
+      "$T=\\dfrac{2\\pi}{\\pi}=2\\ \\text{s}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (E)",
+     "q": "In SHM, the phase difference between displacement and acceleration is",
+     "o": [
+      "$\\dfrac\\pi2$",
+      "$\\dfrac\\pi4$",
+      "$\\pi$",
+      "zero"
+     ],
+     "a": 2,
+     "exp": [
+      "$a=-\\omega^2x$: always opposite to displacement"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "A particle performs SHM with period $12\\ \\text{s}$. The phase difference between its positions at $t=1\\ \\text{s}$ and $t=4\\ \\text{s}$ is",
+     "o": [
+      "$\\dfrac\\pi3$",
+      "$\\dfrac\\pi4$",
+      "$\\pi$",
+      "$\\dfrac\\pi2$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\Delta\\phi=\\dfrac{2\\pi\\times3}{12}=\\dfrac\\pi2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M)",
+     "q": "A particle moves as $x=A\\sin\\left(\\omega t+\\dfrac\\pi6\\right)$. Its speed first becomes maximum at",
+     "o": [
+      "$t=\\dfrac{5T}{12}$",
+      "$t=\\dfrac{T}{3}$",
+      "$t=\\dfrac T4$",
+      "$t=\\dfrac{T}{12}$"
+     ],
+     "a": 0,
+     "exp": [
+      "Speed is maximum at the mean position, where the phase is $\\pi$",
+      "$\\omega t=\\pi-\\dfrac\\pi6=\\dfrac{5\\pi}6\\Rightarrow t=\\dfrac{5T}{12}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (E)",
+     "q": "A particle starts SHM from an extreme position. The time it takes to reach maximum speed for the first time is",
+     "o": [
+      "$\\dfrac T8$",
+      "$\\dfrac T2$",
+      "$T$",
+      "$\\dfrac T4$"
+     ],
+     "a": 3,
+     "exp": [
+      "From extreme to mean is a quarter of a cycle"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (E)",
+     "q": "The motion $y=\\sin\\omega t+\\cos\\omega t$ is",
+     "o": [
+      "SHM with amplitude 2",
+      "periodic but not SHM",
+      "SHM with amplitude 1",
+      "SHM with amplitude $\\sqrt2$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\sin\\omega t+\\cos\\omega t=\\sqrt2\\sin\\left(\\omega t+\\dfrac\\pi4\\right)$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M)",
+     "q": "A particle starts from the mean position in SHM with period $12\\ \\text{s}$. The ratio of distances covered in the 2nd second and the 1st second is",
+     "o": [
+      "$1:1$",
+      "$(\\sqrt3-1):1$",
+      "$\\sqrt3:1$",
+      "$1:(\\sqrt3-1)$"
+     ],
+     "a": 1,
+     "exp": [
+      "$x(1)=A\\sin30^\\circ=\\dfrac A2$, $\\ x(2)=A\\sin60^\\circ=\\dfrac{\\sqrt3A}{2}$",
+      "2nd second: $\\dfrac{(\\sqrt3-1)A}{2}$; 1st second: $\\dfrac A2$ → ratio $(\\sqrt3-1):1$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (M)",
+     "q": "A particle starts from the mean position in SHM with period $8\\ \\text{s}$. The ratio of distances covered in the 1st second and the 2nd second is",
+     "o": [
+      "$1:1$",
+      "$\\sqrt2:1$",
+      "$1:(\\sqrt2+1)$",
+      "$(\\sqrt2+1):1$"
+     ],
+     "a": 3,
+     "exp": [
+      "$x(1)=A\\sin45^\\circ=0.707A$, $\\ x(2)=A\\sin90^\\circ=A$",
+      "Ratio $=\\dfrac{0.707}{0.293}=\\sqrt2+1$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "velocity-acceleration",
+   "title": "Velocity & Acceleration in SHM",
+   "notes": "<ul><li>Velocity: $v=\\omega\\sqrt{A^2-x^2}$ — maximum $A\\omega$ at the mean position, zero at the extremes.</li>\n<li>Acceleration: $|a|=\\omega^2x$ — maximum $A\\omega^2$ at the extremes, zero at the mean.</li>\n<li>Knowing $v$ at two positions gives both $\\omega$ and $A$.</li></ul>",
+   "formulas": [
+    [
+     "Velocity",
+     "v=\\omega\\sqrt{A^2-x^2},\\quad v_{\\max}=A\\omega"
+    ],
+    [
+     "Acceleration",
+     "a_{\\max}=A\\omega^2"
+    ],
+    [
+     "From two positions",
+     "\\omega^2=\\dfrac{v_1^2-v_2^2}{x_2^2-x_1^2}"
+    ],
+    [
+     "Amplitude from v and a maxima",
+     "A=\\dfrac{v_{\\max}^2}{a_{\\max}},\\quad \\omega=\\dfrac{a_{\\max}}{v_{\\max}}"
+    ]
+   ],
+   "tip": "Two-position problems: subtract the two $v^2$ equations to get $\\omega^2$ in one step.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2024 · 10 May (E)",
+     "q": "A particle in SHM has speeds $16\\ \\text{cm/s}$ and $12\\ \\text{cm/s}$ at displacements $3\\ \\text{cm}$ and $4\\ \\text{cm}$. Its period is",
+     "o": [
+      "$\\dfrac\\pi2\\ \\text{s}$",
+      "$2\\pi\\ \\text{s}$",
+      "$\\pi\\ \\text{s}$",
+      "$\\dfrac\\pi4\\ \\text{s}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\omega^2=\\dfrac{256-144}{16-9}=16\\Rightarrow\\omega=4$",
+      "$T=\\dfrac{2\\pi}4=\\dfrac\\pi2\\ \\text{s}$ (and $A=\\sqrt{9+16}=5\\ \\text{cm}$)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M)",
+     "q": "The displacement at which the speed of a particle in SHM is one-fourth of its maximum speed is",
+     "o": [
+      "$\\dfrac{\\sqrt{15}}{4}A$",
+      "$\\dfrac{\\sqrt3}{2}A$",
+      "$\\dfrac{3A}{4}$",
+      "$\\dfrac A4$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\omega\\sqrt{A^2-x^2}=\\dfrac{A\\omega}{4}\\Rightarrow A^2-x^2=\\dfrac{A^2}{16}$",
+      "$x=\\dfrac{\\sqrt{15}}{4}A$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (E)",
+     "q": "The displacement at which the speed is half the maximum speed is",
+     "o": [
+      "$\\dfrac{A}{\\sqrt2}$",
+      "$\\dfrac{\\sqrt3}{2}A$",
+      "$\\dfrac A4$",
+      "$\\dfrac A2$"
+     ],
+     "a": 1,
+     "exp": [
+      "$A^2-x^2=\\dfrac{A^2}{4}\\Rightarrow x=\\dfrac{\\sqrt3}{2}A$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (E)",
+     "q": "A particle in SHM has maximum speed $0.5\\ \\text{m/s}$ and maximum acceleration $1\\ \\text{m/s}^2$. The total path length of its oscillation is",
+     "o": [
+      "$0.5\\ \\text{m}$",
+      "$2\\ \\text{m}$",
+      "$1\\ \\text{m}$",
+      "$0.25\\ \\text{m}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$A=\\dfrac{v_{\\max}^2}{a_{\\max}}=\\dfrac{0.25}{1}=0.25\\ \\text{m}$",
+      "Path length $=2A=0.5\\ \\text{m}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (M)",
+     "q": "A particle has amplitude $7\\ \\text{mm}$ and maximum speed $4.4\\ \\text{m/s}$. Its period is",
+     "o": [
+      "$0.1\\ \\text{s}$",
+      "$0.001\\ \\text{s}$",
+      "$0.01\\ \\text{s}$",
+      "$1\\ \\text{s}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\omega=\\dfrac{4.4}{0.007}\\approx628\\ \\text{rad/s}$",
+      "$T=\\dfrac{2\\pi}{628}\\approx0.01\\ \\text{s}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (M)",
+     "q": "In SHM of amplitude $A$ and angular frequency $\\omega$, the magnitudes of velocity and acceleration are equal at displacement",
+     "o": [
+      "$A\\omega$",
+      "$\\dfrac{A}{\\omega}$",
+      "$\\dfrac A2$",
+      "$\\dfrac{A}{\\sqrt{1+\\omega^2}}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\omega\\sqrt{A^2-x^2}=\\omega^2x\\Rightarrow A^2-x^2=\\omega^2x^2$",
+      "$x=\\dfrac{A}{\\sqrt{1+\\omega^2}}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M)",
+     "q": "Two particles in SHM have the same amplitude, and their maximum accelerations are in the ratio $1:4$. The ratio of their angular frequencies is",
+     "o": [
+      "$1:2$",
+      "$1:16$",
+      "$1:4$",
+      "$2:1$"
+     ],
+     "a": 0,
+     "exp": [
+      "$a_{\\max}=A\\omega^2\\Rightarrow\\omega\\propto\\sqrt{a_{\\max}}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "energy-shm",
+   "title": "Energy in SHM",
+   "notes": "<p>Total energy $E=\\tfrac12m\\omega^2A^2=\\tfrac12kA^2$ stays constant; it depends on amplitude, frequency and mass.</p>\n<ul><li>PE $=\\tfrac12kx^2$, KE $=\\tfrac12k(A^2-x^2)$.</li><li>KE = PE at $x=\\dfrac A{\\sqrt2}$, first reached at $t=\\dfrac T8$ from the mean position.</li>\n<li>At $x=\\dfrac A2$: KE : PE $=3:1$.</li></ul>",
+   "formulas": [
+    [
+     "Total energy",
+     "E=\\tfrac12m\\omega^2A^2=\\tfrac12kA^2"
+    ],
+    [
+     "Potential / kinetic energy",
+     "U=\\tfrac12kx^2,\\qquad K=\\tfrac12k(A^2-x^2)"
+    ],
+    [
+     "KE : PE",
+     "\\dfrac KU=\\dfrac{A^2-x^2}{x^2}"
+    ],
+    [
+     "KE = PE",
+     "x=\\dfrac{A}{\\sqrt2}"
+    ]
+   ],
+   "tip": "Remember $A/\\sqrt2$ (KE = PE) and $A/2$ (KE : PE = 3 : 1).",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (M)",
+     "q": "In SHM, the ratio of kinetic to potential energy at half the amplitude is",
+     "o": [
+      "$1:1$",
+      "$4:1$",
+      "$1:3$",
+      "$3:1$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\dfrac{A^2-A^2/4}{A^2/4}=3$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M)",
+     "q": "The displacement at which the potential energy is 8 times the kinetic energy is",
+     "o": [
+      "$\\dfrac{A}{3}$",
+      "$\\dfrac{A}{2\\sqrt2}$",
+      "$\\dfrac{8A}{9}$",
+      "$\\dfrac{2\\sqrt2}{3}A$"
+     ],
+     "a": 3,
+     "exp": [
+      "$U=\\dfrac89E\\Rightarrow x^2=\\dfrac89A^2$",
+      "$x=\\dfrac{2\\sqrt2}{3}A$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "The amplitude of an oscillator is doubled and its frequency is halved. Its total energy",
+     "o": [
+      "becomes four times",
+      "halves",
+      "remains the same",
+      "doubles"
+     ],
+     "a": 2,
+     "exp": [
+      "$E\\propto A^2\\omega^2$: $(2)^2\\times\\left(\\tfrac12\\right)^2=1$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (E)",
+     "q": "A particle starts SHM from the mean position. At $t=\\dfrac{T}{12}$, the ratio of its kinetic to potential energy is",
+     "o": [
+      "$2:1$",
+      "$1:3$",
+      "$3:1$",
+      "$1:1$"
+     ],
+     "a": 2,
+     "exp": [
+      "$x=A\\sin\\dfrac{2\\pi}{12}=A\\sin30^\\circ=\\dfrac A2$",
+      "At $\\dfrac A2$, KE : PE $=3:1$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (E)",
+     "q": "A $5.12\\ \\text{kg}$ body in SHM with amplitude $25\\ \\text{cm}$ has a maximum kinetic energy of $16\\ \\text{J}$. Its period is",
+     "o": [
+      "$2\\pi\\ \\text{s}$",
+      "$\\dfrac{2\\pi}{5}\\ \\text{s}$",
+      "$\\dfrac\\pi5\\ \\text{s}$",
+      "$\\dfrac\\pi{10}\\ \\text{s}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\tfrac12m\\omega^2A^2=16\\Rightarrow\\omega^2=\\dfrac{32}{5.12\\times0.0625}=100$",
+      "$\\omega=10$, so $T=\\dfrac{2\\pi}{10}=\\dfrac\\pi5\\ \\text{s}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (E)",
+     "q": "The maximum potential energy of a particle in SHM is $E$. Its kinetic energy at half the amplitude is",
+     "o": [
+      "$E$",
+      "$\\dfrac E4$",
+      "$\\dfrac E2$",
+      "$\\dfrac{3E}{4}$"
+     ],
+     "a": 3,
+     "exp": [
+      "Total $=E$; PE at $\\dfrac A2$ $=\\dfrac E4$",
+      "KE $=E-\\dfrac E4=\\dfrac{3E}{4}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (M)",
+     "q": "A particle starts from the mean position. The time after which its kinetic energy first equals its potential energy is",
+     "o": [
+      "$\\dfrac{T}{12}$",
+      "$\\dfrac T4$",
+      "$\\dfrac T6$",
+      "$\\dfrac T8$"
+     ],
+     "a": 3,
+     "exp": [
+      "KE = PE at $x=\\dfrac A{\\sqrt2}$, i.e. $\\sin\\omega t=\\dfrac1{\\sqrt2}$",
+      "$\\omega t=\\dfrac\\pi4\\Rightarrow t=\\dfrac T8$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (M)",
+     "q": "The total energy of a body in SHM depends on",
+     "o": [
+      "its amplitude only",
+      "its velocity at that instant only",
+      "its displacement at that instant",
+      "its mass, amplitude and frequency"
+     ],
+     "a": 3,
+     "exp": [
+      "$E=\\tfrac12m\\omega^2A^2$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "springs",
+   "title": "Spring–Mass Systems",
+   "notes": "<p>For a mass $m$ on a spring of constant $k$: $T=2\\pi\\sqrt{\\dfrac mk}$ — independent of amplitude and of $g$.</p>\n<ul><li><b>Parallel:</b> $k=k_1+k_2$ (stiffer). <b>Series:</b> $\\dfrac1k=\\dfrac1{k_1}+\\dfrac1{k_2}$ (softer).</li>\n<li>Cutting a spring: $k\\propto\\dfrac1{\\text{length}}$.</li><li>Vertical spring: static extension $\\delta=\\dfrac{mg}{k}$, so $T=2\\pi\\sqrt{\\dfrac\\delta g}$.</li></ul>",
+   "formulas": [
+    [
+     "Period",
+     "T=2\\pi\\sqrt{\\dfrac mk}"
+    ],
+    [
+     "Parallel / series",
+     "k_p=k_1+k_2,\\qquad k_s=\\dfrac{k_1k_2}{k_1+k_2}"
+    ],
+    [
+     "Cut spring",
+     "k\\,l=\\text{constant}"
+    ],
+    [
+     "Vertical spring",
+     "T=2\\pi\\sqrt{\\dfrac{\\delta}{g}}"
+    ]
+   ],
+   "tip": "Spring stiffer → faster. Parallel adds stiffness; series adds softness.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 27 Apr (E)",
+     "q": "Two identical springs are joined first in series and then in parallel, with the same mass. The ratio of frequencies (series : parallel) is",
+     "o": [
+      "$2:1$",
+      "$1:2$",
+      "$1:4$",
+      "$1:\\sqrt2$"
+     ],
+     "a": 1,
+     "exp": [
+      "$k_s=\\dfrac k2$, $\\ k_p=2k$",
+      "$f\\propto\\sqrt k$: $\\sqrt{\\dfrac{k/2}{2k}}=\\dfrac12$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (E)",
+     "q": "A spring of constant $k$ is cut into two parts with lengths in the ratio $1:2$. The force constant of the shorter part is",
+     "o": [
+      "$\\dfrac{3k}{2}$",
+      "$2k$",
+      "$\\dfrac k3$",
+      "$3k$"
+     ],
+     "a": 3,
+     "exp": [
+      "Shorter part is $\\dfrac13$ of the length",
+      "$k\\propto\\dfrac1l\\Rightarrow3k$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (M)",
+     "q": "The mass on a spring is made four times. The period becomes",
+     "o": [
+      "four times",
+      "double",
+      "unchanged",
+      "half"
+     ],
+     "a": 1,
+     "exp": [
+      "$T\\propto\\sqrt m$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E)",
+     "q": "Three equal masses hang together from a spring with period $T$. Two of them are removed. The new period is",
+     "o": [
+      "$3T$",
+      "$\\dfrac{T}{\\sqrt3}$",
+      "$\\dfrac T3$",
+      "$\\sqrt3\\,T$"
+     ],
+     "a": 1,
+     "exp": [
+      "Mass becomes one-third; $T\\propto\\sqrt m$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "A block of mass $m$ oscillates on a spring with amplitude $A$. As it passes the mean position, an equal mass $m$ is gently placed on it and sticks. The new amplitude is",
+     "o": [
+      "$\\dfrac A2$",
+      "$A$",
+      "$\\dfrac{A}{\\sqrt2}$",
+      "$\\sqrt2A$"
+     ],
+     "a": 2,
+     "exp": [
+      "Momentum conserved: speed halves to $\\dfrac v2$; $\\ \\omega'=\\dfrac{\\omega}{\\sqrt2}$",
+      "$A'=\\dfrac{v/2}{\\omega/\\sqrt2}=\\dfrac{A}{\\sqrt2}$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A mass hung on a spring stretches it by $9.8\\ \\text{cm}$. Its period of vertical oscillation is ($g=9.8$)",
+     "o": [
+      "$0.1\\pi\\ \\text{s}$",
+      "$0.02\\pi\\ \\text{s}$",
+      "$0.2\\pi\\ \\text{s}$",
+      "$2\\pi\\ \\text{s}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$T=2\\pi\\sqrt{\\dfrac{\\delta}{g}}=2\\pi\\sqrt{\\dfrac{0.098}{9.8}}=2\\pi\\times0.1$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "A mass on a vertical spring oscillates with period $0.1\\ \\text{s}$ and amplitude $10\\ \\text{cm}$. Its maximum speed is",
+     "o": [
+      "$\\pi\\ \\text{m/s}$",
+      "$20\\pi\\ \\text{m/s}$",
+      "$2\\pi\\ \\text{m/s}$",
+      "$0.2\\pi\\ \\text{m/s}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\omega=\\dfrac{2\\pi}{0.1}=20\\pi$",
+      "$v_{\\max}=A\\omega=0.1\\times20\\pi=2\\pi\\ \\text{m/s}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (M)",
+     "q": "Springs of constants $k_1$ and $k_2$ are joined in series and pulled by a force $F$. The total extension is",
+     "o": [
+      "$F(k_1+k_2)$",
+      "$\\dfrac{F}{k_1+k_2}$",
+      "$F\\left(\\dfrac1{k_1}+\\dfrac1{k_2}\\right)$",
+      "$\\dfrac{Fk_1k_2}{k_1+k_2}$"
+     ],
+     "a": 2,
+     "exp": [
+      "In series, each spring carries the full force $F$",
+      "Extensions add: $\\dfrac F{k_1}+\\dfrac F{k_2}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M)",
+     "q": "A mass has period $T_1$ on spring 1 and $T_2$ on spring 2. With both springs in parallel, the period $T$ satisfies",
+     "o": [
+      "$T^2=T_1^2+T_2^2$",
+      "$T=T_1+T_2$",
+      "$\\dfrac1T=\\dfrac1{T_1}+\\dfrac1{T_2}$",
+      "$\\dfrac1{T^2}=\\dfrac1{T_1^2}+\\dfrac1{T_2^2}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$k\\propto\\dfrac1{T^2}$ and in parallel $k=k_1+k_2$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pendulum",
+   "title": "Simple Pendulum",
+   "notes": "<p>For small swings $T=2\\pi\\sqrt{\\dfrac Lg}$ — independent of mass and amplitude. A seconds pendulum ($T=2\\ \\text{s}$) is about $1\\ \\text{m}$ long.</p>\n<ul><li>In a lift accelerating <b>up</b> with $a$: $g_{\\text{eff}}=g+a$ (faster). Down: $g-a$ (slower).</li>\n<li>A hollow bob slowly leaking sand or mercury: its centre of gravity first falls then rises, so the period first <b>increases</b> then <b>decreases</b> back.</li>\n<li>A slow (losing) clock is corrected by <b>shortening</b> the pendulum.</li></ul>",
+   "formulas": [
+    [
+     "Period",
+     "T=2\\pi\\sqrt{\\dfrac Lg}"
+    ],
+    [
+     "In a lift",
+     "T'=2\\pi\\sqrt{\\dfrac{L}{g\\pm a}}"
+    ],
+    [
+     "Lengths combined",
+     "T_{L_1+L_2}^2=T_1^2+T_2^2"
+    ],
+    [
+     "Speed at bottom",
+     "v=\\sqrt{2gL(1-\\cos\\theta_0)}"
+    ]
+   ],
+   "tip": "Mass never affects a pendulum’s period — only $L$ and $g_{\\text{eff}}$.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (E)",
+     "q": "The length of a simple pendulum is tripled. Its period becomes",
+     "o": [
+      "$\\sqrt3$ times",
+      "3 times",
+      "9 times",
+      "$\\dfrac1{\\sqrt3}$ times"
+     ],
+     "a": 0,
+     "exp": [
+      "$T\\propto\\sqrt L$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "A pendulum of period $T$ is in a lift accelerating upward at $\\dfrac g3$. Its new period is",
+     "o": [
+      "$\\dfrac{\\sqrt3}{2}T$",
+      "$\\sqrt{\\dfrac32}\\,T$",
+      "$T$",
+      "$\\dfrac{2}{\\sqrt3}T$"
+     ],
+     "a": 0,
+     "exp": [
+      "$g_{\\text{eff}}=g+\\dfrac g3=\\dfrac{4g}{3}$",
+      "$T'=T\\sqrt{\\dfrac{3}{4}}=\\dfrac{\\sqrt3}{2}T$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (E)",
+     "q": "The periods of a pendulum in a lift accelerating up and accelerating down (same $a$) are $T_u$ and $T_d$. Then",
+     "o": [
+      "$T_u<T_d$",
+      "$T_u>T_d$",
+      "$T_u=T_d=0$",
+      "$T_u=T_d$"
+     ],
+     "a": 0,
+     "exp": [
+      "Up: $g+a$ (shorter period). Down: $g-a$ (longer period)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "A hollow pendulum bob filled with sand has a small hole at the bottom. As the sand leaks out, the period",
+     "o": [
+      "keeps decreasing",
+      "first increases and then decreases to its original value",
+      "keeps increasing",
+      "stays the same"
+     ],
+     "a": 1,
+     "exp": [
+      "The centre of gravity first moves down (effective length increases), then back up when the bob is nearly empty"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (E)",
+     "q": "A pendulum clock loses time. To correct it, one should",
+     "o": [
+      "use a heavier bob",
+      "increase the amplitude",
+      "lengthen the pendulum",
+      "shorten the pendulum"
+     ],
+     "a": 3,
+     "exp": [
+      "Losing time means the period is too long",
+      "$T\\propto\\sqrt L$, so reduce $L$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (M)",
+     "q": "Two pendulums have frequencies in the ratio $2:3$. The ratio of their lengths is",
+     "o": [
+      "$9:4$",
+      "$4:9$",
+      "$2:3$",
+      "$3:2$"
+     ],
+     "a": 0,
+     "exp": [
+      "$f\\propto\\dfrac1{\\sqrt L}\\Rightarrow L\\propto\\dfrac1{f^2}$",
+      "$\\dfrac{L_1}{L_2}=\\dfrac{9}{4}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M)",
+     "q": "A pendulum has period $T_1$ with length $L_1$ and $T_2$ with length $L_2$. With length $L_1+L_2$, its period is",
+     "o": [
+      "$T_1+T_2$",
+      "$\\sqrt{T_1T_2}$",
+      "$\\sqrt{T_1^2+T_2^2}$",
+      "$\\dfrac{T_1T_2}{T_1+T_2}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$T^2\\propto L$, so the squares add"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (M)",
+     "q": "Two pendulums with periods $1.8\\ \\text{s}$ and $2\\ \\text{s}$ start swinging together in phase. They will next be in phase after",
+     "o": [
+      "$18\\ \\text{s}$",
+      "$9\\ \\text{s}$",
+      "$36\\ \\text{s}$",
+      "$3.8\\ \\text{s}$"
+     ],
+     "a": 0,
+     "exp": [
+      "Need $n(1.8)=(n-1)(2)\\Rightarrow n=10$",
+      "Time $=10\\times1.8=18\\ \\text{s}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (M)",
+     "q": "A pendulum bob of mass $m$ on a string of length $L$ is pulled aside to angle $\\theta$. Its potential energy at the extreme position (relative to the mean) is",
+     "o": [
+      "$mgL(1-\\cos\\theta)$",
+      "$mgL$",
+      "$mgL\\cos\\theta$",
+      "$mgL\\sin\\theta$"
+     ],
+     "a": 0,
+     "exp": [
+      "The bob rises by $h=L-L\\cos\\theta$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "other-shm",
+   "title": "Floating Body, Platform & Damped Oscillations",
+   "notes": "<ul><li>A block floating with depth $h$ submerged, pushed down slightly: $T=2\\pi\\sqrt{\\dfrac hg}$.</li>\n<li>A body on a platform in vertical SHM loses contact at the top if $\\omega^2A>g$.</li>\n<li><b>Damped</b> oscillations: amplitude decreases exponentially with time, $A=A_0e^{-bt/2m}$.</li></ul>",
+   "formulas": [
+    [
+     "Floating block",
+     "T=2\\pi\\sqrt{\\dfrac hg}"
+    ],
+    [
+     "Stays on platform",
+     "\\omega^2A\\le g"
+    ],
+    [
+     "Damped amplitude",
+     "A=A_0e^{-bt/2m}"
+    ]
+   ],
+   "tip": "Floating block behaves like a pendulum of length $h$.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2024 · 11 May (E)",
+     "q": "A wooden block floats in water with $h$ of its height submerged. When pushed down slightly and released, it oscillates with period",
+     "o": [
+      "$2\\pi\\sqrt{\\dfrac gh}$",
+      "$2\\pi\\sqrt{\\dfrac hg}$",
+      "$2\\pi\\sqrt{\\dfrac{2h}{g}}$",
+      "$\\pi\\sqrt{\\dfrac hg}$"
+     ],
+     "a": 1,
+     "exp": [
+      "Extra depth $y$ gives restoring force $A\\rho_wgy$; mass $=A h\\rho_w$",
+      "$\\omega^2=\\dfrac gh$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (M)",
+     "q": "A platform performs vertical SHM of amplitude $40\\ \\text{cm}$. For an object on it never to lose contact, the least period is about ($g=9.8$)",
+     "o": [
+      "$2\\ \\text{s}$",
+      "$1.27\\ \\text{s}$",
+      "$0.64\\ \\text{s}$",
+      "$0.4\\ \\text{s}$"
+     ],
+     "a": 1,
+     "exp": [
+      "Need $\\omega^2A\\le g$: $T_{\\min}=2\\pi\\sqrt{\\dfrac Ag}$",
+      "$T=2\\pi\\sqrt{\\dfrac{0.4}{9.8}}\\approx1.27\\ \\text{s}$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "In a damped oscillation, the amplitude",
+     "o": [
+      "increases with time",
+      "decreases exponentially with time",
+      "remains constant",
+      "decreases linearly with time"
+     ],
+     "a": 1,
+     "exp": [
+      "$A=A_0e^{-bt/2m}$"
+     ]
+    }
+   ]
+  }
+ ]
+}
