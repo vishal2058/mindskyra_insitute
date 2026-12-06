@@ -35,9 +35,13 @@
 <meta name="geo.region" content="IN-MH">
 <meta name="geo.placename" content="Uttam Nagar, Pune, Maharashtra">
 
-<!-- Favicon (brand "M" mark). Replace with /assets/favicon.png once you have the logo file -->
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232b3bd6'/%3E%3Cstop offset='1' stop-color='%237c3aed'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%230f1450'/%3E%3Cpath d='M12 48 L24 16 L32 34 L40 16 L52 48 L44 48 L39 33 L32 48 L25 33 L20 48 Z' fill='url(%23g)'/%3E%3C/svg%3E">
-<link rel="apple-touch-icon" href="assets/logo.png">
+<!-- Favicon & app icons (MindSkyra brain "M" logo) – real files so Google shows the logo in search results -->
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <link rel="preload" as="image" href="assets/hero-students.webp" type="image/webp">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -61,7 +65,7 @@
       "subjectOf": {"@type":"WebPage","name":"MindSkyra Free Library – free MHT-CET PYQs with solutions","url":"https://www.mindskyra.com/free-library.html"},
       "employee": [{"@type":"Person","name":"Vishal Prajapati","jobTitle":"CEO"}],
       "url": "https://www.mindskyra.com/",
-      "logo": "https://www.mindskyra.com/assets/logo.png",
+      "logo": {"@type":"ImageObject","url":"https://www.mindskyra.com/assets/logo.png","width":512,"height":512,"caption":"MindSkyra Institute logo"},
       "image": "https://www.mindskyra.com/assets/og-cover.jpg",
       "description": "Coaching institute in Uttam Nagar, Pune for Class 7–12 SSC and CBSE students and Class 11–12 Science (PCM/PCB), with weekly tests, board papers, doubt solving and a student & parent dashboard. Online classes available across India.",
       "email": "support@mindskyra.com",
@@ -162,8 +166,7 @@ header{position:sticky;top:0;z-index:100;background:#090c38;backdrop-filter:satu
 header.scrolled{background:#090c38;box-shadow:0 10px 30px rgba(3,5,25,.35)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:78px;gap:20px}
 .brand{display:flex;align-items:center;gap:10px;flex-shrink:0}
-.brand img{height:50px;width:auto}
-.brand-mark{width:56px;height:42px}
+.brand-mark{width:52px;height:52px;object-fit:contain;filter:drop-shadow(0 2px 8px rgba(56,189,248,.25))}
 .brand-txt b{display:block;font-family:'Outfit';font-weight:800;font-size:25px;color:#fff;letter-spacing:-.4px;line-height:1}
 .brand-txt b sup{font-size:10px;font-weight:600}
 .brand-txt span{display:block;font-family:'Outfit';font-weight:600;font-size:16px;color:#fff;line-height:1.05;text-align:right;margin-right:6px}
@@ -202,7 +205,7 @@ header.scrolled{background:#090c38;box-shadow:0 10px 30px rgba(3,5,25,.35)}
   .drawer::after{content:'';position:absolute;width:240px;height:240px;border-radius:50%;right:-110px;bottom:120px;background:radial-gradient(circle,rgba(59,130,246,.3),transparent 70%);pointer-events:none}
   .drawer.open{transform:none}
   .dr-head{position:relative;display:flex;align-items:center;justify-content:space-between;padding:18px 18px 16px 20px;border-bottom:1px solid rgba(255,255,255,.1)}
-  .dr-head .brand-mark{width:44px;height:34px}
+  .dr-head .brand-mark{width:42px;height:42px}
   .dr-head .brand-txt b{font-size:20px}.dr-head .brand-txt span{font-size:13.5px}.dr-head .brand-txt small{font-size:8.5px;letter-spacing:1.6px}
   .dr-x{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;color:#fff;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14)}
   .dr-x svg{width:20px;height:20px}
@@ -277,7 +280,7 @@ header.scrolled{background:#090c38;box-shadow:0 10px 30px rgba(3,5,25,.35)}
 @keyframes pulse{0%,100%{opacity:.75;transform:translate(-50%,-50%) scale(1)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.08)}}
 .sc-diamond{position:absolute;left:50%;top:44%;width:300px;height:300px;margin:-150px 0 0 -150px;border-radius:48px;background:linear-gradient(135deg,rgba(196,181,253,.28),rgba(124,58,237,.06));border:1px solid rgba(196,181,253,.3);box-shadow:0 0 70px rgba(139,92,246,.4),inset 0 0 40px rgba(255,255,255,.06);animation:dia 14s ease-in-out infinite}
 @keyframes dia{0%,100%{transform:rotate(45deg)}50%{transform:rotate(55deg) scale(1.04)}}
-.sc-m{position:absolute;left:50%;top:30%;width:240px;height:180px;transform:translate(-50%,-50%);opacity:.22;filter:drop-shadow(0 0 30px rgba(167,139,250,.9));animation:mfloat 7s ease-in-out infinite}
+.sc-m{position:absolute;left:50%;top:30%;width:240px;height:240px;object-fit:contain;transform:translate(-50%,-50%);opacity:.18;filter:drop-shadow(0 0 30px rgba(167,139,250,.9));animation:mfloat 7s ease-in-out infinite}
 @keyframes mfloat{0%,100%{transform:translate(-50%,-50%);opacity:.18}50%{transform:translate(-50%,-56%);opacity:.32}}
 .orbit{position:absolute;left:50%;top:44%;border-radius:50%;border:1px dashed rgba(196,181,253,.3);animation:spin 26s linear infinite}
 .o1{width:350px;height:350px;margin:-175px 0 0 -175px}
@@ -380,7 +383,7 @@ header.scrolled{background:#090c38;box-shadow:0 10px 30px rgba(3,5,25,.35)}
 .lt-base::before{content:'';position:absolute;left:42%;right:42%;top:0;height:4px;border-radius:0 0 6px 6px;background:#6b6c80}
 .lt-side{background:#0f1240;padding:8px 6px;display:flex;flex-direction:column;gap:3px}
 .lt-logo{display:flex;align-items:center;gap:5px;color:#fff;font-family:'Outfit';font-weight:700;font-size:8.5px;line-height:1;margin-bottom:8px}
-.lt-logo svg{width:20px;height:16px}
+.lt-logo img{width:18px;height:18px;object-fit:contain}
 .lt-logo small{display:block;font-size:6px;font-weight:500;opacity:.7}
 .lt-side span{display:flex;align-items:center;gap:5px;font-size:7.5px;color:rgba(255,255,255,.75);padding:5px 6px;border-radius:5px}
 .lt-side span.on{background:#2a2c7a;color:#fff}
@@ -737,7 +740,7 @@ footer a:hover{color:#fff}
   section{padding:60px 0}
   .nav{height:68px}
   .brand img{height:42px}
-  .brand-mark{width:46px;height:36px}
+  .brand-mark{width:44px;height:44px}
   .brand-txt b{font-size:21px}.brand-txt span{font-size:14px}.brand-txt small{font-size:8.5px;letter-spacing:1.6px}
   .hero{padding-top:22px;text-align:center}
   .hero-grid{grid-template-columns:1fr}
@@ -751,7 +754,7 @@ footer a:hover{color:#fff}
   .hero-mid img.students{width:100%}
   .sc-glow{width:300px;height:300px}
   .sc-diamond{width:200px;height:200px;margin:-100px 0 0 -100px;border-radius:32px}
-  .sc-m{width:160px;height:120px}
+  .sc-m{width:160px;height:160px}
   .o1{width:280px;height:280px;margin:-140px 0 0 -140px}
   .o2{width:360px;height:360px;margin:-180px 0 0 -180px}
   .ob{width:34px;height:34px;margin-left:-17px;top:-17px;border-radius:10px}.ob.b2{bottom:-17px}.ob.b3{left:-17px;margin:-17px 0 0}
@@ -852,12 +855,8 @@ footer a:hover{color:#fff}
 <header id="top">
   <div class="wrap nav">
     <a href="#home" class="brand" aria-label="MindSkyra Institute – Home">
-      <!-- Header is dark: upload a WHITE / light version of your logo as assets/logo-white.png -->
-      <img src="assets/logo-white.png" alt="MindSkyra Institute logo" width="210" height="50" onerror="this.remove();document.querySelectorAll('.brand-fallback').forEach(function(e){e.hidden=false})">
-      <span class="brand-fallback" hidden style="display:contents">
-        <svg class="brand-mark" aria-hidden="true"><use href="#logo-m"/></svg>
-        <span class="brand-txt"><b>MindSkyra<sup>®</sup></b><span>Institute</span><small>Learn · Practice · Excel</small></span>
-      </span>
+      <img class="brand-mark" src="/assets/logo-mark-160.png" alt="MindSkyra Institute logo" width="48" height="48">
+      <span class="brand-txt"><b>MindSkyra<sup>®</sup></b><span>Institute</span><small>Learn · Practice · Excel</small></span>
     </a>
     <nav aria-label="Main">
       <ul class="menu">
@@ -903,7 +902,7 @@ footer a:hover{color:#fff}
 <aside class="drawer" id="drawer" aria-label="Mobile menu" aria-hidden="true">
   <div class="dr-head">
     <a href="#home" class="brand" aria-label="MindSkyra Institute – Home">
-      <svg class="brand-mark" aria-hidden="true"><use href="#logo-m"/></svg>
+      <img class="brand-mark" src="/assets/logo-mark-160.png" alt="" width="48" height="48">
       <span class="brand-txt"><b>MindSkyra<sup>®</sup></b><span>Institute</span><small>Learn · Practice · Excel</small></span>
     </a>
     <button class="dr-x" id="drClose" aria-label="Close menu"><svg viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></svg></button>
@@ -973,7 +972,7 @@ footer a:hover{color:#fff}
         <div class="scene" aria-hidden="true">
           <div class="sc-glow"></div>
           <div class="sc-diamond"></div>
-          <svg class="sc-m"><use href="#logo-m"/></svg>
+          <img class="sc-m" src="/assets/logo-mark.png" alt="" width="240" height="240">
           <div class="orbit o1"><span class="ob"><svg><use href="#i-atom"/></svg></span><span class="ob b2"><svg><use href="#i-book"/></svg></span></div>
           <div class="orbit o2"><span class="ob"><b>π</b></span><span class="ob b2"><svg><use href="#i-trophy"/></svg></span><span class="ob b3"><b>A+</b></span></div>
           <i class="spk s1"></i><i class="spk s2"></i><i class="spk s3"></i><i class="spk s4"></i><i class="spk s5"></i><i class="spk s6"></i>
@@ -1060,7 +1059,7 @@ footer a:hover{color:#fff}
       <div class="laptop" aria-hidden="true">
         <div class="lt-screen">
           <div class="lt-side">
-            <div class="lt-logo"><svg><use href="#logo-m"/></svg><div>MindSkyra<small>Student Dashboard</small></div></div>
+            <div class="lt-logo"><img src="/assets/logo-mark-160.png" alt="" width="18" height="18"><div>MindSkyra<small>Student Dashboard</small></div></div>
             <span class="on"><i></i>Dashboard</span><span><i></i>My Classes</span><span><i></i>Study Material</span><span><i></i>Tests</span><span><i></i>Performance</span><span><i></i>Doubt Support</span>
           </div>
           <div class="lt-main">
@@ -1406,7 +1405,7 @@ footer a:hover{color:#fff}
     <div class="ft">
       <div>
         <a href="#home" class="brand" aria-label="MindSkyra Institute">
-          <svg class="brand-mark" aria-hidden="true"><use href="#logo-m"/></svg>
+          <img class="brand-mark" src="/assets/logo-mark-160.png" alt="" width="48" height="48">
           <span class="brand-txt"><b>MindSkyra</b><span>Institute</span></span>
         </a>
         <p>Coaching classes in Uttam Nagar, Pune for Class 7–12 — SSC, CBSE and Science (PCM/PCB). Classroom batches in Pune, online classes across India.</p>

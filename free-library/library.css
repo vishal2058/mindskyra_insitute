@@ -10,7 +10,7 @@ a{color:inherit;text-decoration:none}
 .top{position:sticky;top:0;z-index:50;background:#090c38;border-bottom:1px solid rgba(255,255,255,.08)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:16px}
 .lg{display:flex;align-items:center;gap:10px;color:#fff}
-.lg svg{width:44px;height:34px}
+.lg img{width:44px;height:44px;object-fit:contain}
 .lg b{font-family:'Outfit',sans-serif;font-size:20px;font-weight:800;display:block;line-height:1}
 .lg small{font-size:10px;letter-spacing:2px;opacity:.75}
 .tn{display:flex;gap:6px;align-items:center}
@@ -112,13 +112,13 @@ footer a:hover{color:#fff}
   .top,.acts,.toc,.pager,.cta-box,footer,.dpp-bar{display:none!important}
   /* header on page 1 */
   .pr-head{display:flex!important;align-items:center;gap:12px;padding:0 0 10px;margin-bottom:14px;border-bottom:2.5px solid #6d28d9}
-  .pr-head svg{width:52px;height:40px}
+  .pr-head img{width:52px;height:52px}
   .pr-head b{font-family:'Outfit',sans-serif;font-size:20px;color:#141a5e;display:block;line-height:1.1}
   .pr-head span{font-size:11px;letter-spacing:1px;color:#6d28d9;font-weight:700}
   .pr-contact{margin-left:auto;text-align:right;font-size:10.5px;color:#555;line-height:1.5}
   /* faint watermark on every page (does not block reading) */
   .pr-mark{display:flex!important;flex-direction:column;align-items:center;position:fixed;top:50%;left:50%;transform:translate(-50%,-50%) rotate(-28deg);opacity:.06;z-index:0;pointer-events:none}
-  .pr-mark svg{width:300px;height:225px}
+  .pr-mark img{width:300px;height:300px}
   .pr-mark span{font-family:'Outfit',sans-serif;font-weight:800;font-size:72px;color:#141a5e;letter-spacing:-1px}
   /* footer on every page */
   .pr-foot{display:block!important;margin-top:18px;text-align:center;font-size:11px;color:#444;border-top:2.5px solid #6d28d9;padding-top:8px;position:relative;z-index:1}

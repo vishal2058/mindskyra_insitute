@@ -28,9 +28,8 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="
          '<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">')
 FAVICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1450'/%3E"
            "%3Cpath d='M12 48 L24 16 L32 34 L40 16 L52 48 L44 48 L39 33 L32 48 L25 33 L20 48 Z' fill='%237c3aed'/%3E%3C/svg%3E")
-LOGO = ('<svg viewBox="0 0 64 48" aria-hidden="true"><defs><linearGradient id="mg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e3fd8"/>'
-        '<stop offset="1" stop-color="#7c3aed"/></linearGradient></defs><path fill="url(#mg)" d="M2 46 L16 4 Q18 -1 21 4 L32 26 L43 4 Q46 -1 48 4 L62 46 H50 L44 24 L36 40 Q32 46 28 40 L20 24 L14 46 Z"/></svg>')
-ORG = {"@type": "EducationalOrganization", "name": "MindSkyra Institute", "url": SITE + "/",
+LOGO = '<img src="/assets/logo-mark-160.png" alt="MindSkyra Institute logo" width="44" height="44">'
+ORG = {"@type": "EducationalOrganization", "name": "MindSkyra Institute", "url": SITE + "/", "logo": SITE + "/assets/logo.png",
        "address": {"@type": "PostalAddress", "addressLocality": "Uttam Nagar, Pune", "addressRegion": "Maharashtra", "addressCountry": "IN"}}
 
 
@@ -55,7 +54,7 @@ def page(title, desc, keywords, canonical, body, schemas, og_type='website', og_
 <meta property="og:url" content="{canonical}"><meta property="og:image" content="{og_img}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_IN">
 <meta name="twitter:image" content="{og_img}">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/svg+xml" href="{FAVICON}">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png"><link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
 {FONTS}
 <link rel="stylesheet" href="/free-library/library.css">
 {extra_head}{ld}
@@ -66,9 +65,9 @@ def page(title, desc, keywords, canonical, body, schemas, og_type='website', og_
   <nav class="tn"><a href="/">Home</a><a href="/free-library.html">Free Library</a><a href="/#courses">Courses</a><button class="theme-t" type="button" onclick="toggleTheme()" aria-label="Switch between dark and light mode" title="Dark / light mode"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8 6 18M18 6l1.8-1.8"/></svg></button><a class="cta" href="/login.html?role=student">Student Login</a></nav>
 </div></header>
 <!-- print-only branding (shows in the downloaded PDF) -->
-<div class="pr-head" aria-hidden="true">{LOGO.replace('id="mg"', 'id="mg3"').replace('url(#mg)', 'url(#mg3)')}<div><b>MindSkyra Institute</b><span>Learn · Practice · Excel — Free Library</span></div>
+<div class="pr-head" aria-hidden="true">{LOGO}<div><b>MindSkyra Institute</b><span>Learn · Practice · Excel — Free Library</span></div>
   <div class="pr-contact">{SITE.replace("https://", "")}<br>WhatsApp: +91 70586 23898<br>Uttam Nagar, Pune</div></div>
-<div class="pr-mark" aria-hidden="true">{LOGO.replace('id="mg"', 'id="mg2"').replace('url(#mg)', 'url(#mg2)')}<span>MindSkyra</span></div>
+<div class="pr-mark" aria-hidden="true">{LOGO}<span>MindSkyra</span></div>
 {body}
 <div class="pr-foot" aria-hidden="true"><b>MindSkyra Institute</b> · Uttam Nagar, Pune · {SITE.replace("https://", "")} · WhatsApp +91 70586 23898<br>Free notes, DPPs &amp; important questions for every chapter — visit our Free Library.</div>
 <footer><div class="wrap fgrid2">
@@ -185,8 +184,8 @@ def make_og(title, subtitle, out, tag='FREE NOTES'):
     d = ImageDraw.Draw(im)
     # logo
     lx, ly, s = 60, 52, 1.05
-    pts = [(2,46),(16,4),(21,4),(32,26),(43,4),(48,4),(62,46),(50,46),(44,24),(36,40),(28,40),(20,24),(14,46)]
-    d.polygon([(lx + x * s, ly + y * s) for x, y in pts], fill=(124, 92, 255))
+    mk = Image.open(os.path.join(ROOT, 'assets', 'logo-mark.png')).convert('RGBA').resize((70, 70), Image.LANCZOS)
+    im.paste(mk, (lx - 2, ly - 12), mk)
     d.text((lx + 82, ly - 2), 'MindSkyra Institute', font=font(800, 36), fill='white')
     d.text((lx + 84, ly + 40), 'Learn · Practice · Excel', font=font(600, 20), fill=(196, 181, 253))
     # tag pill
