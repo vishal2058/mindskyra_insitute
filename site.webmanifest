@@ -2,7 +2,7 @@
   "name": "MindSkyra Institute",
   "short_name": "MindSkyra",
   "description": "Coaching for Class 7–12 (SSC, CBSE, HSC Science) with MHT-CET, JEE & NEET preparation – Uttam Nagar, Pune",
-  "start_url": "/",
+  "start_url": "/?source=pwa",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#0a0d3a",
@@ -22,6 +22,59 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
+    }
+  ],
+  "id": "/",
+  "scope": "/",
+  "orientation": "portrait",
+  "lang": "en-IN",
+  "categories": [
+    "education"
+  ],
+  "shortcuts": [
+    {
+      "name": "Free Library",
+      "short_name": "Free Library",
+      "url": "/free-library.html",
+      "icons": [
+        {
+          "src": "/favicon-192x192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Class 12 PCM – MHT-CET PYQs",
+      "short_name": "Class 12",
+      "url": "/free-library/hsc-class-12-pcm.html",
+      "icons": [
+        {
+          "src": "/favicon-192x192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Class 11 PCM – MHT-CET PYQs",
+      "short_name": "Class 11",
+      "url": "/free-library/hsc-class-11-pcm.html",
+      "icons": [
+        {
+          "src": "/favicon-192x192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Student Login",
+      "short_name": "Login",
+      "url": "/login.html",
+      "icons": [
+        {
+          "src": "/favicon-192x192.png",
+          "sizes": "192x192"
+        }
+      ]
     }
   ]
 }

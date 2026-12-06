@@ -230,6 +230,9 @@ function copyLink(b){var u=pageUrl(),done=function(){var o=b.textContent;b.textC
 if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(u).then(done,function(){prompt('Copy this link:',u)})}else{prompt('Copy this link:',u)}}
 /* dark / light mode */
 function toggleTheme(){var d=document.documentElement,t=d.getAttribute('data-theme')==='dark'?'light':'dark';d.setAttribute('data-theme',t);try{localStorage.setItem('msk-theme',t)}catch(e){}}
+</script>
+<script src="/install.js" defer></script>
+<script>
 /* open answers before printing so the PDF contains them */
 window.addEventListener('beforeprint',function(){document.querySelectorAll('details').forEach(function(d){d.open=true})});
 </script>
