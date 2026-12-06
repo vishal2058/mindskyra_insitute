@@ -125,3 +125,15 @@ body.mistakes .empty-m.show{display:block}
 .notes p,.notes li{line-height:1.8}
 @media(max-width:640px){.qt{font-size:16.5px!important}.pq .katex{font-size:1.06em}.fcard .fm{font-size:15.5px}}
 @media print{.steps li::before{border-color:#999}}
+/* correct answer box on a wrong attempt */
+.ca:empty{display:none}
+.ca{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:#fff;border:1.5px solid var(--ok-line);border-radius:12px;padding:9px 12px;margin:8px 0 10px}
+.ca .cal{font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:var(--ok)}
+.ca .cab{width:26px;height:26px;border-radius:8px;background:var(--ok);color:#fff;display:grid;place-items:center;font:800 13px 'Outfit',sans-serif}
+.ca .cat{font-size:16px;color:#0b4f28;min-width:0;overflow-x:auto}
+@media print{.ca{display:none!important}}
+/* structured concept notes */
+.notes h4{font-family:'Outfit',sans-serif;font-size:15px;font-weight:800;color:#1a1d3d;margin:14px 0 6px;display:flex;align-items:center;gap:8px}
+.notes h4::before{content:'';width:6px;height:16px;border-radius:3px;background:var(--grad)}
+.notes h4:first-child{margin-top:2px}
+.notes ul{margin-bottom:8px!important}

@@ -1,0 +1,833 @@
+{
+ "chapter": "Current Electricity",
+ "math": true,
+ "total": 47,
+ "topics": [
+  {
+   "id": "resistance-cells",
+   "title": "Resistance, Cells & Internal Resistance",
+   "notes": "<h4>Key ideas</h4>\n<ul><li><b>Ohm’s law:</b> $V=IR$. Resistance of a wire $R=\\rho l/A$ depends on material ($\\rho$), length and area.</li>\n<li><b>Cell:</b> emf $E$ with internal resistance $r$. Terminal voltage falls as current is drawn: $V=E-Ir$.</li>\n<li><b>Tolerance in series:</b> absolute errors add, so the combined percentage error is a weighted average.</li>\n<li><b>Thermistor (NTC):</b> a semiconductor whose resistance <b>decreases</b> sharply as temperature rises.</li></ul>",
+   "formulas": [
+    [
+     "Ohm’s law & resistance",
+     "V=IR,\\qquad R=\\rho\\dfrac{l}{A}"
+    ],
+    [
+     "Current from a cell",
+     "I=\\dfrac{E}{R+r}"
+    ],
+    [
+     "Terminal voltage",
+     "V=E-Ir"
+    ],
+    [
+     "Power",
+     "P=VI=I^2R=\\dfrac{V^2}{R}"
+    ],
+    [
+     "Series / parallel",
+     "R_s=R_1+R_2,\\qquad \\dfrac1{R_p}=\\dfrac1{R_1}+\\dfrac1{R_2}"
+    ]
+   ],
+   "tip": "Terminal voltage is less than emf while the cell supplies current, and equals emf only on open circuit.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "Resistors of $100\\ \\Omega\\pm2\\%$ and $200\\ \\Omega\\pm5\\%$ are connected in series. The percentage tolerance of the combination is",
+     "o": [
+      "$3.5\\%$",
+      "$5\\%$",
+      "$4\\%$",
+      "$7\\%$"
+     ],
+     "a": 2,
+     "exp": [
+      "Absolute errors: $2\\ \\Omega$ and $10\\ \\Omega$, so total $=12\\ \\Omega$",
+      "$\\dfrac{12}{300}\\times100=4\\%$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "Which statement about an NTC thermistor is <b>wrong</b>?",
+     "o": [
+      "Its resistance increases as temperature rises",
+      "It has a large temperature coefficient of resistance",
+      "It can be used to measure temperature",
+      "It is made of a semiconductor"
+     ],
+     "a": 0,
+     "exp": [
+      "NTC = negative temperature coefficient",
+      "Its resistance <b>decreases</b> when temperature rises"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (E)",
+     "q": "Two cells of equal emf $E$ and internal resistances $r_1>r_2$ are in series with an external resistance $R$. The potential difference across the first cell is zero when $R$ equals",
+     "o": [
+      "$r_1+r_2$",
+      "$r_2-r_1$",
+      "$\\dfrac{r_1r_2}{r_1+r_2}$",
+      "$r_1-r_2$"
+     ],
+     "a": 3,
+     "exp": [
+      "$I=\\dfrac{2E}{R+r_1+r_2}$",
+      "$E-Ir_1=0\\Rightarrow R+r_1+r_2=2r_1\\Rightarrow R=r_1-r_2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (E)",
+     "q": "Cells of $8\\ \\text{V}$ and $4\\ \\text{V}$, each of internal resistance $1\\ \\Omega$, are connected in series <b>opposing</b> each other with a $2\\ \\Omega$ resistor. The current is",
+     "o": [
+      "$2\\ \\text{A}$",
+      "$0.5\\ \\text{A}$",
+      "$1\\ \\text{A}$",
+      "$3\\ \\text{A}$"
+     ],
+     "a": 2,
+     "exp": [
+      "Net emf $=8-4=4\\ \\text{V}$; total resistance $=2+1+1=4\\ \\Omega$",
+      "$I=\\dfrac44=1\\ \\text{A}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 2 May (E)",
+     "q": "A coil takes a current of $3\\ \\text{A}$ and consumes $108\\ \\text{W}$. Its resistance is",
+     "o": [
+      "$9\\ \\Omega$",
+      "$36\\ \\Omega$",
+      "$4\\ \\Omega$",
+      "$12\\ \\Omega$"
+     ],
+     "a": 3,
+     "exp": [
+      "$P=I^2R\\Rightarrow R=\\dfrac{108}{9}=12\\ \\Omega$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A cell of emf $2\\ \\text{V}$ and internal resistance $0.5\\ \\Omega$ is connected to a $3.5\\ \\Omega$ resistor. The terminal voltage is",
+     "o": [
+      "$1.75\\ \\text{V}$",
+      "$0.25\\ \\text{V}$",
+      "$2\\ \\text{V}$",
+      "$1.5\\ \\text{V}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$I=\\dfrac{2}{3.5+0.5}=0.5\\ \\text{A}$",
+      "$V=E-Ir=2-0.25=1.75\\ \\text{V}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kirchhoff",
+   "title": "Kirchhoff’s Laws",
+   "notes": "<h4>The two laws</h4>\n<ul><li><b>Junction law (KCL):</b> total current entering a junction = total current leaving. It follows from <b>conservation of charge</b>.</li>\n<li><b>Loop law (KVL):</b> around any closed loop, the sum of emfs = sum of $IR$ drops. It follows from <b>conservation of energy</b>.</li></ul>\n<h4>Sign rule</h4><p>Going through a resistor along the current: drop $-IR$. Going through a cell from − to +: rise $+E$.</p>",
+   "formulas": [
+    [
+     "Junction law",
+     "\\sum I_{\\text{in}}=\\sum I_{\\text{out}}"
+    ],
+    [
+     "Loop law",
+     "\\sum E=\\sum IR"
+    ],
+    [
+     "Two parallel paths",
+     "I_1:I_2=R_2:R_1"
+    ]
+   ],
+   "tip": "Current divides in the <b>inverse</b> ratio of resistances — the smaller resistor takes the larger share.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (E)",
+     "q": "Kirchhoff’s voltage (loop) law is based on conservation of",
+     "o": [
+      "mass",
+      "charge",
+      "momentum",
+      "energy"
+     ],
+     "a": 3,
+     "exp": [
+      "The net work done in taking a charge round a closed loop is zero",
+      "So the loop law expresses conservation of energy"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (E)",
+     "q": "Kirchhoff’s current (junction) law is based on conservation of",
+     "o": [
+      "momentum",
+      "charge",
+      "mass",
+      "energy"
+     ],
+     "a": 1,
+     "exp": [
+      "Charge cannot pile up at a junction",
+      "So current in = current out"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (M)",
+     "q": "Five wires meet at a junction. Currents of $2\\ \\text{A}$ and $4\\ \\text{A}$ flow in, and $3\\ \\text{A}$ and $1\\ \\text{A}$ flow out. The current in the fifth wire is",
+     "o": [
+      "zero",
+      "$10\\ \\text{A}$, flowing out",
+      "$2\\ \\text{A}$, flowing in",
+      "$2\\ \\text{A}$, flowing out"
+     ],
+     "a": 3,
+     "exp": [
+      "In: $2+4=6\\ \\text{A}$; out so far: $3+1=4\\ \\text{A}$",
+      "The fifth wire must carry $6-4=2\\ \\text{A}$ out"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (E)",
+     "q": "A current of $9\\ \\text{A}$ enters corner P of a triangle PQR made of three equal resistors and leaves at Q. The current in side PQ is",
+     "o": [
+      "$6\\ \\text{A}$",
+      "$9\\ \\text{A}$",
+      "$3\\ \\text{A}$",
+      "$4.5\\ \\text{A}$"
+     ],
+     "a": 0,
+     "exp": [
+      "Direct path PQ has resistance $R$; path P→R→Q has $2R$",
+      "Current divides inversely: $\\dfrac{2R}{3R}\\times9=6\\ \\text{A}$ in PQ"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (M)",
+     "q": "In a balanced network, no current flows through one of the resistors. That resistor can be",
+     "o": [
+      "replaced by a cell",
+      "replaced by a short only",
+      "removed without changing any other current",
+      "doubled to balance the circuit"
+     ],
+     "a": 2,
+     "exp": [
+      "Both of its ends are at the same potential",
+      "So removing it (or shorting it) changes nothing"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Two resistors of $4\\ \\Omega$ and $12\\ \\Omega$ are in parallel and draw a total current of $8\\ \\text{A}$. The current in the $4\\ \\Omega$ resistor is",
+     "o": [
+      "$5.3\\ \\text{A}$",
+      "$4\\ \\text{A}$",
+      "$6\\ \\text{A}$",
+      "$2\\ \\text{A}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$I_{4}=\\dfrac{12}{4+12}\\times8=6\\ \\text{A}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wheatstone-metre-bridge",
+   "title": "Wheatstone Bridge & Metre Bridge",
+   "notes": "<h4>Wheatstone bridge</h4><p>Four resistors $P, Q, R, S$ with a galvanometer across the middle. It is <b>balanced</b> (no galvanometer current) when $\\dfrac PQ=\\dfrac RS$. At balance the galvanometer branch can be ignored.</p>\n<h4>Metre bridge</h4><p>A practical Wheatstone bridge with a 1 m uniform wire. If the null point is at $l$ cm from the left end, $\\dfrac{R_{\\text{left}}}{R_{\\text{right}}}=\\dfrac{l}{100-l}$.</p>",
+   "formulas": [
+    [
+     "Balance condition",
+     "\\dfrac PQ=\\dfrac RS"
+    ],
+    [
+     "Metre bridge",
+     "\\dfrac{X}{R}=\\dfrac{l}{100-l}"
+    ],
+    [
+     "Specific resistance",
+     "\\rho=\\dfrac{XA}{L}=\\dfrac{X\\pi r^2}{L}"
+    ]
+   ],
+   "tip": "Always measure $l$ from the end next to the left-gap resistor. Swapping the two resistors moves the null point to $100-l$.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (E)",
+     "q": "Resistances of $15\\ \\Omega$ and $45\\ \\Omega$ are in the left and right gaps of a metre bridge. The null point is at a distance from the centre of the wire of",
+     "o": [
+      "$50\\ \\text{cm}$",
+      "$12.5\\ \\text{cm}$",
+      "$25\\ \\text{cm}$",
+      "$75\\ \\text{cm}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\dfrac{l}{100-l}=\\dfrac{15}{45}=\\dfrac13\\Rightarrow l=25\\ \\text{cm}$",
+      "Distance from centre $=50-25=25\\ \\text{cm}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (M)",
+     "q": "Two wires A and B of the same length and thickness are in the left and right gaps of a metre bridge. The null point is at $40\\ \\text{cm}$. The ratio of their resistivities $\\rho_A:\\rho_B$ is",
+     "o": [
+      "$2:3$",
+      "$2:5$",
+      "$4:9$",
+      "$3:2$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\dfrac{R_A}{R_B}=\\dfrac{40}{60}=\\dfrac23$",
+      "Same $l$ and $A$, so $\\rho\\propto R$: $\\ 2:3$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (E)",
+     "q": "In a metre bridge, resistances $X$ and $3X$ are in the left and right gaps. When they are interchanged, the null point shifts by",
+     "o": [
+      "$25\\ \\text{cm}$",
+      "$50\\ \\text{cm}$",
+      "$75\\ \\text{cm}$",
+      "zero"
+     ],
+     "a": 1,
+     "exp": [
+      "First: $\\dfrac{l}{100-l}=\\dfrac13\\Rightarrow l=25\\ \\text{cm}$",
+      "After swapping: $l=75\\ \\text{cm}$. Shift $=75-25=50\\ \\text{cm}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (M)",
+     "q": "A metre bridge is balanced at the midpoint with equal resistances $R$ in both gaps. The left resistance is now shunted by an equal resistance $R$. The new null point is at",
+     "o": [
+      "$33.3\\ \\text{cm}$",
+      "$66.7\\ \\text{cm}$",
+      "$25\\ \\text{cm}$",
+      "$50\\ \\text{cm}$"
+     ],
+     "a": 0,
+     "exp": [
+      "Left gap becomes $R\\parallel R=\\dfrac R2$",
+      "$\\dfrac{l}{100-l}=\\dfrac{R/2}{R}=\\dfrac12\\Rightarrow l=33.3\\ \\text{cm}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 9 May (M)",
+     "q": "In a metre bridge, $10\\ \\Omega$ is in the left gap and $30\\ \\Omega$ in the right gap. A resistance $X$ is connected in parallel with the $30\\ \\Omega$ so that the null point comes to the middle. Then $X$ is",
+     "o": [
+      "$20\\ \\Omega$",
+      "$10\\ \\Omega$",
+      "$15\\ \\Omega$",
+      "$7.5\\ \\Omega$"
+     ],
+     "a": 2,
+     "exp": [
+      "Balance at the middle needs right gap $=10\\ \\Omega$",
+      "$\\dfrac1X=\\dfrac1{10}-\\dfrac1{30}=\\dfrac{2}{30}\\Rightarrow X=15\\ \\Omega$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "Four $10\\ \\Omega$ resistors form a balanced Wheatstone bridge connected to a $2\\ \\text{V}$ battery of negligible resistance. The current drawn from the battery is",
+     "o": [
+      "$0.4\\ \\text{A}$",
+      "$0.2\\ \\text{A}$",
+      "$0.1\\ \\text{A}$",
+      "$0.05\\ \\text{A}$"
+     ],
+     "a": 1,
+     "exp": [
+      "Balanced: ignore the galvanometer. Two paths of $20\\ \\Omega$ in parallel $=10\\ \\Omega$",
+      "$I=\\dfrac{2}{10}=0.2\\ \\text{A}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 4 May (E)",
+     "q": "A Wheatstone bridge with resistances $P, Q, R, S$ (in order) is balanced when",
+     "o": [
+      "$\\dfrac PQ=\\dfrac RS$",
+      "$P+Q=R+S$",
+      "$PQ=RS$",
+      "$\\dfrac PR=\\dfrac SQ$"
+     ],
+     "a": 0,
+     "exp": [
+      "At balance the galvanometer ends are at equal potential",
+      "That gives $\\dfrac PQ=\\dfrac RS$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "An unknown resistance $X$ in the left gap and $10\\ \\Omega$ in the right gap balance at $40\\ \\text{cm}$. Then $X$ is",
+     "o": [
+      "$6.67\\ \\Omega$",
+      "$25\\ \\Omega$",
+      "$4\\ \\Omega$",
+      "$15\\ \\Omega$"
+     ],
+     "a": 0,
+     "exp": [
+      "$X=10\\times\\dfrac{40}{60}=6.67\\ \\Omega$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (M)",
+     "q": "A wire $1.5\\ \\text{m}$ long is in the left gap and $2\\ \\Omega$ in the right gap of a metre bridge; the null point is at $60\\ \\text{cm}$. The length of this wire that has a resistance of $1\\ \\Omega$ is",
+     "o": [
+      "$1\\ \\text{m}$",
+      "$0.33\\ \\text{m}$",
+      "$0.75\\ \\text{m}$",
+      "$0.5\\ \\text{m}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$R_{\\text{wire}}=2\\times\\dfrac{60}{40}=3\\ \\Omega$ for $1.5\\ \\text{m}$, i.e. $2\\ \\Omega/\\text{m}$",
+      "$1\\ \\Omega$ needs $0.5\\ \\text{m}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (E)",
+     "q": "Two resistances in a metre bridge balance at $30\\ \\text{cm}$. When $10\\ \\Omega$ is added in series with the smaller one, the null point moves to $50\\ \\text{cm}$. The smaller resistance is",
+     "o": [
+      "$4.3\\ \\Omega$",
+      "$7.5\\ \\Omega$",
+      "$17.5\\ \\Omega$",
+      "$10\\ \\Omega$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\dfrac PQ=\\dfrac{30}{70}\\Rightarrow 7P=3Q$",
+      "$P+10=Q\\Rightarrow 7P=3P+30\\Rightarrow P=7.5\\ \\Omega$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "In a metre bridge experiment, the null point is best kept near the middle of the wire because",
+     "o": [
+      "the wire is thickest there",
+      "the galvanometer is most sensitive to heating there",
+      "it reduces the effect of end resistances",
+      "the current is maximum there"
+     ],
+     "a": 2,
+     "exp": [
+      "Small extra resistances at the wire ends (end errors) matter least when $l\\approx100-l$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "potentiometer",
+   "title": "Potentiometer",
+   "notes": "<h4>Principle</h4><p>With a steady current in a uniform wire, the potential drop is proportional to length: $V=Kl$, where $K$ is the <b>potential gradient</b> (V/m).</p>\n<h4>Uses</h4><ul><li>Compare emfs: $\\dfrac{E_1}{E_2}=\\dfrac{l_1}{l_2}$</li><li>Internal resistance of a cell: $r=R\\left(\\dfrac{l_1}{l_2}-1\\right)$</li></ul>\n<h4>Why better than a voltmeter?</h4><p>At balance <b>no current</b> is drawn from the cell, so it measures the true emf.</p>",
+   "formulas": [
+    [
+     "Potential gradient",
+     "K=\\dfrac{V_{\\text{wire}}}{L}=\\dfrac{I\\,R_{\\text{wire}}}{L}"
+    ],
+    [
+     "Emf of a cell",
+     "E=Kl"
+    ],
+    [
+     "Comparing emfs",
+     "\\dfrac{E_1}{E_2}=\\dfrac{l_1}{l_2}"
+    ],
+    [
+     "Sum & difference method",
+     "\\dfrac{E_1}{E_2}=\\dfrac{l_1+l_2}{l_1-l_2}"
+    ],
+    [
+     "Internal resistance",
+     "r=R\\left(\\dfrac{l_1}{l_2}-1\\right)"
+    ]
+   ],
+   "tip": "Longer wire or smaller driving current → smaller $K$ → longer balancing length (better sensitivity).",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "A $4\\ \\text{m}$ potentiometer wire has $3\\ \\text{V}$ across it. A cell balances at $100\\ \\text{cm}$. Its emf is",
+     "o": [
+      "$3\\ \\text{V}$",
+      "$1.33\\ \\text{V}$",
+      "$0.75\\ \\text{V}$",
+      "$0.5\\ \\text{V}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$K=\\dfrac34=0.75\\ \\text{V/m}$",
+      "$E=Kl=0.75\\times1=0.75\\ \\text{V}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (M)",
+     "q": "A $5\\ \\text{m}$ potentiometer wire has $4\\ \\text{V}$ across it. The emf of a cell balanced at $200\\ \\text{cm}$ is",
+     "o": [
+      "$1.6\\ \\text{V}$",
+      "$2\\ \\text{V}$",
+      "$0.8\\ \\text{V}$",
+      "$2.5\\ \\text{V}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$K=\\dfrac45=0.8\\ \\text{V/m}$",
+      "$E=0.8\\times2=1.6\\ \\text{V}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 5 May (E)",
+     "q": "A $2.5\\ \\text{V}$ battery maintains the potential across a potentiometer wire. A $1.08\\ \\text{V}$ cell balances at $2.16\\ \\text{m}$. The length of the wire is",
+     "o": [
+      "$4\\ \\text{m}$",
+      "$2.5\\ \\text{m}$",
+      "$10\\ \\text{m}$",
+      "$5\\ \\text{m}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$K=\\dfrac{1.08}{2.16}=0.5\\ \\text{V/m}$",
+      "$L=\\dfrac{2.5}{0.5}=5\\ \\text{m}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (E)",
+     "q": "$6\\ \\text{V}$ is applied across a $3\\ \\text{m}$ uniform wire. The potential difference between two points $50\\ \\text{cm}$ apart on it is",
+     "o": [
+      "$2\\ \\text{V}$",
+      "$1\\ \\text{V}$",
+      "$3\\ \\text{V}$",
+      "$0.5\\ \\text{V}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$K=\\dfrac63=2\\ \\text{V/m}$",
+      "$V=2\\times0.5=1\\ \\text{V}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (M)",
+     "q": "A cell balances at $120\\ \\text{cm}$ on a $4\\ \\text{m}$ potentiometer wire. The wire is replaced by a $6\\ \\text{m}$ wire of the same material with the same driving voltage. The new balancing length is",
+     "o": [
+      "$80\\ \\text{cm}$",
+      "$120\\ \\text{cm}$",
+      "$180\\ \\text{cm}$",
+      "$240\\ \\text{cm}$"
+     ],
+     "a": 2,
+     "exp": [
+      "Same voltage over a longer wire: $K$ becomes $\\dfrac46$ of its value",
+      "$l\\propto\\dfrac1K\\Rightarrow l'=120\\times\\dfrac64=180\\ \\text{cm}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (M)",
+     "q": "A cell balances at $300\\ \\text{cm}$ on open circuit. When it is shunted by a $10\\ \\Omega$ resistor, the balancing length becomes $200\\ \\text{cm}$. Its internal resistance is",
+     "o": [
+      "$15\\ \\Omega$",
+      "$3.3\\ \\Omega$",
+      "$5\\ \\Omega$",
+      "$10\\ \\Omega$"
+     ],
+     "a": 2,
+     "exp": [
+      "$r=R\\left(\\dfrac{l_1}{l_2}-1\\right)=10\\left(\\dfrac{300}{200}-1\\right)=5\\ \\Omega$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (E)",
+     "q": "The balancing length of a cell is $400\\ \\text{cm}$ on open circuit and $250\\ \\text{cm}$ when shunted by $5\\ \\Omega$. The internal resistance is",
+     "o": [
+      "$8\\ \\Omega$",
+      "$3\\ \\Omega$",
+      "$2\\ \\Omega$",
+      "$1.6\\ \\Omega$"
+     ],
+     "a": 1,
+     "exp": [
+      "$r=5\\left(\\dfrac{400}{250}-1\\right)=5\\times0.6=3\\ \\Omega$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (M)",
+     "q": "Two cells balance at $80\\ \\text{cm}$ when joined in series assisting, and at $20\\ \\text{cm}$ when joined opposing. The ratio of their emfs is",
+     "o": [
+      "$4:1$",
+      "$5:3$",
+      "$3:5$",
+      "$2:1$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\dfrac{E_1+E_2}{E_1-E_2}=\\dfrac{80}{20}=4$",
+      "$E_1+E_2=4E_1-4E_2\\Rightarrow 3E_1=5E_2\\Rightarrow E_1:E_2=5:3$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (E)",
+     "q": "A current of $0.2\\ \\text{A}$ flows through a potentiometer wire of resistance $4\\ \\Omega/\\text{m}$. The potential gradient is",
+     "o": [
+      "$20\\ \\text{V/m}$",
+      "$0.05\\ \\text{V/m}$",
+      "$0.8\\ \\text{V/m}$",
+      "$4.2\\ \\text{V/m}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$K=I\\times(\\text{resistance per metre})=0.2\\times4=0.8\\ \\text{V/m}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 4 May (M)",
+     "q": "A $1\\ \\text{m}$ potentiometer wire of resistance $10\\ \\Omega$ is in series with $40\\ \\Omega$ and a $2\\ \\text{V}$ battery (no internal resistance). The potential gradient along the wire is",
+     "o": [
+      "$2\\ \\text{V/m}$",
+      "$0.04\\ \\text{V/m}$",
+      "$1.6\\ \\text{V/m}$",
+      "$0.4\\ \\text{V/m}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$I=\\dfrac{2}{50}=0.04\\ \\text{A}$; $V_{\\text{wire}}=0.04\\times10=0.4\\ \\text{V}$",
+      "$K=\\dfrac{0.4}{1}=0.4\\ \\text{V/m}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (M)",
+     "q": "A potentiometer is preferred to a voltmeter for measuring the emf of a cell because",
+     "o": [
+      "it has a scale in volts",
+      "it is more sensitive to temperature",
+      "its wire has high resistance",
+      "it draws no current from the cell at balance"
+     ],
+     "a": 3,
+     "exp": [
+      "At the null point the galvanometer shows zero current",
+      "So there is no $Ir$ drop inside the cell — the true emf is measured"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (M)",
+     "q": "A $1\\ \\text{m}$ potentiometer wire has resistance $10\\ \\Omega$. A $1\\ \\text{V}$ cell balances at $50\\ \\text{cm}$. The current in the wire is",
+     "o": [
+      "$0.2\\ \\text{A}$",
+      "$0.05\\ \\text{A}$",
+      "$2\\ \\text{A}$",
+      "$0.1\\ \\text{A}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$K=\\dfrac{1}{0.5}=2\\ \\text{V/m}$, so $2\\ \\text{V}$ across the whole wire",
+      "$I=\\dfrac{2}{10}=0.2\\ \\text{A}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (E)",
+     "q": "Two cells balance at lengths $l_1$ (series aiding) and $l_2$ (series opposing) on a potentiometer. The ratio $E_1/E_2$ is",
+     "o": [
+      "$\\dfrac{l_1-l_2}{l_1+l_2}$",
+      "$\\dfrac{l_2}{l_1}$",
+      "$\\dfrac{l_1+l_2}{l_1-l_2}$",
+      "$\\dfrac{l_1}{l_2}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$E_1+E_2=Kl_1$ and $E_1-E_2=Kl_2$",
+      "Add and subtract: $\\dfrac{E_1}{E_2}=\\dfrac{l_1+l_2}{l_1-l_2}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "galvanometer",
+   "title": "Galvanometer, Ammeter & Voltmeter",
+   "notes": "<h4>Converting a galvanometer</h4>\n<ul><li><b>Ammeter:</b> connect a <b>small shunt</b> $S$ in <b>parallel</b>, so most current bypasses the coil.</li>\n<li><b>Voltmeter:</b> connect a <b>large resistance</b> $R$ in <b>series</b>, so only a tiny current flows.</li></ul>\n<p>An ideal ammeter has zero resistance; an ideal voltmeter has infinite resistance. Order of resistance: voltmeter &gt; galvanometer &gt; ammeter.</p>",
+   "formulas": [
+    [
+     "Shunt for ammeter",
+     "S=\\dfrac{I_gG}{I-I_g}"
+    ],
+    [
+     "Shunt for n-fold range",
+     "S=\\dfrac{G}{n-1}"
+    ],
+    [
+     "Series resistance for voltmeter",
+     "R=\\dfrac{V}{I_g}-G"
+    ],
+    [
+     "Voltmeter range × n",
+     "R_{\\text{extra}}=(n-1)R_V"
+    ]
+   ],
+   "tip": "Ammeter → <b>S</b>mall <b>S</b>hunt in parallel. Voltmeter → big resistance in series.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M)",
+     "q": "A galvanometer of resistance $G$ is shunted so that only $10\\%$ of the main current passes through it. The shunt is",
+     "o": [
+      "$\\dfrac G{10}$",
+      "$9G$",
+      "$\\dfrac G9$",
+      "$\\dfrac G{11}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$I_g=0.1I$, so the shunt carries $0.9I$",
+      "Same voltage: $0.1I\\cdot G=0.9I\\cdot S\\Rightarrow S=\\dfrac G9$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 4 May (E)",
+     "q": "To increase the current range of a galvanometer (resistance $G$) $n$ times, the shunt needed is",
+     "o": [
+      "$(n-1)G$",
+      "$\\dfrac Gn$",
+      "$\\dfrac{G}{n+1}$",
+      "$\\dfrac{G}{n-1}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$I_g G=(nI_g-I_g)S$",
+      "$S=\\dfrac{G}{n-1}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (M)",
+     "q": "A galvanometer used as a voltmeter has its range doubled by adding $100\\ \\Omega$ in series. The resistance of the galvanometer is",
+     "o": [
+      "$100\\ \\Omega$",
+      "$25\\ \\Omega$",
+      "$200\\ \\Omega$",
+      "$50\\ \\Omega$"
+     ],
+     "a": 0,
+     "exp": [
+      "Same full-scale current: $V=I_gG$ and $2V=I_g(G+100)$",
+      "$2G=G+100\\Rightarrow G=100\\ \\Omega$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (E)",
+     "q": "A galvanometer of resistance $50\\ \\Omega$ reads up to $V$ volt. The series resistance needed to make it read up to $3V$ is",
+     "o": [
+      "$25\\ \\Omega$",
+      "$100\\ \\Omega$",
+      "$50\\ \\Omega$",
+      "$150\\ \\Omega$"
+     ],
+     "a": 1,
+     "exp": [
+      "$R=(n-1)G=(3-1)\\times50=100\\ \\Omega$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (M)",
+     "q": "A voltmeter of resistance $1000\\ \\Omega$ has a range of $10\\ \\text{V}$. To make its range $15\\ \\text{V}$, the resistance to be added in series is",
+     "o": [
+      "$1500\\ \\Omega$",
+      "$250\\ \\Omega$",
+      "$1000\\ \\Omega$",
+      "$500\\ \\Omega$"
+     ],
+     "a": 3,
+     "exp": [
+      "Full-scale current $=\\dfrac{10}{1000}=0.01\\ \\text{A}$",
+      "Total needed $=\\dfrac{15}{0.01}=1500\\ \\Omega$; add $500\\ \\Omega$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (E)",
+     "q": "To convert a galvanometer into an ammeter, we connect",
+     "o": [
+      "a high resistance in series",
+      "a low resistance in parallel",
+      "a low resistance in series",
+      "a high resistance in parallel"
+     ],
+     "a": 1,
+     "exp": [
+      "The shunt must carry most of the current",
+      "So it is a small resistance across (in parallel with) the coil"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (E)",
+     "q": "A galvanometer, an ammeter and a voltmeter are made from identical coils. Their resistances are in the order",
+     "o": [
+      "$R_V=R_G=R_A$",
+      "$R_G>R_V>R_A$",
+      "$R_A>R_G>R_V$",
+      "$R_V>R_G>R_A$"
+     ],
+     "a": 3,
+     "exp": [
+      "Voltmeter = coil + large series resistance",
+      "Ammeter = coil with small shunt in parallel"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A galvanometer of resistance $25\\ \\Omega$ gives full-scale deflection for $1\\ \\text{mA}$. To use it as a voltmeter of range $10\\ \\text{V}$, the series resistance is",
+     "o": [
+      "$975\\ \\Omega$",
+      "$10000\\ \\Omega$",
+      "$10025\\ \\Omega$",
+      "$9975\\ \\Omega$"
+     ],
+     "a": 3,
+     "exp": [
+      "$R=\\dfrac{V}{I_g}-G=\\dfrac{10}{10^{-3}}-25=9975\\ \\Omega$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M)",
+     "q": "A galvanometer with $1000\\ \\Omega$ in series reads up to $V$; with $2500\\ \\Omega$ in series it reads up to $2V$. The resistance of the galvanometer is",
+     "o": [
+      "$500\\ \\Omega$",
+      "$250\\ \\Omega$",
+      "$1500\\ \\Omega$",
+      "$1000\\ \\Omega$"
+     ],
+     "a": 0,
+     "exp": [
+      "Same full-scale current: $\\dfrac{G+2500}{G+1000}=2$",
+      "$G+2500=2G+2000\\Rightarrow G=500\\ \\Omega$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 2 May (M)",
+     "q": "A galvanometer of $90\\ \\Omega$ is shunted by $10\\ \\Omega$. To keep the main current unchanged, the resistance to be added in series with the combination is",
+     "o": [
+      "$100\\ \\Omega$",
+      "$81\\ \\Omega$",
+      "$9\\ \\Omega$",
+      "$90\\ \\Omega$"
+     ],
+     "a": 1,
+     "exp": [
+      "Shunted resistance $=\\dfrac{90\\times10}{100}=9\\ \\Omega$",
+      "To restore $90\\ \\Omega$, add $90-9=81\\ \\Omega$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "A galvanometer of resistance $100\\ \\Omega$ has 50 divisions and a figure of merit of $20\\ \\mu\\text{A}$ per division. To read up to $5\\ \\text{V}$, the series resistance needed is",
+     "o": [
+      "$5100\\ \\Omega$",
+      "$5000\\ \\Omega$",
+      "$250\\ \\Omega$",
+      "$4900\\ \\Omega$"
+     ],
+     "a": 3,
+     "exp": [
+      "$I_g=50\\times20\\ \\mu\\text{A}=1\\ \\text{mA}$",
+      "$R=\\dfrac{5}{10^{-3}}-100=4900\\ \\Omega$"
+     ]
+    }
+   ]
+  }
+ ]
+}

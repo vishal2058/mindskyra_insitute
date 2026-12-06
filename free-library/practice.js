@@ -24,7 +24,9 @@
     var ok = chosen === a;
     card.classList.add('done'); card.classList.toggle('ok', ok); card.classList.toggle('bad', !ok);
     var n = +card.dataset.n;
-    card.querySelector('.msg').textContent = ok ? pick(GOOD, n) : pick(SOFT, n) + ' Correct answer: ' + 'ABCD'[a] + '.';
+    card.querySelector('.msg').textContent = ok ? pick(GOOD, n) : pick(SOFT, n);
+    var ca = card.querySelector('.ca');
+    if (ca) ca.innerHTML = ok ? '' : '<span class="cal">Correct answer</span><span class="cab">' + 'ABCD'[a] + '</span><span class="cat">' + btns[a].querySelector('.ot').innerHTML + '</span>';
     if (!quiet && !ok) card.querySelector('.fb').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   }
   function clear(card) {

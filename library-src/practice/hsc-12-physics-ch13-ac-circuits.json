@@ -1,0 +1,884 @@
+{
+ "chapter": "AC Circuits",
+ "math": true,
+ "total": 49,
+ "topics": [
+  {
+   "id": "ac-basics",
+   "title": "AC Voltage, RMS & Average Values",
+   "notes": "<p>An alternating voltage varies sinusoidally: $e=e_0\\sin\\omega t$, with $\\omega=2\\pi f=2\\pi/T$.</p>\n<ul><li><b>RMS value</b> gives the same heating as a steady DC: $I_{\\text{rms}}=I_0/\\sqrt2$. AC meters read rms values; “220 V mains” means 220 V rms.</li>\n<li><b>Average value</b> over a full cycle is zero; over a half cycle it is $2I_0/\\pi$.</li>\n<li><b>Timing:</b> from zero, $e$ reaches $e_0/2$ at $T/12$, $e_0/\\sqrt2$ at $T/8$ and $e_0$ at $T/4$.</li></ul>",
+   "formulas": [
+    [
+     "Instantaneous value",
+     "e=e_0\\sin\\omega t,\\quad \\omega=2\\pi f"
+    ],
+    [
+     "RMS",
+     "I_{\\text{rms}}=\\dfrac{I_0}{\\sqrt2}\\approx0.707\\,I_0"
+    ],
+    [
+     "Half-cycle average",
+     "I_{\\text{avg}}=\\dfrac{2I_0}{\\pi}\\approx0.637\\,I_0"
+    ],
+    [
+     "Key times from zero",
+     "\\dfrac{e_0}{2}:\\ \\dfrac T{12},\\quad \\dfrac{e_0}{\\sqrt2}:\\ \\dfrac T8,\\quad e_0:\\ \\dfrac T4"
+    ]
+   ],
+   "tip": "Remember the timing ladder: $T/12\\to$ half, $T/8\\to$ rms, $T/4\\to$ peak.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "An emf $e=e_0\\sin\\omega t$ starts from zero. The time it takes to reach half its maximum value is ($T$ = period)",
+     "o": [
+      "$\\dfrac T4$",
+      "$\\dfrac T6$",
+      "$\\dfrac{T}{12}$",
+      "$\\dfrac T8$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\sin\\omega t=\\dfrac12\\Rightarrow\\omega t=\\dfrac\\pi6$",
+      "$t=\\dfrac{\\pi/6}{2\\pi/T}=\\dfrac{T}{12}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "For $v=v_0\\sin(100\\pi t)$, the voltage first becomes maximum at",
+     "o": [
+      "$\\dfrac1{400}\\ \\text{s}$",
+      "$\\dfrac1{100}\\ \\text{s}$",
+      "$\\dfrac1{200}\\ \\text{s}$",
+      "$\\dfrac1{50}\\ \\text{s}$"
+     ],
+     "a": 2,
+     "exp": [
+      "Maximum when $100\\pi t=\\dfrac\\pi2$",
+      "$t=\\dfrac1{200}\\ \\text{s}$ (a quarter of the period $\\tfrac1{50}\\ \\text{s}$)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (M)",
+     "q": "An alternating current of $50\\ \\text{Hz}$ flows through a $20\\ \\Omega$ resistor. The time taken for the current to fall from its peak value to its rms value is",
+     "o": [
+      "$5\\ \\text{ms}$",
+      "$1.25\\ \\text{ms}$",
+      "$10\\ \\text{ms}$",
+      "$2.5\\ \\text{ms}$"
+     ],
+     "a": 3,
+     "exp": [
+      "Peak at $T/4$; rms value ($\\sin=1/\\sqrt2$) next at $3T/8$",
+      "Difference $=\\dfrac T8=\\dfrac{20\\ \\text{ms}}{8}=2.5\\ \\text{ms}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "An AC source of $120\\ \\text{V}$ (rms), $60\\ \\text{Hz}$ starts at zero. Its voltage after $\\dfrac1{720}\\ \\text{s}$ is about",
+     "o": [
+      "$170\\ \\text{V}$",
+      "$120\\ \\text{V}$",
+      "$85\\ \\text{V}$",
+      "$60\\ \\text{V}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$v_0=120\\sqrt2\\approx170\\ \\text{V}$; $\\ \\omega t=2\\pi\\times60\\times\\dfrac1{720}=\\dfrac\\pi6$",
+      "$v=170\\sin30^\\circ\\approx85\\ \\text{V}$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The peak value of $220\\ \\text{V}$ (rms) mains voltage is about",
+     "o": [
+      "$220\\ \\text{V}$",
+      "$440\\ \\text{V}$",
+      "$156\\ \\text{V}$",
+      "$311\\ \\text{V}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$V_0=\\sqrt2\\,V_{\\text{rms}}=1.414\\times220\\approx311\\ \\text{V}$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The average value of an alternating current $I=I_0\\sin\\omega t$ over one complete cycle is",
+     "o": [
+      "zero",
+      "$\\dfrac{I_0}{\\sqrt2}$",
+      "$\\dfrac{I_0}{2}$",
+      "$\\dfrac{2I_0}{\\pi}$"
+     ],
+     "a": 0,
+     "exp": [
+      "The positive and negative halves are equal and cancel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pure-rlc",
+   "title": "Pure Resistor, Inductor & Capacitor",
+   "notes": "<ul><li><b>Resistor:</b> current in phase with voltage.</li>\n<li><b>Inductor:</b> current <b>lags</b> voltage by $90^\\circ$. Reactance $X_L=\\omega L$ grows with frequency; zero for DC.</li>\n<li><b>Capacitor:</b> current <b>leads</b> voltage by $90^\\circ$. Reactance $X_C=1/(\\omega C)$ falls with frequency; infinite for DC.</li></ul>\n<p>Memory aid: <b>CIVIL</b> — in C, I leads V; in L, V leads I.</p>",
+   "formulas": [
+    [
+     "Inductive reactance",
+     "X_L=\\omega L=2\\pi fL"
+    ],
+    [
+     "Capacitive reactance",
+     "X_C=\\dfrac{1}{\\omega C}=\\dfrac{1}{2\\pi fC}"
+    ],
+    [
+     "Current",
+     "I_{\\text{rms}}=\\dfrac{V_{\\text{rms}}}{X}"
+    ],
+    [
+     "Capacitor current",
+     "i=\\omega CV_0\\cos\\omega t\\ \\ (\\text{leads by }90^\\circ)"
+    ]
+   ],
+   "tip": "High frequency: inductor blocks, capacitor passes. DC: inductor passes, capacitor blocks.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "A voltage $V=200\\sqrt2\\sin(100t)$ is applied across a $1\\ \\mu\\text{F}$ capacitor through an AC ammeter. The ammeter reads",
+     "o": [
+      "$28.3\\ \\text{mA}$",
+      "$20\\ \\text{mA}$",
+      "$200\\ \\text{mA}$",
+      "$2\\ \\text{mA}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$X_C=\\dfrac{1}{100\\times10^{-6}}=10^{4}\\ \\Omega$",
+      "$I_{\\text{rms}}=\\dfrac{200}{10^4}=0.02\\ \\text{A}=20\\ \\text{mA}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "A $10\\ \\mu\\text{F}$ capacitor has a reactance of $100\\ \\Omega$. The frequency is about",
+     "o": [
+      "$15.9\\ \\text{Hz}$",
+      "$1000\\ \\text{Hz}$",
+      "$318\\ \\text{Hz}$",
+      "$159\\ \\text{Hz}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$f=\\dfrac{1}{2\\pi CX_C}=\\dfrac{1}{2\\pi\\times10^{-5}\\times100}$",
+      "$f=\\dfrac{1000}{2\\pi}\\approx159\\ \\text{Hz}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (M)",
+     "q": "If the frequency of the AC supply to a pure capacitor is doubled, the current becomes",
+     "o": [
+      "double",
+      "four times",
+      "half",
+      "unchanged"
+     ],
+     "a": 0,
+     "exp": [
+      "$X_C\\propto\\dfrac1f$ halves, so $I=\\dfrac V{X_C}$ doubles"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M)",
+     "q": "A capacitor has reactance $X$. If both the frequency and the capacitance are doubled, the reactance becomes",
+     "o": [
+      "$\\dfrac X4$",
+      "$\\dfrac X2$",
+      "$X$",
+      "$4X$"
+     ],
+     "a": 0,
+     "exp": [
+      "$X_C=\\dfrac{1}{2\\pi fC}$; doubling both gives $\\dfrac{1}{2\\times2}=\\dfrac14$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (E)",
+     "q": "The reactance of a coil to a steady direct current is",
+     "o": [
+      "zero",
+      "equal to its resistance",
+      "equal to $\\omega L$",
+      "infinite"
+     ],
+     "a": 0,
+     "exp": [
+      "For DC, $f=0$, so $X_L=2\\pi fL=0$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M)",
+     "q": "In a purely inductive AC circuit, the current",
+     "o": [
+      "leads the voltage by $\\dfrac\\pi2$",
+      "is in phase with the voltage",
+      "lags the voltage by $\\dfrac\\pi2$",
+      "lags the voltage by $\\pi$"
+     ],
+     "a": 2,
+     "exp": [
+      "$e=L\\dfrac{di}{dt}$: voltage is largest when current is changing fastest",
+      "So current lags by a quarter cycle"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (M)",
+     "q": "An AC voltage $V=V_0\\sin\\omega t$ is applied across a pure capacitor $C$. The instantaneous current is",
+     "o": [
+      "$\\omega CV_0\\sin\\omega t$",
+      "$\\omega CV_0\\cos\\omega t$",
+      "$-\\omega CV_0\\cos\\omega t$",
+      "$\\dfrac{V_0}{\\omega C}\\cos\\omega t$"
+     ],
+     "a": 1,
+     "exp": [
+      "$q=CV_0\\sin\\omega t$",
+      "$i=\\dfrac{dq}{dt}=\\omega CV_0\\cos\\omega t$ (leads by $90^\\circ$)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (E)",
+     "q": "An inductive circuit and a capacitive circuit draw the same current from an AC supply. If the frequency is increased,",
+     "o": [
+      "current rises in both",
+      "current rises in the inductive circuit and falls in the capacitive one",
+      "current falls in the inductive circuit and rises in the capacitive one",
+      "current falls in both"
+     ],
+     "a": 2,
+     "exp": [
+      "$X_L$ rises with $f$ → less current",
+      "$X_C$ falls with $f$ → more current"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (M)",
+     "q": "A coil and a bulb are in series with an AC supply. The bulb becomes dimmer when",
+     "o": [
+      "the number of turns is reduced",
+      "the frequency is reduced",
+      "an iron rod is inserted into the coil",
+      "a capacitor of equal reactance is added in series"
+     ],
+     "a": 2,
+     "exp": [
+      "Iron core increases $L$, so $X_L$ increases",
+      "Current falls and the bulb dims"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (E)",
+     "q": "A lamp is in series with a capacitor across an AC supply. If the supply frequency is reduced, the lamp",
+     "o": [
+      "goes out only for DC",
+      "is unaffected",
+      "becomes brighter",
+      "becomes dimmer"
+     ],
+     "a": 3,
+     "exp": [
+      "Lower $f$ → larger $X_C$ → smaller current"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lcr-series",
+   "title": "Series LCR Circuit",
+   "notes": "<p>In series, the same current flows through R, L and C. Voltages across L and C are opposite in phase, so they subtract.</p>\n<ul><li>Impedance: $Z=\\sqrt{R^2+(X_L-X_C)^2}$</li><li>Supply voltage: $V=\\sqrt{V_R^2+(V_L-V_C)^2}$ — not a simple sum.</li>\n<li>Phase: $\\tan\\phi=\\dfrac{X_L-X_C}{R}$. If $X_L>X_C$ the circuit is inductive (current lags).</li></ul>",
+   "formulas": [
+    [
+     "Impedance",
+     "Z=\\sqrt{R^2+(X_L-X_C)^2}"
+    ],
+    [
+     "Voltages",
+     "V=\\sqrt{V_R^2+(V_L-V_C)^2}"
+    ],
+    [
+     "Phase angle",
+     "\\tan\\phi=\\dfrac{X_L-X_C}{R}"
+    ],
+    [
+     "LR circuit",
+     "Z=\\sqrt{R^2+X_L^2},\\ \\tan\\phi=\\dfrac{X_L}{R}"
+    ]
+   ],
+   "tip": "Never add $V_R$, $V_L$ and $V_C$ directly — use $\\sqrt{V_R^2+(V_L-V_C)^2}$.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E)",
+     "q": "In a series LCR circuit, $V_R=30\\ \\text{V}$, $V_L=60\\ \\text{V}$ and $V_C=20\\ \\text{V}$. The supply voltage is",
+     "o": [
+      "$40\\ \\text{V}$",
+      "$110\\ \\text{V}$",
+      "$50\\ \\text{V}$",
+      "$70\\ \\text{V}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$V=\\sqrt{V_R^2+(V_L-V_C)^2}=\\sqrt{30^2+40^2}=50\\ \\text{V}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (M)",
+     "q": "In a series LCR circuit $X_L=R=2X_C$. The impedance and the tangent of the phase angle are",
+     "o": [
+      "$R$ and $0$",
+      "$\\dfrac{\\sqrt5}{2}R$ and $2$",
+      "$\\dfrac{\\sqrt5}{2}R$ and $\\dfrac12$",
+      "$\\sqrt2R$ and $1$"
+     ],
+     "a": 2,
+     "exp": [
+      "$X_L-X_C=R-\\dfrac R2=\\dfrac R2$",
+      "$Z=\\sqrt{R^2+\\dfrac{R^2}{4}}=\\dfrac{\\sqrt5}{2}R$, $\\ \\tan\\phi=\\dfrac{R/2}{R}=\\dfrac12$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 27 Apr (E)",
+     "q": "In an AC circuit, $R=12\\ \\Omega$ and $X_L=12\\ \\Omega$ in series. The phase angle between voltage and current is",
+     "o": [
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$90^\\circ$",
+      "$30^\\circ$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\tan\\phi=\\dfrac{X_L}{R}=1\\Rightarrow\\phi=45^\\circ$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E)",
+     "q": "An LR circuit with $L=4\\ \\text{mH}$ and $R=3\\ \\Omega$ is connected to $e=10\\sin(1000t)\\ \\text{V}$. The current amplitude is",
+     "o": [
+      "$3.3\\ \\text{A}$",
+      "$1.4\\ \\text{A}$",
+      "$2\\ \\text{A}$",
+      "$2.5\\ \\text{A}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$X_L=1000\\times0.004=4\\ \\Omega$; $\\ Z=\\sqrt{3^2+4^2}=5\\ \\Omega$",
+      "$I_0=\\dfrac{10}{5}=2\\ \\text{A}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (M)",
+     "q": "In a series LCR circuit, $R=800\\ \\Omega$, $C=2\\ \\mu\\text{F}$ and $\\omega=250\\ \\text{rad/s}$. The voltage across R is $200\\ \\text{V}$. The voltage across C is",
+     "o": [
+      "$250\\ \\text{V}$",
+      "$500\\ \\text{V}$",
+      "$200\\ \\text{V}$",
+      "$800\\ \\text{V}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$I=\\dfrac{200}{800}=0.25\\ \\text{A}$; $\\ X_C=\\dfrac{1}{250\\times2\\times10^{-6}}=2000\\ \\Omega$",
+      "$V_C=0.25\\times2000=500\\ \\text{V}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (E)",
+     "q": "In a series LCR circuit, removing C makes the current lag the voltage by $\\dfrac\\pi3$; removing L instead makes it lead by $\\dfrac\\pi3$. The power factor of the full circuit is",
+     "o": [
+      "$\\dfrac12$",
+      "$\\dfrac{1}{\\sqrt2}$",
+      "$\\dfrac{\\sqrt3}{2}$",
+      "$1$"
+     ],
+     "a": 3,
+     "exp": [
+      "Both cases give $\\tan\\dfrac\\pi3=\\dfrac{X}{R}$, so $X_L=X_C$",
+      "The full circuit is at resonance: $\\cos\\phi=1$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (M)",
+     "q": "A $200\\ \\Omega$ resistor and an inductor of $\\dfrac1\\pi\\ \\text{H}$ are in series with a $100\\ \\text{Hz}$ supply. The phase angle is",
+     "o": [
+      "$0^\\circ$",
+      "$30^\\circ$",
+      "$60^\\circ$",
+      "$45^\\circ$"
+     ],
+     "a": 3,
+     "exp": [
+      "$X_L=2\\pi\\times100\\times\\dfrac1\\pi=200\\ \\Omega$",
+      "$\\tan\\phi=\\dfrac{200}{200}=1\\Rightarrow45^\\circ$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (E)",
+     "q": "A series LCR circuit is at resonance with a $100\\ \\text{V}$ source. The total potential difference across L and C together is",
+     "o": [
+      "$50\\ \\text{V}$",
+      "$100\\ \\text{V}$",
+      "$200\\ \\text{V}$",
+      "zero"
+     ],
+     "a": 3,
+     "exp": [
+      "At resonance $V_L=V_C$ and they are $180^\\circ$ out of phase",
+      "They cancel, so $V_{LC}=0$ (all $100\\ \\text{V}$ is across R)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resonance",
+   "title": "Resonance & Quality Factor",
+   "notes": "<p>At resonance $X_L=X_C$, so $Z=R$ (minimum), current is <b>maximum</b> and in phase with the voltage (power factor 1).</p>\n<p>Resonant frequency depends only on L and C — <b>not on R</b>. To lower it, increase L or C. The <b>Q-factor</b> measures sharpness: $Q=\\dfrac{\\omega_0L}{R}=\\dfrac1R\\sqrt{\\dfrac LC}$. At resonance $V_L=V_C=QV$.</p>",
+   "formulas": [
+    [
+     "Resonant frequency",
+     "f_0=\\dfrac{1}{2\\pi\\sqrt{LC}},\\quad \\omega_0=\\dfrac{1}{\\sqrt{LC}}"
+    ],
+    [
+     "Quality factor",
+     "Q=\\dfrac{\\omega_0L}{R}=\\dfrac1R\\sqrt{\\dfrac LC}"
+    ],
+    [
+     "Bandwidth",
+     "\\Delta\\omega=\\dfrac{R}{L}=\\dfrac{\\omega_0}{Q}"
+    ],
+    [
+     "Capacitance for resonance",
+     "C=\\dfrac{1}{\\omega^2L}"
+    ]
+   ],
+   "tip": "Changing R changes the sharpness (Q) and the peak current, but never the resonant frequency.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M)",
+     "q": "In an LC circuit, L is tripled and C is increased by $3C$ (to $4C$). The resonant frequency becomes",
+     "o": [
+      "$\\dfrac f{12}$",
+      "$\\dfrac{f}{2\\sqrt3}$",
+      "$2\\sqrt3f$",
+      "$\\dfrac f{\\sqrt3}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$f\\propto\\dfrac{1}{\\sqrt{LC}}$; $\\ LC\\to3L\\times4C=12LC$",
+      "$f'=\\dfrac f{\\sqrt{12}}=\\dfrac f{2\\sqrt3}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 5 May (E)",
+     "q": "In an LC circuit, inductance is made 4 times and capacitance 8 times. The angular frequency becomes",
+     "o": [
+      "$\\dfrac{\\omega}{4\\sqrt2}$",
+      "$4\\sqrt2\\,\\omega$",
+      "$\\dfrac\\omega{2\\sqrt2}$",
+      "$\\dfrac\\omega{32}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\omega'=\\dfrac{\\omega}{\\sqrt{4\\times8}}=\\dfrac{\\omega}{\\sqrt{32}}=\\dfrac{\\omega}{4\\sqrt2}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (E)",
+     "q": "In a series LC circuit, L becomes $2L$ and C becomes $9C$. The resonant frequency becomes",
+     "o": [
+      "$\\dfrac{f}{3\\sqrt2}$",
+      "$\\dfrac f{18}$",
+      "$\\dfrac{f}{\\sqrt2}$",
+      "$3\\sqrt2f$"
+     ],
+     "a": 0,
+     "exp": [
+      "$f'=\\dfrac f{\\sqrt{18}}=\\dfrac f{3\\sqrt2}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (M)",
+     "q": "A $100\\ \\Omega$ resistor, an inductor of $\\dfrac1\\pi\\ \\text{H}$ and a capacitor are in series with a $200\\ \\text{V}$, $50\\ \\text{Hz}$ supply. For voltage and current to be in phase, the capacitance and the power are",
+     "o": [
+      "$100\\pi\\ \\mu\\text{F}$ and $400\\ \\text{W}$",
+      "$\\dfrac{100}{\\pi}\\ \\mu\\text{F}$ and $400\\ \\text{W}$",
+      "$\\dfrac{100}{\\pi}\\ \\mu\\text{F}$ and $200\\ \\text{W}$",
+      "$\\dfrac{1}{\\pi}\\ \\mu\\text{F}$ and $400\\ \\text{W}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$X_L=100\\pi\\times\\dfrac1\\pi=100\\ \\Omega$; set $X_C=100$: $C=\\dfrac{1}{100\\pi\\times100}=\\dfrac{100}{\\pi}\\ \\mu\\text{F}$",
+      "At resonance $P=\\dfrac{V^2}{R}=\\dfrac{200^2}{100}=400\\ \\text{W}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M)",
+     "q": "An LC circuit has $L=20\\ \\text{mH}$ and $C=50\\ \\mu\\text{F}$. Its resonant frequency is about",
+     "o": [
+      "$50\\ \\text{Hz}$",
+      "$159\\ \\text{Hz}$",
+      "$1000\\ \\text{Hz}$",
+      "$318\\ \\text{Hz}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\omega_0=\\dfrac{1}{\\sqrt{0.02\\times5\\times10^{-5}}}=\\dfrac{1}{10^{-3}}=1000\\ \\text{rad/s}$",
+      "$f_0=\\dfrac{1000}{2\\pi}\\approx159\\ \\text{Hz}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (E)",
+     "q": "A $10\\ \\text{kHz}$ source is connected to a $1\\ \\text{mH}$ inductor and a variable capacitor in series. The current is maximum when the capacitance is about",
+     "o": [
+      "$25\\ \\text{nF}$",
+      "$0.025\\ \\text{F}$",
+      "$2.5\\ \\mu\\text{F}$",
+      "$0.25\\ \\mu\\text{F}$"
+     ],
+     "a": 3,
+     "exp": [
+      "Maximum current at resonance: $C=\\dfrac{1}{4\\pi^2f^2L}$",
+      "$C=\\dfrac{1}{4\\pi^2\\times10^{8}\\times10^{-3}}\\approx2.5\\times10^{-7}\\ \\text{F}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "To lower the resonant frequency of a series LCR circuit, one should",
+     "o": [
+      "decrease the capacitance",
+      "decrease the inductance",
+      "increase the resistance",
+      "increase the capacitance"
+     ],
+     "a": 3,
+     "exp": [
+      "$f_0=\\dfrac{1}{2\\pi\\sqrt{LC}}$ falls when L or C increases",
+      "R has no effect on $f_0$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (M)",
+     "q": "In a series LCR circuit with a $10\\ \\text{mH}$ coil, the resistance is doubled. The resonant frequency",
+     "o": [
+      "becomes $\\sqrt2$ times",
+      "is halved",
+      "does not change",
+      "is doubled"
+     ],
+     "a": 2,
+     "exp": [
+      "$f_0$ depends only on L and C"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M)",
+     "q": "At resonance, a series LCR circuit has",
+     "o": [
+      "power factor zero",
+      "maximum current and impedance equal to R",
+      "zero impedance",
+      "minimum current"
+     ],
+     "a": 1,
+     "exp": [
+      "$X_L=X_C$ so $Z=R$ (its least value)",
+      "Current is maximum and in phase with voltage"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A series LCR circuit has $L=1\\ \\text{H}$, $C=1\\ \\mu\\text{F}$ and $R=10\\ \\Omega$. Its quality factor is",
+     "o": [
+      "$10$",
+      "$0.1$",
+      "$1000$",
+      "$100$"
+     ],
+     "a": 3,
+     "exp": [
+      "$Q=\\dfrac1R\\sqrt{\\dfrac LC}=\\dfrac1{10}\\sqrt{\\dfrac{1}{10^{-6}}}=\\dfrac{1000}{10}=100$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "power-factor",
+   "title": "Power & Power Factor",
+   "notes": "<ul><li><b>True (average) power:</b> $P=V_{\\text{rms}}I_{\\text{rms}}\\cos\\phi=I_{\\text{rms}}^2R$. Only the resistor consumes power.</li>\n<li><b>Apparent power:</b> $V_{\\text{rms}}I_{\\text{rms}}$. Power factor $\\cos\\phi=R/Z$ = true / apparent power.</li>\n<li><b>Wattless current:</b> in a pure L or C circuit, $\\phi=90^\\circ$, so average power is zero.</li></ul>",
+   "formulas": [
+    [
+     "Average power",
+     "P=V_{\\text{rms}}I_{\\text{rms}}\\cos\\phi=I_{\\text{rms}}^2R"
+    ],
+    [
+     "Power factor",
+     "\\cos\\phi=\\dfrac RZ"
+    ],
+    [
+     "From peak values",
+     "P=\\tfrac12V_0I_0\\cos\\phi"
+    ],
+    [
+     "Wattless component",
+     "I_{\\text{rms}}\\sin\\phi"
+    ]
+   ],
+   "tip": "Power is only ever consumed in R. When asked for power, find $I_{\\text{rms}}$ first, then use $I^2R$.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (E)",
+     "q": "A series LCR circuit has $R=10\\ \\Omega$ and impedance $30\\ \\Omega$ on a $300\\ \\text{V}$ (rms) supply. The true power is",
+     "o": [
+      "$9000\\ \\text{W}$",
+      "$333\\ \\text{W}$",
+      "$1000\\ \\text{W}$",
+      "$3000\\ \\text{W}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$I=\\dfrac{300}{30}=10\\ \\text{A}$",
+      "$P=I^2R=100\\times10=1000\\ \\text{W}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (E)",
+     "q": "A series LCR circuit has $R=18\\ \\Omega$ and impedance $30\\ \\Omega$ with $210\\ \\text{V}$ rms. The true power is",
+     "o": [
+      "$882\\ \\text{W}$",
+      "$1470\\ \\text{W}$",
+      "$529\\ \\text{W}$",
+      "$2450\\ \\text{W}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$I=\\dfrac{210}{30}=7\\ \\text{A}$",
+      "$P=7^2\\times18=882\\ \\text{W}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (E)",
+     "q": "In a series LCR circuit, the ratio of apparent power to true power equals",
+     "o": [
+      "$\\dfrac RZ$",
+      "$\\dfrac{X_L}{R}$",
+      "$\\dfrac ZR$",
+      "$1$"
+     ],
+     "a": 2,
+     "exp": [
+      "True / apparent $=\\cos\\phi=\\dfrac RZ$",
+      "So apparent / true $=\\dfrac ZR$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (E)",
+     "q": "An LR circuit has $X_L=R$. A capacitor with $X_C=X_L$ is added in series. The ratio of the new power factor to the old one is",
+     "o": [
+      "$2$",
+      "$\\sqrt2$",
+      "$1$",
+      "$\\dfrac1{\\sqrt2}$"
+     ],
+     "a": 1,
+     "exp": [
+      "Old: $\\cos\\phi=\\dfrac{R}{\\sqrt2R}=\\dfrac1{\\sqrt2}$",
+      "New: resonance, $\\cos\\phi=1$. Ratio $=\\sqrt2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (E)",
+     "q": "With the same resistance, the power factor of a circuit changes from $0.5$ to $0.25$. The impedance has",
+     "o": [
+      "doubled",
+      "halved",
+      "become four times",
+      "not changed"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\cos\\phi=\\dfrac RZ$; same R, so $Z\\propto\\dfrac1{\\cos\\phi}$",
+      "$\\dfrac{0.5}{0.25}=2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M)",
+     "q": "An RC circuit has power factor $\\dfrac1{\\sqrt2}$. If the frequency is halved, the new power factor is",
+     "o": [
+      "$\\dfrac{1}{\\sqrt3}$",
+      "$\\dfrac1{\\sqrt5}$",
+      "$\\dfrac12$",
+      "$\\dfrac{2}{\\sqrt5}$"
+     ],
+     "a": 1,
+     "exp": [
+      "Initially $X_C=R$; halving $f$ doubles $X_C$ to $2R$",
+      "$\\cos\\phi=\\dfrac{R}{\\sqrt{R^2+4R^2}}=\\dfrac1{\\sqrt5}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (E)",
+     "q": "In an LCR circuit, $e=50\\sin(500t)\\ \\text{V}$ and $i=6\\sin\\left(500t+\\dfrac\\pi3\\right)\\ \\text{A}$. The average power is",
+     "o": [
+      "$75\\ \\text{W}$",
+      "$130\\ \\text{W}$",
+      "$300\\ \\text{W}$",
+      "$150\\ \\text{W}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$P=\\tfrac12V_0I_0\\cos\\phi=\\tfrac12\\times50\\times6\\times\\cos60^\\circ$",
+      "$P=75\\ \\text{W}$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The average power consumed in a purely inductive AC circuit is",
+     "o": [
+      "$I_{\\text{rms}}^2X_L$",
+      "$V_{\\text{rms}}I_{\\text{rms}}$",
+      "zero",
+      "$\\tfrac12V_0I_0$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\phi=90^\\circ$, so $\\cos\\phi=0$ — the current is wattless"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lc-oscillations",
+   "title": "LC Oscillations & Choke Coil",
+   "notes": "<p>A charged capacitor connected to an inductor makes energy swing between the electric field (in C) and the magnetic field (in L) at $\\omega=\\dfrac1{\\sqrt{LC}}$.</p>\n<ul><li>When current is maximum, the capacitor is empty (all energy in L).</li><li>When the energy is shared equally, $q=\\dfrac{Q_0}{\\sqrt2}$.</li>\n<li>From maximum charge to maximum current takes a quarter period.</li></ul>\n<p>A <b>choke coil</b> (large L, small R) limits AC current with almost no power loss — better than a resistor.</p>",
+   "formulas": [
+    [
+     "Angular frequency",
+     "\\omega=\\dfrac{1}{\\sqrt{LC}}"
+    ],
+    [
+     "Energy conservation",
+     "\\tfrac12CV_0^2=\\tfrac12LI_0^2\\Rightarrow I_0=V_0\\sqrt{\\dfrac CL}"
+    ],
+    [
+     "Equal sharing",
+     "q=\\dfrac{Q_0}{\\sqrt2}"
+    ],
+    [
+     "Dielectric added to C",
+     "f'=\\dfrac{f}{\\sqrt K}"
+    ]
+   ],
+   "tip": "In LC questions, write energy conservation first: $\\tfrac12CV_0^2=\\tfrac12LI_0^2$.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (E)",
+     "q": "A $4\\ \\mu\\text{F}$ capacitor charged to $10\\ \\text{V}$ is connected across a $10\\ \\text{mH}$ coil of negligible resistance. The maximum current is",
+     "o": [
+      "$2\\ \\text{A}$",
+      "$0.02\\ \\text{A}$",
+      "$0.4\\ \\text{A}$",
+      "$0.2\\ \\text{A}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$I_0=V_0\\sqrt{\\dfrac CL}=10\\sqrt{\\dfrac{4\\times10^{-6}}{10^{-2}}}=10\\times0.02$",
+      "$I_0=0.2\\ \\text{A}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (E)",
+     "q": "In an LC circuit the maximum charge on the capacitor is $Q$. When the energy is shared equally between L and C, the charge is",
+     "o": [
+      "$\\dfrac Q2$",
+      "$\\dfrac Q4$",
+      "$Q$",
+      "$\\dfrac{Q}{\\sqrt2}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\dfrac{q^2}{2C}=\\dfrac12\\cdot\\dfrac{Q^2}{2C}$",
+      "$q^2=\\dfrac{Q^2}{2}\\Rightarrow q=\\dfrac Q{\\sqrt2}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (M)",
+     "q": "In an LC circuit, at the instant the current is maximum, the ratio of energy in the inductor to energy in the capacitor is",
+     "o": [
+      "zero",
+      "infinite (all energy is in the inductor)",
+      "$1:1$",
+      "$2:1$"
+     ],
+     "a": 1,
+     "exp": [
+      "Maximum current means the capacitor has just fully discharged",
+      "So the capacitor’s energy is zero"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (M)",
+     "q": "In an LC circuit, the energy in the capacitor is maximum at time $t$. The current is next maximum at",
+     "o": [
+      "$t+T$",
+      "$t+\\dfrac T8$",
+      "$t+\\dfrac T4$",
+      "$t+\\dfrac T2$"
+     ],
+     "a": 2,
+     "exp": [
+      "Energy swings from C to L in a quarter cycle"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "An LC circuit oscillates at $125\\ \\text{kHz}$. When a dielectric fills the capacitor, the frequency becomes $62.5\\ \\text{kHz}$. The dielectric constant is",
+     "o": [
+      "$4$",
+      "$16$",
+      "$2$",
+      "$\\sqrt2$"
+     ],
+     "a": 0,
+     "exp": [
+      "$f\\propto\\dfrac1{\\sqrt C}$ and $C\\to KC$",
+      "$\\sqrt K=\\dfrac{125}{62.5}=2\\Rightarrow K=4$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (E)",
+     "q": "An arc lamp needs $10\\ \\text{A}$ at $90\\ \\text{V}$ (DC). To run it on $220\\ \\text{V}$, $50\\ \\text{Hz}$ AC, the inductance of the series choke coil should be about",
+     "o": [
+      "$0.020\\ \\text{H}$",
+      "$0.13\\ \\text{H}$",
+      "$0.041\\ \\text{H}$",
+      "$0.064\\ \\text{H}$"
+     ],
+     "a": 3,
+     "exp": [
+      "Lamp resistance $=\\dfrac{90}{10}=9\\ \\Omega$; needed $Z=\\dfrac{220}{10}=22\\ \\Omega$",
+      "$X_L=\\sqrt{22^2-9^2}\\approx20.1\\ \\Omega$, so $L=\\dfrac{20.1}{100\\pi}\\approx0.064\\ \\text{H}$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A choke coil is preferred to a resistor for reducing AC current because",
+     "o": [
+      "it is cheaper",
+      "it works on DC too",
+      "it wastes almost no power",
+      "it increases the power factor to 1"
+     ],
+     "a": 2,
+     "exp": [
+      "A pure inductor’s current is wattless ($\\cos\\phi\\approx0$)",
+      "A resistor would waste $I^2R$ as heat"
+     ]
+    }
+   ]
+  }
+ ]
+}

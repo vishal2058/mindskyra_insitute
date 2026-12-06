@@ -1,0 +1,828 @@
+{
+ "chapter": "Wave Optics",
+ "math": true,
+ "total": 46,
+ "topics": [
+  {
+   "id": "wavefront-huygens",
+   "title": "Wavefront, Huygens’ Principle & Doppler Effect",
+   "notes": "<h4>Huygens’ principle</h4><p>Every point on a wavefront acts as a source of secondary wavelets. The new wavefront is the <b>forward envelope</b> of these wavelets.</p>\n<h4>Refraction</h4><p>In a denser medium light slows down ($v=c/n$) and its wavelength shortens ($\\lambda/n$), but its <b>frequency does not change</b>. Newton’s corpuscular theory wrongly predicted light to be <b>faster</b> in water and cannot explain interference or diffraction.</p>\n<h4>Doppler effect for light</h4><p>A receding star shows a <b>red shift</b>: $\\dfrac{\\Delta\\lambda}{\\lambda}=\\dfrac vc$.</p>",
+   "formulas": [
+    [
+     "Speed and wavelength in a medium",
+     "v=\\dfrac cn,\\qquad \\lambda_m=\\dfrac{\\lambda}{n}"
+    ],
+    [
+     "Snell’s law from wavefronts",
+     "\\dfrac{\\sin i}{\\sin r}=\\dfrac{v_1}{v_2}=n"
+    ],
+    [
+     "Doppler shift (v ≪ c)",
+     "\\dfrac{\\Delta\\lambda}{\\lambda}=\\dfrac vc"
+    ]
+   ],
+   "tip": "Frequency is the light’s identity card — it never changes on refraction.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "According to Huygens’ principle, the new position of a wavefront is",
+     "o": [
+      "the backward envelope of the secondary wavelets",
+      "along the rays only",
+      "always a plane",
+      "the forward envelope of the secondary wavelets"
+     ],
+     "a": 3,
+     "exp": [
+      "Each point sends out secondary wavelets",
+      "Their common forward tangent surface is the new wavefront"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (M)",
+     "q": "Which of the following cannot be explained by Newton’s corpuscular theory of light?",
+     "o": [
+      "Reflection",
+      "Straight-line propagation",
+      "Interference",
+      "Refraction at a surface"
+     ],
+     "a": 2,
+     "exp": [
+      "Interference needs waves that add and cancel",
+      "Corpuscles (particles) cannot cancel each other"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "When light passes from air into glass, the quantity that does <b>not</b> change is",
+     "o": [
+      "wavelength",
+      "speed",
+      "frequency",
+      "wavelength and speed both"
+     ],
+     "a": 2,
+     "exp": [
+      "Frequency is set by the source",
+      "Speed and wavelength both fall by the factor $n$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (E)",
+     "q": "A spectral line of wavelength $600\\ \\text{nm}$ from a star is observed at $600.1\\ \\text{nm}$. The star is",
+     "o": [
+      "approaching at $\\dfrac{c}{6000}$",
+      "receding at $\\dfrac{c}{600}$",
+      "receding at $\\dfrac{c}{6000}$",
+      "at rest"
+     ],
+     "a": 2,
+     "exp": [
+      "Longer observed wavelength → red shift → receding",
+      "$\\dfrac vc=\\dfrac{\\Delta\\lambda}{\\lambda}=\\dfrac{0.1}{600}=\\dfrac1{6000}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "A plane wavefront is reflected from a plane mirror. The widths of the incident and reflected wavefronts are",
+     "o": [
+      "in the ratio $2:1$",
+      "in the ratio $\\sin i:\\sin r$",
+      "equal",
+      "in the ratio of the refractive indices"
+     ],
+     "a": 2,
+     "exp": [
+      "Reflection happens in the same medium and $i=r$",
+      "So both wavefronts have the same width"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Light of wavelength $600\\ \\text{nm}$ in air enters water ($n=\\tfrac43$). Its wavelength in water is",
+     "o": [
+      "$600\\ \\text{nm}$",
+      "$800\\ \\text{nm}$",
+      "$400\\ \\text{nm}$",
+      "$450\\ \\text{nm}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\lambda_w=\\dfrac{\\lambda}{n}=\\dfrac{600}{4/3}=450\\ \\text{nm}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "polarisation",
+   "title": "Polarisation, Malus’ Law & Brewster’s Law",
+   "notes": "<ul><li>Unpolarised light through one polaroid: intensity becomes $I_0/2$.</li>\n<li><b>Malus’ law:</b> polarised light through an analyser at angle $\\theta$: $I=I_0\\cos^2\\theta$. Crossed polaroids ($90^\\circ$) pass nothing.</li>\n<li><b>Brewster’s law:</b> reflected light is fully polarised when $\\tan\\theta_p=n$. Then reflected and refracted rays are at $90^\\circ$.</li></ul>",
+   "formulas": [
+    [
+     "Malus’ law",
+     "I=I_0\\cos^2\\theta"
+    ],
+    [
+     "Unpolarised through a polaroid",
+     "I=\\dfrac{I_0}{2}"
+    ],
+    [
+     "Brewster’s law",
+     "\\tan\\theta_p=n=\\dfrac{c}{v}"
+    ],
+    [
+     "At Brewster angle",
+     "\\theta_p+r=90^\\circ"
+    ]
+   ],
+   "tip": "Unpolarised light: halve first, then multiply by $\\cos^2$ for every further polaroid.",
+   "qs": [
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Unpolarised light of intensity $I_0$ passes through two polaroids whose axes are at $60^\\circ$. The emergent intensity is",
+     "o": [
+      "$\\dfrac{I_0}{8}$",
+      "$\\dfrac{I_0}{2}$",
+      "$\\dfrac{3I_0}{8}$",
+      "$\\dfrac{I_0}{4}$"
+     ],
+     "a": 0,
+     "exp": [
+      "First polaroid: $\\dfrac{I_0}{2}$",
+      "Second: $\\dfrac{I_0}{2}\\cos^260^\\circ=\\dfrac{I_0}{2}\\times\\dfrac14=\\dfrac{I_0}8$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (M)",
+     "q": "A polaroid is placed between two crossed polaroids with its axis at $45^\\circ$ to each. Unpolarised light of intensity $I_0$ falls on the system. The transmitted intensity is",
+     "o": [
+      "zero",
+      "$\\dfrac{I_0}{4}$",
+      "$\\dfrac{I_0}{2}$",
+      "$\\dfrac{I_0}{8}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\dfrac{I_0}{2}\\to\\dfrac{I_0}{2}\\cos^245^\\circ=\\dfrac{I_0}4\\to\\dfrac{I_0}{4}\\cos^245^\\circ=\\dfrac{I_0}8$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (M)",
+     "q": "Unpolarised light passes through three polaroids, each turned $30^\\circ$ from the one before. The fraction of the original intensity that emerges is",
+     "o": [
+      "$\\dfrac{1}{8}$",
+      "$\\dfrac{9}{32}$",
+      "$\\dfrac{3}{8}$",
+      "$\\dfrac{27}{64}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\dfrac12\\times\\cos^230^\\circ\\times\\cos^230^\\circ=\\dfrac12\\times\\dfrac34\\times\\dfrac34$",
+      "$=\\dfrac{9}{32}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (E)",
+     "q": "Unpolarised light passes through four polaroids, each turned $30^\\circ$ from the previous. The fraction transmitted is",
+     "o": [
+      "$\\dfrac{81}{256}$",
+      "$\\dfrac{27}{64}$",
+      "$\\dfrac{9}{32}$",
+      "$\\dfrac{27}{128}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\dfrac12\\left(\\dfrac34\\right)^3=\\dfrac{27}{128}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (M)",
+     "q": "At the Brewster (polarising) angle, the angle between the reflected and refracted rays is",
+     "o": [
+      "$180^\\circ$",
+      "$45^\\circ$",
+      "$90^\\circ$",
+      "$0^\\circ$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\tan\\theta_p=n$ leads to $\\theta_p+r=90^\\circ$",
+      "So the two rays are perpendicular"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (M)",
+     "q": "If $\\theta_p$ is the polarising angle for a medium, the speed of light in it is",
+     "o": [
+      "$c\\tan\\theta_p$",
+      "$c\\cot\\theta_p$",
+      "$c\\sin\\theta_p$",
+      "$\\dfrac{c}{\\cos\\theta_p}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$n=\\tan\\theta_p$ and $v=\\dfrac cn$",
+      "$v=\\dfrac{c}{\\tan\\theta_p}=c\\cot\\theta_p$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The polarising angle for glass of refractive index $\\sqrt3$ is",
+     "o": [
+      "$30^\\circ$",
+      "$45^\\circ$",
+      "$90^\\circ$",
+      "$60^\\circ$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\tan\\theta_p=\\sqrt3\\Rightarrow\\theta_p=60^\\circ$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "Two plane-polarised waves of amplitudes $A_1$ and $A_2$, polarised at right angles to each other, combine. The resultant amplitude is",
+     "o": [
+      "$\\sqrt{A_1A_2}$",
+      "$A_1+A_2$",
+      "$|A_1-A_2|$",
+      "$\\sqrt{A_1^2+A_2^2}$"
+     ],
+     "a": 3,
+     "exp": [
+      "Perpendicular vibrations add like vectors at $90^\\circ$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "interference-intensity",
+   "title": "Interference & Intensity",
+   "notes": "<p>Two <b>coherent</b> sources (same frequency, constant phase difference) give a steady interference pattern.</p>\n<ul><li>Bright (constructive): path difference $n\\lambda$, phase difference $2n\\pi$.</li><li>Dark (destructive): path difference $(2n-1)\\dfrac\\lambda2$, phase difference $(2n-1)\\pi$.</li></ul>\n<p>Intensity ∝ amplitude². For equal sources, $I=4I_0\\cos^2\\dfrac\\phi2$.</p>",
+   "formulas": [
+    [
+     "Resultant intensity",
+     "I=I_1+I_2+2\\sqrt{I_1I_2}\\cos\\phi"
+    ],
+    [
+     "Equal sources",
+     "I=4I_0\\cos^2\\dfrac{\\phi}{2}"
+    ],
+    [
+     "Max / min",
+     "\\dfrac{I_{\\max}}{I_{\\min}}=\\left(\\dfrac{a_1+a_2}{a_1-a_2}\\right)^2"
+    ],
+    [
+     "Phase from path",
+     "\\phi=\\dfrac{2\\pi}{\\lambda}\\,\\Delta x"
+    ]
+   ],
+   "tip": "Always convert intensity ratio to amplitude ratio (take the square root) before using max/min formulas.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 14 May (E)",
+     "q": "Two coherent sources of intensities $I$ and $9I$ interfere. The difference between the intensities at a bright point and a dark point is",
+     "o": [
+      "$8I$",
+      "$10I$",
+      "$16I$",
+      "$12I$"
+     ],
+     "a": 3,
+     "exp": [
+      "$I_{\\max}=(\\sqrt I+3\\sqrt I)^2=16I$, $\\ I_{\\min}=(3\\sqrt I-\\sqrt I)^2=4I$",
+      "Difference $=12I$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (E)",
+     "q": "Two coherent sources have intensities in the ratio $9:1$. The ratio of maximum to minimum intensity is",
+     "o": [
+      "$9:1$",
+      "$3:1$",
+      "$16:1$",
+      "$4:1$"
+     ],
+     "a": 3,
+     "exp": [
+      "Amplitudes in ratio $3:1$",
+      "$\\dfrac{(3+1)^2}{(3-1)^2}=\\dfrac{16}{4}=4$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (M)",
+     "q": "Two waves have amplitudes in the ratio $3:2$. The ratio of maximum to minimum intensity is",
+     "o": [
+      "$9:4$",
+      "$13:5$",
+      "$25:1$",
+      "$5:1$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\dfrac{(3+2)^2}{(3-2)^2}=25$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "The ratio of intensities of bright and dark fringes is $25:9$. The ratio of the amplitudes of the two waves is",
+     "o": [
+      "$5:3$",
+      "$4:1$",
+      "$8:3$",
+      "$25:9$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\dfrac{a_1+a_2}{a_1-a_2}=\\sqrt{\\dfrac{25}{9}}=\\dfrac53$",
+      "$3a_1+3a_2=5a_1-5a_2\\Rightarrow a_1=4a_2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M)",
+     "q": "In Young’s experiment with equal slits, the ratio of the intensity at a point with path difference $\\dfrac\\lambda4$ to the maximum intensity is",
+     "o": [
+      "$\\dfrac1{\\sqrt2}$",
+      "$\\dfrac12$",
+      "$\\dfrac14$",
+      "$\\dfrac{3}{4}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\phi=\\dfrac{2\\pi}{\\lambda}\\cdot\\dfrac\\lambda4=\\dfrac\\pi2$",
+      "$\\dfrac{I}{I_{\\max}}=\\cos^2\\dfrac\\pi4=\\dfrac12$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (M)",
+     "q": "In Young’s experiment, the ratio of intensity at a point with path difference $\\dfrac\\lambda6$ to the maximum intensity is",
+     "o": [
+      "$\\dfrac34$",
+      "$\\dfrac12$",
+      "$\\dfrac{\\sqrt3}{2}$",
+      "$\\dfrac14$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\phi=\\dfrac{2\\pi}{6}=\\dfrac\\pi3$",
+      "$\\cos^2\\dfrac\\pi6=\\dfrac34$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (M)",
+     "q": "The phase difference between the two waves at the $n$-th dark fringe is",
+     "o": [
+      "$2n\\pi$",
+      "$(2n+1)\\dfrac\\pi2$",
+      "$n\\pi$",
+      "$(2n-1)\\pi$"
+     ],
+     "a": 3,
+     "exp": [
+      "Dark: path difference $(2n-1)\\dfrac\\lambda2$",
+      "Phase $=\\dfrac{2\\pi}{\\lambda}(2n-1)\\dfrac\\lambda2=(2n-1)\\pi$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (E)",
+     "q": "For the best contrast (darkest minima) in an interference pattern, the two sources should have",
+     "o": [
+      "a random phase difference",
+      "different frequencies",
+      "very different intensities",
+      "equal intensities"
+     ],
+     "a": 3,
+     "exp": [
+      "$I_{\\min}=(\\sqrt{I_1}-\\sqrt{I_2})^2$ is zero only when $I_1=I_2$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ydse",
+   "title": "Young’s Double-Slit Experiment",
+   "notes": "<p>Fringe width $\\beta=\\dfrac{\\lambda D}{d}$; all bright and dark fringes are equally spaced.</p>\n<ul><li>$n$-th bright at $y_n=n\\beta$; $n$-th dark at $(n-\\tfrac12)\\beta$.</li><li>In a medium of index $n$, $\\lambda\\to\\lambda/n$, so $\\beta\\to\\beta/n$.</li>\n<li>Angular fringe width $\\lambda/d$ does not depend on $D$.</li><li>A thin plate ($\\mu$, $t$) over one slit shifts the pattern by $(\\mu-1)t\\,\\dfrac{D}{d}$ without changing $\\beta$.</li></ul>",
+   "formulas": [
+    [
+     "Fringe width",
+     "\\beta=\\dfrac{\\lambda D}{d}"
+    ],
+    [
+     "Positions",
+     "y_{\\text{bright}}=n\\beta,\\quad y_{\\text{dark}}=\\left(n-\\tfrac12\\right)\\beta"
+    ],
+    [
+     "In a medium",
+     "\\beta'=\\dfrac{\\beta}{n}"
+    ],
+    [
+     "Shift by thin plate",
+     "\\Delta y=\\dfrac{(\\mu-1)tD}{d},\\quad \\text{fringes shifted}=\\dfrac{(\\mu-1)t}{\\lambda}"
+    ],
+    [
+     "Angular fringe width",
+     "\\theta=\\dfrac{\\lambda}{d}"
+    ]
+   ],
+   "tip": "Dark fringes sit at half-integers: 1st dark at $0.5\\beta$, 2nd at $1.5\\beta$, 3rd at $2.5\\beta$.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 27 Apr (E)",
+     "q": "In Young’s experiment, the slit separation is halved and the screen distance is doubled. The fringe width becomes",
+     "o": [
+      "2 times",
+      "unchanged",
+      "half",
+      "4 times"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\beta=\\dfrac{\\lambda D}{d}$: $D\\times2$ and $d\\times\\tfrac12$ give $\\times4$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "A Young’s double-slit apparatus is immersed in water ($n=\\tfrac43$). The fringe width becomes",
+     "o": [
+      "$\\dfrac34$ of its value in air",
+      "$\\dfrac43$ of its value in air",
+      "$\\dfrac{9}{16}$ of its value in air",
+      "unchanged"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\lambda\\to\\dfrac\\lambda n$, so $\\beta\\to\\dfrac{\\beta}{4/3}=\\dfrac34\\beta$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (M)",
+     "q": "In Young’s experiment the distance between the slits and the screen is doubled. The angular separation of the fringes",
+     "o": [
+      "doubles",
+      "becomes four times",
+      "halves",
+      "remains the same"
+     ],
+     "a": 3,
+     "exp": [
+      "Angular fringe width $=\\dfrac\\lambda d$ does not involve $D$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (M)",
+     "q": "The distance between the 5th bright fringe and the 3rd dark fringe on the same side, in terms of fringe width $\\beta$, is",
+     "o": [
+      "$1.5\\beta$",
+      "$3\\beta$",
+      "$2.5\\beta$",
+      "$2\\beta$"
+     ],
+     "a": 2,
+     "exp": [
+      "5th bright: $5\\beta$; 3rd dark: $2.5\\beta$",
+      "Difference $=2.5\\beta$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 27 Apr (E)",
+     "q": "The second dark fringe is $3\\ \\text{mm}$ from the centre. The sixth bright fringe is at",
+     "o": [
+      "$10\\ \\text{mm}$",
+      "$12\\ \\text{mm}$",
+      "$9\\ \\text{mm}$",
+      "$18\\ \\text{mm}$"
+     ],
+     "a": 1,
+     "exp": [
+      "2nd dark at $1.5\\beta=3\\ \\text{mm}\\Rightarrow\\beta=2\\ \\text{mm}$",
+      "6th bright at $6\\beta=12\\ \\text{mm}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "The fringe width is $0.4\\ \\text{mm}$. The distance between a bright fringe and the next dark fringe is",
+     "o": [
+      "$0.8\\ \\text{mm}$",
+      "$0.2\\ \\text{mm}$",
+      "$0.4\\ \\text{mm}$",
+      "$0.1\\ \\text{mm}$"
+     ],
+     "a": 1,
+     "exp": [
+      "Adjacent bright and dark fringes are $\\dfrac\\beta2$ apart"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (M)",
+     "q": "With light of $600\\ \\text{nm}$ and the screen $40\\ \\text{cm}$ away, the fringe width is $0.012\\ \\text{cm}$. The slit separation is",
+     "o": [
+      "$1\\ \\text{mm}$",
+      "$0.2\\ \\text{mm}$",
+      "$2\\ \\text{mm}$",
+      "$4\\ \\text{mm}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$d=\\dfrac{\\lambda D}{\\beta}=\\dfrac{6\\times10^{-7}\\times0.4}{1.2\\times10^{-4}}=2\\times10^{-3}\\ \\text{m}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (M)",
+     "q": "12 fringes fit in a region of the screen with $600\\ \\text{nm}$ light. With $400\\ \\text{nm}$ light, the number of fringes in the same region is",
+     "o": [
+      "$12$",
+      "$18$",
+      "$24$",
+      "$8$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\beta\\propto\\lambda$, so number of fringes $\\propto\\dfrac1\\lambda$",
+      "$12\\times\\dfrac{600}{400}=18$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M)",
+     "q": "A glass plate ($\\mu=1.5$, thickness $6\\ \\mu\\text{m}$) covers one slit when $\\lambda=600\\ \\text{nm}$. The number of fringes by which the pattern shifts is",
+     "o": [
+      "$3$",
+      "$10$",
+      "$5$",
+      "$6$"
+     ],
+     "a": 2,
+     "exp": [
+      "Extra path $=(\\mu-1)t=0.5\\times6\\ \\mu\\text{m}=3\\ \\mu\\text{m}$",
+      "Fringes shifted $=\\dfrac{3\\times10^{-6}}{6\\times10^{-7}}=5$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "A thin glass sheet ($\\mu=1.5$) placed over one slit turns the central bright fringe into a dark fringe. Its minimum thickness is",
+     "o": [
+      "$\\dfrac{\\lambda}{4}$",
+      "$\\lambda$",
+      "$\\dfrac\\lambda2$",
+      "$2\\lambda$"
+     ],
+     "a": 1,
+     "exp": [
+      "Need extra path $\\dfrac\\lambda2$: $(\\mu-1)t=\\dfrac\\lambda2$",
+      "$0.5t=\\dfrac\\lambda2\\Rightarrow t=\\lambda$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (M)",
+     "q": "The ratio of the distances of the $n$-th bright fringe and the $n$-th dark fringe from the centre is",
+     "o": [
+      "$(2n-1):2n$",
+      "$1:1$",
+      "$2n:(2n-1)$",
+      "$n:(n+1)$"
+     ],
+     "a": 2,
+     "exp": [
+      "$n\\beta:\\left(n-\\tfrac12\\right)\\beta=2n:(2n-1)$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "Light of $480\\ \\text{nm}$ and $600\\ \\text{nm}$ is used with $d=1\\ \\text{mm}$ and $D=1\\ \\text{m}$. The separation between their third bright fringes is",
+     "o": [
+      "$0.36\\ \\text{mm}$",
+      "$0.12\\ \\text{mm}$",
+      "$1.8\\ \\text{mm}$",
+      "$0.6\\ \\text{mm}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\Delta y=3\\dfrac{D}{d}(\\lambda_2-\\lambda_1)=3\\times\\dfrac{1}{10^{-3}}\\times120\\times10^{-9}$",
+      "$=3.6\\times10^{-4}\\ \\text{m}=0.36\\ \\text{mm}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "diffraction",
+   "title": "Diffraction at a Single Slit",
+   "notes": "<p>Light bends round the edges of a narrow slit of width $a$. The central maximum is bright and <b>twice as wide</b> as the others.</p>\n<ul><li>Minima: $a\\sin\\theta=n\\lambda$.</li><li>Secondary maxima (approx.): $a\\sin\\theta=\\left(n+\\tfrac12\\right)\\lambda$.</li>\n<li>Central maximum: angular width $\\dfrac{2\\lambda}{a}$; linear width $\\dfrac{2\\lambda D}{a}$. A narrower slit gives a wider pattern.</li></ul>",
+   "formulas": [
+    [
+     "Minima",
+     "a\\sin\\theta=n\\lambda"
+    ],
+    [
+     "Secondary maxima",
+     "a\\sin\\theta=\\left(n+\\tfrac12\\right)\\lambda"
+    ],
+    [
+     "Width of central maximum",
+     "w=\\dfrac{2\\lambda D}{a}"
+    ],
+    [
+     "n-th minimum position",
+     "y_n=\\dfrac{n\\lambda D}{a}"
+    ]
+   ],
+   "tip": "Diffraction minima use $n\\lambda$ (like interference maxima!). Don’t mix up the two conditions.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M)",
+     "q": "Light of $600\\ \\text{nm}$ falls on a slit $0.3\\ \\text{mm}$ wide; the screen is $1.5\\ \\text{m}$ away. The distance between the first minima on either side is",
+     "o": [
+      "$12\\ \\text{mm}$",
+      "$1.5\\ \\text{mm}$",
+      "$3\\ \\text{mm}$",
+      "$6\\ \\text{mm}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$w=\\dfrac{2\\lambda D}{a}=\\dfrac{2\\times6\\times10^{-7}\\times1.5}{3\\times10^{-4}}=6\\times10^{-3}\\ \\text{m}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (E)",
+     "q": "For a slit $0.2\\ \\text{mm}$ wide and a screen $2\\ \\text{m}$ away, the first minimum is $5\\ \\text{mm}$ from the centre. The wavelength is",
+     "o": [
+      "$500\\ \\text{nm}$",
+      "$400\\ \\text{nm}$",
+      "$600\\ \\text{nm}$",
+      "$250\\ \\text{nm}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\lambda=\\dfrac{ya}{D}=\\dfrac{5\\times10^{-3}\\times2\\times10^{-4}}{2}=5\\times10^{-7}\\ \\text{m}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "In single-slit diffraction, the width of the central maximum equals the slit width $a$. The screen distance is",
+     "o": [
+      "$\\dfrac{a^2}{\\lambda}$",
+      "$\\dfrac{a^2}{2\\lambda}$",
+      "$\\dfrac{a}{2\\lambda}$",
+      "$\\dfrac{2a^2}{\\lambda}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\dfrac{2\\lambda D}{a}=a\\Rightarrow D=\\dfrac{a^2}{2\\lambda}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (E)",
+     "q": "Half of a single slit is covered (width becomes $a/2$). The width of the central maximum",
+     "o": [
+      "stays the same",
+      "halves",
+      "doubles",
+      "becomes four times"
+     ],
+     "a": 2,
+     "exp": [
+      "Width $\\propto\\dfrac1a$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E)",
+     "q": "The angular width of the central maximum in single-slit diffraction does <b>not</b> depend on",
+     "o": [
+      "the distance between the slit and the screen",
+      "the wavelength",
+      "the slit width",
+      "the medium in which the experiment is done"
+     ],
+     "a": 0,
+     "exp": [
+      "Angular width $=\\dfrac{2\\lambda}{a}$",
+      "$D$ does not appear (it affects only the linear width)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (E)",
+     "q": "In a double-slit set-up with slit separation $d$, exactly 10 interference maxima fit inside the central diffraction maximum of each slit. The slit width is",
+     "o": [
+      "$\\dfrac d5$",
+      "$\\dfrac d{20}$",
+      "$\\dfrac d{10}$",
+      "$5d$"
+     ],
+     "a": 0,
+     "exp": [
+      "Central diffraction width $\\dfrac{2\\lambda D}{a}$ holds $\\dfrac{2\\lambda D/a}{\\lambda D/d}=\\dfrac{2d}{a}$ fringes",
+      "$\\dfrac{2d}{a}=10\\Rightarrow a=\\dfrac d5$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M)",
+     "q": "The ratio of the half angular widths of the central maximum for wavelengths $\\lambda_1$ and $\\lambda_2$ (same slit) is",
+     "o": [
+      "$\\lambda_1^2:\\lambda_2^2$",
+      "$\\lambda_1:\\lambda_2$",
+      "$1:1$",
+      "$\\lambda_2:\\lambda_1$"
+     ],
+     "a": 1,
+     "exp": [
+      "Half angular width $=\\dfrac\\lambda a\\propto\\lambda$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (E)",
+     "q": "A slit of width $0.65\\ \\text{mm}$ is $1.3\\ \\text{m}$ from a screen. The second secondary maximum is $2.5\\ \\text{mm}$ from the centre. The wavelength is",
+     "o": [
+      "$250\\ \\text{nm}$",
+      "$417\\ \\text{nm}$",
+      "$625\\ \\text{nm}$",
+      "$500\\ \\text{nm}$"
+     ],
+     "a": 3,
+     "exp": [
+      "Second secondary maximum: $a\\sin\\theta=\\dfrac{5\\lambda}{2}$, so $y=\\dfrac{5\\lambda D}{2a}$",
+      "$\\lambda=\\dfrac{2ay}{5D}=\\dfrac{2\\times0.65\\times10^{-3}\\times2.5\\times10^{-3}}{5\\times1.3}=5\\times10^{-7}\\ \\text{m}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resolving-power",
+   "title": "Resolving Power of Optical Instruments",
+   "notes": "<p>Because of diffraction, a point source makes a small disc, not a point. Two objects can be just resolved if their angular separation is at least $\\theta=\\dfrac{1.22\\lambda}{D}$ (Rayleigh criterion).</p>\n<ul><li><b>Telescope:</b> RP $=\\dfrac{D}{1.22\\lambda}$ — use a large-aperture objective.</li><li><b>Microscope:</b> RP $=\\dfrac{2n\\sin\\theta}{\\lambda}$ — use shorter wavelength or oil immersion (larger $n$).</li></ul>",
+   "formulas": [
+    [
+     "Limit of resolution",
+     "\\theta=\\dfrac{1.22\\lambda}{D}"
+    ],
+    [
+     "Telescope",
+     "\\text{RP}=\\dfrac{1}{\\theta}=\\dfrac{D}{1.22\\lambda}"
+    ],
+    [
+     "Microscope",
+     "\\text{RP}=\\dfrac{2n\\sin\\theta}{\\lambda}"
+    ]
+   ],
+   "tip": "Telescope: bigger lens wins. Microscope: shorter wavelength wins.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M)",
+     "q": "Telescopes use objectives of large aperture mainly to",
+     "o": [
+      "reduce chromatic aberration",
+      "reduce the length of the tube",
+      "increase magnification",
+      "increase resolving power"
+     ],
+     "a": 3,
+     "exp": [
+      "RP $=\\dfrac{D}{1.22\\lambda}$ grows with aperture $D$",
+      "(It also gathers more light.)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E)",
+     "q": "The resolving power of a compound microscope can be increased by",
+     "o": [
+      "using an objective of smaller aperture",
+      "reducing the refractive index of the medium",
+      "using light of shorter wavelength",
+      "using light of longer wavelength"
+     ],
+     "a": 2,
+     "exp": [
+      "RP $=\\dfrac{2n\\sin\\theta}{\\lambda}$ grows as $\\lambda$ falls"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (M)",
+     "q": "The pupil of the eye is $2\\ \\text{mm}$ in diameter. For $500\\ \\text{nm}$ light, its limit of resolution is about",
+     "o": [
+      "$3\\times10^{-4}\\ \\text{rad}$",
+      "$3\\times10^{-3}\\ \\text{rad}$",
+      "$6\\times10^{-4}\\ \\text{rad}$",
+      "$2.5\\times10^{-4}\\ \\text{rad}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\theta=\\dfrac{1.22\\lambda}{D}=\\dfrac{1.22\\times5\\times10^{-7}}{2\\times10^{-3}}\\approx3.05\\times10^{-4}\\ \\text{rad}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E)",
+     "q": "The ratio of the resolving powers of a microscope for light of $400\\ \\text{nm}$ and $600\\ \\text{nm}$ is",
+     "o": [
+      "$9:4$",
+      "$3:2$",
+      "$2:3$",
+      "$1:1$"
+     ],
+     "a": 1,
+     "exp": [
+      "RP $\\propto\\dfrac1\\lambda$: $\\dfrac{600}{400}=\\dfrac32$"
+     ]
+    }
+   ]
+  }
+ ]
+}

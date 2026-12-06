@@ -1,0 +1,812 @@
+{
+ "chapter": "Semiconductor Devices",
+ "math": true,
+ "total": 48,
+ "topics": [
+  {
+   "id": "semiconductor-basics",
+   "title": "Semiconductors: Intrinsic, n-type & p-type",
+   "notes": "<h4>Band picture</h4><p>Conductors have overlapping bands; semiconductors have a small gap ($\\approx1\\ \\text{eV}$: Si $1.1$, Ge $0.7$); insulators a large gap ($>3\\ \\text{eV}$).</p>\n<h4>Doping</h4><ul><li><b>n-type</b> (P, As, Sb — pentavalent): extra electrons; <b>donor</b> level just <b>below the conduction band</b>.</li>\n<li><b>p-type</b> (B, Al, Ga, In — trivalent): holes; <b>acceptor</b> level just <b>above the valence band</b>.</li>\n<li>Doped crystals stay <b>electrically neutral</b>. Mass-action law: $n_en_h=n_i^2$.</li></ul>\n<h4>Temperature</h4><p>A semiconductor’s resistivity <b>falls</b> as temperature rises (more carriers); a metal’s rises.</p>",
+   "formulas": [
+    [
+     "Intrinsic",
+     "n_e=n_h=n_i"
+    ],
+    [
+     "Mass-action law",
+     "n_en_h=n_i^2"
+    ],
+    [
+     "n-type",
+     "n_e\\approx N_D,\\quad n_h=\\dfrac{n_i^2}{N_D}"
+    ],
+    [
+     "Conductivity",
+     "\\sigma=e\\,(n_e\\mu_e+n_h\\mu_h)"
+    ]
+   ],
+   "tip": "Donor ↔ n-type ↔ just below the conduction band. Acceptor ↔ p-type ↔ just above the valence band.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (E)",
+     "q": "Silicon has $n_i=1.5\\times10^{16}\\ \\text{m}^{-3}$. It is doped with phosphorus to $10^{22}\\ \\text{m}^{-3}$. The hole concentration becomes",
+     "o": [
+      "$2.25\\times10^{10}\\ \\text{m}^{-3}$",
+      "$10^{22}\\ \\text{m}^{-3}$",
+      "$1.5\\times10^{16}\\ \\text{m}^{-3}$",
+      "$2.25\\times10^{32}\\ \\text{m}^{-3}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$n_e\\approx N_D=10^{22}$",
+      "$n_h=\\dfrac{n_i^2}{n_e}=\\dfrac{2.25\\times10^{32}}{10^{22}}=2.25\\times10^{10}\\ \\text{m}^{-3}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (M)",
+     "q": "In an n-type semiconductor, the donor energy level lies",
+     "o": [
+      "in the middle of the gap",
+      "just above the top of the valence band",
+      "inside the valence band",
+      "just below the bottom of the conduction band"
+     ],
+     "a": 3,
+     "exp": [
+      "Donor electrons need very little energy to jump into the conduction band"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "In a p-type semiconductor, the acceptor level lies",
+     "o": [
+      "just below the conduction band",
+      "just above the top of the valence band",
+      "in the middle of the gap",
+      "inside the conduction band"
+     ],
+     "a": 1,
+     "exp": [
+      "Valence electrons easily jump into acceptor levels, leaving holes behind"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (E)",
+     "q": "In an intrinsic semiconductor at room temperature,",
+     "o": [
+      "there are no free carriers",
+      "the number of free electrons equals the number of holes",
+      "holes outnumber electrons",
+      "electrons outnumber holes"
+     ],
+     "a": 1,
+     "exp": [
+      "Each broken bond gives one electron and one hole"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 27 Apr (E)",
+     "q": "Which statement about an n-type semiconductor is true?",
+     "o": [
+      "It is electrically neutral",
+      "It has no holes at all",
+      "It is negatively charged",
+      "Holes are its majority carriers"
+     ],
+     "a": 0,
+     "exp": [
+      "Every extra electron comes with a positive donor ion in the lattice",
+      "So the crystal stays neutral; holes exist but are minority carriers"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (E)",
+     "q": "As temperature rises, the resistivity of a semiconductor",
+     "o": [
+      "first increases then decreases",
+      "increases",
+      "stays constant",
+      "decreases"
+     ],
+     "a": 3,
+     "exp": [
+      "More bonds break, creating more electron–hole pairs",
+      "More carriers → lower resistivity"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (E)",
+     "q": "Adding a small amount of suitable impurity to a pure semiconductor",
+     "o": [
+      "makes it an insulator",
+      "does not change its resistivity",
+      "increases its resistivity",
+      "decreases its resistivity"
+     ],
+     "a": 3,
+     "exp": [
+      "Doping adds many free carriers"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (E)",
+     "q": "An insulator does not conduct at room temperature because",
+     "o": [
+      "its band gap is large (more than about 3 eV)",
+      "its conduction band is full",
+      "its band gap is zero",
+      "it has too many free electrons"
+     ],
+     "a": 0,
+     "exp": [
+      "Electrons cannot gain enough energy to cross a large gap"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (M)",
+     "q": "A semiconductor is heavily doped with phosphorus. Compared with pure semiconductor at the same temperature,",
+     "o": [
+      "electrons increase and holes decrease",
+      "holes increase and electrons decrease",
+      "both electrons and holes increase",
+      "both stay the same"
+     ],
+     "a": 0,
+     "exp": [
+      "Donors add electrons",
+      "$n_en_h=n_i^2$ is fixed, so holes must fall"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pn-junction",
+   "title": "p-n Junction Diode & Rectifiers",
+   "notes": "<ul><li><b>Depletion region:</b> contains immobile ions only, no free carriers; it creates the potential barrier.</li>\n<li><b>Forward bias</b> (p to +): barrier and depletion width <b>decrease</b>, large current.</li>\n<li><b>Reverse bias</b>: barrier and depletion width <b>increase</b>; tiny current until breakdown.</li></ul>\n<h4>Rectifiers</h4><p>Convert AC to DC. Half-wave output frequency = input frequency; full-wave output frequency = <b>2 × input</b>. In a centre-tap full-wave rectifier each diode conducts in alternate half-cycles.</p>",
+   "formulas": [
+    [
+     "Ideal diode",
+     "R_{\\text{forward}}=0,\\quad R_{\\text{reverse}}=\\infty"
+    ],
+    [
+     "Current through Si diode + R",
+     "I=\\dfrac{V-0.7}{R}"
+    ],
+    [
+     "Ripple frequency",
+     "f_{\\text{half}}=f,\\qquad f_{\\text{full}}=2f"
+    ]
+   ],
+   "tip": "Forward bias shrinks the depletion layer; reverse bias widens it.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 14 May (M)",
+     "q": "The depletion region of a p-n junction contains",
+     "o": [
+      "only immobile charged ions",
+      "free electrons and holes in equal numbers",
+      "holes only",
+      "free electrons only"
+     ],
+     "a": 0,
+     "exp": [
+      "Carriers near the junction recombine and leave behind fixed ions"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (M)",
+     "q": "When a p-n junction is forward biased,",
+     "o": [
+      "no current flows",
+      "the potential barrier and depletion width decrease",
+      "the depletion width increases",
+      "the potential barrier increases"
+     ],
+     "a": 1,
+     "exp": [
+      "The applied voltage opposes the built-in barrier"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "When a p-n junction is reverse biased, the depletion layer",
+     "o": [
+      "is unchanged",
+      "becomes narrower",
+      "becomes wider",
+      "disappears"
+     ],
+     "a": 2,
+     "exp": [
+      "The applied voltage adds to the barrier and pulls carriers away from the junction"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (E)",
+     "q": "A p-n junction diode used as a rectifier converts",
+     "o": [
+      "DC into AC",
+      "low AC voltage into high AC voltage",
+      "AC into DC",
+      "light into electricity"
+     ],
+     "a": 2,
+     "exp": [
+      "It conducts in one direction only"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The input to a full-wave rectifier is $50\\ \\text{Hz}$ AC. The frequency of the output ripple is",
+     "o": [
+      "$50\\ \\text{Hz}$",
+      "$25\\ \\text{Hz}$",
+      "zero",
+      "$100\\ \\text{Hz}$"
+     ],
+     "a": 3,
+     "exp": [
+      "Both half-cycles give an output pulse, so pulses come twice per cycle"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (M)",
+     "q": "In a centre-tap full-wave rectifier,",
+     "o": [
+      "each diode conducts during alternate half-cycles",
+      "one diode never conducts",
+      "each diode conducts for the full cycle",
+      "both diodes conduct together"
+     ],
+     "a": 0,
+     "exp": [
+      "In one half-cycle the first diode is forward biased; in the next, the second"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A silicon diode ($0.7\\ \\text{V}$ drop) is forward biased by a $5\\ \\text{V}$ battery through a $1\\ \\text{k}\\Omega$ resistor. The current is",
+     "o": [
+      "$4.3\\ \\text{mA}$",
+      "$0.7\\ \\text{mA}$",
+      "$5\\ \\text{mA}$",
+      "$5.7\\ \\text{mA}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$I=\\dfrac{5-0.7}{1000}=4.3\\ \\text{mA}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (M)",
+     "q": "For an ideal diode, the forward and reverse resistances are",
+     "o": [
+      "both infinite",
+      "zero and infinite",
+      "both zero",
+      "infinite and zero"
+     ],
+     "a": 1,
+     "exp": [
+      "It is a perfect switch: closed in forward bias, open in reverse bias"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "special-diodes",
+   "title": "Zener Diode, LED, Photodiode & Solar Cell",
+   "notes": "<ul><li><b>Zener diode:</b> heavily doped, used in <b>reverse bias</b>, <b>in parallel</b> with the load as a voltage regulator. Max current $I=P/V_Z$.</li>\n<li><b>LED:</b> forward biased; emits light when electrons and holes recombine. Photon energy ≈ band gap, so the gap decides the colour.</li>\n<li><b>Photodiode:</b> reverse biased; current rises with light intensity — used to detect light.</li>\n<li><b>Solar cell:</b> no bias; converts light to electricity. Ideal band gap ≈ 1.5 eV.</li></ul>",
+   "formulas": [
+    [
+     "Zener maximum current",
+     "I_{\\max}=\\dfrac{P}{V_Z}"
+    ],
+    [
+     "Zener regulator",
+     "I_s=\\dfrac{V_{\\text{in}}-V_Z}{R_s},\\quad I_Z=I_s-I_L"
+    ],
+    [
+     "LED photon",
+     "E_g\\approx h\\nu=\\dfrac{hc}{\\lambda}"
+    ]
+   ],
+   "tip": "Bias summary: LED → forward. Photodiode and Zener → reverse. Solar cell → no bias.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "A Zener diode has a power rating of $10\\ \\text{W}$ and breakdown voltage $40\\ \\text{V}$. The maximum current it can carry is",
+     "o": [
+      "$0.4\\ \\text{A}$",
+      "$0.25\\ \\text{A}$",
+      "$4\\ \\text{A}$",
+      "$2.5\\ \\text{A}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$I=\\dfrac P{V_Z}=\\dfrac{10}{40}=0.25\\ \\text{A}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (E)",
+     "q": "An $8\\ \\text{V}$ Zener diode rated $1.6\\ \\text{W}$ is used with a $12\\ \\text{V}$ supply. The minimum series resistance to protect it is",
+     "o": [
+      "$40\\ \\Omega$",
+      "$5\\ \\Omega$",
+      "$60\\ \\Omega$",
+      "$20\\ \\Omega$"
+     ],
+     "a": 3,
+     "exp": [
+      "$I_{\\max}=\\dfrac{1.6}{8}=0.2\\ \\text{A}$",
+      "$R=\\dfrac{12-8}{0.2}=20\\ \\Omega$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "A $10\\ \\text{V}$ Zener regulator has a $250\\ \\Omega$ series resistor, a $15\\ \\text{V}$ supply and a $1\\ \\text{k}\\Omega$ load. The Zener current is",
+     "o": [
+      "$5\\ \\text{mA}$",
+      "$15\\ \\text{mA}$",
+      "$10\\ \\text{mA}$",
+      "$20\\ \\text{mA}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$I_s=\\dfrac{15-10}{250}=20\\ \\text{mA}$; $\\ I_L=\\dfrac{10}{1000}=10\\ \\text{mA}$",
+      "$I_Z=20-10=10\\ \\text{mA}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 27 Apr (E)",
+     "q": "As a voltage regulator, a Zener diode is connected",
+     "o": [
+      "in forward bias, in series with the load",
+      "in reverse bias, in parallel with the load",
+      "in forward bias, in parallel with the load",
+      "in reverse bias, in series with the load"
+     ],
+     "a": 1,
+     "exp": [
+      "In breakdown the Zener voltage stays constant",
+      "In parallel, it holds the load voltage at $V_Z$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M)",
+     "q": "Which statement about an LED is <b>wrong</b>?",
+     "o": [
+      "It is made of a compound semiconductor such as GaAsP",
+      "It works in reverse bias",
+      "It emits light when electrons and holes recombine",
+      "Its colour depends on the band gap"
+     ],
+     "a": 1,
+     "exp": [
+      "An LED glows only when forward biased"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (E)",
+     "q": "A device used to detect light intensity is",
+     "o": [
+      "a photodiode",
+      "a rectifier diode",
+      "an LED",
+      "a Zener diode"
+     ],
+     "a": 0,
+     "exp": [
+      "In reverse bias, its current rises with the light falling on it"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (M)",
+     "q": "The most suitable band gap for a semiconductor used in a solar cell is about",
+     "o": [
+      "$1.5\\ \\text{eV}$",
+      "$0.1\\ \\text{eV}$",
+      "$3.5\\ \\text{eV}$",
+      "$6\\ \\text{eV}$"
+     ],
+     "a": 0,
+     "exp": [
+      "A gap near $1.5\\ \\text{eV}$ matches the peak of sunlight’s energy"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M)",
+     "q": "An LED emits visible light when",
+     "o": [
+      "no voltage is applied",
+      "it is reverse biased",
+      "it is forward biased and its band gap is between about 1.8 eV and 3 eV",
+      "its band gap is below 1 eV"
+     ],
+     "a": 2,
+     "exp": [
+      "Visible photons have energies of about 1.8–3.1 eV",
+      "Recombination happens only in forward bias"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (M)",
+     "q": "Breakdown in a p-n junction diode occurs when it is",
+     "o": [
+      "unbiased",
+      "heated slightly",
+      "reverse biased with a large enough voltage",
+      "forward biased with a small voltage"
+     ],
+     "a": 2,
+     "exp": [
+      "A strong reverse field breaks covalent bonds (Zener) or causes avalanche multiplication"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "transistor",
+   "title": "Transistor & Amplifier",
+   "notes": "<p>A bipolar transistor has emitter (<b>heavily doped</b>), base (<b>thin, lightly doped</b>) and collector (moderately doped, largest). For amplifier action the emitter-base junction is forward biased and the collector-base junction reverse biased.</p>\n<ul><li>$I_E=I_B+I_C$</li><li>$\\alpha=I_C/I_E$ (slightly less than 1), $\\beta=I_C/I_B$ (large).</li>\n<li>In a CE amplifier the output is $180^\\circ$ out of phase with the input.</li></ul>",
+   "formulas": [
+    [
+     "Currents",
+     "I_E=I_B+I_C"
+    ],
+    [
+     "Current gains",
+     "\\alpha=\\dfrac{I_C}{I_E},\\quad \\beta=\\dfrac{I_C}{I_B},\\quad \\beta=\\dfrac{\\alpha}{1-\\alpha}"
+    ],
+    [
+     "Voltage gain (CE)",
+     "A_v=\\beta\\,\\dfrac{R_L}{R_i}"
+    ],
+    [
+     "Power gain",
+     "A_p=\\beta\\times A_v"
+    ]
+   ],
+   "tip": "Convert first: $\\beta=\\dfrac{\\alpha}{1-\\alpha}$ and $\\alpha=\\dfrac{\\beta}{1+\\beta}$.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (M)",
+     "q": "A transistor has a DC current gain $\\beta=20$. If the emitter current is $7\\ \\text{mA}$, the collector current is",
+     "o": [
+      "$6.67\\ \\text{mA}$",
+      "$140\\ \\text{mA}$",
+      "$0.33\\ \\text{mA}$",
+      "$7\\ \\text{mA}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$I_B=\\dfrac{I_E}{1+\\beta}=\\dfrac7{21}=\\dfrac13\\ \\text{mA}$",
+      "$I_C=\\beta I_B=\\dfrac{20}{3}\\approx6.67\\ \\text{mA}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (M)",
+     "q": "For a transistor, $\\dfrac{I_C}{I_E}=0.96$. Its current gain $\\beta$ is",
+     "o": [
+      "$0.96$",
+      "$24$",
+      "$25$",
+      "$96$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\beta=\\dfrac{\\alpha}{1-\\alpha}=\\dfrac{0.96}{0.04}=24$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (E)",
+     "q": "In an n-p-n transistor, $90\\%$ of the electrons from the emitter reach the collector, and the collector current is $9\\ \\text{mA}$. The base current is",
+     "o": [
+      "$10\\ \\text{mA}$",
+      "$1\\ \\text{mA}$",
+      "$0.9\\ \\text{mA}$",
+      "$0.1\\ \\text{mA}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$I_E=\\dfrac{9}{0.9}=10\\ \\text{mA}$",
+      "$I_B=I_E-I_C=1\\ \\text{mA}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E)",
+     "q": "In an n-p-n transistor, the collector current is $28\\ \\text{mA}$ and $80\\%$ of emitted electrons reach the collector. The base current is",
+     "o": [
+      "$5.6\\ \\text{mA}$",
+      "$22.4\\ \\text{mA}$",
+      "$35\\ \\text{mA}$",
+      "$7\\ \\text{mA}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$I_E=\\dfrac{28}{0.8}=35\\ \\text{mA}$",
+      "$I_B=35-28=7\\ \\text{mA}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (E)",
+     "q": "A transistor has $\\alpha=0.9$. A change of $0.1\\ \\text{mA}$ in base current changes the collector current by",
+     "o": [
+      "$0.9\\ \\text{mA}$",
+      "$0.09\\ \\text{mA}$",
+      "$1\\ \\text{mA}$",
+      "$9\\ \\text{mA}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\beta=\\dfrac{0.9}{0.1}=9$",
+      "$\\Delta I_C=9\\times0.1=0.9\\ \\text{mA}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (M)",
+     "q": "A transistor has current gain $50$. To change the collector current by $10\\ \\text{mA}$, the base current must change by",
+     "o": [
+      "$0.5\\ \\text{mA}$",
+      "$0.2\\ \\text{mA}$",
+      "$2\\ \\text{mA}$",
+      "$5\\ \\text{mA}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\Delta I_B=\\dfrac{\\Delta I_C}{\\beta}=\\dfrac{10}{50}=0.2\\ \\text{mA}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (M)",
+     "q": "A CE amplifier has voltage gain $70$. An input of $6\\ \\text{mV}$ gives an output of",
+     "o": [
+      "$420\\ \\text{mV}$",
+      "$76\\ \\text{mV}$",
+      "$4.2\\ \\text{V}$",
+      "$11.7\\ \\text{mV}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$V_{\\text{out}}=A_vV_{\\text{in}}=70\\times6=420\\ \\text{mV}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (M)",
+     "q": "In a common-emitter amplifier, the phase difference between the output and input voltages is",
+     "o": [
+      "$180^\\circ$",
+      "$0^\\circ$",
+      "$90^\\circ$",
+      "$45^\\circ$"
+     ],
+     "a": 0,
+     "exp": [
+      "A rise in input raises $I_C$, which increases the drop across $R_L$, so the output falls"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "In a CE amplifier, a $0.2\\ \\text{mA}$ change in base current changes the collector current by $5\\ \\text{mA}$. The voltage gain is $75$. The ratio $R_L/R_i$ is",
+     "o": [
+      "$3$",
+      "$0.33$",
+      "$15$",
+      "$25$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\beta=\\dfrac{5}{0.2}=25$",
+      "$A_v=\\beta\\dfrac{R_L}{R_i}\\Rightarrow\\dfrac{R_L}{R_i}=\\dfrac{75}{25}=3$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (E)",
+     "q": "A CE amplifier has $\\beta=50$, load $5\\ \\text{k}\\Omega$ and input resistance $1\\ \\text{k}\\Omega$. Its power gain is",
+     "o": [
+      "$250$",
+      "$2500$",
+      "$12500$",
+      "$50$"
+     ],
+     "a": 2,
+     "exp": [
+      "$A_v=50\\times\\dfrac51=250$",
+      "$A_p=\\beta A_v=50\\times250=12500$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (E)",
+     "q": "The correct order of doping in a transistor is",
+     "o": [
+      "all equally doped",
+      "base > emitter > collector",
+      "emitter > collector > base",
+      "collector > emitter > base"
+     ],
+     "a": 2,
+     "exp": [
+      "Emitter must supply many carriers (heavy); base is thin and light so few recombine"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "logic-gates",
+   "title": "Logic Gates",
+   "notes": "<ul><li><b>AND:</b> $Y=A\\cdot B$ — 1 only if all inputs are 1. <b>OR:</b> $Y=A+B$ — 1 if any input is 1. <b>NOT:</b> $Y=\\bar A$.</li>\n<li><b>NAND</b> $=\\overline{A\\cdot B}$ and <b>NOR</b> $=\\overline{A+B}$ are <b>universal gates</b>.</li>\n<li><b>XOR:</b> 1 when inputs differ (odd number of 1s). <b>XNOR:</b> 1 when inputs are equal.</li></ul>\n<h4>Handy results</h4><p>NAND or NOR with both inputs joined acts as NOT. De Morgan: $\\overline{A+B}=\\bar A\\cdot\\bar B$ and $\\overline{A\\cdot B}=\\bar A+\\bar B$.</p>",
+   "formulas": [
+    [
+     "De Morgan’s laws",
+     "\\overline{A+B}=\\bar A\\,\\bar B,\\qquad \\overline{AB}=\\bar A+\\bar B"
+    ],
+    [
+     "XOR",
+     "Y=A\\bar B+\\bar AB"
+    ],
+    [
+     "Absorption",
+     "A+AB=A"
+    ]
+   ],
+   "tip": "Bubble rule: NOT gates on both inputs of NAND give OR; on both inputs of NOR give AND.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (M)",
+     "q": "Which gate is called a universal gate?",
+     "o": [
+      "OR",
+      "AND",
+      "NAND",
+      "XOR"
+     ],
+     "a": 2,
+     "exp": [
+      "Any logic function can be built from NAND gates alone (NOR is the other universal gate)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (E)",
+     "q": "A gate gives output 1 when either input is 1 but not when both are 1. It is the",
+     "o": [
+      "NAND gate",
+      "OR gate",
+      "XNOR gate",
+      "XOR gate"
+     ],
+     "a": 3,
+     "exp": [
+      "Output 1 only when inputs differ — that is exclusive-OR"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "The two inputs of a NOR gate are joined together. The gate now acts as a",
+     "o": [
+      "OR gate",
+      "AND gate",
+      "buffer",
+      "NOT gate"
+     ],
+     "a": 3,
+     "exp": [
+      "$Y=\\overline{A+A}=\\bar A$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "An AND gate is followed by a NOT gate. The Boolean output is",
+     "o": [
+      "$\\bar A\\cdot\\bar B$",
+      "$\\overline{A+B}$ (NOR)",
+      "$A+B$",
+      "$\\overline{A\\cdot B}$ (NAND)"
+     ],
+     "a": 3,
+     "exp": [
+      "AND gives $AB$; NOT inverts it: $\\overline{AB}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (M)",
+     "q": "A two-input gate gives: $(0,0)\\to1$, $(0,1)\\to0$, $(1,0)\\to0$, $(1,1)\\to0$. The gate is",
+     "o": [
+      "AND",
+      "XNOR",
+      "NOR",
+      "NAND"
+     ],
+     "a": 2,
+     "exp": [
+      "Output is 1 only when both inputs are 0",
+      "That is $\\overline{A+B}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "A two-input gate gives output 1 even when both inputs are 0, and output 0 only when both inputs are 1. It is",
+     "o": [
+      "NOR",
+      "OR",
+      "XOR",
+      "NAND"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\overline{A\\cdot B}$ is 0 only for $(1,1)$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M)",
+     "q": "A gate gives a high output only when an odd number of its inputs are high. It is the",
+     "o": [
+      "NOR gate",
+      "XOR gate",
+      "AND gate",
+      "XNOR gate"
+     ],
+     "a": 1,
+     "exp": [
+      "Exclusive-OR is 1 for an odd number of 1s"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The outputs of two NOT gates (inputs $A$ and $B$) are fed to a NAND gate. The final output is",
+     "o": [
+      "$\\overline{A\\cdot B}$",
+      "$\\overline{A+B}$",
+      "$A\\cdot B$ (AND)",
+      "$A+B$ (OR)"
+     ],
+     "a": 3,
+     "exp": [
+      "$Y=\\overline{\\bar A\\cdot\\bar B}=\\bar{\\bar A}+\\bar{\\bar B}=A+B$ (De Morgan)"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The outputs of two NOT gates (inputs $A$ and $B$) are fed to a NOR gate. The final output is",
+     "o": [
+      "$A+B$ (OR)",
+      "$\\bar A+\\bar B$",
+      "$\\overline{A\\cdot B}$",
+      "$A\\cdot B$ (AND)"
+     ],
+     "a": 3,
+     "exp": [
+      "$Y=\\overline{\\bar A+\\bar B}=A\\cdot B$ (De Morgan)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M)",
+     "q": "In the truth table of a NAND gate, the output is 0 for",
+     "o": [
+      "$A=0,\\ B=0$ only",
+      "$A=1,\\ B=1$ only",
+      "all inputs",
+      "$A\\ne B$"
+     ],
+     "a": 1,
+     "exp": [
+      "NAND is the inverse of AND; AND is 1 only for $(1,1)$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The Boolean expression $A+A\\cdot B$ simplifies to",
+     "o": [
+      "$A+B$",
+      "$A\\cdot B$",
+      "$A$",
+      "$B$"
+     ],
+     "a": 2,
+     "exp": [
+      "$A+AB=A(1+B)=A$"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -227,7 +227,7 @@ def build_practice(c, s, ch, ready, idx):
             pr = ' pr' if q['tag'].startswith('Practice') else ''
             qh += (f'<div class="qc" id="q{qn}" data-a="{q["a"]}" data-n="{qn}"><div class="qtop"><span class="qn">Q{qn}</span><span class="src{pr}">{E(q["tag"])}</span></div>'
                    f'<p class="qt">{fm(q["q"])}</p><div class="opts" role="group" aria-label="Options for question {qn}">{opts}</div>'
-                   f'<div class="fb" aria-live="polite"><div class="msg"></div><div class="exl">Explanation</div>{exp_html}<button class="again" type="button">↺ Try this question again</button></div></div>')
+                   f'<div class="fb" aria-live="polite"><div class="msg"></div><div class="ca"></div><div class="exl">Explanation</div>{exp_html}<button class="again" type="button">↺ Try this question again</button></div></div>')
         tip = f'<div class="tip"><i>💡</i><div><b>CET tip:</b> {fm(t["tip"])}</div></div>' if t.get('tip') else ''
         secs += (f'<section class="topic" id="{t["id"]}" data-title="{E(t["title"])}"><div class="thead"><span class="tn">Topic {ti + 1}</span><h2>{E(t["title"])}</h2><span class="cnt">{len(t["qs"])} questions</span></div>'
                  f'<h3 class="sub-h">Concept in short</h3><div class="notes">{fm(t["notes"], raw=True)}</div>'

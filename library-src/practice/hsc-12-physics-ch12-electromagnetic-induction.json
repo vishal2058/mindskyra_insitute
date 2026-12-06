@@ -1,0 +1,947 @@
+{
+ "chapter": "Electromagnetic Induction",
+ "math": true,
+ "total": 53,
+ "topics": [
+  {
+   "id": "faraday-lenz",
+   "title": "Magnetic Flux, Faraday’s & Lenz’s Laws",
+   "notes": "<h4>Magnetic flux</h4><p>$\\phi=\\vec B\\cdot\\vec A=BA\\cos\\theta$, where $\\theta$ is the angle between $\\vec B$ and the <b>normal</b> to the surface. Unit: weber (Wb).</p>\n<h4>Faraday’s law</h4><p>A changing flux induces an emf $e=-N\\dfrac{d\\phi}{dt}$. The charge that flows depends only on the <b>change in flux</b>, not on how fast it changes.</p>\n<h4>Lenz’s law</h4><p>The induced current opposes the change that causes it. This is a consequence of <b>conservation of energy</b>. A magnet falling through a metal pipe therefore falls with acceleration less than $g$.</p>",
+   "formulas": [
+    [
+     "Flux",
+     "\\phi=BA\\cos\\theta"
+    ],
+    [
+     "Faraday’s law",
+     "e=-N\\dfrac{d\\phi}{dt}"
+    ],
+    [
+     "Average emf",
+     "e_{\\text{avg}}=\\dfrac{N\\,\\Delta\\phi}{\\Delta t}"
+    ],
+    [
+     "Induced current",
+     "I=\\dfrac{e}{R}"
+    ],
+    [
+     "Charge that flows",
+     "q=\\dfrac{N\\,\\Delta\\phi}{R}"
+    ]
+   ],
+   "tip": "Charge questions: $q=N\\Delta\\phi/R$ — never needs the time.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 14 May (E)",
+     "q": "A square loop of side $10\\ \\text{cm}$ is in a field of $0.5\\ \\text{T}$ whose direction makes $60^\\circ$ with the normal to the loop. The flux through it is",
+     "o": [
+      "$2.5\\times10^{-3}\\ \\text{Wb}$",
+      "$5\\times10^{-3}\\ \\text{Wb}$",
+      "$2.5\\times10^{-2}\\ \\text{Wb}$",
+      "$4.3\\times10^{-3}\\ \\text{Wb}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\phi=BA\\cos\\theta=0.5\\times0.01\\times\\cos60^\\circ$",
+      "$\\phi=2.5\\times10^{-3}\\ \\text{Wb}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 5 May (E)",
+     "q": "A coil of $100$ turns and area $0.01\\ \\text{m}^2$ is perpendicular to a field that falls uniformly from $0.5\\ \\text{T}$ to zero in $10\\ \\text{s}$. The induced emf is",
+     "o": [
+      "$5\\ \\text{V}$",
+      "$0.005\\ \\text{V}$",
+      "$0.5\\ \\text{V}$",
+      "$0.05\\ \\text{V}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$e=\\dfrac{N\\,A\\,\\Delta B}{\\Delta t}=\\dfrac{100\\times0.01\\times0.5}{10}=0.05\\ \\text{V}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (M)",
+     "q": "The flux through a coil of resistance $400\\ \\Omega$ is $\\phi=(5t^2+2t)\\ \\text{Wb}$. The induced current at $t=2\\ \\text{s}$ is",
+     "o": [
+      "$55\\ \\text{mA}$",
+      "$0.55\\ \\text{A}$",
+      "$22\\ \\text{mA}$",
+      "$5.5\\ \\text{mA}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$e=\\dfrac{d\\phi}{dt}=10t+2=22\\ \\text{V}$ at $t=2\\ \\text{s}$",
+      "$I=\\dfrac{22}{400}=0.055\\ \\text{A}=55\\ \\text{mA}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (M)",
+     "q": "The total charge induced in a coil when the flux through it changes depends on",
+     "o": [
+      "the initial flux only",
+      "the change in flux and the resistance, not on the time taken",
+      "the rate of change of flux only",
+      "the time taken only"
+     ],
+     "a": 1,
+     "exp": [
+      "$q=\\int I\\,dt=\\dfrac{N}{R}\\int\\dfrac{d\\phi}{dt}dt=\\dfrac{N\\Delta\\phi}{R}$",
+      "Time cancels out"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (E)",
+     "q": "Lenz’s law is a consequence of the law of conservation of",
+     "o": [
+      "energy",
+      "charge",
+      "mass",
+      "momentum"
+     ],
+     "a": 0,
+     "exp": [
+      "If the induced current helped the change, energy would be created from nothing",
+      "So it must oppose the change — conservation of energy"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (M)",
+     "q": "A bar magnet is dropped vertically through a long copper pipe. Its acceleration inside the pipe is",
+     "o": [
+      "less than $g$",
+      "greater than $g$",
+      "equal to $g$",
+      "zero from the start"
+     ],
+     "a": 0,
+     "exp": [
+      "Eddy currents in the pipe oppose the motion of the magnet (Lenz’s law)",
+      "So the magnet falls slower than in free fall"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (E)",
+     "q": "A magnet falls through a copper ring that has a cut in it. Its acceleration while passing through is",
+     "o": [
+      "less than $g$",
+      "zero",
+      "equal to $g$",
+      "greater than $g$"
+     ],
+     "a": 2,
+     "exp": [
+      "An emf is induced, but the cut ring is not a closed circuit",
+      "No current flows, so there is no opposing force"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 27 Apr (E)",
+     "q": "A loop carrying a steady current is moved towards a second coaxial loop. The induced current in the second loop is",
+     "o": [
+      "in the same direction, so the loops attract",
+      "in the same direction, so the loops repel",
+      "zero",
+      "opposite to the current in the first, so the loops repel"
+     ],
+     "a": 3,
+     "exp": [
+      "Flux through the second loop increases",
+      "Its induced current opposes this increase, so it flows opposite and the loops repel"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 4 May (E)",
+     "q": "A $50$-turn coil of area $100\\ \\text{cm}^2$ is pulled out of a field of $0.02\\ \\text{T}$ (perpendicular to it). If the average emf is $0.1\\ \\text{V}$, the time taken is",
+     "o": [
+      "$0.01\\ \\text{s}$",
+      "$1\\ \\text{s}$",
+      "$0.1\\ \\text{s}$",
+      "$0.2\\ \\text{s}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$N\\Delta\\phi=50\\times0.02\\times0.01=0.01\\ \\text{Wb}$",
+      "$\\Delta t=\\dfrac{N\\Delta\\phi}{e}=\\dfrac{0.01}{0.1}=0.1\\ \\text{s}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 9 May (M)",
+     "q": "The flux through a coil of resistance $5\\ \\Omega$ changes by $0.5\\ \\text{Wb}$. The charge that flows through the coil is",
+     "o": [
+      "depends on the time taken",
+      "$10\\ \\text{C}$",
+      "$0.1\\ \\text{C}$",
+      "$2.5\\ \\text{C}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$q=\\dfrac{\\Delta\\phi}{R}=\\dfrac{0.5}{5}=0.1\\ \\text{C}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "motional-emf",
+   "title": "Motional EMF",
+   "notes": "<h4>Straight conductor</h4><p>A rod of length $l$ moving with velocity $v$ perpendicular to $B$ has emf $e=Blv$. If it is part of a circuit of resistance $R$, a force $F=\\dfrac{B^2l^2v}{R}$ is needed to keep it moving at constant speed.</p>\n<h4>Rotating rod and disc</h4><p>A rod rotating about one end (or a disc about its axis) has emf $e=\\tfrac12B\\omega l^2$ between the centre and the rim. The number of spokes in a wheel does not matter — they are all in parallel.</p>",
+   "formulas": [
+    [
+     "Straight rod",
+     "e=Blv"
+    ],
+    [
+     "Force to keep rod moving",
+     "F=\\dfrac{B^2l^2v}{R}"
+    ],
+    [
+     "Power dissipated",
+     "P=\\dfrac{B^2l^2v^2}{R}"
+    ],
+    [
+     "Rod rotating about one end / disc",
+     "e=\\tfrac12B\\omega l^2"
+    ],
+    [
+     "Terminal velocity of falling loop",
+     "v_t=\\dfrac{mgR}{B^2l^2}"
+    ]
+   ],
+   "tip": "Rotating rod or disc: $\\tfrac12B\\omega l^2$. Straight rod: $Blv$. Use the field component the conductor actually cuts.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2023 · 13 May (E)",
+     "q": "A rod of length $0.5\\ \\text{m}$ moves at $2\\ \\text{m/s}$ perpendicular to a field of $0.4\\ \\text{T}$. The emf across its ends is",
+     "o": [
+      "$0.8\\ \\text{V}$",
+      "$0.2\\ \\text{V}$",
+      "$0.4\\ \\text{V}$",
+      "$4\\ \\text{V}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$e=Blv=0.4\\times0.5\\times2=0.4\\ \\text{V}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "A rod of length $L$ slides at constant speed $V$ on rails in a field $B$; the circuit has resistance $R$. The force needed to keep it moving is",
+     "o": [
+      "$\\dfrac{B^2L^2V}{R}$",
+      "$\\dfrac{B^2L^2V^2}{R}$",
+      "$\\dfrac{BL^2V}{R}$",
+      "$\\dfrac{BLV}{R}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$I=\\dfrac{BLV}{R}$ and the magnetic force is $BIL$",
+      "$F=BL\\cdot\\dfrac{BLV}{R}=\\dfrac{B^2L^2V}{R}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 3 May (E)",
+     "q": "A $1\\ \\text{m}$ rod rotates at $10\\ \\text{rad/s}$ about one end in a plane perpendicular to a field of $0.2\\ \\text{T}$. The emf between its ends is",
+     "o": [
+      "$1\\ \\text{V}$",
+      "$0.1\\ \\text{V}$",
+      "$0.5\\ \\text{V}$",
+      "$2\\ \\text{V}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$e=\\tfrac12B\\omega l^2=\\tfrac12\\times0.2\\times10\\times1^2=1\\ \\text{V}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (E)",
+     "q": "A metal disc of radius $10\\ \\text{cm}$ rotates at $50\\ \\text{rev/s}$ about its axis, parallel to a field of $0.5\\ \\text{T}$. The emf between its centre and rim is",
+     "o": [
+      "$\\dfrac{\\pi}{2}\\ \\text{V}$",
+      "$\\dfrac{\\pi}{4}\\ \\text{V}$",
+      "$\\dfrac{\\pi}{8}\\ \\text{V}$",
+      "$\\pi\\ \\text{V}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\omega=2\\pi\\times50=100\\pi\\ \\text{rad/s}$",
+      "$e=\\tfrac12B\\omega R^2=\\tfrac12\\times0.5\\times100\\pi\\times0.01=\\dfrac\\pi4\\ \\text{V}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 2 May (M)",
+     "q": "A bicycle wheel with $n$ metal spokes rotates in a magnetic field. The emf between the rim and the axle",
+     "o": [
+      "does not depend on $n$",
+      "is inversely proportional to $n$",
+      "is proportional to $n$",
+      "is zero for even $n$"
+     ],
+     "a": 0,
+     "exp": [
+      "Each spoke has the same emf $\\tfrac12B\\omega R^2$",
+      "The spokes are in parallel, so the emf does not add up"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (E)",
+     "q": "An aeroplane with wingspan $20\\ \\text{m}$ flies horizontally at $250\\ \\text{m/s}$. The vertical component of the earth’s field is $5\\times10^{-5}\\ \\text{T}$. The emf between the wing tips is",
+     "o": [
+      "$0.025\\ \\text{V}$",
+      "$2.5\\ \\text{V}$",
+      "$0.5\\ \\text{V}$",
+      "$0.25\\ \\text{V}$"
+     ],
+     "a": 3,
+     "exp": [
+      "Wings cut the vertical component: $e=B_Vlv$",
+      "$e=5\\times10^{-5}\\times20\\times250=0.25\\ \\text{V}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (M)",
+     "q": "A boat carries a vertical $2\\ \\text{m}$ metal rod and moves at $5\\ \\text{m/s}$ perpendicular to the horizontal component of the earth’s field, $4\\times10^{-5}\\ \\text{T}$. The emf across the rod is",
+     "o": [
+      "$2\\times10^{-4}\\ \\text{V}$",
+      "$4\\times10^{-5}\\ \\text{V}$",
+      "$4\\times10^{-4}\\ \\text{V}$",
+      "zero"
+     ],
+     "a": 2,
+     "exp": [
+      "A vertical rod moving horizontally cuts the horizontal component",
+      "$e=B_Hlv=4\\times10^{-5}\\times2\\times5=4\\times10^{-4}\\ \\text{V}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 4 May (M)",
+     "q": "A square loop of side $l$ and resistance $R$ is pulled out of a field $B$ at constant speed $v$. The work done in pulling it out completely is",
+     "o": [
+      "$\\dfrac{B^2l^3v^2}{R}$",
+      "$\\dfrac{B^2l^2v}{R}$",
+      "$\\dfrac{Bl^2v}{R}$",
+      "$\\dfrac{B^2l^3v}{R}$"
+     ],
+     "a": 3,
+     "exp": [
+      "Force $=\\dfrac{B^2l^2v}{R}$, distance $=l$",
+      "$W=\\dfrac{B^2l^3v}{R}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (M)",
+     "q": "A square loop (side $l$, mass $m$, resistance $R$) falls with its lower edge entering a horizontal field $B$. It moves with zero acceleration when its speed is",
+     "o": [
+      "$\\dfrac{mgR}{Bl}$",
+      "$\\dfrac{mgR}{B^2l^2}$",
+      "$\\dfrac{B^2l^2}{mgR}$",
+      "$\\dfrac{mg}{B^2l^2R}$"
+     ],
+     "a": 1,
+     "exp": [
+      "No acceleration when the magnetic force balances weight: $\\dfrac{B^2l^2v}{R}=mg$",
+      "$v=\\dfrac{mgR}{B^2l^2}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "self-inductance",
+   "title": "Self-Inductance",
+   "notes": "<p>A coil opposes any change in its own current. The emf is $e=-L\\dfrac{dI}{dt}$, where $L$ is the <b>self-inductance</b> (unit: henry, H = Wb/A = Ω s).</p>\n<p>For a long solenoid $L=\\mu_0\\mu_rN^2A/l$, so $L\\propto N^2$. An iron core multiplies $L$ by $\\mu_r$. Energy is stored in its magnetic field.</p>",
+   "formulas": [
+    [
+     "Definition",
+     "L=\\dfrac{N\\phi}{I},\\qquad e=-L\\dfrac{dI}{dt}"
+    ],
+    [
+     "Long solenoid",
+     "L=\\dfrac{\\mu_0\\mu_rN^2A}{l}=\\mu_0\\mu_rn^2Al"
+    ],
+    [
+     "Energy stored",
+     "U=\\tfrac12LI^2"
+    ],
+    [
+     "Unit",
+     "1\\ \\text{H}=1\\ \\text{Wb/A}=1\\ \\Omega\\,\\text{s}"
+    ]
+   ],
+   "tip": "$L\\propto N^2$ — doubling turns gives 4 times; tripling gives 9 times.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2024 · 11 May (M)",
+     "q": "If the number of turns of a solenoid is doubled (same length and area), its self-inductance becomes",
+     "o": [
+      "4 times",
+      "unchanged",
+      "half",
+      "2 times"
+     ],
+     "a": 0,
+     "exp": [
+      "$L\\propto N^2$, so $2^2=4$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (E)",
+     "q": "The number of turns per unit length of a solenoid is tripled, keeping its length and area the same. Its self-inductance becomes",
+     "o": [
+      "27 times",
+      "one-third",
+      "3 times",
+      "9 times"
+     ],
+     "a": 3,
+     "exp": [
+      "$L=\\mu_0n^2Al\\propto n^2$",
+      "$3^2=9$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (E)",
+     "q": "Every linear dimension of a solenoid (length and radius) is made 3 times, with the same number of turns. Its self-inductance becomes",
+     "o": [
+      "one-third",
+      "3 times",
+      "9 times",
+      "27 times"
+     ],
+     "a": 1,
+     "exp": [
+      "$L=\\dfrac{\\mu_0N^2A}{l}$: $A\\to9A$, $l\\to3l$",
+      "$L\\to\\dfrac{9}{3}L=3L$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (M)",
+     "q": "The current in a coil is reversed from $+5\\ \\text{A}$ to $-5\\ \\text{A}$ in $0.5\\ \\text{s}$, inducing an average emf of $4\\ \\text{V}$. Its self-inductance is",
+     "o": [
+      "$0.4\\ \\text{H}$",
+      "$0.2\\ \\text{H}$",
+      "$0.8\\ \\text{H}$",
+      "$0.1\\ \\text{H}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\dfrac{\\Delta I}{\\Delta t}=\\dfrac{10}{0.5}=20\\ \\text{A/s}$",
+      "$L=\\dfrac{e}{dI/dt}=\\dfrac{4}{20}=0.2\\ \\text{H}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 2 May (M)",
+     "q": "The energy stored in an inductor of $50\\ \\text{mH}$ carrying $2\\ \\text{A}$ is",
+     "o": [
+      "$0.1\\ \\text{J}$",
+      "$0.05\\ \\text{J}$",
+      "$0.2\\ \\text{J}$",
+      "$100\\ \\text{J}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$U=\\tfrac12LI^2=\\tfrac12\\times0.05\\times4=0.1\\ \\text{J}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (E)",
+     "q": "A $400$-turn coil has a flux of $1\\ \\text{mWb}$ through each turn when the current is $4\\ \\text{A}$. The energy stored is",
+     "o": [
+      "$0.4\\ \\text{J}$",
+      "$0.8\\ \\text{J}$",
+      "$1.6\\ \\text{J}$",
+      "$0.1\\ \\text{J}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$L=\\dfrac{N\\phi}{I}=\\dfrac{400\\times10^{-3}}{4}=0.1\\ \\text{H}$",
+      "$U=\\tfrac12\\times0.1\\times16=0.8\\ \\text{J}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (M)",
+     "q": "If the current in an inductor is halved, the magnetic energy stored in it becomes",
+     "o": [
+      "double",
+      "one-fourth",
+      "unchanged",
+      "half"
+     ],
+     "a": 1,
+     "exp": [
+      "$U\\propto I^2$, so $(1/2)^2=1/4$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (E)",
+     "q": "The SI unit of self-inductance, the henry, is equivalent to",
+     "o": [
+      "$\\text{Wb A}$",
+      "$\\Omega\\,\\text{s}$",
+      "$\\Omega/\\text{s}$",
+      "$\\text{V A}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$e=L\\dfrac{dI}{dt}\\Rightarrow L=\\dfrac{\\text{V s}}{\\text{A}}=\\Omega\\,\\text{s}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "Self-inductance of a coil is numerically equal to the emf induced when the current changes at the rate of",
+     "o": [
+      "$1\\ \\text{A}$",
+      "$1\\ \\text{Wb/s}$",
+      "$1\\ \\text{A/s}$",
+      "$1\\ \\text{V/s}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$e=L\\dfrac{dI}{dt}$; with $\\dfrac{dI}{dt}=1\\ \\text{A/s}$, $e=L$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (E)",
+     "q": "An air-core coil has inductance $L$. An iron core of $\\mu_r=400$ is inserted and its number of turns is reduced to one-tenth. The new inductance is",
+     "o": [
+      "$0.4L$",
+      "$40L$",
+      "$4L$",
+      "$400L$"
+     ],
+     "a": 2,
+     "exp": [
+      "$L\\propto\\mu_rN^2$",
+      "$L'=400\\times\\dfrac{1}{100}L=4L$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 9 May (E)",
+     "q": "An inductor stores $32\\ \\text{mJ}$ when its current is $80\\ \\text{mA}$. Its inductance is",
+     "o": [
+      "$10\\ \\text{H}$",
+      "$5\\ \\text{H}$",
+      "$0.8\\ \\text{H}$",
+      "$20\\ \\text{H}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$L=\\dfrac{2U}{I^2}=\\dfrac{2\\times0.032}{(0.08)^2}=10\\ \\text{H}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mutual-inductance",
+   "title": "Mutual Inductance",
+   "notes": "<p>A changing current in one coil induces an emf in a nearby coil: $e_2=-M\\dfrac{dI_1}{dt}$. $M$ depends on the coils’ geometry, separation and orientation.</p>\n<p>The <b>coefficient of coupling</b> $k=\\dfrac{M}{\\sqrt{L_1L_2}}$ is at most 1 (perfect coupling, when all flux of one links the other).</p>",
+   "formulas": [
+    [
+     "Definition",
+     "N_2\\phi_2=MI_1,\\qquad e_2=-M\\dfrac{dI_1}{dt}"
+    ],
+    [
+     "Coupling",
+     "M=k\\sqrt{L_1L_2},\\ \\ 0\\le k\\le1"
+    ],
+    [
+     "Small ring (r) at centre of large ring (R)",
+     "M=\\dfrac{\\mu_0\\pi r^2}{2R}"
+    ],
+    [
+     "Two solenoids (same length, inner area A₂)",
+     "M=\\dfrac{\\mu_0N_1N_2A_2}{l}"
+    ]
+   ],
+   "tip": "Perfect coupling: $M=\\sqrt{L_1L_2}$. Otherwise multiply by $k$.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "Two coils of $2\\ \\text{mH}$ and $8\\ \\text{mH}$ are perfectly coupled. Their mutual inductance is",
+     "o": [
+      "$16\\ \\text{mH}$",
+      "$6\\ \\text{mH}$",
+      "$10\\ \\text{mH}$",
+      "$4\\ \\text{mH}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$k=1$: $M=\\sqrt{L_1L_2}=\\sqrt{2\\times8}=4\\ \\text{mH}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (E)",
+     "q": "Two coils of $75\\ \\text{mH}$ and $48\\ \\text{mH}$ have mutual inductance $37.2\\ \\text{mH}$. The coefficient of coupling is",
+     "o": [
+      "$0.31$",
+      "$0.78$",
+      "$0.62$",
+      "$0.5$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\sqrt{75\\times48}=\\sqrt{3600}=60\\ \\text{mH}$",
+      "$k=\\dfrac{37.2}{60}=0.62$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 9 May (E)",
+     "q": "Coils of $25\\ \\text{mH}$ and $9\\ \\text{mH}$ have a coupling coefficient of $0.6$. Their mutual inductance is",
+     "o": [
+      "$9\\ \\text{mH}$",
+      "$15\\ \\text{mH}$",
+      "$5.4\\ \\text{mH}$",
+      "$20.4\\ \\text{mH}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$M=k\\sqrt{L_1L_2}=0.6\\times\\sqrt{225}=0.6\\times15=9\\ \\text{mH}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (M)",
+     "q": "A small ring of radius $r$ lies at the centre of a large concentric coplanar ring of radius $R$ ($r\\ll R$). Their mutual inductance is",
+     "o": [
+      "$\\dfrac{\\mu_0\\pi r^2}{R}$",
+      "$\\dfrac{\\mu_0\\pi r^2}{2R}$",
+      "$\\dfrac{\\mu_0 r}{2R}$",
+      "$\\dfrac{\\mu_0\\pi R^2}{2r}$"
+     ],
+     "a": 1,
+     "exp": [
+      "Current $I$ in the big ring gives $B=\\dfrac{\\mu_0I}{2R}$ at its centre",
+      "Flux in the small ring $=\\dfrac{\\mu_0I}{2R}\\pi r^2$, so $M=\\dfrac{\\mu_0\\pi r^2}{2R}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (M)",
+     "q": "Two coils have mutual inductance $0.003\\ \\text{H}$. The current in the first is $i=2\\sin(100\\pi t)\\ \\text{A}$. The maximum emf in the second is",
+     "o": [
+      "$6\\pi\\ \\text{V}$",
+      "$0.3\\pi\\ \\text{V}$",
+      "$0.006\\ \\text{V}$",
+      "$0.6\\pi\\ \\text{V}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\left(\\dfrac{di}{dt}\\right)_{\\max}=2\\times100\\pi=200\\pi\\ \\text{A/s}$",
+      "$e_{\\max}=0.003\\times200\\pi=0.6\\pi\\ \\text{V}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (M)",
+     "q": "Two coils have mutual inductance $2\\ \\text{H}$. The current in one falls steadily from $6\\ \\text{A}$ to $3\\ \\text{A}$, inducing $2\\ \\text{V}$ in the other. The time taken is",
+     "o": [
+      "$3\\ \\text{s}$",
+      "$0.33\\ \\text{s}$",
+      "$6\\ \\text{s}$",
+      "$1.5\\ \\text{s}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$e=M\\dfrac{\\Delta I}{\\Delta t}\\Rightarrow\\Delta t=\\dfrac{2\\times3}{2}=3\\ \\text{s}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (E)",
+     "q": "A current of $1.5\\ \\text{A}$ in coil P produces a flux linkage of $3\\ \\text{mWb}$ in coil Q. When the current in P is $2\\ \\text{A}$, the flux linkage in Q is",
+     "o": [
+      "$2.25\\ \\text{mWb}$",
+      "$6\\ \\text{mWb}$",
+      "$3\\ \\text{mWb}$",
+      "$4\\ \\text{mWb}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$M=\\dfrac{3}{1.5}=2\\ \\text{mH}$",
+      "$N\\phi=MI=2\\times2=4\\ \\text{mWb}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "Two coplanar concentric loops have radii $R_1$ (large) and $R_2$ (small, $R_2\\ll R_1$). Their mutual inductance is proportional to",
+     "o": [
+      "$R_1R_2$",
+      "$\\dfrac{R_2}{R_1}$",
+      "$\\dfrac{R_2^2}{R_1}$",
+      "$\\dfrac{R_1^2}{R_2}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$M=\\dfrac{\\mu_0\\pi R_2^2}{2R_1}\\propto\\dfrac{R_2^2}{R_1}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inductor-combinations",
+   "title": "Combination of Inductors & Energy",
+   "notes": "<p>With no mutual coupling, inductors combine like resistors: <b>series</b> $L=L_1+L_2$; <b>parallel</b> $\\dfrac1L=\\dfrac1{L_1}+\\dfrac1{L_2}$.</p>\n<p>Two identical coils wound in <b>opposite</b> directions and closely coupled cancel each other: $L=L_1+L_2-2M=0$.</p>",
+   "formulas": [
+    [
+     "Series / parallel",
+     "L_s=L_1+L_2,\\qquad \\dfrac1{L_p}=\\dfrac1{L_1}+\\dfrac1{L_2}"
+    ],
+    [
+     "With coupling",
+     "L=L_1+L_2\\pm2M"
+    ],
+    [
+     "Parallel current split",
+     "\\dfrac{I_1}{I_2}=\\dfrac{L_2}{L_1}"
+    ]
+   ],
+   "tip": "Inductors (without coupling) add exactly like resistors.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M)",
+     "q": "Three coils of $2\\ \\text{H}$, $3\\ \\text{H}$ and $6\\ \\text{H}$ (no mutual coupling) can be combined in different ways. The minimum effective inductance is",
+     "o": [
+      "$1\\ \\text{H}$",
+      "$0.5\\ \\text{H}$",
+      "$11\\ \\text{H}$",
+      "$2\\ \\text{H}$"
+     ],
+     "a": 0,
+     "exp": [
+      "Minimum when all are in parallel",
+      "$\\dfrac1L=\\dfrac12+\\dfrac13+\\dfrac16=1\\Rightarrow L=1\\ \\text{H}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (E)",
+     "q": "Two identical coils of inductance $L$, closely coupled, are joined in series but wound in opposite directions. The net inductance is",
+     "o": [
+      "$2L$",
+      "$L$",
+      "$4L$",
+      "zero"
+     ],
+     "a": 3,
+     "exp": [
+      "Opposite winding: $L_{\\text{net}}=L+L-2M$",
+      "Close coupling gives $M=L$, so $L_{\\text{net}}=0$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 5 May (E)",
+     "q": "Two $80\\ \\text{mH}$ inductors are in parallel and carry a total current of $2\\ \\text{A}$. The total energy stored is",
+     "o": [
+      "$0.04\\ \\text{J}$",
+      "$0.08\\ \\text{J}$",
+      "$0.32\\ \\text{J}$",
+      "$0.16\\ \\text{J}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$L_p=40\\ \\text{mH}$",
+      "$U=\\tfrac12\\times0.04\\times2^2=0.08\\ \\text{J}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "Three identical inductors $L$ are in series and carry current $I$. The total energy stored is",
+     "o": [
+      "$\\dfrac12LI^2$",
+      "$\\dfrac16LI^2$",
+      "$3LI^2$",
+      "$\\dfrac32LI^2$"
+     ],
+     "a": 3,
+     "exp": [
+      "$L_s=3L$, so $U=\\tfrac12(3L)I^2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M)",
+     "q": "Inductors $L_1$ and $L_2$ are in parallel across a source whose current changes with time. The ratio of their currents $I_1:I_2$ is",
+     "o": [
+      "$L_2:L_1$",
+      "$1:1$",
+      "$L_1:L_2$",
+      "$L_1^2:L_2^2$"
+     ],
+     "a": 0,
+     "exp": [
+      "Same emf: $L_1\\dfrac{dI_1}{dt}=L_2\\dfrac{dI_2}{dt}$",
+      "So $I\\propto\\dfrac1L$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "generator-transformer",
+   "title": "AC Generator, Eddy Currents & Transformer",
+   "notes": "<h4>AC generator</h4><p>A coil rotating in a field has $e=NBA\\omega\\sin\\omega t$. When the coil plane is <b>perpendicular</b> to $B$, flux is maximum but emf is zero; flux and emf differ in phase by $90^\\circ$.</p>\n<h4>Eddy currents</h4><p>Currents induced in bulk metal. They cause heating losses, reduced by using <b>laminated</b> cores.</p>\n<h4>Transformer</h4><p>Works on <b>mutual induction</b> (AC only). Ideal: $\\dfrac{V_s}{V_p}=\\dfrac{N_s}{N_p}=\\dfrac{I_p}{I_s}$. Efficiency $\\eta=\\dfrac{P_{\\text{out}}}{P_{\\text{in}}}$.</p>",
+   "formulas": [
+    [
+     "Generator emf",
+     "e=NBA\\omega\\sin\\omega t,\\quad e_0=NBA\\omega"
+    ],
+    [
+     "Ideal transformer",
+     "\\dfrac{V_s}{V_p}=\\dfrac{N_s}{N_p}=\\dfrac{I_p}{I_s}"
+    ],
+    [
+     "Efficiency",
+     "\\eta=\\dfrac{V_sI_s}{V_pI_p}"
+    ],
+    [
+     "Volts per turn",
+     "\\dfrac{V_p}{N_p}=\\dfrac{V_s}{N_s}"
+    ]
+   ],
+   "tip": "In a transformer, voltage and current go opposite ways: step up the voltage → step down the current.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (E)",
+     "q": "In an AC generator, the phase difference between the flux through the coil and the induced emf is",
+     "o": [
+      "$0^\\circ$",
+      "$180^\\circ$",
+      "$90^\\circ$",
+      "$45^\\circ$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\phi=NBA\\cos\\omega t$, $\\ e=NBA\\omega\\sin\\omega t$",
+      "Cosine and sine differ by $90^\\circ$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 3 May (M)",
+     "q": "In an AC generator, when the plane of the coil is perpendicular to the magnetic field,",
+     "o": [
+      "flux is zero and emf is maximum",
+      "both are maximum",
+      "both are zero",
+      "flux is maximum and emf is zero"
+     ],
+     "a": 3,
+     "exp": [
+      "Flux $=BA$ is largest here",
+      "But it is momentarily not changing, so $e=0$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A coil of $100$ turns and area $0.1\\ \\text{m}^2$ rotates at $50\\ \\text{rev/s}$ in a field of $0.1\\ \\text{T}$. The peak emf is",
+     "o": [
+      "$100\\ \\text{V}$",
+      "$100\\pi\\ \\text{V}$",
+      "$10\\pi\\ \\text{V}$",
+      "$50\\pi\\ \\text{V}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\omega=2\\pi\\times50=100\\pi$",
+      "$e_0=NBA\\omega=100\\times0.1\\times0.1\\times100\\pi=100\\pi\\ \\text{V}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (E)",
+     "q": "The primary of an ideal transformer draws $5\\ \\text{A}$ at $220\\ \\text{V}$. The secondary voltage is $2200\\ \\text{V}$. The secondary current is",
+     "o": [
+      "$0.5\\ \\text{A}$",
+      "$5\\ \\text{A}$",
+      "$50\\ \\text{A}$",
+      "$0.05\\ \\text{A}$"
+     ],
+     "a": 0,
+     "exp": [
+      "Ideal: $V_pI_p=V_sI_s$",
+      "$I_s=\\dfrac{220\\times5}{2200}=0.5\\ \\text{A}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E)",
+     "q": "A transformer’s primary draws $4\\ \\text{A}$ at $230\\ \\text{V}$ and its secondary gives $2300\\ \\text{V}$. If $40\\%$ of the power is lost, the secondary current is",
+     "o": [
+      "$0.16\\ \\text{A}$",
+      "$0.24\\ \\text{A}$",
+      "$2.4\\ \\text{A}$",
+      "$0.4\\ \\text{A}$"
+     ],
+     "a": 1,
+     "exp": [
+      "Input $=920\\ \\text{W}$; output $=0.6\\times920=552\\ \\text{W}$",
+      "$I_s=\\dfrac{552}{2300}=0.24\\ \\text{A}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "A step-up transformer of efficiency $80\\%$ takes $4\\ \\text{kW}$ at $200\\ \\text{V}$ and gives $2000\\ \\text{V}$. The primary and secondary currents are",
+     "o": [
+      "$20\\ \\text{A}$ and $1.6\\ \\text{A}$",
+      "$16\\ \\text{A}$ and $1.6\\ \\text{A}$",
+      "$2\\ \\text{A}$ and $20\\ \\text{A}$",
+      "$20\\ \\text{A}$ and $2\\ \\text{A}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$I_p=\\dfrac{4000}{200}=20\\ \\text{A}$",
+      "Output $=3200\\ \\text{W}$, so $I_s=\\dfrac{3200}{2000}=1.6\\ \\text{A}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (E)",
+     "q": "A transformer’s primary has $30$ turns at $2400\\ \\text{V}$. Its secondary has $5$ turns. The secondary voltage is",
+     "o": [
+      "$400\\ \\text{V}$",
+      "$14400\\ \\text{V}$",
+      "$480\\ \\text{V}$",
+      "$80\\ \\text{V}$"
+     ],
+     "a": 0,
+     "exp": [
+      "Volts per turn $=\\dfrac{2400}{30}=80\\ \\text{V}$",
+      "$V_s=80\\times5=400\\ \\text{V}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (M)",
+     "q": "The emf in the secondary coil of a transformer is produced by",
+     "o": [
+      "eddy currents",
+      "mutual induction",
+      "electrostatic induction",
+      "self-induction only"
+     ],
+     "a": 1,
+     "exp": [
+      "Changing current in the primary changes the flux linked with the secondary",
+      "That is mutual induction"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "An ideal step-down transformer with turns ratio $20:1$ gives $8\\ \\text{V}$ and $2\\ \\text{A}$ at the secondary. The primary current is",
+     "o": [
+      "$0.1\\ \\text{A}$",
+      "$40\\ \\text{A}$",
+      "$1\\ \\text{A}$",
+      "$0.4\\ \\text{A}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\dfrac{I_p}{I_s}=\\dfrac{N_s}{N_p}=\\dfrac1{20}$",
+      "$I_p=\\dfrac{2}{20}=0.1\\ \\text{A}$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The core of a transformer is laminated in order to",
+     "o": [
+      "increase the flux",
+      "reduce hysteresis to zero",
+      "reduce eddy current losses",
+      "reduce copper losses"
+     ],
+     "a": 2,
+     "exp": [
+      "Thin insulated sheets break up the paths of eddy currents",
+      "This cuts the heating loss in the core"
+     ]
+    }
+   ]
+  }
+ ]
+}

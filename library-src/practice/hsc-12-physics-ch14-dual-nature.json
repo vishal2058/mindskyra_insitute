@@ -1,0 +1,708 @@
+{
+ "chapter": "Dual Nature of Radiation and Matter",
+ "math": true,
+ "total": 41,
+ "topics": [
+  {
+   "id": "photoelectric-effect",
+   "title": "Photoelectric Effect – Observations & Graphs",
+   "notes": "<ul><li>Emission happens only if frequency $\\nu\\ge\\nu_0$ (threshold), however intense the light.</li>\n<li><b>Intensity</b> (above threshold) controls the <b>number</b> of photoelectrons → photocurrent and saturation current ∝ intensity.</li>\n<li><b>Frequency</b> controls the <b>maximum kinetic energy</b> → stopping potential rises linearly with $\\nu$, independent of intensity.</li>\n<li>Emission is instantaneous (no time lag).</li></ul>\n<h4>Graphs</h4><p>$K_{\\max}$ vs $\\nu$: straight line, slope $h$. $V_0$ vs $\\nu$: straight line, slope $h/e$, same for every metal; intercept gives $\\nu_0$.</p>",
+   "formulas": [
+    [
+     "Einstein’s equation",
+     "K_{\\max}=h\\nu-\\phi_0=h(\\nu-\\nu_0)"
+    ],
+    [
+     "Stopping potential",
+     "eV_0=K_{\\max}"
+    ],
+    [
+     "Slope of V₀–ν graph",
+     "\\dfrac{h}{e}"
+    ],
+    [
+     "Work function",
+     "\\phi_0=h\\nu_0=\\dfrac{hc}{\\lambda_0}"
+    ]
+   ],
+   "tip": "Intensity → how many electrons (current). Frequency → how fast they are (stopping potential).",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "Light of frequency three times the threshold falls on a metal. If its intensity is doubled (frequency unchanged), the photocurrent",
+     "o": [
+      "stays the same",
+      "doubles",
+      "becomes four times",
+      "halves"
+     ],
+     "a": 1,
+     "exp": [
+      "Above threshold, photocurrent $\\propto$ number of photons $\\propto$ intensity"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (M)",
+     "q": "Light of frequency $1.5\\nu_0$ causes emission. Its frequency is halved and its intensity doubled. The photocurrent becomes",
+     "o": [
+      "unchanged",
+      "zero",
+      "half",
+      "double"
+     ],
+     "a": 1,
+     "exp": [
+      "New frequency $0.75\\nu_0$ is below threshold",
+      "No electrons are emitted, whatever the intensity"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (E)",
+     "q": "A point source of light is moved farther from a photocell. The stopping potential",
+     "o": [
+      "becomes zero",
+      "increases",
+      "decreases",
+      "remains the same"
+     ],
+     "a": 3,
+     "exp": [
+      "Distance only lowers intensity",
+      "Stopping potential depends on frequency only"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (E)",
+     "q": "If the frequency of incident light (above threshold) is increased, the stopping potential",
+     "o": [
+      "decreases",
+      "stays the same",
+      "increases linearly",
+      "increases as the square of frequency"
+     ],
+     "a": 2,
+     "exp": [
+      "$eV_0=h\\nu-\\phi_0$ is a straight line in $\\nu$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (E)",
+     "q": "The slope of the graph of stopping potential versus frequency, multiplied by $e$, gives",
+     "o": [
+      "the charge of the electron",
+      "the work function",
+      "Planck’s constant $h$",
+      "the threshold frequency"
+     ],
+     "a": 2,
+     "exp": [
+      "$V_0=\\dfrac he\\nu-\\dfrac{\\phi_0}{e}$, slope $=\\dfrac he$",
+      "Slope $\\times e=h$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "If the intensity of the incident light is doubled (frequency fixed), the saturation photocurrent",
+     "o": [
+      "doubles",
+      "remains the same",
+      "becomes four times",
+      "halves"
+     ],
+     "a": 0,
+     "exp": [
+      "Saturation current counts all emitted electrons, which is proportional to intensity"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (M)",
+     "q": "For a given metal and frequency, the graph of maximum kinetic energy of photoelectrons against intensity of light is",
+     "o": [
+      "a straight line through the origin",
+      "a parabola",
+      "a falling straight line",
+      "a horizontal straight line"
+     ],
+     "a": 3,
+     "exp": [
+      "$K_{\\max}$ does not depend on intensity"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (E)",
+     "q": "The graphs of stopping potential against frequency for two different metals are",
+     "o": [
+      "lines through the origin with different slopes",
+      "the same line",
+      "parallel straight lines",
+      "curves meeting at one point"
+     ],
+     "a": 2,
+     "exp": [
+      "Slope $h/e$ is universal",
+      "Only the intercepts (threshold frequencies) differ"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 2 May (E)",
+     "q": "For light above the threshold frequency at constant intensity, the number of photoelectrons emitted per second, as frequency increases,",
+     "o": [
+      "becomes zero",
+      "does not depend on frequency",
+      "increases linearly with frequency",
+      "decreases linearly"
+     ],
+     "a": 1,
+     "exp": [
+      "The number of electrons depends on the number of photons, i.e. intensity",
+      "Frequency changes only their energy"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "A graph of stopping potential against frequency cuts the frequency axis at $5\\times10^{14}\\ \\text{Hz}$. The work function of the metal is about",
+     "o": [
+      "$5\\ \\text{eV}$",
+      "$1.24\\ \\text{eV}$",
+      "$3.3\\ \\text{eV}$",
+      "$2.07\\ \\text{eV}$"
+     ],
+     "a": 3,
+     "exp": [
+      "The intercept is the threshold frequency $\\nu_0$",
+      "$\\phi_0=h\\nu_0=\\dfrac{6.63\\times10^{-34}\\times5\\times10^{14}}{1.6\\times10^{-19}}\\approx2.07\\ \\text{eV}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "einstein-equation",
+   "title": "Einstein’s Equation – Numericals",
+   "notes": "<p>Use $K_{\\max}=h\\nu-\\phi_0$, i.e. $\\dfrac{hc}{\\lambda}-\\dfrac{hc}{\\lambda_0}$. In electron-volts, $E(\\text{eV})=\\dfrac{1240}{\\lambda(\\text{nm})}$.</p>\n<p>For two-wavelength problems, write the equation twice and subtract to eliminate $\\phi_0$.</p>",
+   "formulas": [
+    [
+     "Photon energy",
+     "E=h\\nu=\\dfrac{hc}{\\lambda},\\quad E(\\text{eV})=\\dfrac{1240}{\\lambda(\\text{nm})}"
+    ],
+    [
+     "Einstein’s equation",
+     "\\tfrac12mv_{\\max}^2=h\\nu-\\phi_0=eV_0"
+    ],
+    [
+     "Threshold wavelength",
+     "\\lambda_0=\\dfrac{hc}{\\phi_0}"
+    ],
+    [
+     "1 eV",
+     "1\\ \\text{eV}=1.6\\times10^{-19}\\ \\text{J}"
+    ]
+   ],
+   "tip": "Two-wavelength problems: write Einstein’s equation twice and subtract — the work function disappears.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2024 · 2 May (E)",
+     "q": "The stopping potential for photoelectrons is $10\\ \\text{V}$. Their maximum kinetic energy is",
+     "o": [
+      "$5\\ \\text{eV}$",
+      "$1.6\\times10^{-19}\\ \\text{J}$",
+      "$20\\ \\text{eV}$",
+      "$10\\ \\text{eV}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$K_{\\max}=eV_0=10\\ \\text{eV}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M)",
+     "q": "Work functions of sodium and copper are $2.3\\ \\text{eV}$ and $4.5\\ \\text{eV}$. The ratio of their threshold wavelengths $\\lambda_{\\text{Na}}:\\lambda_{\\text{Cu}}$ is nearly",
+     "o": [
+      "$4:1$",
+      "$1:2$",
+      "$1:4$",
+      "$2:1$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\lambda_0=\\dfrac{hc}{\\phi_0}\\propto\\dfrac1{\\phi_0}$",
+      "$\\dfrac{4.5}{2.3}\\approx2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (M)",
+     "q": "Light of wavelength $\\lambda$ gives stopping potential $V$; light of $2\\lambda$ gives $\\dfrac V4$. The threshold wavelength is",
+     "o": [
+      "$3\\lambda$",
+      "$2\\lambda$",
+      "$4\\lambda$",
+      "$6\\lambda$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\dfrac{hc}{\\lambda}-\\phi=eV$ and $\\dfrac{hc}{2\\lambda}-\\phi=\\dfrac{eV}{4}$",
+      "Subtracting: $\\dfrac{hc}{2\\lambda}=\\dfrac{3eV}4\\Rightarrow eV=\\dfrac{2hc}{3\\lambda}$, so $\\phi=\\dfrac{hc}{3\\lambda}$ and $\\lambda_0=3\\lambda$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (M)",
+     "q": "Photons of energy twice and thrice the work function fall on a metal in turn. The ratio of the maximum speeds of the photoelectrons is",
+     "o": [
+      "$1:\\sqrt2$",
+      "$1:\\sqrt3$",
+      "$1:2$",
+      "$2:3$"
+     ],
+     "a": 0,
+     "exp": [
+      "$K=2\\phi-\\phi=\\phi$ and $3\\phi-\\phi=2\\phi$",
+      "$v\\propto\\sqrt K\\Rightarrow1:\\sqrt2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 5 May (E)",
+     "q": "Photons of energy $4W$ and $6W$ ($W$ = work function) fall on a metal in turn. The ratio of maximum speeds of emitted electrons is",
+     "o": [
+      "$3:5$",
+      "$\\sqrt3:\\sqrt5$",
+      "$2:3$",
+      "$\\sqrt2:\\sqrt3$"
+     ],
+     "a": 1,
+     "exp": [
+      "$K_1=3W$, $\\ K_2=5W$",
+      "$v_1:v_2=\\sqrt3:\\sqrt5$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (E)",
+     "q": "Photons of $2.5\\ \\text{eV}$ and $4\\ \\text{eV}$ fall on a metal in turn. The maximum kinetic energy in the second case is four times that in the first. The work function is",
+     "o": [
+      "$2\\ \\text{eV}$",
+      "$2.25\\ \\text{eV}$",
+      "$1\\ \\text{eV}$",
+      "$1.5\\ \\text{eV}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$4-\\phi=4(2.5-\\phi)$",
+      "$4-\\phi=10-4\\phi\\Rightarrow3\\phi=6\\Rightarrow\\phi=2\\ \\text{eV}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M)",
+     "q": "Light of frequencies $\\nu$ and $2\\nu$ gives photoelectrons with maximum kinetic energies in the ratio $1:3$. The threshold frequency is",
+     "o": [
+      "$\\dfrac\\nu2$",
+      "$\\dfrac\\nu4$",
+      "$\\dfrac{2\\nu}{3}$",
+      "$\\dfrac\\nu3$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\dfrac{h(\\nu-\\nu_0)}{h(2\\nu-\\nu_0)}=\\dfrac13$",
+      "$3\\nu-3\\nu_0=2\\nu-\\nu_0\\Rightarrow\\nu_0=\\dfrac\\nu2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 27 Apr (E)",
+     "q": "Work functions: Cs $2.14\\ \\text{eV}$, K $2.30\\ \\text{eV}$, Na $2.75\\ \\text{eV}$. Light of photon energy $2.41\\ \\text{eV}$ will emit electrons from",
+     "o": [
+      "Cs and K only",
+      "all three",
+      "none of them",
+      "Na only"
+     ],
+     "a": 0,
+     "exp": [
+      "Emission needs photon energy ≥ work function",
+      "$2.41>2.14$ and $2.41>2.30$, but $2.41<2.75$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 4 May (M)",
+     "q": "A metal has work function $2\\ \\text{eV}$. To get a stopping potential of $1.1\\ \\text{V}$, the wavelength of light should be about",
+     "o": [
+      "$400\\ \\text{nm}$",
+      "$620\\ \\text{nm}$",
+      "$1130\\ \\text{nm}$",
+      "$310\\ \\text{nm}$"
+     ],
+     "a": 0,
+     "exp": [
+      "Photon energy $=2+1.1=3.1\\ \\text{eV}$",
+      "$\\lambda=\\dfrac{1240}{3.1}=400\\ \\text{nm}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M)",
+     "q": "Light from a hydrogen atom’s transition $n=3\\to n=1$ falls on a metal of work function $4.1\\ \\text{eV}$. The stopping potential is about",
+     "o": [
+      "$4.1\\ \\text{V}$",
+      "$8\\ \\text{V}$",
+      "$16.2\\ \\text{V}$",
+      "$12.1\\ \\text{V}$"
+     ],
+     "a": 1,
+     "exp": [
+      "Photon energy $=13.6\\left(1-\\dfrac19\\right)=12.09\\ \\text{eV}$",
+      "$V_0=12.09-4.1\\approx8\\ \\text{V}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M)",
+     "q": "A metal has threshold frequency $4\\times10^{14}\\ \\text{Hz}$. Light of $6\\times10^{14}\\ \\text{Hz}$ falls on it. The maximum speed of photoelectrons is about",
+     "o": [
+      "$5.4\\times10^{6}\\ \\text{m/s}$",
+      "$7.6\\times10^{5}\\ \\text{m/s}$",
+      "$2.9\\times10^{5}\\ \\text{m/s}$",
+      "$5.4\\times10^{5}\\ \\text{m/s}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$K=h(\\nu-\\nu_0)=6.63\\times10^{-34}\\times2\\times10^{14}=1.33\\times10^{-19}\\ \\text{J}$",
+      "$v=\\sqrt{\\dfrac{2K}{m}}=\\sqrt{\\dfrac{2.65\\times10^{-19}}{9.1\\times10^{-31}}}\\approx5.4\\times10^{5}\\ \\text{m/s}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 3 May (E)",
+     "q": "If the frequency of light falling on a metal is doubled, the maximum kinetic energy of photoelectrons",
+     "o": [
+      "becomes more than double",
+      "becomes less than double",
+      "becomes exactly double",
+      "stays the same"
+     ],
+     "a": 0,
+     "exp": [
+      "$K=h\\nu-\\phi$; new $K'=2h\\nu-\\phi=2K+\\phi$",
+      "So $K'>2K$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "When the frequency of light is raised from $\\nu$ to $1.5\\nu$, the maximum kinetic energy rises from $0.4\\ \\text{eV}$ to $1.6\\ \\text{eV}$. The work function is",
+     "o": [
+      "$2.4\\ \\text{eV}$",
+      "$1.2\\ \\text{eV}$",
+      "$2\\ \\text{eV}$",
+      "$1.6\\ \\text{eV}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$h\\nu-\\phi=0.4$ and $1.5h\\nu-\\phi=1.6$",
+      "Subtract: $0.5h\\nu=1.2\\Rightarrow h\\nu=2.4\\ \\text{eV}$, so $\\phi=2.4-0.4=2\\ \\text{eV}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 11 May (E)",
+     "q": "A metal has work function $2.5\\ \\text{eV}$. Light of $310\\ \\text{nm}$ falls on it. The stopping potential is",
+     "o": [
+      "$2.5\\ \\text{V}$",
+      "$1.5\\ \\text{V}$",
+      "$0.5\\ \\text{V}$",
+      "$4\\ \\text{V}$"
+     ],
+     "a": 1,
+     "exp": [
+      "Photon energy $=\\dfrac{1240}{310}=4\\ \\text{eV}$",
+      "$V_0=4-2.5=1.5\\ \\text{V}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "photons",
+   "title": "Photons: Energy, Momentum & Radiation Pressure",
+   "notes": "<p>Light consists of photons, each with energy $E=h\\nu$ and momentum $p=\\dfrac{h}{\\lambda}=\\dfrac Ec$. They travel at $c$ and have zero rest mass.</p>\n<p>A beam of power $P$ carries $\\dfrac{P\\lambda}{hc}$ photons per second and exerts a force $\\dfrac Pc$ on a fully absorbing surface ($\\dfrac{2P}{c}$ on a perfect reflector).</p>",
+   "formulas": [
+    [
+     "Photon energy & momentum",
+     "E=h\\nu=\\dfrac{hc}{\\lambda},\\qquad p=\\dfrac h\\lambda=\\dfrac Ec"
+    ],
+    [
+     "Photons per second",
+     "n=\\dfrac{P}{h\\nu}=\\dfrac{P\\lambda}{hc}"
+    ],
+    [
+     "Force of a beam",
+     "F_{\\text{absorb}}=\\dfrac Pc,\\qquad F_{\\text{reflect}}=\\dfrac{2P}{c}"
+    ]
+   ],
+   "tip": "Use $1240\\ \\text{eV nm}$ for quick photon energies.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "A $10\\ \\text{W}$ source emits light of $600\\ \\text{nm}$. The number of photons it emits per second is about",
+     "o": [
+      "$3\\times10^{17}$",
+      "$3\\times10^{19}$",
+      "$1.5\\times10^{20}$",
+      "$6\\times10^{19}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$n=\\dfrac{P\\lambda}{hc}=\\dfrac{10\\times6\\times10^{-7}}{6.63\\times10^{-34}\\times3\\times10^{8}}$",
+      "$n\\approx3\\times10^{19}\\ \\text{s}^{-1}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (M)",
+     "q": "A $90\\ \\text{W}$ light beam falls normally on a surface that absorbs it completely. The force on the surface is",
+     "o": [
+      "$3\\times10^{-7}\\ \\text{N}$",
+      "$6\\times10^{-7}\\ \\text{N}$",
+      "$2.7\\times10^{10}\\ \\text{N}$",
+      "$3\\times10^{-8}\\ \\text{N}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$F=\\dfrac Pc=\\dfrac{90}{3\\times10^{8}}=3\\times10^{-7}\\ \\text{N}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 3 May (M)",
+     "q": "A photon and an electron have the same energy $E$. The ratio of their wavelengths $\\lambda_{\\text{photon}}:\\lambda_{\\text{electron}}$ is",
+     "o": [
+      "$1$",
+      "$\\dfrac1c\\sqrt{\\dfrac{E}{2m}}$",
+      "$c\\sqrt{\\dfrac{m}{E}}$",
+      "$c\\sqrt{\\dfrac{2m}{E}}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\lambda_{ph}=\\dfrac{hc}{E}$, $\\ \\lambda_e=\\dfrac{h}{\\sqrt{2mE}}$",
+      "Ratio $=\\dfrac{c\\sqrt{2mE}}{E}=c\\sqrt{\\dfrac{2m}{E}}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (M)",
+     "q": "A photon and an electron have the same de Broglie wavelength $\\lambda$. Then",
+     "o": [
+      "their momenta are different",
+      "the electron’s kinetic energy is greater",
+      "both energies are equal",
+      "the photon’s energy is greater than the electron’s kinetic energy"
+     ],
+     "a": 3,
+     "exp": [
+      "Same $\\lambda$ means same momentum $p$",
+      "Photon: $E=pc$. Electron: $K=\\dfrac{p^2}{2m}=pc\\cdot\\dfrac{v}{2c}\\ll pc$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The energy of a photon of wavelength $620\\ \\text{nm}$ is",
+     "o": [
+      "$2\\ \\text{eV}$",
+      "$1\\ \\text{eV}$",
+      "$0.5\\ \\text{eV}$",
+      "$3.1\\ \\text{eV}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$E=\\dfrac{1240}{620}=2\\ \\text{eV}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "de-broglie",
+   "title": "de Broglie Wavelength",
+   "notes": "<p>Every moving particle has a wavelength $\\lambda=\\dfrac hp$. For a charge $q$ accelerated through $V$: $\\lambda=\\dfrac{h}{\\sqrt{2mqV}}$. For an electron, $\\lambda=\\dfrac{1.227}{\\sqrt V}\\ \\text{nm}$.</p>\n<ul><li>$\\lambda\\propto\\dfrac{1}{\\sqrt K}$ and, at the same V, $\\lambda\\propto\\dfrac{1}{\\sqrt{mq}}$.</li><li>Thermal particles: $\\lambda\\propto\\dfrac{1}{\\sqrt{mT}}$.</li></ul>\n<p>The <b>Davisson–Germer</b> experiment (electron diffraction from a nickel crystal) confirmed the wave nature of electrons.</p>",
+   "formulas": [
+    [
+     "de Broglie wavelength",
+     "\\lambda=\\dfrac hp=\\dfrac{h}{mv}=\\dfrac{h}{\\sqrt{2mK}}"
+    ],
+    [
+     "Accelerated charge",
+     "\\lambda=\\dfrac{h}{\\sqrt{2mqV}}"
+    ],
+    [
+     "Electron",
+     "\\lambda=\\dfrac{1.227}{\\sqrt V}\\ \\text{nm}"
+    ],
+    [
+     "Thermal particle",
+     "\\lambda=\\dfrac{h}{\\sqrt{3mkT}}"
+    ]
+   ],
+   "tip": "For any charged particle, $\\lambda\\propto\\dfrac1{\\sqrt{mqV}}$ — compare masses and charges in one line.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2024 · 15 May (M)",
+     "q": "The accelerating voltage of an electron beam is raised from $16\\ \\text{kV}$ to $64\\ \\text{kV}$. The de Broglie wavelength becomes",
+     "o": [
+      "half",
+      "double",
+      "one-fourth",
+      "unchanged"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\lambda\\propto\\dfrac{1}{\\sqrt V}$; $V\\times4\\Rightarrow\\lambda\\times\\dfrac12$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (M)",
+     "q": "If the accelerating potential of an electron is doubled, its de Broglie wavelength becomes",
+     "o": [
+      "$\\sqrt2\\lambda$",
+      "$\\dfrac\\lambda2$",
+      "$2\\lambda$",
+      "$\\dfrac{\\lambda}{\\sqrt2}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\lambda\\propto\\dfrac1{\\sqrt V}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M)",
+     "q": "The kinetic energy of a particle is increased 16 times. Its de Broglie wavelength",
+     "o": [
+      "increases by $75\\%$",
+      "decreases by $75\\%$",
+      "decreases by $25\\%$",
+      "decreases by $93.75\\%$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\lambda\\propto\\dfrac1{\\sqrt K}$: $\\lambda\\to\\dfrac\\lambda4$",
+      "Decrease $=\\dfrac34=75\\%$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M)",
+     "q": "The kinetic energy of a particle is tripled. The ratio of its new to old de Broglie wavelength is",
+     "o": [
+      "$\\dfrac1{\\sqrt3}$",
+      "$\\dfrac13$",
+      "$3$",
+      "$\\sqrt3$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\lambda\\propto\\dfrac1{\\sqrt K}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E)",
+     "q": "An $\\alpha$-particle and a proton are accelerated through the same potential difference. The ratio of their de Broglie wavelengths $\\lambda_\\alpha:\\lambda_p$ is",
+     "o": [
+      "$2\\sqrt2:1$",
+      "$1:\\sqrt2$",
+      "$1:2$",
+      "$1:2\\sqrt2$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\lambda\\propto\\dfrac{1}{\\sqrt{mq}}$; $\\alpha$ has $m=4m_p$, $q=2e$",
+      "$\\dfrac{\\lambda_\\alpha}{\\lambda_p}=\\dfrac{1}{\\sqrt{8}}=\\dfrac1{2\\sqrt2}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (E)",
+     "q": "An $\\alpha$-particle and a proton are to have the same de Broglie wavelength. The ratio of accelerating potentials $V_\\alpha:V_p$ is",
+     "o": [
+      "$1:4$",
+      "$1:2$",
+      "$8:1$",
+      "$1:8$"
+     ],
+     "a": 3,
+     "exp": [
+      "Same $\\lambda$ needs the same $mqV$",
+      "$V_\\alpha=\\dfrac{m_pe}{4m_p\\cdot2e}V_p=\\dfrac{V_p}{8}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (E)",
+     "q": "Thermal neutrons at $27^\\circ\\text{C}$ have de Broglie wavelength $\\lambda$. At $927^\\circ\\text{C}$ their wavelength is",
+     "o": [
+      "$\\dfrac{\\lambda}{\\sqrt2}$",
+      "$2\\lambda$",
+      "$\\dfrac\\lambda2$",
+      "$\\dfrac{\\lambda}{4}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\lambda\\propto\\dfrac1{\\sqrt T}$; $T$: $300\\ \\text{K}\\to1200\\ \\text{K}$ (×4)",
+      "$\\lambda\\to\\dfrac\\lambda2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M)",
+     "q": "An electron moves in a circle of radius $r$ in a magnetic field $B$. Its de Broglie wavelength is",
+     "o": [
+      "$\\dfrac{eBr}{h}$",
+      "$\\dfrac{hr}{eB}$",
+      "$\\dfrac{h}{eBr}$",
+      "$\\dfrac{h}{eB}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$r=\\dfrac{mv}{eB}\\Rightarrow p=eBr$",
+      "$\\lambda=\\dfrac hp=\\dfrac{h}{eBr}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (E)",
+     "q": "An electron accelerated from rest through $1\\ \\text{V}$ has de Broglie wavelength $\\lambda$. Through $9\\ \\text{V}$ its wavelength is",
+     "o": [
+      "$\\dfrac\\lambda9$",
+      "$\\dfrac\\lambda3$",
+      "$3\\lambda$",
+      "$\\lambda$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\lambda\\propto\\dfrac1{\\sqrt V}$: $\\sqrt9=3$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The de Broglie wavelength of an electron accelerated through $100\\ \\text{V}$ is about",
+     "o": [
+      "$1.23\\ \\text{nm}$",
+      "$0.123\\ \\text{nm}$",
+      "$12.3\\ \\text{nm}$",
+      "$0.0123\\ \\text{nm}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\lambda=\\dfrac{1.227}{\\sqrt{100}}=0.1227\\ \\text{nm}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (E)",
+     "q": "Particles of equal charge but different masses are accelerated through the same potential. The one with the shortest de Broglie wavelength is",
+     "o": [
+      "the heaviest",
+      "the lightest",
+      "the slowest one only if it is the lightest",
+      "all have the same wavelength"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\lambda=\\dfrac{h}{\\sqrt{2mqV}}\\propto\\dfrac{1}{\\sqrt m}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (E)",
+     "q": "The wave nature of electrons was first confirmed experimentally by",
+     "o": [
+      "Millikan",
+      "Einstein",
+      "Hertz",
+      "Davisson and Germer"
+     ],
+     "a": 3,
+     "exp": [
+      "They observed electron diffraction from a nickel crystal"
+     ]
+    }
+   ]
+  }
+ ]
+}
