@@ -1,0 +1,484 @@
+{
+ "chapter": "Semiconductors",
+ "math": true,
+ "total": 29,
+ "topics": [
+  {
+   "id": "bands",
+   "title": "Energy Bands: Conductors, Insulators & Semiconductors",
+   "notes": "<p>In a solid, atomic energy levels spread into bands. The <b>valence band</b> (VB) holds bonding electrons; the <b>conduction band</b> (CB) holds free electrons. The gap between them is the <b>band gap</b> $E_g$.</p>\n<ul><li><b>Conductors:</b> VB and CB overlap — plenty of free electrons, no holes needed. Resistivity <b>rises</b> with temperature.</li>\n<li><b>Insulators:</b> $E_g>3\\ \\text{eV}$; CB is empty; conductivity is extremely low.</li>\n<li><b>Semiconductors:</b> $E_g\\approx1\\ \\text{eV}$ (Si $1.1\\ \\text{eV}$, Ge $0.7\\ \\text{eV}$). At $0\\ \\text{K}$ they behave like insulators; resistivity <b>falls</b> as temperature rises.</li></ul>",
+   "formulas": [
+    [
+     "Band gap",
+     "E_g=E_C-E_V"
+    ],
+    [
+     "Typical gaps",
+     "E_g(\\text{Si})\\approx1.1\\ \\text{eV},\\ E_g(\\text{Ge})\\approx0.7\\ \\text{eV}"
+    ],
+    [
+     "Conductivity",
+     "\\sigma=e\\,(n_e\\mu_e+n_h\\mu_h)"
+    ]
+   ],
+   "tip": "Conductor: bands overlap. Insulator: gap above 3 eV. Semiconductor: gap about 1 eV, and it conducts better when hot.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (E)",
+     "q": "In the band diagram of an insulator,",
+     "o": [
+      "the valence and conduction bands overlap",
+      "the conduction band is partly filled",
+      "the band gap is about $1\\ \\text{eV}$",
+      "the band gap is large (more than about $3\\ \\text{eV}$) and the conduction band is empty"
+     ],
+     "a": 3,
+     "exp": [
+      "Electrons cannot gain enough energy to jump the wide gap, so there are no free carriers"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (E)",
+     "q": "The electrical conductivity of an insulator is",
+     "o": [
+      "equal to that of a semiconductor",
+      "infinite at room temperature",
+      "very high",
+      "extremely low"
+     ],
+     "a": 3,
+     "exp": [
+      "Almost no electrons reach the conduction band"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M)",
+     "q": "There is no hole current in good conductors because",
+     "o": [
+      "their valence and conduction bands overlap",
+      "they have no free electrons",
+      "holes move too slowly",
+      "they have a large band gap"
+     ],
+     "a": 0,
+     "exp": [
+      "Overlapping bands give abundant free electrons without leaving vacancies (holes) in a separate valence band"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (E)",
+     "q": "When temperature rises, the resistivity of",
+     "o": [
+      "a conductor increases and a semiconductor decreases",
+      "both decrease",
+      "a conductor decreases and a semiconductor increases",
+      "both increase"
+     ],
+     "a": 0,
+     "exp": [
+      "Conductor: more lattice vibrations scatter electrons",
+      "Semiconductor: many more carriers are freed"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (E)",
+     "q": "A semiconductor is connected in series with a battery. As its temperature rises, the current",
+     "o": [
+      "increases",
+      "stays constant",
+      "decreases",
+      "becomes zero"
+     ],
+     "a": 0,
+     "exp": [
+      "More electron–hole pairs ⇒ lower resistance ⇒ more current"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (M)",
+     "q": "A material suitable for a solar cell should have a band gap of about",
+     "o": [
+      "$0.01\\ \\text{eV}$",
+      "$1.5\\ \\text{eV}$",
+      "$6\\ \\text{eV}$",
+      "$10\\ \\text{eV}$"
+     ],
+     "a": 1,
+     "exp": [
+      "Sunlight photons are mostly $1$–$3\\ \\text{eV}$; a gap near $1.5\\ \\text{eV}$ absorbs most of them"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "At absolute zero, a pure semiconductor behaves as",
+     "o": [
+      "an n-type semiconductor",
+      "a conductor",
+      "a superconductor",
+      "an insulator"
+     ],
+     "a": 3,
+     "exp": [
+      "No electron has the energy to cross the band gap at $0\\ \\text{K}$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A semiconductor has electron density $10^{19}\\ \\text{m}^{-3}$ and electron mobility $0.39\\ \\text{m}^2/\\text{V s}$; holes are negligible. Its conductivity is about",
+     "o": [
+      "$0.062\\ \\text{S/m}$",
+      "$2.6\\ \\text{S/m}$",
+      "$6.2\\ \\text{S/m}$",
+      "$0.62\\ \\text{S/m}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\sigma=en\\mu=1.6\\times10^{-19}\\times10^{19}\\times0.39\\approx0.62\\ \\text{S/m}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "intrinsic-extrinsic",
+   "title": "Intrinsic & Extrinsic Semiconductors",
+   "notes": "<p><b>Intrinsic</b> (pure Si/Ge): every broken covalent bond gives one electron and one hole, so $n_e=n_h=n_i$.</p>\n<ul><li><b>n-type:</b> doped with a <b>pentavalent</b> donor (P, As, Sb). Donor levels lie <b>just below the conduction band</b>. Electrons are majority carriers.</li>\n<li><b>p-type:</b> doped with a <b>trivalent</b> acceptor (B, Al, Ga, In). Acceptor levels lie <b>just above the valence band</b>. Holes are majority carriers.</li>\n<li>Both types remain <b>electrically neutral</b>. Doping lowers resistivity.</li>\n<li>Mass-action law: $n_en_h=n_i^2$.</li></ul>",
+   "formulas": [
+    [
+     "Intrinsic",
+     "n_e=n_h=n_i"
+    ],
+    [
+     "Mass-action law",
+     "n_e\\,n_h=n_i^2"
+    ],
+    [
+     "n-type (heavy doping)",
+     "n_e\\approx N_D,\\quad n_h=\\dfrac{n_i^2}{N_D}"
+    ],
+    [
+     "p-type",
+     "n_h\\approx N_A,\\quad n_e=\\dfrac{n_i^2}{N_A}"
+    ]
+   ],
+   "tip": "Penta → n-type (donor level just below CB). Tri → p-type (acceptor level just above VB). Always $n_en_h=n_i^2$.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 14 May (E)",
+     "q": "In an intrinsic semiconductor, the electron density $n_e$ and hole density $n_h$ are related by",
+     "o": [
+      "$n_e>n_h$",
+      "$n_e=n_h$",
+      "$n_e<n_h$",
+      "$n_e\\,n_h=0$"
+     ],
+     "a": 1,
+     "exp": [
+      "Each broken bond creates one free electron and one hole"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (M)",
+     "q": "A semiconductor whose conductivity is due only to the breaking of covalent bonds is",
+     "o": [
+      "intrinsic",
+      "degenerate",
+      "p-type",
+      "n-type"
+     ],
+     "a": 0,
+     "exp": [
+      "No impurity carriers — only thermally generated electron–hole pairs"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (M)",
+     "q": "When a pentavalent impurity is added to silicon, it becomes",
+     "o": [
+      "p-type with holes as majority carriers",
+      "an intrinsic semiconductor",
+      "n-type with holes as majority carriers",
+      "n-type with electrons as majority carriers"
+     ],
+     "a": 3,
+     "exp": [
+      "Four valence electrons bond; the fifth is nearly free"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (M)",
+     "q": "In an n-type semiconductor the donor energy level lies",
+     "o": [
+      "in the middle of the band gap",
+      "inside the conduction band",
+      "just above the valence band",
+      "just below the conduction band"
+     ],
+     "a": 3,
+     "exp": [
+      "The donor’s extra electron needs only about $0.01$–$0.05\\ \\text{eV}$ to become free"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "In a p-type semiconductor the acceptor energy level lies",
+     "o": [
+      "in the middle of the band gap",
+      "just below the conduction band",
+      "inside the valence band",
+      "just above the valence band"
+     ],
+     "a": 3,
+     "exp": [
+      "A valence electron easily jumps into the acceptor level, leaving a hole behind"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "At room temperature a p-type semiconductor has",
+     "o": [
+      "a net positive charge",
+      "more holes than free electrons, but is electrically neutral",
+      "more electrons than holes",
+      "no free electrons at all"
+     ],
+     "a": 1,
+     "exp": [
+      "Every extra hole is balanced by a fixed negative acceptor ion"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 27 Apr (E)",
+     "q": "Which statement is true for an n-type semiconductor?",
+     "o": [
+      "It is doped with a trivalent impurity",
+      "Electrons are majority carriers and the crystal is neutral",
+      "Holes are majority carriers",
+      "The crystal is negatively charged"
+     ],
+     "a": 1,
+     "exp": [
+      "Extra electrons come from neutral donor atoms, so overall charge is zero"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "Adding impurity atoms to a pure semiconductor makes its resistivity",
+     "o": [
+      "decrease",
+      "become infinite",
+      "remain unchanged",
+      "increase"
+     ],
+     "a": 0,
+     "exp": [
+      "Doping adds many charge carriers"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "Pure silicon at $300\\ \\text{K}$ has $n_i=1.5\\times10^{16}\\ \\text{m}^{-3}$. It is doped with indium to give $4.5\\times10^{22}$ holes per $\\text{m}^3$. The electron concentration becomes",
+     "o": [
+      "$1.5\\times10^{16}\\ \\text{m}^{-3}$",
+      "$5\\times10^{9}\\ \\text{m}^{-3}$",
+      "$4.5\\times10^{22}\\ \\text{m}^{-3}$",
+      "$3\\times10^{6}\\ \\text{m}^{-3}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$n_e=\\dfrac{n_i^2}{n_h}=\\dfrac{2.25\\times10^{32}}{4.5\\times10^{22}}=5\\times10^9\\ \\text{m}^{-3}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (E)",
+     "q": "Pure silicon ($n_i=1.5\\times10^{16}\\ \\text{m}^{-3}$) is doped with phosphorus giving $10^{21}$ electrons per $\\text{m}^3$. The hole concentration becomes",
+     "o": [
+      "$2.25\\times10^{11}\\ \\text{m}^{-3}$",
+      "$1.5\\times10^{16}\\ \\text{m}^{-3}$",
+      "$1.5\\times10^{5}\\ \\text{m}^{-3}$",
+      "$10^{21}\\ \\text{m}^{-3}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$n_h=\\dfrac{(1.5\\times10^{16})^2}{10^{21}}=2.25\\times10^{11}\\ \\text{m}^{-3}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (M)",
+     "q": "A semiconductor is heavily doped with phosphorus. Then",
+     "o": [
+      "electrons and holes are equal",
+      "electrons far outnumber holes",
+      "holes far outnumber electrons",
+      "there are no electrons"
+     ],
+     "a": 1,
+     "exp": [
+      "Phosphorus is pentavalent (donor) ⇒ n-type"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which impurity makes germanium p-type?",
+     "o": [
+      "Antimony",
+      "Gallium",
+      "Phosphorus",
+      "Arsenic"
+     ],
+     "a": 1,
+     "exp": [
+      "Gallium is trivalent — an acceptor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pn-junction",
+   "title": "p-n Junction: Depletion Layer & Biasing",
+   "notes": "<p>When p and n regions are joined, electrons and holes diffuse across and recombine, leaving a <b>depletion layer</b> of immobile ions with no free carriers. Its field creates a <b>barrier potential</b> (about $0.7\\ \\text{V}$ for Si, $0.3\\ \\text{V}$ for Ge).</p>\n<ul><li><b>Unbiased:</b> diffusion current $=$ drift current, so net current is zero.</li>\n<li><b>Forward bias</b> (p to $+$, n to $-$): barrier and depletion width decrease; large current.</li>\n<li><b>Reverse bias</b> (p to $-$): barrier and depletion width increase; tiny current of minority carriers.</li>\n<li>Ideal diode: zero resistance forward, infinite resistance reverse.</li></ul>",
+   "formulas": [
+    [
+     "Barrier potential",
+     "V_B(\\text{Si})\\approx0.7\\ \\text{V},\\ V_B(\\text{Ge})\\approx0.3\\ \\text{V}"
+    ],
+    [
+     "Forward bias",
+     "V_p>V_n"
+    ],
+    [
+     "Ideal diode",
+     "R_f=0,\\quad R_r=\\infty"
+    ]
+   ],
+   "tip": "Forward bias shrinks the barrier; reverse bias widens it. The depletion layer has ions but no free carriers.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E)",
+     "q": "The depletion region of a p-n junction",
+     "o": [
+      "contains only holes",
+      "is electrically neutral at every point",
+      "contains immobile ions and no free charge carriers",
+      "contains only free electrons"
+     ],
+     "a": 2,
+     "exp": [
+      "Carriers near the junction recombine, leaving fixed donor and acceptor ions"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (M)",
+     "q": "In a reverse-biased p-n junction, the middle of the depletion region",
+     "o": [
+      "has no mobile charge carriers",
+      "has a large number of free electrons",
+      "conducts heavily",
+      "has a large number of holes"
+     ],
+     "a": 0,
+     "exp": [
+      "Reverse bias widens the depletion layer and sweeps carriers away"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (E)",
+     "q": "In an unbiased p-n junction,",
+     "o": [
+      "the diffusion current is balanced by the drift current",
+      "a large current flows from p to n",
+      "there is no depletion layer",
+      "holes flow from n to p only"
+     ],
+     "a": 0,
+     "exp": [
+      "At equilibrium the two currents are equal and opposite, so the net current is zero"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (M)",
+     "q": "When a p-n junction is forward biased, the potential barrier",
+     "o": [
+      "decreases",
+      "remains the same",
+      "becomes infinite",
+      "increases"
+     ],
+     "a": 0,
+     "exp": [
+      "The applied voltage opposes the built-in field"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (E)",
+     "q": "When a p-n junction is forward biased,",
+     "o": [
+      "the junction resistance becomes very high",
+      "the depletion layer becomes thinner and the current is large",
+      "the depletion layer becomes wider",
+      "only minority carriers flow"
+     ],
+     "a": 1,
+     "exp": [
+      "Majority carriers are pushed towards the junction"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "In a reverse-biased p-n junction, the depletion layer",
+     "o": [
+      "stays the same",
+      "becomes thinner",
+      "becomes wider",
+      "disappears"
+     ],
+     "a": 2,
+     "exp": [
+      "Majority carriers are pulled away from the junction"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (E)",
+     "q": "A p-n junction diode is forward biased when",
+     "o": [
+      "both sides are at the same potential",
+      "the p-side is at a higher potential than the n-side",
+      "the diode is not connected",
+      "the n-side is at a higher potential than the p-side"
+     ],
+     "a": 1,
+     "exp": [
+      "p to the positive terminal, n to the negative terminal"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (E)",
+     "q": "For an ideal diode, the forward and reverse resistances are",
+     "o": [
+      "infinite and zero",
+      "zero and infinite",
+      "both infinite",
+      "both zero"
+     ],
+     "a": 1,
+     "exp": [
+      "It conducts perfectly one way and blocks completely the other way"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The barrier potential of a silicon p-n junction is about",
+     "o": [
+      "$0.7\\ \\text{V}$",
+      "$0.3\\ \\text{V}$",
+      "$0.07\\ \\text{V}$",
+      "$7\\ \\text{V}$"
+     ],
+     "a": 0,
+     "exp": [
+      "Si: about $0.7\\ \\text{V}$; Ge: about $0.3\\ \\text{V}$"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,495 @@
+{
+ "chapter": "Magnetism",
+ "math": true,
+ "total": 27,
+ "topics": [
+  {
+   "id": "bar-magnet",
+   "title": "Bar Magnet as a Magnetic Dipole",
+   "notes": "<p>Magnetic moment $M=m\\times2l$ (A m²), directed from S to N; $m$ is the pole strength and $2l$ the magnetic length.</p>\n<ul><li>Field lines are closed loops: outside from N to S, <b>inside from S to N</b>.</li>\n<li>Gauss’s law for magnetism: net flux through any closed surface is zero — isolated poles do not exist.</li>\n<li>Cutting a magnet <b>perpendicular</b> to its length keeps $m$ but shortens $2l$; cutting <b>along</b> its length halves $m$.</li>\n<li>Bending a straight magnet changes the distance between its ends: semicircle $M'=\\dfrac{2M}{\\pi}$; L-shape (equal arms) $M'=\\dfrac{M}{\\sqrt2}$.</li></ul>",
+   "formulas": [
+    [
+     "Magnetic moment",
+     "M=m\\,(2l)"
+    ],
+    [
+     "Bent into semicircle",
+     "M'=\\dfrac{2M}{\\pi}"
+    ],
+    [
+     "Bent into L (equal arms)",
+     "M'=\\dfrac{M}{\\sqrt2}"
+    ],
+    [
+     "Perpendicular magnets",
+     "M_R=\\sqrt{M_1^2+M_2^2}"
+    ],
+    [
+     "Gauss’s law (magnetism)",
+     "\\oint\\vec B\\cdot d\\vec A=0"
+    ]
+   ],
+   "tip": "Bending a magnet keeps pole strength but shortens the distance between the poles.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2020 · 13 Oct (M)",
+     "q": "Inside a bar magnet, the magnetic field lines go",
+     "o": [
+      "from the S pole to the N pole",
+      "perpendicular to the axis",
+      "nowhere — the field inside is zero",
+      "from the N pole to the S pole"
+     ],
+     "a": 0,
+     "exp": [
+      "Field lines are closed loops: they leave N outside and return through the magnet from S to N"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 19 Oct (E)",
+     "q": "A thin magnetised steel wire of moment $M$ is bent into a semicircle. Its new magnetic moment is",
+     "o": [
+      "$M$",
+      "$\\dfrac{M}{\\pi}$",
+      "$\\dfrac{M}{2}$",
+      "$\\dfrac{2M}{\\pi}$"
+     ],
+     "a": 3,
+     "exp": [
+      "Pole strength is unchanged; the ends are now a diameter apart",
+      "$\\pi R=2l\\Rightarrow$ new separation $2R=\\dfrac{4l}{\\pi}$, so $M'=\\dfrac{2M}{\\pi}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 7 Aug (M)",
+     "q": "A magnetised wire of moment $M$ is bent at its midpoint into an L-shape (right angle). The new magnetic moment is",
+     "o": [
+      "$\\dfrac{M}{\\sqrt2}$",
+      "$\\sqrt2M$",
+      "$\\dfrac M2$",
+      "$M$"
+     ],
+     "a": 0,
+     "exp": [
+      "The ends are now $\\sqrt{l^2+l^2}=\\sqrt2\\,l$ apart instead of $2l$",
+      "$M'=\\dfrac{\\sqrt2}{2}M=\\dfrac{M}{\\sqrt2}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 12 Oct (E)",
+     "q": "A bar magnet of moment $M$ is cut into two equal halves perpendicular to its length, and the halves are placed one over the other with like poles together. The resultant moment is",
+     "o": [
+      "$\\dfrac M2$",
+      "zero",
+      "$2M$",
+      "$M$"
+     ],
+     "a": 3,
+     "exp": [
+      "Each half has moment $\\dfrac M2$",
+      "Like poles together: moments add, $\\dfrac M2+\\dfrac M2=M$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2010",
+     "q": "A bar magnet of pole strength $m$ is cut into four equal parts — once along its length and once perpendicular to it. The pole strength of each part is",
+     "o": [
+      "$2m$",
+      "$\\dfrac m4$",
+      "$\\dfrac m2$",
+      "$m$"
+     ],
+     "a": 2,
+     "exp": [
+      "Cutting along the length halves the pole area, so $m$ halves",
+      "Cutting perpendicular to the length does not change $m$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 13 Oct (E)",
+     "q": "Two thin magnets of moments $3\\ \\text{A m}^2$ and $4\\ \\text{A m}^2$ are placed at right angles with their centres together. The resultant magnetic moment is",
+     "o": [
+      "$1\\ \\text{A m}^2$",
+      "$7\\ \\text{A m}^2$",
+      "$12\\ \\text{A m}^2$",
+      "$5\\ \\text{A m}^2$"
+     ],
+     "a": 3,
+     "exp": [
+      "$M_R=\\sqrt{3^2+4^2}=5\\ \\text{A m}^2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 13 Oct (M)",
+     "q": "A magnet of moment $0.4\\ \\text{A m}^2$ in a field of $0.2\\ \\text{T}$ has a force of $0.8\\ \\text{N}$ on each pole. Its magnetic length is",
+     "o": [
+      "$20\\ \\text{cm}$",
+      "$2\\ \\text{cm}$",
+      "$5\\ \\text{cm}$",
+      "$10\\ \\text{cm}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$m=\\dfrac FB=\\dfrac{0.8}{0.2}=4\\ \\text{A m}$",
+      "$2l=\\dfrac Mm=\\dfrac{0.4}{4}=0.1\\ \\text{m}$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The net magnetic flux through any closed surface is zero. This shows that",
+     "o": [
+      "magnetic field is always zero",
+      "magnets have only one pole",
+      "isolated magnetic poles do not exist",
+      "magnetic field lines cross each other"
+     ],
+     "a": 2,
+     "exp": [
+      "Every field line entering a closed surface also leaves it — no monopoles"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dipole-field",
+   "title": "Field of a Bar Magnet (Axial & Equatorial)",
+   "notes": "<p>For a short bar magnet at distance $r$:</p>\n<ul><li>Axial (end-on) point: $B=\\dfrac{\\mu_0}{4\\pi}\\dfrac{2M}{r^3}$, along $\\vec M$.</li>\n<li>Equatorial (broad-side-on) point: $B=\\dfrac{\\mu_0}{4\\pi}\\dfrac{M}{r^3}$, opposite to $\\vec M$.</li>\n<li>So $B_{\\text{axial}}:B_{\\text{equatorial}}=2:1$ at equal distance, and $B\\propto\\dfrac{1}{r^3}$.</li></ul>",
+   "formulas": [
+    [
+     "Axial field",
+     "B_a=\\dfrac{\\mu_0}{4\\pi}\\dfrac{2M}{r^3}"
+    ],
+    [
+     "Equatorial field",
+     "B_e=\\dfrac{\\mu_0}{4\\pi}\\dfrac{M}{r^3}"
+    ],
+    [
+     "Ratio",
+     "B_a:B_e=2:1"
+    ]
+   ],
+   "tip": "Axial is twice equatorial; both fall as $1/r^3$.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2020 · 14 Oct (E)",
+     "q": "At the same distance from a short bar magnet, the ratio of the fields at an axial point and an equatorial point is",
+     "o": [
+      "$1:1$",
+      "$1:2$",
+      "$4:1$",
+      "$2:1$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\dfrac{2M/r^3}{M/r^3}=2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 14 Oct (M)",
+     "q": "A point is moved on a circle around a short magnet from the axial line to the equatorial line. The magnitude of the field",
+     "o": [
+      "becomes half",
+      "doubles",
+      "stays the same",
+      "becomes one-fourth"
+     ],
+     "a": 0,
+     "exp": [
+      "Same $r$: $B_e=\\dfrac12B_a$ (and the direction reverses relative to $\\vec M$)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2019 · 2 May (E)",
+     "q": "The distance of a point from a short magnetic dipole is halved. The magnetic field there becomes",
+     "o": [
+      "2 times",
+      "16 times",
+      "8 times",
+      "4 times"
+     ],
+     "a": 2,
+     "exp": [
+      "$B\\propto\\dfrac{1}{r^3}=2^3=8$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2007",
+     "q": "The magnetic field at a point on the perpendicular bisector (equatorial line) of a short magnetic dipole of moment $M$, at distance $r$, is",
+     "o": [
+      "$\\dfrac{\\mu_0}{4\\pi}\\dfrac{M}{r^3}$, opposite to $\\vec M$",
+      "$\\dfrac{\\mu_0}{4\\pi}\\dfrac{2M}{r^3}$, along $\\vec M$",
+      "$\\dfrac{\\mu_0}{4\\pi}\\dfrac{M}{r^2}$, along $\\vec M$",
+      "zero"
+     ],
+     "a": 0,
+     "exp": [
+      "On the equatorial line the field is half the axial value and points from N to S, i.e. opposite to $\\vec M$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A short magnet of moment $1\\ \\text{A m}^2$. The field at $10\\ \\text{cm}$ on its axis is ($\\mu_0/4\\pi=10^{-7}$)",
+     "o": [
+      "$2\\times10^{-4}\\ \\text{T}$",
+      "$10^{-4}\\ \\text{T}$",
+      "$2\\times10^{-6}\\ \\text{T}$",
+      "$2\\times10^{-5}\\ \\text{T}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$B=10^{-7}\\times\\dfrac{2\\times1}{(0.1)^3}=2\\times10^{-4}\\ \\text{T}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "torque-energy",
+   "title": "Magnet in a Uniform Field: Torque, Energy & Oscillations",
+   "notes": "<ul><li>Torque $\\tau=MB\\sin\\theta$; potential energy $U=-MB\\cos\\theta$.</li>\n<li>Work to turn from $\\theta_1$ to $\\theta_2$: $W=MB(\\cos\\theta_1-\\cos\\theta_2)$; from $0^\\circ$ to $180^\\circ$ it is $2MB$ (maximum).</li>\n<li>A freely suspended magnet oscillates with $T=2\\pi\\sqrt{\\dfrac{I}{MB}}$ (vibration magnetometer).</li>\n<li>Two magnets together: like poles same side $M_1+M_2$; opposite $M_1-M_2$.</li></ul>",
+   "formulas": [
+    [
+     "Torque",
+     "\\tau=MB\\sin\\theta"
+    ],
+    [
+     "Potential energy",
+     "U=-MB\\cos\\theta"
+    ],
+    [
+     "Work",
+     "W=MB(\\cos\\theta_1-\\cos\\theta_2)"
+    ],
+    [
+     "Period",
+     "T=2\\pi\\sqrt{\\dfrac{I}{MB}}"
+    ]
+   ],
+   "tip": "Work uses $(1-\\cos\\theta)$; torque uses $\\sin\\theta$. Period $T\\propto\\sqrt{I/(MB)}$.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "A magnet of moment $2\\ \\text{A m}^2$ lies along a field of $0.1\\ \\text{T}$. The work to turn it through $60^\\circ$, and the torque needed to hold it there, are",
+     "o": [
+      "$0.173\\ \\text{J}$ and $0.1\\ \\text{N m}$",
+      "$0.1\\ \\text{J}$ and $0.2\\ \\text{N m}$",
+      "$0.1\\ \\text{J}$ and $0.173\\ \\text{N m}$",
+      "$0.2\\ \\text{J}$ and $0.1\\ \\text{N m}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$W=MB(1-\\cos60^\\circ)=0.2\\times0.5=0.1\\ \\text{J}$",
+      "$\\tau=MB\\sin60^\\circ=0.2\\times0.866\\approx0.173\\ \\text{N m}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (M)",
+     "q": "A magnet is turned from the field direction through $60^\\circ$ and, separately, through $90^\\circ$. The ratio of works done is",
+     "o": [
+      "$2:1$",
+      "$1:2$",
+      "$1:\\sqrt3$",
+      "$\\sqrt3:2$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\dfrac{1-\\cos60^\\circ}{1-\\cos90^\\circ}=\\dfrac{0.5}{1}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2017",
+     "q": "The maximum work needed to rotate a magnetic dipole that is aligned with a uniform field $B$ is",
+     "o": [
+      "$MB$",
+      "$2MB$",
+      "$\\dfrac{MB}{2}$",
+      "zero"
+     ],
+     "a": 1,
+     "exp": [
+      "From $0^\\circ$ to $180^\\circ$: $MB(1-(-1))=2MB$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 19 Oct (M)",
+     "q": "A bar magnet is held at right angles to a uniform field. Through what angle must it be turned (towards the field) so that the couple on it becomes half?",
+     "o": [
+      "$60^\\circ$",
+      "$30^\\circ$",
+      "$90^\\circ$",
+      "$45^\\circ$"
+     ],
+     "a": 0,
+     "exp": [
+      "Couple $\\propto\\sin\\theta$: from $\\sin90^\\circ=1$ to $\\sin\\theta=\\tfrac12$ gives $\\theta=30^\\circ$",
+      "So it is turned through $90^\\circ-30^\\circ=60^\\circ$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (M)",
+     "q": "A magnet at $30^\\circ$ to a uniform field experiences torque $\\tau$. At $90^\\circ$ to the field the torque is",
+     "o": [
+      "$\\sqrt3\\tau$",
+      "$\\dfrac\\tau2$",
+      "$\\tau$",
+      "$2\\tau$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\dfrac{\\sin90^\\circ}{\\sin30^\\circ}=2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 2 May (M)",
+     "q": "The magnetic induction in which a magnet oscillates is doubled. Its period becomes",
+     "o": [
+      "$\\dfrac T2$",
+      "$\\dfrac{T}{\\sqrt2}$",
+      "$\\sqrt2T$",
+      "$2T$"
+     ],
+     "a": 1,
+     "exp": [
+      "$T\\propto\\dfrac{1}{\\sqrt B}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (M)",
+     "q": "In a vibration magnetometer the moment of inertia of the magnet is doubled and its magnetic moment is halved. The period becomes",
+     "o": [
+      "$4T$",
+      "$\\dfrac T2$",
+      "$T$",
+      "$2T$"
+     ],
+     "a": 3,
+     "exp": [
+      "$T\\propto\\sqrt{\\dfrac IM}=\\sqrt{\\dfrac{2}{1/2}}=2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2008",
+     "q": "A magnet oscillates with period $T$. It is cut into three equal parts (perpendicular to its length) and the parts are stacked with like poles together. The new period is",
+     "o": [
+      "$T$",
+      "$3T$",
+      "$\\dfrac T3$",
+      "$\\dfrac{T}{\\sqrt3}$"
+     ],
+     "a": 2,
+     "exp": [
+      "Each part: $\\dfrac M3$ and $\\dfrac{I}{27}$ (mass $\\tfrac13$, length $\\tfrac13$)",
+      "Stack: $M$ total, $I_{\\text{total}}=\\dfrac{3I}{27}=\\dfrac I9$",
+      "$T'=T\\sqrt{\\dfrac19}=\\dfrac T3$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (E)",
+     "q": "Two magnets of moments $3M$ and $M$ are tied together and oscillate in a field, first with like poles together, then with unlike poles together. The ratio of periods (like : unlike) is",
+     "o": [
+      "$1:2$",
+      "$\\sqrt2:1$",
+      "$2:1$",
+      "$1:\\sqrt2$"
+     ],
+     "a": 3,
+     "exp": [
+      "Same $I$ both times; $T\\propto\\dfrac{1}{\\sqrt{M_{\\text{net}}}}$",
+      "$\\dfrac{T_1}{T_2}=\\sqrt{\\dfrac{3M-M}{3M+M}}=\\sqrt{\\dfrac12}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "earth",
+   "title": "Earth’s Magnetism",
+   "notes": "<p>The Earth behaves like a huge magnet whose S pole lies near the geographic north. At a place:</p>\n<ul><li><b>Declination</b>: angle between the magnetic and geographic meridians.</li>\n<li><b>Dip (inclination) $\\delta$</b>: angle that the total field makes with the horizontal. $0^\\circ$ at the magnetic equator, $90^\\circ$ at the magnetic poles.</li>\n<li>$B_H=B\\cos\\delta$, $B_V=B\\sin\\delta$, $\\tan\\delta=\\dfrac{B_V}{B_H}$.</li></ul>",
+   "formulas": [
+    [
+     "Components",
+     "B_H=B\\cos\\delta,\\quad B_V=B\\sin\\delta"
+    ],
+    [
+     "Dip",
+     "\\tan\\delta=\\dfrac{B_V}{B_H}"
+    ],
+    [
+     "Total field",
+     "B=\\sqrt{B_H^2+B_V^2}"
+    ]
+   ],
+   "tip": "Dip is 0° at the magnetic equator and 90° at the poles.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2020 · 16 Oct (E)",
+     "q": "The Earth’s total field has the same magnitude at two places where the angles of dip are $30^\\circ$ and $60^\\circ$. The ratio of the horizontal components is",
+     "o": [
+      "$\\sqrt3:1$",
+      "$1:2$",
+      "$1:\\sqrt3$",
+      "$2:1$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\dfrac{B\\cos30^\\circ}{B\\cos60^\\circ}=\\dfrac{\\sqrt3/2}{1/2}=\\sqrt3$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "At a place the horizontal and vertical components of the Earth’s field are equal. The angle of dip is",
+     "o": [
+      "$0^\\circ$",
+      "$30^\\circ$",
+      "$90^\\circ$",
+      "$45^\\circ$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\tan\\delta=1\\Rightarrow\\delta=45^\\circ$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "At the magnetic equator the angle of dip is",
+     "o": [
+      "$0^\\circ$",
+      "$90^\\circ$",
+      "$45^\\circ$",
+      "$60^\\circ$"
+     ],
+     "a": 0,
+     "exp": [
+      "The field is horizontal there, so $B_V=0$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The angle between the magnetic meridian and the geographic meridian at a place is called",
+     "o": [
+      "angle of dip",
+      "magnetic latitude",
+      "inclination",
+      "magnetic declination"
+     ],
+     "a": 3,
+     "exp": [
+      "Declination tells how far a compass needle points away from true north"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "At a place $B_H=0.3\\ \\text{G}$ and the angle of dip is $60^\\circ$. The total field of the Earth there is",
+     "o": [
+      "$0.6\\ \\text{G}$",
+      "$0.15\\ \\text{G}$",
+      "$0.52\\ \\text{G}$",
+      "$0.35\\ \\text{G}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$B=\\dfrac{B_H}{\\cos\\delta}=\\dfrac{0.3}{0.5}=0.6\\ \\text{G}$"
+     ]
+    }
+   ]
+  }
+ ]
+}

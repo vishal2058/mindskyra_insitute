@@ -1,0 +1,437 @@
+{
+ "chapter": "Electromagnetic Waves and Communication System",
+ "math": true,
+ "total": 26,
+ "topics": [
+  {
+   "id": "em-waves",
+   "title": "Electromagnetic Waves & the EM Spectrum",
+   "notes": "<p>An accelerated charge produces <b>electromagnetic waves</b>: oscillating $\\vec E$ and $\\vec B$ fields, perpendicular to each other and to the direction of travel (transverse). They need no medium.</p>\n<ul><li>Speed in vacuum $c=\\dfrac{1}{\\sqrt{\\mu_0\\varepsilon_0}}=3\\times10^8\\ \\text{m/s}$; in a medium $v=\\dfrac{1}{\\sqrt{\\mu\\varepsilon}}$. Also $E_0=cB_0$.</li>\n<li>Maxwell predicted them; <b>Hertz</b> first produced and detected them experimentally.</li>\n<li>Spectrum (increasing frequency): radio → microwave → infrared → visible → ultraviolet → X-rays → γ-rays.</li>\n<li>The <b>ozone layer absorbs ultraviolet</b>. The human body (about 310 K) radiates mainly <b>infrared</b>.</li>\n<li>Sound waves and β-rays are <b>not</b> electromagnetic waves.</li></ul>",
+   "formulas": [
+    [
+     "Speed in vacuum",
+     "c=\\dfrac{1}{\\sqrt{\\mu_0\\varepsilon_0}}"
+    ],
+    [
+     "Speed in a medium",
+     "v=\\dfrac{1}{\\sqrt{\\mu\\varepsilon}}"
+    ],
+    [
+     "Wave relation",
+     "c=f\\lambda"
+    ],
+    [
+     "Field amplitudes",
+     "E_0=cB_0"
+    ]
+   ],
+   "tip": "EM waves need no medium. Order of the spectrum by frequency: Radio, Micro, IR, Visible, UV, X, γ.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2012",
+     "q": "The existence of electromagnetic waves was experimentally confirmed by",
+     "o": [
+      "Faraday",
+      "Marconi",
+      "Maxwell",
+      "Hertz"
+     ],
+     "a": 3,
+     "exp": [
+      "Maxwell predicted them in theory; Hertz produced and detected them in 1887"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2012",
+     "q": "In free space, electromagnetic waves travel with a speed of",
+     "o": [
+      "$3\\times10^{10}\\ \\text{m/s}$",
+      "$3\\times10^6\\ \\text{m/s}$",
+      "$3\\times10^8\\ \\text{m/s}$",
+      "$340\\ \\text{m/s}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$c=\\dfrac{1}{\\sqrt{\\mu_0\\varepsilon_0}}=3\\times10^8\\ \\text{m/s}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2012",
+     "q": "The frequency of radio waves of wavelength $15\\ \\text{m}$ is",
+     "o": [
+      "$20\\ \\text{MHz}$",
+      "$2\\ \\text{MHz}$",
+      "$200\\ \\text{MHz}$",
+      "$45\\ \\text{MHz}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$f=\\dfrac c\\lambda=\\dfrac{3\\times10^8}{15}=2\\times10^7\\ \\text{Hz}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2012",
+     "q": "According to electromagnetic theory, light consists of",
+     "o": [
+      "particles of matter",
+      "only an oscillating electric field",
+      "oscillating electric and magnetic fields",
+      "longitudinal pressure waves"
+     ],
+     "a": 2,
+     "exp": [
+      "Light is an electromagnetic wave: $\\vec E$ and $\\vec B$ oscillating at right angles"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2012",
+     "q": "Electromagnetic waves of wavelength from about $4000\\ \\text{Å}$ to $7000\\ \\text{Å}$ are",
+     "o": [
+      "radio waves",
+      "X-rays",
+      "visible light",
+      "microwaves"
+     ],
+     "a": 2,
+     "exp": [
+      "$400$–$700\\ \\text{nm}$ is the visible band"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2012",
+     "q": "Which of these is <b>not</b> an electromagnetic wave?",
+     "o": [
+      "γ-rays",
+      "infrared rays",
+      "X-rays",
+      "sound waves"
+     ],
+     "a": 3,
+     "exp": [
+      "Sound is a mechanical (longitudinal) wave and needs a medium"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2010",
+     "q": "The ozone layer in the atmosphere absorbs mainly",
+     "o": [
+      "infrared radiation",
+      "radio waves",
+      "visible light",
+      "ultraviolet radiation"
+     ],
+     "a": 3,
+     "exp": [
+      "Ozone shields life on Earth from harmful UV rays"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2008",
+     "q": "The speed of electromagnetic waves in a medium of permeability $\\mu$ and permittivity $\\varepsilon$ is",
+     "o": [
+      "$\\dfrac{\\mu}{\\varepsilon}$",
+      "$\\dfrac{1}{\\sqrt{\\mu\\varepsilon}}$",
+      "$\\sqrt{\\dfrac{\\mu}{\\varepsilon}}$",
+      "$\\sqrt{\\mu\\varepsilon}$"
+     ],
+     "a": 1,
+     "exp": [
+      "Replace $\\mu_0,\\varepsilon_0$ by $\\mu,\\varepsilon$ in $c=\\dfrac1{\\sqrt{\\mu_0\\varepsilon_0}}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2007",
+     "q": "The radiation emitted by the human body lies mainly in the",
+     "o": [
+      "X-ray region",
+      "infrared region",
+      "visible region",
+      "ultraviolet region"
+     ],
+     "a": 1,
+     "exp": [
+      "At about $310\\ \\text{K}$, Wien’s law gives $\\lambda_{\\max}\\approx9\\ \\mu\\text{m}$ — infrared"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (M)",
+     "q": "Which statement about electromagnetic waves is <b>wrong</b>?",
+     "o": [
+      "They are transverse",
+      "$\\vec E$ and $\\vec B$ are perpendicular to each other",
+      "They need a material medium to travel",
+      "They carry energy and momentum"
+     ],
+     "a": 2,
+     "exp": [
+      "EM waves travel through vacuum — that is how sunlight reaches us"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "An EM wave has electric-field amplitude $30\\ \\text{V/m}$ in vacuum. Its magnetic-field amplitude is",
+     "o": [
+      "$10^{-5}\\ \\text{T}$",
+      "$10^{-7}\\ \\text{T}$",
+      "$3\\times10^{-7}\\ \\text{T}$",
+      "$9\\times10^{9}\\ \\text{T}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$B_0=\\dfrac{E_0}{c}=\\dfrac{30}{3\\times10^8}=10^{-7}\\ \\text{T}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "propagation",
+   "title": "Propagation of Radio Waves & the Atmosphere",
+   "notes": "<ul><li><b>Ground wave</b> (up to a few MHz): travels along the Earth’s surface.</li>\n<li><b>Sky wave</b> (about 3–30 MHz): reflected by the <b>ionosphere</b>, which contains ions and free electrons. Above a critical frequency waves pass through.</li>\n<li><b>Space wave / line of sight</b> (above ~40 MHz, TV, satellite): range $d=\\sqrt{2Rh}$ for antenna height $h$.</li>\n<li>The <b>troposphere</b> (lowest layer) contains water vapour and clouds. The D layer absorbs medium-frequency waves in daytime and almost vanishes at night.</li></ul>",
+   "formulas": [
+    [
+     "Line-of-sight range",
+     "d=\\sqrt{2Rh}"
+    ],
+    [
+     "Two antennas",
+     "d=\\sqrt{2Rh_T}+\\sqrt{2Rh_R}"
+    ]
+   ],
+   "tip": "Line-of-sight range grows as $\\sqrt h$, so doubling the height gives only $\\sqrt2$ times the range.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2020 · 15 Oct (E)",
+     "q": "If the height of a TV transmitting antenna is doubled, its line-of-sight range becomes",
+     "o": [
+      "$\\sqrt2$ times",
+      "4 times",
+      "half",
+      "2 times"
+     ],
+     "a": 0,
+     "exp": [
+      "$d=\\sqrt{2Rh}\\propto\\sqrt h$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 14 Oct (E)",
+     "q": "The layer of the atmosphere that contains water vapour is the",
+     "o": [
+      "stratosphere",
+      "troposphere",
+      "mesosphere",
+      "ionosphere"
+     ],
+     "a": 1,
+     "exp": [
+      "Weather — clouds, rain and water vapour — happens in the lowest layer"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 12 Oct (M)",
+     "q": "The ionosphere mainly contains",
+     "o": [
+      "ozone only",
+      "neutral water molecules",
+      "ions and free electrons",
+      "dust particles"
+     ],
+     "a": 2,
+     "exp": [
+      "Solar UV and X-rays ionise the upper atmosphere"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2009",
+     "q": "The waves that are reflected back to the Earth by the ionosphere are",
+     "o": [
+      "sky waves",
+      "microwaves",
+      "space waves",
+      "ground waves"
+     ],
+     "a": 0,
+     "exp": [
+      "Sky waves (about 3–30 MHz) bounce off the ionosphere"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A TV tower is $80\\ \\text{m}$ tall. Taking the Earth’s radius as $6.4\\times10^6\\ \\text{m}$, its range is about",
+     "o": [
+      "$3.2\\ \\text{km}$",
+      "$32\\ \\text{km}$",
+      "$64\\ \\text{km}$",
+      "$16\\ \\text{km}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$d=\\sqrt{2\\times6.4\\times10^6\\times80}=\\sqrt{1.024\\times10^9}=3.2\\times10^4\\ \\text{m}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "communication",
+   "title": "Communication System & Modulation",
+   "notes": "<p>Basic blocks: <b>transmitter</b> → <b>channel</b> (medium) → <b>receiver</b>. A <b>repeater</b> (receiver + amplifier + transmitter) extends the range.</p>\n<ul><li><b>Modulation</b>: superimposing a low-frequency message on a high-frequency carrier, so that antennas can be small and signals from different stations do not mix.</li>\n<li><b>AM:</b> carrier amplitude varies; modulation index $m=\\dfrac{A_m}{A_c}$, kept $\\le1$ to avoid distortion. Side bands at $f_c\\pm f_m$.</li>\n<li><b>FM:</b> carrier frequency varies; amplitude constant, so it is less affected by noise.</li>\n<li>A <b>modem</b> modulates and demodulates; optical fibres give huge bandwidth with low loss.</li></ul>",
+   "formulas": [
+    [
+     "Modulation index",
+     "m=\\dfrac{A_m}{A_c}"
+    ],
+    [
+     "Side bands",
+     "f_{\\text{USB}}=f_c+f_m,\\quad f_{\\text{LSB}}=f_c-f_m"
+    ],
+    [
+     "Bandwidth (AM)",
+     "2f_m"
+    ]
+   ],
+   "tip": "AM side bands: $f_c\\pm f_m$; keep $m\\le1$. FM has constant amplitude.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2017",
+     "q": "Superimposing a low-frequency signal on a high-frequency wave is called",
+     "o": [
+      "modulation",
+      "demodulation",
+      "amplification",
+      "rectification"
+     ],
+     "a": 0,
+     "exp": [
+      "The carrier ‘carries’ the message"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (M)",
+     "q": "Modulation is needed mainly because",
+     "o": [
+      "low-frequency signals need impractically long antennas and would mix with one another",
+      "it removes all noise",
+      "carrier waves cannot travel in air",
+      "it increases the speed of the signal"
+     ],
+     "a": 0,
+     "exp": [
+      "Antenna length must be comparable to the wavelength — for audio that is many kilometres"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 19 Oct (E)",
+     "q": "A carrier wave of peak voltage $16\\ \\text{V}$ is amplitude modulated with index $0.5$. The peak voltage of the modulating signal is",
+     "o": [
+      "$8\\ \\text{V}$",
+      "$16\\ \\text{V}$",
+      "$32\\ \\text{V}$",
+      "$4\\ \\text{V}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$A_m=mA_c=0.5\\times16=8\\ \\text{V}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 13 Oct (M)",
+     "q": "A $3\\ \\text{kHz}$ signal amplitude-modulates a $1\\ \\text{MHz}$ carrier. The side-band frequencies are",
+     "o": [
+      "$1\\ \\text{MHz}$ and $3\\ \\text{kHz}$",
+      "$1003\\ \\text{kHz}$ and $997\\ \\text{kHz}$",
+      "$1006\\ \\text{kHz}$ and $994\\ \\text{kHz}$",
+      "$1003\\ \\text{kHz}$ and $1000\\ \\text{kHz}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$f_c\\pm f_m=1000\\pm3\\ \\text{kHz}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2019 · 3 May (M)",
+     "q": "In amplitude modulation the ratio of message amplitude to carrier amplitude is kept at or below one to",
+     "o": [
+      "reduce antenna size",
+      "avoid distortion",
+      "increase the carrier frequency",
+      "increase bandwidth"
+     ],
+     "a": 1,
+     "exp": [
+      "With $m>1$ the envelope folds over (over-modulation) and the message is distorted"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2019 · 2 May (E)",
+     "q": "In a frequency-modulated wave,",
+     "o": [
+      "both amplitude and frequency stay constant",
+      "the frequency stays constant while the amplitude varies",
+      "the phase stays constant and the amplitude varies",
+      "the amplitude stays constant while the frequency varies"
+     ],
+     "a": 3,
+     "exp": [
+      "FM changes carrier frequency with the message; amplitude noise can be clipped off"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 16 Oct (E)",
+     "q": "A device used to extend the range of a communication system is a",
+     "o": [
+      "transducer",
+      "rectifier",
+      "repeater",
+      "modem"
+     ],
+     "a": 2,
+     "exp": [
+      "A repeater receives, amplifies and re-transmits the signal"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 19 Oct (M)",
+     "q": "A modem is used to",
+     "o": [
+      "only rectify signals",
+      "modulate and demodulate signals",
+      "only amplify signals",
+      "store data"
+     ],
+     "a": 1,
+     "exp": [
+      "MOdulator + DEModulator"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2008",
+     "q": "An advantage of optical-fibre communication is",
+     "o": [
+      "it is affected by electrical interference",
+      "very large bandwidth with low signal loss",
+      "it works only over short distances",
+      "it needs no light source"
+     ],
+     "a": 1,
+     "exp": [
+      "Light has very high frequency, giving huge bandwidth; glass fibres are immune to electrical noise"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2011",
+     "q": "In radio communication the channel is the",
+     "o": [
+      "loudspeaker",
+      "modulator",
+      "free space between transmitter and receiver",
+      "microphone"
+     ],
+     "a": 2,
+     "exp": [
+      "The channel is the medium through which the signal travels"
+     ]
+    }
+   ]
+  }
+ ]
+}

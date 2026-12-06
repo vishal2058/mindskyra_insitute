@@ -293,7 +293,7 @@ def build_practice(c, s, ch, ready, idx):
       <div><b><span>2</span>Revise formulas</b><p>Every formula used in the questions, in one place.</p></div>
       <div><b><span>3</span>Solve the PYQs</b><p>Tap an option. You’ll see the right answer and why, instantly.</p></div>
     </div>
-    <p class="honest"><b>About these questions:</b> MHT-CET is an online exam and official papers are not published. These questions are rebuilt from student-reported (memory-based) papers of the session shown on each card, solved and checked by our teachers. Numbers may differ slightly from the actual shift; cards marked “Practice” are extra questions in the same pattern.</p>
+    <p class="honest"><b>About these questions:</b> MHT-CET is an online exam and official papers are not published. These questions are rebuilt from student-reported (memory-based) papers of the session shown on each card, solved and checked by our teachers. Numbers may differ slightly from the actual shift; cards marked “Practice” are extra questions in the same pattern.</p>''' + (f'\n    <p class="honest"><b>Syllabus note:</b> {E(ch["note"])}</p>' if ch.get('note') else '') + f'''
     <div class="empty-m">🎉 No mistakes to show right now. Answer some questions, or turn off “Only my mistakes”.</div>
     {secs}
     <section class="result" id="result"><h2>Your result</h2><div class="big" id="resBig">0 / {total}</div><p id="resMsg"></p><div class="rows" id="resRows"></div></section>

@@ -1,0 +1,526 @@
+{
+ "chapter": "Mechanical Properties of Solids",
+ "math": true,
+ "total": 30,
+ "topics": [
+  {
+   "id": "stress-strain",
+   "title": "Stress, Strain & Hooke’s Law",
+   "notes": "<p><b>Stress</b> $=\\dfrac{F}{A}$ (N/m²) — restoring force per unit area. <b>Strain</b> $=\\dfrac{\\Delta L}{L}$ (no unit).</p>\n<p><b>Hooke’s law:</b> within the elastic limit, stress $\\propto$ strain. The constant $\\dfrac{\\text{stress}}{\\text{strain}}$ is the <b>modulus of elasticity</b>.</p>\n<ul><li>Longitudinal → Young’s modulus $Y$; volume → bulk modulus $K$; shape → modulus of rigidity $\\eta$.</li>\n<li>A body that regains its shape more completely is <b>more elastic</b> — steel is more elastic than rubber. A perfectly rigid body has infinite $Y$.</li>\n<li>Breaking force $\\propto$ area: $F_{\\text{break}}=\\sigma_{\\text{break}}\\times A$.</li></ul>",
+   "formulas": [
+    [
+     "Stress",
+     "\\sigma=\\dfrac FA"
+    ],
+    [
+     "Strain",
+     "\\varepsilon=\\dfrac{\\Delta L}{L}"
+    ],
+    [
+     "Hooke’s law",
+     "\\dfrac{\\text{stress}}{\\text{strain}}=\\text{constant}"
+    ]
+   ],
+   "tip": "Stress depends on area; breaking stress depends only on the material.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2007",
+     "q": "Within the elastic limit, the ratio of stress to strain is called",
+     "o": [
+      "Poisson’s ratio",
+      "modulus of elasticity",
+      "breaking stress",
+      "elastic fatigue"
+     ],
+     "a": 1,
+     "exp": [
+      "Hooke’s law: stress $\\propto$ strain; the constant of proportionality is the modulus"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 16 Oct (E)",
+     "q": "Two wires of the same material have radii $r$ and $2r$ and carry the same load. The ratio of their stresses is",
+     "o": [
+      "$2:1$",
+      "$1:4$",
+      "$4:1$",
+      "$1:2$"
+     ],
+     "a": 2,
+     "exp": [
+      "Stress $=\\dfrac{F}{\\pi r^2}\\propto\\dfrac1{r^2}$: $\\dfrac{(2r)^2}{r^2}=4$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 13 Oct (E)",
+     "q": "A wire breaks under a load $F$. Another wire of the same material with double the radius breaks under",
+     "o": [
+      "$4F$",
+      "$\\dfrac F2$",
+      "$F$",
+      "$2F$"
+     ],
+     "a": 0,
+     "exp": [
+      "Breaking stress is a property of the material: $F\\propto A\\propto r^2$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which is more elastic?",
+     "o": [
+      "rubber",
+      "clay",
+      "wax",
+      "steel"
+     ],
+     "a": 3,
+     "exp": [
+      "Steel needs a much larger stress for the same strain — a larger modulus means more elastic"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The Young’s modulus of a perfectly rigid body is",
+     "o": [
+      "$1$",
+      "equal to its bulk modulus",
+      "zero",
+      "infinite"
+     ],
+     "a": 3,
+     "exp": [
+      "No strain for any stress: $Y=\\dfrac{\\text{stress}}{0}\\to\\infty$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "youngs-modulus",
+   "title": "Young’s Modulus & Extension of Wires",
+   "notes": "<p>$Y=\\dfrac{FL}{A\\,\\Delta L}$, so the extension is $\\Delta L=\\dfrac{FL}{AY}=\\dfrac{FL}{\\pi r^2Y}$.</p>\n<ul><li>Same material and load: $\\Delta L\\propto\\dfrac{L}{r^2}$.</li>\n<li>Same volume: $A=\\dfrac VL$, so $\\Delta L\\propto L^2$.</li>\n<li>Elongation of a rod under its own weight: $\\Delta L=\\dfrac{\\rho gL^2}{2Y}$.</li>\n<li>Searle’s method measures $Y$ of a wire in the lab.</li></ul>",
+   "formulas": [
+    [
+     "Young’s modulus",
+     "Y=\\dfrac{FL}{A\\,\\Delta L}"
+    ],
+    [
+     "Extension",
+     "\\Delta L=\\dfrac{FL}{\\pi r^2Y}"
+    ],
+    [
+     "Own weight",
+     "\\Delta L=\\dfrac{\\rho gL^2}{2Y}"
+    ]
+   ],
+   "tip": "For the same material and load, extension $\\propto L/r^2$; for the same volume, extension $\\propto L^2$.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2020 · 12 Oct (M)",
+     "q": "For wires of the same material under the same load, the extension is proportional to",
+     "o": [
+      "$\\dfrac{r^2}{L}$",
+      "$\\dfrac{L}{r^2}$",
+      "$\\dfrac{L^2}{r}$",
+      "$Lr^2$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\Delta L=\\dfrac{FL}{\\pi r^2Y}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (M)",
+     "q": "Two wires of the same material have lengths in the ratio $1:2$ and radii in the ratio $2:1$. Under the same force, the ratio of their extensions is",
+     "o": [
+      "$1:8$",
+      "$2:1$",
+      "$1:4$",
+      "$8:1$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\dfrac{\\Delta L_1}{\\Delta L_2}=\\dfrac{L_1}{L_2}\\cdot\\dfrac{r_2^2}{r_1^2}=\\dfrac12\\times\\dfrac14=\\dfrac18$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2019 · 3 May (M)",
+     "q": "A wire stretches by $\\Delta L$ under a load. Another wire of the same material with double the length and double the radius, under the same load, stretches by",
+     "o": [
+      "$2\\Delta L$",
+      "$\\dfrac{\\Delta L}{2}$",
+      "$\\Delta L$",
+      "$\\dfrac{\\Delta L}{4}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\Delta L\\propto\\dfrac{L}{r^2}=\\dfrac{2}{4}=\\dfrac12$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 16 Oct (M)",
+     "q": "Two rods of the same material and equal volume have lengths in the ratio $1:2$. Under equal forces, their extensions are in the ratio",
+     "o": [
+      "$1:4$",
+      "$2:1$",
+      "$4:1$",
+      "$1:2$"
+     ],
+     "a": 0,
+     "exp": [
+      "Same volume: $A=\\dfrac VL$, so $\\Delta L=\\dfrac{FL^2}{VY}\\propto L^2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2018",
+     "q": "A metal bar of length $1\\ \\text{m}$ and area $10^{-4}\\ \\text{m}^2$ ($Y=10^{11}\\ \\text{N/m}^2$) is compressed by a force of $10^4\\ \\text{N}$. Its length decreases by",
+     "o": [
+      "$0.1\\ \\text{mm}$",
+      "$0.01\\ \\text{mm}$",
+      "$10\\ \\text{mm}$",
+      "$1\\ \\text{mm}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\Delta L=\\dfrac{FL}{AY}=\\dfrac{10^4\\times1}{10^{-4}\\times10^{11}}=10^{-3}\\ \\text{m}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2009",
+     "q": "An aluminium wire ($Y=7\\times10^{10}\\ \\text{N/m}^2$) of diameter $1\\ \\text{mm}$ stretches by some amount under a load. A copper wire ($Y=11\\times10^{10}\\ \\text{N/m}^2$) of the same length gives the same elongation under the same load if its diameter is about",
+     "o": [
+      "$1.25\\ \\text{mm}$",
+      "$0.8\\ \\text{mm}$",
+      "$1.6\\ \\text{mm}$",
+      "$0.64\\ \\text{mm}$"
+     ],
+     "a": 1,
+     "exp": [
+      "Same $\\Delta L$: $d^2Y=$ constant",
+      "$d_{\\text{Cu}}=1\\times\\sqrt{\\dfrac{7}{11}}\\approx0.8\\ \\text{mm}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2009",
+     "q": "A string has length $L_1$ under tension $T_1$ and length $L_2$ under tension $T_2$. Its natural length is",
+     "o": [
+      "$\\dfrac{L_1T_2+L_2T_1}{T_1+T_2}$",
+      "$\\dfrac{L_1T_2-L_2T_1}{T_2-T_1}$",
+      "$\\dfrac{L_1T_1-L_2T_2}{T_1-T_2}$",
+      "$\\dfrac{L_1+L_2}{2}$"
+     ],
+     "a": 1,
+     "exp": [
+      "Extension $\\propto$ tension: $L_1=L+kT_1$, $L_2=L+kT_2$",
+      "Eliminate $k$: $L=\\dfrac{L_1T_2-L_2T_1}{T_2-T_1}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2011",
+     "q": "Load–extension graphs are drawn for four wires of the same material and length but different thickness. The thinnest wire has the line with",
+     "o": [
+      "zero slope",
+      "the same slope as the others",
+      "the smallest extension for a given load",
+      "the greatest extension for a given load"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\Delta L\\propto\\dfrac{1}{r^2}$, so the thinnest wire stretches most"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 19 Oct (M)",
+     "q": "A uniform rod of density $\\rho$ and length $L$ hangs from one end. Its elongation due to its own weight is",
+     "o": [
+      "$\\dfrac{\\rho gL}{2Y}$",
+      "$\\dfrac{\\rho gL^2}{Y}$",
+      "$\\dfrac{2\\rho gL^2}{Y}$",
+      "$\\dfrac{\\rho gL^2}{2Y}$"
+     ],
+     "a": 3,
+     "exp": [
+      "The weight acts effectively at the middle: tension grows from 0 at the bottom to $\\rho gAL$ at the top",
+      "Average gives $\\Delta L=\\dfrac{(\\rho gAL)L}{2AY}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 12 Oct (E)",
+     "q": "In Searle’s experiment, a load of $2\\ \\text{kg}$ stretches a wire of area $10^{-6}\\ \\text{m}^2$ ($Y=2\\times10^{11}\\ \\text{N/m}^2$) by $0.2\\ \\text{mm}$. The original length of the wire is ($g=10\\ \\text{m/s}^2$)",
+     "o": [
+      "$0.5\\ \\text{m}$",
+      "$1\\ \\text{m}$",
+      "$2\\ \\text{m}$",
+      "$4\\ \\text{m}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$L=\\dfrac{YA\\,\\Delta L}{F}=\\dfrac{2\\times10^{11}\\times10^{-6}\\times2\\times10^{-4}}{20}=2\\ \\text{m}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 15 Oct (E)",
+     "q": "A lift of mass $1000\\ \\text{kg}$ can accelerate upward at $2\\ \\text{m/s}^2$. If its rope may safely carry a stress of $1.5\\times10^8\\ \\text{N/m}^2$, the minimum rope diameter is about ($g=10\\ \\text{m/s}^2$)",
+     "o": [
+      "$2\\ \\text{cm}$",
+      "$0.5\\ \\text{cm}$",
+      "$0.1\\ \\text{cm}$",
+      "$1\\ \\text{cm}$"
+     ],
+     "a": 3,
+     "exp": [
+      "Tension $=m(g+a)=1000\\times12=1.2\\times10^4\\ \\text{N}$",
+      "$A=\\dfrac{1.2\\times10^4}{1.5\\times10^8}=8\\times10^{-5}\\ \\text{m}^2$",
+      "$d=\\sqrt{\\dfrac{4A}{\\pi}}\\approx1.0\\times10^{-2}\\ \\text{m}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bulk-shear",
+   "title": "Bulk Modulus, Rigidity & Poisson’s Ratio",
+   "notes": "<ul><li>Bulk modulus $K=\\dfrac{-P}{\\Delta V/V}$; compressibility $=\\dfrac1K$. Under pressure, density rises: $\\dfrac{\\Delta\\rho}{\\rho}=\\dfrac PK$.</li>\n<li>Modulus of rigidity $\\eta=\\dfrac{F/A}{\\theta}$ (shear strain $\\theta$).</li>\n<li>Poisson’s ratio $\\sigma=\\dfrac{\\text{lateral strain}}{\\text{longitudinal strain}}$; theoretically $-1<\\sigma<0.5$.</li>\n<li>Relations: $Y=2\\eta(1+\\sigma)=3K(1-2\\sigma)$.</li></ul>",
+   "formulas": [
+    [
+     "Bulk modulus",
+     "K=\\dfrac{P}{\\Delta V/V}"
+    ],
+    [
+     "Density change",
+     "\\dfrac{\\Delta\\rho}{\\rho}=\\dfrac PK"
+    ],
+    [
+     "Rigidity",
+     "\\eta=\\dfrac{F/A}{\\theta}"
+    ],
+    [
+     "Relations",
+     "Y=2\\eta(1+\\sigma)=3K(1-2\\sigma)"
+    ]
+   ],
+   "tip": "Remember the range of Poisson’s ratio: between $-1$ and $0.5$.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2020 · 19 Oct (E)",
+     "q": "$100\\ \\text{mL}$ of water ($K=2\\times10^9\\ \\text{N/m}^2$) is subjected to a pressure of $10^7\\ \\text{N/m}^2$. Its volume decreases by",
+     "o": [
+      "$2\\ \\text{mL}$",
+      "$5\\ \\text{mL}$",
+      "$0.5\\ \\text{mL}$",
+      "$0.05\\ \\text{mL}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\Delta V=\\dfrac{VP}{K}=\\dfrac{100\\times10^7}{2\\times10^9}=0.5\\ \\text{mL}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2010",
+     "q": "The pressure needed to reduce the volume of a liquid ($K=2\\times10^9\\ \\text{N/m}^2$) by $1\\%$ is",
+     "o": [
+      "$2\\times10^{11}\\ \\text{N/m}^2$",
+      "$2\\times10^9\\ \\text{N/m}^2$",
+      "$2\\times10^5\\ \\text{N/m}^2$",
+      "$2\\times10^7\\ \\text{N/m}^2$"
+     ],
+     "a": 3,
+     "exp": [
+      "$P=K\\dfrac{\\Delta V}{V}=2\\times10^9\\times0.01$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 15 Oct (M)",
+     "q": "A rubber ball ($K=9.8\\times10^8\\ \\text{N/m}^2$) is taken down into the sea until its volume decreases by $0.1\\%$. The depth is ($\\rho=1000\\ \\text{kg/m}^3$, $g=9.8\\ \\text{m/s}^2$)",
+     "o": [
+      "$1000\\ \\text{m}$",
+      "$10\\ \\text{m}$",
+      "$1\\ \\text{m}$",
+      "$100\\ \\text{m}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$P=K\\times0.001=9.8\\times10^5\\ \\text{Pa}$",
+      "$h=\\dfrac{P}{\\rho g}=\\dfrac{9.8\\times10^5}{9800}=100\\ \\text{m}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 16 Oct (M)",
+     "q": "A metal ($K=10^{11}\\ \\text{N/m}^2$) is put under an extra pressure of $10^8\\ \\text{N/m}^2$. Its density increases by",
+     "o": [
+      "$0.1\\%$",
+      "$1\\%$",
+      "$0.01\\%$",
+      "$10\\%$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\dfrac{\\Delta\\rho}{\\rho}=\\dfrac PK=10^{-3}=0.1\\%$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2019 · 3 May (M)",
+     "q": "Which value of Poisson’s ratio is <b>not</b> possible?",
+     "o": [
+      "$0.45$",
+      "$0.3$",
+      "$0.8$",
+      "$0.1$"
+     ],
+     "a": 2,
+     "exp": [
+      "Theory limits it to $-1<\\sigma<0.5$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2009",
+     "q": "For a material, Young’s modulus is $2.4$ times its modulus of rigidity. Its Poisson’s ratio is",
+     "o": [
+      "$0.2$",
+      "$1.2$",
+      "$0.1$",
+      "$0.4$"
+     ],
+     "a": 0,
+     "exp": [
+      "$Y=2\\eta(1+\\sigma)\\Rightarrow2.4=2(1+\\sigma)\\Rightarrow\\sigma=0.2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2010",
+     "q": "Which relation between the elastic constants is correct?",
+     "o": [
+      "$Y=3K(1+2\\sigma)$",
+      "$K=3Y(1-2\\sigma)$",
+      "$Y=2\\eta(1-\\sigma)$",
+      "$Y=3K(1-2\\sigma)$"
+     ],
+     "a": 3,
+     "exp": [
+      "Standard relations: $Y=3K(1-2\\sigma)=2\\eta(1+\\sigma)$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A cube of side $10\\ \\text{cm}$ has its top face pushed sideways by $0.01\\ \\text{cm}$ relative to the bottom by a tangential force. The shear strain is",
+     "o": [
+      "$10^{-3}$",
+      "$10^{-2}$",
+      "$0.1$",
+      "$10^{-4}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\theta=\\dfrac{\\text{displacement}}{\\text{height}}=\\dfrac{0.01}{10}=10^{-3}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "energy-thermal",
+   "title": "Elastic Energy & Thermal Stress",
+   "notes": "<ul><li>Work done in stretching $=$ energy stored $=\\tfrac12F\\,\\Delta L$.</li>\n<li>Energy per unit volume $u=\\tfrac12\\,\\text{stress}\\times\\text{strain}=\\dfrac{\\text{stress}^2}{2Y}$.</li>\n<li>For a given load, $W=\\dfrac{F^2L}{2AY}\\propto\\dfrac{L}{r^2}$.</li>\n<li><b>Thermal stress:</b> a rod held between rigid supports and heated (or a wire cooled) develops stress $Y\\alpha\\Delta T$ and force $YA\\alpha\\Delta T$.</li></ul>",
+   "formulas": [
+    [
+     "Work done",
+     "W=\\tfrac12F\\,\\Delta L"
+    ],
+    [
+     "Energy density",
+     "u=\\tfrac12\\,\\sigma\\varepsilon=\\dfrac{\\sigma^2}{2Y}"
+    ],
+    [
+     "Thermal stress",
+     "\\sigma=Y\\alpha\\,\\Delta T,\\quad F=YA\\alpha\\,\\Delta T"
+    ]
+   ],
+   "tip": "Thermal stress $=Y\\alpha\\Delta T$ — it does not depend on the length of the rod.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2020 · 12 Oct (E)",
+     "q": "The elastic potential energy stored per unit volume of a stretched wire is",
+     "o": [
+      "$2\\times\\text{stress}\\times\\text{strain}$",
+      "$\\tfrac12\\times\\text{stress}\\times\\text{strain}$",
+      "$\\dfrac{\\text{stress}}{\\text{strain}}$",
+      "$\\text{stress}\\times\\text{strain}$"
+     ],
+     "a": 1,
+     "exp": [
+      "Energy $=\\tfrac12F\\Delta L$; divide by $AL$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (E)",
+     "q": "A wire ($Y=2\\times10^{11}\\ \\text{N/m}^2$) is under a stress of $2\\times10^8\\ \\text{N/m}^2$. The energy density stored is",
+     "o": [
+      "$2\\times10^5\\ \\text{J/m}^3$",
+      "$10^5\\ \\text{J/m}^3$",
+      "$10^{3}\\ \\text{J/m}^3$",
+      "$4\\times10^{5}\\ \\text{J/m}^3$"
+     ],
+     "a": 1,
+     "exp": [
+      "$u=\\dfrac{\\sigma^2}{2Y}=\\dfrac{4\\times10^{16}}{4\\times10^{11}}=10^5\\ \\text{J/m}^3$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 19 Oct (E)",
+     "q": "A wire of length $1\\ \\text{m}$, area $10^{-6}\\ \\text{m}^2$ and $Y=2\\times10^{11}\\ \\text{N/m}^2$ is stretched by $1\\ \\text{mm}$. The work done is",
+     "o": [
+      "$1\\ \\text{J}$",
+      "$0.01\\ \\text{J}$",
+      "$0.1\\ \\text{J}$",
+      "$0.2\\ \\text{J}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$F=\\dfrac{YA\\Delta L}{L}=200\\ \\text{N}$",
+      "$W=\\tfrac12\\times200\\times10^{-3}=0.1\\ \\text{J}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2019 · 2 May (M)",
+     "q": "Under the same load, a wire of the same material but half the length and double the radius stores energy (compared with the original)",
+     "o": [
+      "$8$ times",
+      "$\\dfrac14$ times",
+      "$\\dfrac12$ times",
+      "$\\dfrac18$ times"
+     ],
+     "a": 3,
+     "exp": [
+      "$W=\\dfrac{F^2L}{2AY}\\propto\\dfrac{L}{r^2}=\\dfrac{1/2}{4}=\\dfrac18$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 15 Oct (M)",
+     "q": "A steel wire ($Y=2\\times10^{11}\\ \\text{N/m}^2$, $A=10^{-6}\\ \\text{m}^2$, $\\alpha=1.2\\times10^{-5}\\ /^\\circ\\text{C}$) is held taut between rigid supports and cooled by $20^\\circ\\text{C}$. The increase in tension is",
+     "o": [
+      "$48\\ \\text{N}$",
+      "$24\\ \\text{N}$",
+      "$4.8\\ \\text{N}$",
+      "$96\\ \\text{N}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$F=YA\\alpha\\Delta T=2\\times10^{11}\\times10^{-6}\\times1.2\\times10^{-5}\\times20=48\\ \\text{N}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 13 Oct (E)",
+     "q": "A rod ($Y=10^{11}\\ \\text{N/m}^2$, $\\alpha=10^{-5}\\ /^\\circ\\text{C}$) is heated through $100^\\circ\\text{C}$. The stress needed to stop it from expanding is",
+     "o": [
+      "$10^7\\ \\text{N/m}^2$",
+      "$10^6\\ \\text{N/m}^2$",
+      "$10^{10}\\ \\text{N/m}^2$",
+      "$10^8\\ \\text{N/m}^2$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\sigma=Y\\alpha\\Delta T=10^{11}\\times10^{-5}\\times100=10^8\\ \\text{N/m}^2$"
+     ]
+    }
+   ]
+  }
+ ]
+}

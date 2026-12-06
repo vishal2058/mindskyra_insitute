@@ -1,0 +1,400 @@
+{
+ "chapter": "Electric Current Through Conductors",
+ "math": true,
+ "total": 21,
+ "topics": [
+  {
+   "id": "current-drift",
+   "title": "Electric Current, Drift Velocity & Current Density",
+   "notes": "<p>Current $I=\\dfrac{q}{t}=\\dfrac{ne}{t}$ (ampere). In a conductor, free electrons drift slowly against the field:</p>\n<ul><li>$I=nAev_d$, where $n$ is the free-electron density and $v_d$ the drift velocity (about $10^{-4}\\ \\text{m/s}$).</li>\n<li>Current density $J=\\dfrac IA=nev_d$ (A/m²). Mobility $\\mu=\\dfrac{v_d}{E}$.</li>\n<li>For a wire of varying thickness, $I$ is the same everywhere, so $v_d\\propto\\dfrac1A$.</li></ul>",
+   "formulas": [
+    [
+     "Current",
+     "I=\\dfrac qt=\\dfrac{Ne}{t}"
+    ],
+    [
+     "Drift velocity",
+     "I=nAe\\,v_d"
+    ],
+    [
+     "Current density",
+     "J=\\dfrac IA=nev_d"
+    ],
+    [
+     "Mobility",
+     "\\mu=\\dfrac{v_d}{E}"
+    ]
+   ],
+   "tip": "Drift speed is tiny (~$10^{-4}$ m/s), yet bulbs light instantly because the field travels at nearly the speed of light.",
+   "qs": [
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$2\\times10^{20}$ electrons pass a cross-section of a wire in $16\\ \\text{s}$. The current is",
+     "o": [
+      "$3.2\\ \\text{A}$",
+      "$2\\ \\text{A}$",
+      "$20\\ \\text{A}$",
+      "$0.2\\ \\text{A}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$I=\\dfrac{Ne}{t}=\\dfrac{2\\times10^{20}\\times1.6\\times10^{-19}}{16}=2\\ \\text{A}$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A wire of area $10^{-6}\\ \\text{m}^2$ with $10^{29}$ free electrons per $\\text{m}^3$ carries $1.6\\ \\text{A}$. The drift velocity is",
+     "o": [
+      "$10^{-4}\\ \\text{m/s}$",
+      "$1\\ \\text{m/s}$",
+      "$10^{-6}\\ \\text{m/s}$",
+      "$10^{-2}\\ \\text{m/s}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$v_d=\\dfrac{I}{nAe}=\\dfrac{1.6}{10^{29}\\times10^{-6}\\times1.6\\times10^{-19}}=10^{-4}\\ \\text{m/s}$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A wire has a thick end and a thin end. Compared with the thick end, at the thin end",
+     "o": [
+      "both current and drift velocity are smaller",
+      "the current is the same but the drift velocity is greater",
+      "the drift velocity is smaller",
+      "the current is greater"
+     ],
+     "a": 1,
+     "exp": [
+      "Charge is conserved, so $I$ is the same",
+      "$v_d=\\dfrac{I}{nAe}$ rises where $A$ is smaller"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A current of $5\\ \\text{A}$ flows through a wire of area $2.5\\times10^{-6}\\ \\text{m}^2$. The current density is",
+     "o": [
+      "$1.25\\times10^{-5}\\ \\text{A/m}^2$",
+      "$2\\times10^{5}\\ \\text{A/m}^2$",
+      "$5\\times10^{6}\\ \\text{A/m}^2$",
+      "$2\\times10^6\\ \\text{A/m}^2$"
+     ],
+     "a": 3,
+     "exp": [
+      "$J=\\dfrac IA=\\dfrac{5}{2.5\\times10^{-6}}=2\\times10^6\\ \\text{A/m}^2$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ohm-resistivity",
+   "title": "Ohm’s Law, Resistance & Resistivity",
+   "notes": "<p><b>Ohm’s law:</b> at constant temperature $V=IR$. Devices like diodes and thermistors do <b>not</b> obey it (non-ohmic).</p>\n<ul><li>$R=\\dfrac{\\rho L}{A}$. Resistivity $\\rho$ depends only on the material and temperature, not on size.</li>\n<li>A wire stretched to $n$ times its length (same volume): $R'=n^2R$.</li>\n<li>Temperature: $R_T=R_0(1+\\alpha\\,\\Delta T)$. Metals: $\\alpha>0$. Semiconductors and NTC thermistors: resistance falls with temperature.</li>\n<li><b>Superconductors</b> have zero resistance below a critical temperature.</li></ul>",
+   "formulas": [
+    [
+     "Ohm’s law",
+     "V=IR"
+    ],
+    [
+     "Resistance",
+     "R=\\dfrac{\\rho L}{A}"
+    ],
+    [
+     "Stretched wire",
+     "R'=n^2R"
+    ],
+    [
+     "Temperature",
+     "R_T=R_0(1+\\alpha\\,\\Delta T)"
+    ]
+   ],
+   "tip": "Stretching to $n$ times the length multiplies resistance by $n^2$.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "Which statement about a thermistor is <b>wrong</b>?",
+     "o": [
+      "Its resistance does not depend on temperature",
+      "It is a heat-sensitive resistor",
+      "It can be used to measure temperature",
+      "The resistance of an NTC thermistor falls as temperature rises"
+     ],
+     "a": 0,
+     "exp": [
+      "A thermistor is built precisely so that its resistance changes strongly with temperature"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (M)",
+     "q": "For a semiconductor, as temperature increases the resistivity",
+     "o": [
+      "first increases, then decreases",
+      "increases linearly",
+      "stays constant",
+      "decreases"
+     ],
+     "a": 3,
+     "exp": [
+      "More charge carriers are freed at higher temperature"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A wire of resistance $R$ is stretched uniformly to twice its length. Its new resistance is",
+     "o": [
+      "$4R$",
+      "$\\dfrac R2$",
+      "$2R$",
+      "$R$"
+     ],
+     "a": 0,
+     "exp": [
+      "Volume constant: $A$ halves while $L$ doubles",
+      "$R\\propto\\dfrac LA$ rises $2\\times2=4$ times"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The resistivity of a wire depends on",
+     "o": [
+      "its length",
+      "its area of cross-section",
+      "its length and area",
+      "its material and temperature"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\rho$ is a property of the material; $R$ depends on the dimensions"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A coil has resistance $10\\ \\Omega$ at $0^\\circ\\text{C}$ and temperature coefficient $0.004\\ /^\\circ\\text{C}$. Its resistance at $100^\\circ\\text{C}$ is",
+     "o": [
+      "$4\\ \\Omega$",
+      "$40\\ \\Omega$",
+      "$14\\ \\Omega$",
+      "$10.4\\ \\Omega$"
+     ],
+     "a": 2,
+     "exp": [
+      "$R=10(1+0.004\\times100)=14\\ \\Omega$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which device does <b>not</b> obey Ohm’s law?",
+     "o": [
+      "copper wire at constant temperature",
+      "nichrome heating coil at constant temperature",
+      "p-n junction diode",
+      "carbon resistor at constant temperature"
+     ],
+     "a": 2,
+     "exp": [
+      "A diode’s $V$–$I$ graph is not a straight line, and it conducts in one direction only"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Below its critical temperature a superconductor has",
+     "o": [
+      "negative resistance",
+      "the same resistance as copper",
+      "zero resistance",
+      "infinite resistance"
+     ],
+     "a": 2,
+     "exp": [
+      "Superconductivity: resistance drops suddenly to zero below $T_c$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "colour-code",
+   "title": "Colour Code of Carbon Resistors",
+   "notes": "<p>Bands 1 and 2 are digits, band 3 is the multiplier ($\\times10^n$), band 4 is the tolerance.</p>\n<p><b>Black 0, Brown 1, Red 2, Orange 3, Yellow 4, Green 5, Blue 6, Violet 7, Grey 8, White 9.</b> Tolerance: Gold $5\\%$, Silver $10\\%$, none $20\\%$.</p>\n<p>Memory aid: <i>B B ROY of Great Britain had a Very Good Wife.</i> In series, absolute tolerances add.</p>",
+   "formulas": [
+    [
+     "Value",
+     "R=(\\text{digit}_1\\,\\text{digit}_2)\\times10^{\\,\\text{band}_3}"
+    ],
+    [
+     "Series tolerance",
+     "\\Delta R=\\Delta R_1+\\Delta R_2"
+    ]
+   ],
+   "tip": "Third band = number of zeros. Gold 5%, silver 10%.",
+   "qs": [
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A carbon resistor has bands brown, black, red, gold. Its value is",
+     "o": [
+      "$10\\ \\Omega\\pm5\\%$",
+      "$100\\ \\Omega\\pm10\\%$",
+      "$1\\ \\text{k}\\Omega\\pm5\\%$",
+      "$12\\ \\text{k}\\Omega\\pm5\\%$"
+     ],
+     "a": 2,
+     "exp": [
+      "Brown $1$, black $0$, red $\\times10^2$: $10\\times100=1000\\ \\Omega$; gold $=\\pm5\\%$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A carbon resistor has bands yellow, violet, orange, silver. Its value is",
+     "o": [
+      "$47\\ \\text{k}\\Omega\\pm10\\%$",
+      "$47\\ \\text{k}\\Omega\\pm5\\%$",
+      "$470\\ \\Omega\\pm5\\%$",
+      "$4.7\\ \\text{k}\\Omega\\pm10\\%$"
+     ],
+     "a": 0,
+     "exp": [
+      "Yellow $4$, violet $7$, orange $\\times10^3$: $47\\ \\text{k}\\Omega$; silver $=\\pm10\\%$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "A $6\\ \\Omega$ resistor with $10\\%$ tolerance is joined in series with a $12\\ \\Omega$ resistor with $5\\%$ tolerance. The tolerance of the combination is about",
+     "o": [
+      "$15\\%$",
+      "$5\\%$",
+      "$6.7\\%$",
+      "$7.5\\%$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\Delta R=0.6+0.6=1.2\\ \\Omega$ on a total of $18\\ \\Omega$",
+      "$\\dfrac{1.2}{18}\\times100\\approx6.7\\%$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "combinations-power",
+   "title": "Combination of Resistors, Cells & Electric Power",
+   "notes": "<ul><li>Series: $R=R_1+R_2+\\dots$ (same current). Parallel: $\\dfrac1R=\\dfrac1{R_1}+\\dfrac1{R_2}+\\dots$ (same voltage).</li>\n<li>A cell of emf $E$ and internal resistance $r$ with external $R$: $I=\\dfrac{E}{R+r}$; terminal voltage $V=E-Ir$.</li>\n<li>Power $P=VI=I^2R=\\dfrac{V^2}{R}$. $1\\ \\text{kWh}=3.6\\times10^6\\ \\text{J}$.</li>\n<li>Bulbs in series: the one with <b>lower</b> wattage rating (higher $R$) glows brighter.</li></ul>",
+   "formulas": [
+    [
+     "Series / parallel",
+     "R_s=\\sum R_i,\\quad \\dfrac{1}{R_p}=\\sum\\dfrac{1}{R_i}"
+    ],
+    [
+     "Cell",
+     "I=\\dfrac{E}{R+r},\\quad V=E-Ir"
+    ],
+    [
+     "Power",
+     "P=VI=I^2R=\\dfrac{V^2}{R}"
+    ]
+   ],
+   "tip": "Series bulbs: lower wattage = higher resistance = brighter.",
+   "qs": [
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Three $6\\ \\Omega$ resistors can give a maximum and a minimum resistance of",
+     "o": [
+      "$18\\ \\Omega$ and $6\\ \\Omega$",
+      "$18\\ \\Omega$ and $2\\ \\Omega$",
+      "$9\\ \\Omega$ and $3\\ \\Omega$",
+      "$12\\ \\Omega$ and $2\\ \\Omega$"
+     ],
+     "a": 1,
+     "exp": [
+      "All in series: $18\\ \\Omega$",
+      "All in parallel: $\\dfrac63=2\\ \\Omega$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 2 May (E)",
+     "q": "A coil carrying $3\\ \\text{A}$ consumes $108\\ \\text{W}$. Its resistance is",
+     "o": [
+      "$36\\ \\Omega$",
+      "$12\\ \\Omega$",
+      "$324\\ \\Omega$",
+      "$4\\ \\Omega$"
+     ],
+     "a": 1,
+     "exp": [
+      "$R=\\dfrac{P}{I^2}=\\dfrac{108}{9}=12\\ \\Omega$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (E)",
+     "q": "A $6\\ \\text{V}$ battery of negligible internal resistance is connected across a uniform wire $3\\ \\text{m}$ long. The potential difference between two points $50\\ \\text{cm}$ apart on the wire is",
+     "o": [
+      "$2\\ \\text{V}$",
+      "$1\\ \\text{V}$",
+      "$3\\ \\text{V}$",
+      "$0.5\\ \\text{V}$"
+     ],
+     "a": 1,
+     "exp": [
+      "Potential gradient $=\\dfrac{6}{3}=2\\ \\text{V/m}$",
+      "$V=2\\times0.5=1\\ \\text{V}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "Three cells, each of emf $2\\ \\text{V}$ and internal resistance $0.5\\ \\Omega$, are in series with an external resistance of $4.5\\ \\Omega$. The current is",
+     "o": [
+      "$0.5\\ \\text{A}$",
+      "$1.33\\ \\text{A}$",
+      "$1\\ \\text{A}$",
+      "$2\\ \\text{A}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$I=\\dfrac{3\\times2}{4.5+3\\times0.5}=\\dfrac66=1\\ \\text{A}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (E)",
+     "q": "Two cells of equal emf, with internal resistances $r_1>r_2$, are in series with an external resistance $R$. The potential difference across the first cell is zero when $R$ equals",
+     "o": [
+      "$\\dfrac{r_1r_2}{r_1+r_2}$",
+      "$r_1+r_2$",
+      "$\\sqrt{r_1r_2}$",
+      "$r_1-r_2$"
+     ],
+     "a": 3,
+     "exp": [
+      "$I=\\dfrac{2E}{R+r_1+r_2}$ and $E-Ir_1=0$",
+      "$R+r_1+r_2=2r_1\\Rightarrow R=r_1-r_2$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A $100\\ \\text{W}$ and a $60\\ \\text{W}$ bulb (both rated $220\\ \\text{V}$) are joined in series across $220\\ \\text{V}$. Then",
+     "o": [
+      "neither glows",
+      "the $100\\ \\text{W}$ bulb glows brighter",
+      "the $60\\ \\text{W}$ bulb glows brighter",
+      "both glow equally"
+     ],
+     "a": 2,
+     "exp": [
+      "$R=\\dfrac{V^2}{P}$: the $60\\ \\text{W}$ bulb has the larger resistance",
+      "Same current in series ⇒ $P=I^2R$ is larger for it"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$1$ kilowatt-hour equals",
+     "o": [
+      "$3.6\\times10^6\\ \\text{J}$",
+      "$1000\\ \\text{J}$",
+      "$3.6\\times10^5\\ \\text{J}$",
+      "$3.6\\times10^3\\ \\text{J}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$1000\\ \\text{W}\\times3600\\ \\text{s}=3.6\\times10^6\\ \\text{J}$"
+     ]
+    }
+   ]
+  }
+ ]
+}

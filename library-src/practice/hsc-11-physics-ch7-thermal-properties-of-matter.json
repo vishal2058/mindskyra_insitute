@@ -1,0 +1,810 @@
+{
+ "chapter": "Thermal Properties of Matter",
+ "math": true,
+ "total": 46,
+ "topics": [
+  {
+   "id": "scales-expansion",
+   "title": "Temperature Scales & Thermal Expansion",
+   "notes": "<p>All temperature scales are linear, so $\\dfrac{C}{100}=\\dfrac{F-32}{180}=\\dfrac{K-273}{100}$.</p>\n<p>On heating, solids expand in length, area and volume:</p>\n<ul><li>Linear: $\\Delta L=L\\alpha\\Delta T$ · Area: $\\Delta A=A\\beta\\Delta T$ · Volume: $\\Delta V=V\\gamma\\Delta T$</li>\n<li>For an isotropic solid $\\beta=2\\alpha$ and $\\gamma=3\\alpha$.</li>\n<li>If the <b>difference</b> in lengths of two rods stays the same at every temperature, both rods expand by the same amount: $L_1\\alpha_1=L_2\\alpha_2$.</li>\n<li>A liquid in a vessel rises only if $\\gamma_{\\text{liquid}}>\\gamma_{\\text{vessel}}=3\\alpha_{\\text{vessel}}$.</li></ul>",
+   "formulas": [
+    [
+     "Scale conversion",
+     "\\dfrac{C}{100}=\\dfrac{F-32}{180}=\\dfrac{K-273}{100}"
+    ],
+    [
+     "Linear expansion",
+     "\\Delta L=L\\alpha\\,\\Delta T"
+    ],
+    [
+     "Area & volume",
+     "\\Delta A=A\\beta\\,\\Delta T,\\quad \\Delta V=V\\gamma\\,\\Delta T"
+    ],
+    [
+     "Relation",
+     "\\alpha:\\beta:\\gamma=1:2:3"
+    ],
+    [
+     "Constant length difference",
+     "L_1\\alpha_1=L_2\\alpha_2"
+    ]
+   ],
+   "tip": "Area uses $2\\alpha$, volume uses $3\\alpha$. Equal length difference at all temperatures means equal expansion: $L_1\\alpha_1=L_2\\alpha_2$.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (M)",
+     "q": "A Celsius and a Fahrenheit thermometer are placed in boiling water. The water is cooled until the Fahrenheit thermometer reads $140^\\circ\\text{F}$. The fall in temperature on the Celsius thermometer is",
+     "o": [
+      "$72^\\circ\\text{C}$",
+      "$60^\\circ\\text{C}$",
+      "$40^\\circ\\text{C}$",
+      "$32^\\circ\\text{C}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$140^\\circ\\text{F}$: $C=\\dfrac{5}{9}(140-32)=60^\\circ\\text{C}$",
+      "Fall $=100-60=40^\\circ\\text{C}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (M)",
+     "q": "Centigrade and Fahrenheit thermometers dip in boiling water. When the Fahrenheit thermometer reads $122^\\circ\\text{F}$, the centigrade thermometer reads",
+     "o": [
+      "$50^\\circ\\text{C}$",
+      "$68^\\circ\\text{C}$",
+      "$40^\\circ\\text{C}$",
+      "$72^\\circ\\text{C}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$C=\\dfrac{5}{9}(122-32)=\\dfrac59\\times90=50^\\circ\\text{C}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (E)",
+     "q": "A metal rod $0.75\\ \\text{m}$ long has $\\alpha=2\\times10^{-5}\\ /^\\circ\\text{C}$. Its length increases, for a rise of $100^\\circ\\text{C}$, by",
+     "o": [
+      "$1.5\\ \\text{mm}$",
+      "$3.0\\ \\text{mm}$",
+      "$0.15\\ \\text{mm}$",
+      "$15\\ \\text{mm}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\Delta L=L\\alpha\\Delta T=0.75\\times2\\times10^{-5}\\times100$",
+      "$=1.5\\times10^{-3}\\ \\text{m}=1.5\\ \\text{mm}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (M)",
+     "q": "Steel rails, each $10\\ \\text{m}$ long, are laid at $20^\\circ\\text{C}$. If the maximum temperature is $50^\\circ\\text{C}$ and $\\alpha=1.2\\times10^{-5}\\ /^\\circ\\text{C}$, the gap to leave between rails is",
+     "o": [
+      "$3.6\\ \\text{mm}$",
+      "$0.36\\ \\text{mm}$",
+      "$1.2\\ \\text{mm}$",
+      "$6.0\\ \\text{mm}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\Delta L=10\\times1.2\\times10^{-5}\\times30=3.6\\times10^{-3}\\ \\text{m}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (M)",
+     "q": "A steel sheet $40\\ \\text{cm}\\times5\\ \\text{cm}$ at $0^\\circ\\text{C}$ increases in area by $0.192\\ \\text{cm}^2$ at $40^\\circ\\text{C}$. The coefficient of linear expansion of steel is",
+     "o": [
+      "$1.2\\times10^{-5}\\ /^\\circ\\text{C}$",
+      "$3.6\\times10^{-5}\\ /^\\circ\\text{C}$",
+      "$2.4\\times10^{-5}\\ /^\\circ\\text{C}$",
+      "$0.6\\times10^{-5}\\ /^\\circ\\text{C}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\beta=\\dfrac{\\Delta A}{A\\Delta T}=\\dfrac{0.192}{200\\times40}=2.4\\times10^{-5}$",
+      "$\\alpha=\\dfrac\\beta2=1.2\\times10^{-5}\\ /^\\circ\\text{C}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "A metal plate of area $1\\ \\text{m}^2$ ($\\alpha=1.5\\times10^{-5}\\ /^\\circ\\text{C}$) is heated through $100^\\circ\\text{C}$. The increase in its area is",
+     "o": [
+      "$3\\times10^{-3}\\ \\text{m}^2$",
+      "$3\\times10^{-5}\\ \\text{m}^2$",
+      "$4.5\\times10^{-3}\\ \\text{m}^2$",
+      "$1.5\\times10^{-3}\\ \\text{m}^2$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\beta=2\\alpha=3\\times10^{-5}$",
+      "$\\Delta A=1\\times3\\times10^{-5}\\times100=3\\times10^{-3}\\ \\text{m}^2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (E)",
+     "q": "The volume of a metal sphere increases by $0.18\\%$ when its temperature rises by $50^\\circ\\text{C}$. The coefficient of linear expansion of the metal is",
+     "o": [
+      "$0.6\\times10^{-5}\\ /^\\circ\\text{C}$",
+      "$3.6\\times10^{-5}\\ /^\\circ\\text{C}$",
+      "$1.2\\times10^{-5}\\ /^\\circ\\text{C}$",
+      "$1.8\\times10^{-5}\\ /^\\circ\\text{C}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\gamma=\\dfrac{0.0018}{50}=3.6\\times10^{-5}$",
+      "$\\alpha=\\dfrac\\gamma3=1.2\\times10^{-5}\\ /^\\circ\\text{C}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 9 May (E)",
+     "q": "A copper cube of side $1\\ \\text{m}$ at $0^\\circ\\text{C}$ is heated to $100^\\circ\\text{C}$ ($\\alpha=1.7\\times10^{-5}\\ /^\\circ\\text{C}$). The change in its volume is",
+     "o": [
+      "$1.7\\times10^{-3}\\ \\text{m}^3$",
+      "$5.1\\times10^{-3}\\ \\text{m}^3$",
+      "$3.4\\times10^{-3}\\ \\text{m}^3$",
+      "$5.1\\times10^{-4}\\ \\text{m}^3$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\gamma=3\\alpha=5.1\\times10^{-5}$",
+      "$\\Delta V=1\\times5.1\\times10^{-5}\\times100=5.1\\times10^{-3}\\ \\text{m}^3$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 5 May (E)",
+     "q": "A steel rod is always $5\\ \\text{cm}$ longer than a copper rod at every temperature. If $\\alpha_{\\text{steel}}=1.2\\times10^{-5}$ and $\\alpha_{\\text{Cu}}=1.8\\times10^{-5}\\ /^\\circ\\text{C}$, their lengths are",
+     "o": [
+      "steel $15\\ \\text{cm}$, copper $10\\ \\text{cm}$",
+      "steel $10\\ \\text{cm}$, copper $5\\ \\text{cm}$",
+      "steel $12.5\\ \\text{cm}$, copper $7.5\\ \\text{cm}$",
+      "steel $20\\ \\text{cm}$, copper $15\\ \\text{cm}$"
+     ],
+     "a": 0,
+     "exp": [
+      "Same expansion: $L_s\\alpha_s=L_c\\alpha_c\\Rightarrow L_s=1.5L_c$",
+      "$L_s-L_c=0.5L_c=5\\Rightarrow L_c=10\\ \\text{cm},\\ L_s=15\\ \\text{cm}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (E)",
+     "q": "Two rods A and B have coefficients of linear expansion $\\alpha_A$ and $\\alpha_B$. If the difference in their lengths is the same at all temperatures, then $\\dfrac{L_A}{L_B}$ equals",
+     "o": [
+      "$\\sqrt{\\dfrac{\\alpha_B}{\\alpha_A}}$",
+      "$\\dfrac{\\alpha_B}{\\alpha_A}$",
+      "$\\dfrac{\\alpha_A}{\\alpha_B}$",
+      "$\\dfrac{\\alpha_A^2}{\\alpha_B^2}$"
+     ],
+     "a": 1,
+     "exp": [
+      "Both must expand equally: $L_A\\alpha_A\\Delta T=L_B\\alpha_B\\Delta T$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 3 May (M)",
+     "q": "An aluminium rod and a steel rod are joined end to end. On heating, each grows by the same amount. If $\\alpha_{\\text{Al}}=2.4\\times10^{-5}$ and $\\alpha_{\\text{steel}}=1.2\\times10^{-5}\\ /^\\circ\\text{C}$, the ratio $L_{\\text{Al}}:L_{\\text{steel}}$ is",
+     "o": [
+      "$2:1$",
+      "$1:2$",
+      "$1:4$",
+      "$1:1$"
+     ],
+     "a": 1,
+     "exp": [
+      "$L_{\\text{Al}}\\alpha_{\\text{Al}}=L_s\\alpha_s\\Rightarrow\\dfrac{L_{\\text{Al}}}{L_s}=\\dfrac{1.2}{2.4}=\\dfrac12$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 27 Apr (E)",
+     "q": "A liquid (cubical expansivity $\\gamma$) is kept in a copper vessel (linear expansivity $\\alpha$). On heating, the level of liquid in the vessel stays the same if",
+     "o": [
+      "$\\gamma=\\alpha$",
+      "$\\gamma=\\dfrac\\alpha3$",
+      "$\\gamma=2\\alpha$",
+      "$\\gamma=3\\alpha$"
+     ],
+     "a": 3,
+     "exp": [
+      "The vessel’s volume grows with $3\\alpha$",
+      "Level is unchanged when both volumes grow at the same rate"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "An iron tyre of diameter $0.9964\\ \\text{m}$ at $27^\\circ\\text{C}$ must fit a wooden wheel of diameter $1\\ \\text{m}$. Taking $\\alpha=1.2\\times10^{-5}\\ /^\\circ\\text{C}$, the tyre must be heated to about",
+     "o": [
+      "$300^\\circ\\text{C}$",
+      "$273^\\circ\\text{C}$",
+      "$627^\\circ\\text{C}$",
+      "$327^\\circ\\text{C}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\Delta T=\\dfrac{\\Delta D}{D\\alpha}\\approx\\dfrac{0.0036}{1\\times1.2\\times10^{-5}}=300^\\circ\\text{C}$",
+      "Final temperature $\\approx27+300=327^\\circ\\text{C}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (M)",
+     "q": "A thermometer bulb holds $10^{-6}\\ \\text{m}^3$ of mercury and its stem has cross-section $2\\times10^{-7}\\ \\text{m}^2$. Taking the apparent expansivity of mercury as $1.8\\times10^{-4}\\ /^\\circ\\text{C}$, the column length between $0^\\circ\\text{C}$ and $100^\\circ\\text{C}$ is",
+     "o": [
+      "$0.9\\ \\text{cm}$",
+      "$18\\ \\text{cm}$",
+      "$4.5\\ \\text{cm}$",
+      "$9\\ \\text{cm}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\Delta V=10^{-6}\\times1.8\\times10^{-4}\\times100=1.8\\times10^{-8}\\ \\text{m}^3$",
+      "$l=\\dfrac{\\Delta V}{A}=\\dfrac{1.8\\times10^{-8}}{2\\times10^{-7}}=0.09\\ \\text{m}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "calorimetry",
+   "title": "Specific Heat, Calorimetry & Latent Heat",
+   "notes": "<p>Heat to change temperature: $Q=mc\\Delta T$. Heat capacity $C=mc$; the <b>water equivalent</b> of a body is the mass of water with the same heat capacity.</p>\n<p><b>Principle of calorimetry:</b> heat lost by hot bodies $=$ heat gained by cold bodies (no losses).</p>\n<p>During a change of state, temperature stays constant: $Q=mL$. For water, $L_f\\approx80\\ \\text{cal/g}$ (336 kJ/kg) and $L_v\\approx540\\ \\text{cal/g}$ (2256 kJ/kg).</p>",
+   "formulas": [
+    [
+     "Heat for temperature change",
+     "Q=mc\\,\\Delta T"
+    ],
+    [
+     "Change of state",
+     "Q=mL"
+    ],
+    [
+     "Calorimetry",
+     "\\text{heat lost}=\\text{heat gained}"
+    ],
+    [
+     "Kinetic energy → heat",
+     "\\tfrac12 mv^2\\cdot f=mc\\,\\Delta T"
+    ],
+    [
+     "First law in boiling",
+     "\\Delta U=mL-P\\,\\Delta V"
+    ]
+   ],
+   "tip": "In mixture problems always check first whether all the ice can melt — compare the heat available with $mL$.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "$10\\ \\text{g}$ of ice at $0^\\circ\\text{C}$ is put into $40\\ \\text{g}$ of water at $40^\\circ\\text{C}$ ($L_f=80\\ \\text{cal/g}$). The final temperature of the mixture is",
+     "o": [
+      "$32^\\circ\\text{C}$",
+      "$20^\\circ\\text{C}$",
+      "$16^\\circ\\text{C}$",
+      "$0^\\circ\\text{C}$"
+     ],
+     "a": 2,
+     "exp": [
+      "Heat lost by water $=40(40-T)$",
+      "Heat gained by ice $=10\\times80+10(T-0)$",
+      "$1600-40T=800+10T\\Rightarrow T=16^\\circ\\text{C}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "A lead bullet moving at $200\\ \\text{m/s}$ stops in a target. Half of its kinetic energy heats the bullet ($c=125\\ \\text{J/kg K}$). Its rise in temperature is",
+     "o": [
+      "$320\\ \\text{K}$",
+      "$80\\ \\text{K}$",
+      "$40\\ \\text{K}$",
+      "$160\\ \\text{K}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\tfrac12\\times\\tfrac12mv^2=mc\\Delta T$",
+      "$\\Delta T=\\dfrac{v^2}{4c}=\\dfrac{40000}{500}=80\\ \\text{K}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 4 May (E)",
+     "q": "A lead bullet at $100\\ \\text{m/s}$ hits a wall and all its kinetic energy becomes heat in the bullet ($c=125\\ \\text{J/kg K}$). The rise in its temperature is",
+     "o": [
+      "$400\\ \\text{K}$",
+      "$40\\ \\text{K}$",
+      "$80\\ \\text{K}$",
+      "$20\\ \\text{K}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\tfrac12v^2=c\\Delta T\\Rightarrow\\Delta T=\\dfrac{10^4}{2\\times125}=40\\ \\text{K}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 10 May (M)",
+     "q": "A metal piece at $850\\ \\text{K}$ is dropped into $0.54\\ \\text{kg}$ of water at $300\\ \\text{K}$; the final temperature is $310\\ \\text{K}$. Taking $c_{\\text{water}}=4200\\ \\text{J/kg K}$, the heat capacity of the metal is",
+     "o": [
+      "$42\\ \\text{J/K}$",
+      "$4.2\\ \\text{J/K}$",
+      "$84\\ \\text{J/K}$",
+      "$21\\ \\text{J/K}$"
+     ],
+     "a": 0,
+     "exp": [
+      "Heat gained by water $=0.54\\times4200\\times10=22680\\ \\text{J}$",
+      "$C=\\dfrac{22680}{850-310}=\\dfrac{22680}{540}=42\\ \\text{J/K}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (E)",
+     "q": "$10\\ \\text{g}$ of water in a calorimeter cools from $60^\\circ\\text{C}$ to $50^\\circ\\text{C}$ in $10$ min. With $20\\ \\text{g}$ of water, the same fall takes $15$ min. The water equivalent of the calorimeter is",
+     "o": [
+      "$10\\ \\text{g}$",
+      "$20\\ \\text{g}$",
+      "$5\\ \\text{g}$",
+      "$15\\ \\text{g}$"
+     ],
+     "a": 0,
+     "exp": [
+      "Same surface, same temperatures ⇒ same rate of heat loss",
+      "$\\dfrac{W+10}{10}=\\dfrac{W+20}{15}\\Rightarrow15W+150=10W+200$",
+      "$W=10\\ \\text{g}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (E)",
+     "q": "A $3.5\\ \\text{kg}$ object at $0^\\circ\\text{C}$ falls from $2000\\ \\text{m}$ onto snow at $0^\\circ\\text{C}$. If all its energy melts ice ($L=3.5\\times10^5\\ \\text{J/kg}$, $g=10\\ \\text{m/s}^2$), the ice melted is",
+     "o": [
+      "$100\\ \\text{g}$",
+      "$20\\ \\text{g}$",
+      "$2\\ \\text{kg}$",
+      "$200\\ \\text{g}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$mgh=3.5\\times10\\times2000=7\\times10^4\\ \\text{J}$",
+      "$m_{\\text{ice}}=\\dfrac{7\\times10^4}{3.5\\times10^5}=0.2\\ \\text{kg}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (M)",
+     "q": "$1\\ \\text{g}$ of water at $100^\\circ\\text{C}$ ($1\\ \\text{cm}^3$) becomes $1671\\ \\text{cm}^3$ of steam at $1\\ \\text{atm}$. With $L=2256\\ \\text{J/g}$, the increase in internal energy is about",
+     "o": [
+      "$2256\\ \\text{J}$",
+      "$169\\ \\text{J}$",
+      "$2425\\ \\text{J}$",
+      "$2087\\ \\text{J}$"
+     ],
+     "a": 3,
+     "exp": [
+      "Work done $=P\\Delta V=1.013\\times10^5\\times1670\\times10^{-6}\\approx169\\ \\text{J}$",
+      "$\\Delta U=2256-169=2087\\ \\text{J}$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "While ice melts at $0^\\circ\\text{C}$, the heat supplied is used to",
+     "o": [
+      "break the bonds between molecules, so temperature stays constant",
+      "raise the temperature of ice",
+      "increase the kinetic energy of molecules",
+      "reduce the mass of ice by evaporation"
+     ],
+     "a": 0,
+     "exp": [
+      "During a change of state the heat (latent heat) changes potential energy, not temperature"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Equal masses of water and a metal ($c=0.1\\ \\text{cal/g}^\\circ\\text{C}$) get the same heat. If water warms by $5^\\circ\\text{C}$, the metal warms by",
+     "o": [
+      "$5^\\circ\\text{C}$",
+      "$10^\\circ\\text{C}$",
+      "$50^\\circ\\text{C}$",
+      "$0.5^\\circ\\text{C}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\Delta T\\propto\\dfrac1c$: $\\Delta T_{\\text{metal}}=5\\times\\dfrac{1}{0.1}=50^\\circ\\text{C}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "conduction",
+   "title": "Conduction & Thermal Conductivity",
+   "notes": "<p>Heat flows through a rod from hot to cold end at the rate $H=\\dfrac{KA\\,\\Delta T}{L}$ (steady state). $K$ is the thermal conductivity (W/m K).</p>\n<ul><li><b>Thermal resistance</b> $R=\\dfrac{L}{KA}$, so $H=\\dfrac{\\Delta T}{R}$ — like Ohm’s law.</li>\n<li>Series: $R=R_1+R_2$ (same $H$). Parallel: $\\dfrac1R=\\dfrac1{R_1}+\\dfrac1{R_2}$ (same $\\Delta T$).</li>\n<li>Temperature gradient $=\\dfrac{\\Delta T}{L}$.</li></ul>",
+   "formulas": [
+    [
+     "Rate of heat flow",
+     "H=\\dfrac{KA\\,\\Delta T}{L}"
+    ],
+    [
+     "Thermal resistance",
+     "R=\\dfrac{L}{KA},\\quad H=\\dfrac{\\Delta T}{R}"
+    ],
+    [
+     "Series / parallel",
+     "R_s=R_1+R_2,\\quad \\dfrac1{R_p}=\\dfrac1{R_1}+\\dfrac1{R_2}"
+    ],
+    [
+     "Equal thermal resistance",
+     "\\dfrac{L_1}{K_1}=\\dfrac{L_2}{K_2}\\ \\ (\\text{same }A)"
+    ]
+   ],
+   "tip": "Treat rods like resistors: $R=\\dfrac{L}{KA}$. Series rods share the same heat current; parallel rods share the same temperature difference.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (E)",
+     "q": "A rod of length $0.5\\ \\text{m}$ and area $4\\times10^{-4}\\ \\text{m}^2$ has its ends at $100^\\circ\\text{C}$ and $0^\\circ\\text{C}$. Heat flows at $3.2\\ \\text{W}$. Its thermal conductivity is",
+     "o": [
+      "$40\\ \\text{W/m K}$",
+      "$4\\ \\text{W/m K}$",
+      "$80\\ \\text{W/m K}$",
+      "$400\\ \\text{W/m K}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$K=\\dfrac{HL}{A\\Delta T}=\\dfrac{3.2\\times0.5}{4\\times10^{-4}\\times100}=40\\ \\text{W/m K}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (E)",
+     "q": "Both the length and the radius of a cylindrical rod are doubled, keeping the temperature difference the same. The rate of heat flow becomes",
+     "o": [
+      "half",
+      "4 times",
+      "8 times",
+      "2 times"
+     ],
+     "a": 3,
+     "exp": [
+      "$H\\propto\\dfrac{r^2}{L}=\\dfrac{4}{2}=2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 4 May (M)",
+     "q": "Two identical rods joined end to end conduct a certain heat in $12\\ \\text{s}$. When joined side by side (parallel) between the same temperatures, the same heat flows in",
+     "o": [
+      "$48\\ \\text{s}$",
+      "$6\\ \\text{s}$",
+      "$3\\ \\text{s}$",
+      "$24\\ \\text{s}$"
+     ],
+     "a": 2,
+     "exp": [
+      "Series: $2R$; parallel: $\\dfrac R2$ — resistance falls 4 times",
+      "So heat flows 4 times faster: $\\dfrac{12}{4}=3\\ \\text{s}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M)",
+     "q": "Three identical rods meet at a junction. Their free ends are kept at $90^\\circ\\text{C}$, $0^\\circ\\text{C}$ and $0^\\circ\\text{C}$. In steady state the junction temperature is",
+     "o": [
+      "$45^\\circ\\text{C}$",
+      "$30^\\circ\\text{C}$",
+      "$60^\\circ\\text{C}$",
+      "$0^\\circ\\text{C}$"
+     ],
+     "a": 1,
+     "exp": [
+      "Heat in = heat out: $(90-\\theta)=(\\theta-0)+(\\theta-0)$",
+      "$3\\theta=90\\Rightarrow\\theta=30^\\circ\\text{C}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (M)",
+     "q": "Three identical rods are joined in series; the outer two have conductivity $K_1$ and the middle one $K_2$. The ends are at $100^\\circ\\text{C}$ and $0^\\circ\\text{C}$ and the junctions are at $70^\\circ\\text{C}$ and $30^\\circ\\text{C}$. Then $K_1:K_2$ is",
+     "o": [
+      "$1:1$",
+      "$7:3$",
+      "$3:4$",
+      "$4:3$"
+     ],
+     "a": 3,
+     "exp": [
+      "Same $H$ through each rod: $K_1(100-70)=K_2(70-30)$",
+      "$30K_1=40K_2\\Rightarrow K_1:K_2=4:3$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (E)",
+     "q": "A composite slab has layers of thickness $d$ (conductivity $K$) and $2d$ (conductivity $2K$), each of area $A$. With temperature difference $\\Delta T$ across it, the rate of heat flow is",
+     "o": [
+      "$\\dfrac{KA\\,\\Delta T}{d}$",
+      "$\\dfrac{2KA\\,\\Delta T}{3d}$",
+      "$\\dfrac{KA\\,\\Delta T}{2d}$",
+      "$\\dfrac{KA\\,\\Delta T}{3d}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$R=\\dfrac{d}{KA}+\\dfrac{2d}{2KA}=\\dfrac{2d}{KA}$",
+      "$H=\\dfrac{\\Delta T}{R}=\\dfrac{KA\\,\\Delta T}{2d}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (M)",
+     "q": "The temperature gradient in a $75\\ \\text{cm}$ rod is $1.2^\\circ\\text{C/cm}$. If the cooler end is at $10^\\circ\\text{C}$, the hotter end is at",
+     "o": [
+      "$80^\\circ\\text{C}$",
+      "$100^\\circ\\text{C}$",
+      "$90^\\circ\\text{C}$",
+      "$110^\\circ\\text{C}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\Delta T=1.2\\times75=90^\\circ\\text{C}$",
+      "Hot end $=10+90=100^\\circ\\text{C}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 11 May (M)",
+     "q": "A temperature difference of $50\\ \\text{K}$ across a rod drives heat at $10\\ \\text{W}$. The thermal resistance of the rod is",
+     "o": [
+      "$60\\ \\text{K/W}$",
+      "$5\\ \\text{K/W}$",
+      "$500\\ \\text{K/W}$",
+      "$0.2\\ \\text{K/W}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$R=\\dfrac{\\Delta T}{H}=\\dfrac{50}{10}=5\\ \\text{K/W}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (E)",
+     "q": "A copper rod ($K=400\\ \\text{W/m K}$) is $40\\ \\text{cm}$ long. A steel rod ($K=50\\ \\text{W/m K}$) of the same area has the same thermal resistance if its length is",
+     "o": [
+      "$40\\ \\text{cm}$",
+      "$5\\ \\text{cm}$",
+      "$320\\ \\text{cm}$",
+      "$8\\ \\text{cm}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\dfrac{L_1}{K_1}=\\dfrac{L_2}{K_2}\\Rightarrow L_2=40\\times\\dfrac{50}{400}=5\\ \\text{cm}$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The SI unit of thermal conductivity is",
+     "o": [
+      "$\\text{W m}^{-1}\\text{K}^{-1}$",
+      "$\\text{W m K}^{-1}$",
+      "$\\text{W m}^{-2}\\text{K}^{-1}$",
+      "$\\text{J m}^{-1}\\text{K}^{-1}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$K=\\dfrac{HL}{A\\Delta T}$: $\\dfrac{\\text{W}\\cdot\\text{m}}{\\text{m}^2\\cdot\\text{K}}=\\text{W m}^{-1}\\text{K}^{-1}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "convection-radiation",
+   "title": "Convection & Radiation (Basics)",
+   "notes": "<p><b>Convection</b> carries heat by the actual movement of a fluid (sea and land breeze, room heaters). <b>Radiation</b> needs no medium — it reaches us from the Sun through vacuum, at the speed of light.</p>\n<p>For radiation falling on a body: absorptive + reflective + transmissive power $=1$, i.e. $a+r+t=1$. A <b>perfect black body</b> absorbs everything ($a=1$). Good absorbers are good emitters (Kirchhoff).</p>",
+   "formulas": [
+    [
+     "Energy balance",
+     "a+r+t=1"
+    ],
+    [
+     "Stefan’s law",
+     "E=\\sigma T^4"
+    ],
+    [
+     "Wien’s law",
+     "\\lambda_{\\max}T=b"
+    ]
+   ],
+   "tip": "Convection needs a fluid that moves; radiation needs nothing at all.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 13 May (E)",
+     "q": "Of $100\\ \\text{J}$ of radiation falling on a body, $20\\ \\text{J}$ is reflected and $30\\ \\text{J}$ is transmitted. Its coefficient of absorption is",
+     "o": [
+      "$0.8$",
+      "$0.2$",
+      "$0.3$",
+      "$0.5$"
+     ],
+     "a": 3,
+     "exp": [
+      "Absorbed $=100-20-30=50\\ \\text{J}$",
+      "$a=\\dfrac{50}{100}=0.5$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Heat from the Sun reaches the Earth mainly by",
+     "o": [
+      "convection",
+      "radiation",
+      "conduction",
+      "both conduction and convection"
+     ],
+     "a": 1,
+     "exp": [
+      "Space is almost a vacuum; only radiation needs no medium"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Sea breeze during the day is an example of",
+     "o": [
+      "evaporation",
+      "conduction",
+      "convection",
+      "radiation"
+     ],
+     "a": 2,
+     "exp": [
+      "Land heats faster, warm air rises and cooler sea air moves in — bulk movement of a fluid"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "If the absolute temperature of a black body is doubled, the power it radiates becomes",
+     "o": [
+      "16 times",
+      "8 times",
+      "2 times",
+      "4 times"
+     ],
+     "a": 0,
+     "exp": [
+      "$E\\propto T^4=2^4=16$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A body that is a good absorber of radiation is also",
+     "o": [
+      "a good emitter",
+      "a good reflector",
+      "a poor emitter",
+      "a good transmitter"
+     ],
+     "a": 0,
+     "exp": [
+      "Kirchhoff’s law: emissive power is proportional to absorptive power"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "newtons-cooling",
+   "title": "Newton’s Law of Cooling",
+   "notes": "<p>For a small temperature excess over the surroundings ($T_0$), the rate of cooling is proportional to that excess: $\\dfrac{dT}{dt}=-k(T-T_0)$.</p>\n<p>For MHT-CET problems use the <b>average form</b>: $\\dfrac{T_1-T_2}{t}=k\\left(\\dfrac{T_1+T_2}{2}-T_0\\right)$. Find $k$ from the first interval, then use it for the second.</p>",
+   "formulas": [
+    [
+     "Rate of cooling",
+     "\\dfrac{dT}{dt}=-k(T-T_0)"
+    ],
+    [
+     "Average (exam) form",
+     "\\dfrac{T_1-T_2}{t}=k\\left(\\dfrac{T_1+T_2}{2}-T_0\\right)"
+    ]
+   ],
+   "tip": "Use average temperature minus surroundings. Get $k$ from the first interval, then reuse it.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (M)",
+     "q": "A body cools from $60^\\circ\\text{C}$ to $40^\\circ\\text{C}$ in $6$ min, the surroundings being at $10^\\circ\\text{C}$. Its temperature after the next $6$ min is",
+     "o": [
+      "$28^\\circ\\text{C}$",
+      "$30^\\circ\\text{C}$",
+      "$25^\\circ\\text{C}$",
+      "$20^\\circ\\text{C}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\dfrac{20}{6}=k(50-10)\\Rightarrow k=\\dfrac1{12}$",
+      "$\\dfrac{40-T}{6}=\\dfrac1{12}\\left(\\dfrac{40+T}{2}-10\\right)$",
+      "$40-T=5+0.25T\\Rightarrow T=28^\\circ\\text{C}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (E)",
+     "q": "A body cools from $60^\\circ\\text{C}$ to $40^\\circ\\text{C}$ in $7$ min with surroundings at $10^\\circ\\text{C}$. The time to cool from $40^\\circ\\text{C}$ to $28^\\circ\\text{C}$ is",
+     "o": [
+      "$10.5$ min",
+      "$3.5$ min",
+      "$14$ min",
+      "$7$ min"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\dfrac{20}{7}=k(50-10)\\Rightarrow k=\\dfrac1{14}$",
+      "$\\dfrac{12}{t}=\\dfrac1{14}(34-10)\\Rightarrow t=7$ min"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (E)",
+     "q": "Hot water cools from $80^\\circ\\text{C}$ to $60^\\circ\\text{C}$ in $1$ min in a room at $30^\\circ\\text{C}$. The time to cool from $60^\\circ\\text{C}$ to $50^\\circ\\text{C}$ is",
+     "o": [
+      "$30\\ \\text{s}$",
+      "$72\\ \\text{s}$",
+      "$48\\ \\text{s}$",
+      "$60\\ \\text{s}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\dfrac{20}{1}=k(70-30)\\Rightarrow k=0.5\\ \\text{min}^{-1}$",
+      "$\\dfrac{10}{t}=0.5(55-30)\\Rightarrow t=0.8\\ \\text{min}=48\\ \\text{s}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M)",
+     "q": "A body cools from $80^\\circ\\text{C}$ to $50^\\circ\\text{C}$ in $5$ min (surroundings $20^\\circ\\text{C}$). The total time to cool from $80^\\circ\\text{C}$ to $30^\\circ\\text{C}$ is",
+     "o": [
+      "$15$ min",
+      "$7.5$ min",
+      "$12.5$ min",
+      "$10$ min"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\dfrac{30}{5}=k(65-20)\\Rightarrow k=\\dfrac{2}{15}$",
+      "$50\\to30$: $\\dfrac{20}{t}=\\dfrac2{15}(40-20)\\Rightarrow t=7.5$ min",
+      "Total $=5+7.5=12.5$ min"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 9 May (E)",
+     "q": "A liquid cools from $365\\ \\text{K}$ to $359\\ \\text{K}$ in $3$ min in a room at $296\\ \\text{K}$. The time it takes to cool from $342\\ \\text{K}$ to $338\\ \\text{K}$ is",
+     "o": [
+      "$6$ min",
+      "$2$ min",
+      "$4.5$ min",
+      "$3$ min"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\dfrac63=k(362-296)\\Rightarrow k=\\dfrac{1}{33}$",
+      "$\\dfrac4t=\\dfrac{1}{33}(340-296)=\\dfrac43\\Rightarrow t=3$ min"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (E)",
+     "q": "A metal rod cools at $4^\\circ\\text{C/min}$ at $70^\\circ\\text{C}$ and at $2^\\circ\\text{C/min}$ at $45^\\circ\\text{C}$. The temperature of the surroundings is",
+     "o": [
+      "$15^\\circ\\text{C}$",
+      "$30^\\circ\\text{C}$",
+      "$20^\\circ\\text{C}$",
+      "$25^\\circ\\text{C}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\dfrac{4}{2}=\\dfrac{70-T_0}{45-T_0}$",
+      "$90-2T_0=70-T_0\\Rightarrow T_0=20^\\circ\\text{C}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (E)",
+     "q": "A metal sphere is at $60^\\circ\\text{C}$ and then at $40^\\circ\\text{C}$ in surroundings at $20^\\circ\\text{C}$. The ratio of its rates of heat loss is",
+     "o": [
+      "$1:2$",
+      "$3:2$",
+      "$2:1$",
+      "$4:1$"
+     ],
+     "a": 2,
+     "exp": [
+      "Rate $\\propto(T-T_0)$: $\\dfrac{60-20}{40-20}=2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (E)",
+     "q": "Two solid spheres of the same material, radii $r$ and $2r$, are at the same temperature in the same surroundings. The ratio of their initial rates of fall of temperature is",
+     "o": [
+      "$1:2$",
+      "$1:1$",
+      "$2:1$",
+      "$4:1$"
+     ],
+     "a": 2,
+     "exp": [
+      "Heat loss $\\propto$ area $\\propto r^2$; heat capacity $\\propto$ volume $\\propto r^3$",
+      "$\\dfrac{dT}{dt}\\propto\\dfrac1r$, so the smaller sphere cools twice as fast"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -9,82 +9,415 @@
       "blurb": "Free chapter-wise notes, DPPs and important questions for Maharashtra Board SSC Class 10 — Science 1, Science 2, Algebra and Geometry.",
       "subjects": [
         {
-          "slug": "science-1", "name": "Science & Technology Part 1", "short": "Science 1",
+          "slug": "science-1",
+          "name": "Science & Technology Part 1",
+          "short": "Science 1",
           "chapters": [
-            {"n": 1, "slug": "gravitation", "title": "Gravitation", "file": "ssc-10-science-1-ch1-gravitation.html",
-             "description": "Gravitation Class 10 notes for Maharashtra Board SSC Science 1 Chapter 1 — Kepler's laws, Newton's law of gravitation, g, free fall, escape velocity, solved numericals, free DPP with answers and important board questions.",
-             "keywords": "gravitation class 10 notes, gravitation class 10 maharashtra board, ssc science 1 chapter 1, gravitation class 10 questions and answers, gravitation numericals class 10, kepler's laws class 10, escape velocity class 10, class 10 science 1 notes pdf",
-             "toc": [["intro","Introduction"],["circular-motion","Circular Motion"],["kepler","Kepler's Laws"],["newton-law","Newton's Law of Gravitation"],["g","Acceleration due to Gravity"],["mass-weight","Mass and Weight"],["free-fall","Free Fall"],["pe-escape","Escape Velocity"],["examples","Solved Examples"],["formulas","Formula Sheet"],["dpp","DPP"],["important","Important Questions"]],
-             "formulas": [["Newton's law of gravitation","F = G m₁ m₂ / d²"],["Universal gravitational constant","G = 6.67 × 10⁻¹¹ N m²/kg²"],["Acceleration due to gravity","g = G M / R² ≈ 9.8 m/s²"],["Kepler's third law","T² ∝ r³"],["Weight","W = m g"],["Free fall (u = 0)","v = g t,  s = ½ g t²,  v² = 2 g s"],["Escape velocity","v = √(2 G M / R) ≈ 11.2 km/s"],["Potential energy at surface","PE = − G M m / R"]],
-             "dpp": [
-               {"q":"The value of the universal gravitational constant G is:","o":["9.8 N m²/kg²","6.67 × 10⁻¹¹ N m²/kg²","6.67 × 10¹¹ N m²/kg²","1.6 × 10⁻¹⁹ N m²/kg²"],"a":1},
-               {"q":"If the distance between two objects is doubled, the gravitational force between them becomes:","o":["Double","Half","One-fourth","Four times"],"a":2},
-               {"q":"The SI unit of acceleration due to gravity (g) is:","o":["N","m/s","m/s²","N/kg²"],"a":2},
-               {"q":"The value of g at the centre of the Earth is:","o":["9.8 m/s²","Maximum","Zero","Infinite"],"a":2},
-               {"q":"The escape velocity on the surface of the Earth is about:","o":["11.2 km/s","9.8 km/s","3 × 10⁸ m/s","1.6 km/s"],"a":0},
-               {"q":"The mass of an object on the Moon compared to its mass on the Earth is:","o":["One-sixth","Six times","The same","Zero"],"a":2},
-               {"q":"The value of g on the Earth's surface is maximum at the:","o":["Equator","Poles","Tropic of Cancer","It is the same everywhere"],"a":1},
-               {"q":"According to Kepler's third law:","o":["T ∝ r","T² ∝ r³","T³ ∝ r²","T ∝ r²"],"a":1},
-               {"q":"For an object in free fall starting from rest, the initial velocity is:","o":["g","9.8 m/s","Zero","Infinite"],"a":2},
-               {"q":"The weight of a 10 kg object on the Earth (g = 9.8 m/s²) is:","o":["10 N","98 N","9.8 N","980 N"],"a":1}
-             ],
-             "important": [
-               {"q":"State Newton's universal law of gravitation and write its mathematical form.","a":"Every object in the universe attracts every other object with a force that is directly proportional to the product of their masses and inversely proportional to the square of the distance between their centres. F = G m₁m₂ / d², where G = 6.67 × 10⁻¹¹ N m²/kg²."},
-               {"q":"State Kepler's three laws of planetary motion.","a":"(1) The orbit of a planet is an ellipse with the Sun at one focus. (2) The line joining the planet and the Sun sweeps equal areas in equal intervals of time. (3) The square of the period of revolution of a planet is directly proportional to the cube of its mean distance from the Sun (T² ∝ r³)."},
-               {"q":"Distinguish between mass and weight.","a":"Mass is the amount of matter in an object; it is a scalar measured in kg and is the same everywhere. Weight is the force with which the Earth attracts the object; it is a vector measured in newton, equals mg, and changes from place to place."},
-               {"q":"Why is the value of g maximum at the poles and minimum at the equator?","a":"The Earth is slightly flattened at the poles, so the radius is smaller at the poles than at the equator. Since g = GM/R², a smaller R gives a larger g. Hence g is maximum at the poles and minimum at the equator."},
-               {"q":"What is free fall? Write the equations of motion for an object in free fall.","a":"Motion of an object under the influence of gravity alone is called free fall. For an object starting from rest (u = 0, a = g): v = gt, s = ½gt², v² = 2gs."},
-               {"q":"What is escape velocity? Write its formula and value for the Earth.","a":"Escape velocity is the minimum velocity with which an object must be projected upward so that it escapes the Earth's gravitational attraction. v = √(2GM/R) ≈ 11.2 km/s for the Earth."},
-               {"q":"Why do astronauts feel weightless in a spacecraft orbiting the Earth?","a":"Both the spacecraft and the astronauts are in free fall towards the Earth with the same acceleration, so the astronauts do not press on the floor of the spacecraft and feel weightless."}
-             ]
+            {
+              "n": 1,
+              "slug": "gravitation",
+              "title": "Gravitation",
+              "file": "ssc-10-science-1-ch1-gravitation.html",
+              "description": "Gravitation Class 10 notes for Maharashtra Board SSC Science 1 Chapter 1 — Kepler's laws, Newton's law of gravitation, g, free fall, escape velocity, solved numericals, free DPP with answers and important board questions.",
+              "keywords": "gravitation class 10 notes, gravitation class 10 maharashtra board, ssc science 1 chapter 1, gravitation class 10 questions and answers, gravitation numericals class 10, kepler's laws class 10, escape velocity class 10, class 10 science 1 notes pdf",
+              "toc": [
+                [
+                  "intro",
+                  "Introduction"
+                ],
+                [
+                  "circular-motion",
+                  "Circular Motion"
+                ],
+                [
+                  "kepler",
+                  "Kepler's Laws"
+                ],
+                [
+                  "newton-law",
+                  "Newton's Law of Gravitation"
+                ],
+                [
+                  "g",
+                  "Acceleration due to Gravity"
+                ],
+                [
+                  "mass-weight",
+                  "Mass and Weight"
+                ],
+                [
+                  "free-fall",
+                  "Free Fall"
+                ],
+                [
+                  "pe-escape",
+                  "Escape Velocity"
+                ],
+                [
+                  "examples",
+                  "Solved Examples"
+                ],
+                [
+                  "formulas",
+                  "Formula Sheet"
+                ],
+                [
+                  "dpp",
+                  "DPP"
+                ],
+                [
+                  "important",
+                  "Important Questions"
+                ]
+              ],
+              "formulas": [
+                [
+                  "Newton's law of gravitation",
+                  "F = G m₁ m₂ / d²"
+                ],
+                [
+                  "Universal gravitational constant",
+                  "G = 6.67 × 10⁻¹¹ N m²/kg²"
+                ],
+                [
+                  "Acceleration due to gravity",
+                  "g = G M / R² ≈ 9.8 m/s²"
+                ],
+                [
+                  "Kepler's third law",
+                  "T² ∝ r³"
+                ],
+                [
+                  "Weight",
+                  "W = m g"
+                ],
+                [
+                  "Free fall (u = 0)",
+                  "v = g t,  s = ½ g t²,  v² = 2 g s"
+                ],
+                [
+                  "Escape velocity",
+                  "v = √(2 G M / R) ≈ 11.2 km/s"
+                ],
+                [
+                  "Potential energy at surface",
+                  "PE = − G M m / R"
+                ]
+              ],
+              "dpp": [
+                {
+                  "q": "The value of the universal gravitational constant G is:",
+                  "o": [
+                    "9.8 N m²/kg²",
+                    "6.67 × 10⁻¹¹ N m²/kg²",
+                    "6.67 × 10¹¹ N m²/kg²",
+                    "1.6 × 10⁻¹⁹ N m²/kg²"
+                  ],
+                  "a": 1
+                },
+                {
+                  "q": "If the distance between two objects is doubled, the gravitational force between them becomes:",
+                  "o": [
+                    "Double",
+                    "Half",
+                    "One-fourth",
+                    "Four times"
+                  ],
+                  "a": 2
+                },
+                {
+                  "q": "The SI unit of acceleration due to gravity (g) is:",
+                  "o": [
+                    "N",
+                    "m/s",
+                    "m/s²",
+                    "N/kg²"
+                  ],
+                  "a": 2
+                },
+                {
+                  "q": "The value of g at the centre of the Earth is:",
+                  "o": [
+                    "9.8 m/s²",
+                    "Maximum",
+                    "Zero",
+                    "Infinite"
+                  ],
+                  "a": 2
+                },
+                {
+                  "q": "The escape velocity on the surface of the Earth is about:",
+                  "o": [
+                    "11.2 km/s",
+                    "9.8 km/s",
+                    "3 × 10⁸ m/s",
+                    "1.6 km/s"
+                  ],
+                  "a": 0
+                },
+                {
+                  "q": "The mass of an object on the Moon compared to its mass on the Earth is:",
+                  "o": [
+                    "One-sixth",
+                    "Six times",
+                    "The same",
+                    "Zero"
+                  ],
+                  "a": 2
+                },
+                {
+                  "q": "The value of g on the Earth's surface is maximum at the:",
+                  "o": [
+                    "Equator",
+                    "Poles",
+                    "Tropic of Cancer",
+                    "It is the same everywhere"
+                  ],
+                  "a": 1
+                },
+                {
+                  "q": "According to Kepler's third law:",
+                  "o": [
+                    "T ∝ r",
+                    "T² ∝ r³",
+                    "T³ ∝ r²",
+                    "T ∝ r²"
+                  ],
+                  "a": 1
+                },
+                {
+                  "q": "For an object in free fall starting from rest, the initial velocity is:",
+                  "o": [
+                    "g",
+                    "9.8 m/s",
+                    "Zero",
+                    "Infinite"
+                  ],
+                  "a": 2
+                },
+                {
+                  "q": "The weight of a 10 kg object on the Earth (g = 9.8 m/s²) is:",
+                  "o": [
+                    "10 N",
+                    "98 N",
+                    "9.8 N",
+                    "980 N"
+                  ],
+                  "a": 1
+                }
+              ],
+              "important": [
+                {
+                  "q": "State Newton's universal law of gravitation and write its mathematical form.",
+                  "a": "Every object in the universe attracts every other object with a force that is directly proportional to the product of their masses and inversely proportional to the square of the distance between their centres. F = G m₁m₂ / d², where G = 6.67 × 10⁻¹¹ N m²/kg²."
+                },
+                {
+                  "q": "State Kepler's three laws of planetary motion.",
+                  "a": "(1) The orbit of a planet is an ellipse with the Sun at one focus. (2) The line joining the planet and the Sun sweeps equal areas in equal intervals of time. (3) The square of the period of revolution of a planet is directly proportional to the cube of its mean distance from the Sun (T² ∝ r³)."
+                },
+                {
+                  "q": "Distinguish between mass and weight.",
+                  "a": "Mass is the amount of matter in an object; it is a scalar measured in kg and is the same everywhere. Weight is the force with which the Earth attracts the object; it is a vector measured in newton, equals mg, and changes from place to place."
+                },
+                {
+                  "q": "Why is the value of g maximum at the poles and minimum at the equator?",
+                  "a": "The Earth is slightly flattened at the poles, so the radius is smaller at the poles than at the equator. Since g = GM/R², a smaller R gives a larger g. Hence g is maximum at the poles and minimum at the equator."
+                },
+                {
+                  "q": "What is free fall? Write the equations of motion for an object in free fall.",
+                  "a": "Motion of an object under the influence of gravity alone is called free fall. For an object starting from rest (u = 0, a = g): v = gt, s = ½gt², v² = 2gs."
+                },
+                {
+                  "q": "What is escape velocity? Write its formula and value for the Earth.",
+                  "a": "Escape velocity is the minimum velocity with which an object must be projected upward so that it escapes the Earth's gravitational attraction. v = √(2GM/R) ≈ 11.2 km/s for the Earth."
+                },
+                {
+                  "q": "Why do astronauts feel weightless in a spacecraft orbiting the Earth?",
+                  "a": "Both the spacecraft and the astronauts are in free fall towards the Earth with the same acceleration, so the astronauts do not press on the floor of the spacecraft and feel weightless."
+                }
+              ]
             },
-            {"n": 2, "slug": "periodic-classification-of-elements", "title": "Periodic Classification of Elements"},
-            {"n": 3, "slug": "chemical-reactions-and-equations", "title": "Chemical Reactions and Equations"},
-            {"n": 4, "slug": "effects-of-electric-current", "title": "Effects of Electric Current"},
-            {"n": 5, "slug": "heat", "title": "Heat"},
-            {"n": 6, "slug": "refraction-of-light", "title": "Refraction of Light"},
-            {"n": 7, "slug": "lenses", "title": "Lenses"},
-            {"n": 8, "slug": "metallurgy", "title": "Metallurgy"},
-            {"n": 9, "slug": "carbon-compounds", "title": "Carbon Compounds"},
-            {"n": 10, "slug": "space-missions", "title": "Space Missions"}
+            {
+              "n": 2,
+              "slug": "periodic-classification-of-elements",
+              "title": "Periodic Classification of Elements"
+            },
+            {
+              "n": 3,
+              "slug": "chemical-reactions-and-equations",
+              "title": "Chemical Reactions and Equations"
+            },
+            {
+              "n": 4,
+              "slug": "effects-of-electric-current",
+              "title": "Effects of Electric Current"
+            },
+            {
+              "n": 5,
+              "slug": "heat",
+              "title": "Heat"
+            },
+            {
+              "n": 6,
+              "slug": "refraction-of-light",
+              "title": "Refraction of Light"
+            },
+            {
+              "n": 7,
+              "slug": "lenses",
+              "title": "Lenses"
+            },
+            {
+              "n": 8,
+              "slug": "metallurgy",
+              "title": "Metallurgy"
+            },
+            {
+              "n": 9,
+              "slug": "carbon-compounds",
+              "title": "Carbon Compounds"
+            },
+            {
+              "n": 10,
+              "slug": "space-missions",
+              "title": "Space Missions"
+            }
           ]
         },
         {
-          "slug": "science-2", "name": "Science & Technology Part 2", "short": "Science 2",
+          "slug": "science-2",
+          "name": "Science & Technology Part 2",
+          "short": "Science 2",
           "chapters": [
-            {"n": 1, "slug": "heredity-and-evolution", "title": "Heredity and Evolution"},
-            {"n": 2, "slug": "life-processes-part-1", "title": "Life Processes in Living Organisms Part 1"},
-            {"n": 3, "slug": "life-processes-part-2", "title": "Life Processes in Living Organisms Part 2"},
-            {"n": 4, "slug": "environmental-management", "title": "Environmental Management"},
-            {"n": 5, "slug": "towards-green-energy", "title": "Towards Green Energy"},
-            {"n": 6, "slug": "animal-classification", "title": "Animal Classification"},
-            {"n": 7, "slug": "introduction-to-microbiology", "title": "Introduction to Microbiology"},
-            {"n": 8, "slug": "cell-biology-and-biotechnology", "title": "Cell Biology and Biotechnology"},
-            {"n": 9, "slug": "social-health", "title": "Social Health"},
-            {"n": 10, "slug": "disaster-management", "title": "Disaster Management"}
+            {
+              "n": 1,
+              "slug": "heredity-and-evolution",
+              "title": "Heredity and Evolution"
+            },
+            {
+              "n": 2,
+              "slug": "life-processes-part-1",
+              "title": "Life Processes in Living Organisms Part 1"
+            },
+            {
+              "n": 3,
+              "slug": "life-processes-part-2",
+              "title": "Life Processes in Living Organisms Part 2"
+            },
+            {
+              "n": 4,
+              "slug": "environmental-management",
+              "title": "Environmental Management"
+            },
+            {
+              "n": 5,
+              "slug": "towards-green-energy",
+              "title": "Towards Green Energy"
+            },
+            {
+              "n": 6,
+              "slug": "animal-classification",
+              "title": "Animal Classification"
+            },
+            {
+              "n": 7,
+              "slug": "introduction-to-microbiology",
+              "title": "Introduction to Microbiology"
+            },
+            {
+              "n": 8,
+              "slug": "cell-biology-and-biotechnology",
+              "title": "Cell Biology and Biotechnology"
+            },
+            {
+              "n": 9,
+              "slug": "social-health",
+              "title": "Social Health"
+            },
+            {
+              "n": 10,
+              "slug": "disaster-management",
+              "title": "Disaster Management"
+            }
           ]
         },
         {
-          "slug": "maths-1-algebra", "name": "Mathematics Part 1 (Algebra)", "short": "Algebra",
+          "slug": "maths-1-algebra",
+          "name": "Mathematics Part 1 (Algebra)",
+          "short": "Algebra",
           "chapters": [
-            {"n": 1, "slug": "linear-equations-in-two-variables", "title": "Linear Equations in Two Variables"},
-            {"n": 2, "slug": "quadratic-equations", "title": "Quadratic Equations"},
-            {"n": 3, "slug": "arithmetic-progression", "title": "Arithmetic Progression"},
-            {"n": 4, "slug": "financial-planning", "title": "Financial Planning"},
-            {"n": 5, "slug": "probability", "title": "Probability"},
-            {"n": 6, "slug": "statistics", "title": "Statistics"}
+            {
+              "n": 1,
+              "slug": "linear-equations-in-two-variables",
+              "title": "Linear Equations in Two Variables"
+            },
+            {
+              "n": 2,
+              "slug": "quadratic-equations",
+              "title": "Quadratic Equations"
+            },
+            {
+              "n": 3,
+              "slug": "arithmetic-progression",
+              "title": "Arithmetic Progression"
+            },
+            {
+              "n": 4,
+              "slug": "financial-planning",
+              "title": "Financial Planning"
+            },
+            {
+              "n": 5,
+              "slug": "probability",
+              "title": "Probability"
+            },
+            {
+              "n": 6,
+              "slug": "statistics",
+              "title": "Statistics"
+            }
           ]
         },
         {
-          "slug": "maths-2-geometry", "name": "Mathematics Part 2 (Geometry)", "short": "Geometry",
+          "slug": "maths-2-geometry",
+          "name": "Mathematics Part 2 (Geometry)",
+          "short": "Geometry",
           "chapters": [
-            {"n": 1, "slug": "similarity", "title": "Similarity"},
-            {"n": 2, "slug": "pythagoras-theorem", "title": "Pythagoras Theorem"},
-            {"n": 3, "slug": "circle", "title": "Circle"},
-            {"n": 4, "slug": "geometric-constructions", "title": "Geometric Constructions"},
-            {"n": 5, "slug": "co-ordinate-geometry", "title": "Co-ordinate Geometry"},
-            {"n": 6, "slug": "trigonometry", "title": "Trigonometry"},
-            {"n": 7, "slug": "mensuration", "title": "Mensuration"}
+            {
+              "n": 1,
+              "slug": "similarity",
+              "title": "Similarity"
+            },
+            {
+              "n": 2,
+              "slug": "pythagoras-theorem",
+              "title": "Pythagoras Theorem"
+            },
+            {
+              "n": 3,
+              "slug": "circle",
+              "title": "Circle"
+            },
+            {
+              "n": 4,
+              "slug": "geometric-constructions",
+              "title": "Geometric Constructions"
+            },
+            {
+              "n": 5,
+              "slug": "co-ordinate-geometry",
+              "title": "Co-ordinate Geometry"
+            },
+            {
+              "n": 6,
+              "slug": "trigonometry",
+              "title": "Trigonometry"
+            },
+            {
+              "n": 7,
+              "slug": "mensuration",
+              "title": "Mensuration"
+            }
           ]
         }
       ]
@@ -102,98 +435,313 @@
       "keywords": "mht cet pyq chapter wise, mht cet previous year questions with solutions, class 12 physics mcq maharashtra board, hsc class 12 pcm free notes, mht cet physics pyq, mht cet chemistry pyq, mht cet maths pyq",
       "subjects": [
         {
-          "slug": "physics", "name": "Physics", "short": "Physics",
+          "slug": "physics",
+          "name": "Physics",
+          "short": "Physics",
           "chapters": [
-            {"n": 1, "slug": "rotational-dynamics", "title": "Rotational Dynamics", "practice": "hsc-12-physics-ch1-rotational-dynamics.json",
-             "description": "Rotational Dynamics MHT-CET previous year questions with solutions — Maharashtra Board HSC Class 12 Physics Chapter 1. Topic-wise formulas and PYQs on circular motion, banking of roads, conical pendulum, vertical circle, moment of inertia, theorems, angular momentum and rolling motion. Free, no login.",
-             "keywords": "rotational dynamics mht cet pyq, rotational dynamics mht cet questions, rotational dynamics class 12 mcq, rotational dynamics formulas, moment of inertia mht cet questions, circular motion mht cet pyq, banking of roads mht cet, rolling motion mcq, class 12 physics chapter 1 maharashtra board, mht cet physics previous year questions chapter wise"},
-            {"n": 2, "slug": "mechanical-properties-of-fluids", "weightage": "Very High", "title": "Mechanical Properties of Fluids", "practice": "hsc-12-physics-ch2-mechanical-properties-of-fluids.json",
-             "description": "Mechanical Properties of Fluids MHT-CET previous year questions with step-by-step solutions \u2014 Maharashtra Board HSC Class 12 Physics Chapter 2. Formulas and PYQs on pressure, Pascal's law, surface tension, excess pressure, capillarity, viscosity, terminal velocity and Bernoulli's principle.",
-             "keywords": "mechanical properties of fluids mht cet pyq, surface tension mht cet questions, capillary rise mcq, terminal velocity mcq, bernoulli theorem mcq, class 12 physics chapter 2 maharashtra board"},
-            {"n": 3, "slug": "kinetic-theory-of-gases-and-radiation", "weightage": "High", "title": "Kinetic Theory of Gases and Radiation", "practice": "hsc-12-physics-ch3-kinetic-theory-of-gases-and-radiation.json",
-             "description": "Kinetic Theory of Gases and Radiation MHT-CET previous year questions with step-by-step solutions \u2014 Maharashtra Board HSC Class 12 Physics Chapter 3. Formulas and PYQs on rms speed, degrees of freedom, specific heats, black body radiation, Wien's and Stefan's laws.",
-             "keywords": "kinetic theory of gases mht cet pyq, rms speed mcq, specific heat gas mcq, stefan law mcq, wien displacement law mcq, black body radiation mht cet, class 12 physics chapter 3 maharashtra board"},
-            {"n": 4, "slug": "thermodynamics", "weightage": "High", "title": "Thermodynamics", "practice": "hsc-12-physics-ch4-thermodynamics.json",
-             "description": "Thermodynamics MHT-CET previous year questions with step-by-step solutions \u2014 Maharashtra Board HSC Class 12 Physics Chapter 4. Formulas and PYQs on first law, isothermal, isobaric, isochoric and adiabatic processes, cyclic processes, Carnot engine and refrigerator.",
-             "keywords": "thermodynamics mht cet pyq, adiabatic process mcq, carnot engine mcq, first law of thermodynamics mcq, class 12 physics chapter 4 maharashtra board"},
-            {"n": 5, "slug": "oscillations", "weightage": "Very High", "title": "Oscillations", "practice": "hsc-12-physics-ch5-oscillations.json",
-             "description": "Oscillations MHT-CET previous year questions with step-by-step solutions \u2014 Maharashtra Board HSC Class 12 Physics Chapter 5. Formulas and PYQs on SHM equations, velocity and acceleration, energy in SHM, spring-mass systems and simple pendulum.",
-             "keywords": "oscillations mht cet pyq, shm mht cet questions, simple pendulum mcq, spring mass system mcq, energy in shm mcq, class 12 physics chapter 5 maharashtra board"},
-            {"n": 6, "slug": "superposition-of-waves", "weightage": "Very High", "title": "Superposition of Waves", "practice": "hsc-12-physics-ch6-superposition-of-waves.json",
-             "description": "Superposition of Waves MHT-CET previous year questions with step-by-step solutions \u2014 Maharashtra Board HSC Class 12 Physics Chapter 6. Formulas and PYQs on progressive waves, beats, stationary waves, sonometer, organ pipes, resonance tube and Doppler effect.",
-             "keywords": "superposition of waves mht cet pyq, organ pipe mht cet questions, beats mcq, stationary waves mcq, sonometer mcq, doppler effect mcq, class 12 physics chapter 6 maharashtra board"},
-            {"n": 7, "slug": "wave-optics", "title": "Wave Optics", "practice": "hsc-12-physics-ch7-wave-optics.json",
-             "description": "Wave Optics MHT-CET previous year questions with step-by-step solutions \u2014 Maharashtra Board HSC Class 12 Physics Chapter 7. Formulas and topic-wise PYQs on Huygens' principle, polarisation, Malus and Brewster laws, interference, Young's double slit, single-slit diffraction and resolving power.",
-             "keywords": "wave optics mht cet pyq, young double slit mht cet questions, polarisation mcq, diffraction single slit mcq, wave optics class 12 formulas, class 12 physics chapter 7 maharashtra board"},
-            {"n": 8, "slug": "electrostatics", "title": "Electrostatics", "practice": "hsc-12-physics-ch8-electrostatics.json",
-             "description": "Electrostatics MHT-CET previous year questions with step-by-step solutions — Maharashtra Board HSC Class 12 Physics Chapter 8. Topic-wise formulas and PYQs on Coulomb's law, electric field, Gauss's law, potential, dipole, conductors, dielectrics, capacitors and energy stored. Free, no login.",
-             "keywords": "electrostatics mht cet pyq, electrostatics mht cet questions, capacitor mht cet questions, gauss law mht cet, electric dipole mcq, electric potential mcq class 12, class 12 physics chapter 8 maharashtra board, electrostatics class 12 formulas, mht cet physics previous year questions chapter wise"},
-            {"n": 9, "slug": "current-electricity", "title": "Current Electricity", "practice": "hsc-12-physics-ch9-current-electricity.json",
-             "description": "Current Electricity MHT-CET previous year questions with step-by-step solutions \u2014 Maharashtra Board HSC Class 12 Physics Chapter 9. Formulas and PYQs on Kirchhoff's laws, Wheatstone and metre bridge, potentiometer, and galvanometer to ammeter/voltmeter conversion.",
-             "keywords": "current electricity mht cet pyq, potentiometer mht cet questions, metre bridge mcq, galvanometer ammeter voltmeter mcq, kirchhoff laws mcq, class 12 physics chapter 9 maharashtra board"},
-            {"n": 10, "slug": "magnetic-fields-due-to-electric-current", "title": "Magnetic Fields due to Electric Current"},
-            {"n": 11, "slug": "magnetic-materials", "title": "Magnetic Materials"},
-            {"n": 12, "slug": "electromagnetic-induction", "title": "Electromagnetic Induction", "practice": "hsc-12-physics-ch12-electromagnetic-induction.json",
-             "description": "Electromagnetic Induction MHT-CET previous year questions with step-by-step solutions \u2014 Maharashtra Board HSC Class 12 Physics Chapter 12. Formulas and PYQs on Faraday and Lenz laws, motional emf, self and mutual inductance, AC generator and transformer.",
-             "keywords": "electromagnetic induction mht cet pyq, emi mht cet questions, self inductance mcq, mutual inductance mcq, transformer mcq, motional emf mcq, class 12 physics chapter 12 maharashtra board"},
-            {"n": 13, "slug": "ac-circuits", "title": "AC Circuits", "practice": "hsc-12-physics-ch13-ac-circuits.json",
-             "description": "AC Circuits MHT-CET previous year questions with step-by-step solutions \u2014 Maharashtra Board HSC Class 12 Physics Chapter 13. Formulas and PYQs on rms values, reactance, LCR circuits, resonance, power factor and LC oscillations.",
-             "keywords": "ac circuits mht cet pyq, alternating current mht cet questions, lcr circuit mcq, resonance mcq, power factor mcq, class 12 physics chapter 13 maharashtra board"},
-            {"n": 14, "slug": "dual-nature-of-radiation-and-matter", "title": "Dual Nature of Radiation and Matter", "practice": "hsc-12-physics-ch14-dual-nature.json",
-             "description": "Dual Nature of Radiation and Matter MHT-CET previous year questions with step-by-step solutions \u2014 Maharashtra Board HSC Class 12 Physics Chapter 14. Formulas and PYQs on photoelectric effect, Einstein's equation, photons and de Broglie wavelength.",
-             "keywords": "dual nature mht cet pyq, photoelectric effect mht cet questions, de broglie wavelength mcq, einstein photoelectric equation mcq, class 12 physics chapter 14 maharashtra board"},
-            {"n": 15, "slug": "structure-of-atoms-and-nuclei", "title": "Structure of Atoms and Nuclei", "practice": "hsc-12-physics-ch15-atoms-and-nuclei.json",
-             "description": "Structure of Atoms and Nuclei MHT-CET previous year questions with step-by-step solutions \u2014 Maharashtra Board HSC Class 12 Physics Chapter 15. Formulas and PYQs on Bohr model, hydrogen spectrum, binding energy, radioactivity and nuclear reactions.",
-             "keywords": "atoms and nuclei mht cet pyq, bohr model mht cet questions, hydrogen spectrum mcq, radioactivity half life mcq, binding energy mcq, class 12 physics chapter 15 maharashtra board"},
-            {"n": 16, "slug": "semiconductor-devices", "title": "Semiconductor Devices", "practice": "hsc-12-physics-ch16-semiconductor-devices.json",
-             "description": "Semiconductor Devices MHT-CET previous year questions with step-by-step solutions \u2014 Maharashtra Board HSC Class 12 Physics Chapter 16. Formulas and PYQs on n- and p-type semiconductors, p-n junction, Zener, LED, photodiode, transistor and logic gates.",
-             "keywords": "semiconductor devices mht cet pyq, logic gates mht cet questions, transistor mcq, zener diode mcq, pn junction mcq, class 12 physics chapter 16 maharashtra board"}
+            {
+              "n": 1,
+              "slug": "rotational-dynamics",
+              "title": "Rotational Dynamics",
+              "practice": "hsc-12-physics-ch1-rotational-dynamics.json",
+              "description": "Rotational Dynamics MHT-CET previous year questions with solutions — Maharashtra Board HSC Class 12 Physics Chapter 1. Topic-wise formulas and PYQs on circular motion, banking of roads, conical pendulum, vertical circle, moment of inertia, theorems, angular momentum and rolling motion. Free, no login.",
+              "keywords": "rotational dynamics mht cet pyq, rotational dynamics mht cet questions, rotational dynamics class 12 mcq, rotational dynamics formulas, moment of inertia mht cet questions, circular motion mht cet pyq, banking of roads mht cet, rolling motion mcq, class 12 physics chapter 1 maharashtra board, mht cet physics previous year questions chapter wise"
+            },
+            {
+              "n": 2,
+              "slug": "mechanical-properties-of-fluids",
+              "weightage": "Very High",
+              "title": "Mechanical Properties of Fluids",
+              "practice": "hsc-12-physics-ch2-mechanical-properties-of-fluids.json",
+              "description": "Mechanical Properties of Fluids MHT-CET previous year questions with step-by-step solutions — Maharashtra Board HSC Class 12 Physics Chapter 2. Formulas and PYQs on pressure, Pascal's law, surface tension, excess pressure, capillarity, viscosity, terminal velocity and Bernoulli's principle.",
+              "keywords": "mechanical properties of fluids mht cet pyq, surface tension mht cet questions, capillary rise mcq, terminal velocity mcq, bernoulli theorem mcq, class 12 physics chapter 2 maharashtra board"
+            },
+            {
+              "n": 3,
+              "slug": "kinetic-theory-of-gases-and-radiation",
+              "weightage": "High",
+              "title": "Kinetic Theory of Gases and Radiation",
+              "practice": "hsc-12-physics-ch3-kinetic-theory-of-gases-and-radiation.json",
+              "description": "Kinetic Theory of Gases and Radiation MHT-CET previous year questions with step-by-step solutions — Maharashtra Board HSC Class 12 Physics Chapter 3. Formulas and PYQs on rms speed, degrees of freedom, specific heats, black body radiation, Wien's and Stefan's laws.",
+              "keywords": "kinetic theory of gases mht cet pyq, rms speed mcq, specific heat gas mcq, stefan law mcq, wien displacement law mcq, black body radiation mht cet, class 12 physics chapter 3 maharashtra board"
+            },
+            {
+              "n": 4,
+              "slug": "thermodynamics",
+              "weightage": "High",
+              "title": "Thermodynamics",
+              "practice": "hsc-12-physics-ch4-thermodynamics.json",
+              "description": "Thermodynamics MHT-CET previous year questions with step-by-step solutions — Maharashtra Board HSC Class 12 Physics Chapter 4. Formulas and PYQs on first law, isothermal, isobaric, isochoric and adiabatic processes, cyclic processes, Carnot engine and refrigerator.",
+              "keywords": "thermodynamics mht cet pyq, adiabatic process mcq, carnot engine mcq, first law of thermodynamics mcq, class 12 physics chapter 4 maharashtra board"
+            },
+            {
+              "n": 5,
+              "slug": "oscillations",
+              "weightage": "Very High",
+              "title": "Oscillations",
+              "practice": "hsc-12-physics-ch5-oscillations.json",
+              "description": "Oscillations MHT-CET previous year questions with step-by-step solutions — Maharashtra Board HSC Class 12 Physics Chapter 5. Formulas and PYQs on SHM equations, velocity and acceleration, energy in SHM, spring-mass systems and simple pendulum.",
+              "keywords": "oscillations mht cet pyq, shm mht cet questions, simple pendulum mcq, spring mass system mcq, energy in shm mcq, class 12 physics chapter 5 maharashtra board"
+            },
+            {
+              "n": 6,
+              "slug": "superposition-of-waves",
+              "weightage": "Very High",
+              "title": "Superposition of Waves",
+              "practice": "hsc-12-physics-ch6-superposition-of-waves.json",
+              "description": "Superposition of Waves MHT-CET previous year questions with step-by-step solutions — Maharashtra Board HSC Class 12 Physics Chapter 6. Formulas and PYQs on progressive waves, beats, stationary waves, sonometer, organ pipes, resonance tube and Doppler effect.",
+              "keywords": "superposition of waves mht cet pyq, organ pipe mht cet questions, beats mcq, stationary waves mcq, sonometer mcq, doppler effect mcq, class 12 physics chapter 6 maharashtra board"
+            },
+            {
+              "n": 7,
+              "slug": "wave-optics",
+              "title": "Wave Optics",
+              "practice": "hsc-12-physics-ch7-wave-optics.json",
+              "description": "Wave Optics MHT-CET previous year questions with step-by-step solutions — Maharashtra Board HSC Class 12 Physics Chapter 7. Formulas and topic-wise PYQs on Huygens' principle, polarisation, Malus and Brewster laws, interference, Young's double slit, single-slit diffraction and resolving power.",
+              "keywords": "wave optics mht cet pyq, young double slit mht cet questions, polarisation mcq, diffraction single slit mcq, wave optics class 12 formulas, class 12 physics chapter 7 maharashtra board"
+            },
+            {
+              "n": 8,
+              "slug": "electrostatics",
+              "title": "Electrostatics",
+              "practice": "hsc-12-physics-ch8-electrostatics.json",
+              "description": "Electrostatics MHT-CET previous year questions with step-by-step solutions — Maharashtra Board HSC Class 12 Physics Chapter 8. Topic-wise formulas and PYQs on Coulomb's law, electric field, Gauss's law, potential, dipole, conductors, dielectrics, capacitors and energy stored. Free, no login.",
+              "keywords": "electrostatics mht cet pyq, electrostatics mht cet questions, capacitor mht cet questions, gauss law mht cet, electric dipole mcq, electric potential mcq class 12, class 12 physics chapter 8 maharashtra board, electrostatics class 12 formulas, mht cet physics previous year questions chapter wise"
+            },
+            {
+              "n": 9,
+              "slug": "current-electricity",
+              "title": "Current Electricity",
+              "practice": "hsc-12-physics-ch9-current-electricity.json",
+              "description": "Current Electricity MHT-CET previous year questions with step-by-step solutions — Maharashtra Board HSC Class 12 Physics Chapter 9. Formulas and PYQs on Kirchhoff's laws, Wheatstone and metre bridge, potentiometer, and galvanometer to ammeter/voltmeter conversion.",
+              "keywords": "current electricity mht cet pyq, potentiometer mht cet questions, metre bridge mcq, galvanometer ammeter voltmeter mcq, kirchhoff laws mcq, class 12 physics chapter 9 maharashtra board"
+            },
+            {
+              "n": 10,
+              "slug": "magnetic-fields-due-to-electric-current",
+              "title": "Magnetic Fields due to Electric Current"
+            },
+            {
+              "n": 11,
+              "slug": "magnetic-materials",
+              "title": "Magnetic Materials"
+            },
+            {
+              "n": 12,
+              "slug": "electromagnetic-induction",
+              "title": "Electromagnetic Induction",
+              "practice": "hsc-12-physics-ch12-electromagnetic-induction.json",
+              "description": "Electromagnetic Induction MHT-CET previous year questions with step-by-step solutions — Maharashtra Board HSC Class 12 Physics Chapter 12. Formulas and PYQs on Faraday and Lenz laws, motional emf, self and mutual inductance, AC generator and transformer.",
+              "keywords": "electromagnetic induction mht cet pyq, emi mht cet questions, self inductance mcq, mutual inductance mcq, transformer mcq, motional emf mcq, class 12 physics chapter 12 maharashtra board"
+            },
+            {
+              "n": 13,
+              "slug": "ac-circuits",
+              "title": "AC Circuits",
+              "practice": "hsc-12-physics-ch13-ac-circuits.json",
+              "description": "AC Circuits MHT-CET previous year questions with step-by-step solutions — Maharashtra Board HSC Class 12 Physics Chapter 13. Formulas and PYQs on rms values, reactance, LCR circuits, resonance, power factor and LC oscillations.",
+              "keywords": "ac circuits mht cet pyq, alternating current mht cet questions, lcr circuit mcq, resonance mcq, power factor mcq, class 12 physics chapter 13 maharashtra board"
+            },
+            {
+              "n": 14,
+              "slug": "dual-nature-of-radiation-and-matter",
+              "title": "Dual Nature of Radiation and Matter",
+              "practice": "hsc-12-physics-ch14-dual-nature.json",
+              "description": "Dual Nature of Radiation and Matter MHT-CET previous year questions with step-by-step solutions — Maharashtra Board HSC Class 12 Physics Chapter 14. Formulas and PYQs on photoelectric effect, Einstein's equation, photons and de Broglie wavelength.",
+              "keywords": "dual nature mht cet pyq, photoelectric effect mht cet questions, de broglie wavelength mcq, einstein photoelectric equation mcq, class 12 physics chapter 14 maharashtra board"
+            },
+            {
+              "n": 15,
+              "slug": "structure-of-atoms-and-nuclei",
+              "title": "Structure of Atoms and Nuclei",
+              "practice": "hsc-12-physics-ch15-atoms-and-nuclei.json",
+              "description": "Structure of Atoms and Nuclei MHT-CET previous year questions with step-by-step solutions — Maharashtra Board HSC Class 12 Physics Chapter 15. Formulas and PYQs on Bohr model, hydrogen spectrum, binding energy, radioactivity and nuclear reactions.",
+              "keywords": "atoms and nuclei mht cet pyq, bohr model mht cet questions, hydrogen spectrum mcq, radioactivity half life mcq, binding energy mcq, class 12 physics chapter 15 maharashtra board"
+            },
+            {
+              "n": 16,
+              "slug": "semiconductor-devices",
+              "title": "Semiconductor Devices",
+              "practice": "hsc-12-physics-ch16-semiconductor-devices.json",
+              "description": "Semiconductor Devices MHT-CET previous year questions with step-by-step solutions — Maharashtra Board HSC Class 12 Physics Chapter 16. Formulas and PYQs on n- and p-type semiconductors, p-n junction, Zener, LED, photodiode, transistor and logic gates.",
+              "keywords": "semiconductor devices mht cet pyq, logic gates mht cet questions, transistor mcq, zener diode mcq, pn junction mcq, class 12 physics chapter 16 maharashtra board"
+            }
           ]
         },
         {
-          "slug": "chemistry", "name": "Chemistry", "short": "Chemistry",
+          "slug": "chemistry",
+          "name": "Chemistry",
+          "short": "Chemistry",
           "chapters": [
-            {"n": 1, "slug": "solid-state", "title": "Solid State"},
-            {"n": 2, "slug": "solutions", "title": "Solutions"},
-            {"n": 3, "slug": "ionic-equilibria", "title": "Ionic Equilibria"},
-            {"n": 4, "slug": "chemical-thermodynamics", "title": "Chemical Thermodynamics"},
-            {"n": 5, "slug": "electrochemistry", "title": "Electrochemistry"},
-            {"n": 6, "slug": "chemical-kinetics", "title": "Chemical Kinetics"},
-            {"n": 7, "slug": "elements-of-groups-16-17-and-18", "title": "Elements of Groups 16, 17 and 18"},
-            {"n": 8, "slug": "transition-and-inner-transition-elements", "title": "Transition and Inner Transition Elements"},
-            {"n": 9, "slug": "coordination-compounds", "title": "Coordination Compounds"},
-            {"n": 10, "slug": "halogen-derivatives", "title": "Halogen Derivatives"},
-            {"n": 11, "slug": "alcohols-phenols-and-ethers", "title": "Alcohols, Phenols and Ethers"},
-            {"n": 12, "slug": "aldehydes-ketones-and-carboxylic-acids", "title": "Aldehydes, Ketones and Carboxylic Acids"},
-            {"n": 13, "slug": "amines", "title": "Amines"},
-            {"n": 14, "slug": "biomolecules", "title": "Biomolecules"},
-            {"n": 15, "slug": "introduction-to-polymer-chemistry", "title": "Introduction to Polymer Chemistry"},
-            {"n": 16, "slug": "green-chemistry-and-nanochemistry", "title": "Green Chemistry and Nanochemistry"}
+            {
+              "n": 1,
+              "slug": "solid-state",
+              "title": "Solid State"
+            },
+            {
+              "n": 2,
+              "slug": "solutions",
+              "title": "Solutions"
+            },
+            {
+              "n": 3,
+              "slug": "ionic-equilibria",
+              "title": "Ionic Equilibria"
+            },
+            {
+              "n": 4,
+              "slug": "chemical-thermodynamics",
+              "title": "Chemical Thermodynamics"
+            },
+            {
+              "n": 5,
+              "slug": "electrochemistry",
+              "title": "Electrochemistry"
+            },
+            {
+              "n": 6,
+              "slug": "chemical-kinetics",
+              "title": "Chemical Kinetics"
+            },
+            {
+              "n": 7,
+              "slug": "elements-of-groups-16-17-and-18",
+              "title": "Elements of Groups 16, 17 and 18"
+            },
+            {
+              "n": 8,
+              "slug": "transition-and-inner-transition-elements",
+              "title": "Transition and Inner Transition Elements"
+            },
+            {
+              "n": 9,
+              "slug": "coordination-compounds",
+              "title": "Coordination Compounds"
+            },
+            {
+              "n": 10,
+              "slug": "halogen-derivatives",
+              "title": "Halogen Derivatives"
+            },
+            {
+              "n": 11,
+              "slug": "alcohols-phenols-and-ethers",
+              "title": "Alcohols, Phenols and Ethers"
+            },
+            {
+              "n": 12,
+              "slug": "aldehydes-ketones-and-carboxylic-acids",
+              "title": "Aldehydes, Ketones and Carboxylic Acids"
+            },
+            {
+              "n": 13,
+              "slug": "amines",
+              "title": "Amines"
+            },
+            {
+              "n": 14,
+              "slug": "biomolecules",
+              "title": "Biomolecules"
+            },
+            {
+              "n": 15,
+              "slug": "introduction-to-polymer-chemistry",
+              "title": "Introduction to Polymer Chemistry"
+            },
+            {
+              "n": 16,
+              "slug": "green-chemistry-and-nanochemistry",
+              "title": "Green Chemistry and Nanochemistry"
+            }
           ]
         },
         {
-          "slug": "maths-1", "name": "Mathematics & Statistics Part 1", "short": "Maths 1",
+          "slug": "maths-1",
+          "name": "Mathematics & Statistics Part 1",
+          "short": "Maths 1",
           "chapters": [
-            {"n": 1, "slug": "mathematical-logic", "title": "Mathematical Logic"},
-            {"n": 2, "slug": "matrices", "title": "Matrices"},
-            {"n": 3, "slug": "trigonometric-functions", "title": "Trigonometric Functions"},
-            {"n": 4, "slug": "pair-of-straight-lines", "title": "Pair of Straight Lines"},
-            {"n": 5, "slug": "vectors", "title": "Vectors"},
-            {"n": 6, "slug": "line-and-plane", "title": "Line and Plane"},
-            {"n": 7, "slug": "linear-programming", "title": "Linear Programming"}
+            {
+              "n": 1,
+              "slug": "mathematical-logic",
+              "title": "Mathematical Logic"
+            },
+            {
+              "n": 2,
+              "slug": "matrices",
+              "title": "Matrices"
+            },
+            {
+              "n": 3,
+              "slug": "trigonometric-functions",
+              "title": "Trigonometric Functions"
+            },
+            {
+              "n": 4,
+              "slug": "pair-of-straight-lines",
+              "title": "Pair of Straight Lines"
+            },
+            {
+              "n": 5,
+              "slug": "vectors",
+              "title": "Vectors"
+            },
+            {
+              "n": 6,
+              "slug": "line-and-plane",
+              "title": "Line and Plane"
+            },
+            {
+              "n": 7,
+              "slug": "linear-programming",
+              "title": "Linear Programming"
+            }
           ]
         },
         {
-          "slug": "maths-2", "name": "Mathematics & Statistics Part 2", "short": "Maths 2",
+          "slug": "maths-2",
+          "name": "Mathematics & Statistics Part 2",
+          "short": "Maths 2",
           "chapters": [
-            {"n": 1, "slug": "differentiation", "title": "Differentiation"},
-            {"n": 2, "slug": "applications-of-derivatives", "title": "Applications of Derivatives"},
-            {"n": 3, "slug": "indefinite-integration", "title": "Indefinite Integration"},
-            {"n": 4, "slug": "definite-integration", "title": "Definite Integration"},
-            {"n": 5, "slug": "application-of-definite-integration", "title": "Application of Definite Integration"},
-            {"n": 6, "slug": "differential-equations", "title": "Differential Equations"},
-            {"n": 7, "slug": "probability-distributions", "title": "Probability Distributions"},
-            {"n": 8, "slug": "binomial-distribution", "title": "Binomial Distribution"}
+            {
+              "n": 1,
+              "slug": "differentiation",
+              "title": "Differentiation"
+            },
+            {
+              "n": 2,
+              "slug": "applications-of-derivatives",
+              "title": "Applications of Derivatives"
+            },
+            {
+              "n": 3,
+              "slug": "indefinite-integration",
+              "title": "Indefinite Integration"
+            },
+            {
+              "n": 4,
+              "slug": "definite-integration",
+              "title": "Definite Integration"
+            },
+            {
+              "n": 5,
+              "slug": "application-of-definite-integration",
+              "title": "Application of Definite Integration"
+            },
+            {
+              "n": 6,
+              "slug": "differential-equations",
+              "title": "Differential Equations"
+            },
+            {
+              "n": 7,
+              "slug": "probability-distributions",
+              "title": "Probability Distributions"
+            },
+            {
+              "n": 8,
+              "slug": "binomial-distribution",
+              "title": "Binomial Distribution"
+            }
           ]
         }
       ]
@@ -262,12 +810,20 @@
             {
               "n": 6,
               "slug": "mechanical-properties-of-solids",
-              "title": "Mechanical Properties of Solids"
+              "title": "Mechanical Properties of Solids",
+              "practice": "hsc-11-physics-ch6-mechanical-properties-of-solids.json",
+              "description": "Mechanical Properties of Solids MHT-CET previous year questions with step-by-step solutions — Maharashtra Board HSC Class 11 Physics Chapter 6. Formulas and PYQs on stress and strain, Young's modulus, bulk modulus, Poisson's ratio, elastic energy and thermal stress.",
+              "keywords": "mechanical properties of solids mht cet pyq, mechanical properties of solids class 11 physics mcq, mechanical properties of solids previous year questions, maharashtra board class 11 physics chapter 6, mht cet physics class 11, mindskyra free library",
+              "note": "This chapter is not in the MHT-CET 2026 Std XI list. Cards tagged with a year are real MHT-CET questions from years when this topic was examined; the rest are practice questions in the same pattern. Useful for boards, JEE and older-pattern practice."
             },
             {
               "n": 7,
               "slug": "thermal-properties-of-matter",
-              "title": "Thermal Properties of Matter"
+              "title": "Thermal Properties of Matter",
+              "practice": "hsc-11-physics-ch7-thermal-properties-of-matter.json",
+              "weightage": "High",
+              "description": "Thermal Properties of Matter MHT-CET previous year questions with step-by-step solutions — Maharashtra Board HSC Class 11 Physics Chapter 7. Formulas and PYQs on thermal expansion, calorimetry, latent heat, conduction, radiation and Newton's law of cooling.",
+              "keywords": "thermal properties of matter mht cet pyq, thermal properties of matter class 11 physics mcq, thermal properties of matter previous year questions, maharashtra board class 11 physics chapter 7, mht cet physics class 11, mindskyra free library"
             },
             {
               "n": 8,
@@ -280,32 +836,56 @@
             {
               "n": 9,
               "slug": "optics",
-              "title": "Optics"
+              "title": "Optics",
+              "practice": "hsc-11-physics-ch9-optics.json",
+              "weightage": "Very High",
+              "description": "Optics MHT-CET previous year questions with step-by-step solutions — Maharashtra Board HSC Class 11 Physics Chapter 9. Formulas and PYQs on refraction, apparent depth, total internal reflection, prism, lenses, lens-maker's formula, microscope and telescope.",
+              "keywords": "optics mht cet pyq, optics class 11 physics mcq, optics previous year questions, maharashtra board class 11 physics chapter 9, mht cet physics class 11, mindskyra free library"
             },
             {
               "n": 10,
               "slug": "electrostatics",
-              "title": "Electrostatics"
+              "title": "Electrostatics",
+              "practice": "hsc-11-physics-ch10-electrostatics.json",
+              "weightage": "High",
+              "description": "Electrostatics MHT-CET previous year questions with step-by-step solutions — Maharashtra Board HSC Class 11 Physics Chapter 10. Formulas and PYQs on Coulomb's law, equilibrium of charges, electric field, dipole and Gauss's law.",
+              "keywords": "electrostatics mht cet pyq, electrostatics class 11 physics mcq, electrostatics previous year questions, maharashtra board class 11 physics chapter 10, mht cet physics class 11, mindskyra free library"
             },
             {
               "n": 11,
               "slug": "electric-current-through-conductors",
-              "title": "Electric Current Through Conductors"
+              "title": "Electric Current Through Conductors",
+              "practice": "hsc-11-physics-ch11-electric-current-through-conductors.json",
+              "description": "Electric Current Through Conductors MHT-CET previous year questions with step-by-step solutions — Maharashtra Board HSC Class 11 Physics Chapter 11. Formulas and PYQs on drift velocity, Ohm's law, resistivity, colour code, combinations and electric power.",
+              "keywords": "electric current through conductors mht cet pyq, electric current through conductors class 11 physics mcq, electric current through conductors previous year questions, maharashtra board class 11 physics chapter 11, mht cet physics class 11, mindskyra free library",
+              "note": "This chapter is not in the MHT-CET 2026 Std XI list. Cards tagged with a year are real MHT-CET questions from years when this topic was examined; the rest are practice questions in the same pattern. Useful for boards, JEE and older-pattern practice."
             },
             {
               "n": 12,
               "slug": "magnetism",
-              "title": "Magnetism"
+              "title": "Magnetism",
+              "practice": "hsc-11-physics-ch12-magnetism.json",
+              "description": "Magnetism MHT-CET previous year questions with step-by-step solutions — Maharashtra Board HSC Class 11 Physics Chapter 12. Formulas and PYQs on bar magnet, magnetic moment, axial and equatorial field, torque, oscillations and Earth's magnetism.",
+              "keywords": "magnetism mht cet pyq, magnetism class 11 physics mcq, magnetism previous year questions, maharashtra board class 11 physics chapter 12, mht cet physics class 11, mindskyra free library",
+              "note": "This chapter is not in the MHT-CET 2026 Std XI list. Cards tagged with a year are real MHT-CET questions from years when this topic was examined; the rest are practice questions in the same pattern. Useful for boards, JEE and older-pattern practice."
             },
             {
               "n": 13,
               "slug": "electromagnetic-waves-and-communication-system",
-              "title": "Electromagnetic Waves and Communication System"
+              "title": "Electromagnetic Waves and Communication System",
+              "practice": "hsc-11-physics-ch13-em-waves-and-communication.json",
+              "description": "Electromagnetic Waves and Communication System MHT-CET previous year questions with step-by-step solutions — Maharashtra Board HSC Class 11 Physics Chapter 13. Formulas and PYQs on EM spectrum, propagation of radio waves, modulation and communication systems.",
+              "keywords": "electromagnetic waves and communication system mht cet pyq, electromagnetic waves and communication system class 11 physics mcq, electromagnetic waves and communication system previous year questions, maharashtra board class 11 physics chapter 13, mht cet physics class 11, mindskyra free library",
+              "note": "This chapter is not in the MHT-CET 2026 Std XI list. Cards tagged with a year are real MHT-CET questions from years when this topic was examined; the rest are practice questions in the same pattern. Useful for boards, JEE and older-pattern practice."
             },
             {
               "n": 14,
               "slug": "semiconductors",
-              "title": "Semiconductors"
+              "title": "Semiconductors",
+              "practice": "hsc-11-physics-ch14-semiconductors.json",
+              "weightage": "High",
+              "description": "Semiconductors MHT-CET previous year questions with step-by-step solutions — Maharashtra Board HSC Class 11 Physics Chapter 14. Formulas and PYQs on energy bands, intrinsic and extrinsic semiconductors, carrier concentration and p-n junction.",
+              "keywords": "semiconductors mht cet pyq, semiconductors class 11 physics mcq, semiconductors previous year questions, maharashtra board class 11 physics chapter 14, mht cet physics class 11, mindskyra free library"
             }
           ]
         },
