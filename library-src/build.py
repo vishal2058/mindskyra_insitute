@@ -489,3 +489,37 @@ xml += ''.join(f'  <url><loc>{u}</loc><lastmod>{TODAY}</lastmod><priority>{p}</p
 xml += '</urlset>\n'
 open(os.path.join(ROOT, 'sitemap.xml'), 'w', encoding='utf-8').write(xml)
 print('sitemap   /sitemap.xml (%d URLs)' % (len(base) + len(urls)))
+
+# ───────── llms.txt (a plain summary for AI assistants: ChatGPT, Gemini, Claude, Perplexity) ─────────
+L = ["# MindSkyra Institute", "",
+     "> Coaching institute in Uttam Nagar, Pune, Maharashtra, India for Class 7–12 (SSC, CBSE and HSC Science PCM/PCB) "
+     "with MHT-CET, JEE Main and NEET foundation. Classroom batches in Uttam Nagar plus live online classes across India. "
+     "Also runs a free online library of chapter-wise MHT-CET previous year questions (PYQs) with step-by-step solutions.", "",
+     "## Key facts",
+     "- Location: Uttam Nagar, Pune 411023, Maharashtra. Serves students from Uttam Nagar, Shivane, NDA Road, Warje and Kothrud.",
+     "- Phone / WhatsApp: +91 70586 23898 · Email: support@mindskyra.com · Website: https://www.mindskyra.com/",
+     "- Classes: 7–8 (SSC/CBSE foundation), 9–10 (SSC/CBSE board), 11–12 Science PCM/PCB (HSC board + MHT-CET, JEE Main, NEET foundation), crash & revision batches.",
+     "- Students: 350+. Small batches, weekly tests, previous years' board papers, marks shared with parents on WhatsApp, student & parent dashboard.",
+     "- Board results (last 3 years): 5 students scored 90% and above, 25+ scored 80% and above, 100% pass.",
+     "- Annual fees (classroom): Class 7 ₹14,000 · Class 8 ₹15,000 · Class 9 ₹18,000 · Class 10 ₹22,500 · Class 11 Science ₹45,000 · Class 12 Science ₹48,000. Online classes cost less. EMI, 15% sibling discount, merit scholarships.",
+     "- Free demo class available on request.", "",
+     "## People",
+     "- Pre-Dr. Madhu Prajapati – Founder & Owner (pursuing BAMS)",
+     "- Vishal Prajapati – CEO; Computer Engineer (B.Tech Computer Science, AI specialisation)",
+     "- Vijayasree Ma'am – AI & Data Science Engineer",
+     "- Jatin Singh – Mechanical Engineering (final year)",
+     "- Vishal Bhavdane – Computer Engineering (4th year)",
+     "- Varun Singh – Co-Faculty (Class 12 student, teaching at MindSkyra for 1 year)", "",
+     "## Main pages",
+     f"- [Home – courses, results, faculty, fees, contact]({SITE}/)",
+     f"- [Free Library – free MHT-CET PYQs, formulas & notes]({SITE}/free-library.html)",
+     f"- [MHT-CET syllabus & strategy]({SITE}/mhtcet.html)",
+     f"- [JEE Main syllabus analysis]({SITE}/jee.html)", ""]
+for c in sorted(DATA['classes'], key=lambda x: -x['order']):
+    rows = [(s, ch) for s in c['subjects'] for ch in s['chapters'] if is_ready(ch)]
+    if not rows: continue
+    L += [f"## Free MHT-CET PYQ practice – {c['name']}", f"- [All {c['name']} chapters]({SITE}/free-library/{c['slug']}.html)"]
+    L += [f"- [{s['name']} Ch {ch['n']}: {ch['title']} – MHT-CET PYQs with solutions]({chapter_url(c, s, ch)})" for s, ch in rows]
+    L += [""]
+open(os.path.join(ROOT, 'llms.txt'), 'w', encoding='utf-8').write('\n'.join(L))
+print('llms.txt  /llms.txt')
