@@ -2,7 +2,7 @@
    • Pages: network first, saved copy when offline (every page a student opens is kept for offline use)
    • CSS / JS / fonts / images: served from the saved copy, refreshed in the background
    • Never touches logins, Firebase or analytics */
-const VERSION = 'msk-v1';
+const VERSION = 'msk-v2';
 const PAGES = VERSION + '-pages';
 const ASSETS = VERSION + '-assets';
 const PRECACHE = [
