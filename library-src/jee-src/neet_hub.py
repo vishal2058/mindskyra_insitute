@@ -10,7 +10,9 @@ def load_qs(slug):
     return json.loads(re.search(r"const QS=(\[.*?\]);\n", s, re.S).group(1).replace("<\\/", "</"))
 
 FAQS = [
- ("Is the NEET PYQ mock test free?", "Yes. It is completely free, needs no login and works on mobile and computer."),
+ ("Is the NEET PYQ mock test free?", "Yes. It is 100% free, needs no login, no sign-up and no phone number, and works on mobile and computer."),
+ ("Do I have to give my phone number or Google account?", "No. MindSkyra asks for nothing — no phone number, no OTP, no email, no Google sign-in. Open the test and start."),
+ ("What are the most expected questions for NEET 2027?", "See the free <a href='/neet/most-expected-questions-2027.html'>NEET 2027 most expected questions</a> page: real NEET PYQs from the high-yield chapters with full solutions."),
  ("What is the NEET 2026 exam pattern?", "180 compulsory multiple-choice questions — 45 each in Physics, Chemistry, Botany and Zoology — for 720 marks in 3 hours. A correct answer gets +4 and a wrong answer −1."),
  ("Are these real NEET previous year questions?", "Yes. Every question in the PYQ mock test was asked in a NEET paper from 2020 to 2026 (including NEET 2024 Re-exam and Re-NEET 2026) and shows its paper. Wording and options are MindSkyra’s; solutions are our own."),
  ("Will I see my score and solutions?", "Yes. When you submit you get your score out of 720, section-wise, chapter-wise and year-wise analysis, and a step-by-step solution for every question."),
@@ -27,12 +29,12 @@ def main():
     ld = [
      {"@context": "https://schema.org", "@type": "CollectionPage", "name": "NEET PYQ Mock Tests (Free) — 720 Marks", "url": canon,
       "description": "Free NEET PYQ mock tests: full 720-mark papers of NEET previous year questions 2020–2026 with timer, score and solutions.",
-      "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "url": f"{SITE}/neet/pyq-mock-test-1.html", "name": "NEET PYQ Mock Test 1"}]}},
+      "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "url": f"{SITE}/neet/pyq-mock-test-1.html", "name": "NEET PYQ Mock Test 1"}, {"@type": "ListItem", "position": 2, "url": f"{SITE}/neet/most-expected-questions-2027.html", "name": "NEET 2027 Most Expected Questions"}]}},
      {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
         {"@type": "ListItem", "position": 2, "name": "NEET mock tests & PYQs", "item": canon}]},
      {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
-        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQS]},
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub("<[^>]+>", "", a)}} for q, a in FAQS]},
     ]
     title = "NEET PYQ Mock Test (720 Marks) – Free NEET Previous Year Questions 2020–2026 with Solutions | MindSkyra"
     desc = ("Free NEET PYQ mock test online: 180 real NEET previous year questions (2020–2026, incl. Re-NEET 2026), 720 marks, 3-hour timer, "
@@ -70,13 +72,17 @@ footer{{text-align:center;color:var(--mut);font-size:13.5px;padding:24px}}
  <nav class="sm" style="opacity:.85"><a href="/" style="color:#bbf7d0">Home</a> › NEET mock tests &amp; PYQs</nav>
  <h1>NEET PYQ Mock Test — 720 Marks, Free, with Solutions</h1>
  <p>Practise a full NEET paper built only from <b>NEET previous year questions (2020–2026)</b>. Real exam timing, +4/−1 marking and an OMR-style question palette — then see your score out of 720, your weak chapters and a clear solution for every question.</p>
- <div class="chips"><span>180 questions · 720 marks</span><span>3-hour timer</span><span>+4 / −1</span><span>Physics · Chemistry · Botany · Zoology</span><span>Free · no login</span></div>
+ <div class="chips"><span>180 questions · 720 marks</span><span>3-hour timer</span><span>+4 / −1</span><span>Physics · Chemistry · Botany · Zoology</span><span>Free · no login · no phone number</span></div>
 </div></section>
 <main class="wrap">
  <a class="tc" href="/neet/pyq-mock-test-1.html"><div style="flex:1;min-width:260px"><span class="tag">FREE · PYQ · LIVE</span><h2>NEET PYQ Mock Test 1</h2>
   <p class="mut" style="margin:0">180 questions from NEET 2020–2026 papers, each tagged with its paper. Section-wise, chapter-wise and year-wise report after you submit.</p>
   <div class="meta"><span>180 Qs</span><span>720 marks</span><span>3 hours</span><span>+4 / −1</span><span>Diagrams redrawn</span></div></div>
   <span class="go">Start test →</span></a>
+ <a class="card" href="/neet/most-expected-questions-2027.html" style="display:block;text-decoration:none;color:inherit;border-left:5px solid #047857">
+  <b style="color:#047857;font-size:12px;letter-spacing:.04em">NEW · FREE</b><h2 style="margin-top:6px">NEET 2027 Most Expected Questions — with Solutions</h2>
+  <p class="mut" style="margin:0">High-yield NEET previous year questions (2020–2026) from the chapters asked most, every one with a step-by-step solution. Read them right on the page. <b style="color:#047857">Open →</b></p></a>
+ <p class="card" style="background:#ecfdf5;border-color:#a7f3d0;color:#065f46">✅ <b>Really free:</b> no login, no sign-up, no phone number, no OTP and no Google account.</p>
  <div class="two">
   <section class="card"><h2>Questions by NEET paper</h2><p class="mut">Every question shows the paper it came from:</p>
    <table><tr><th>Paper</th><th>Questions</th></tr>{ptab}</table></section>
