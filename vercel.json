@@ -8,6 +8,10 @@
   ],
   "routes": [
     {
+      "src": "/jee-main/?",
+      "dest": "/jee-main/index.html"
+    },
+    {
       "src": "/(.*)",
       "dest": "/$1"
     }

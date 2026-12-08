@@ -8,12 +8,6 @@ Pattern (NTA Information Bulletin 2027): per subject 20 MCQ + 5 numerical (integ
 Each question: (unit, difficulty, statement, correct, [3 wrong options] or None for numerical, [solution steps])
 Run: python3 mock_test_1.py   → writes /jee-main/mock-test-1.html
 """
-import json, os, random, subprocess, html
-
-HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
-SYL = json.load(open(os.path.join(ROOT, "exam-data", "jee-main", "syllabus-2027.json")))
-UNIT = {s["name"]: {u["n"]: u["title"] for u in s["units"]} for s in SYL["subjects"]}
 
 PHYSICS = [
  (1, "M", r"In the relation $P=\dfrac{a-t^2}{b\,x}$, $P$ is pressure, $x$ is distance and $t$ is time. The dimensions of $b$ are",
@@ -235,45 +229,26 @@ MATHEMATICS = [
   "3", None, [r"$[x]=0,1,2$ on $[0,1),[1,2),[2,3)$.", r"Integral $=0+1+2=3$."]),
 ]
 
-def render(strings):
-    out = subprocess.run(["node", os.path.join(HERE, "..", "katex-render.js")], input=json.dumps(strings),
-                         capture_output=True, text=True, check=True).stdout
-    return json.loads(out)
+from mockgen import build_questions, write_page
 
-def build():
-    qs = []
-    for subj, items in (("Physics", PHYSICS), ("Chemistry", CHEMISTRY), ("Mathematics", MATHEMATICS)):
-        mcq = [i for i in items if i[4] is not None]; num = [i for i in items if i[4] is None]
-        assert len(mcq) == 20 and len(num) == 5, (subj, len(mcq), len(num))
-        units = {i[0] for i in items}
-        assert units == set(UNIT[subj]), (subj, set(UNIT[subj]) - units)
-        rng = random.Random("jee-mock-1-" + subj)
-        for k, (u, diff, q, ans, wrong, sol) in enumerate(mcq + num):
-            assert u in UNIT[subj], (subj, u)
-            item = {"s": subj, "u": u, "ut": UNIT[subj][u], "d": diff, "q": q, "sol": sol, "sec": "A" if wrong else "B"}
-            if wrong:
-                assert len(set([ans] + wrong)) == 4
-                opts = [ans] + wrong; rng.shuffle(opts)
-                item["o"] = opts; item["a"] = opts.index(ans)
-            else:
-                assert ans.lstrip("-").isdigit(); item["a"] = int(ans)
-            qs.append(item)
-    # render math
-    flat = []
-    for it in qs:
-        flat += [it["q"]] + it.get("o", []) + it["sol"]
-    r = iter(render(flat))
-    for it in qs:
-        it["q"] = next(r)
-        if "o" in it: it["o"] = [next(r) for _ in it["o"]]
-        it["sol"] = [next(r) for _ in it["sol"]]
-    return qs
+CFG = {
+ "slug": "mock-test-1", "key": "msk-jee27-mock1",
+ "title": "JEE Main 2027 Mock Test 1 – Free Full-Length Online Test (300 Marks) with Solutions | MindSkyra",
+ "desc": "Free JEE Main 2027 full mock test online: 75 questions, 300 marks, 3 hours, NTA CBT pattern with +4/−1 marking. Instant score, subject and chapter analysis, step-by-step solutions.",
+ "kw": "JEE Main mock test, JEE Main 2027 mock test, free JEE mock test online, JEE Main full test, JEE Main practice test with solutions, NTA mock test",
+ "header": "MindSkyra · JEE Main 2027 · Mock Test 1", "crumb": "Mock Test 1",
+ "h1": "JEE Main 2027 — Full Mock Test 1",
+ "sub": "Paper 1 (B.E./B.Tech.) · Physics, Chemistry, Mathematics · NTA computer-based test pattern",
+ "note": "All 75 questions are original MindSkyra questions on the JEE Main pattern, spread over all 54 units of the official NTA JEE (Main) 2027 syllabus in proportion to recent papers. They are not reproductions of past papers — for real previous-year questions take <a href=\"/jee-main/pyq-mock-test-2.html\">PYQ Mock Test 2</a>.",
+ "intro": "<h2>About this JEE Main mock test</h2><p>A full-length, free JEE Main 2027 mock test that follows the official NTA pattern: 25 questions per subject (20 MCQs + 5 integer-answer questions), +4 for a correct answer and −1 for a wrong one in both sections. Every question covers a unit of the NTA JEE (Main) 2027 syllabus, so one sitting tells you which chapters need work.</p>",
+ "faqs": [
+  ("Is this JEE Main mock test free?", "Yes. It is completely free, needs no login, and works on phone and computer."),
+  ("Does it follow the latest JEE Main 2027 pattern?", "Yes: 75 questions, 300 marks, 3 hours, 20 MCQs + 5 integer questions per subject, and −1 for a wrong answer in both sections, as given in the NTA JEE (Main) 2027 Information Bulletin."),
+  ("Will I see solutions?", "Yes. After you submit you get your score, subject-wise and chapter-wise analysis, and a step-by-step solution for every question."),
+  ("Where can I practise real JEE Main previous-year questions?", "Take <a href='/jee-main/pyq-mock-test-2.html'>JEE Main PYQ Mock Test 2</a>, built only from questions asked in JEE Main 2021–2026, each tagged with its exam date and shift."),
+ ],
+}
 
 if __name__ == "__main__":
-    qs = build()
-    tpl = open(os.path.join(HERE, "mock_template.html")).read()
-    page = tpl.replace("/*__DATA__*/", "const QS=" + json.dumps(qs, ensure_ascii=False).replace("</", "<\\/") + ";")
-    os.makedirs(os.path.join(ROOT, "jee-main"), exist_ok=True)
-    open(os.path.join(ROOT, "jee-main", "mock-test-1.html"), "w").write(page)
-    from collections import Counter
-    print("questions:", len(qs), dict(Counter(q["s"] for q in qs)), "answer positions:", dict(Counter(q["a"] for q in qs if q["sec"] == "A")))
+    qs = build_questions({"Physics": PHYSICS, "Chemistry": CHEMISTRY, "Mathematics": MATHEMATICS}, "jee-mock-1-")
+    write_page(CFG["slug"], CFG, qs)
