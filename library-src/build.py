@@ -552,8 +552,8 @@ exams = (f'<a class="lx-ex live" href="/free-library/hsc-class-12-pcm.html" styl
          f'<div class="lx-exl"><span onclick="event.preventDefault();location.href=\'/free-library/hsc-class-12-pcm.html\'">Class 12 →</span><span onclick="event.preventDefault();location.href=\'/free-library/hsc-class-11-pcm.html\'">Class 11 →</span></div></a>'
          f'<a class="lx-ex live" href="/jee-main/" style="--c:#2563eb;--cs:#eaf1ff"><span class="lx-ei">{ICON["physics"]}</span><span class="lx-st ok">FREE · LIVE</span>'
          f'<h3>JEE Main Mock Tests &amp; PYQs</h3><p>300-mark mock test + PYQ test of real JEE Main 2021–2026 questions, with solutions.</p><div class="lx-exl"><span>Open tests →</span></div></a>'
-         f'<a class="lx-ex" href="{notify("NEET")}" target="_blank" rel="noopener" style="--c:#db2777;--cs:#fdeef6"><span class="lx-ei">{ICON["biology"]}</span><span class="lx-st">COMING SOON</span>'
-         f'<h3>NEET PYQs</h3><p>Chapter-wise solved NEET questions — Physics, Chemistry, Biology.</p><div class="lx-exl"><span>{ICON["bell"]} Notify me on WhatsApp</span></div></a>')
+         f'<a class="lx-ex live" href="/neet/" style="--c:#15803d;--cs:#eaf7ee"><span class="lx-ei">{ICON["biology"]}</span><span class="lx-st ok">FREE · LIVE</span>'
+         f'<h3>NEET PYQ Mock Test</h3><p>720-mark paper of real NEET 2020–2026 questions with timer, score and solutions.</p><div class="lx-exl"><span>Start test →</span></div></a>')
 guides = (f'<a class="lx-g" href="/mhtcet.html"><span>{ICON["compass"]}</span><div><b>MHT-CET Guide</b><small>Pattern, syllabus &amp; preparation</small></div></a>'
           f'<a class="lx-g" href="/jee.html"><span>{ICON["physics"]}</span><div><b>JEE Main Guide</b><small>Pattern, syllabus &amp; preparation</small></div></a>'
           f'<a class="lx-g" href="https://mindskyra-institute.vercel.app/"><span>{ICON["trophy"]}</span><div><b>Class 10 SSC Board Hack</b><small>Key questions &amp; strategy</small></div></a>')
@@ -562,7 +562,7 @@ steps = (f'<div><span>1</span><b>Pick your class</b><p>Class 12, 11 or 10 — ev
          f'<div><span>3</span><b>Practise &amp; check instantly</b><p>Tap an answer — see if it’s right and why.</p></div>')
 FAQ = [
  ("Is the MindSkyra Free Library really free?", "Yes. Every chapter page — concepts, formulas and solved MHT-CET previous year questions — is free to use, with no login, no ads and no sign-up."),
- ("Which classes does the Free Library cover?", "HSC Class 12 Science (PCM), HSC Class 11 Science (PCM) and SSC Class 10 for the Maharashtra State Board. Free JEE Main mock tests and PYQ tests (2021–2026 questions) are live at /jee-main/. Class 9, CBSE Class 10 and NEET PYQs are coming next."),
+ ("Which classes does the Free Library cover?", "HSC Class 12 Science (PCM), HSC Class 11 Science (PCM) and SSC Class 10 for the Maharashtra State Board. Free JEE Main mock tests and PYQ tests (2021–2026 questions) are live at /jee-main/, and a free 720-mark NEET PYQ mock test (2020–2026 questions) is live at /neet/. Class 9 and CBSE Class 10 are coming next."),
  ("Are these real MHT-CET previous year questions?", "MHT-CET is an online exam and official papers are not published. Our questions are rebuilt from student-reported papers of each session, tagged with the exam date and shift, and solved step by step by our teachers."),
  ("Does the site work in dark mode?", "Yes. Use the moon / sun button at the top of any Free Library page to switch between dark and light mode. Your choice is remembered on your device."),
  ("Where is MindSkyra Institute located?", "MindSkyra Institute is in Uttam Nagar, Pune (near NDA Road, serving Shivane, Warje and Kothrud). We run classroom batches for Class 7–12 and online batches across India. You can book a free demo class from our home page or on WhatsApp."),
@@ -599,7 +599,7 @@ open(os.path.join(ROOT, 'free-library.html'), 'w', encoding='utf-8').write(
 print('library  ', '/free-library.html')
 
 # ───────── sitemap ─────────
-base = [(SITE + '/', '1.0'), (SITE + '/jee.html', '0.7'), (SITE + '/mhtcet.html', '0.7'), (SITE + '/jee-main/', '0.9'), (SITE + '/jee-main/pyq-mock-test-2.html', '0.8'), (SITE + '/jee-main/mock-test-1.html', '0.8')]
+base = [(SITE + '/', '1.0'), (SITE + '/jee.html', '0.7'), (SITE + '/mhtcet.html', '0.7'), (SITE + '/jee-main/', '0.9'), (SITE + '/neet/', '0.9'), (SITE + '/neet/pyq-mock-test-1.html', '0.8'), (SITE + '/jee-main/pyq-mock-test-2.html', '0.8'), (SITE + '/jee-main/mock-test-1.html', '0.8')]
 xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
 xml += ''.join(f'  <url><loc>{u}</loc><lastmod>{TODAY}</lastmod><priority>{p}</priority></url>\n' for u, p in base + urls)
 xml += '</urlset>\n'
@@ -632,6 +632,8 @@ L = ["# MindSkyra Institute", "",
      f"- [MHT-CET syllabus & strategy]({SITE}/mhtcet.html)",
      f"- [JEE Main syllabus analysis]({SITE}/jee.html)",
      f"- [JEE Main mock tests & PYQ tests hub]({SITE}/jee-main/)",
+     f"- [NEET PYQ mock tests hub]({SITE}/neet/)",
+     f"- [NEET PYQ mock test 1: 720 marks, previous year questions 2020-2026 with solutions]({SITE}/neet/pyq-mock-test-1.html)",
      f"- [JEE Main PYQ mock test 2: previous year questions 2021-2026 with solutions]({SITE}/jee-main/pyq-mock-test-2.html)",
      f"- [JEE Main 2027 full mock test 1 (300 marks, with solutions)]({SITE}/jee-main/mock-test-1.html)", ""]
 for c in sorted(DATA['classes'], key=lambda x: -x['order']):
