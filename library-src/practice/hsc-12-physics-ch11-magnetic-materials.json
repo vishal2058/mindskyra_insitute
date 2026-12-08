@@ -1,0 +1,1085 @@
+{
+ "chapter": "Magnetic Materials",
+ "math": true,
+ "total": 61,
+ "topics": [
+  {
+   "id": "dipole-in-field",
+   "title": "Magnetic Dipole in a Uniform Field: Torque, Energy & Oscillations",
+   "notes": "<h4>Torque and potential energy</h4><p>A bar magnet (dipole moment $m$) at angle $\\theta$ to a uniform field: $\\tau=mB\\sin\\theta$, $U=-mB\\cos\\theta$. Minimum energy $-mB$ when aligned ($\\theta=0^\\circ$, stable), maximum $+mB$ when anti-aligned ($\\theta=180^\\circ$).</p>\n<h4>Work done in turning</h4><p>$W=mB(\\cos\\theta_1-\\cos\\theta_2)$. Turning from the field direction to $180^\\circ$ needs the most work, $2mB$.</p>\n<h4>Oscillations</h4><p>Slightly displaced, a magnet oscillates with $T=2\\pi\\sqrt{\\dfrac{I}{mB}}$ — a stronger field or a bigger moment makes it oscillate faster.</p>",
+   "formulas": [
+    [
+     "Torque",
+     "\\tau=mB\\sin\\theta"
+    ],
+    [
+     "Potential energy",
+     "U=-mB\\cos\\theta"
+    ],
+    [
+     "Work to turn",
+     "W=mB(\\cos\\theta_1-\\cos\\theta_2)"
+    ],
+    [
+     "Period of oscillation",
+     "T=2\\pi\\sqrt{\\dfrac{I}{mB}}"
+    ],
+    [
+     "Frequency",
+     "f=\\dfrac1{2\\pi}\\sqrt{\\dfrac{mB}{I}}"
+    ]
+   ],
+   "tip": "Work in turning a magnet: $W=mB(\\cos\\theta_1-\\cos\\theta_2)$. Torque at an angle: $mB\\sin\\theta$. Don’t mix them up.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2021 · 24 Sep (E)",
+     "q": "A magnetic dipole of moment $m$ is freely suspended in a uniform field $B$. Its minimum and maximum potential energies are",
+     "o": [
+      "$-mB$ and $+mB$",
+      "$0$ and $2mB$",
+      "$-mB$ and $0$",
+      "$0$ and $mB$"
+     ],
+     "a": 0,
+     "exp": [
+      "$U=-mB\\cos\\theta$",
+      "$\\theta=0^\\circ$: $-mB$ (minimum); $\\theta=180^\\circ$: $+mB$ (maximum)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2017",
+     "q": "A magnetic dipole of moment $m$ lies along a uniform field $B$. The maximum work an external agent can do in rotating it is",
+     "o": [
+      "$2mB$",
+      "$mB$",
+      "zero",
+      "$\\dfrac{mB}{2}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$W=mB(\\cos0^\\circ-\\cos180^\\circ)$",
+      "$=mB(1-(-1))=2mB$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "A magnet of moment $2\\ \\text{A m}^2$ lies along a field of $0.5\\ \\text{T}$. The work needed to turn it through $60^\\circ$, and the torque needed to hold it there, are",
+     "o": [
+      "$0.87\\ \\text{J}$ and $0.5\\ \\text{N m}$",
+      "$1\\ \\text{J}$ and $0.87\\ \\text{N m}$",
+      "$0.5\\ \\text{J}$ and $0.5\\ \\text{N m}$",
+      "$0.5\\ \\text{J}$ and $0.87\\ \\text{N m}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$W=mB(1-\\cos60^\\circ)=1\\times0.5=0.5\\ \\text{J}$",
+      "$\\tau=mB\\sin60^\\circ=1\\times0.866=0.87\\ \\text{N m}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (M)",
+     "q": "A magnet lies along a uniform field. The ratio of the work needed to turn it through $60^\\circ$ to that needed to turn it through $90^\\circ$ is",
+     "o": [
+      "$1:\\sqrt3$",
+      "$\\sqrt3:2$",
+      "$2:1$",
+      "$1:2$"
+     ],
+     "a": 3,
+     "exp": [
+      "$W\\propto(1-\\cos\\theta)$",
+      "$\\dfrac{1-\\cos60^\\circ}{1-\\cos90^\\circ}=\\dfrac{0.5}{1}=\\dfrac12$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (M)",
+     "q": "A torque of $1.732\\times10^{-5}\\ \\text{N m}$ is needed to hold a magnet at $60^\\circ$ to a uniform field. The torque needed to hold it at $30^\\circ$ is",
+     "o": [
+      "$2\\times10^{-5}\\ \\text{N m}$",
+      "$3\\times10^{-5}\\ \\text{N m}$",
+      "$1\\times10^{-5}\\ \\text{N m}$",
+      "$0.866\\times10^{-5}\\ \\text{N m}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$mB=\\dfrac{1.732\\times10^{-5}}{\\sin60^\\circ}=2\\times10^{-5}$",
+      "$\\tau=2\\times10^{-5}\\times\\sin30^\\circ=1\\times10^{-5}\\ \\text{N m}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 19 Oct (M)",
+     "q": "A bar magnet is held perpendicular to a uniform field. To halve the couple acting on it, it must be turned (towards the field) through",
+     "o": [
+      "$45^\\circ$",
+      "$30^\\circ$",
+      "$90^\\circ$",
+      "$60^\\circ$"
+     ],
+     "a": 3,
+     "exp": [
+      "At $90^\\circ$: $\\tau=mB$. Need $mB\\sin\\theta=\\tfrac12mB\\Rightarrow\\theta=30^\\circ$ to the field",
+      "So it turns from $90^\\circ$ to $30^\\circ$: through $60^\\circ$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 2 May (M)",
+     "q": "A magnet makes $30$ oscillations per minute in a field. In a field twice as strong, its period will be",
+     "o": [
+      "$1\\ \\text{s}$",
+      "$2\\sqrt2\\ \\text{s}$",
+      "$\\sqrt2\\ \\text{s}$",
+      "$4\\ \\text{s}$"
+     ],
+     "a": 2,
+     "exp": [
+      "Original $T=\\dfrac{60}{30}=2\\ \\text{s}$; $T\\propto\\dfrac1{\\sqrt B}$",
+      "$T'=\\dfrac{2}{\\sqrt2}=\\sqrt2\\ \\text{s}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (M)",
+     "q": "In a vibration magnetometer, the moment of inertia of the magnet is made $3$ times and its magnetic moment $\\dfrac13$ of the original. The period becomes",
+     "o": [
+      "$9T$",
+      "$\\dfrac T3$",
+      "$T$",
+      "$3T$"
+     ],
+     "a": 3,
+     "exp": [
+      "$T\\propto\\sqrt{\\dfrac Im}$",
+      "$\\sqrt{\\dfrac{3}{1/3}}=\\sqrt9=3$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 24 Sep (E)",
+     "q": "Magnet P oscillates in a field with twice the frequency of magnet Q and has twice its moment of inertia. The ratio of their magnetic moments $m_P:m_Q$ is",
+     "o": [
+      "$16:1$",
+      "$2:1$",
+      "$8:1$",
+      "$4:1$"
+     ],
+     "a": 2,
+     "exp": [
+      "$f\\propto\\sqrt{\\dfrac mI}\\Rightarrow m\\propto f^2I$",
+      "$\\dfrac{m_P}{m_Q}=2^2\\times2=8$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 3 May (M)",
+     "q": "A magnetic needle of moment $6\\times10^{-2}\\ \\text{A m}^2$ and moment of inertia $1.5\\times10^{-6}\\ \\text{kg m}^2$ oscillates in a field of $0.01\\ \\text{T}$. The time for $10$ oscillations is",
+     "o": [
+      "$0.314\\ \\text{s}$",
+      "$6.28\\ \\text{s}$",
+      "$31.4\\ \\text{s}$",
+      "$3.14\\ \\text{s}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$T=2\\pi\\sqrt{\\dfrac{1.5\\times10^{-6}}{6\\times10^{-2}\\times0.01}}=2\\pi\\sqrt{2.5\\times10^{-3}}=2\\pi\\times0.05$",
+      "$T=0.314\\ \\text{s}$, so $10$ oscillations take $3.14\\ \\text{s}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2008",
+     "q": "A magnet oscillates with period $T$. It is cut into three equal parts along its length, and the parts are stacked with like poles together. The period of the stack is",
+     "o": [
+      "$3T$",
+      "$\\dfrac{T}{\\sqrt3}$",
+      "$\\dfrac T3$",
+      "$T$"
+     ],
+     "a": 2,
+     "exp": [
+      "Each part: moment $\\dfrac m3$, moment of inertia $\\dfrac{I}{27}$ (mass and length each $\\div3$)",
+      "Stack: $m'=m$, $I'=3\\times\\dfrac I{27}=\\dfrac I9$ → $T'=T\\sqrt{\\tfrac19}=\\dfrac T3$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bar-magnet-field",
+   "title": "Field of a Bar Magnet & Changing Its Shape",
+   "notes": "<h4>Field of a short bar magnet</h4><p>Axial point: $B_a=\\dfrac{\\mu_0}{4\\pi}\\dfrac{2m}{r^3}$ (along $\\vec m$). Equatorial point: $B_e=\\dfrac{\\mu_0}{4\\pi}\\dfrac{m}{r^3}$ (opposite to $\\vec m$). So $B_a:B_e=2:1$ at the same distance.</p>\n<h4>Bending and cutting</h4><p>Moment $=$ pole strength $\\times$ straight-line distance between the poles. Bending a wire of length $L$ into a semicircle: distance becomes $\\dfrac{2L}{\\pi}$, so $m'=\\dfrac{2m}{\\pi}$. Bending it at the middle into an L-shape: distance $\\dfrac{L}{\\sqrt2}$, so $m'=\\dfrac{m}{\\sqrt2}$.</p>\n<h4>Field lines</h4><p>Outside a magnet they go from N to S; <b>inside</b> they go from S to N — field lines are closed loops.</p>",
+   "formulas": [
+    [
+     "Axial field",
+     "B_a=\\dfrac{\\mu_0}{4\\pi}\\dfrac{2m}{r^3}"
+    ],
+    [
+     "Equatorial field",
+     "B_e=\\dfrac{\\mu_0}{4\\pi}\\dfrac{m}{r^3}"
+    ],
+    [
+     "Ratio",
+     "B_a:B_e=2:1"
+    ],
+    [
+     "Bent into a semicircle",
+     "m'=\\dfrac{2m}{\\pi}"
+    ],
+    [
+     "Bent into an L",
+     "m'=\\dfrac{m}{\\sqrt2}"
+    ],
+    [
+     "Two at right angles",
+     "m_R=\\sqrt{m_1^2+m_2^2}"
+    ]
+   ],
+   "tip": "Bending changes only the straight distance between the poles; the pole strength stays the same.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2020 · 14 Oct (E)",
+     "q": "The ratio of the fields of a short bar magnet at the same distance $r$ in the end-on (axial) and broadside-on (equatorial) positions is",
+     "o": [
+      "$1:2$",
+      "$2:1$",
+      "$1:1$",
+      "$4:1$"
+     ],
+     "a": 1,
+     "exp": [
+      "$B_a=\\dfrac{\\mu_0}{4\\pi}\\dfrac{2m}{r^3}$, $B_e=\\dfrac{\\mu_0}{4\\pi}\\dfrac{m}{r^3}$",
+      "Ratio $2:1$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 14 Oct (M)",
+     "q": "A point is at distance $r$ on the axis of a short magnet. It is moved along a circle of radius $r$ (centred on the magnet) to the equatorial line. The field becomes",
+     "o": [
+      "one-fourth",
+      "unchanged",
+      "half",
+      "double"
+     ],
+     "a": 2,
+     "exp": [
+      "Same distance, from axial to equatorial position",
+      "$B_e=\\tfrac12B_a$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2007",
+     "q": "The magnetic field at a point on the perpendicular bisector (equatorial line) of a short dipole of moment $m$, at distance $r$, is",
+     "o": [
+      "$\\dfrac{\\mu_0}{4\\pi}\\dfrac{2m}{r^3}$, along $\\vec m$",
+      "$\\dfrac{\\mu_0}{4\\pi}\\dfrac{m}{r^2}$, opposite to $\\vec m$",
+      "$\\dfrac{\\mu_0}{4\\pi}\\dfrac{m}{r^3}$, along $\\vec m$",
+      "$\\dfrac{\\mu_0}{4\\pi}\\dfrac{m}{r^3}$, opposite to $\\vec m$"
+     ],
+     "a": 3,
+     "exp": [
+      "Equatorial field $=\\dfrac{\\mu_0}{4\\pi}\\dfrac{m}{r^3}$",
+      "On the equatorial line it points from the N-pole side to the S-pole side, i.e. opposite to $\\vec m$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 9 May (E)",
+     "q": "A thin magnetised rod of length $L$ and moment $M$ is bent into a semicircular arc. Its new magnetic moment is",
+     "o": [
+      "$\\dfrac{M}{\\pi}$",
+      "$\\dfrac{2M}{\\pi}$",
+      "$\\dfrac{\\pi M}{2}$",
+      "$M$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\pi r=L\\Rightarrow$ distance between ends $=2r=\\dfrac{2L}{\\pi}$",
+      "$M'=p\\cdot\\dfrac{2L}{\\pi}=\\dfrac{2M}{\\pi}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 15 Oct (M)",
+     "q": "A magnetised wire of moment $M$ is bent at its midpoint into an L-shape (two equal arms at $90^\\circ$). Its new moment is",
+     "o": [
+      "$M$",
+      "$\\dfrac{M}{\\sqrt2}$",
+      "$\\dfrac M2$",
+      "$\\sqrt2M$"
+     ],
+     "a": 1,
+     "exp": [
+      "Each arm is $\\dfrac L2$; the ends are $\\sqrt2\\cdot\\dfrac L2=\\dfrac{L}{\\sqrt2}$ apart",
+      "$M'=p\\cdot\\dfrac{L}{\\sqrt2}=\\dfrac{M}{\\sqrt2}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 13 Oct (E)",
+     "q": "Two identical thin magnets, each of moment $m$, are placed at right angles to each other with their centres together. The resultant moment is",
+     "o": [
+      "$m$",
+      "$2m$",
+      "$\\sqrt2\\,m$",
+      "zero"
+     ],
+     "a": 2,
+     "exp": [
+      "Moments are vectors at $90^\\circ$",
+      "$m_R=\\sqrt{m^2+m^2}=\\sqrt2m$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 13 Oct (M)",
+     "q": "Inside a bar magnet, the magnetic lines of force run",
+     "o": [
+      "from the centre towards both poles",
+      "from the north pole to the south pole",
+      "nowhere — there are no lines inside",
+      "from the south pole to the north pole"
+     ],
+     "a": 3,
+     "exp": [
+      "Field lines form closed loops",
+      "Outside N → S, so inside they return S → N"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "origin-of-magnetism",
+   "title": "Origin of Magnetism in Materials",
+   "notes": "<h4>Atomic magnetic moments</h4><p>Magnetism of a substance comes from the <b>orbital and spin motion of electrons</b>. The orbital moment is $\\vec\\mu=-\\dfrac{e}{2m_e}\\vec L$ — <b>opposite</b> to the angular momentum, because the electron is negative.</p>\n<h4>Bohr magneton</h4><p>The smallest orbital moment ($n=1$): $\\mu_B=\\dfrac{eh}{4\\pi m_e}=9.27\\times10^{-24}\\ \\text{A m}^2$. Gyromagnetic ratio $=\\dfrac{\\mu}{L}=\\dfrac{e}{2m_e}$.</p>",
+   "formulas": [
+    [
+     "Orbital moment",
+     "\\vec\\mu=-\\dfrac{e}{2m_e}\\vec L"
+    ],
+    [
+     "Gyromagnetic ratio",
+     "\\dfrac{\\mu}{L}=\\dfrac{e}{2m_e}"
+    ],
+    [
+     "Bohr magneton",
+     "\\mu_B=\\dfrac{eh}{4\\pi m_e}=9.27\\times10^{-24}\\ \\text{A m}^2"
+    ]
+   ],
+   "tip": "Electron moment and angular momentum always point in opposite directions (angle $180^\\circ$).",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 14 May (M)",
+     "q": "The angle between the orbital angular momentum of an electron and its orbital magnetic moment is",
+     "o": [
+      "$0^\\circ$",
+      "$45^\\circ$",
+      "$180^\\circ$",
+      "$90^\\circ$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\vec\\mu=-\\dfrac{e}{2m_e}\\vec L$",
+      "The negative sign makes them antiparallel"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 9 May (M)",
+     "q": "The gyromagnetic ratio and the Bohr magneton of an electron are respectively",
+     "o": [
+      "$\\dfrac{e}{2m}$ and $\\dfrac{eh}{4\\pi m}$",
+      "$\\dfrac{2m}{e}$ and $\\dfrac{eh}{4\\pi m}$",
+      "$\\dfrac{e}{m}$ and $\\dfrac{eh}{4\\pi m}$",
+      "$\\dfrac{e}{2m}$ and $\\dfrac{eh}{2\\pi m}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\dfrac\\mu L=\\dfrac{e}{2m}$",
+      "For $L=\\dfrac{h}{2\\pi}$: $\\mu_B=\\dfrac{e}{2m}\\cdot\\dfrac{h}{2\\pi}=\\dfrac{eh}{4\\pi m}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (M)",
+     "q": "The magnetic properties of a substance are mainly due to",
+     "o": [
+      "the orbital and spin motion of its electrons",
+      "the motion of its nuclei",
+      "the protons in its nuclei",
+      "the neutrons in its nuclei"
+     ],
+     "a": 0,
+     "exp": [
+      "Moving electrons are tiny current loops, and electron spin adds its own moment",
+      "Nuclear moments are about $1000$ times smaller"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The value of the Bohr magneton is about",
+     "o": [
+      "$1.6\\times10^{-19}\\ \\text{A m}^2$",
+      "$5.05\\times10^{-27}\\ \\text{A m}^2$",
+      "$9.27\\times10^{-27}\\ \\text{A m}^2$",
+      "$9.27\\times10^{-24}\\ \\text{A m}^2$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\mu_B=\\dfrac{eh}{4\\pi m_e}=\\dfrac{1.6\\times10^{-19}\\times6.63\\times10^{-34}}{4\\pi\\times9.1\\times10^{-31}}$",
+      "$\\approx9.27\\times10^{-24}\\ \\text{A m}^2$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "magnetization",
+   "title": "Magnetization, Magnetic Intensity, Susceptibility & Permeability",
+   "notes": "<h4>Definitions</h4><p>Magnetization $M=\\dfrac{\\text{magnetic moment}}{\\text{volume}}$ (A/m). Magnetic intensity $H$ (A/m) — in a solenoid $H=nI$. Total field $B=\\mu_0(H+M)$.</p>\n<h4>Susceptibility and permeability</h4><p>$M=\\chi H$, so $B=\\mu_0(1+\\chi)H=\\mu H$. Relative permeability $\\mu_r=1+\\chi$, permeability $\\mu=\\mu_0\\mu_r$. Filling a coil with a material changes the field by the fraction $\\chi$ (percentage change $=\\chi\\times100\\%$).</p>",
+   "formulas": [
+    [
+     "Magnetization",
+     "M=\\dfrac{m}{V}"
+    ],
+    [
+     "Total field",
+     "B=\\mu_0(H+M)"
+    ],
+    [
+     "Susceptibility",
+     "\\chi=\\dfrac MH"
+    ],
+    [
+     "Relative permeability",
+     "\\mu_r=1+\\chi"
+    ],
+    [
+     "Permeability",
+     "\\mu=\\mu_0\\mu_r=\\dfrac BH"
+    ],
+    [
+     "Field with core",
+     "B=\\mu_0(1+\\chi)nI"
+    ]
+   ],
+   "tip": "$\\mu_r=1+\\chi$ — the $+1$ matters when $\\chi$ is small, and you can drop it only when $\\chi$ is in the thousands.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (E)",
+     "q": "The correct relation between magnetization $M$, magnetic intensity $H$ and total field $B$ is",
+     "o": [
+      "$H=\\mu_0(B+M)$",
+      "$B=\\mu_0(H-M)$",
+      "$M=\\mu_0(B+H)$",
+      "$B=\\mu_0(H+M)$"
+     ],
+     "a": 3,
+     "exp": [
+      "The total field comes from the applied intensity plus the magnetization of the material",
+      "$B=\\mu_0(H+M)$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 9 May (E)",
+     "q": "The total field $B$, magnetic intensity $H$ and susceptibility $\\chi$ are related by",
+     "o": [
+      "$B=\\mu_0\\chi H$",
+      "$H=\\mu_0(1+\\chi)B$",
+      "$B=\\mu_0(1+\\chi)H$",
+      "$B=\\mu_0(1-\\chi)H$"
+     ],
+     "a": 2,
+     "exp": [
+      "$B=\\mu_0(H+M)$ and $M=\\chi H$",
+      "$B=\\mu_0(1+\\chi)H$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "Magnetic susceptibility $\\chi$ and permeability $\\mu$ are related by",
+     "o": [
+      "$\\mu=\\mu_0(1+\\chi)$",
+      "$\\mu=\\mu_0\\chi$",
+      "$\\chi=\\mu_0(1+\\mu)$",
+      "$\\mu=\\mu_0(1-\\chi)$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\mu_r=1+\\chi$",
+      "$\\mu=\\mu_0\\mu_r=\\mu_0(1+\\chi)$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 21 Sep (M)",
+     "q": "The relative permeability of a medium is $0.85$. Its magnetic susceptibility is",
+     "o": [
+      "$1.85$",
+      "$0.15$",
+      "$-1.85$",
+      "$-0.15$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\chi=\\mu_r-1=0.85-1$",
+      "$\\chi=-0.15$ (a diamagnetic medium)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (M)",
+     "q": "The magnetic susceptibility of iron is $5499$. Its relative permeability is",
+     "o": [
+      "$5500$",
+      "$5499$",
+      "$5498$",
+      "$5500\\,\\mu_0$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\mu_r=1+\\chi=1+5499=5500$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 3 May (E)",
+     "q": "A material has susceptibility $599$. Its absolute permeability is",
+     "o": [
+      "$6\\times10^{-4}\\ \\text{T m/A}$",
+      "$2.4\\times10^{-4}\\ \\text{T m/A}$",
+      "$7.54\\times10^{-4}\\ \\text{T m/A}$",
+      "$7.54\\times10^{-7}\\ \\text{T m/A}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\mu_r=1+599=600$",
+      "$\\mu=600\\times4\\pi\\times10^{-7}=7.54\\times10^{-4}\\ \\text{T m/A}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 22 Sep (E)",
+     "q": "The relative permeability of iron is $2000$. Its absolute permeability in SI units is",
+     "o": [
+      "$2.51\\times10^{-3}$",
+      "$2.51\\times10^{-4}$",
+      "$2000$",
+      "$8\\times10^{-4}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\mu=\\mu_r\\mu_0=2000\\times4\\pi\\times10^{-7}$",
+      "$\\mu=2.51\\times10^{-3}\\ \\text{T m/A}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (M)",
+     "q": "An iron rod of cross-section $3\\ \\text{cm}^2$ is placed along a magnetic intensity of $2000\\ \\text{A/m}$. The flux through it is $1.2\\times10^{-4}\\ \\text{Wb}$. Its permeability is",
+     "o": [
+      "$4\\times10^{-4}\\ \\text{Wb/A m}$",
+      "$2\\times10^{-4}\\ \\text{Wb/A m}$",
+      "$2\\times10^{-2}\\ \\text{Wb/A m}$",
+      "$6\\times10^{-4}\\ \\text{Wb/A m}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$B=\\dfrac\\phi A=\\dfrac{1.2\\times10^{-4}}{3\\times10^{-4}}=0.4\\ \\text{T}$",
+      "$\\mu=\\dfrac BH=\\dfrac{0.4}{2000}=2\\times10^{-4}\\ \\text{Wb/A m}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (E)",
+     "q": "A solenoid with $400$ turns per metre carries $0.5\\ \\text{A}$ and has a core of relative permeability $400$. The magnetization of the core is",
+     "o": [
+      "$8\\times10^{2}\\ \\text{A/m}$",
+      "$1.6\\times10^{5}\\ \\text{A/m}$",
+      "$2\\times10^{2}\\ \\text{A/m}$",
+      "$7.98\\times10^{4}\\ \\text{A/m}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$H=nI=400\\times0.5=200\\ \\text{A/m}$, $\\chi=\\mu_r-1=399$",
+      "$M=\\chi H=399\\times200=7.98\\times10^4\\ \\text{A/m}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 10 May (E)",
+     "q": "An iron core of relative permeability $5001$ is inside a solenoid of $500$ turns per metre carrying $3\\ \\text{A}$. The magnetization of the core is",
+     "o": [
+      "$1.5\\times10^{3}\\ \\text{A/m}$",
+      "$7.5\\times10^{5}\\ \\text{A/m}$",
+      "$7.5\\times10^{6}\\ \\text{A/m}$",
+      "$1.5\\times10^{6}\\ \\text{A/m}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$H=nI=1500\\ \\text{A/m}$, $\\chi=5000$",
+      "$M=\\chi H=5000\\times1500=7.5\\times10^6\\ \\text{A/m}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (M)",
+     "q": "An iron bar of mass $66\\ \\text{g}$ and density $8.25\\ \\text{g/cm}^3$ has magnetic moment $24\\ \\text{A m}^2$. Its intensity of magnetization is",
+     "o": [
+      "$3.6\\times10^{5}\\ \\text{A/m}$",
+      "$3\\times10^{6}\\ \\text{A/m}$",
+      "$1.98\\times10^{6}\\ \\text{A/m}$",
+      "$3\\times10^{3}\\ \\text{A/m}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$V=\\dfrac{66}{8.25}=8\\ \\text{cm}^3=8\\times10^{-6}\\ \\text{m}^3$",
+      "$M=\\dfrac{24}{8\\times10^{-6}}=3\\times10^6\\ \\text{A/m}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "A sample of mass $2\\ \\text{g}$ and density $8\\ \\text{g/cm}^3$ has magnetic moment $5\\times10^{-6}\\ \\text{A m}^2$. Its magnetization is",
+     "o": [
+      "$2\\ \\text{A/m}$",
+      "$20\\ \\text{A/m}$",
+      "$200\\ \\text{A/m}$",
+      "$0.2\\ \\text{A/m}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$V=\\dfrac28=0.25\\ \\text{cm}^3=2.5\\times10^{-7}\\ \\text{m}^3$",
+      "$M=\\dfrac{5\\times10^{-6}}{2.5\\times10^{-7}}=20\\ \\text{A/m}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (M)",
+     "q": "A bar magnet $4\\ \\text{cm}$ long with cross-section $1\\ \\text{cm}^2$ has magnetic moment $2\\ \\text{A m}^2$. Its magnetization is",
+     "o": [
+      "$5\\times10^{3}\\ \\text{A/m}$",
+      "$5\\times10^{4}\\ \\text{A/m}$",
+      "$2\\times10^{5}\\ \\text{A/m}$",
+      "$5\\times10^{5}\\ \\text{A/m}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$V=4\\times10^{-2}\\times10^{-4}=4\\times10^{-6}\\ \\text{m}^3$",
+      "$M=\\dfrac{2}{4\\times10^{-6}}=5\\times10^5\\ \\text{A/m}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 11 May (M)",
+     "q": "A cylindrical rod $5\\ \\text{cm}$ long and $1\\ \\text{cm}$ in diameter has uniform magnetization $10^{4}\\ \\text{A/m}$. Its net magnetic moment is",
+     "o": [
+      "$3.93\\times10^{-4}\\ \\text{A m}^2$",
+      "$3.93\\times10^{-2}\\ \\text{A m}^2$",
+      "$7.85\\times10^{-2}\\ \\text{A m}^2$",
+      "$1.57\\times10^{-1}\\ \\text{A m}^2$"
+     ],
+     "a": 1,
+     "exp": [
+      "$V=\\pi(0.005)^2\\times0.05=3.93\\times10^{-6}\\ \\text{m}^3$",
+      "$m=MV=10^4\\times3.93\\times10^{-6}=3.93\\times10^{-2}\\ \\text{A m}^2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (E)",
+     "q": "The space inside a toroid is filled with aluminium of susceptibility $2.1\\times10^{-5}$. The percentage increase in the field is",
+     "o": [
+      "$2.1\\times10^{-3}\\ \\%$",
+      "$2.1\\times10^{-5}\\ \\%$",
+      "$2.1\\ \\%$",
+      "$0.21\\ \\%$"
+     ],
+     "a": 0,
+     "exp": [
+      "$B'=\\mu_0(1+\\chi)nI$, so $\\dfrac{B'-B}{B}=\\chi$",
+      "Percentage $=2.1\\times10^{-5}\\times100=2.1\\times10^{-3}\\ \\%$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 5 May (E)",
+     "q": "A long solenoid with $n$ turns per unit length carries current $I$ and has an iron core of susceptibility $\\chi$. The field inside is",
+     "o": [
+      "$\\mu_0\\chi nI$",
+      "$\\mu_0(1-\\chi)nI$",
+      "$\\mu_0(1+\\chi)nI$",
+      "$\\mu_0nI$"
+     ],
+     "a": 2,
+     "exp": [
+      "$H=nI$",
+      "$B=\\mu_0(1+\\chi)H=\\mu_0(1+\\chi)nI$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "types-of-materials",
+   "title": "Diamagnetic, Paramagnetic & Ferromagnetic Materials",
+   "notes": "<h4>Three classes</h4><p><b>Diamagnetic</b> (Bi, Cu, Ag, Au, water): $\\chi$ small and <b>negative</b>, $\\mu_r<1$, weakly repelled, $\\chi$ independent of temperature. A diamagnetic rod sets <b>perpendicular</b> to the field; a diamagnetic liquid level <b>falls</b> in the arm placed in the field.</p>\n<p><b>Paramagnetic</b> (Al, Na, Pt, O₂): $\\chi$ small and <b>positive</b>, weakly attracted. Curie’s law: $\\chi=\\dfrac{C}{T}$, $M=C\\dfrac{B}{T}$ — so $\\chi T$ is constant.</p>\n<p><b>Ferromagnetic</b> (Fe, Co, Ni): $\\chi$ large and positive, strongly attracted; domains align with the field. Above the <b>Curie temperature</b> they become paramagnetic: $\\chi=\\dfrac{C}{T-T_C}$.</p>",
+   "formulas": [
+    [
+     "Curie’s law",
+     "\\chi=\\dfrac CT,\\ \\ M=C\\dfrac{B}{T}"
+    ],
+    [
+     "Two temperatures",
+     "\\dfrac{\\chi_1}{\\chi_2}=\\dfrac{T_2}{T_1}"
+    ],
+    [
+     "Above Curie temperature",
+     "\\chi=\\dfrac{C}{T-T_C}"
+    ]
+   ],
+   "tip": "Temperature questions: para → $\\chi T$ constant; dia → no change; ferro → para above $T_C$.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (M)",
+     "q": "The susceptibility of a paramagnetic substance is",
+     "o": [
+      "positive and large",
+      "negative and small",
+      "negative and large",
+      "positive and small"
+     ],
+     "a": 3,
+     "exp": [
+      "Paramagnets are weakly magnetised along the field",
+      "So $\\chi$ is positive but small (about $10^{-5}$–$10^{-3}$)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (M)",
+     "q": "Materials with negative magnetic susceptibility are",
+     "o": [
+      "paramagnetic",
+      "diamagnetic",
+      "ferromagnetic",
+      "ferrites"
+     ],
+     "a": 1,
+     "exp": [
+      "Diamagnets are magnetised opposite to the field",
+      "So $M$ and $H$ are opposite and $\\chi<0$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2018",
+     "q": "The susceptibilities of a paramagnetic and a diamagnetic material are respectively",
+     "o": [
+      "small negative and small positive",
+      "both small positive",
+      "small positive and small negative",
+      "large positive and small negative"
+     ],
+     "a": 2,
+     "exp": [
+      "Para: weakly along the field ($\\chi>0$)",
+      "Dia: weakly against the field ($\\chi<0$)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 10 May (M)",
+     "q": "For a paramagnetic sample (magnetization $M$, applied field $B$, absolute temperature $T$, Curie constant $C$), Curie’s law is",
+     "o": [
+      "$M=CBT$",
+      "$M=\\dfrac{CT}{B}$",
+      "$M=\\dfrac{C}{BT}$",
+      "$M=C\\dfrac{B}{T}$"
+     ],
+     "a": 3,
+     "exp": [
+      "Magnetization grows with the field and falls with temperature",
+      "$M=C\\dfrac BT$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (M)",
+     "q": "For which type of material is the product of susceptibility and absolute temperature constant?",
+     "o": [
+      "ferromagnetic below the Curie point",
+      "diamagnetic",
+      "all materials",
+      "paramagnetic"
+     ],
+     "a": 3,
+     "exp": [
+      "Curie’s law $\\chi=\\dfrac CT$",
+      "So $\\chi T=C$ for a paramagnet"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (M)",
+     "q": "Which kind of substance has a susceptibility that is independent of temperature?",
+     "o": [
+      "paramagnetic",
+      "diamagnetic",
+      "none of these",
+      "ferromagnetic"
+     ],
+     "a": 1,
+     "exp": [
+      "Diamagnetism comes from induced electron motion, which thermal agitation does not disturb",
+      "So $\\chi$ of a diamagnet does not change with $T$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 16 Oct (E)",
+     "q": "The susceptibility of a paramagnetic material is $0.0075$ at $27\\ ^\\circ\\text{C}$. At $-73\\ ^\\circ\\text{C}$ it will be",
+     "o": [
+      "$0.005$",
+      "$0.01125$",
+      "$0.015$",
+      "$0.0075$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\chi\\propto\\dfrac1T$: $T_1=300\\ \\text{K}$, $T_2=200\\ \\text{K}$",
+      "$\\chi_2=0.0075\\times\\dfrac{300}{200}=0.01125$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 12 Oct (E)",
+     "q": "The susceptibility of tungsten is $6.8\\times10^{-5}$ at $27\\ ^\\circ\\text{C}$. At $327\\ ^\\circ\\text{C}$ it will be",
+     "o": [
+      "$6.8\\times10^{-5}$",
+      "$3.4\\times10^{-5}$",
+      "$5.6\\times10^{-6}$",
+      "$1.36\\times10^{-4}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$T_1=300\\ \\text{K}$, $T_2=600\\ \\text{K}$",
+      "$\\chi_2=6.8\\times10^{-5}\\times\\dfrac{300}{600}=3.4\\times10^{-5}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 27 Apr (E)",
+     "q": "$\\chi_1$ and $\\chi_2$ are the susceptibilities of a paramagnetic material at temperatures $T_1$ and $T_2$. Then",
+     "o": [
+      "$\\dfrac{\\chi_1}{T_1}=\\dfrac{\\chi_2}{T_2}$",
+      "$\\chi_1=\\chi_2$",
+      "$\\chi_1T_1=\\chi_2T_2$",
+      "$\\chi_1T_2=\\chi_2T_1$"
+     ],
+     "a": 2,
+     "exp": [
+      "Curie’s law: $\\chi=\\dfrac CT$",
+      "$\\chi T=C$ is the same at both temperatures"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 2 May (E)",
+     "q": "When a ferromagnetic substance is heated above its Curie temperature, it",
+     "o": [
+      "becomes a stronger ferromagnet",
+      "becomes diamagnetic",
+      "loses all magnetic response for ever",
+      "becomes paramagnetic"
+     ],
+     "a": 3,
+     "exp": [
+      "Thermal agitation breaks up the domains",
+      "The material behaves like a paramagnet, $\\chi=\\dfrac{C}{T-T_C}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 12 Oct (M)",
+     "q": "Above its Curie temperature $T_C$, the susceptibility of a ferromagnetic material varies as",
+     "o": [
+      "it does not depend on $T$",
+      "$\\dfrac{1}{T-T_C}$",
+      "$\\dfrac1T$",
+      "$T-T_C$"
+     ],
+     "a": 1,
+     "exp": [
+      "Curie–Weiss law for $T>T_C$",
+      "$\\chi=\\dfrac{C}{T-T_C}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 19 Oct (M)",
+     "q": "A small gold sphere is brought close to a powerful magnet. It is",
+     "o": [
+      "weakly repelled",
+      "strongly attracted",
+      "weakly attracted",
+      "not affected at all"
+     ],
+     "a": 0,
+     "exp": [
+      "Gold is diamagnetic",
+      "Diamagnets move from stronger to weaker field — a weak repulsion"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 16 Oct (E)",
+     "q": "A thin rod of a diamagnetic material such as silver is freely suspended in a uniform field. It comes to rest",
+     "o": [
+      "perpendicular to the field",
+      "at $45^\\circ$ to the field",
+      "parallel to the field",
+      "in any position"
+     ],
+     "a": 0,
+     "exp": [
+      "A diamagnet tends to move out of strong-field regions",
+      "So the rod sets across (perpendicular to) the field"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (M)",
+     "q": "One arm of a U-tube containing a diamagnetic liquid is placed between the poles of a strong magnet. The liquid level in that arm",
+     "o": [
+      "rises and then falls",
+      "falls",
+      "rises",
+      "does not change"
+     ],
+     "a": 1,
+     "exp": [
+      "The diamagnetic liquid is pushed out of the strong field",
+      "So its level in the arm between the poles is depressed"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2009",
+     "q": "When an external field is applied to a ferromagnetic material, its domains",
+     "o": [
+      "all disappear",
+      "aligned with the field grow, and the others turn towards the field",
+      "align opposite to the field",
+      "stay exactly as they were"
+     ],
+     "a": 1,
+     "exp": [
+      "Domain walls move so that favourably aligned domains grow",
+      "In stronger fields whole domains rotate into the field direction"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2007",
+     "q": "A substance placed in a magnetic field is pushed out of it. The substance is",
+     "o": [
+      "ferromagnetic",
+      "diamagnetic",
+      "paramagnetic",
+      "non-magnetic"
+     ],
+     "a": 1,
+     "exp": [
+      "Only diamagnets are repelled by a magnetic field",
+      "(e.g. bismuth)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hysteresis",
+   "title": "Hysteresis, Permanent Magnets, Electromagnets & Shielding",
+   "notes": "<h4>Hysteresis</h4><p>Only <b>ferromagnetic</b> materials show hysteresis: $B$ lags behind $H$. <b>Retentivity</b> (remanence) is the field left when $H=0$; <b>coercivity</b> is the reverse $H$ needed to bring $B$ to zero. The loop area is the energy lost per cycle per unit volume.</p>\n<h4>Choosing a material</h4><p><b>Permanent magnets</b> (steel, alnico): high retentivity and high coercivity — a wide loop. <b>Electromagnets and transformer cores</b> (soft iron): high permeability, low retentivity, low coercivity — a narrow loop with little energy loss.</p>\n<h4>Magnetic shielding</h4><p>Surround the instrument with a <b>soft ferromagnetic</b> shell (high permeability). Field lines prefer the shell and pass around the inside.</p>",
+   "formulas": [
+    [
+     "Retentivity",
+     "B_r\\ \\text{at}\\ H=0"
+    ],
+    [
+     "Coercivity",
+     "H_c\\ \\text{at}\\ B=0"
+    ],
+    [
+     "Energy loss per cycle",
+     "\\propto\\ \\text{area of the loop}"
+    ]
+   ],
+   "tip": "Electromagnet / transformer → soft iron (narrow loop). Permanent magnet → steel or alnico (wide loop).",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (E)",
+     "q": "Magnetic hysteresis is shown by materials that are",
+     "o": [
+      "both paramagnetic and ferromagnetic",
+      "only paramagnetic",
+      "only diamagnetic",
+      "only ferromagnetic"
+     ],
+     "a": 3,
+     "exp": [
+      "Hysteresis needs domains that stay aligned after the field is removed",
+      "Only ferromagnets have domains"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (E)",
+     "q": "The magnetization that remains in a ferromagnetic material when the magnetising force is reduced to zero is called",
+     "o": [
+      "retentivity",
+      "coercivity",
+      "susceptibility",
+      "permeability"
+     ],
+     "a": 0,
+     "exp": [
+      "At $H=0$ some domains stay aligned",
+      "The remaining field/magnetization is the retentivity (remanence)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "Soft iron is used to make the core of an electromagnet because it has",
+     "o": [
+      "low permeability and high retentivity",
+      "high retentivity and high coercivity",
+      "high permeability and low retentivity",
+      "negative susceptibility"
+     ],
+     "a": 2,
+     "exp": [
+      "High permeability gives a strong field for a small current",
+      "Low retentivity lets the magnetism vanish when the current is switched off"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 9 May (M)",
+     "q": "A material suitable for the core of an electromagnet should have",
+     "o": [
+      "high retentivity and high coercivity",
+      "high permeability, low retentivity and low coercivity",
+      "low permeability, high retentivity and high coercivity",
+      "low permeability and low retentivity"
+     ],
+     "a": 1,
+     "exp": [
+      "It must magnetise easily and lose magnetism easily",
+      "That is a narrow hysteresis loop — high $\\mu$, low retentivity, low coercivity"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (E)",
+     "q": "To protect an instrument from external magnetic fields, it is completely surrounded by",
+     "o": [
+      "a paramagnetic material",
+      "a diamagnetic material",
+      "a good electrical conductor such as copper",
+      "a soft ferromagnetic material"
+     ],
+     "a": 3,
+     "exp": [
+      "A high-permeability shell gives the field lines an easy path",
+      "They pass through the shell and not through the space inside"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The material for a permanent magnet should have",
+     "o": [
+      "high retentivity and low coercivity",
+      "high retentivity and high coercivity",
+      "low retentivity and low coercivity",
+      "low retentivity and high coercivity"
+     ],
+     "a": 1,
+     "exp": [
+      "High retentivity: it stays strongly magnetised",
+      "High coercivity: stray fields, knocks and heat do not easily demagnetise it"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The area enclosed by the hysteresis loop of a ferromagnetic material represents",
+     "o": [
+      "the energy lost as heat per unit volume per cycle",
+      "the coercivity",
+      "the permeability",
+      "the retentivity"
+     ],
+     "a": 0,
+     "exp": [
+      "Each magnetising cycle the domains are flipped back and forth",
+      "The work done, equal to the loop area, is lost as heat"
+     ]
+    }
+   ]
+  }
+ ]
+}

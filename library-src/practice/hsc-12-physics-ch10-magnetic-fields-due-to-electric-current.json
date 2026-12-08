@@ -1,0 +1,1522 @@
+{
+ "chapter": "Magnetic Fields due to Electric Current",
+ "math": true,
+ "total": 86,
+ "topics": [
+  {
+   "id": "lorentz-force",
+   "title": "Magnetic (Lorentz) Force on a Moving Charge",
+   "notes": "<h4>Force on a moving charge</h4><p>$\\vec F=q(\\vec v\\times\\vec B)$, magnitude $F=qvB\\sin\\theta$. The force is always <b>perpendicular to the velocity</b>, so it changes only the direction of motion — it does <b>no work</b> and the speed (and kinetic energy) stays constant.</p>\n<h4>Special cases</h4><p>Charge at rest, or moving <b>parallel / antiparallel</b> to $\\vec B$ → no force. A neutral particle (neutron) is never deflected.</p>\n<h4>Lorentz force</h4><p>With both fields present: $\\vec F=q\\vec E+q(\\vec v\\times\\vec B)$. A moving charge produces both an electric and a magnetic field.</p>",
+   "formulas": [
+    [
+     "Magnetic force",
+     "\\vec F=q(\\vec v\\times\\vec B)"
+    ],
+    [
+     "Magnitude",
+     "F=qvB\\sin\\theta"
+    ],
+    [
+     "Lorentz force",
+     "\\vec F=q\\vec E+q\\,\\vec v\\times\\vec B"
+    ],
+    [
+     "Speed after accelerating through $V$",
+     "v=\\sqrt{\\dfrac{2qV}{m}}"
+    ],
+    [
+     "Work done by magnetic force",
+     "W=0"
+    ]
+   ],
+   "tip": "Magnetic force never changes speed or kinetic energy — any option saying it does work is wrong.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (M)",
+     "q": "The work done by the magnetic force on a charged particle moving in a uniform magnetic field is",
+     "o": [
+      "$qvBr$",
+      "$qvB$",
+      "positive and increases with speed",
+      "zero"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\vec F=q(\\vec v\\times\\vec B)$ is always perpendicular to $\\vec v$",
+      "Power $=\\vec F\\cdot\\vec v=0$, so no work is done"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 3 May (E)",
+     "q": "A charge $q$ moves with speed $v$ along a magnetic field line of a uniform field $B$. The magnetic force on it is",
+     "o": [
+      "$qvB$",
+      "$qvB$ for a positive charge, zero for a negative charge",
+      "$\\tfrac12 qvB$",
+      "zero"
+     ],
+     "a": 3,
+     "exp": [
+      "Moving along a field line means $\\theta=0^\\circ$",
+      "$F=qvB\\sin0^\\circ=0$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (E)",
+     "q": "A proton moves at $2\\times10^{6}\\ \\text{m/s}$ at $30^\\circ$ to a uniform field of $0.5\\ \\text{T}$. The magnetic force on it is ($e=1.6\\times10^{-19}\\ \\text{C}$)",
+     "o": [
+      "$8\\times10^{-14}\\ \\text{N}$",
+      "$1.6\\times10^{-13}\\ \\text{N}$",
+      "$1.39\\times10^{-13}\\ \\text{N}$",
+      "$4\\times10^{-14}\\ \\text{N}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$F=qvB\\sin\\theta=1.6\\times10^{-19}\\times2\\times10^{6}\\times0.5\\times\\tfrac12$",
+      "$F=8\\times10^{-14}\\ \\text{N}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 9 May (E)",
+     "q": "A charge of $1\\ \\mu\\text{C}$ moves with velocity $2\\hat i\\ \\text{m/s}$ in a region where $\\vec E=3\\hat j\\ \\text{V/m}$ and $\\vec B=2\\hat k\\ \\text{T}$. The net force on it is",
+     "o": [
+      "$5\\times10^{-6}\\,\\hat j\\ \\text{N}$",
+      "$-7\\times10^{-6}\\,\\hat j\\ \\text{N}$",
+      "$7\\times10^{-6}\\,\\hat j\\ \\text{N}$",
+      "$-1\\times10^{-6}\\,\\hat j\\ \\text{N}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\vec v\\times\\vec B=2\\hat i\\times2\\hat k=4(\\hat i\\times\\hat k)=-4\\hat j$",
+      "$\\vec F=q(\\vec E+\\vec v\\times\\vec B)=10^{-6}(3\\hat j-4\\hat j)=-10^{-6}\\hat j\\ \\text{N}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 11 May (M)",
+     "q": "An electron is projected along the axis of a circular loop carrying a steady current. The electron",
+     "o": [
+      "is pushed away from the loop",
+      "moves in a circle around the axis",
+      "is pushed towards the loop",
+      "experiences no magnetic force and keeps moving along the axis"
+     ],
+     "a": 3,
+     "exp": [
+      "On the axis, $\\vec B$ of the loop is along the axis",
+      "The velocity is parallel to $\\vec B$, so $F=evB\\sin0^\\circ=0$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2008",
+     "q": "Which of these moving particles cannot be deflected by a magnetic field?",
+     "o": [
+      "electron",
+      "proton",
+      "neutron",
+      "alpha particle"
+     ],
+     "a": 2,
+     "exp": [
+      "$F=qvB\\sin\\theta$ needs a charge",
+      "A neutron has $q=0$, so it is never deflected"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 8 Aug (M)",
+     "q": "A charge moving with uniform velocity produces",
+     "o": [
+      "only a magnetic field",
+      "neither field",
+      "only an electric field",
+      "both an electric and a magnetic field"
+     ],
+     "a": 3,
+     "exp": [
+      "Any charge produces an electric field",
+      "A moving charge is a current, so it also produces a magnetic field"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 13 Oct (M)",
+     "q": "An electron beam accelerated through a potential $V$ enters a uniform field at right angles and feels a force $F$. If $V$ is doubled, the force becomes",
+     "o": [
+      "$\\sqrt2\\,F$",
+      "$4F$",
+      "$2F$",
+      "$\\dfrac{F}{\\sqrt2}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$v=\\sqrt{2eV/m}\\propto\\sqrt V$ and $F=evB\\propto v$",
+      "So $F\\propto\\sqrt V$: doubling $V$ makes it $\\sqrt2F$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (M)",
+     "q": "To double the magnetic force on an electron beam moving perpendicular to a field, its accelerating potential must be increased by a factor of",
+     "o": [
+      "$4$",
+      "$2$",
+      "$8$",
+      "$\\sqrt2$"
+     ],
+     "a": 0,
+     "exp": [
+      "$F\\propto v\\propto\\sqrt V$",
+      "$F'=2F$ needs $\\sqrt{V'/V}=2$, i.e. $V'=4V$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "circular-motion",
+   "title": "Circular & Helical Motion, Cyclotron",
+   "notes": "<h4>Circular motion</h4><p>A charge entering perpendicular to $\\vec B$ moves in a circle: $qvB=\\dfrac{mv^2}{r}$ gives $r=\\dfrac{mv}{qB}=\\dfrac{p}{qB}=\\dfrac{\\sqrt{2mK}}{qB}$.</p>\n<p>Period $T=\\dfrac{2\\pi m}{qB}$ and frequency $f=\\dfrac{qB}{2\\pi m}$ do <b>not</b> depend on the speed or the radius.</p>\n<h4>Helical motion</h4><p>If $\\vec v$ makes angle $\\theta$ with $\\vec B$: radius uses $v\\sin\\theta$, and the pitch is $p=v\\cos\\theta\\cdot T=\\dfrac{2\\pi m v\\cos\\theta}{qB}$.</p>\n<h4>Cyclotron</h4><p>Accelerates positive ions (protons, deuterons, α). The oscillator frequency equals the cyclotron frequency $f=\\dfrac{qB}{2\\pi m}$. Maximum kinetic energy $K_{\\max}=\\dfrac{q^2B^2R^2}{2m}$ — independent of the dee voltage. Time spent in one dee (a semicircle) $=\\dfrac{\\pi m}{qB}$.</p>",
+   "formulas": [
+    [
+     "Radius",
+     "r=\\dfrac{mv}{qB}=\\dfrac{\\sqrt{2mK}}{qB}"
+    ],
+    [
+     "After accelerating through $V$",
+     "r=\\dfrac1B\\sqrt{\\dfrac{2mV}{q}}"
+    ],
+    [
+     "Period",
+     "T=\\dfrac{2\\pi m}{qB}"
+    ],
+    [
+     "Cyclotron frequency",
+     "f=\\dfrac{qB}{2\\pi m}"
+    ],
+    [
+     "Max KE in cyclotron",
+     "K_{\\max}=\\dfrac{q^2B^2R^2}{2m}=2\\pi^2mf^2R^2"
+    ],
+    [
+     "Pitch of helix",
+     "p=\\dfrac{2\\pi m v\\cos\\theta}{qB}"
+    ]
+   ],
+   "tip": "Equal momentum → equal radius. Equal kinetic energy → $r\\propto\\sqrt{m}/q$. Period never depends on speed.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2022 · 10 Aug (M)",
+     "q": "A charged particle moves in a circle in a uniform field perpendicular to its velocity. Its period of revolution is independent of",
+     "o": [
+      "its speed",
+      "its mass",
+      "the magnetic field",
+      "its charge"
+     ],
+     "a": 0,
+     "exp": [
+      "$T=\\dfrac{2\\pi m}{qB}$",
+      "No $v$ or $r$ appears: a faster particle moves on a bigger circle in the same time"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "A charged particle moves in a circle of radius $r$ in a uniform field. If its kinetic energy is made three times, the new radius is",
+     "o": [
+      "$3r$",
+      "$\\dfrac{r}{\\sqrt3}$",
+      "$\\sqrt3\\,r$",
+      "$9r$"
+     ],
+     "a": 2,
+     "exp": [
+      "$r=\\dfrac{\\sqrt{2mK}}{qB}\\propto\\sqrt K$",
+      "$K\\to3K$ gives $r\\to\\sqrt3\\,r$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (M)",
+     "q": "An electron moves in a circle of radius $r$ in a field $B$. If its speed is halved and the field is doubled, the radius becomes",
+     "o": [
+      "$4r$",
+      "$\\dfrac r4$",
+      "$\\dfrac r2$",
+      "$r$"
+     ],
+     "a": 1,
+     "exp": [
+      "$r=\\dfrac{mv}{eB}$",
+      "$r'=\\dfrac{m(v/2)}{e(2B)}=\\dfrac r4$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 11 Aug (E)",
+     "q": "An electron and a proton with equal momenta enter a uniform magnetic field at right angles. They",
+     "o": [
+      "move on circles, the electron’s being larger",
+      "move on circles of the same radius in the same sense",
+      "move on circles of the same radius but in opposite senses",
+      "move on circles, the proton’s being larger"
+     ],
+     "a": 2,
+     "exp": [
+      "$r=\\dfrac{p}{qB}$: same $p$ and same $|q|=e$ give the same radius",
+      "Opposite charges bend opposite ways"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 6 Aug (E)",
+     "q": "A proton moves on a circle in a magnetic field. If the field is made four times while the radius is kept the same, its kinetic energy becomes",
+     "o": [
+      "$8$ times",
+      "$2$ times",
+      "$4$ times",
+      "$16$ times"
+     ],
+     "a": 3,
+     "exp": [
+      "$p=qBr$, so $p\\propto B$ at fixed $r$",
+      "$K=\\dfrac{p^2}{2m}\\propto B^2$: $4^2=16$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 16 Oct (E)",
+     "q": "An α-particle of energy $10\\ \\text{eV}$ moves on a circle in a magnetic field. The energy a proton needs to move on the same circle in the same field is",
+     "o": [
+      "$20\\ \\text{eV}$",
+      "$10\\ \\text{eV}$",
+      "$40\\ \\text{eV}$",
+      "$5\\ \\text{eV}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$r=\\dfrac{\\sqrt{2mK}}{qB}$: same $r$ and $B$ means $\\dfrac{mK}{q^2}$ is the same",
+      "α: $\\dfrac{4\\times10}{2^2}=10$; proton: $\\dfrac{1\\times K}{1^2}=10$, so $K=10\\ \\text{eV}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 12 Oct (E)",
+     "q": "Two particles of equal charge are accelerated through the same potential and enter the same field at right angles. Their path radii are in the ratio $1:2$. Their masses are in the ratio",
+     "o": [
+      "$1:2$",
+      "$1:\\sqrt2$",
+      "$1:4$",
+      "$4:1$"
+     ],
+     "a": 2,
+     "exp": [
+      "$r=\\dfrac1B\\sqrt{\\dfrac{2mV}{q}}\\propto\\sqrt m$",
+      "$\\dfrac{m_1}{m_2}=\\left(\\dfrac{r_1}{r_2}\\right)^2=\\dfrac14$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2008",
+     "q": "In a mass spectrometer the accelerating voltage $V$ and field $B$ are fixed. The specific charge $q/m$ of an ion is proportional to (path radius $r$)",
+     "o": [
+      "$\\dfrac1r$",
+      "$r^2$",
+      "$r$",
+      "$\\dfrac1{r^2}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$r^2=\\dfrac{2mV}{qB^2}$",
+      "$\\dfrac qm=\\dfrac{2V}{B^2r^2}\\propto\\dfrac1{r^2}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2007",
+     "q": "An electron moving along the $+x$ direction enters a uniform field along the $+y$ direction. It will",
+     "o": [
+      "move along the $y$-axis",
+      "move in a circle in the $x$–$y$ plane",
+      "move in a circle in the $x$–$z$ plane",
+      "continue along the $x$-axis"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\vec v\\perp\\vec B$, so the path is a circle",
+      "The force is perpendicular to both $\\vec v$ and $\\vec B$, so the circle lies in the plane perpendicular to $\\vec B$ ($x$–$z$)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 12 Oct (M)",
+     "q": "In a cyclotron, the time an ion takes to describe one semicircle inside a dee is",
+     "o": [
+      "$\\dfrac{\\pi qB}{m}$",
+      "$\\dfrac{2\\pi m}{qB}$",
+      "$\\dfrac{m}{qB}$",
+      "$\\dfrac{\\pi m}{qB}$"
+     ],
+     "a": 3,
+     "exp": [
+      "Full period $T=\\dfrac{2\\pi m}{qB}$",
+      "A semicircle takes $\\dfrac T2=\\dfrac{\\pi m}{qB}$ — the same at every radius"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (E)",
+     "q": "A cyclotron with dee radius $R$ works at oscillator frequency $f$. The maximum kinetic energy of the protons (mass $m$) is",
+     "o": [
+      "$4\\pi^2mf^2R^2$",
+      "$\\pi mfR^2$",
+      "$2\\pi^2mf^2R^2$",
+      "$\\pi^2mf^2R^2$"
+     ],
+     "a": 2,
+     "exp": [
+      "At the rim $v=\\omega R=2\\pi fR$",
+      "$K=\\tfrac12m(2\\pi fR)^2=2\\pi^2mf^2R^2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2019 · 3 May (M)",
+     "q": "The maximum kinetic energy of ions from a cyclotron does not depend on",
+     "o": [
+      "the magnetic field",
+      "the alternating voltage between the dees",
+      "the charge of the ion",
+      "the radius of the dees"
+     ],
+     "a": 1,
+     "exp": [
+      "$K_{\\max}=\\dfrac{q^2B^2R^2}{2m}$",
+      "The dee voltage only changes the number of turns, not the final energy"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 2 May (E)",
+     "q": "A cyclotron is used to",
+     "o": [
+      "accelerate positive ions such as protons and deuterons",
+      "measure the charge of an electron",
+      "produce magnetic fields",
+      "accelerate neutrons"
+     ],
+     "a": 0,
+     "exp": [
+      "It uses an electric field to speed up charged particles",
+      "A neutron has no charge, so it cannot be accelerated this way"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A charged particle enters a uniform field with its velocity at $60^\\circ$ to $\\vec B$. Its path is a",
+     "o": [
+      "helix whose pitch depends on $v\\cos60^\\circ$",
+      "straight line",
+      "parabola",
+      "circle"
+     ],
+     "a": 0,
+     "exp": [
+      "The component $v\\sin60^\\circ$ gives circular motion",
+      "The component $v\\cos60^\\circ$ along $\\vec B$ is unchanged, so the path is a helix"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "force-on-conductor",
+   "title": "Force on Conductors & Between Parallel Wires",
+   "notes": "<h4>Force on a current-carrying wire</h4><p>$\\vec F=I(\\vec L\\times\\vec B)$, magnitude $F=BIL\\sin\\theta$. A wire can be made to float when $BIL=mg$.</p>\n<h4>Two long parallel wires</h4><p>Force per unit length $\\dfrac FL=\\dfrac{\\mu_0I_1I_2}{2\\pi d}$. Currents in the <b>same</b> direction <b>attract</b>; opposite directions <b>repel</b>. This force defines the ampere.</p>",
+   "formulas": [
+    [
+     "Force on a wire",
+     "F=BIL\\sin\\theta"
+    ],
+    [
+     "Floating wire",
+     "BIL=mg"
+    ],
+    [
+     "Force per unit length",
+     "\\dfrac FL=\\dfrac{\\mu_0I_1I_2}{2\\pi d}"
+    ],
+    [
+     "$\\mu_0/2\\pi$",
+     "2\\times10^{-7}\\ \\text{T m/A}"
+    ]
+   ],
+   "tip": "Parallel-wire questions: write $F\\propto I_1I_2/d$ and change one factor at a time. Same direction attract, opposite repel.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2020 · 12 Oct (E)",
+     "q": "A $0.5\\ \\text{m}$ wire carrying $2\\ \\text{A}$ is perpendicular to a uniform field of $0.4\\ \\text{T}$. The force on it is",
+     "o": [
+      "$0.2\\ \\text{N}$",
+      "$4\\ \\text{N}$",
+      "$0.8\\ \\text{N}$",
+      "$0.4\\ \\text{N}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$F=BIL=0.4\\times2\\times0.5=0.4\\ \\text{N}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (E)",
+     "q": "A wire of length $L$ along the $x$-axis carries current $I$ in a field $\\vec B=B_0(\\hat i+\\hat j+\\hat k)$. The magnitude of the force on it is",
+     "o": [
+      "$2ILB_0$",
+      "$ILB_0$",
+      "$\\sqrt3\\,ILB_0$",
+      "$\\sqrt2\\,ILB_0$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\vec F=IL\\hat i\\times B_0(\\hat i+\\hat j+\\hat k)=ILB_0(\\hat k-\\hat j)$",
+      "$|\\vec F|=\\sqrt2\\,ILB_0$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (E)",
+     "q": "A rod of length $l$ and mass $M$ hangs from two light wires and carries current $I$. The horizontal field needed to make the tension in the wires zero is",
+     "o": [
+      "$\\dfrac{Il}{Mg}$",
+      "$\\dfrac{Mg}{Il}$",
+      "$\\dfrac{Mg}{I}$",
+      "$MgIl$"
+     ],
+     "a": 1,
+     "exp": [
+      "Tension is zero when the magnetic force balances the weight",
+      "$BIl=Mg\\Rightarrow B=\\dfrac{Mg}{Il}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "Two long parallel wires $10\\ \\text{cm}$ apart carry $10\\ \\text{A}$ and $5\\ \\text{A}$ in the same direction. The force per metre between them is",
+     "o": [
+      "$1\\times10^{-4}\\ \\text{N/m}$, attractive",
+      "$5\\times10^{-5}\\ \\text{N/m}$, attractive",
+      "$2\\times10^{-4}\\ \\text{N/m}$, attractive",
+      "$1\\times10^{-4}\\ \\text{N/m}$, repulsive"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\dfrac FL=\\dfrac{\\mu_0I_1I_2}{2\\pi d}=2\\times10^{-7}\\times\\dfrac{10\\times5}{0.1}=10^{-4}\\ \\text{N/m}$",
+      "Same direction → attraction"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 9 May (E)",
+     "q": "Two parallel wires carrying $10\\ \\text{A}$ each attract with force $F$. If both currents are doubled, the force becomes",
+     "o": [
+      "$2F$",
+      "$4F$",
+      "$F$",
+      "$8F$"
+     ],
+     "a": 1,
+     "exp": [
+      "$F\\propto I_1I_2$",
+      "$(2\\times2)F=4F$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "The separation between two parallel current-carrying wires is halved and both currents are doubled. The force between them becomes",
+     "o": [
+      "$8$ times",
+      "$16$ times",
+      "$2$ times",
+      "$4$ times"
+     ],
+     "a": 0,
+     "exp": [
+      "$F\\propto\\dfrac{I_1I_2}{d}$",
+      "$\\dfrac{2\\times2}{1/2}=8$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 5 Aug (M)",
+     "q": "Two parallel wires attract with force $F$. One current is tripled and reversed, and the separation is doubled. The new force is",
+     "o": [
+      "$\\dfrac{2F}{3}$, repulsive",
+      "$1.5F$, attractive",
+      "$6F$, repulsive",
+      "$1.5F$, repulsive"
+     ],
+     "a": 3,
+     "exp": [
+      "$F\\propto\\dfrac{I_1I_2}{d}$: $\\dfrac{3}{2}F$",
+      "Reversing one current makes them opposite, so the force becomes repulsive"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (E)",
+     "q": "The separation between two parallel wires is made three times. To keep the force between them unchanged, each current must be made",
+     "o": [
+      "$9$ times",
+      "$\\dfrac13$ times",
+      "$3$ times",
+      "$\\sqrt3$ times"
+     ],
+     "a": 3,
+     "exp": [
+      "$F\\propto\\dfrac{I^2}{d}$ (equal change in both)",
+      "$d\\to3d$ needs $I^2\\to3I^2$, i.e. $I\\to\\sqrt3\\,I$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 7 Aug (E)",
+     "q": "Two long thin parallel wires carry currents in the same direction. They",
+     "o": [
+      "rotate to become perpendicular",
+      "repel each other",
+      "do not affect each other",
+      "attract each other"
+     ],
+     "a": 3,
+     "exp": [
+      "Each wire sits in the other’s field",
+      "For like (parallel) currents the force is attractive"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 10 May (E)",
+     "q": "A heater draws $4\\ \\text{A}$ through two supply wires $4\\ \\text{mm}$ apart. The force per metre between the wires is",
+     "o": [
+      "$8\\times10^{-4}\\ \\text{N/m}$, repulsive",
+      "$8\\times10^{-4}\\ \\text{N/m}$, attractive",
+      "$3.2\\times10^{-3}\\ \\text{N/m}$, repulsive",
+      "$4\\times10^{-4}\\ \\text{N/m}$, repulsive"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\dfrac FL=2\\times10^{-7}\\times\\dfrac{4\\times4}{4\\times10^{-3}}=8\\times10^{-4}\\ \\text{N/m}$",
+      "The two supply wires carry current in opposite directions → repulsion"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "torque-mcg",
+   "title": "Torque on a Current Loop & Moving Coil Galvanometer",
+   "notes": "<h4>Torque on a loop</h4><p>$\\tau=NIAB\\sin\\theta=mB\\sin\\theta$, where $\\theta$ is the angle between the field and the <b>normal</b> to the coil. Torque is <b>maximum</b> when the plane of the coil is <b>parallel</b> to $B$, and zero when perpendicular. For a given area the torque does not depend on the shape of the loop; the net <b>force</b> on a closed loop in a uniform field is zero.</p>\n<h4>Same wire, different shapes</h4><p>For a fixed length of wire, a <b>circle</b> encloses the most area, so it gets the largest torque. More turns of the same wire give a smaller torque ($\\tau_{\\max}=\\dfrac{BIL^2}{4\\pi n}$).</p>\n<h4>Moving coil galvanometer</h4><p>A radial field keeps the plane of the coil parallel to $B$ at all positions, so $NIAB=k\\theta$ and $\\theta\\propto I$ (linear scale). Current sensitivity $\\dfrac\\theta I=\\dfrac{NAB}{k}$; voltage sensitivity $\\dfrac\\theta V=\\dfrac{NAB}{kG}$.</p>",
+   "formulas": [
+    [
+     "Torque",
+     "\\tau=NIAB\\sin\\theta"
+    ],
+    [
+     "Single circle from wire $L$",
+     "\\tau_{\\max}=\\dfrac{BIL^2}{4\\pi}"
+    ],
+    [
+     "Single square from wire $L$",
+     "\\tau_{\\max}=\\dfrac{BIL^2}{16}"
+    ],
+    [
+     "Galvanometer",
+     "NIAB=k\\theta"
+    ],
+    [
+     "Current sensitivity",
+     "S_I=\\dfrac{\\theta}{I}=\\dfrac{NAB}{k}"
+    ],
+    [
+     "Resistance from sensitivities",
+     "G=\\dfrac{S_I}{S_V}"
+    ]
+   ],
+   "tip": "Same wire, different shape: circle > square > triangle for area, torque and magnetic moment.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "A rectangular coil of $50$ turns, $4\\ \\text{cm}\\times5\\ \\text{cm}$, carries $2\\ \\text{A}$. Its plane is parallel to a uniform field of $0.5\\ \\text{T}$. The torque on it is",
+     "o": [
+      "zero",
+      "$0.1\\ \\text{N m}$",
+      "$0.05\\ \\text{N m}$",
+      "$1\\ \\text{N m}$"
+     ],
+     "a": 1,
+     "exp": [
+      "Plane parallel to $B$ → normal at $90^\\circ$ → maximum torque",
+      "$\\tau=NIAB=50\\times2\\times(0.04\\times0.05)\\times0.5=0.1\\ \\text{N m}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 24 Sep (M)",
+     "q": "The torque on a current loop in a uniform magnetic field does not depend on",
+     "o": [
+      "the orientation of the loop",
+      "the shape of the loop (for the same area)",
+      "the current",
+      "the area of the loop"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\tau=NIAB\\sin\\theta$ contains only area, current, turns, field and angle",
+      "Shape does not appear"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (E)",
+     "q": "Equal lengths of wire are bent into a square loop and a circular loop. Both carry the same current in the same field. The maximum torque is",
+     "o": [
+      "zero on both",
+      "the same on both",
+      "greater on the square loop",
+      "greater on the circular loop"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\tau_{\\max}=IAB$",
+      "For a fixed perimeter a circle has the larger area ($\\tfrac{L^2}{4\\pi}>\\tfrac{L^2}{16}$)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M)",
+     "q": "A wire of length $L$ carrying current $I$ is bent into a single circular turn. The maximum torque on it in a field $B$ is",
+     "o": [
+      "$\\dfrac{BIL^2}{\\pi}$",
+      "$\\dfrac{BIL^2}{4\\pi}$",
+      "$\\dfrac{BIL^2}{2\\pi}$",
+      "$\\dfrac{BIL^2}{16}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$2\\pi r=L\\Rightarrow A=\\pi r^2=\\dfrac{L^2}{4\\pi}$",
+      "$\\tau_{\\max}=BIA=\\dfrac{BIL^2}{4\\pi}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 5 May (E)",
+     "q": "A wire of length $L$ carrying current $I$ is bent into a single square turn. The maximum torque on it in a field $B$ is",
+     "o": [
+      "$\\dfrac{BIL^2}{4}$",
+      "$\\dfrac{BIL^2}{4\\pi}$",
+      "$\\dfrac{BIL^2}{16}$",
+      "$\\dfrac{BIL^2}{8}$"
+     ],
+     "a": 2,
+     "exp": [
+      "Side $=\\dfrac L4$, area $=\\dfrac{L^2}{16}$",
+      "$\\tau_{\\max}=\\dfrac{BIL^2}{16}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 15 Oct (E)",
+     "q": "A wire of length $l$ is wound into a circular coil of $n$ turns and carries current $I$. The maximum torque on it in a field $B$ is",
+     "o": [
+      "$\\dfrac{BIl^2}{4\\pi n}$",
+      "$\\dfrac{BIl^2}{2\\pi n}$",
+      "$\\dfrac{BIl^2n}{4\\pi}$",
+      "$\\dfrac{BIl^2}{4\\pi n^2}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$r=\\dfrac{l}{2\\pi n}$, so $nA=n\\pi\\dfrac{l^2}{4\\pi^2n^2}=\\dfrac{l^2}{4\\pi n}$",
+      "$\\tau_{\\max}=BI(nA)=\\dfrac{BIl^2}{4\\pi n}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (M)",
+     "q": "A fixed length of wire is wound into a circular coil. For maximum torque in a given field and current, the number of turns should be",
+     "o": [
+      "one",
+      "it does not matter",
+      "two",
+      "as many as possible"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\tau_{\\max}=\\dfrac{BIl^2}{4\\pi n}\\propto\\dfrac1n$",
+      "So the fewest turns — a single turn — gives the most torque"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 7 Aug (M)",
+     "q": "A galvanometer coil of $100$ turns and area $0.005\\ \\text{m}^2$ is in a radial field of $0.2\\ \\text{T}$. The torsional constant is $10^{-5}\\ \\text{N m per degree}$. For a current of $2\\ \\text{mA}$ the coil turns through",
+     "o": [
+      "$40^\\circ$",
+      "$20^\\circ$",
+      "$10^\\circ$",
+      "$2^\\circ$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\theta=\\dfrac{NIAB}{k}=\\dfrac{100\\times2\\times10^{-3}\\times0.005\\times0.2}{10^{-5}}$",
+      "$\\theta=\\dfrac{2\\times10^{-4}}{10^{-5}}=20^\\circ$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 15 Oct (M)",
+     "q": "The current sensitivity of a moving coil galvanometer is inversely proportional to",
+     "o": [
+      "the number of turns",
+      "the torsional constant of the suspension",
+      "the magnetic field",
+      "the area of the coil"
+     ],
+     "a": 1,
+     "exp": [
+      "$S_I=\\dfrac{NAB}{k}$",
+      "$N$, $A$, $B$ are in the numerator; only $k$ is in the denominator"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 14 Oct (E)",
+     "q": "A galvanometer has current sensitivity $10\\ \\text{div/mA}$ and voltage sensitivity $4\\ \\text{div/mV}$. Its resistance is",
+     "o": [
+      "$40\\ \\Omega$",
+      "$2.5\\ \\Omega$",
+      "$0.4\\ \\Omega$",
+      "$25\\ \\Omega$"
+     ],
+     "a": 1,
+     "exp": [
+      "$S_V=\\dfrac{S_I}{G}$, so $G=\\dfrac{S_I}{S_V}$",
+      "$G=\\dfrac{10\\ \\text{div/mA}}{4\\ \\text{div/mV}}=2.5\\ \\text{mV/mA}=2.5\\ \\Omega$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 14 Oct (M)",
+     "q": "If the number of turns of a galvanometer coil is decreased (same wire), its resistance",
+     "o": [
+      "decreases",
+      "stays the same",
+      "becomes zero",
+      "increases"
+     ],
+     "a": 0,
+     "exp": [
+      "Fewer turns means a shorter length of wire",
+      "$R=\\rho l/A$ falls with length"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "In a moving coil galvanometer the pole pieces are made concave and a soft-iron core is used so that",
+     "o": [
+      "the coil does not need a spring",
+      "the field is radial and the deflection is proportional to the current",
+      "the galvanometer can measure alternating current",
+      "the field becomes zero near the coil"
+     ],
+     "a": 1,
+     "exp": [
+      "In a radial field the plane of the coil always stays parallel to $B$, so $\\tau=NIAB$ at every position",
+      "Then $NIAB=k\\theta$ gives $\\theta\\propto I$ — a uniform scale"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dipole-moment",
+   "title": "Magnetic Dipole Moment & the Orbiting Electron",
+   "notes": "<h4>Current loop as a dipole</h4><p>$m=NIA$, directed along the normal (right-hand rule). For one length of wire $L$ bent into a circle: $m=\\dfrac{IL^2}{4\\pi}$; into a square: $m=\\dfrac{IL^2}{16}$ — so $m_\\text{circle}:m_\\text{square}=4:\\pi$.</p>\n<h4>Revolving electron</h4><p>An electron in a circular orbit is a current $I=\\dfrac{e}{T}=\\dfrac{ev}{2\\pi r}=ef$, so $m=IA=\\dfrac{evr}{2}$. Its orbital moment is linked to angular momentum: $m=\\dfrac{e}{2m_e}L$ (gyromagnetic ratio $\\dfrac{e}{2m_e}$). In the Bohr model $L=\\dfrac{nh}{2\\pi}$, so $m\\propto n$.</p>",
+   "formulas": [
+    [
+     "Dipole moment",
+     "m=NIA"
+    ],
+    [
+     "Circle vs square (same wire)",
+     "\\dfrac{m_c}{m_s}=\\dfrac4\\pi"
+    ],
+    [
+     "Orbiting charge",
+     "I=qf=\\dfrac{qv}{2\\pi r}"
+    ],
+    [
+     "Electron orbital moment",
+     "m=\\dfrac{evr}{2}=\\dfrac{e}{2m_e}L"
+    ],
+    [
+     "Bohr orbit",
+     "m=\\dfrac{neh}{4\\pi m_e}\\propto n"
+    ]
+   ],
+   "tip": "Electron orbit: $m=\\tfrac12 evr=\\tfrac{e}{2m_e}L$. These two forms answer almost every orbiting-charge question.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2022 · 7 Aug (E)",
+     "q": "Equal lengths of wire carrying equal currents are bent into a circular loop and a square loop. The ratio of their magnetic moments (circle : square) is",
+     "o": [
+      "$\\pi:4$",
+      "$4:\\pi$",
+      "$2:\\pi$",
+      "$1:1$"
+     ],
+     "a": 1,
+     "exp": [
+      "Circle: $A=\\dfrac{L^2}{4\\pi}$; square: $A=\\dfrac{L^2}{16}$",
+      "Ratio $=\\dfrac{16}{4\\pi}=\\dfrac4\\pi$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "A wire is bent first into an equilateral triangle and then into a square, carrying the same current. The ratio of magnetic moments (triangle : square) is",
+     "o": [
+      "$3:4$",
+      "$4\\sqrt3:9$",
+      "$9:4\\sqrt3$",
+      "$\\sqrt3:4$"
+     ],
+     "a": 1,
+     "exp": [
+      "Triangle side $\\dfrac L3$: $A=\\dfrac{\\sqrt3}{4}\\dfrac{L^2}{9}=\\dfrac{\\sqrt3L^2}{36}$; square: $\\dfrac{L^2}{16}$",
+      "Ratio $=\\dfrac{16\\sqrt3}{36}=\\dfrac{4\\sqrt3}{9}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (M)",
+     "q": "A coil of $N$ turns is unwound and rewound to twice its diameter, with the same wire and current. The new magnetic moment is",
+     "o": [
+      "the same",
+      "twice the old one",
+      "half the old one",
+      "four times the old one"
+     ],
+     "a": 1,
+     "exp": [
+      "Same wire: $N\\cdot2\\pi r$ is fixed, so doubling $r$ halves the turns",
+      "$m=NI\\pi r^2\\to\\dfrac N2\\,I\\,\\pi(2r)^2=2m$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (E)",
+     "q": "For a single circular turn made from a wire of length $L$, the magnetic moment is proportional to",
+     "o": [
+      "$\\sqrt L$",
+      "$L^2$",
+      "$\\dfrac1L$",
+      "$L$"
+     ],
+     "a": 1,
+     "exp": [
+      "$m=IA=I\\dfrac{L^2}{4\\pi}$",
+      "So $m\\propto L^2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (M)",
+     "q": "The magnetic field at the centre of a single circular turn of area $A$ is $B$. Its magnetic moment is",
+     "o": [
+      "$\\dfrac{BA^{3/2}}{\\mu_0\\pi}$",
+      "$\\dfrac{2BA^{3/2}}{\\mu_0\\sqrt\\pi}$",
+      "$\\dfrac{BA}{\\mu_0}$",
+      "$\\dfrac{2BA}{\\mu_0\\sqrt\\pi}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$B=\\dfrac{\\mu_0I}{2R}\\Rightarrow I=\\dfrac{2BR}{\\mu_0}$ and $R=\\sqrt{A/\\pi}$",
+      "$m=IA=\\dfrac{2BA}{\\mu_0}\\sqrt{\\dfrac A\\pi}=\\dfrac{2BA^{3/2}}{\\mu_0\\sqrt\\pi}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M)",
+     "q": "For a circular current loop, the ratio of the field at its centre to its magnetic moment is $x$. If both the current and the radius are tripled, the ratio becomes",
+     "o": [
+      "$\\dfrac x9$",
+      "$\\dfrac{x}{27}$",
+      "$3x$",
+      "$x$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\dfrac Bm=\\dfrac{\\mu_0I/2R}{I\\pi R^2}=\\dfrac{\\mu_0}{2\\pi R^3}$ — independent of $I$",
+      "$R\\to3R$ gives $\\dfrac x{27}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 23 Sep (E)",
+     "q": "An electron revolves $6.25\\times10^{15}$ times per second in an orbit of radius $0.5\\ \\text{Å}$. Its orbital magnetic moment is",
+     "o": [
+      "$3.14\\times10^{-24}\\ \\text{A m}^2$",
+      "$1.57\\times10^{-23}\\ \\text{A m}^2$",
+      "$7.85\\times10^{-21}\\ \\text{A m}^2$",
+      "$7.85\\times10^{-24}\\ \\text{A m}^2$"
+     ],
+     "a": 3,
+     "exp": [
+      "$I=ef=1.6\\times10^{-19}\\times6.25\\times10^{15}=10^{-3}\\ \\text{A}$",
+      "$m=I\\pi r^2=10^{-3}\\times\\pi\\times(0.5\\times10^{-10})^2=7.85\\times10^{-24}\\ \\text{A m}^2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "The ratio of the angular momentum of an orbiting electron to its orbital magnetic moment is",
+     "o": [
+      "$\\dfrac{e}{2m_e}$",
+      "$\\dfrac{2m_e}{e}$",
+      "$\\dfrac{m_e}{e}$",
+      "$\\dfrac{e}{m_e}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$m=\\dfrac{e}{2m_e}L$",
+      "So $\\dfrac{L}{m}=\\dfrac{2m_e}{e}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 20 Sep (M)",
+     "q": "The specific charge of an electron is $\\dfrac{e}{m}=A$. Its orbital gyromagnetic ratio is",
+     "o": [
+      "$2A$",
+      "$\\dfrac{A}{4\\pi}$",
+      "$A$",
+      "$\\dfrac A2$"
+     ],
+     "a": 3,
+     "exp": [
+      "Gyromagnetic ratio $=\\dfrac{\\mu}{L}=\\dfrac{e}{2m}$",
+      "$=\\dfrac A2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 20 Sep (E)",
+     "q": "In the Bohr model, the orbital magnetic moment of the electron in the $n$th orbit is proportional to",
+     "o": [
+      "$n$",
+      "$n^3$",
+      "$\\dfrac1n$",
+      "$n^2$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\mu=\\dfrac{e}{2m}L$ and $L=\\dfrac{nh}{2\\pi}$",
+      "$\\mu=\\dfrac{neh}{4\\pi m}\\propto n$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 14 Oct (M)",
+     "q": "An electron moves in a circular orbit. If its frequency of revolution is doubled (same orbit), its orbital magnetic moment becomes",
+     "o": [
+      "half",
+      "unchanged",
+      "four times",
+      "double"
+     ],
+     "a": 3,
+     "exp": [
+      "$I=ef$ doubles",
+      "$m=I\\pi r^2$ doubles with the same radius"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "biot-savart",
+   "title": "Biot–Savart Law: Straight Wire, Arc & Circular Coil",
+   "notes": "<h4>Biot–Savart law</h4><p>$d\\vec B=\\dfrac{\\mu_0}{4\\pi}\\dfrac{I\\,d\\vec l\\times\\hat r}{r^2}$. Use it for the field of any small current element.</p>\n<h4>Results to remember</h4><p>Long straight wire: $B=\\dfrac{\\mu_0I}{2\\pi r}$ (circles around the wire, $B\\propto\\dfrac1r$). Arc of angle $\\theta$ (radians): $B=\\dfrac{\\mu_0I\\theta}{4\\pi r}$. Circular coil at its centre: $B=\\dfrac{\\mu_0NI}{2R}$.</p>\n<p>On the axis at distance $x$: $B=\\dfrac{\\mu_0NIR^2}{2(R^2+x^2)^{3/2}}$; far away ($x\\gg R$): $B=\\dfrac{\\mu_0}{4\\pi}\\dfrac{2NIA}{x^3}$ — like a bar magnet.</p>\n<h4>Rewinding the same wire</h4><p>$n$ turns from the wire of one turn: radius becomes $R/n$, so $B\\to n^2B$.</p>",
+   "formulas": [
+    [
+     "Current element",
+     "dB=\\dfrac{\\mu_0}{4\\pi}\\dfrac{I\\,dl\\sin\\theta}{r^2}"
+    ],
+    [
+     "Long straight wire",
+     "B=\\dfrac{\\mu_0I}{2\\pi r}"
+    ],
+    [
+     "Arc of angle $\theta$",
+     "B=\\dfrac{\\mu_0I\\theta}{4\\pi r}"
+    ],
+    [
+     "Centre of coil",
+     "B=\\dfrac{\\mu_0NI}{2R}"
+    ],
+    [
+     "On the axis",
+     "B=\\dfrac{\\mu_0NIR^2}{2(R^2+x^2)^{3/2}}"
+    ],
+    [
+     "Far on the axis",
+     "B=\\dfrac{\\mu_0}{4\\pi}\\dfrac{2NIA}{x^3}"
+    ],
+    [
+     "Rewound to $n$ turns",
+     "B\\to n^2B"
+    ]
+   ],
+   "tip": "Rewinding the same wire into $n$ turns: field at centre $\\times n^2$, magnetic moment $\\div n$.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E)",
+     "q": "The ratio of the magnetic fields at $2\\ \\text{cm}$ and $5\\ \\text{cm}$ from a long straight current-carrying wire is",
+     "o": [
+      "$5:2$",
+      "$4:25$",
+      "$2:5$",
+      "$25:4$"
+     ],
+     "a": 0,
+     "exp": [
+      "$B\\propto\\dfrac1r$",
+      "$\\dfrac{B_2}{B_5}=\\dfrac52$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (M)",
+     "q": "The field $5\\ \\text{cm}$ from a long straight conductor is $0.4\\ \\mu\\text{T}$. At $20\\ \\text{cm}$ from it the field is",
+     "o": [
+      "$0.025\\ \\mu\\text{T}$",
+      "$0.2\\ \\mu\\text{T}$",
+      "$1.6\\ \\mu\\text{T}$",
+      "$0.1\\ \\mu\\text{T}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$B\\propto\\dfrac1r$: distance $\\times4$, field $\\div4$",
+      "$0.4\\div4=0.1\\ \\mu\\text{T}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (E)",
+     "q": "A current element $\\Delta\\vec l=1\\ \\text{cm}\\,\\hat i$ at the origin carries $10\\ \\text{A}$. The field it produces at the point $(0,\\,1\\ \\text{m},\\,0)$ is",
+     "o": [
+      "$-10^{-8}\\,\\hat k\\ \\text{T}$",
+      "zero",
+      "$10^{-6}\\,\\hat k\\ \\text{T}$",
+      "$10^{-8}\\,\\hat k\\ \\text{T}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$d\\vec B=\\dfrac{\\mu_0}{4\\pi}\\dfrac{I\\,\\Delta\\vec l\\times\\hat r}{r^2}=10^{-7}\\times\\dfrac{10\\times0.01\\,(\\hat i\\times\\hat j)}{1^2}$",
+      "$=10^{-8}\\,\\hat k\\ \\text{T}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (E)",
+     "q": "A circular arc of radius $r$ subtends an angle $\\theta$ (in radians) at its centre and carries current $I$. The field at the centre is",
+     "o": [
+      "$\\dfrac{\\mu_0I\\theta}{4\\pi r}$",
+      "$\\dfrac{\\mu_0I}{2r}$",
+      "$\\dfrac{\\mu_0I\\theta}{4r}$",
+      "$\\dfrac{\\mu_0I\\theta}{2\\pi r}$"
+     ],
+     "a": 0,
+     "exp": [
+      "A full circle ($2\\pi$) gives $\\dfrac{\\mu_0I}{2r}$",
+      "A fraction $\\dfrac{\\theta}{2\\pi}$ of it gives $\\dfrac{\\mu_0I\\theta}{4\\pi r}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2019 · 2 May (E)",
+     "q": "A coil of $100$ turns and radius $9\\ \\text{cm}$ carries $0.4\\ \\text{A}$. The field at its centre is",
+     "o": [
+      "$2.79\\times10^{-4}\\ \\text{T}$",
+      "$5.58\\times10^{-4}\\ \\text{T}$",
+      "$1.40\\times10^{-4}\\ \\text{T}$",
+      "$2.79\\times10^{-5}\\ \\text{T}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$B=\\dfrac{\\mu_0NI}{2R}=\\dfrac{4\\pi\\times10^{-7}\\times100\\times0.4}{2\\times0.09}$",
+      "$B=2.79\\times10^{-4}\\ \\text{T}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (M)",
+     "q": "A coil of radius $10\\ \\text{cm}$ carries $0.5\\ \\text{A}$ and produces $3.14\\times10^{-4}\\ \\text{T}$ at its centre. The number of turns is",
+     "o": [
+      "$100$",
+      "$10$",
+      "$50$",
+      "$1000$"
+     ],
+     "a": 0,
+     "exp": [
+      "$N=\\dfrac{2RB}{\\mu_0I}=\\dfrac{2\\times0.1\\times3.14\\times10^{-4}}{4\\pi\\times10^{-7}\\times0.5}$",
+      "$N=\\dfrac{6.28\\times10^{-5}}{6.28\\times10^{-7}}=100$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (E)",
+     "q": "A $9$-turn coil produces field $B$ at its centre. The same wire is rewound into a $3$-turn coil with the same current. The new field at the centre is",
+     "o": [
+      "$\\dfrac B9$",
+      "$3B$",
+      "$9B$",
+      "$\\dfrac B3$"
+     ],
+     "a": 0,
+     "exp": [
+      "Same wire: $3$ turns means each turn has $3$ times the radius",
+      "$B\\propto\\dfrac NR$: $\\dfrac{1/3}{3}=\\dfrac19$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (E)",
+     "q": "A wire carrying current is bent into one circular turn, then into an $n$-turn coil. The ratio of the fields at the centre (one turn : $n$ turns) is",
+     "o": [
+      "$n:1$",
+      "$n^2:1$",
+      "$1:n^2$",
+      "$1:n$"
+     ],
+     "a": 2,
+     "exp": [
+      "$n$ turns → radius $\\dfrac Rn$",
+      "$B\\propto\\dfrac NR$: $\\dfrac{n}{R/n}=\\dfrac{n^2}{R}$, so the field becomes $n^2$ times"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (M)",
+     "q": "Two identical circular coils with a common centre have their planes perpendicular. Each alone produces field $B$ at the centre. Together they produce",
+     "o": [
+      "$\\dfrac{B}{\\sqrt2}$",
+      "$2B$",
+      "zero",
+      "$\\sqrt2\\,B$"
+     ],
+     "a": 3,
+     "exp": [
+      "The two fields are along the two normals, at $90^\\circ$",
+      "$B_{net}=\\sqrt{B^2+B^2}=\\sqrt2B$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (M)",
+     "q": "Two concentric coplanar coils have radii $10\\ \\text{cm}$ (coil A, $2\\ \\text{A}$) and $20\\ \\text{cm}$ (coil B). For zero field at the centre, coil B must carry",
+     "o": [
+      "$1\\ \\text{A}$ opposite to A",
+      "$2\\ \\text{A}$ opposite to A",
+      "$4\\ \\text{A}$ opposite to A",
+      "$4\\ \\text{A}$ in the same sense as A"
+     ],
+     "a": 2,
+     "exp": [
+      "Need $\\dfrac{\\mu_0I_A}{2R_A}=\\dfrac{\\mu_0I_B}{2R_B}\\Rightarrow I_B=2\\times\\dfrac{20}{10}=4\\ \\text{A}$",
+      "The fields must cancel, so the currents are in opposite senses"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (E)",
+     "q": "The ratio of the field at the centre of a circular coil of radius $R$ to the field on its axis at distance $R$ from the centre is",
+     "o": [
+      "$1:2\\sqrt2$",
+      "$2\\sqrt2:1$",
+      "$2:1$",
+      "$\\sqrt2:1$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\dfrac{B_c}{B_x}=\\left(1+\\dfrac{x^2}{R^2}\\right)^{3/2}$",
+      "At $x=R$: $2^{3/2}=2\\sqrt2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 5 May (E)",
+     "q": "On the axis of a circular coil of radius $R$, the field is $\\dfrac18$ of its value at the centre at a distance of",
+     "o": [
+      "$\\sqrt3\\,R$",
+      "$3R$",
+      "$\\sqrt2\\,R$",
+      "$2R$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\left(1+\\dfrac{x^2}{R^2}\\right)^{3/2}=8\\Rightarrow1+\\dfrac{x^2}{R^2}=4$",
+      "$x=\\sqrt3R$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2019 · 2 May (M)",
+     "q": "A coil of $N$ turns and area $A$ carries current $I$. At a large distance $x$ on its axis, the field is",
+     "o": [
+      "$\\dfrac{\\mu_0NIA}{4\\pi x^3}$",
+      "$\\dfrac{\\mu_0NI}{2x}$",
+      "$\\dfrac{\\mu_0NIA}{2\\pi x^3}$",
+      "$\\dfrac{\\mu_0NIA}{2\\pi x^2}$"
+     ],
+     "a": 2,
+     "exp": [
+      "For $x\\gg R$: $B=\\dfrac{\\mu_0NIR^2}{2x^3}=\\dfrac{\\mu_0NI(\\pi R^2)}{2\\pi x^3}$",
+      "$=\\dfrac{\\mu_0NIA}{2\\pi x^3}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 4 May (E)",
+     "q": "A charge of $100e$ moves round a circle of radius $0.8\\ \\text{m}$ once every second. The field at the centre is ($e=1.6\\times10^{-19}\\ \\text{C}$)",
+     "o": [
+      "$6.28\\times10^{-24}\\ \\text{T}$",
+      "$2.51\\times10^{-23}\\ \\text{T}$",
+      "$1.26\\times10^{-20}\\ \\text{T}$",
+      "$1.26\\times10^{-23}\\ \\text{T}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$I=qf=100\\times1.6\\times10^{-19}\\times1=1.6\\times10^{-17}\\ \\text{A}$",
+      "$B=\\dfrac{\\mu_0I}{2r}=\\dfrac{4\\pi\\times10^{-7}\\times1.6\\times10^{-17}}{1.6}=1.26\\times10^{-23}\\ \\text{T}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (E)",
+     "q": "In the Bohr model, the magnetic field at the nucleus due to the electron in the $n$th orbit is proportional to",
+     "o": [
+      "$n^{-2}$",
+      "$n^{-4}$",
+      "$n^{-5}$",
+      "$n^{-3}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$B=\\dfrac{\\mu_0I}{2r}$ with $I=\\dfrac{ev}{2\\pi r}$, so $B\\propto\\dfrac{v}{r^2}$",
+      "$v\\propto\\dfrac1n$, $r\\propto n^2$ → $B\\propto\\dfrac{1/n}{n^4}=n^{-5}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 11 Aug (E)",
+     "q": "Two long parallel wires a distance $d$ apart carry equal currents $I$ in opposite directions. The field midway between them is",
+     "o": [
+      "$\\dfrac{\\mu_0I}{\\pi d}$",
+      "$\\dfrac{\\mu_0I}{2\\pi d}$",
+      "zero",
+      "$\\dfrac{2\\mu_0I}{\\pi d}$"
+     ],
+     "a": 3,
+     "exp": [
+      "Each wire gives $\\dfrac{\\mu_0I}{2\\pi(d/2)}=\\dfrac{\\mu_0I}{\\pi d}$",
+      "Opposite currents: the fields add at the midpoint → $\\dfrac{2\\mu_0I}{\\pi d}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 27 Apr (E)",
+     "q": "Two long parallel wires carry $3\\ \\text{A}$ and $1\\ \\text{A}$. The ratio of the fields at the midpoint when the currents are in the same direction and in opposite directions is",
+     "o": [
+      "$1:3$",
+      "$3:1$",
+      "$1:2$",
+      "$2:1$"
+     ],
+     "a": 2,
+     "exp": [
+      "Same direction: fields subtract $\\propto(3-1)$; opposite: add $\\propto(3+1)$",
+      "Ratio $=\\dfrac{2}{4}=\\dfrac12$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 23 Sep (E)",
+     "q": "Two long wires of diameters $0.4\\ \\text{mm}$ and $0.8\\ \\text{mm}$ carry the same current. At the same distance (outside both wires) the fields are",
+     "o": [
+      "equal",
+      "twice as large for the thinner wire",
+      "four times as large for the thicker wire",
+      "twice as large for the thicker wire"
+     ],
+     "a": 0,
+     "exp": [
+      "Outside a wire $B=\\dfrac{\\mu_0I}{2\\pi r}$",
+      "It depends on current and distance only, not on the wire’s thickness"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (M)",
+     "q": "Two single-turn circular coils of the same wire have radii in the ratio $2:1$ and produce equal fields at their centres. The potential differences across them are in the ratio",
+     "o": [
+      "$2:1$",
+      "$1:4$",
+      "$1:1$",
+      "$4:1$"
+     ],
+     "a": 3,
+     "exp": [
+      "Equal $B=\\dfrac{\\mu_0I}{2r}$ needs $I\\propto r$: $I_1:I_2=2:1$",
+      "Resistance $\\propto$ length $\\propto r$: $2:1$. So $V=IR$ is $4:1$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ampere-solenoid",
+   "title": "Ampère’s Law, Solenoid & Toroid",
+   "notes": "<h4>Ampère’s circuital law</h4><p>$\\oint\\vec B\\cdot d\\vec l=\\mu_0I_{\\text{enclosed}}$. Only currents <b>threading the loop</b> count (with sign); currents outside do not.</p>\n<h4>Inside a long wire</h4><p>For uniform current in a wire of radius $R$: inside $B=\\dfrac{\\mu_0Ir}{2\\pi R^2}$ (grows with $r$), outside $B=\\dfrac{\\mu_0I}{2\\pi r}$.</p>\n<h4>Solenoid and toroid</h4><p>Long solenoid: $B=\\mu_0nI$ inside, uniform, independent of the radius and of position inside; magnetic intensity $H=nI$. With a core of susceptibility $\\chi$: $B=\\mu_0(1+\\chi)nI$. Toroid: $B=\\dfrac{\\mu_0NI}{2\\pi r}$ inside the core, zero outside.</p>",
+   "formulas": [
+    [
+     "Ampère’s law",
+     "\\oint\\vec B\\cdot d\\vec l=\\mu_0I_{\\text{enc}}"
+    ],
+    [
+     "Inside a wire",
+     "B=\\dfrac{\\mu_0Ir}{2\\pi R^2}"
+    ],
+    [
+     "Solenoid",
+     "B=\\mu_0nI,\\ \\ n=\\dfrac NL"
+    ],
+    [
+     "Magnetic intensity",
+     "H=nI"
+    ],
+    [
+     "Toroid",
+     "B=\\dfrac{\\mu_0NI}{2\\pi r}"
+    ],
+    [
+     "Toroid, radii $r_1,r_2$",
+     "B=\\dfrac{\\mu_0NI}{\\pi(r_1+r_2)}"
+    ]
+   ],
+   "tip": "Solenoid: $B=\\mu_0nI$ — count the total turns per metre (all layers), and ignore the radius.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (M)",
+     "q": "The current in a long solenoid is tripled and its turns per centimetre are halved. The field inside becomes",
+     "o": [
+      "$\\dfrac23$ times",
+      "$3$ times",
+      "$6$ times",
+      "$1.5$ times"
+     ],
+     "a": 3,
+     "exp": [
+      "$B=\\mu_0nI\\propto nI$",
+      "$\\dfrac12\\times3=1.5$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 23 Sep (E)",
+     "q": "The current in a solenoid is halved and the number of turns per unit length is made five times. The field inside becomes",
+     "o": [
+      "$10$ times",
+      "$2.5$ times",
+      "$5$ times",
+      "$0.4$ times"
+     ],
+     "a": 1,
+     "exp": [
+      "$B\\propto nI$",
+      "$5\\times\\dfrac12=2.5$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 9 May (M)",
+     "q": "The magnetic field inside a long ideal solenoid does not depend on",
+     "o": [
+      "the core material",
+      "the current",
+      "its radius",
+      "the number of turns per unit length"
+     ],
+     "a": 2,
+     "exp": [
+      "$B=\\mu_0\\mu_rnI$",
+      "The radius does not appear"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M)",
+     "q": "The magnetic field intensity $H$ at the centre of a long air-filled solenoid with $n$ turns per unit length and current $I$ is",
+     "o": [
+      "$\\dfrac{nI}{\\mu_0}$",
+      "$\\dfrac{nI}{2}$",
+      "$nI$",
+      "$\\mu_0nI$"
+     ],
+     "a": 2,
+     "exp": [
+      "$B=\\mu_0nI$ and $H=\\dfrac{B}{\\mu_0}$ in air",
+      "$H=nI$ (unit A/m)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 9 May (M)",
+     "q": "A solenoid $15\\ \\text{cm}$ long has $60$ turns. The magnetic intensity inside it is $1000\\ \\text{A/m}$. The current is",
+     "o": [
+      "$25\\ \\text{A}$",
+      "$0.25\\ \\text{A}$",
+      "$2.5\\ \\text{A}$",
+      "$4\\ \\text{A}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$n=\\dfrac{60}{0.15}=400\\ \\text{m}^{-1}$",
+      "$I=\\dfrac Hn=\\dfrac{1000}{400}=2.5\\ \\text{A}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 24 Sep (E)",
+     "q": "A $2\\ \\text{m}$ long solenoid of diameter $4\\ \\text{cm}$ has $4$ layers of $1000$ turns each and carries $5\\ \\text{A}$. The field at its centre is",
+     "o": [
+      "$6.28\\times10^{-3}\\ \\text{T}$",
+      "$1.26\\times10^{-2}\\ \\text{T}$",
+      "$3.14\\times10^{-3}\\ \\text{T}$",
+      "$2.51\\times10^{-2}\\ \\text{T}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$n=\\dfrac{4\\times1000}{2}=2000\\ \\text{m}^{-1}$ (the diameter does not matter)",
+      "$B=\\mu_0nI=4\\pi\\times10^{-7}\\times2000\\times5=1.26\\times10^{-2}\\ \\text{T}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 3 May (M)",
+     "q": "A toroid of mean radius $20\\ \\text{cm}$ has $4000$ turns and carries $5\\ \\text{A}$. The field in its core is",
+     "o": [
+      "$0.02\\ \\text{T}$",
+      "$0.04\\ \\text{T}$",
+      "$2\\times10^{-3}\\ \\text{T}$",
+      "$0.2\\ \\text{T}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$B=\\dfrac{\\mu_0NI}{2\\pi r}=2\\times10^{-7}\\times\\dfrac{4000\\times5}{0.2}$",
+      "$B=0.02\\ \\text{T}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 7 Aug (M)",
+     "q": "A toroid has inner radius $r_1$, outer radius $r_2$, $N$ turns and current $I$. The field inside its core is",
+     "o": [
+      "zero",
+      "$\\dfrac{\\mu_0NI}{\\pi(r_2-r_1)}$",
+      "$\\dfrac{\\mu_0NI}{\\pi(r_1+r_2)}$",
+      "$\\dfrac{\\mu_0NI}{2\\pi(r_1+r_2)}$"
+     ],
+     "a": 2,
+     "exp": [
+      "Mean radius $r=\\dfrac{r_1+r_2}2$",
+      "$B=\\dfrac{\\mu_0NI}{2\\pi r}=\\dfrac{\\mu_0NI}{\\pi(r_1+r_2)}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "Which statement about an ideal solenoid and an ideal toroid is <b>wrong</b>?",
+     "o": [
+      "the field inside a long solenoid is nearly uniform",
+      "the field outside a long solenoid is almost zero",
+      "the field lines inside a toroid are circles",
+      "the field outside an ideal toroid is uniform and non-zero"
+     ],
+     "a": 3,
+     "exp": [
+      "For a loop outside the toroid, the enclosed current is zero ($NI$ in and $NI$ out)",
+      "So the field outside an ideal toroid is zero"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M)",
+     "q": "A long straight wire of radius $R$ carries a current spread uniformly over its cross-section. The ratio of the fields at $r=\\dfrac R2$ (inside) and $r=2R$ (outside) is",
+     "o": [
+      "$1:2$",
+      "$2:1$",
+      "$1:4$",
+      "$1:1$"
+     ],
+     "a": 3,
+     "exp": [
+      "Inside: $B=\\dfrac{\\mu_0I(R/2)}{2\\pi R^2}=\\dfrac{\\mu_0I}{4\\pi R}$",
+      "Outside: $B=\\dfrac{\\mu_0I}{2\\pi(2R)}=\\dfrac{\\mu_0I}{4\\pi R}$ → equal"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E)",
+     "q": "A closed loop encloses two long wires carrying $5\\ \\text{A}$ upward and $2\\ \\text{A}$ downward. A third wire with $4\\ \\text{A}$ lies outside the loop. $\\oint\\vec B\\cdot d\\vec l$ around the loop is",
+     "o": [
+      "$-1\\mu_0$",
+      "$3\\mu_0$",
+      "$7\\mu_0$",
+      "$11\\mu_0$"
+     ],
+     "a": 1,
+     "exp": [
+      "Only enclosed currents count, with sign: $5-2=3\\ \\text{A}$",
+      "$\\oint\\vec B\\cdot d\\vec l=\\mu_0\\times3$ — the outside wire changes $B$ but not the integral"
+     ]
+    }
+   ]
+  }
+ ]
+}
