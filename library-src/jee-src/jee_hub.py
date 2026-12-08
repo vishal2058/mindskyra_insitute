@@ -17,7 +17,9 @@ TESTS = [
 ]
 
 FAQS = [
- ("Are these JEE Main mock tests free?", "Yes. Every MindSkyra JEE Main mock test and PYQ test is free, needs no login and works on mobile and computer."),
+ ("Are these JEE Main mock tests free?", "Yes. Every MindSkyra JEE Main mock test and PYQ test is 100% free, needs no login, no sign-up and no phone number, and works on mobile and computer."),
+ ("Do I have to give my phone number or Google account?", "No. Unlike most test series, MindSkyra asks for nothing — no phone number, no OTP, no email, no Google sign-in. Open the test and start."),
+ ("What are the most expected questions for JEE Main 2027?", "See the free <a href='/jee-main/most-expected-questions-2027.html'>JEE Main 2027 most expected questions</a> page: high-weightage chapter questions (real PYQs 2021–2026 plus 2027-pattern questions) with full solutions."),
  ("What is the JEE Main 2027 exam pattern?", "Paper 1 has 75 questions (25 each in Physics, Chemistry and Mathematics: 20 MCQs + 5 integer-answer questions), 300 marks and 3 hours. A correct answer gets +4 and a wrong answer −1 in both sections, as per the NTA JEE (Main) 2027 Information Bulletin."),
  ("Where can I practise JEE Main previous year questions (PYQs)?", "Take the JEE Main PYQ Mock Test 2 on this page. All 75 questions were asked in JEE Main 2021–2026 and each shows its exam date and shift."),
  ("How many units are in the JEE Main 2027 syllabus?", "54 units: 20 in Physics, 20 in Chemistry and 14 in Mathematics, as listed below from the official NTA syllabus PDF."),
@@ -44,23 +46,23 @@ def main():
     canon = SITE + "/jee-main/"
     ld = [
      {"@context": "https://schema.org", "@type": "CollectionPage", "name": "JEE Main Mock Tests & PYQs (Free) — 2027", "url": canon,
-      "description": "Free JEE Main mock tests and previous year question (PYQ) tests with solutions, on the NTA 2027 pattern.",
+      "description": "Free JEE Main mock tests, previous year question (PYQ) tests and 2027 most expected questions with solutions, on the NTA 2027 pattern. No login, no phone number.",
       "mainEntity": {"@type": "ItemList", "itemListElement": [
-        {"@type": "ListItem", "position": i + 1, "url": f"{SITE}/jee-main/{t[0]}", "name": t[1]} for i, t in enumerate(TESTS)]}},
+        {"@type": "ListItem", "position": i + 1, "url": f"{SITE}/jee-main/{t[0]}", "name": t[1]} for i, t in enumerate(TESTS)] + [{"@type": "ListItem", "position": len(TESTS) + 1, "url": f"{SITE}/jee-main/most-expected-questions-2027.html", "name": "JEE Main 2027 Most Expected Questions"}]}},
      {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
         {"@type": "ListItem", "position": 2, "name": "JEE Main mock tests & PYQs", "item": canon}]},
      {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
-        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQS]},
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub("<[^>]+>", "", a)}} for q, a in FAQS]},
     ]
     title = "JEE Main Mock Test 2027 & PYQ Tests – Free Online with Solutions | MindSkyra"
     desc = ("Free JEE Main mock tests and PYQ tests for 2027: full-length 300-mark papers on the NTA pattern, real JEE Main previous year "
-            "questions 2021–2026 with date and shift, instant score, chapter analysis and step-by-step solutions.")
+            "questions 2021–2026, 2027 most expected questions, instant score and step-by-step solutions. No login, no phone number.")
     page = f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{desc}">
-<meta name="keywords" content="JEE Main mock test, JEE mock test, JEE Main PYQ, JEE PYQ, JEE Main previous year questions, JEE Main 2027 mock test, free JEE mock test online, JEE Main test series">
+<meta name="keywords" content="JEE Main mock test, JEE mock test, JEE Main PYQ, JEE PYQ, JEE Main previous year questions, JEE Main 2027 mock test, free JEE mock test online, JEE Main test series, JEE Main 2027 most expected questions, free JEE mock test without login">
 <link rel="canonical" href="{canon}"><link rel="icon" href="/favicon-96x96.png">
 <meta property="og:type" content="website"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{canon}"><meta property="og:site_name" content="MindSkyra Institute"><meta name="twitter:card" content="summary">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
@@ -88,10 +90,14 @@ footer{{text-align:center;color:var(--mut);font-size:13.5px;padding:24px}}
  <nav class="sm" style="opacity:.85"><a href="/" style="color:#e9d5ff">Home</a> › JEE Main mock tests &amp; PYQs</nav>
  <h1>JEE Main Mock Tests &amp; PYQ Tests 2027 — Free, with Solutions</h1>
  <p>Full-length JEE Main mock tests on the official NTA 2027 pattern and PYQ tests built from real JEE Main previous year questions (2021–2026). Take them in a real exam-style interface, then see your score, year-wise and chapter-wise analysis and a step-by-step solution for every question.</p>
- <div class="chips"><span>75 questions · 300 marks</span><span>3-hour timer</span><span>+4 / −1 marking</span><span>NTA CBT-style palette</span><span>Free · no login</span></div>
+ <div class="chips"><span>75 questions · 300 marks</span><span>3-hour timer</span><span>+4 / −1 marking</span><span>NTA CBT-style palette</span><span>Free · no login · no phone number</span></div>
 </div></section>
 <main class="wrap">
  <div class="grid">{cards}</div>
+ <a class="card" href="/jee-main/most-expected-questions-2027.html" style="display:block;text-decoration:none;color:inherit;border-left:5px solid #b45309">
+  <span class="tag" style="--c:#b45309;--cs:#fff4e0">NEW · FREE</span><h2 style="margin-top:8px">JEE Main 2027 Most Expected Questions — with Solutions</h2>
+  <p class="mut" style="margin:0">High-probability questions from the highest-weightage chapters: real JEE Main PYQs 2021–2026 plus 2027-pattern questions, every one with a step-by-step solution. Read them right on the page. <b style="color:#b45309">Open →</b></p></a>
+ <p class="card" style="background:#ecfdf5;border-color:#a7f3d0;color:#065f46;margin-top:18px">✅ <b>Really free:</b> no login, no sign-up, no phone number, no OTP and no Google account — on every MindSkyra test and question page.</p>
  <div class="two">
   <section class="card"><h2>JEE Main PYQs in PYQ Mock Test 2</h2><p class="mut">Questions per year in the PYQ test — every one shows its exam date and shift:</p>
    <table><tr><th>Year</th><th>Questions</th></tr>{ytab}</table>

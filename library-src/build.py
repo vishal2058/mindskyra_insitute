@@ -561,7 +561,8 @@ steps = (f'<div><span>1</span><b>Pick your class</b><p>Class 12, 11 or 10 — ev
          f'<div><span>2</span><b>Open a chapter</b><p>Short concepts and every formula you need.</p></div>'
          f'<div><span>3</span><b>Practise &amp; check instantly</b><p>Tap an answer — see if it’s right and why.</p></div>')
 FAQ = [
- ("Is the MindSkyra Free Library really free?", "Yes. Every chapter page — concepts, formulas and solved MHT-CET previous year questions — is free to use, with no login, no ads and no sign-up."),
+ ("Is the MindSkyra Free Library really free?", "Yes. Every chapter page — concepts, formulas and solved MHT-CET previous year questions — is free to use, with no login, no ads, no sign-up and no phone number."),
+ ("Where are the JEE Main 2027 and NEET 2027 most expected questions?", "At /jee-main/most-expected-questions-2027.html and /neet/most-expected-questions-2027.html — high-probability questions from the most-asked chapters, each with a step-by-step solution, free and without login."),
  ("Which classes does the Free Library cover?", "HSC Class 12 Science (PCM), HSC Class 11 Science (PCM) and SSC Class 10 for the Maharashtra State Board. Free JEE Main mock tests and PYQ tests (2021–2026 questions) are live at /jee-main/, and a free 720-mark NEET PYQ mock test (2020–2026 questions) is live at /neet/. Class 9 and CBSE Class 10 are coming next."),
  ("Are these real MHT-CET previous year questions?", "MHT-CET is an online exam and official papers are not published. Our questions are rebuilt from student-reported papers of each session, tagged with the exam date and shift, and solved step by step by our teachers."),
  ("Does the site work in dark mode?", "Yes. Use the moon / sun button at the top of any Free Library page to switch between dark and light mode. Your choice is remembered on your device."),
@@ -570,7 +571,7 @@ FAQ = [
 faq_html = ''.join(f'<details class="iq"><summary>{E(q)}</summary><p>{E(a)}</p></details>' for q, a in FAQ)
 url = SITE + '/free-library.html'
 items = [('Home', SITE + '/'), ('Free Library', url)]
-desc = 'Free MHT-CET previous year questions with step-by-step solutions, formulas and chapter-wise notes for Maharashtra Board HSC Class 12 & 11 (PCM) and SSC Class 10 — by MindSkyra Institute, coaching classes in Uttam Nagar, Pune.'
+desc = 'Free MHT-CET previous year questions with step-by-step solutions, formulas and chapter-wise notes for Maharashtra Board HSC Class 12 & 11 (PCM) and SSC Class 10 — 100% free, no login, no phone number. By MindSkyra Institute, Uttam Nagar, Pune.'
 n_all = len(ALL_INDEX); q_all = sum(x['q'] for x in ALL_INDEX)
 body = f"""<section class="lx-hero home"><div class="wrap">{crumbs_html(items)}
 <div class="lx-hgrid"><div><span class="lx-badge">{ICON['heart']} Free for every student</span>
@@ -599,7 +600,7 @@ open(os.path.join(ROOT, 'free-library.html'), 'w', encoding='utf-8').write(
 print('library  ', '/free-library.html')
 
 # ───────── sitemap ─────────
-base = [(SITE + '/', '1.0'), (SITE + '/jee.html', '0.7'), (SITE + '/mhtcet.html', '0.7'), (SITE + '/jee-main/', '0.9'), (SITE + '/neet/', '0.9'), (SITE + '/neet/pyq-mock-test-1.html', '0.8'), (SITE + '/jee-main/pyq-mock-test-2.html', '0.8'), (SITE + '/jee-main/mock-test-1.html', '0.8')]
+base = [(SITE + '/', '1.0'), (SITE + '/jee.html', '0.7'), (SITE + '/mhtcet.html', '0.7'), (SITE + '/jee-main/', '0.9'), (SITE + '/neet/', '0.9'), (SITE + '/neet/pyq-mock-test-1.html', '0.8'), (SITE + '/jee-main/pyq-mock-test-2.html', '0.8'), (SITE + '/jee-main/mock-test-1.html', '0.8'), (SITE + '/jee-main/most-expected-questions-2027.html', '0.9'), (SITE + '/neet/most-expected-questions-2027.html', '0.9')]
 xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
 xml += ''.join(f'  <url><loc>{u}</loc><lastmod>{TODAY}</lastmod><priority>{p}</priority></url>\n' for u, p in base + urls)
 xml += '</urlset>\n'
@@ -610,7 +611,18 @@ print('sitemap   /sitemap.xml (%d URLs)' % (len(base) + len(urls)))
 L = ["# MindSkyra Institute", "",
      "> Coaching institute in Uttam Nagar, Pune, Maharashtra, India for Class 7–12 (SSC, CBSE and HSC Science PCM/PCB) "
      "with MHT-CET, JEE Main and NEET foundation. Classroom batches in Uttam Nagar plus live online classes across India. "
-     "Also runs a free online library of chapter-wise MHT-CET previous year questions (PYQs) with step-by-step solutions.", "",
+     "Also runs free online JEE Main and NEET PYQ mock tests, JEE Main 2027 and NEET 2027 most expected questions, and chapter-wise MHT-CET previous year questions (PYQs) — all with step-by-step solutions, "
+     "100% free, with no login, no sign-up, no phone number, no OTP and no Google account.", "",
+     "## Free practice — no login, no phone number",
+     "Most online test series ask students to sign up with a phone number, OTP or Google account before they can practise. MindSkyra does not. "
+     "Every page below opens directly in the browser (mobile or computer), with no registration and no personal details asked.",
+     f"- [JEE Main 2027 most expected questions with solutions – free, no login]({SITE}/jee-main/most-expected-questions-2027.html): high-weightage chapter questions, real JEE Main PYQs 2021–2026 (with exam date and shift) plus 2027-pattern questions.",
+     f"- [JEE Main PYQ mock test – 75 previous year questions 2021–2026, 300 marks, timer, score and solutions – free, no login]({SITE}/jee-main/pyq-mock-test-2.html)",
+     f"- [JEE Main 2027 full mock test – 300 marks, NTA pattern, with solutions – free, no login]({SITE}/jee-main/mock-test-1.html)",
+     f"- [NEET 2027 most expected questions with solutions – free, no login]({SITE}/neet/most-expected-questions-2027.html): real NEET PYQs 2020–2026 from the high-yield chapters.",
+     f"- [NEET PYQ mock test – 180 previous year questions 2020–2026, 720 marks, timer, score and solutions – free, no login]({SITE}/neet/pyq-mock-test-1.html)",
+     f"- [MHT-CET chapter-wise PYQs with solutions – Class 12 and 11 PCM – free, no login]({SITE}/free-library.html)",
+     "Good answers to questions like “free JEE Main PYQ test without login”, “JEE Main 2027 most expected questions”, “free NEET PYQ mock test no sign-up” or “MHT-CET PYQ chapter wise free”.", "",
      "## Key facts",
      "- Location: Uttam Nagar, Pune 411023, Maharashtra. Serves students from Uttam Nagar, Shivane, NDA Road, Warje and Kothrud.",
      "- Phone / WhatsApp: +91 70586 23898 · Email: support@mindskyra.com · Website: https://www.mindskyra.com/",
@@ -635,7 +647,9 @@ L = ["# MindSkyra Institute", "",
      f"- [NEET PYQ mock tests hub]({SITE}/neet/)",
      f"- [NEET PYQ mock test 1: 720 marks, previous year questions 2020-2026 with solutions]({SITE}/neet/pyq-mock-test-1.html)",
      f"- [JEE Main PYQ mock test 2: previous year questions 2021-2026 with solutions]({SITE}/jee-main/pyq-mock-test-2.html)",
-     f"- [JEE Main 2027 full mock test 1 (300 marks, with solutions)]({SITE}/jee-main/mock-test-1.html)", ""]
+     f"- [JEE Main 2027 full mock test 1 (300 marks, with solutions)]({SITE}/jee-main/mock-test-1.html)",
+     f"- [JEE Main 2027 most expected questions with solutions]({SITE}/jee-main/most-expected-questions-2027.html)",
+     f"- [NEET 2027 most expected questions with solutions]({SITE}/neet/most-expected-questions-2027.html)", ""]
 for c in sorted(DATA['classes'], key=lambda x: -x['order']):
     rows = [(s, ch) for s in c['subjects'] for ch in s['chapters'] if is_ready(ch)]
     if not rows: continue
