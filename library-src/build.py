@@ -599,7 +599,7 @@ open(os.path.join(ROOT, 'free-library.html'), 'w', encoding='utf-8').write(
 print('library  ', '/free-library.html')
 
 # ───────── sitemap ─────────
-base = [(SITE + '/', '1.0'), (SITE + '/jee.html', '0.7'), (SITE + '/mhtcet.html', '0.7')]
+base = [(SITE + '/', '1.0'), (SITE + '/jee.html', '0.7'), (SITE + '/mhtcet.html', '0.7'), (SITE + '/jee-main/mock-test-1.html', '0.8')]
 xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
 xml += ''.join(f'  <url><loc>{u}</loc><lastmod>{TODAY}</lastmod><priority>{p}</priority></url>\n' for u, p in base + urls)
 xml += '</urlset>\n'
@@ -630,7 +630,8 @@ L = ["# MindSkyra Institute", "",
      f"- [Home – courses, results, faculty, fees, contact]({SITE}/)",
      f"- [Free Library – free MHT-CET PYQs, formulas & notes]({SITE}/free-library.html)",
      f"- [MHT-CET syllabus & strategy]({SITE}/mhtcet.html)",
-     f"- [JEE Main syllabus analysis]({SITE}/jee.html)", ""]
+     f"- [JEE Main syllabus analysis]({SITE}/jee.html)",
+     f"- [JEE Main 2027 full mock test 1 (300 marks, with solutions)]({SITE}/jee-main/mock-test-1.html)", ""]
 for c in sorted(DATA['classes'], key=lambda x: -x['order']):
     rows = [(s, ch) for s in c['subjects'] for ch in s['chapters'] if is_ready(ch)]
     if not rows: continue
