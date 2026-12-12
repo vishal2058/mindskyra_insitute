@@ -485,7 +485,7 @@ for c in DATA['classes']:
 def tests_box(c):
     if not c['slug'].startswith('hsc-'): return ''
     return ('<a class="lx-help" href="/mhtcet/" style="text-decoration:none;color:inherit;margin:0 0 18px">'
-            '<div><b>MHT-CET mock tests — free</b><p>5 tests (3 of real PYQs, 2 most-expected 2027) with a chapter-wise report. Physics live, Chemistry &amp; Maths coming. No login.</p></div>'
+            '<div><b>MHT-CET 2027 full mock tests — free</b><p>2 full PCM papers (150 Qs, 200 marks) + 3 Physics PYQ papers, with a chapter-wise report. No login.</p></div>'
             '<span class="lx-btn">Start a test</span></a>')
 
 for c in DATA['classes']:
@@ -556,8 +556,8 @@ for c in entries:
 for c in SOON:
     cls_cards += (f'<div class="lx-cls soon"><div class="lx-ctop"><span class="lx-num">{E(c["num"])}</span><div><h3>{E(c["name"])}</h3><small>{E(c["tag"])}</small></div></div>'
                   f'<p class="lx-sn">{ICON["bell"]} Notes, DPPs &amp; important questions — coming soon</p></div>')
-exams = (f'<a class="lx-ex live" href="/mhtcet/" style="--c:#1d4ed8;--cs:#eaf1ff"><span class="lx-ei">{ICON["target"]}</span><span class="lx-st ok">NEW · 5 TESTS</span>'
-         f'<h3>MHT-CET Mock Tests</h3><p>3 papers of real MHT-CET PYQs and 2 most-expected 2027 papers, with a downloadable chapter-wise report. Physics live, Chemistry &amp; Maths coming.</p><div class="lx-exl"><span>Open tests →</span></div></a>'
+exams = (f'<a class="lx-ex live" href="/mhtcet/" style="--c:#1d4ed8;--cs:#eaf1ff"><span class="lx-ei">{ICON["target"]}</span><span class="lx-st ok">NEW · 2 FULL PAPERS</span>'
+         f'<h3>MHT-CET Full Mock Tests</h3><p>2 full PCM papers (150 Qs, 200 marks) built on 6 years of PYQ analysis, plus 3 Physics PYQ papers. Downloadable chapter-wise report.</p><div class="lx-exl"><span>Open tests →</span></div></a>'
          f'<a class="lx-ex live" href="/jee-main/" style="--c:#5b21b6;--cs:#f1ecff"><span class="lx-ei">{ICON["physics"]}</span><span class="lx-st ok">FREE · LIVE</span>'
          f'<h3>JEE Main Mock Tests</h3><p>300-mark mock test + PYQ test of real JEE Main 2021–2026 questions, with solutions.</p><div class="lx-exl"><span>Open tests →</span></div></a>'
          f'<a class="lx-ex live" href="/neet/" style="--c:#15803d;--cs:#eaf7ee"><span class="lx-ei">{ICON["biology"]}</span><span class="lx-st ok">FREE · LIVE</span>'
@@ -572,7 +572,7 @@ FAQ = [
  ("Is the MindSkyra Free Library really free?", "Yes. Every chapter page — concepts, formulas and solved MHT-CET previous year questions — is free to use, with no login, no ads, no sign-up and no phone number."),
  ("Where are the JEE Main 2027 and NEET 2027 most expected questions?", "At /jee-main/most-expected-questions-2027.html and /neet/most-expected-questions-2027.html — high-probability questions from the most-asked chapters, each with a step-by-step solution, free and without login."),
  ("Which classes does the Free Library cover?", "HSC Class 12 Science (PCM), HSC Class 11 Science (PCM) and SSC Class 10 for the Maharashtra State Board are live. Class 9, Class 8, Class 7 and CBSE Class 10 are coming next."),
- ("Where are the free mock tests?", "All tests are at /tests/: five MHT-CET mock tests (3 PYQ papers + 2 most-expected 2027 papers; Physics sections live, Chemistry and Maths being added) at /mhtcet/, JEE Main mock and PYQ tests at /jee-main/ and the NEET PYQ mock test at /neet/ — all free, without login."),
+ ("Where are the free mock tests?", "All tests are at /tests/: two full MHT-CET 2027 PCM mock papers (150 Qs, 200 marks) and three Physics PYQ papers at /mhtcet/, JEE Main mock and PYQ tests at /jee-main/ and the NEET PYQ mock test at /neet/ — all free, without login."),
  ("Are these real MHT-CET previous year questions?", "MHT-CET is an online exam and official papers are not published. Our questions are rebuilt from student-reported papers of each session, tagged with the exam date and shift, and solved step by step by our teachers."),
  ("Does the site work in dark mode?", "Yes. Use the moon / sun button at the top of any Free Library page to switch between dark and light mode. Your choice is remembered on your device."),
  ("Where is MindSkyra Institute located?", "MindSkyra Institute is in Uttam Nagar, Pune (near NDA Road, serving Shivane, Warje and Kothrud). We run classroom batches for Class 7–12 and online batches across India. You can book a free demo class from our home page or on WhatsApp."),
@@ -625,7 +625,7 @@ L = ["# MindSkyra Institute", "",
      "## Free practice — no login, no phone number",
      "Most online test series ask students to sign up with a phone number, OTP or Google account before they can practise. MindSkyra does not. "
      "Every page below opens directly in the browser (mobile or computer), with no registration and no personal details asked.",
-     f"- [MHT-CET mock tests 2027 – 5 free tests (3 of real MHT-CET PYQs 2020–2026 + 2 most-expected 2027); Physics sections live (50 Qs, 90 min), Chemistry and Maths being added; downloadable chapter-wise report – free, no login]({SITE}/mhtcet/)",
+     f"- [MHT-CET mock tests 2027 – 2 free full PCM papers for MHT-CET 2027 (150 Qs, 200 marks, 90 + 90 min, no negative marking) built on 6 years of PYQ analysis, plus 3 papers of real MHT-CET Physics PYQs (2020–2026); downloadable chapter-wise report – free, no login]({SITE}/mhtcet/)",
      f"- [All free mock tests – MHT-CET, JEE Main, NEET]({SITE}/tests/)",
      f"- [JEE Main 2027 most expected questions with solutions – free, no login]({SITE}/jee-main/most-expected-questions-2027.html): high-weightage chapter questions, real JEE Main PYQs 2021–2026 (with exam date and shift) plus 2027-pattern questions.",
      f"- [JEE Main PYQ mock test – 75 previous year questions 2021–2026, 300 marks, timer, score and solutions – free, no login]({SITE}/jee-main/pyq-mock-test-2.html)",

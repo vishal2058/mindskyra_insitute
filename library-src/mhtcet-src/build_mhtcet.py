@@ -165,8 +165,8 @@ TESTS = [
  dict(slug='pyq-mock-test-1', mode='pyq', name='MHT-CET PYQ Mock Test 1', short='PYQ Mock 1'),
  dict(slug='pyq-mock-test-2', mode='pyq', name='MHT-CET PYQ Mock Test 2', short='PYQ Mock 2'),
  dict(slug='pyq-mock-test-3', mode='pyq', name='MHT-CET PYQ Mock Test 3', short='PYQ Mock 3'),
- dict(slug='expected-2027-mock-test-1', mode='exp', name='MHT-CET 2027 Most Expected Mock Test 1', short='2027 Expected 1'),
- dict(slug='expected-2027-mock-test-2', mode='exp', name='MHT-CET 2027 Most Expected Mock Test 2', short='2027 Expected 2'),
+ dict(slug='expected-2027-mock-test-1', mode='exp', name='MHT-CET 2027 Full Mock Test 1 (PCM)', short='Full Mock 1'),
+ dict(slug='expected-2027-mock-test-2', mode='exp', name='MHT-CET 2027 Full Mock Test 2 (PCM)', short='Full Mock 2'),
 ]
 SUBJECTS = [('Physics', PHY), ('Chemistry', CHEM), ('Mathematics', MATHS)]
 
@@ -181,7 +181,9 @@ def build():
         rng = random.Random('mhtcet-' + T['slug'])
         qs = []
         for s, plan in SUBJECTS:
-            if s in avail: qs += pick(pools[s], plan, used[s], rng, T['mode'])
+            if s not in avail: continue
+            if T['mode'] == 'pyq' and not any(q['y'] and q['y'] >= 2020 for q in pools[s]): continue   # no real PYQs yet
+            qs += pick(pools[s], plan, used[s], rng, T['mode'])
         M = Math()
         data = [{'s': q['s'], 'c': q['c'], 'cl': q['cl'], 'co': q['co'], 't': q['t'], 'y': q['y'], 'src': q['src'] or ('MindSkyra 2027 expected' if T['mode'] == 'exp' else ''),
                  'lib': q['lib'], 'q': M.fmt(q['q']), 'o': [M.fmt(o) for o in q['o']], 'a': q['a'], 'sol': [M.fmt(x) for x in q['sol']]} for q in qs]
@@ -207,7 +209,7 @@ def coverage(data):
     return rows
 
 def write_page(tpl, T, data, M, js, avail):
-    full = len(avail) == 3
+    full = len({q['s'] for q in data}) == 3
     canon = f'{SITE}/mhtcet/{T["slug"]}.html'
     pyq = T['mode'] == 'pyq'
     yrs = sorted({q['y'] for q in data if q['y']})
@@ -222,20 +224,21 @@ def write_page(tpl, T, data, M, js, avail):
                 'each one was solved and checked by our teachers before being added.')
         chips = f'<span>Only PYQs · {yr}</span><span>150 Qs · 200 marks</span><span>No negative marking</span><span>Free · no login</span>'
     else:
-        title = f'{T["name"]} (Free, PCM, 150 Qs) – High-Probability Questions with Solutions | MindSkyra'
+        title = f'{T["name"].replace(" (PCM)", "")} – Free PCM Paper, 150 Qs, 200 Marks, with Solutions & Analysis | MindSkyra'
         desc = ('Free MHT-CET 2027 most expected full mock test (PCM): 150 high-probability questions from the most-repeated topics of recent MHT-CET shifts, '
                 '200 marks, 90 + 90 minutes, no negative marking, chapter- and topic-wise downloadable report. No login, no phone number.')
-        h1 = f'{T["name"]} — Full PCM Paper'
-        sub = 'Questions on the topics MHT-CET repeats most often, on the official 2027 syllabus and chapter weightage. Physics + Chemistry (90 min), then Maths (90 min).'
-        note = ('“Most expected” means high-probability, not leaked: no one knows the 2027 paper. These questions are picked from the topics asked most in 2020–2026 shifts — '
-                'recent PYQs on those topics (tagged with their shift) plus MindSkyra questions on the same concepts.')
-        chips = '<span>2027 syllabus</span><span>Most-repeated topics</span><span>150 Qs · 200 marks</span><span>Free · no login</span>'
+        h1 = f'{T["name"].replace(" (PCM)", "")} — Full PCM Paper, 150 Qs · 200 Marks'
+        sub = 'Built on an analysis of MHT-CET 2020–2026 PYQs: the most-repeated topics, at the same level, on the official 2027 syllabus and chapter weightage. Physics + Chemistry (90 min), then Maths (90 min).'
+        note = ('“Most expected” means high-probability, not leaked: no one knows the 2027 paper. We analysed the topics asked in MHT-CET 2020–2026 shifts and built this paper on '
+                'the most-repeated ones. Physics uses real PYQs on those topics (tagged with their shift); Chemistry and Maths are MindSkyra questions written on the same '
+                'topics and difficulty, each answer checked by our teachers.')
+        chips = '<span>2027 syllabus</span><span>6-year PYQ analysis</span><span>150 Qs · 200 marks</span><span>Free · no login</span>'
     if not full:
         title = title.replace('(Free, PCM, 150 Qs, 200 Marks)', '(Free, Physics Section Live)').replace('(Free, PCM, 150 Qs)', '(Free, Physics Section Live)')
         desc = (f'Free MHT-CET {"PYQ" if pyq else "2027 most expected"} mock test — Physics section live now: 50 questions'
                 + (f' asked in MHT-CET {yr} (with date and shift)' if pyq else ' from the most-repeated topics')
                 + ', 90 minutes, no negative marking, chapter- and topic-wise downloadable report. Chemistry and Maths sections are being added. No login, no phone number.')
-        h1 = h1.replace('Full PCM Paper of Real PYQs', 'Physics (live) · Chemistry & Maths coming').replace('Full PCM Paper', 'Physics (live) · Chemistry & Maths coming')
+        h1 = h1.replace('Full PCM Paper of Real PYQs', 'Physics PYQs (live) · Chemistry & Maths coming').replace('Full PCM Paper', 'Physics (live) · Chemistry & Maths coming')
         sub = ('Physics section is live: 50 questions, 90 minutes, on the MHT-CET 2027 syllabus and chapter weightage. '
                'Chemistry (50) and Maths (50) are being added to make the full 150-question, 200-mark paper.')
         chips = chips.replace('<span>150 Qs · 200 marks</span>', '<span>Physics · 50 Qs · 90 min</span>')
@@ -309,20 +312,23 @@ if(pe&&tot){{const n=[...document.querySelectorAll('[data-test]')].filter(e=>don
 def build_hubs(summary, avail):
     full = len(avail) == 3
     cards = ''
-    for T, data in summary:
+    for T, data in sorted(summary, key=lambda z: z[0]['mode'] == 'pyq'):
         pyq = T['mode'] == 'pyq'
         yrs = sorted({q['y'] for q in data if q['y']})
-        n = len(data); mx = sum(2 if q['s'] == 'Mathematics' else 1 for q in data)
+        n = len(data); mx = sum(2 if q['s'] == 'Mathematics' else 1 for q in data); tfull = len({q['s'] for q in data}) == 3
         what = (f'Only real PYQs from MHT-CET {yrs[0]}–{yrs[-1]}, each tagged with its shift.' if pyq else
-                'High-probability questions from the topics MHT-CET repeats most.')
+                'Full PCM paper on the topics MHT-CET repeated most in 2020–2026 (analysis of 6 years of PYQs).')
         cards += (f'<a class="tc" href="/mhtcet/{T["slug"]}.html"><span class="badge {"b" if pyq else ""}">{"PYQ PAPER" if pyq else "2027 MOST EXPECTED"}</span>'
-                  f'<h3>{E(T["name"])}</h3><p>{what}</p><div class="meta"><span>{n} Qs</span><span>{mx} marks</span><span>{"3 h" if full else "90 min"}</span><span>No negative</span></div>'
+                  f'<h3>{E(T["name"])}</h3><p>{what}</p><div class="meta"><span>{n} Qs</span><span>{mx} marks</span><span>{"3 h · PCM" if tfull else "90 min · Physics"}</span><span>No negative</span></div>'
                   f'<div class="my" data-test="{E(T["name"])}">Not attempted yet</div><span class="go">Start test →</span></a>')
     canon = SITE + '/mhtcet/'
     title = 'Free MHT-CET Mock Tests 2027 (PCM) – 3 PYQ Papers + 2 Most Expected Papers | No Login | MindSkyra'
     desc = ('Free MHT-CET PCM full mock tests: 3 papers of real MHT-CET PYQs (2020–2026, with shift) and 2 most-expected papers for MHT-CET 2027. '
             '150 Qs, 200 marks, 90 + 90 min, no negative marking, chapter- and topic-wise downloadable report. No login, no phone number.')
-    live = '' if full else '<div class="free" style="background:var(--accs);color:#9a5b00">⏳ <b>Physics sections are live now</b> (50 Qs · 90 min each). Chemistry and Maths are being added to make every test a full 150-question, 200-mark PCM paper.</div>'
+    nfull = sum(1 for _, d in summary if len({q['s'] for q in d}) == 3)
+    full = nfull == len(summary)
+    live = '' if full else (f'<div class="free" style="background:var(--accs);color:#9a5b00">✅ <b>{nfull} full PCM papers are live</b> (150 Qs · 200 marks · 3 h). '
+                            'The PYQ papers have their Physics section live; real Chemistry and Maths PYQs are being added.</div>')
     body = f"""<section class="hero"><nav class="sm" style="opacity:.85"><a href="/">Home</a> › <a href="/tests/">Tests</a> › MHT-CET</nav>
 <h1>MHT-CET Mock Tests 2027 — Free{' Full PCM Papers' if full else ''}</h1><p>Real exam pattern: Physics + Chemistry (90 min), then Maths (90 min). 150 questions, 200 marks, no negative marking.
 After every test you get a chapter- and topic-wise report you can download.</p>
@@ -349,9 +355,9 @@ After every test you get a chapter- and topic-wise report you can download.</p>
            {"@type": "ListItem", "position": 2, "name": "Tests", "item": SITE + "/tests/"}, {"@type": "ListItem", "position": 3, "name": "MHT-CET", "item": canon}]},
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]}]
     if not full:
-        title = 'Free MHT-CET Mock Tests 2027 – 3 PYQ Papers + 2 Most Expected Papers (Physics Live) | No Login | MindSkyra'
-        desc = ('Free MHT-CET mock tests: 3 papers of real MHT-CET PYQs (2020–2026, with shift) and 2 most-expected papers for MHT-CET 2027. '
-                'Physics sections live now (50 Qs, 90 min, no negative marking) with a chapter- and topic-wise downloadable report; Chemistry and Maths being added. No login, no phone number.')
+        title = 'Free MHT-CET Full Mock Tests 2027 (PCM, 200 Marks) – 2 Full Papers + 3 PYQ Papers | No Login | MindSkyra'
+        desc = ('Free MHT-CET 2027 full mock tests: 2 full PCM papers (150 Qs, 200 marks, 90 + 90 min, no negative marking) built on 6 years of PYQ analysis, '
+                'plus 3 papers of real MHT-CET Physics PYQs (2020–2026). Chapter- and topic-wise downloadable report. No login, no phone number.')
         ld[0]['description'] = desc
     kw = 'MHT CET mock test, MHT CET mock test free, MHT CET 2027 mock test, MHT CET PYQ mock test, MHT CET full mock test PCM, MHT CET previous year papers with solutions, MHT CET most expected questions 2027, MHT CET test series free no login'
     open(os.path.join(ROOT, 'mhtcet', 'index.html'), 'w', encoding='utf-8').write(shell(title, desc, canon, kw, ld, body, ''))
@@ -368,7 +374,7 @@ After every test you get a chapter- and topic-wise report you can download.</p>
 <div class="chips"><span>MHT-CET</span><span>JEE Main</span><span>NEET</span><span>Free · no login</span></div></section>
 <div class="free">✅ <b>Really free:</b> no login, no sign-up, no phone number, no OTP, no Google account.</div>
 <section class="sec"><h2>MHT-CET (PCM)</h2><div class="tg">
-{ex('#1d4ed8','/mhtcet/','NEW · 5 TESTS','MHT-CET Mock Tests 2027','3 papers of real MHT-CET PYQs (2020–2026) + 2 most-expected 2027 papers. Downloadable chapter-wise report.',['150 Qs','200 marks','No negative'] if full else ['Physics live','Chemistry & Maths coming','No negative'])}
+{ex('#1d4ed8','/mhtcet/','NEW · 2 FULL PCM PAPERS','MHT-CET Mock Tests 2027','2 full PCM papers (150 Qs, 200 marks) on 6 years of PYQ analysis + 3 Physics PYQ papers. Downloadable chapter-wise report.',['150 Qs','200 marks','No negative'])}
 {ex('#0f766e','/free-library/hsc-class-12-pcm.html','CHAPTER-WISE','MHT-CET chapter-wise PYQs','Practise any chapter with solved MHT-CET PYQs — Class 12 and Class 11.',['Free library'])}</div></section>
 <section class="sec"><h2>JEE Main</h2><div class="tg">
 {ex('#5b21b6','/jee-main/pyq-mock-test-2.html','PYQ PAPER','JEE Main PYQ Mock Test','75 real JEE Main 2021–2026 questions, NTA pattern.',['75 Qs','300 marks','3 h'])}
