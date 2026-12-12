@@ -479,8 +479,7 @@ def build_hubs(summary, avail):
 <section class="sec"><h2>Study by class</h2><div class="tg">
 <a class="tc gd" href="/free-library/hsc-class-12-pcm.html"><div class="band"><span class="badge">CLASS 12</span><h3>Class 12 Science (PCM)</h3></div><div class="body"><p>Physics · Chemistry · Maths — notes &amp; PYQs</p><span class="go">Open</span></div></a>
 <a class="tc gd" href="/free-library/hsc-class-11-pcm.html"><div class="band"><span class="badge">CLASS 11</span><h3>Class 11 Science (PCM)</h3></div><div class="body"><p>Physics · Chemistry · Maths — notes &amp; PYQs</p><span class="go">Open</span></div></a>
-<a class="tc gd" href="/free-library/ssc-class-10.html"><div class="band"><span class="badge">CLASS 10</span><h3>SSC Class 10</h3></div><div class="body"><p>Science · Algebra · Geometry — notes</p><span class="go">Open</span></div></a>
-<a class="tc gd" href="/free-library.html"><div class="band"><span class="badge">ALL CLASSES</span><h3>Free study resources</h3></div><div class="body"><p>Classes 7 to 12 — every subject in one place.</p><span class="go">Open</span></div></a></div></section>"""
+<a class="tc gd" href="/free-library.html"><div class="band"><span class="badge">ALL CLASSES</span><h3>Free study resources</h3></div><div class="body"><p>Class 11 &amp; 12 — every subject in one place.</p><span class="go">Open</span></div></a></div></section>"""
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "MindSkyra Free Mock Tests", "url": canon, "description": desc, "isAccessibleForFree": True},
           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"}, {"@type": "ListItem", "position": 2, "name": "Tests", "item": canon}]}]
     kw = 'free mock test, MHT CET mock test free, JEE Main mock test free, NEET mock test free, free mock test without login, PYQ mock test'
