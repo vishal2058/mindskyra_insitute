@@ -860,21 +860,26 @@ function validateSignupData(data) {
  * @param {string} key - The admin secret key to verify
  * @returns {boolean} - True if valid, false otherwise
  */
-function verifyAdminKey(key) {
-    console.log("verifyAdminKey called with:", typeof key, key);
-    
+// SHA-256 hash of the admin secret key. The key itself is no longer stored in this public file.
+// To change the key, put the hash of the new key here, e.g. run in a terminal:
+//   printf '%s' 'YOUR-NEW-KEY' | sha256sum
+const ADMIN_KEY_SHA256 = '5b12485944f04354eb23d8ac277d9bbc61461c7f7033c078a6c53e9092f83024';
+
+async function verifyAdminKey(key) {
     // If key is somehow an event, extract the value
     if (key && typeof key === 'object' && key.target) {
         key = key.target.value;
     }
-    
+
     // If key is undefined or not string, convert to string
     if (typeof key !== 'string') {
         key = String(key || '');
     }
-    
-    const validKey = 'VI7058623898'; // Your key
-    return key === validKey;
+    if (!key || !(window.crypto && crypto.subtle)) return false;
+
+    const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(key));
+    const hex = Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
+    return hex === ADMIN_KEY_SHA256;
 }
 
 /**
@@ -883,7 +888,7 @@ function verifyAdminKey(key) {
  */
 async function createAdminUser(formData) {
     // Verify admin key first
-    if (!verifyAdminKey(formData.adminKey)) {
+    if (!(await verifyAdminKey(formData.adminKey))) {
         throw new Error('Invalid admin secret key');
     }
 
@@ -957,7 +962,7 @@ async function createAdminUser(formData) {
         
         authProvider: 'email',
         createdBy: 'self', // or admin UID if created by another admin
-        adminKeyHash: btoa(formData.adminKey) // Basic obfuscation, not security
+        // (the admin key is no longer copied into the user's profile)
     };
 
     // Save to Firestore

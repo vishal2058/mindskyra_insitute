@@ -714,6 +714,8 @@ footer a:hover{color:#fff}
 /* ── Reveal ── */
 .rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
 .rv.in{opacity:1;transform:none}
+/* placeholder topper cards ("Student Name", "XX.X%") stay hidden until real toppers are published from Admin */
+.topper.ph-demo,.res-filter.ph-demo{display:none!important}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}*{animation:none!important;scroll-behavior:auto!important}}
 
 /* ═════ Responsive ═════ */
@@ -985,7 +987,7 @@ footer a:hover{color:#fff}
     <div class="hero-grid">
       <div class="hero-txt">
         <span class="pill d-only">🏆 Uttam Nagar, Pune's Trusted Academic Institute</span>
-        <h1><span class="d-only">Learn Practise Excel</span><span class="m-only">Learn · Practice · Excel</span><br><span class="w2">with <em>MindSkyra</em></span></h1>
+        <h1><span class="d-only">Learn Practice Excel</span><span class="m-only">Learn · Practice · Excel</span><br><span class="w2">with <em>MindSkyra</em></span></h1>
         <p class="hero-lead d-only" style="margin-top:28px">Comprehensive &amp; structured coaching in Uttam Nagar, Pune for<br><b>Classes 7 – 12</b><span class="sep">|</span><b>SSC</b><span class="sep">|</span><b>CBSE</b><span class="sep">|</span><b>Science (PCM/PCB)</b></p>
         <div class="hero-btns d-only">
           <a class="btn btn-primary" href="login.html?role=student"><svg><use href="#i-user"/></svg> Student Login <svg><use href="#i-arrow"/></svg></a>
@@ -1043,7 +1045,7 @@ footer a:hover{color:#fff}
       <div class="tiles">
         <a class="tile" href="#courses"><svg style="color:#4f46e5"><use href="#i-cap"/></svg>Classes</a>
         <a class="tile" href="/free-library.html"><svg style="color:#4f46e5"><use href="#i-book"/></svg>Study Material</a>
-        <a class="tile" href="login.html"><svg style="color:#e0364d"><use href="#i-test"/></svg>Tests</a>
+        <a class="tile" href="/tests/"><svg style="color:#e0364d"><use href="#i-test"/></svg>Tests</a>
         <a class="tile" href="login.html"><svg style="color:#7c3aed"><use href="#i-chart"/></svg>Performance</a>
         <a class="tile" href="#contact"><svg style="color:#2563eb"><use href="#i-doubt"/></svg>Doubt Support</a>
         <a class="tile" href="login.html"><svg style="color:#f5a300"><use href="#i-crown"/></svg>My Dashboard</a>
@@ -1055,7 +1057,7 @@ footer a:hover{color:#fff}
       <span class="tk-lbl"><svg><use href="#i-mega"/></svg>Latest Updates</span>
       <div class="tk-win"><div class="tk-track">
         <span><b style="color:var(--gold)">LIVE:</b> <a href="/jee-main/" style="color:inherit">Free JEE Main PYQ Mock Test — 300 marks, 2021–2026 questions</a></span><span><b style="color:var(--gold)">LIVE:</b> <a href="/neet/" style="color:inherit">Free NEET PYQ Mock Test — 720 marks, 2020–2026 questions</a></span><span><b style="color:var(--gold)">LIVE:</b> <a href="/mhtcet/" style="color:inherit">Free MHT-CET 2027 full mock tests — 2 full PCM papers, 200 marks</a></span><span><b style="color:var(--gold)">NEW:</b> <a href="/jee-main/most-expected-questions-2027.html" style="color:inherit">JEE Main 2027 most expected questions — free, no login</a></span><span><b style="color:var(--gold)">NEW:</b> <a href="/neet/most-expected-questions-2027.html" style="color:inherit">NEET 2027 most expected questions — free, no login</a></span><span>New Chapter Tests Released (Class 11 &amp; 12)</span><span>HSC Board Preparation Batch Ongoing</span><span>Study Material Updated</span><span>Admissions Open for 2027–28</span>
-        <span><b style="color:var(--gold)">LIVE:</b> <a href="/jee-main/" style="color:inherit">Free JEE Main PYQ Mock Test — 300 marks, 2021–2026 questions</a></span><span><b style="color:var(--gold)">LIVE:</b> <a href="/neet/" style="color:inherit">Free NEET PYQ Mock Test — 720 marks, 2020–2026 questions</a></span><span><b style="color:var(--gold)">LIVE:</b> <a href="/mhtcet/" style="color:inherit">Free MHT-CET 2027 full mock tests — 2 full PCM papers, 200 marks</a></span><span><b style="color:var(--gold)">NEW:</b> <a href="/jee-main/most-expected-questions-2027.html" style="color:inherit">JEE Main 2027 most expected questions — free, no login</a></span><span><b style="color:var(--gold)">NEW:</b> <a href="/neet/most-expected-questions-2027.html" style="color:inherit">NEET 2027 most expected questions — free, no login</a></span><span>New Chapter Tests Released (Class 11 &amp; 12)</span><span>HSC Board Preparation Batch Ongoing</span><span>Study Material Updated</span><span>Admissions Open for 2027–28</span>
+        <span aria-hidden="true"><b style="color:var(--gold)">LIVE:</b> <a tabindex="-1" href="/jee-main/" style="color:inherit">Free JEE Main PYQ Mock Test — 300 marks, 2021–2026 questions</a></span><span aria-hidden="true"><b style="color:var(--gold)">LIVE:</b> <a tabindex="-1" href="/neet/" style="color:inherit">Free NEET PYQ Mock Test — 720 marks, 2020–2026 questions</a></span><span aria-hidden="true"><b style="color:var(--gold)">LIVE:</b> <a tabindex="-1" href="/mhtcet/" style="color:inherit">Free MHT-CET 2027 full mock tests — 2 full PCM papers, 200 marks</a></span><span aria-hidden="true"><b style="color:var(--gold)">NEW:</b> <a tabindex="-1" href="/jee-main/most-expected-questions-2027.html" style="color:inherit">JEE Main 2027 most expected questions — free, no login</a></span><span aria-hidden="true"><b style="color:var(--gold)">NEW:</b> <a tabindex="-1" href="/neet/most-expected-questions-2027.html" style="color:inherit">NEET 2027 most expected questions — free, no login</a></span><span aria-hidden="true">New Chapter Tests Released (Class 11 &amp; 12)</span><span aria-hidden="true">HSC Board Preparation Batch Ongoing</span><span aria-hidden="true">Study Material Updated</span><span aria-hidden="true">Admissions Open for 2027–28</span>
       </div></div>
       <a class="tk-all" href="#library">View All Updates <svg><use href="#i-arrow"/></svg></a>
     </div>
@@ -1225,7 +1227,7 @@ footer a:hover{color:#fff}
       <h2>Our Toppers, Our <span class="u">Pride</span></h2>
       <p>Hard work, regular tests and personal guidance — here are the students who made it count.</p>
     </div>
-    <div class="res-filter rv" role="group" aria-label="Filter results">
+    <div class="res-filter rv ph-demo" role="group" aria-label="Filter results">
       <button class="on" data-f="all">All</button>
       <button data-f="10">Class 10</button>
       <button data-f="12">Class 12</button>
@@ -1238,22 +1240,22 @@ footer a:hover{color:#fff}
       If a photo is missing, the student's initial is shown automatically.
     -->
     <div class="top-grid" id="topGrid">
-      <article class="topper rv" data-cls="10">
+      <article class="topper rv ph-demo" data-cls="10">
         <div class="ph"><img src="assets/toppers/topper1.jpg" alt="Topper 1 – MindSkyra Institute Class 10 result" loading="lazy"><span class="ini"><svg><use href="#i-person"/></svg><em>Photo</em></span><span class="rank">Rank 1</span>
           <div class="score"><div><b>XX.X%</b><small>SSC</small></div></div></div>
         <div class="info"><h3>Student Name</h3><div class="meta">Class 10 · SSC · 2026</div><div class="subj"><span>Maths XX</span><span>Science XX</span></div></div>
       </article>
-      <article class="topper rv" data-cls="10">
+      <article class="topper rv ph-demo" data-cls="10">
         <div class="ph"><img src="assets/toppers/topper2.jpg" alt="Topper 2 – MindSkyra Institute Class 10 result" loading="lazy"><span class="ini"><svg><use href="#i-person"/></svg><em>Photo</em></span>
           <div class="score"><div><b>XX.X%</b><small>CBSE</small></div></div></div>
         <div class="info"><h3>Student Name</h3><div class="meta">Class 10 · CBSE · 2026</div><div class="subj"><span>Maths XX</span><span>Science XX</span></div></div>
       </article>
-      <article class="topper rv" data-cls="12">
+      <article class="topper rv ph-demo" data-cls="12">
         <div class="ph"><img src="assets/toppers/topper3.jpg" alt="Topper 3 – MindSkyra Institute Class 12 Science result" loading="lazy"><span class="ini"><svg><use href="#i-person"/></svg><em>Photo</em></span><span class="rank">Rank 1</span>
           <div class="score"><div><b>XX.X%</b><small>HSC</small></div></div></div>
         <div class="info"><h3>Student Name</h3><div class="meta">Class 12 · PCM · 2026</div><div class="subj"><span>Physics XX</span><span>Maths XX</span></div></div>
       </article>
-      <article class="topper rv" data-cls="12">
+      <article class="topper rv ph-demo" data-cls="12">
         <div class="ph"><img src="assets/toppers/topper4.jpg" alt="Topper 4 – MindSkyra Institute Class 12 Science result" loading="lazy"><span class="ini"><svg><use href="#i-person"/></svg><em>Photo</em></span>
           <div class="score"><div><b>XX.X%</b><small>HSC</small></div></div></div>
         <div class="info"><h3>Student Name</h3><div class="meta">Class 12 · PCB · 2026</div><div class="subj"><span>Biology XX</span><span>Chemistry XX</span></div></div>
@@ -1746,7 +1748,7 @@ footer a:hover{color:#fff}
     var ups = (updates||[]).filter(function(u){ return u.active !== false && u.title; });
     var tr = $('.tk-track'); if (!tr || !ups.length) return;
     var one = PINNED + ups.map(function(u){ return '<span>' + (u.tag ? '<b style="color:var(--gold)">' + esc(u.tag) + ':</b> ' : '') + esc(u.title) + '</span>'; }).join('');
-    tr.innerHTML = one + one;   // doubled for the seamless loop
+    tr.innerHTML = one + one.split('<span>').join('<span aria-hidden="true">').split('<a href=').join('<a tabindex="-1" href=');   // doubled for the seamless loop (copy hidden from screen readers)
   }
 
   function banner(b){
@@ -1856,6 +1858,7 @@ footer a:hover{color:#fff}
     }).join('');
     var bar = $('#results .res-filter');
     if (bar){
+      bar.classList.remove('ph-demo');
       var classes = tp.map(function(t){ return String(t.cls); }).filter(function(c, i, a){ return c && a.indexOf(c) === i; }).sort(function(a, b){ return a - b; });
       bar.innerHTML = '<button class="on" data-f="all">All</button>' + classes.map(function(c){ return '<button data-f="' + esc(c) + '">Class ' + esc(c) + '</button>'; }).join('');
       bar.style.display = classes.length > 1 ? '' : 'none';
