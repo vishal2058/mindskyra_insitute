@@ -249,4 +249,7 @@ Q(C, 12, 'Nanomaterials', 'Nanoparticles generally have a size in the range', '1
 Q(C, 12, 'Principles of green chemistry', 'Atom economy of a reaction is', '(formula mass of desired product ÷ sum of formula masses of all reactants) × 100', ['(mass of product ÷ mass of limiting reagent) × 100', '(actual yield ÷ theoretical yield) × 100', '(mass of waste ÷ mass of product) × 100'],
   ['Atom economy measures how many reactant atoms end up in the desired product.', '% atom economy $= \\dfrac{\\text{formula mass of desired product}}{\\text{sum of formula masses of reactants}}\\times100$. Actual/theoretical yield is % yield.'])
 
+# real MHT-CET PYQs (2020–2026, tagged with date and shift)
+import chemistry_pyq  # noqa: E402,F401  (adds its Q(...) items)
+
 write('chemistry')
