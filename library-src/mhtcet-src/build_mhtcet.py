@@ -280,21 +280,96 @@ def write_page(tpl, T, data, M, js, avail):
     return page
 
 # ---------- hub pages: /mhtcet/ and /tests/ ----------
+HUB_CSS = """
+body{font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:
+ radial-gradient(900px 500px at 100% -10%,rgba(99,102,241,.10),transparent 60%),radial-gradient(800px 500px at -10% 30%,rgba(245,158,11,.08),transparent 60%),var(--bg)}
+.top{background:rgba(11,22,52,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:12px 20px}
+.top .brand{font-size:17px;letter-spacing:-.01em}.top a.x{font-weight:600;padding:6px 10px;border-radius:9px}.top a.x:hover{background:rgba(255,255,255,.1);color:#fff}
+.wrap{max-width:1200px;padding:22px 16px 48px}
+h1,h2,h3{letter-spacing:-.02em}
+/* hero */
+.hero{background:#0b1634;border-radius:26px;padding:clamp(26px,4.5vw,52px);isolation:isolate;box-shadow:0 24px 60px -24px rgba(30,27,75,.55)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:
+ radial-gradient(600px 340px at 88% 0%,rgba(249,115,22,.55),transparent 65%),
+ radial-gradient(520px 380px at 70% 110%,rgba(236,72,153,.45),transparent 65%),
+ radial-gradient(700px 420px at 0% 0%,rgba(59,130,246,.55),transparent 60%),
+ linear-gradient(135deg,#0b1634,#312e81)}
+.hero::after{right:-80px;top:auto;bottom:-120px;width:340px;height:340px;background:radial-gradient(circle,rgba(250,204,21,.22),transparent 70%)}
+.hero h1{font-size:clamp(30px,5.2vw,54px);line-height:1.06;font-weight:800;margin:14px 0 14px;max-width:16ch}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#fde047,#fb923c 55%,#f472b6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:clamp(15.5px,1.6vw,18px);max-width:60ch;opacity:.9}
+.hero nav{font-size:13.5px}.hero nav a{color:#c7d2fe;text-decoration:none}.hero nav a:hover{color:#fff}
+.kicker{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:6px 12px 6px 8px;border-radius:999px;font-size:13px;font-weight:700;margin-top:14px}
+.kicker b{background:#facc15;color:#1c1300;border-radius:999px;padding:2px 8px;font-size:11.5px;letter-spacing:.04em}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.cta a{display:inline-flex;align-items:center;gap:8px;padding:13px 20px;border-radius:14px;font-weight:800;font-size:15px;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.cta a:hover{transform:translateY(-2px)}
+.cta .c1{background:linear-gradient(90deg,#facc15,#fb923c);color:#1c1300;box-shadow:0 10px 26px -8px rgba(251,146,60,.8)}
+.cta .c2{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.28)}
+.hstats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:28px;max-width:720px}
+.hstats div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:12px 14px}
+.hstats b{display:block;font-size:clamp(20px,2.6vw,28px);font-weight:800;line-height:1.1}.hstats span{font-size:12.5px;opacity:.8}
+/* notices */
+.notes{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.note{display:flex;gap:12px;align-items:flex-start;border-radius:16px;padding:14px 16px;font-size:14.5px;border:1px solid}
+.note i{font-style:normal;flex:none;width:34px;height:34px;border-radius:11px;display:grid;place-items:center;font-size:17px}
+.note.g{background:#ecfdf5;border-color:#a7f3d0;color:#065f46}.note.g i{background:#d1fae5}
+.note.y{background:#fffbeb;border-color:#fde68a;color:#92400e}.note.y i{background:#fef3c7}
+html.dark .note.g{background:#062a1f;border-color:#065f46;color:#a7f3d0}html.dark .note.y{background:#2a1d05;border-color:#78350f;color:#fde68a}
+html.dark .note.g i{background:#064e3b}html.dark .note.y i{background:#78350f}
+.free{border-radius:16px;padding:14px 16px}
+/* progress */
+#prog{margin-top:16px;border-radius:18px;padding:16px 20px}
+.bar{height:10px;background:var(--soft);border:1px solid var(--line)}.bar i{background:linear-gradient(90deg,#6366f1,#ec4899,#f59e0b)}
+/* sections */
+.sec{margin-top:40px}.sec>h2,.shead h2{font-size:clamp(22px,2.6vw,28px);font-weight:800;margin:0}.sec>h2{margin-bottom:16px}
+.shead{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:16px}.shead p{margin:4px 0 0;color:var(--mut)}
+.tg{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}.tg.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}.tg.g3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+/* test cards */
+.tc{position:relative;display:flex;flex-direction:column;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:22px;padding:0;background:var(--card);overflow:hidden;transition:transform .18s,box-shadow .18s,border-color .18s}
+.tc:hover{transform:translateY(-4px);box-shadow:0 22px 40px -18px rgba(30,27,75,.35);border-color:transparent}
+.tc .band{position:relative;padding:18px 20px 16px;color:#fff;background:var(--g,linear-gradient(135deg,#2563eb,#7c3aed))}
+.tc .band .no{position:absolute;right:14px;top:4px;font-size:64px;font-weight:800;opacity:.18;line-height:1}
+.tc .band h3{color:#fff;font-size:19px;margin:10px 0 0;line-height:1.25;max-width:85%}
+.tc .body{padding:16px 20px 18px;display:flex;flex-direction:column;flex:1}
+.tc p{margin:0;color:var(--mut);font-size:14.5px}
+.tc.pyq{--g:linear-gradient(135deg,#1d4ed8,#0891b2)}.tc.exp{--g:linear-gradient(135deg,#7c3aed,#db2777 60%,#f97316)}
+.tc.ph{--g:linear-gradient(135deg,#2563eb,#4f46e5)}.tc.ch{--g:linear-gradient(135deg,#059669,#0d9488)}.tc.ma{--g:linear-gradient(135deg,#ea580c,#e11d48)}.tc.gd{--g:linear-gradient(135deg,#0f172a,#334155)}
+.badge{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.06em;padding:4px 10px;border-radius:999px;background:var(--accs);color:#9a5b00}
+.band .badge{background:rgba(255,255,255,.2);color:#fff;backdrop-filter:blur(4px)}
+.badge.b{background:rgba(37,99,235,.1);color:var(--pri)}.badge.g{background:var(--okb);color:var(--ok)}
+.meta{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}.meta span{font-size:12px;font-weight:700;color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+.my{margin-top:14px;font-size:13px;color:var(--mut)}.my .bar{margin-top:6px;height:7px}
+.go{margin-top:auto;padding-top:16px;font-weight:800;color:var(--pri);display:flex;align-items:center;gap:6px}
+.tc .go::after{content:"→";transition:transform .18s}.tc:hover .go::after{transform:translateX(4px)}
+.ex{border-left:0}.ex .band{--g:linear-gradient(135deg,var(--c,#1d4ed8),#0f172a)}
+/* exam pattern */
+.subj{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.sj{border-radius:20px;padding:20px;color:#fff;position:relative;overflow:hidden}
+.sj .ic{font-size:28px}.sj h3{color:#fff;font-size:19px;margin:8px 0 2px}.sj p{margin:0;opacity:.9;font-size:14px}
+.sj .sbig{display:flex;gap:16px;margin-top:14px}.sj .sbig b{color:#fff;font-size:26px;font-weight:800;display:block;line-height:1}.sj .sbig span{font-size:12px;opacity:.85}
+.sj.ph{background:linear-gradient(135deg,#2563eb,#4f46e5)}.sj.ch{background:linear-gradient(135deg,#059669,#0d9488)}.sj.ma{background:linear-gradient(135deg,#ea580c,#e11d48)}
+.sj .tag{position:absolute;right:14px;top:14px;font-size:11.5px;font-weight:800;background:rgba(255,255,255,.2);padding:3px 9px;border-radius:999px}
+.flow{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:14px;color:var(--mut);font-size:14px}
+.flow b{color:var(--ink)}
+/* faq */
+details.fq{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:4px 18px;margin:10px 0}
+details.fq summary{cursor:pointer;font-weight:800;padding:12px 0;list-style:none;display:flex;justify-content:space-between;gap:10px}
+details.fq summary::-webkit-details-marker{display:none}details.fq summary::after{content:"+";font-size:20px;color:var(--pri)}details.fq[open] summary::after{content:"–"}
+details.fq p{margin:0 0 14px;color:var(--mut)}
+footer{margin-top:20px;border-top:1px solid var(--line);padding:28px 16px}
+@media(max-width:760px){.notes,.subj{grid-template-columns:1fr}.hstats{grid-template-columns:repeat(2,1fr)}.top a.x{display:none}}
+"""
 def shell(title, desc, canon, kw, ld, body, crumb_html):
     tpl = open(os.path.join(HERE, 'template.html'), encoding='utf-8').read()
     css = tpl[tpl.index('<style>') + 7: tpl.index('</style>')]
-    extra = """.tc{display:block;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:16px;padding:18px;background:var(--card);transition:transform .12s,box-shadow .12s,border-color .12s}
-.tc:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(11,42,91,.12);border-color:#93c5fd}.tc h3{font-size:17px;margin:8px 0 4px}.tc p{margin:0;color:var(--mut);font-size:14px}
-.tg{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}.badge{font-size:11.5px;font-weight:800;letter-spacing:.04em;padding:3px 9px;border-radius:999px;background:var(--accs);color:#9a5b00}
-.badge.b{background:rgba(37,99,235,.1);color:var(--pri)}.badge.g{background:var(--okb);color:var(--ok)}
-.meta{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}.meta span{font-size:12px;font-weight:700;color:var(--mut);background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:2px 9px}
-.my{margin-top:12px;font-size:13px;color:var(--mut)}.my .bar{margin-top:5px}.go{display:inline-block;margin-top:12px;font-weight:800;color:var(--pri)}
-.sec{margin-top:22px}.sec>h2{font-size:21px}.ex{border-left:5px solid var(--c,#1d4ed8)}"""
+    extra = HUB_CSS
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)}</title><meta name="description" content="{E(desc)}"><meta name="keywords" content="{kw}"><meta name="robots" content="index,follow,max-snippet:-1">
 <link rel="canonical" href="{canon}"><meta property="og:type" content="website"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{canon}"><meta property="og:site_name" content="MindSkyra Institute"><meta property="og:image" content="{SITE}/assets/og-cover.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0b2a5b">
 <link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <script>try{{if(localStorage.getItem('msk-cet-dark')==='1')document.documentElement.classList.add('dark')}}catch(e){{}}</script>
 <style>{css}{extra}</style></head><body>
@@ -311,44 +386,55 @@ if(pe&&tot){{const n=[...document.querySelectorAll('[data-test]')].filter(e=>don
 
 def build_hubs(summary, avail):
     full = len(avail) == 3
-    cards = ''
+    cards = {True: '', False: ''}; cnt = Counter()
     for T, data in sorted(summary, key=lambda z: z[0]['mode'] == 'pyq'):
-        pyq = T['mode'] == 'pyq'
+        pyq = T['mode'] == 'pyq'; cnt[pyq] += 1
         yrs = sorted({q['y'] for q in data if q['y']})
         n = len(data); mx = sum(2 if q['s'] == 'Mathematics' else 1 for q in data); tfull = len({q['s'] for q in data}) == 3
         what = (f'Only real PYQs from MHT-CET {yrs[0]}–{yrs[-1]}, each tagged with its shift.' if pyq else
                 'Full PCM paper on the topics MHT-CET repeated most in 2020–2026 (analysis of 6 years of PYQs).')
-        cards += (f'<a class="tc" href="/mhtcet/{T["slug"]}.html"><span class="badge {"b" if pyq else ""}">{"PYQ PAPER" if pyq else "2027 MOST EXPECTED"}</span>'
-                  f'<h3>{E(T["name"])}</h3><p>{what}</p><div class="meta"><span>{n} Qs</span><span>{mx} marks</span><span>{"3 h · PCM" if tfull else "90 min · Physics"}</span><span>No negative</span></div>'
-                  f'<div class="my" data-test="{E(T["name"])}">Not attempted yet</div><span class="go">Start test →</span></a>')
+        cards[pyq] += (f'<a class="tc {"pyq" if pyq else "exp"}" href="/mhtcet/{T["slug"]}.html"><div class="band"><span class="no">0{cnt[pyq]}</span>'
+                  f'<span class="badge">{"PYQ PAPER" if pyq else "2027 MOST EXPECTED"}</span><h3>{E(T["name"])}</h3></div>'
+                  f'<div class="body"><p>{what}</p><div class="meta"><span>{n} Qs</span><span>{mx} marks</span><span>{"3 h · PCM" if tfull else "90 min · Physics"}</span><span>No negative</span></div>'
+                  f'<div class="my" data-test="{E(T["name"])}">Not attempted yet</div><span class="go">Start test</span></div></a>')
+    first_exp = next((T['slug'] for T, _ in summary if T['mode'] == 'exp'), None)
+    first_pyq = next((T['slug'] for T, _ in summary if T['mode'] == 'pyq'), None)
     canon = SITE + '/mhtcet/'
     title = 'Free MHT-CET Mock Tests 2027 (PCM) – 3 PYQ Papers + 2 Most Expected Papers | No Login | MindSkyra'
     desc = ('Free MHT-CET PCM full mock tests: 3 papers of real MHT-CET PYQs (2020–2026, with shift) and 2 most-expected papers for MHT-CET 2027. '
             '150 Qs, 200 marks, 90 + 90 min, no negative marking, chapter- and topic-wise downloadable report. No login, no phone number.')
     nfull = sum(1 for _, d in summary if len({q['s'] for q in d}) == 3)
     full = nfull == len(summary)
-    live = '' if full else (f'<div class="free" style="background:var(--accs);color:#9a5b00">✅ <b>{nfull} full PCM papers are live</b> (150 Qs · 200 marks · 3 h). '
-                            'The PYQ papers have their Physics section live; real Chemistry and Maths PYQs are being added.</div>')
-    body = f"""<section class="hero"><nav class="sm" style="opacity:.85"><a href="/">Home</a> › <a href="/tests/">Tests</a> › MHT-CET</nav>
-<h1>MHT-CET Mock Tests 2027 — Free{' Full PCM Papers' if full else ''}</h1><p>Real exam pattern: Physics + Chemistry (90 min), then Maths (90 min). 150 questions, 200 marks, no negative marking.
-After every test you get a chapter- and topic-wise report you can download.</p>
-<div class="chips"><span>3 PYQ papers</span><span>2 most-expected 2027 papers</span><span>Downloadable report</span><span>Free · no login</span></div></section>
-<div class="free">✅ <b>Really free:</b> no login, no sign-up, no phone number, no OTP. Scores are saved only on your device.</div>{live}
-<div class="card" style="margin-top:14px" id="prog"><b>Your progress:</b> 0 of 5 MHT-CET mock tests attempted<div class="bar" style="margin-top:6px"><i style="width:0%"></i></div></div>
-<section class="sec"><h2>Full mock tests</h2><div class="tg">{cards}</div></section>
-<section class="sec card"><h2>Exam pattern — MHT-CET PCM 2027</h2><div style="overflow-x:auto"><table><tr><th>Section</th><th>Subject</th><th>Qs</th><th>Marks</th><th>Time</th></tr>
-<tr><td>1</td><td>Physics</td><td>50</td><td>50 (1 each)</td><td rowspan="2">90 min</td></tr><tr><td>1</td><td>Chemistry</td><td>50</td><td>50 (1 each)</td></tr>
-<tr><td>2</td><td>Mathematics</td><td>50</td><td>100 (2 each)</td><td>90 min</td></tr></table></div>
-<p class="mut sm">Syllabus: named Std XI chapters (about 20% of questions) and the full Std XII syllabus (about 80%). No negative marking.</p></section>
-<section class="sec"><h2>Practise chapter by chapter</h2><div class="tg">
-<a class="tc" href="/free-library/hsc-class-12-pcm.html"><span class="badge g">FREE LIBRARY</span><h3>Class 12 PCM — notes &amp; PYQs</h3><p>Formulas and solved MHT-CET PYQs for every chapter.</p><span class="go">Open →</span></a>
-<a class="tc" href="/free-library/hsc-class-11-pcm.html"><span class="badge g">FREE LIBRARY</span><h3>Class 11 PCM — notes &amp; PYQs</h3><p>The Std XI chapters that come in MHT-CET.</p><span class="go">Open →</span></a>
-<a class="tc" href="/mhtcet.html"><span class="badge">GUIDE</span><h3>MHT-CET syllabus &amp; strategy</h3><p>Chapter weightage and a study plan.</p><span class="go">Read →</span></a></div></section>"""
+    live = '' if full else (f'<div class="note y"><i>⏳</i><div><b>{nfull} full PCM papers are live</b> (150 Qs · 200 marks · 3 h). '
+                            'The PYQ papers have their Physics section live; real Chemistry and Maths PYQs are being added.</div></div>')
+    cta = ((f'<a class="c1" href="/mhtcet/{first_exp}.html">Start a full mock test →</a>' if first_exp else '')
+           + (f'<a class="c2" href="/mhtcet/{first_pyq}.html">Try a PYQ paper</a>' if first_pyq else ''))
+    lib = lambda cls, href, badge, h, p, go: (f'<a class="tc {cls}" href="{href}"><div class="band"><span class="badge">{badge}</span><h3>{h}</h3></div>'
+                                              f'<div class="body"><p>{p}</p><span class="go">{go}</span></div></a>')
+    body = f"""<section class="hero"><nav><a href="/">Home</a> › <a href="/tests/">Tests</a> › MHT-CET</nav>
+<div class="kicker"><b>FREE</b> No login · no phone number · no OTP</div>
+<h1>Crack MHT-CET 2027 with <em>real-pattern</em> mock tests</h1>
+<p class="lead">Physics + Chemistry (90 min), then Maths (90 min) — exactly like the real exam. Get a chapter- and topic-wise report after every test, and download it.</p>
+<div class="cta">{cta}</div>
+<div class="hstats"><div><b>150</b><span>questions</span></div><div><b>200</b><span>marks</span></div><div><b>3 h</b><span>90 + 90 min</span></div><div><b>0</b><span>negative marking</span></div></div></section>
+<div class="notes"><div class="note g"><i>✅</i><div><b>Really free.</b> No login, no sign-up, no phone number, no OTP. Scores are saved only on your device.</div></div>{live or '<div class="note y"><i>📊</i><div><b>Downloadable report.</b> Chapter-wise and topic-wise analysis plus what to practise next, after every test.</div></div>'}</div>
+<div class="card" id="prog"><b>Your progress:</b> 0 of 5 MHT-CET mock tests attempted<div class="bar" style="margin-top:8px"><i style="width:0%"></i></div></div>
+<section class="sec"><div class="shead"><div><h2>2027 most expected papers</h2><p>Full PCM papers on the topics MHT-CET repeats most.</p></div></div><div class="tg g2">{cards[False]}</div></section>
+<section class="sec"><div class="shead"><div><h2>PYQ papers</h2><p>Only real MHT-CET 2020–2026 questions, tagged with their shift.</p></div></div><div class="tg g3">{cards[True]}</div></section>
+<section class="sec"><div class="shead"><div><h2>Exam pattern — MHT-CET PCM 2027</h2><p>No negative marking. Std XI named chapters ≈20%, full Std XII ≈80%.</p></div></div>
+<div class="subj"><div class="sj ph"><span class="tag">Section 1</span><div class="ic">⚛️</div><h3>Physics</h3><p>1 mark each</p><div class="sbig"><div><b>50</b><span>questions</span></div><div><b>50</b><span>marks</span></div></div></div>
+<div class="sj ch"><span class="tag">Section 1</span><div class="ic">🧪</div><h3>Chemistry</h3><p>1 mark each</p><div class="sbig"><div><b>50</b><span>questions</span></div><div><b>50</b><span>marks</span></div></div></div>
+<div class="sj ma"><span class="tag">Section 2</span><div class="ic">📐</div><h3>Mathematics</h3><p>2 marks each</p><div class="sbig"><div><b>50</b><span>questions</span></div><div><b>100</b><span>marks</span></div></div></div></div>
+<div class="flow"><b>Section 1:</b> Physics + Chemistry · 90 min <span>→</span> <b>Section 2:</b> Maths · 90 min (you can't go back to Section 1)</div></section>
+<section class="sec"><div class="shead"><div><h2>Practise chapter by chapter</h2><p>Notes, formulas and solved MHT-CET PYQs.</p></div></div><div class="tg">
+{lib('ph', '/free-library/hsc-class-12-pcm.html', 'FREE LIBRARY', 'Class 12 PCM — notes &amp; PYQs', 'Formulas and solved MHT-CET PYQs for every chapter.', 'Open')}
+{lib('ch', '/free-library/hsc-class-11-pcm.html', 'FREE LIBRARY', 'Class 11 PCM — notes &amp; PYQs', 'The Std XI chapters that come in MHT-CET.', 'Open')}
+{lib('ma', '/mhtcet.html', 'GUIDE', 'MHT-CET syllabus &amp; strategy', 'Chapter weightage and a study plan.', 'Read')}</div></section>"""
     faqs = [("Are these MHT-CET mock tests free?", "Yes. All five full mock tests are 100% free — no login, no sign-up, no phone number and no OTP."),
             ("Are the PYQ papers made of real MHT-CET questions?", "Yes. PYQ Mock Tests 1–3 contain only questions asked in MHT-CET 2020–2026, each tagged with its exam date and shift. MHT-CET papers are not published officially, so questions are rebuilt from student-reported papers and checked by our teachers."),
             ("What does “most expected 2027” mean?", "These papers use the topics MHT-CET has asked most often in recent shifts, on the official 2027 syllabus and chapter weightage. Nobody knows the real 2027 paper; these are high-probability practice papers."),
             ("Can I download my result?", "Yes. After submitting, tap “Download report (PDF)” or “Save report file”. The report has chapter-wise and topic-wise analysis and the topics you should practise next.")]
-    body += '<section class="sec card"><h2>FAQs</h2>' + ''.join(f'<h3 style="margin:14px 0 4px">{E(q)}</h3><p class="mut" style="margin:0">{E(a)}</p>' for q, a in faqs) + '</section>'
+    body += '<section class="sec"><div class="shead"><div><h2>FAQs</h2></div></div>' + ''.join(f'<details class="fq"><summary>{E(q)}</summary><p>{E(a)}</p></details>' for q, a in faqs) + '</section>'
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "MHT-CET Mock Tests", "url": canon, "description": desc, "isAccessibleForFree": True,
            "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f'{SITE}/mhtcet/{T["slug"]}.html', "name": T['name']} for i, (T, _) in enumerate(summary)]}},
           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
@@ -367,12 +453,12 @@ After every test you get a chapter- and topic-wise report you can download.</p>
     canon = SITE + '/tests/'
     title = 'Free Mock Tests – MHT-CET, JEE Main & NEET (PYQ Papers, No Login) | MindSkyra'
     desc = 'All free MindSkyra mock tests in one place: MHT-CET PCM full mock tests, JEE Main mock & PYQ tests, NEET PYQ mock test and 2027 most expected questions. No login, no phone number.'
-    ex = lambda c, href, badge, h, p, meta: (f'<a class="tc ex" style="--c:{c}" href="{href}"><span class="badge g">{badge}</span><h3>{h}</h3><p>{p}</p>'
-                                             f'<div class="meta">{"".join(f"<span>{m}</span>" for m in meta)}</div><span class="go">Open →</span></a>')
-    body = f"""<section class="hero"><nav class="sm" style="opacity:.85"><a href="/">Home</a> › Tests</nav><h1>Free Mock Tests</h1>
-<p>Full-length papers on the real exam pattern, built from previous year questions — with timer, instant score, chapter-wise report and step-by-step solutions.</p>
+    ex = lambda c, href, badge, h, p, meta: (f'<a class="tc ex" style="--c:{c}" href="{href}"><div class="band"><span class="badge">{badge}</span><h3>{h}</h3></div>'
+                                             f'<div class="body"><p>{p}</p><div class="meta">{"".join(f"<span>{m}</span>" for m in meta)}</div><span class="go">Open</span></div></a>')
+    body = f"""<section class="hero"><nav><a href="/">Home</a> › Tests</nav><h1>Free <em>mock tests</em> that feel like the real exam</h1>
+<p class="lead">Full-length papers on the real exam pattern, built from previous year questions — with timer, instant score, chapter-wise report and step-by-step solutions.</p>
 <div class="chips"><span>MHT-CET</span><span>JEE Main</span><span>NEET</span><span>Free · no login</span></div></section>
-<div class="free">✅ <b>Really free:</b> no login, no sign-up, no phone number, no OTP, no Google account.</div>
+<div class="notes"><div class="note g"><i>✅</i><div><b>Really free.</b> No login, no sign-up, no phone number, no OTP, no Google account.</div></div><div class="note y"><i>📊</i><div><b>Instant report.</b> Score, chapter-wise analysis and step-by-step solutions after every test.</div></div></div>
 <section class="sec"><h2>MHT-CET (PCM)</h2><div class="tg">
 {ex('#1d4ed8','/mhtcet/','NEW · 2 FULL PCM PAPERS','MHT-CET Mock Tests 2027','2 full PCM papers (150 Qs, 200 marks) on 6 years of PYQ analysis + 3 Physics PYQ papers. Downloadable chapter-wise report.',['150 Qs','200 marks','No negative'])}
 {ex('#0f766e','/free-library/hsc-class-12-pcm.html','CHAPTER-WISE','MHT-CET chapter-wise PYQs','Practise any chapter with solved MHT-CET PYQs — Class 12 and Class 11.',['Free library'])}</div></section>
@@ -384,10 +470,10 @@ After every test you get a chapter- and topic-wise report you can download.</p>
 {ex('#047857','/neet/pyq-mock-test-1.html','PYQ PAPER','NEET PYQ Mock Test','180 real NEET 2020–2026 questions.',['180 Qs','720 marks','3 h'])}
 {ex('#059669','/neet/most-expected-questions-2027.html','2027','NEET 2027 most expected questions','High-yield chapter PYQs with solutions.',['Read online'])}</div></section>
 <section class="sec"><h2>Study by class</h2><div class="tg">
-<a class="tc" href="/free-library/hsc-class-12-pcm.html"><span class="badge b">CLASS 12</span><h3>Class 12 Science (PCM)</h3><p>Physics · Chemistry · Maths — notes &amp; PYQs</p><span class="go">Open →</span></a>
-<a class="tc" href="/free-library/hsc-class-11-pcm.html"><span class="badge b">CLASS 11</span><h3>Class 11 Science (PCM)</h3><p>Physics · Chemistry · Maths — notes &amp; PYQs</p><span class="go">Open →</span></a>
-<a class="tc" href="/free-library/ssc-class-10.html"><span class="badge b">CLASS 10</span><h3>SSC Class 10</h3><p>Science · Algebra · Geometry — notes</p><span class="go">Open →</span></a>
-<a class="tc" href="/free-library.html"><span class="badge b">ALL CLASSES</span><h3>Free study resources</h3><p>Classes 7 to 12 — every subject in one place.</p><span class="go">Open →</span></a></div></section>"""
+<a class="tc gd" href="/free-library/hsc-class-12-pcm.html"><div class="band"><span class="badge">CLASS 12</span><h3>Class 12 Science (PCM)</h3></div><div class="body"><p>Physics · Chemistry · Maths — notes &amp; PYQs</p><span class="go">Open</span></div></a>
+<a class="tc gd" href="/free-library/hsc-class-11-pcm.html"><div class="band"><span class="badge">CLASS 11</span><h3>Class 11 Science (PCM)</h3></div><div class="body"><p>Physics · Chemistry · Maths — notes &amp; PYQs</p><span class="go">Open</span></div></a>
+<a class="tc gd" href="/free-library/ssc-class-10.html"><div class="band"><span class="badge">CLASS 10</span><h3>SSC Class 10</h3></div><div class="body"><p>Science · Algebra · Geometry — notes</p><span class="go">Open</span></div></a>
+<a class="tc gd" href="/free-library.html"><div class="band"><span class="badge">ALL CLASSES</span><h3>Free study resources</h3></div><div class="body"><p>Classes 7 to 12 — every subject in one place.</p><span class="go">Open</span></div></a></div></section>"""
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "MindSkyra Free Mock Tests", "url": canon, "description": desc, "isAccessibleForFree": True},
           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"}, {"@type": "ListItem", "position": 2, "name": "Tests", "item": canon}]}]
     kw = 'free mock test, MHT CET mock test free, JEE Main mock test free, NEET mock test free, free mock test without login, PYQ mock test'
