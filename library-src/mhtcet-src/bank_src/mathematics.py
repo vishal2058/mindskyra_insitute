@@ -247,4 +247,10 @@ Q(C, 12, 'Binomial probability', 'A fair coin is tossed 4 times. The probability
 Q(C, 12, 'Mean and variance', 'The variance of a binomial distribution with $n = 10$ and $p = 0.2$ is', '1.6', ['2', '0.16', '8'],
   ['Variance $= npq = 10\\times0.2\\times0.8 = 1.6$.'])
 
-write('mathematics')
+write('mathematics')   # MindSkyra questions: options and answer positions unchanged
+
+# Real MHT-CET PYQs go to their own file, so adding them never reshuffles the options above
+from _bank import ITEMS  # noqa: E402
+ITEMS.clear()
+import mathematics_pyq  # noqa: E402,F401  (adds its Q(...) items)
+write('mathematics_pyq')

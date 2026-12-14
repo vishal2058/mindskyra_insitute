@@ -307,7 +307,8 @@ function showResult(){
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([doc],{type:'text/html'}));a.download='MindSkyra-'+TEST.replace(/[^A-Za-z0-9]+/g,'-')+'-report.html';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)};
 }
 // startup: restore a saved attempt (runs last, after mark/res/analysis are defined)
-const prev=load(KEY);
+// a saved attempt from an older version of this paper (different number of questions) is ignored
+const prev=(p=>p&&Array.isArray(p.st)&&p.st.length===QS.length?p:null)(load(KEY));
 if(prev&&prev.done){S=prev;showResult()}
 else if(prev){S=prev;catchUp();if(S.done){showResult()}else{$('resumeBox').classList.remove('hide');$('go').textContent='Resume test'}}
 $('discard').onclick=()=>{try{localStorage.removeItem(KEY)}catch(e){};location.reload()};

@@ -124,8 +124,11 @@ def load_physics():
 def load_bank(subject):
     p = os.path.join(HERE, 'bank', subject.lower() + '.json')
     if not os.path.exists(p): return []
+    items = json.load(open(p))
+    extra = os.path.join(HERE, 'bank', subject.lower() + '_pyq.json')     # real PYQs kept in their own file
+    if os.path.exists(extra): items += json.load(open(extra))
     out = []
-    for i, q in enumerate(json.load(open(p))):
+    for i, q in enumerate(items):
         q = dict(q); q['s'] = subject; q['id'] = f'{subject}#{i}'; q['y'] = year_of(q.get('src', '')); q.setdefault('lib', None)
         out.append(q)
     return out
@@ -183,7 +186,10 @@ def build():
         for s, plan in SUBJECTS:
             if s not in avail: continue
             if T['mode'] == 'pyq' and not any(q['y'] and q['y'] >= 2020 for q in pools[s]): continue   # no real PYQs yet
-            qs += pick(pools[s], plan, used[s], rng, T['mode'])
+            pool = pools[s]
+            if T['mode'] == 'exp' and s == 'Mathematics':                 # 2027 papers keep all-MindSkyra Maths
+                pool = [q for q in pool if not q['y']]
+            qs += pick(pool, plan, used[s], rng, T['mode'])
         M = Math()
         data = [{'s': q['s'], 'c': q['c'], 'cl': q['cl'], 'co': q['co'], 't': q['t'], 'y': q['y'], 'src': q['src'] or ('MindSkyra 2027 expected' if T['mode'] == 'exp' else ''),
                  'lib': q['lib'], 'q': M.fmt(q['q']), 'o': [M.fmt(o) for o in q['o']], 'a': q['a'], 'sol': [M.fmt(x) for x in q['sol']]} for q in qs]
@@ -467,7 +473,7 @@ def build_hubs(summary, avail):
 <div class="chips"><span>MHT-CET</span><span>JEE Main</span><span>NEET</span><span>Free · no login</span></div></section>
 <div class="notes"><div class="note g"><i>✅</i><div><b>Really free.</b> No login, no sign-up, no phone number, no OTP, no Google account.</div></div><div class="note y"><i>📊</i><div><b>Instant report.</b> Score, chapter-wise analysis and step-by-step solutions after every test.</div></div></div>
 <section class="sec"><h2>MHT-CET (PCM)</h2><div class="tg">
-{ex('#1d4ed8','/mhtcet/','NEW · 2 FULL PCM PAPERS','MHT-CET Mock Tests 2027','2 full PCM papers (150 Qs, 200 marks) on 6 years of PYQ analysis + 3 PYQ papers (real Physics + Chemistry PYQs, 2020–2026). Downloadable chapter-wise report.',['150 Qs','200 marks','No negative'])}
+{ex('#1d4ed8','/mhtcet/','NEW · 2 FULL PCM PAPERS','MHT-CET Mock Tests 2027','2 full PCM papers (150 Qs, 200 marks) on 6 years of PYQ analysis + 3 full PCM PYQ papers (real Physics, Chemistry and Maths PYQs, 2020–2026). Downloadable chapter-wise report.',['150 Qs','200 marks','No negative'])}
 {ex('#0f766e','/free-library/hsc-class-12-pcm.html','CHAPTER-WISE','MHT-CET chapter-wise PYQs','Practise any chapter with solved MHT-CET PYQs — Class 12 and Class 11.',['Free library'])}</div></section>
 <section class="sec"><h2>JEE Main</h2><div class="tg">
 {ex('#5b21b6','/jee-main/pyq-mock-test-2.html','PYQ PAPER','JEE Main PYQ Mock Test','75 real JEE Main 2021–2026 questions, NTA pattern.',['75 Qs','300 marks','3 h'])}

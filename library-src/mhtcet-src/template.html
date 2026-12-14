@@ -191,11 +191,7 @@ const secLeft=()=>Math.max(0,secs[S.sec].d-Math.floor((Date.now()-S.secStart[S.s
 (function(){const H=(load(HKEY)||[]).filter(h=>h.test===TEST);if(!H.length)return;const b=$('pastBox');b.classList.remove('hide');
  b.innerHTML=`<h3>Your attempts on this test</h3><div class="hist">${H.slice(-8).map(h=>`<div style="height:${Math.max(4,h.score/h.max*100)}%"><span>${h.score}</span></div>`).join('')}</div><p class="mut sm" style="margin:6px 0 0">Best ${Math.max(...H.map(h=>h.score))} / ${H[0].max} · ${H.length} attempt${H.length>1?'s':''}</p>`})();
 
-const prev=load(KEY);
-if(prev&&prev.done){S=prev;showResult()}
-else if(prev){S=prev;catchUp();if(S.done){showResult()}else{$('resumeBox').classList.remove('hide');$('go').textContent='Resume test'}}
-$('discard').onclick=()=>{try{localStorage.removeItem(KEY)}catch(e){};location.reload()};
-$('go').onclick=()=>{if(!S||S.done){S=fresh()}save();begin()};
+// (startup moved to the end of the script so every helper it uses is defined first)
 
 // if the page was closed, move the clock on: finished sections are closed, an expired last section submits
 function catchUp(){while(!S.done&&secLeft()<=0){if(S.sec<secs.length-1){S.sec++;S.secStart[S.sec]=S.secStart[S.sec-1]+secs[S.sec-1].d*1000;S.cur=QS.findIndex(q=>secs[S.sec].s.includes(q.s))}else{S.done=true;S.end=S.secStart[S.sec]+secs[S.sec].d*1000}}save()}
@@ -310,6 +306,13 @@ function showResult(){
   const doc=`<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MindSkyra report – ${esc(TEST)}</title><link rel="stylesheet" href="https://www.mindskyra.com/free-library/katex/katex.min.css"><style>${css}</style></head><body><header class="top"><b class="brand">MindSkyra <span>MHT-CET</span> · Report</b></header><main class="wrap">${reportHTML(A,true)}<p class="mut sm">Practise again free at https://www.mindskyra.com/mhtcet/</p></main></body></html>`;
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([doc],{type:'text/html'}));a.download='MindSkyra-'+TEST.replace(/[^A-Za-z0-9]+/g,'-')+'-report.html';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)};
 }
+// startup: restore a saved attempt (runs last, after mark/res/analysis are defined)
+// a saved attempt from an older version of this paper (different number of questions) is ignored
+const prev=(p=>p&&Array.isArray(p.st)&&p.st.length===QS.length?p:null)(load(KEY));
+if(prev&&prev.done){S=prev;showResult()}
+else if(prev){S=prev;catchUp();if(S.done){showResult()}else{$('resumeBox').classList.remove('hide');$('go').textContent='Resume test'}}
+$('discard').onclick=()=>{try{localStorage.removeItem(KEY)}catch(e){};location.reload()};
+$('go').onclick=()=>{if(!S||S.done){S=fresh()}save();begin()};
 })();
 </script>
 </body>
