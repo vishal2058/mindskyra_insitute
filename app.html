@@ -1340,7 +1340,9 @@ function renderDashAttSummary(records) {
 
 async function loadDashPayments() {
     try {
-        const snap = await getOrderedSnap(db.collection('payments').where('studentId','==',currentUser.uid), 'createdAt', 2);
+        const _snap = await getOrderedSnap(db.collection('payments').where('studentId','==',currentUser.uid), 'createdAt', 10);
+        const _docs = _snap.docs.filter(x => x.data().status !== 'reset').slice(0, 2);
+        const snap = { empty: !_docs.length, docs: _docs };
         const el = document.getElementById('dashPayments');
         if (snap.empty) { el.innerHTML = '<p style="font-size:0.875rem;text-align:center;padding:12px;color:var(--text3)">No payments yet</p>'; return; }
         el.innerHTML = snap.docs.map(doc => {
@@ -1670,7 +1672,9 @@ function loadFeeSection() {
 
 async function loadPaymentHistory() {
     try {
-        const snap = await getOrderedSnap(db.collection('payments').where('studentId','==',currentUser.uid), 'createdAt');
+        const _snap = await getOrderedSnap(db.collection('payments').where('studentId','==',currentUser.uid), 'createdAt');
+        const _docs = _snap.docs.filter(x => x.data().status !== 'reset');
+        const snap = { empty: !_docs.length, docs: _docs };
         const el = document.getElementById('paymentHistory');
         if (snap.empty) { el.innerHTML = '<div style="text-align:center;padding:24px;color:var(--text3)"><p style="font-size:2.5rem;margin-bottom:8px">📭</p><p style="font-size:0.875rem">No payment records yet</p></div>'; return; }
         el.innerHTML = snap.docs.map(doc => {

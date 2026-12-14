@@ -493,6 +493,28 @@
     </div>
 </div>
 
+<!-- ══════════════════ RESET FEES MODAL ══════════════════ -->
+<div id="resetFeesModal" class="modal">
+    <div class="modal-content">
+        <div class="flex items-center justify-between mb-4 border-b pb-4">
+            <h3 class="text-xl font-bold text-gray-800">↺ Reset Fees</h3>
+            <button onclick="closeModal('resetFeesModal')" class="text-gray-400 hover:text-gray-600"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg></button>
+        </div>
+        <div id="resetFeesInfo" class="text-sm text-gray-700"></div>
+        <div class="mt-4 p-3 rounded-lg bg-red-50 border border-red-200 text-sm text-red-800">
+            This sets <b>Paid to ₹0</b>, removes the <b>offer/discount</b> and takes the student's recorded payments out of the totals and their fee history.
+            Name, phone, class, board, login and everything else stay as they are. Pending proofs waiting for approval are not touched.
+        </div>
+        <label class="block text-xs font-medium text-gray-600 mt-4 mb-1">Type <b>RESET</b> to confirm</label>
+        <input id="resetFeesConfirm" type="text" autocomplete="off" class="w-full px-3 py-2 border-2 border-gray-200 rounded-lg text-sm uppercase" placeholder="RESET" oninput="document.getElementById('resetFeesBtn').disabled=this.value.trim().toUpperCase()!=='RESET'">
+        <input type="hidden" id="resetFeesStudentId">
+        <div class="flex gap-2 mt-4">
+            <button type="button" onclick="closeModal('resetFeesModal')" class="flex-1 py-2.5 border-2 border-gray-200 rounded-lg font-semibold text-gray-600 hover:bg-gray-50">Cancel</button>
+            <button type="button" id="resetFeesBtn" disabled onclick="resetStudentFees()" class="flex-1 py-2.5 bg-red-600 text-white rounded-lg font-semibold hover:bg-red-700 disabled:opacity-40 disabled:cursor-not-allowed">Reset fees to ₹0</button>
+        </div>
+    </div>
+</div>
+
 <!-- ══════════════════ FEE COLLECTION MODAL ══════════════════ -->
 <div id="feeCollectionModal" class="modal">
     <div class="modal-content">
@@ -2355,6 +2377,7 @@ async function loadStudents(force = false) {
                 <button onclick="editStudent('${id}')" class="p-2 text-blue-600 hover:bg-blue-50 rounded-lg" title="Edit">✏️</button>
                 <button onclick="openOfferModal('${id}')" class="p-2 text-orange-500 hover:bg-orange-50 rounded-lg" title="Offer">🎁</button>
                 <button onclick="openFeeCollection('${id}')" class="p-2 text-green-600 hover:bg-green-50 rounded-lg" title="Collect">💳</button>
+                <button onclick="openResetFees('${id}')" class="p-2 text-red-600 hover:bg-red-50 rounded-lg font-bold" title="Reset fees (paid → ₹0, offer removed)">↺</button>
                 <button onclick="${isLocked?`confirmUnlockStudent('${id}')`:`confirmLockStudent('${id}')`}" class="p-2 ${isLocked?'text-green-600 hover:bg-green-50':'text-gray-500 hover:bg-gray-100'} rounded-lg" title="${isLocked?'Unlock access':'Lock access'}">${isLocked?'🔓':'🔒'}</button>
                 <button onclick="openStudentFeedback('${id}')" class="p-2 hover:bg-purple-50 rounded-lg" title="Give feedback">💬</button>
                 <button onclick="openStudentAlert('${id}')" class="p-2 hover:bg-rose-50 rounded-lg" title="Flag: weak / not attentive">⚠️</button>
@@ -2788,6 +2811,74 @@ async function openFeeCollection(id) {
     } catch(e) { console.error(e); }
 }
 function toggleTransactionId() { document.getElementById('transactionIdField').classList.toggle('hidden', document.getElementById('collectMode').value==='cash'); }
+
+// ── Reset fees: undo mistaken/duplicate collections for one student ──
+// Sets fees.paid back to 0, clears the offer, and marks the student's
+// approved payments as status 'reset' (kept for audit, but excluded from
+// every total, reconcile, receipt and history because they only count
+// status==='approved'). Profile fields are never touched.
+async function openResetFees(id) {
+    try {
+        const [sDoc, paySnap] = await Promise.all([
+            db.collection('students').doc(id).get(),
+            db.collection('payments').where('studentId','==',id).get()
+        ]);
+        if (!sDoc.exists) { showToast('Student not found','error'); return; }
+        const d = sDoc.data(), base = getStudentBaseFee(d,{silent:true}), disc = d.offer?.discount||0, paid = d.fees?.paid||0;
+        const approved = paySnap.docs.filter(x => x.data().status === 'approved');
+        const name = d.fullName || `${d.firstName||''} ${d.lastName||''}`.trim() || d.email || 'Student';
+        const cls = d.class || d.roleData?.class || '—';
+        const list = approved.map(x => { const p = x.data(); const dt = p.createdAt?.toDate ? p.createdAt.toDate().toLocaleDateString('en-IN',{day:'2-digit',month:'short',year:'numeric'}) : '—';
+            return `<li class="flex justify-between py-1 border-b border-gray-100"><span>${esc(dt)} · ${esc((p.mode||'').replace('_',' '))}${p.period?' · '+esc(p.period):''}</span><b>₹${(p.amount||0).toLocaleString()}</b></li>`; }).join('');
+        document.getElementById('resetFeesInfo').innerHTML = `
+            <div class="font-semibold text-gray-900 text-base">${esc(name)} <span class="text-gray-500 font-normal">· Class ${esc(cls)}</span></div>
+            <div class="flex flex-wrap gap-1 mt-2">
+                <span class="fee-pill fee-pill-base">Base ₹${base.toLocaleString()}</span>
+                ${disc>0?`<span class="fee-pill fee-pill-offer">🎁-₹${disc.toLocaleString()}</span>`:''}
+                <span class="fee-pill fee-pill-paid">Paid ₹${paid.toLocaleString()}</span></div>
+            <div class="mt-3 text-xs font-semibold text-gray-500 uppercase">Recorded payments that will be reset (${approved.length})</div>
+            ${approved.length?`<ul class="mt-1 max-h-40 overflow-auto">${list}</ul>`:'<div class="mt-1 text-gray-500 italic">No approved payments</div>'}
+            <div class="mt-3 text-sm">After reset: <b>Paid ₹0 · Offer ₹0 · Due ₹${base.toLocaleString()}</b></div>`;
+        document.getElementById('resetFeesStudentId').value = id;
+        document.getElementById('resetFeesConfirm').value = '';
+        document.getElementById('resetFeesBtn').disabled = true;
+        openModal('resetFeesModal');
+        setTimeout(()=>document.getElementById('resetFeesConfirm').focus(), 50);
+    } catch(e) { console.error(e); showToast('Could not load fee details','error'); }
+}
+async function resetStudentFees() {
+    const id = document.getElementById('resetFeesStudentId').value;
+    if (!id || document.getElementById('resetFeesConfirm').value.trim().toUpperCase() !== 'RESET') return;
+    const btn = document.getElementById('resetFeesBtn'); btn.disabled = true; btn.textContent = 'Resetting…';
+    try {
+        const ts = firebase.firestore.FieldValue.serverTimestamp();
+        const [sDoc, paySnap] = await Promise.all([
+            db.collection('students').doc(id).get(),
+            db.collection('payments').where('studentId','==',id).where('status','==','approved').get()
+        ]);
+        const sd = sDoc.data(), base = getStudentBaseFee(sd,{silent:true});
+        const prevPaid = sd.fees?.paid||0, prevDisc = sd.offer?.discount||0;
+        const docs = paySnap.docs;
+        for (let i = 0; i < docs.length; i += 400) {
+            const batch = db.batch();
+            docs.slice(i, i+400).forEach(x => batch.update(x.ref, {status:'reset', previousStatus:'approved', resetAt:ts, resetBy:currentAdmin.uid, resetByName:currentAdmin.fullName||'Admin'}));
+            await batch.commit();
+        }
+        await db.collection('students').doc(id).update({
+            'fees.paid':0, 'fees.pending':base, 'fees.resetAt':ts, 'fees.resetBy':currentAdmin.uid,
+            'offer.discount':0, 'offer.reason':'', 'offer.removedAt':ts,
+            lastPaymentDate: firebase.firestore.FieldValue.delete()
+        });
+        const name = sd.fullName || `${sd.firstName||''} ${sd.lastName||''}`.trim() || 'student';
+        await db.collection('activityLogs').add({type:'payment', title:'Fees reset', message:`${name}: paid ₹${prevPaid.toLocaleString()} and offer ₹${prevDisc.toLocaleString()} reset to ₹0 (${docs.length} payment record(s))`, by:currentAdmin.uid, timestamp:ts}).catch(()=>{});
+        closeModal('resetFeesModal');
+        showToast(`Fees reset for ${name} — now give the offer / collect again`);
+        invalidateStudentsCache();
+        loadStudents(); loadFeeStats(); loadFeeCollectionData();
+        if (!document.getElementById('fee-section-classwise').classList.contains('hidden')) loadClasswise();
+    } catch(e) { console.error(e); showToast('Reset failed: '+(e.message||e),'error'); }
+    finally { btn.textContent = 'Reset fees to ₹0'; }
+}
 
 async function collectFee(e) {
     e.preventDefault();
