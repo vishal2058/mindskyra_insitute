@@ -345,8 +345,10 @@ firebase.initializeApp({
 const db = firebase.firestore();
 const TS = () => firebase.firestore.FieldValue.serverTimestamp();
 const GAS_URL = 'https://script.google.com/macros/s/AKfycbzY5dUqfwAdHk1iSav4kIowOgVNk6KCkfIzH2KTf4-FSChUX6hQvruQwyVCbHl_hUk2/exec';
-const PDFLIB = 'https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js';
-const PDFJS  = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js';
+/* PDF compressor libraries: served from this site first (CDNs are blocked on some networks), CDN as backup */
+const PDFLIB = ['/assets/vendor/pdf-lib.min.js', 'https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js', 'https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js'];
+const PDFJS  = ['/assets/vendor/pdf.min.js', 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js'];
+const MAX_UPLOAD = 35 * 1048576; // Apps Script rejects requests much above this once the file is base64-encoded
 
 /* Maharashtra State Board chapter lists (Balbharati textbooks, 2026-27) */
 const SYL = {
@@ -996,6 +998,7 @@ async function sendFile(file, o){
   let blob = file;
   if (o.zip) { blob = file.type.startsWith('image/') ? await compressImage(file) : await compressPdf(file, p => prog.set(2 + p * 28));
     $('upNote').textContent = blob.size < file.size * .97 ? `${mb(file.size)} → ${mb(blob.size)} · ${pc(file.size - blob.size, file.size)}% smaller` : `${mb(file.size)} · already small`; }
+  if (blob.size > MAX_UPLOAD) throw new Error(`File is ${mb(blob.size)}${o.zip ? ' even after compression' : ''}. The limit is ${mb(MAX_UPLOAD)} — split the PDF into parts and upload them separately.`);
   prog.set(30, 'Preparing');
   const b64 = await toB64(blob);
   let folderId; try { folderId = await o.folderP; } catch(e) { throw new Error('Could not reach Google Drive — ' + e.message); }
@@ -1005,20 +1008,41 @@ async function sendFile(file, o){
   prog.set(98, 'Saving');
   return { driveUrl, directUrl:up.directUrl || driveUrl, embedUrl:up.embedUrl || '', fileId:up.fileId || '', size:blob.size };
 }
+/* NOTE: do not attach x.upload.* listeners here. Any upload listener makes the browser send a CORS
+   preflight (OPTIONS) first, which Google Apps Script cannot answer, so every upload failed.
+   Progress during the upload is estimated from the file size instead. */
 function gasUpload(payload){
   return new Promise((res, rej) => {
+    const body = JSON.stringify(payload), est = 4000 + body.length / 120;   // ~120 KB/s, a cautious mobile-data guess
+    const t0 = Date.now(); clearInterval(prog.iv);
+    prog.iv = setInterval(() => { const k = Math.min(1, (Date.now() - t0) / est); prog.set(30 + 62 * k, k < 1 ? 'Uploading' : 'Saving on Google Drive'); if (k >= 1) prog.creep(97); }, 250);
     const x = new XMLHttpRequest(); x.open('POST', GAS_URL); x.setRequestHeader('Content-Type', 'text/plain;charset=utf-8'); x.timeout = 6*60*1000;
-    x.upload.onprogress = e => e.lengthComputable && prog.set(30 + 62 * e.loaded / e.total, 'Uploading');
-    x.upload.onload = () => { prog.set(92, 'Saving on Google Drive'); prog.creep(97); };
-    x.onload = () => { try { const d = JSON.parse(x.responseText); d.success === false || d.error ? rej(new Error(d.error || 'Upload failed')) : res(d); } catch(e) { rej(new Error('Unexpected reply from Google Drive')); } };
-    x.onerror = () => rej(new Error('No internet connection')); x.ontimeout = () => rej(new Error('Upload took too long'));
-    x.send(JSON.stringify(payload));
+    x.onload = () => { clearInterval(prog.iv); let d;
+      try { d = JSON.parse(x.responseText); } catch(e) {
+        const why = (x.responseText || '').replace(/<style[\s\S]*?<\/style>|<script[\s\S]*?<\/script>|<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 160);
+        return rej(new Error(`Google Drive did not accept the file (HTTP ${x.status}${why ? ': ' + why : ''})`)); }
+      d.success === false || d.error ? rej(new Error(d.error || 'Upload failed')) : res(d); };
+    x.onerror = () => { clearInterval(prog.iv); rej(new Error('Could not reach Google Drive — check the internet connection and try again')); };
+    x.ontimeout = () => { clearInterval(prog.iv); rej(new Error('Upload took too long — try a smaller file or a faster connection')); };
+    x.send(body);
   });
 }
 async function gasPost(p){ const r = await fetch(GAS_URL, {method:'POST', redirect:'follow', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(p)}); const d = JSON.parse(await r.text()); if (d.success === false || d.error) throw new Error(d.error || 'Apps Script error'); return d; }
 const toB64 = b => new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(r.result.split(',')[1]); r.onerror = () => rej(new Error('Could not read the file')); r.readAsDataURL(b); });
-const loadScript = src => new Promise((res, rej) => { const o = document.querySelector(`script[src="${src}"]`); if (o?.dataset.ok) return res();
-  const s = o || document.createElement('script'); s.src = src; s.onload = () => { s.dataset.ok = 1; res(); }; s.onerror = () => rej(new Error('Compressor could not load')); if (!o) document.head.appendChild(s); });
+/* Loads the first source that works and resolves with its URL. Loads are cached; a failed one is
+   forgotten so the next attempt tries again (the old version hung forever after one failure). */
+const _scripts = {};
+async function loadScript(srcs){
+  srcs = [].concat(srcs); const key = srcs[0];
+  if (!_scripts[key]) _scripts[key] = (async () => {
+    for (const src of srcs) {
+      try { await new Promise((res, rej) => { const s = document.createElement('script'); s.src = src; s.async = true;
+        s.onload = res; s.onerror = () => { s.remove(); rej(); }; document.head.appendChild(s); }); return src; } catch(e) {}
+    }
+    delete _scripts[key]; throw new Error('Compressor could not load');
+  })();
+  return _scripts[key];
+}
 /* PDF compression: lossless rebuild, then (for heavy/scanned PDFs) re-render pages as ~150 dpi JPEG.
    Text-heavy PDFs are detected after 3 pages and kept as they are. */
 async function compressPdf(file, onP){
@@ -1027,20 +1051,21 @@ async function compressPdf(file, onP){
     const buf = await file.arrayBuffer(); await loadScript(PDFLIB); onP(.05);
     try { const out = await (await PDFLib.PDFDocument.load(buf, {updateMetadata:false})).save({useObjectStreams:true}); if (out.byteLength < best.size) best = new Blob([out], {type:'application/pdf'}); } catch(e){}
     onP(.15); if (file.size < 600*1024) return best;
-    await loadScript(PDFJS); pdfjsLib.GlobalWorkerOptions.workerSrc = PDFJS.replace('pdf.min.js','pdf.worker.min.js');
+    const jsSrc = await loadScript(PDFJS); pdfjsLib.GlobalWorkerOptions.workerSrc = jsSrc.replace('pdf.min.js','pdf.worker.min.js');
     const src = await pdfjsLib.getDocument({data:new Uint8Array(buf)}).promise, n = src.numPages, out = await PDFLib.PDFDocument.create();
+    const must = best.size > MAX_UPLOAD, W = must ? 1100 : 1300, Q = must ? .5 : .6;   // too big to upload as is → always rasterise, a bit harder
     const cv = document.createElement('canvas'), cx = cv.getContext('2d'); let bytes = 0;
     for (let i = 1; i <= n; i++) {
-      const pg = await src.getPage(i), base = pg.getViewport({scale:1}), vp = pg.getViewport({scale:Math.min(2.2, 1300 / Math.max(base.width, 1))});
+      const pg = await src.getPage(i), base = pg.getViewport({scale:1}), vp = pg.getViewport({scale:Math.min(2.2, W / Math.max(base.width, 1))});
       cv.width = Math.round(vp.width); cv.height = Math.round(vp.height); cx.fillStyle = '#fff'; cx.fillRect(0, 0, cv.width, cv.height);
       await pg.render({canvasContext:cx, viewport:vp}).promise;
-      const jpg = await new Promise(r => cv.toBlob(r, 'image/jpeg', .6)); bytes += jpg.size;
+      const jpg = await new Promise(r => cv.toBlob(r, 'image/jpeg', Q)); bytes += jpg.size;
       out.addPage([base.width, base.height]).drawImage(await out.embedJpg(await jpg.arrayBuffer()), {x:0, y:0, width:base.width, height:base.height});
       pg.cleanup(); onP(.15 + .85 * i / n);
-      if (i === Math.min(3, n) && bytes / i * n > best.size * .8) { src.destroy(); return best; }
+      if (!must && i === Math.min(3, n) && bytes / i * n > best.size * .8) { src.destroy(); return best; }
     }
     src.destroy(); const res = await out.save({useObjectStreams:true});
-    if (res.byteLength < best.size * .8) best = new Blob([res], {type:'application/pdf'});
+    if (res.byteLength < best.size * (must ? 1 : .8)) best = new Blob([res], {type:'application/pdf'});
   } catch(e) { console.warn('Compression skipped', e); }
   return best;
 }
