@@ -1,0 +1,235 @@
+{
+ "chapter": "Sets and Relations",
+ "math": true,
+ "total": 10,
+ "topics": [
+  {
+   "id": "sets",
+   "title": "Sets, Subsets and Power Set",
+   "notes": "<h4>Ways to write a set</h4>\n<p>Roster form $\\{2,3,5,7\\}$ or set-builder form $\\{x\\mid x\\text{ is a prime},\\ x<10\\}$.</p>\n<ul><li>Empty set $\\varnothing$ has no element; a singleton has exactly one.</li>\n<li>$A\\subseteq B$ if every element of $A$ is in $B$.</li>\n<li>If $n(A)=n$, then $A$ has $2^n$ subsets — this collection is the <b>power set</b> $P(A)$; proper subsets: $2^n-1$.</li>\n<li>Intervals: $[a,b]$ includes both ends, $(a,b)$ excludes both.</li></ul>",
+   "formulas": [
+    [
+     "Number of subsets",
+     "n\\big(P(A)\\big)=2^{n(A)}"
+    ],
+    [
+     "Proper subsets",
+     "2^{n}-1"
+    ]
+   ],
+   "tip": "$\\{0\\}$ and $\\{\\varnothing\\}$ are <b>not</b> empty — each has one element.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2020 · 13 Oct (E)",
+     "q": "If $A=\\{x\\mid x\\text{ is a prime number},\\ 0\\le x\\le9\\}$, then the number of elements of the power set of $A$ is",
+     "o": [
+      "$8$",
+      "$16$",
+      "$4$",
+      "$12$"
+     ],
+     "a": 1,
+     "exp": [
+      "Primes between 0 and 9: $2,3,5,7$. So $n(A)=4$.",
+      "The power set has $2^{n(A)}$ elements.",
+      "$2^4=16$.",
+      "<b>Answer:</b> $16$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The number of proper subsets of $\\{a,b,c,d,e\\}$ is",
+     "o": [
+      "$31$",
+      "$30$",
+      "$32$",
+      "$25$"
+     ],
+     "a": 0,
+     "exp": [
+      "$n(A)=5$, so it has $2^5=32$ subsets.",
+      "A proper subset is any subset except $A$ itself.",
+      "$32-1=31$.",
+      "<b>Answer:</b> $31$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is the empty set?",
+     "o": [
+      "$\\{x\\in\\mathbb R\\mid x^2-1=0\\}$",
+      "$\\{0\\}$",
+      "$\\{x\\in\\mathbb N\\mid x<2\\}$",
+      "$\\{x\\in\\mathbb R\\mid x^2+1=0\\}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$x^2+1=0$ needs $x^2=-1$ — impossible for a real number.",
+      "$x^2-1=0$ gives $\\pm1$; $\\{0\\}$ has the element 0; $\\{x\\in\\mathbb N\\mid x<2\\}=\\{1\\}$.",
+      "Only the first set has no element.",
+      "<b>Answer:</b> $\\{x\\in\\mathbb R\\mid x^2+1=0\\}$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "operations",
+   "title": "Operations on Sets and Venn Diagrams",
+   "notes": "<ul><li>$A\\cup B$ (in $A$ or $B$), $A\\cap B$ (in both), $A-B$ (in $A$, not in $B$), $A'$ (complement, everything not in $A$).</li>\n<li>De Morgan: $(A\\cup B)'=A'\\cap B'$ and $(A\\cap B)'=A'\\cup B'$.</li>\n<li>$n(A\\cup B)=n(A)+n(B)-n(A\\cap B)$.</li>\n<li>Three sets: $n(A\\cup B\\cup C)=\\sum n(A)-\\sum n(A\\cap B)+n(A\\cap B\\cap C)$.</li></ul>",
+   "formulas": [
+    [
+     "Union",
+     "n(A\\cup B)=n(A)+n(B)-n(A\\cap B)"
+    ],
+    [
+     "De Morgan",
+     "(A\\cup B)'=A'\\cap B'"
+    ],
+    [
+     "Neither",
+     "n(A'\\cap B')=n(U)-n(A\\cup B)"
+    ]
+   ],
+   "tip": "“Neither” questions: find $n(A\\cup B)$ first, then subtract from the total.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2020 · 15 Oct (E)",
+     "q": "If $n(X)=700$, $n(A)=200$, $n(B)=300$ and $n(A\\cap B)=100$, where $A,B\\subseteq X$, then $n(A'\\cap B')=$",
+     "o": [
+      "$300$",
+      "$400$",
+      "$600$",
+      "$200$"
+     ],
+     "a": 0,
+     "exp": [
+      "De Morgan: $A'\\cap B'=(A\\cup B)'$.",
+      "$n(A\\cup B)=200+300-100=400$.",
+      "$n\\big((A\\cup B)'\\big)=700-400$.",
+      "<b>Answer:</b> $300$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "In a class of $60$, $35$ like cricket, $25$ like football and $10$ like both. How many like neither?",
+     "o": [
+      "$0$",
+      "$10$",
+      "$20$",
+      "$15$"
+     ],
+     "a": 1,
+     "exp": [
+      "Like at least one: $35+25-10=50$.",
+      "Neither $=$ total $-$ at least one.",
+      "$60-50=10$.",
+      "<b>Answer:</b> $10$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "If $A=\\{1,2,3,4\\}$ and $B=\\{3,4,5,6\\}$, then $(A-B)\\cup(B-A)$ is",
+     "o": [
+      "$\\{1,2,3,4,5,6\\}$",
+      "$\\{1,2,5,6\\}$",
+      "$\\{1,2\\}$",
+      "$\\{3,4\\}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$A-B=\\{1,2\\}$ (in $A$ but not in $B$).",
+      "$B-A=\\{5,6\\}$.",
+      "Union: $\\{1,2,5,6\\}$ — this is the symmetric difference.",
+      "<b>Answer:</b> $\\{1,2,5,6\\}$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "relations",
+   "title": "Cartesian Product and Relations",
+   "notes": "<ul><li>$A\\times B=\\{(a,b)\\mid a\\in A,\\ b\\in B\\}$ and $n(A\\times B)=n(A)\\cdot n(B)$.</li>\n<li>A <b>relation</b> from $A$ to $B$ is any subset of $A\\times B$, so there are $2^{n(A)\\,n(B)}$ relations.</li>\n<li>Domain = set of first elements; range = set of second elements.</li>\n<li>On a set $A$, a relation is <b>reflexive</b> ($aRa$), <b>symmetric</b> ($aRb\\Rightarrow bRa$), <b>transitive</b> ($aRb,\\ bRc\\Rightarrow aRc$); all three → <b>equivalence</b> relation.</li></ul>",
+   "formulas": [
+    [
+     "Cartesian product",
+     "n(A\\times B)=n(A)\\,n(B)"
+    ],
+    [
+     "Number of relations",
+     "2^{\\,n(A)\\,n(B)}"
+    ]
+   ],
+   "tip": "Relations from $A$ to $B$: $2^{n(A)\\cdot n(B)}$ — first multiply, then raise 2 to that power.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2024 · 15 May (M)",
+     "q": "If $n(A)=4$ and $n(B)=2$, then the number of subsets of the set $A\\times B$ is",
+     "o": [
+      "$64$",
+      "$256$",
+      "$8$",
+      "$16$"
+     ],
+     "a": 1,
+     "exp": [
+      "$n(A\\times B)=4\\times2=8$.",
+      "A set with 8 elements has $2^8$ subsets.",
+      "$2^8=256$.",
+      "<b>Answer:</b> $256$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 16 Oct (M)",
+     "q": "If $A=\\{x,y,z\\}$ and $B=\\{1,2\\}$, then the total number of relations from $A$ to $B$ is",
+     "o": [
+      "$64$",
+      "$32$",
+      "$6$",
+      "$8$"
+     ],
+     "a": 0,
+     "exp": [
+      "$n(A\\times B)=3\\times2=6$.",
+      "Every subset of $A\\times B$ is a relation.",
+      "$2^6=64$.",
+      "<b>Answer:</b> $64$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 19 Oct (E)",
+     "q": "If $R=\\{(a,b)\\mid b=a-1,\\ a\\in\\mathbb Z,\\ 5<a<9\\}$, then the range of $R$ is",
+     "o": [
+      "$\\{5,6,7\\}$",
+      "$\\{5,6,7,8\\}$",
+      "$\\{4,5,6\\}$",
+      "$\\{6,7,8\\}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$a$ is an integer with $5<a<9$: $a=6,7,8$.",
+      "$b=a-1$: pairs $(6,5),(7,6),(8,7)$.",
+      "Range = set of second elements.",
+      "<b>Answer:</b> $\\{5,6,7\\}$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The relation $R=\\{(1,1),(2,2),(3,3),(1,2)\\}$ on $A=\\{1,2,3\\}$ is",
+     "o": [
+      "an equivalence relation",
+      "reflexive and transitive but not symmetric",
+      "reflexive and symmetric but not transitive",
+      "symmetric only"
+     ],
+     "a": 1,
+     "exp": [
+      "Reflexive: $(1,1),(2,2),(3,3)$ are all present ✔.",
+      "Symmetric: $(1,2)$ is there but $(2,1)$ is not ✘.",
+      "Transitive: the only chains are like $(1,1),(1,2)\\Rightarrow(1,2)$ — always present ✔.",
+      "<b>Answer:</b> reflexive and transitive, not symmetric."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,595 @@
+{
+ "chapter": "Trigonometry – II",
+ "math": true,
+ "total": 28,
+ "topics": [
+  {
+   "id": "compound",
+   "title": "Compound Angles",
+   "notes": "<h4>Sum and difference formulas</h4>\n<p>$\\sin(A\\pm B)=\\sin A\\cos B\\pm\\cos A\\sin B$<br>$\\cos(A\\pm B)=\\cos A\\cos B\\mp\\sin A\\sin B$<br>$\\tan(A\\pm B)=\\dfrac{\\tan A\\pm\\tan B}{1\\mp\\tan A\\tan B}$</p>\n<h4>Shortcuts CET loves</h4>\n<ul><li>$\\tan\\left(\\dfrac{\\pi}{4}+\\theta\\right)=\\dfrac{1+\\tan\\theta}{1-\\tan\\theta}$ and $\\tan\\left(\\dfrac{\\pi}{4}-\\theta\\right)=\\dfrac{1-\\tan\\theta}{1+\\tan\\theta}$.</li>\n<li>If $A+B=\\dfrac{\\pi}{4}$, then $(1+\\tan A)(1+\\tan B)=2$.</li>\n<li>$a\\sin x+b\\cos x$ lies between $-\\sqrt{a^2+b^2}$ and $+\\sqrt{a^2+b^2}$.</li>\n<li>$\\sin(A+B)\\sin(A-B)=\\sin^2A-\\sin^2B$ and $\\cos(A+B)\\cos(A-B)=\\cos^2A-\\sin^2B$.</li></ul>",
+   "formulas": [
+    [
+     "sin of sum",
+     "\\sin(A\\pm B)=\\sin A\\cos B\\pm\\cos A\\sin B"
+    ],
+    [
+     "cos of sum",
+     "\\cos(A\\pm B)=\\cos A\\cos B\\mp\\sin A\\sin B"
+    ],
+    [
+     "tan of sum",
+     "\\tan(A\\pm B)=\\dfrac{\\tan A\\pm\\tan B}{1\\mp\\tan A\\tan B}"
+    ],
+    [
+     "Max / min",
+     "-\\sqrt{a^2+b^2}\\le a\\sin x+b\\cos x\\le\\sqrt{a^2+b^2}"
+    ]
+   ],
+   "tip": "Seeing $\\tan A+\\tan B$ and $\\tan A\\tan B$ together? Use $\\tan(A+B)$ — and for roots of a quadratic use sum $=-\\dfrac ba$, product $=\\dfrac ca$.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (M)",
+     "q": "$\\tan105^\\circ=$",
+     "o": [
+      "$2+\\sqrt3$",
+      "$\\sqrt3-2$",
+      "$-(2+\\sqrt3)$",
+      "$2-\\sqrt3$"
+     ],
+     "a": 2,
+     "exp": [
+      "Write $105^\\circ=60^\\circ+45^\\circ$ and use $\\tan(A+B)=\\dfrac{\\tan A+\\tan B}{1-\\tan A\\tan B}$.",
+      "$\\tan105^\\circ=\\dfrac{\\sqrt3+1}{1-\\sqrt3}$.",
+      "Multiply top and bottom by $(1+\\sqrt3)$: $\\dfrac{(\\sqrt3+1)^2}{1-3}=\\dfrac{4+2\\sqrt3}{-2}=-(2+\\sqrt3)$.",
+      "<b>Answer:</b> $-(2+\\sqrt3)$ (negative, as $105^\\circ$ is in Q-II)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E)",
+     "q": "If $x+y=\\dfrac{\\pi}{4}$, then $(1+\\tan x)(1+\\tan y)=$",
+     "o": [
+      "$1$",
+      "$2$",
+      "$0$",
+      "$\\sqrt2$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\tan(x+y)=\\tan\\dfrac{\\pi}{4}=1$, so $\\dfrac{\\tan x+\\tan y}{1-\\tan x\\tan y}=1$.",
+      "Cross-multiply: $\\tan x+\\tan y=1-\\tan x\\tan y$, i.e. $\\tan x+\\tan y+\\tan x\\tan y=1$.",
+      "Expand: $(1+\\tan x)(1+\\tan y)=1+(\\tan x+\\tan y+\\tan x\\tan y)=1+1$.",
+      "<b>Answer:</b> $2$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (E)",
+     "q": "If $\\tan A$ and $\\tan B$ are the roots of the equation $5x^2-4x+1=0$, then the value of $A+B$ is",
+     "o": [
+      "$\\dfrac{\\pi}{6}$",
+      "$\\dfrac{\\pi}{4}$",
+      "$\\dfrac{\\pi}{2}$",
+      "$\\dfrac{\\pi}{3}$"
+     ],
+     "a": 1,
+     "exp": [
+      "For $ax^2+bx+c=0$: sum of roots $=-\\dfrac ba$, product $=\\dfrac ca$.",
+      "So $\\tan A+\\tan B=\\dfrac45$ and $\\tan A\\tan B=\\dfrac15$.",
+      "$\\tan(A+B)=\\dfrac{4/5}{1-1/5}=\\dfrac{4/5}{4/5}=1$.",
+      "<b>Answer:</b> $A+B=\\dfrac{\\pi}{4}$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 12 Oct (E)",
+     "q": "If $\\tan A=\\dfrac56$ and $\\tan B=\\dfrac1{11}$, then $A+B=$",
+     "o": [
+      "$\\dfrac{\\pi}{4}$",
+      "$\\dfrac{\\pi}{2}$",
+      "$\\dfrac{\\pi}{6}$",
+      "$\\dfrac{\\pi}{3}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\tan(A+B)=\\dfrac{\\frac56+\\frac1{11}}{1-\\frac56\\cdot\\frac1{11}}$.",
+      "Numerator $=\\dfrac{55+6}{66}=\\dfrac{61}{66}$; denominator $=1-\\dfrac5{66}=\\dfrac{61}{66}$.",
+      "So $\\tan(A+B)=1$.",
+      "<b>Answer:</b> $A+B=\\dfrac{\\pi}{4}$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (E)",
+     "q": "If $A+B=225^\\circ$, then $\\dfrac{\\cot A}{1+\\cot A}\\cdot\\dfrac{\\cot B}{1+\\cot B}=$",
+     "o": [
+      "$\\dfrac12$",
+      "$1$",
+      "$-\\dfrac12$",
+      "$2$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\cot(A+B)=\\cot225^\\circ=1$, so $\\dfrac{\\cot A\\cot B-1}{\\cot A+\\cot B}=1$.",
+      "That gives $\\cot A\\cot B-\\cot A-\\cot B=1$, so $\\cot A+\\cot B=\\cot A\\cot B-1$.",
+      "$(1+\\cot A)(1+\\cot B)=1+(\\cot A+\\cot B)+\\cot A\\cot B=2\\cot A\\cot B$.",
+      "<b>Answer:</b> the expression $=\\dfrac{\\cot A\\cot B}{2\\cot A\\cot B}=\\dfrac12$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (M)",
+     "q": "If $\\tan\\theta=\\dfrac{\\sin\\alpha-\\cos\\alpha}{\\sin\\alpha+\\cos\\alpha}$, $0\\le\\alpha\\le\\dfrac{\\pi}{2}$, then $\\cos2\\theta=$",
+     "o": [
+      "$\\sin2\\alpha$",
+      "$\\cos2\\alpha$",
+      "$\\sin\\alpha$",
+      "$\\cos\\alpha$"
+     ],
+     "a": 0,
+     "exp": [
+      "Divide the top and bottom by $\\cos\\alpha$: $\\tan\\theta=\\dfrac{\\tan\\alpha-1}{1+\\tan\\alpha}$.",
+      "This is $\\tan\\left(\\alpha-\\dfrac{\\pi}{4}\\right)$, so $\\theta=\\alpha-\\dfrac{\\pi}{4}$.",
+      "$\\cos2\\theta=\\cos\\left(2\\alpha-\\dfrac{\\pi}{2}\\right)=\\sin2\\alpha$.",
+      "<b>Answer:</b> $\\sin2\\alpha$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 4 May (M)",
+     "q": "The value of $\\sqrt3\\operatorname{cosec}20^\\circ-\\sec20^\\circ$ is",
+     "o": [
+      "$2$",
+      "$2\\sqrt3$",
+      "$1$",
+      "$4$"
+     ],
+     "a": 3,
+     "exp": [
+      "Write as one fraction: $\\dfrac{\\sqrt3}{\\sin20^\\circ}-\\dfrac1{\\cos20^\\circ}=\\dfrac{\\sqrt3\\cos20^\\circ-\\sin20^\\circ}{\\sin20^\\circ\\cos20^\\circ}$.",
+      "Numerator $=2\\left(\\dfrac{\\sqrt3}{2}\\cos20^\\circ-\\dfrac12\\sin20^\\circ\\right)=2\\sin(60^\\circ-20^\\circ)=2\\sin40^\\circ$.",
+      "Denominator $=\\dfrac12\\sin40^\\circ$.",
+      "<b>Answer:</b> $\\dfrac{2\\sin40^\\circ}{\\frac12\\sin40^\\circ}=4$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 5 May (E)",
+     "q": "If $\\sin(\\alpha+\\beta)=1$ and $\\sin(\\alpha-\\beta)=\\dfrac12$, where $\\alpha,\\beta\\in\\left[0,\\dfrac{\\pi}{2}\\right]$, then $\\tan(\\alpha+2\\beta)\\tan(2\\alpha+\\beta)=$",
+     "o": [
+      "$0$",
+      "$-1$",
+      "$\\sqrt3$",
+      "$1$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\sin(\\alpha+\\beta)=1\\Rightarrow\\alpha+\\beta=90^\\circ$; $\\ \\sin(\\alpha-\\beta)=\\dfrac12\\Rightarrow\\alpha-\\beta=30^\\circ$.",
+      "Solve: $\\alpha=60^\\circ$, $\\beta=30^\\circ$.",
+      "$\\tan(\\alpha+2\\beta)=\\tan120^\\circ=-\\sqrt3$ and $\\tan(2\\alpha+\\beta)=\\tan150^\\circ=-\\dfrac1{\\sqrt3}$.",
+      "<b>Answer:</b> product $=(-\\sqrt3)\\left(-\\dfrac1{\\sqrt3}\\right)=1$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M)",
+     "q": "The maximum value of the function $a\\sin x+b\\cos x$ is",
+     "o": [
+      "$\\sqrt{a^2+b^2}$",
+      "$a^2+b^2$",
+      "$\\sqrt{a^2-b^2}$",
+      "$a+b$"
+     ],
+     "a": 0,
+     "exp": [
+      "Put $a=r\\cos\\alpha$, $b=r\\sin\\alpha$, where $r=\\sqrt{a^2+b^2}$.",
+      "Then $a\\sin x+b\\cos x=r(\\sin x\\cos\\alpha+\\cos x\\sin\\alpha)=r\\sin(x+\\alpha)$.",
+      "$\\sin(x+\\alpha)$ is at most 1.",
+      "<b>Answer:</b> maximum $=\\sqrt{a^2+b^2}$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "multiple",
+   "title": "Multiple and Sub-multiple Angles",
+   "notes": "<h4>Double angle</h4>\n<p>$\\sin2A=2\\sin A\\cos A=\\dfrac{2\\tan A}{1+\\tan^2A}$<br>$\\cos2A=\\cos^2A-\\sin^2A=2\\cos^2A-1=1-2\\sin^2A=\\dfrac{1-\\tan^2A}{1+\\tan^2A}$<br>$\\tan2A=\\dfrac{2\\tan A}{1-\\tan^2A}$</p>\n<h4>Triple angle</h4>\n<p>$\\sin3A=3\\sin A-4\\sin^3A,\\quad\\cos3A=4\\cos^3A-3\\cos A,\\quad\\tan3A=\\dfrac{3\\tan A-\\tan^3A}{1-3\\tan^2A}$</p>\n<h4>Half angle &amp; useful values</h4>\n<ul><li>$1+\\cos A=2\\cos^2\\dfrac A2$, $\\ 1-\\cos A=2\\sin^2\\dfrac A2$.</li>\n<li>$\\tan\\dfrac{\\pi}{8}=\\sqrt2-1$, $\\ \\sin18^\\circ=\\dfrac{\\sqrt5-1}{4}$, $\\ \\cos36^\\circ=\\dfrac{\\sqrt5+1}{4}$.</li>\n<li>$\\sin^4A+\\cos^4A=1-\\dfrac12\\sin^22A$.</li>\n<li>$\\cos(60^\\circ-A)\\cos A\\cos(60^\\circ+A)=\\dfrac14\\cos3A$ and $\\tan(60^\\circ-A)\\tan A\\tan(60^\\circ+A)=\\tan3A$.</li></ul>",
+   "formulas": [
+    [
+     "sin 2A",
+     "\\sin2A=2\\sin A\\cos A"
+    ],
+    [
+     "cos 2A",
+     "\\cos2A=2\\cos^2A-1=1-2\\sin^2A"
+    ],
+    [
+     "tan 2A",
+     "\\tan2A=\\dfrac{2\\tan A}{1-\\tan^2A}"
+    ],
+    [
+     "cos 3A",
+     "\\cos3A=4\\cos^3A-3\\cos A"
+    ],
+    [
+     "Half angle",
+     "1+\\cos A=2\\cos^2\\dfrac A2,\\quad1-\\cos A=2\\sin^2\\dfrac A2"
+    ],
+    [
+     "Product rule",
+     "\\cos(60^\\circ-A)\\cos A\\cos(60^\\circ+A)=\\dfrac14\\cos3A"
+    ]
+   ],
+   "tip": "Learn the families: $1\\pm\\cos A$ → half angles; $\\sin^4+\\cos^4=1-\\dfrac12\\sin^22A$; product of $\\cos(60^\\circ\\pm A)\\cos A$ → $\\dfrac14\\cos3A$.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "If $\\sin^4\\theta+\\cos^4\\theta=\\dfrac58$, $0<\\theta<\\dfrac{\\pi}{2}$, then $\\sin2\\theta=$",
+     "o": [
+      "$\\dfrac12$",
+      "$\\dfrac34$",
+      "$\\dfrac{1}{\\sqrt2}$",
+      "$\\dfrac{\\sqrt3}{2}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\sin^4\\theta+\\cos^4\\theta=(\\sin^2\\theta+\\cos^2\\theta)^2-2\\sin^2\\theta\\cos^2\\theta=1-\\dfrac12\\sin^22\\theta$.",
+      "So $1-\\dfrac12\\sin^22\\theta=\\dfrac58\\Rightarrow\\sin^22\\theta=\\dfrac34$.",
+      "$2\\theta$ is between $0$ and $\\pi$, so $\\sin2\\theta>0$.",
+      "<b>Answer:</b> $\\sin2\\theta=\\dfrac{\\sqrt3}{2}$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 11 May (M)",
+     "q": "The value of $\\tan\\left(\\dfrac{\\pi}{8}\\right)$ is",
+     "o": [
+      "$\\dfrac{1}{\\sqrt2}$",
+      "$2-\\sqrt3$",
+      "$\\sqrt2+1$",
+      "$\\sqrt2-1$"
+     ],
+     "a": 3,
+     "exp": [
+      "Let $t=\\tan\\dfrac{\\pi}{8}$. Then $\\tan\\dfrac{\\pi}{4}=\\dfrac{2t}{1-t^2}=1$.",
+      "So $t^2+2t-1=0\\Rightarrow t=\\dfrac{-2\\pm\\sqrt8}{2}=-1\\pm\\sqrt2$.",
+      "$\\dfrac{\\pi}{8}$ is in Q-I, so $t>0$.",
+      "<b>Answer:</b> $\\sqrt2-1$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 20 Sep (M)",
+     "q": "The value of $\\sin18^\\circ$ is",
+     "o": [
+      "$\\dfrac{\\sqrt{10+2\\sqrt5}}{4}$",
+      "$\\dfrac{\\sqrt5+1}{4}$",
+      "$\\dfrac{\\sqrt5-1}{4}$",
+      "$\\dfrac{\\sqrt5-1}{2}$"
+     ],
+     "a": 2,
+     "exp": [
+      "Let $\\theta=18^\\circ$, so $5\\theta=90^\\circ$ and $2\\theta=90^\\circ-3\\theta$. Hence $\\sin2\\theta=\\cos3\\theta$.",
+      "$2\\sin\\theta\\cos\\theta=4\\cos^3\\theta-3\\cos\\theta$; divide by $\\cos\\theta$: $2\\sin\\theta=1-4\\sin^2\\theta$.",
+      "$4s^2+2s-1=0\\Rightarrow s=\\dfrac{-2+\\sqrt{20}}{8}$ (positive root).",
+      "<b>Answer:</b> $\\sin18^\\circ=\\dfrac{\\sqrt5-1}{4}$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 13 Oct (M)",
+     "q": "If $\\tan\\theta=\\dfrac13$, then $\\cos2\\theta=$",
+     "o": [
+      "$\\dfrac35$",
+      "$\\dfrac{3}{4}$",
+      "$\\dfrac{8}{9}$",
+      "$\\dfrac45$"
+     ],
+     "a": 3,
+     "exp": [
+      "Use $\\cos2\\theta=\\dfrac{1-\\tan^2\\theta}{1+\\tan^2\\theta}$.",
+      "$\\tan^2\\theta=\\dfrac19$, so $\\cos2\\theta=\\dfrac{1-\\frac19}{1+\\frac19}$.",
+      "$=\\dfrac{8/9}{10/9}=\\dfrac{8}{10}$.",
+      "<b>Answer:</b> $\\dfrac45$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (M)",
+     "q": "The value of $\\left(1+\\cos\\dfrac{\\pi}{8}\\right)\\left(1+\\cos\\dfrac{3\\pi}{8}\\right)\\left(1+\\cos\\dfrac{5\\pi}{8}\\right)\\left(1+\\cos\\dfrac{7\\pi}{8}\\right)$ is",
+     "o": [
+      "$\\dfrac1{16}$",
+      "$\\dfrac18$",
+      "$\\dfrac14$",
+      "$\\dfrac12$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\cos\\dfrac{7\\pi}{8}=-\\cos\\dfrac{\\pi}{8}$ and $\\cos\\dfrac{5\\pi}{8}=-\\cos\\dfrac{3\\pi}{8}$.",
+      "Pair them: $\\left(1-\\cos^2\\dfrac{\\pi}{8}\\right)\\left(1-\\cos^2\\dfrac{3\\pi}{8}\\right)=\\sin^2\\dfrac{\\pi}{8}\\sin^2\\dfrac{3\\pi}{8}$.",
+      "$\\sin\\dfrac{3\\pi}{8}=\\cos\\dfrac{\\pi}{8}$, so this is $\\left(\\sin\\dfrac{\\pi}{8}\\cos\\dfrac{\\pi}{8}\\right)^2=\\left(\\dfrac12\\sin\\dfrac{\\pi}{4}\\right)^2=\\dfrac14\\cdot\\dfrac12$.",
+      "<b>Answer:</b> $\\dfrac18$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (E)",
+     "q": "$\\cos^4\\dfrac{\\pi}{8}+\\cos^4\\dfrac{3\\pi}{8}+\\cos^4\\dfrac{5\\pi}{8}+\\cos^4\\dfrac{7\\pi}{8}=$",
+     "o": [
+      "$2$",
+      "$\\dfrac12$",
+      "$1$",
+      "$\\dfrac32$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\cos\\dfrac{7\\pi}{8}=-\\cos\\dfrac{\\pi}{8}$, $\\cos\\dfrac{5\\pi}{8}=-\\cos\\dfrac{3\\pi}{8}$, and 4th powers remove the minus signs.",
+      "Also $\\cos\\dfrac{3\\pi}{8}=\\sin\\dfrac{\\pi}{8}$, so the sum $=2\\left(\\cos^4\\dfrac{\\pi}{8}+\\sin^4\\dfrac{\\pi}{8}\\right)$.",
+      "$\\cos^4x+\\sin^4x=1-\\dfrac12\\sin^22x=1-\\dfrac12\\cdot\\dfrac12=\\dfrac34$ with $2x=\\dfrac{\\pi}{4}$.",
+      "<b>Answer:</b> $2\\times\\dfrac34=\\dfrac32$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (E)",
+     "q": "The value of $\\cos(60^\\circ-A)\\cdot\\cos A\\cdot\\cos(60^\\circ+A)$ is",
+     "o": [
+      "$\\dfrac14\\cos3A$",
+      "$\\cos3A$",
+      "$\\dfrac14\\sin3A$",
+      "$\\dfrac12\\cos3A$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\cos(60^\\circ-A)\\cos(60^\\circ+A)=\\cos^260^\\circ-\\sin^2A=\\dfrac14-\\sin^2A$.",
+      "Multiply by $\\cos A$: $\\cos A\\left(\\dfrac14-1+\\cos^2A\\right)=\\cos^3A-\\dfrac34\\cos A$.",
+      "$=\\dfrac14(4\\cos^3A-3\\cos A)=\\dfrac14\\cos3A$.",
+      "<b>Answer:</b> $\\dfrac14\\cos3A$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (E)",
+     "q": "The value of $\\tan20^\\circ\\tan80^\\circ\\cot50^\\circ$ is",
+     "o": [
+      "$\\sqrt3$",
+      "$\\dfrac1{\\sqrt3}$",
+      "$1$",
+      "$-\\sqrt3$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\cot50^\\circ=\\tan40^\\circ$, so the expression is $\\tan20^\\circ\\tan40^\\circ\\tan80^\\circ$.",
+      "Use $\\tan(60^\\circ-A)\\tan A\\tan(60^\\circ+A)=\\tan3A$ with $A=20^\\circ$.",
+      "It equals $\\tan60^\\circ$.",
+      "<b>Answer:</b> $\\sqrt3$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 15 Oct (E)",
+     "q": "For $0<\\theta<\\dfrac{\\pi}{4}$, $\\sqrt{2+\\sqrt{2+2\\cos4\\theta}}=$",
+     "o": [
+      "$2\\sin\\theta$",
+      "$2\\cos\\theta$",
+      "$2\\cos2\\theta$",
+      "$\\cos\\theta$"
+     ],
+     "a": 1,
+     "exp": [
+      "Inner part: $2+2\\cos4\\theta=2(1+\\cos4\\theta)=4\\cos^22\\theta$, so its root is $2\\cos2\\theta$.",
+      "Now $2+2\\cos2\\theta=4\\cos^2\\theta$.",
+      "Its root is $2\\cos\\theta$ ($\\cos\\theta>0$ here).",
+      "<b>Answer:</b> $2\\cos\\theta$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "factorization",
+   "title": "Factorization Formulae",
+   "notes": "<h4>Sum → product</h4>\n<p>$\\sin C+\\sin D=2\\sin\\dfrac{C+D}{2}\\cos\\dfrac{C-D}{2}$, $\\quad\\sin C-\\sin D=2\\cos\\dfrac{C+D}{2}\\sin\\dfrac{C-D}{2}$<br>\n$\\cos C+\\cos D=2\\cos\\dfrac{C+D}{2}\\cos\\dfrac{C-D}{2}$, $\\quad\\cos C-\\cos D=-2\\sin\\dfrac{C+D}{2}\\sin\\dfrac{C-D}{2}$</p>\n<h4>Product → sum</h4>\n<p>$2\\sin A\\cos B=\\sin(A+B)+\\sin(A-B)$, $\\quad2\\cos A\\cos B=\\cos(A+B)+\\cos(A-B)$, $\\quad2\\sin A\\sin B=\\cos(A-B)-\\cos(A+B)$</p>\n<h4>Ratio trick</h4>\n<p>If $\\dfrac{\\sin\\alpha}{\\sin\\beta}=\\dfrac pq$, then $\\dfrac{\\tan\\frac{\\alpha+\\beta}{2}}{\\tan\\frac{\\alpha-\\beta}{2}}=\\dfrac{p+q}{p-q}$ (componendo–dividendo).</p>",
+   "formulas": [
+    [
+     "sin C + sin D",
+     "2\\sin\\dfrac{C+D}{2}\\cos\\dfrac{C-D}{2}"
+    ],
+    [
+     "cos C + cos D",
+     "2\\cos\\dfrac{C+D}{2}\\cos\\dfrac{C-D}{2}"
+    ],
+    [
+     "cos C − cos D",
+     "-2\\sin\\dfrac{C+D}{2}\\sin\\dfrac{C-D}{2}"
+    ],
+    [
+     "2 cos A cos B",
+     "\\cos(A+B)+\\cos(A-B)"
+    ],
+    [
+     "2 sin A sin B",
+     "\\cos(A-B)-\\cos(A+B)"
+    ]
+   ],
+   "tip": "For sums like $\\sin A+\\sin7A+\\sin13A$, pair the <b>first and last</b> terms — the middle angle appears as a common factor.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 13 May (E)",
+     "q": "The value of the expression $\\tan9^\\circ-\\tan27^\\circ-\\tan63^\\circ+\\tan81^\\circ$ is",
+     "o": [
+      "$2$",
+      "$\\sqrt3$",
+      "$4$",
+      "$0$"
+     ],
+     "a": 2,
+     "exp": [
+      "Regroup: $(\\tan9^\\circ+\\tan81^\\circ)-(\\tan27^\\circ+\\tan63^\\circ)$; note $\\tan81^\\circ=\\cot9^\\circ$ and $\\tan63^\\circ=\\cot27^\\circ$.",
+      "$\\tan x+\\cot x=\\dfrac{1}{\\sin x\\cos x}=\\dfrac{2}{\\sin2x}$. So we get $\\dfrac{2}{\\sin18^\\circ}-\\dfrac{2}{\\sin54^\\circ}$.",
+      "$\\sin18^\\circ=\\dfrac{\\sqrt5-1}{4}$, $\\sin54^\\circ=\\cos36^\\circ=\\dfrac{\\sqrt5+1}{4}$: $\\ \\dfrac{8}{\\sqrt5-1}-\\dfrac{8}{\\sqrt5+1}=\\dfrac{8\\cdot2}{4}$.",
+      "<b>Answer:</b> $4$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (E)",
+     "q": "$\\cos^248^\\circ-\\sin^212^\\circ=$",
+     "o": [
+      "$\\dfrac{\\sqrt5+1}{8}$",
+      "$\\dfrac{\\sqrt5-1}{8}$",
+      "$\\dfrac{\\sqrt3+1}{8}$",
+      "$\\dfrac{\\sqrt5+1}{4}$"
+     ],
+     "a": 0,
+     "exp": [
+      "Use $\\cos^2A-\\sin^2B=\\cos(A+B)\\cos(A-B)$.",
+      "$=\\cos60^\\circ\\cos36^\\circ$.",
+      "$=\\dfrac12\\times\\dfrac{\\sqrt5+1}{4}$.",
+      "<b>Answer:</b> $\\dfrac{\\sqrt5+1}{8}$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (E)",
+     "q": "$\\dfrac{\\sin A+\\sin7A+\\sin13A}{\\cos A+\\cos7A+\\cos13A}=$",
+     "o": [
+      "$\\tan13A$",
+      "$\\tan6A$",
+      "$\\tan7A$",
+      "$\\cot7A$"
+     ],
+     "a": 2,
+     "exp": [
+      "Pair the outer terms: $\\sin13A+\\sin A=2\\sin7A\\cos6A$ and $\\cos13A+\\cos A=2\\cos7A\\cos6A$.",
+      "Numerator $=\\sin7A(2\\cos6A+1)$.",
+      "Denominator $=\\cos7A(2\\cos6A+1)$.",
+      "<b>Answer:</b> the ratio is $\\dfrac{\\sin7A}{\\cos7A}=\\tan7A$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "If $3\\sin\\alpha=5\\sin\\beta$, then $\\dfrac{\\tan\\frac{\\alpha+\\beta}{2}}{\\tan\\frac{\\alpha-\\beta}{2}}=$",
+     "o": [
+      "$8$",
+      "$\\dfrac14$",
+      "$2$",
+      "$4$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\dfrac{\\sin\\alpha}{\\sin\\beta}=\\dfrac53$. Componendo–dividendo: $\\dfrac{\\sin\\alpha+\\sin\\beta}{\\sin\\alpha-\\sin\\beta}=\\dfrac{5+3}{5-3}=4$.",
+      "Left side $=\\dfrac{2\\sin\\frac{\\alpha+\\beta}{2}\\cos\\frac{\\alpha-\\beta}{2}}{2\\cos\\frac{\\alpha+\\beta}{2}\\sin\\frac{\\alpha-\\beta}{2}}$.",
+      "$=\\dfrac{\\tan\\frac{\\alpha+\\beta}{2}}{\\tan\\frac{\\alpha-\\beta}{2}}$.",
+      "<b>Answer:</b> $4$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 13 Oct (M)",
+     "q": "$\\cos x\\cdot\\cos7x-\\cos5x\\cdot\\cos13x=$",
+     "o": [
+      "$\\cos12x\\cos6x$",
+      "$\\sin12x\\sin6x$",
+      "$\\sin8x\\sin4x$",
+      "$-\\sin12x\\sin6x$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\cos x\\cos7x=\\dfrac12(\\cos8x+\\cos6x)$ and $\\cos5x\\cos13x=\\dfrac12(\\cos18x+\\cos8x)$.",
+      "Subtract: $\\dfrac12(\\cos6x-\\cos18x)$.",
+      "$\\cos C-\\cos D=-2\\sin\\dfrac{C+D}{2}\\sin\\dfrac{C-D}{2}$: $\\ \\dfrac12\\cdot(-2)\\sin12x\\sin(-6x)$.",
+      "<b>Answer:</b> $\\sin12x\\sin6x$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (E)",
+     "q": "The value of $\\cos20^\\circ+2\\sin^255^\\circ-\\sqrt2\\sin65^\\circ$ is",
+     "o": [
+      "$1$",
+      "$2$",
+      "$\\sqrt2$",
+      "$0$"
+     ],
+     "a": 0,
+     "exp": [
+      "$2\\sin^255^\\circ=1-\\cos110^\\circ=1+\\sin20^\\circ$.",
+      "$\\sqrt2\\sin65^\\circ=\\sqrt2\\sin(45^\\circ+20^\\circ)=\\cos20^\\circ+\\sin20^\\circ$.",
+      "Expression $=\\cos20^\\circ+1+\\sin20^\\circ-\\cos20^\\circ-\\sin20^\\circ$.",
+      "<b>Answer:</b> $1$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (M)",
+     "q": "The value of $\\sqrt3\\cot20^\\circ-4\\cos20^\\circ$ is",
+     "o": [
+      "$0$",
+      "$\\sqrt3$",
+      "$-1$",
+      "$1$"
+     ],
+     "a": 3,
+     "exp": [
+      "$=\\dfrac{\\sqrt3\\cos20^\\circ-4\\sin20^\\circ\\cos20^\\circ}{\\sin20^\\circ}=\\dfrac{\\sqrt3\\cos20^\\circ-2\\sin40^\\circ}{\\sin20^\\circ}$.",
+      "$\\sqrt3\\cos20^\\circ=2\\sin60^\\circ\\cos20^\\circ=\\sin80^\\circ+\\sin40^\\circ$.",
+      "Numerator $=\\sin80^\\circ-\\sin40^\\circ=2\\cos60^\\circ\\sin20^\\circ=\\sin20^\\circ$.",
+      "<b>Answer:</b> $\\dfrac{\\sin20^\\circ}{\\sin20^\\circ}=1$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "triangle",
+   "title": "Trigonometric Functions of Angles of a Triangle",
+   "notes": "<h4>When $A+B+C=\\pi$</h4>\n<ul><li>$\\tan A+\\tan B+\\tan C=\\tan A\\tan B\\tan C$.</li>\n<li>$\\tan\\dfrac A2\\tan\\dfrac B2+\\tan\\dfrac B2\\tan\\dfrac C2+\\tan\\dfrac C2\\tan\\dfrac A2=1$.</li>\n<li>$\\sin2A+\\sin2B+\\sin2C=4\\sin A\\sin B\\sin C$.</li>\n<li>$\\cos^2A+\\cos^2B+\\cos^2C=1-2\\cos A\\cos B\\cos C$.</li>\n<li>$\\sin(A+B)=\\sin C$, $\\ \\cos(A+B)=-\\cos C$, $\\ \\sin\\dfrac{A+B}{2}=\\cos\\dfrac C2$.</li></ul>",
+   "formulas": [
+    [
+     "Tan identity",
+     "\\tan A+\\tan B+\\tan C=\\tan A\\tan B\\tan C"
+    ],
+    [
+     "Half-angle identity",
+     "\\sum\\tan\\dfrac A2\\tan\\dfrac B2=1"
+    ],
+    [
+     "sin 2A sum",
+     "\\sum\\sin2A=4\\sin A\\sin B\\sin C"
+    ]
+   ],
+   "tip": "In a triangle, always rewrite one angle as $\\pi$ minus the other two — then use the compound-angle formulas.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 14 May (E)",
+     "q": "In $\\Delta ABC$, $\\angle C=\\dfrac{2\\pi}{3}$. Then the value of $\\cos^2A+\\cos^2B-\\cos A\\cos B$ is",
+     "o": [
+      "$1$",
+      "$\\dfrac34$",
+      "$\\dfrac32$",
+      "$\\dfrac12$"
+     ],
+     "a": 1,
+     "exp": [
+      "$A+B=\\pi-\\dfrac{2\\pi}{3}=\\dfrac{\\pi}{3}$, so $\\cos(A+B)=\\dfrac12$.",
+      "$\\cos^2A+\\cos^2B=1+\\cos(A+B)\\cos(A-B)$ (from $\\cos^2A-\\sin^2B=\\cos(A+B)\\cos(A-B)$).",
+      "$\\cos A\\cos B=\\dfrac12[\\cos(A+B)+\\cos(A-B)]$. Put $\\cos(A+B)=\\dfrac12$: $\\ 1+\\dfrac12\\cos(A-B)-\\dfrac14-\\dfrac12\\cos(A-B)$.",
+      "<b>Answer:</b> $\\dfrac34$ (check with $A=B=30^\\circ$: $\\dfrac34+\\dfrac34-\\dfrac34$)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 15 Oct (E)",
+     "q": "If $A+B+C=180^\\circ$, then the value of $\\tan\\dfrac A2\\tan\\dfrac B2+\\tan\\dfrac B2\\tan\\dfrac C2+\\tan\\dfrac C2\\tan\\dfrac A2$ is",
+     "o": [
+      "$\\tan\\dfrac A2\\tan\\dfrac B2\\tan\\dfrac C2$",
+      "$2$",
+      "$1$",
+      "$0$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\dfrac{A+B}{2}=90^\\circ-\\dfrac C2$, so $\\tan\\dfrac{A+B}{2}=\\cot\\dfrac C2=\\dfrac{1}{\\tan\\frac C2}$.",
+      "$\\dfrac{\\tan\\frac A2+\\tan\\frac B2}{1-\\tan\\frac A2\\tan\\frac B2}=\\dfrac1{\\tan\\frac C2}$.",
+      "Cross-multiply: $\\tan\\dfrac C2\\left(\\tan\\dfrac A2+\\tan\\dfrac B2\\right)=1-\\tan\\dfrac A2\\tan\\dfrac B2$.",
+      "<b>Answer:</b> rearranging, the sum equals $1$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "In $\\Delta ABC$, if $\\tan A=1$ and $\\tan B=2$, then $\\tan C=$",
+     "o": [
+      "$1$",
+      "$-3$",
+      "$\\dfrac13$",
+      "$3$"
+     ],
+     "a": 3,
+     "exp": [
+      "$C=\\pi-(A+B)$, so $\\tan C=-\\tan(A+B)$.",
+      "$\\tan(A+B)=\\dfrac{1+2}{1-1\\cdot2}=\\dfrac{3}{-1}=-3$.",
+      "$\\tan C=-(-3)$.",
+      "<b>Answer:</b> $3$ (check: $1+2+3=1\\cdot2\\cdot3$)."
+     ]
+    }
+   ]
+  }
+ ]
+}

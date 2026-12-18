@@ -1,0 +1,389 @@
+{
+ "chapter": "Determinants and Matrices",
+ "math": true,
+ "total": 16,
+ "topics": [
+  {
+   "id": "value",
+   "title": "Value of a Determinant",
+   "notes": "<h4>Order 2</h4>\n<p>$\\begin{vmatrix}a&b\\\\c&d\\end{vmatrix}=ad-bc$ — “down-right minus up-right”.</p>\n<h4>Order 3 (expand along the first row)</h4>\n<p>$\\begin{vmatrix}a_1&b_1&c_1\\\\a_2&b_2&c_2\\\\a_3&b_3&c_3\\end{vmatrix}=a_1(b_2c_3-b_3c_2)-b_1(a_2c_3-a_3c_2)+c_1(a_2b_3-a_3b_2)$</p>\n<p>Signs go $+\\ -\\ +$ along the row. Expand along the row or column with the most zeros — it saves time.</p>\n<h4>Minor and cofactor</h4>\n<p>Minor $M_{ij}$ = determinant left after deleting row $i$ and column $j$. Cofactor $C_{ij}=(-1)^{i+j}M_{ij}$.</p>",
+   "formulas": [
+    [
+     "Order 2",
+     "\\begin{vmatrix}a&b\\\\c&d\\end{vmatrix}=ad-bc"
+    ],
+    [
+     "Cofactor",
+     "C_{ij}=(-1)^{i+j}M_{ij}"
+    ],
+    [
+     "Expansion",
+     "\\Delta=a_{11}C_{11}+a_{12}C_{12}+a_{13}C_{13}"
+    ]
+   ],
+   "tip": "Before expanding, look for the row or column with most zeros. Triangular determinant = product of the diagonal.",
+   "qs": [
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The value of $\\begin{vmatrix}2&-3\\\\5&4\\end{vmatrix}$ is",
+     "o": [
+      "$-23$",
+      "$-7$",
+      "$7$",
+      "$23$"
+     ],
+     "a": 3,
+     "exp": [
+      "For order 2: $ad-bc$.",
+      "$a=2,\\ b=-3,\\ c=5,\\ d=4$.",
+      "$2\\times4-(-3)\\times5=8+15$.",
+      "<b>Answer:</b> $23$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The value of $\\begin{vmatrix}1&2&3\\\\0&4&5\\\\0&0&6\\end{vmatrix}$ is",
+     "o": [
+      "$11$",
+      "$24$",
+      "$0$",
+      "$6$"
+     ],
+     "a": 1,
+     "exp": [
+      "Expand along the first column — it has two zeros.",
+      "$\\Delta=1\\times\\begin{vmatrix}4&5\\\\0&6\\end{vmatrix}-0+0$.",
+      "$=1\\times(24-0)$. (For a triangular determinant, just multiply the diagonal: $1\\cdot4\\cdot6$.)",
+      "<b>Answer:</b> $24$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "If $\\begin{vmatrix}x&2\\\\8&x\\end{vmatrix}=\\begin{vmatrix}6&2\\\\8&6\\end{vmatrix}$, then $x=$",
+     "o": [
+      "$6$",
+      "$\\pm\\sqrt{20}$",
+      "$\\pm4$",
+      "$\\pm6$"
+     ],
+     "a": 3,
+     "exp": [
+      "Left side: $x^2-16$. Right side: $36-16=20$.",
+      "So $x^2-16=20$.",
+      "$x^2=36$.",
+      "<b>Answer:</b> $x=\\pm6$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The cofactor of the element $4$ in $\\begin{vmatrix}1&2&3\\\\4&5&6\\\\7&8&9\\end{vmatrix}$ is",
+     "o": [
+      "$6$",
+      "$3$",
+      "$-3$",
+      "$-6$"
+     ],
+     "a": 0,
+     "exp": [
+      "The element 4 is in row 2, column 1. Delete that row and column.",
+      "Minor $M_{21}=\\begin{vmatrix}2&3\\\\8&9\\end{vmatrix}=18-24=-6$.",
+      "Cofactor $C_{21}=(-1)^{2+1}M_{21}=-(-6)$.",
+      "<b>Answer:</b> $6$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "properties",
+   "title": "Properties of Determinants",
+   "notes": "<ul><li>Interchanging two rows (or columns) changes the <b>sign</b>.</li>\n<li>Two identical (or proportional) rows ⇒ value is <b>0</b>.</li>\n<li>A common factor of a row can be taken out.</li>\n<li>Adding a multiple of one row to another does <b>not</b> change the value — use $R_1\\to R_1+R_2+R_3$ to create a common factor.</li>\n<li>$|A^T|=|A|$; $\\ |kA|=k^n|A|$ for an $n\\times n$ matrix; $\\ |AB|=|A||B|$.</li></ul>",
+   "formulas": [
+    [
+     "Swap rows",
+     "R_i\\leftrightarrow R_j\\ \\Rightarrow\\ \\Delta\\to-\\Delta"
+    ],
+    [
+     "Scalar multiple",
+     "|kA|=k^n|A|"
+    ],
+    [
+     "Product",
+     "|AB|=|A|\\,|B|"
+    ],
+    [
+     "Transpose",
+     "|A^{T}|=|A|"
+    ]
+   ],
+   "tip": "Columns with sums like $b+c,\\ c+a,\\ a+b$? Add them to another column to create $a+b+c$ — the answer is often $0$.",
+   "qs": [
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The value of $\\begin{vmatrix}1&a&b+c\\\\1&b&c+a\\\\1&c&a+b\\end{vmatrix}$ is",
+     "o": [
+      "$abc$",
+      "$0$",
+      "$1$",
+      "$a+b+c$"
+     ],
+     "a": 1,
+     "exp": [
+      "Apply $C_3\\to C_3+C_2$: the third column becomes $a+b+c$ in every row.",
+      "Take $(a+b+c)$ out: the third column is now all 1's.",
+      "Columns 1 and 3 are now identical, so the determinant is 0.",
+      "<b>Answer:</b> $0$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "If $A$ is a $3\\times3$ matrix with $|A|=4$, then $|2A|=$",
+     "o": [
+      "$64$",
+      "$8$",
+      "$16$",
+      "$32$"
+     ],
+     "a": 3,
+     "exp": [
+      "For an $n\\times n$ matrix, $|kA|=k^n|A|$.",
+      "Here $n=3$, $k=2$.",
+      "$|2A|=2^3\\times4=8\\times4$.",
+      "<b>Answer:</b> $32$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\begin{vmatrix}x+1&x+2&x+3\\\\x+2&x+3&x+4\\\\x+3&x+4&x+5\\end{vmatrix}=$",
+     "o": [
+      "$0$",
+      "$x$",
+      "$1$",
+      "$-2$"
+     ],
+     "a": 0,
+     "exp": [
+      "Apply $R_2\\to R_2-R_1$ and $R_3\\to R_3-R_1$.",
+      "$R_2$ becomes $(1,1,1)$ and $R_3$ becomes $(2,2,2)$.",
+      "$R_3=2R_2$ — two proportional rows.",
+      "<b>Answer:</b> $0$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cramer",
+   "title": "Cramer's Rule and Consistency",
+   "notes": "<h4>Solving 3 equations</h4>\n<p>For $a_1x+b_1y+c_1z=d_1$ etc., let $D$ be the determinant of coefficients and $D_x,D_y,D_z$ the determinants with the $d$-column put in place of the $x$-, $y$-, $z$-column. Then\n$x=\\dfrac{D_x}{D},\\ y=\\dfrac{D_y}{D},\\ z=\\dfrac{D_z}{D}$ (when $D\\ne0$).</p>\n<h4>Consistency</h4>\n<ul><li>$D\\ne0$: unique solution.</li><li>Three lines $a_ix+b_iy+c_i=0$ are <b>concurrent</b> if $\\begin{vmatrix}a_1&b_1&c_1\\\\a_2&b_2&c_2\\\\a_3&b_3&c_3\\end{vmatrix}=0$.</li></ul>",
+   "formulas": [
+    [
+     "Cramer's rule",
+     "x=\\dfrac{D_x}{D},\\ y=\\dfrac{D_y}{D},\\ z=\\dfrac{D_z}{D}"
+    ],
+    [
+     "Concurrency",
+     "\\begin{vmatrix}a_1&b_1&c_1\\\\a_2&b_2&c_2\\\\a_3&b_3&c_3\\end{vmatrix}=0"
+    ]
+   ],
+   "tip": "Concurrency of three lines and consistency of three equations are the same test: coefficient determinant $=0$.",
+   "qs": [
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For the system $x-y+z=4,\\ 2x+y-3z=0,\\ x+y+z=2$, the value of $x$ is",
+     "o": [
+      "$3$",
+      "$-1$",
+      "$1$",
+      "$2$"
+     ],
+     "a": 3,
+     "exp": [
+      "Subtract the first equation from the third: $2y=-2\\Rightarrow y=-1$.",
+      "Then $x+z=3$ and $2x-1-3z=0\\Rightarrow2x-3z=1$.",
+      "From $x=3-z$: $6-2z-3z=1\\Rightarrow z=1$, so $x=2$.",
+      "<b>Answer:</b> $x=2$ (with $y=-1,\\ z=1$)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 7 Aug (E)",
+     "q": "The lines $4x+3y-1=0$, $x-y+5=0$ and $kx+5y-3=0$ are concurrent if $k=$",
+     "o": [
+      "$6$",
+      "$-6$",
+      "$4$",
+      "$5$"
+     ],
+     "a": 0,
+     "exp": [
+      "Concurrent lines: $\\begin{vmatrix}4&3&-1\\\\1&-1&5\\\\k&5&-3\\end{vmatrix}=0$.",
+      "Expand: $4(3-25)-3(-3-5k)+(-1)(5+k)=0$.",
+      "$-88+9+15k-5-k=0\\Rightarrow14k=84$.",
+      "<b>Answer:</b> $k=6$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "If $D=0$ and $D_x\\ne0$ for a system of three linear equations, the system has",
+     "o": [
+      "no solution",
+      "exactly two solutions",
+      "a unique solution",
+      "infinitely many solutions"
+     ],
+     "a": 0,
+     "exp": [
+      "Cramer's rule needs $x=\\dfrac{D_x}{D}$.",
+      "With $D=0$ and $D_x\\ne0$ this would mean dividing a non-zero number by 0.",
+      "No value of $x$ can satisfy it, so the equations are inconsistent.",
+      "<b>Answer:</b> no solution."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "area",
+   "title": "Area of a Triangle and Collinearity",
+   "notes": "<p>Area of the triangle with vertices $(x_1,y_1),(x_2,y_2),(x_3,y_3)$ is\n$\\dfrac12\\left|\\begin{vmatrix}x_1&y_1&1\\\\x_2&y_2&1\\\\x_3&y_3&1\\end{vmatrix}\\right|$.</p>\n<p>The three points are <b>collinear</b> exactly when this determinant is $0$.</p>",
+   "formulas": [
+    [
+     "Area",
+     "\\Delta=\\dfrac12\\left|\\begin{vmatrix}x_1&y_1&1\\\\x_2&y_2&1\\\\x_3&y_3&1\\end{vmatrix}\\right|"
+    ],
+    [
+     "Collinear",
+     "\\begin{vmatrix}x_1&y_1&1\\\\x_2&y_2&1\\\\x_3&y_3&1\\end{vmatrix}=0"
+    ]
+   ],
+   "tip": "Area must be positive — take the absolute value. For an unknown vertex with given area, use $\\pm$.",
+   "qs": [
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The area of the triangle with vertices $(2,3)$, $(-1,0)$ and $(2,-4)$ is",
+     "o": [
+      "$\\dfrac{15}{2}$ sq. units",
+      "$7$ sq. units",
+      "$21$ sq. units",
+      "$\\dfrac{21}{2}$ sq. units"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\Delta=\\dfrac12\\begin{vmatrix}2&3&1\\\\-1&0&1\\\\2&-4&1\\end{vmatrix}$.",
+      "Expand: $2(0+4)-3(-1-2)+1(4-0)=8+9+4=21$.",
+      "Area $=\\dfrac12|21|$.",
+      "<b>Answer:</b> $\\dfrac{21}{2}$ sq. units."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "If the points $(k,2)$, $(1,4)$ and $(3,8)$ are collinear, then $k=$",
+     "o": [
+      "$1$",
+      "$2$",
+      "$-1$",
+      "$0$"
+     ],
+     "a": 3,
+     "exp": [
+      "Collinear ⇒ $\\begin{vmatrix}k&2&1\\\\1&4&1\\\\3&8&1\\end{vmatrix}=0$.",
+      "Expand: $k(4-8)-2(1-3)+1(8-12)=-4k+4-4$.",
+      "So $-4k=0$.",
+      "<b>Answer:</b> $k=0$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "matrices",
+   "title": "Matrices: Types and Algebra",
+   "notes": "<h4>Key words</h4>\n<ul><li>Order $m\\times n$: $m$ rows, $n$ columns. Square matrix: $m=n$.</li>\n<li>Diagonal, scalar, identity ($I$), zero, upper/lower triangular matrices.</li>\n<li>$AB$ exists only when columns of $A$ = rows of $B$. In general $AB\\ne BA$.</li>\n<li>Transpose $A^T$: rows become columns. $(AB)^T=B^TA^T$.</li>\n<li><b>Symmetric:</b> $A^T=A$. <b>Skew-symmetric:</b> $A^T=-A$ (diagonal entries all 0).</li>\n<li>Every square matrix $=\\dfrac12(A+A^T)+\\dfrac12(A-A^T)$ = symmetric + skew-symmetric.</li></ul>",
+   "formulas": [
+    [
+     "Product order",
+     "(m\\times n)(n\\times p)=m\\times p"
+    ],
+    [
+     "Transpose of product",
+     "(AB)^T=B^TA^T"
+    ],
+    [
+     "Symmetric / skew",
+     "A^T=A\\quad/\\quad A^T=-A"
+    ],
+    [
+     "Split",
+     "A=\\dfrac12(A+A^T)+\\dfrac12(A-A^T)"
+    ]
+   ],
+   "tip": "Matrix multiplication is row × column, and $AB\\ne BA$ in general. Check orders first.",
+   "qs": [
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "If $A=\\begin{bmatrix}1&2\\\\3&4\\end{bmatrix}$, then $A^2=$",
+     "o": [
+      "$\\begin{bmatrix}7&15\\\\10&22\\end{bmatrix}$",
+      "$\\begin{bmatrix}5&10\\\\15&20\\end{bmatrix}$",
+      "$\\begin{bmatrix}1&4\\\\9&16\\end{bmatrix}$",
+      "$\\begin{bmatrix}7&10\\\\15&22\\end{bmatrix}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$A^2=A\\cdot A$ — multiply row by column (not entry by entry).",
+      "Row 1: $(1\\cdot1+2\\cdot3,\\ 1\\cdot2+2\\cdot4)=(7,10)$.",
+      "Row 2: $(3\\cdot1+4\\cdot3,\\ 3\\cdot2+4\\cdot4)=(15,22)$.",
+      "<b>Answer:</b> $\\begin{bmatrix}7&10\\\\15&22\\end{bmatrix}$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "If $A=\\begin{bmatrix}0&a&-3\\\\2&0&-1\\\\b&1&0\\end{bmatrix}$ is skew-symmetric, then $a+b=$",
+     "o": [
+      "$1$",
+      "$0$",
+      "$5$",
+      "$-1$"
+     ],
+     "a": 0,
+     "exp": [
+      "Skew-symmetric means $a_{ij}=-a_{ji}$.",
+      "$a_{12}=-a_{21}\\Rightarrow a=-2$.",
+      "$a_{31}=-a_{13}\\Rightarrow b=-(-3)=3$.",
+      "<b>Answer:</b> $a+b=-2+3=1$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "If $A$ is of order $2\\times3$ and $B$ is of order $3\\times4$, then the order of $AB$ is",
+     "o": [
+      "$AB$ is not defined",
+      "$3\\times3$",
+      "$2\\times4$",
+      "$4\\times2$"
+     ],
+     "a": 2,
+     "exp": [
+      "$AB$ exists when columns of $A$ (3) = rows of $B$ (3). ✔",
+      "The result takes the rows of $A$ and the columns of $B$.",
+      "So the order is $2\\times4$.",
+      "<b>Answer:</b> $2\\times4$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "If $A=\\begin{bmatrix}2&3\\\\-1&4\\end{bmatrix}$ and $A+B=\\begin{bmatrix}5&0\\\\2&6\\end{bmatrix}$, then $B=$",
+     "o": [
+      "$\\begin{bmatrix}-3&3\\\\-3&-2\\end{bmatrix}$",
+      "$\\begin{bmatrix}3&-3\\\\3&2\\end{bmatrix}$",
+      "$\\begin{bmatrix}7&3\\\\1&10\\end{bmatrix}$",
+      "$\\begin{bmatrix}3&3\\\\1&2\\end{bmatrix}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$B=(A+B)-A$; subtract entry by entry.",
+      "Row 1: $(5-2,\\ 0-3)=(3,-3)$.",
+      "Row 2: $(2-(-1),\\ 6-4)=(3,2)$.",
+      "<b>Answer:</b> $\\begin{bmatrix}3&-3\\\\3&2\\end{bmatrix}$."
+     ]
+    }
+   ]
+  }
+ ]
+}
