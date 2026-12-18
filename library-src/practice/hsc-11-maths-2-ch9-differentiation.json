@@ -1,0 +1,260 @@
+{
+ "chapter": "Differentiation",
+ "math": true,
+ "total": 11,
+ "topics": [
+  {
+   "id": "first-principle",
+   "title": "Derivative from First Principle",
+   "notes": "<h4>Meaning</h4>\n<p>The derivative is the instant rate of change — the slope of the tangent:\n$\\ f'(x)=\\displaystyle\\lim_{h\\to0}\\dfrac{f(x+h)-f(x)}{h}$.</p>\n<ul><li>At a point: $f'(a)=\\displaystyle\\lim_{h\\to0}\\dfrac{f(a+h)-f(a)}{h}$.</li>\n<li>Many CET limits are really derivatives in disguise — spot the pattern $\\dfrac{f(a+h)-f(a)}{h}$.</li></ul>",
+   "formulas": [
+    [
+     "First principle",
+     "f'(x)=\\lim_{h\\to0}\\dfrac{f(x+h)-f(x)}{h}"
+    ],
+    [
+     "At a point",
+     "f'(a)=\\lim_{x\\to a}\\dfrac{f(x)-f(a)}{x-a}"
+    ]
+   ],
+   "tip": "See $\\dfrac{f(a+h)-f(a)}{h}$ in a limit? It is $f'(a)$ — just differentiate.",
+   "qs": [
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Using the first principle, the derivative of $f(x)=x^2$ is",
+     "o": [
+      "$x^2$",
+      "$2x$",
+      "$2$",
+      "$x$"
+     ],
+     "a": 1,
+     "exp": [
+      "$f(x+h)-f(x)=(x+h)^2-x^2=2xh+h^2$.",
+      "Divide by $h$: $2x+h$.",
+      "Let $h\\to0$: $2x$.",
+      "<b>Answer:</b> $f'(x)=2x$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\displaystyle\\lim_{h\\to0}\\dfrac{\\sqrt{9+h}-3}{h}=$",
+     "o": [
+      "$\\dfrac13$",
+      "$0$",
+      "$6$",
+      "$\\dfrac16$"
+     ],
+     "a": 3,
+     "exp": [
+      "This is $f'(9)$ for $f(x)=\\sqrt x$.",
+      "$f'(x)=\\dfrac{1}{2\\sqrt x}$.",
+      "$f'(9)=\\dfrac{1}{2\\times3}$.",
+      "<b>Answer:</b> $\\dfrac16$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "If $f(x)=x^3$, then $\\displaystyle\\lim_{h\\to0}\\dfrac{f(2+h)-f(2)}{h}=$",
+     "o": [
+      "$12$",
+      "$8$",
+      "$6$",
+      "$4$"
+     ],
+     "a": 0,
+     "exp": [
+      "The limit is exactly $f'(2)$.",
+      "$f'(x)=3x^2$.",
+      "$f'(2)=3\\times4$.",
+      "<b>Answer:</b> $12$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rules",
+   "title": "Rules of Differentiation",
+   "notes": "<ul><li><b>Sum / constant:</b> $(u\\pm v)'=u'\\pm v'$, $\\ (ku)'=ku'$.</li>\n<li><b>Product rule:</b> $(uv)'=uv'+vu'$.</li>\n<li><b>Quotient rule:</b> $\\left(\\dfrac uv\\right)'=\\dfrac{vu'-uv'}{v^2}$ — “bottom × d(top) − top × d(bottom), over bottom squared”.</li>\n<li><b>Chain rule:</b> $\\dfrac{d}{dx}f\\big(g(x)\\big)=f'\\big(g(x)\\big)\\cdot g'(x)$.</li></ul>",
+   "formulas": [
+    [
+     "Product",
+     "(uv)'=uv'+vu'"
+    ],
+    [
+     "Quotient",
+     "\\left(\\dfrac uv\\right)'=\\dfrac{vu'-uv'}{v^2}"
+    ],
+    [
+     "Chain",
+     "\\dfrac{d}{dx}f(g(x))=f'(g(x))\\,g'(x)"
+    ]
+   ],
+   "tip": "Quotient rule order matters: <b>bottom</b> × d(top) − <b>top</b> × d(bottom).",
+   "qs": [
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "If $y=x^2\\sin x$, then $\\dfrac{dy}{dx}=$",
+     "o": [
+      "$x^2\\cos x$",
+      "$2x\\cos x$",
+      "$2x\\sin x-x^2\\cos x$",
+      "$2x\\sin x+x^2\\cos x$"
+     ],
+     "a": 3,
+     "exp": [
+      "Product rule with $u=x^2$, $v=\\sin x$.",
+      "$u'=2x$ and $v'=\\cos x$.",
+      "$uv'+vu'=x^2\\cos x+2x\\sin x$.",
+      "<b>Answer:</b> $2x\\sin x+x^2\\cos x$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "If $y=\\dfrac{x+1}{x-1}$, then $\\dfrac{dy}{dx}=$",
+     "o": [
+      "$\\dfrac{-2}{x-1}$",
+      "$\\dfrac{2}{(x-1)^2}$",
+      "$1$",
+      "$\\dfrac{-2}{(x-1)^2}$"
+     ],
+     "a": 3,
+     "exp": [
+      "Quotient rule: $u=x+1$, $v=x-1$, $u'=v'=1$.",
+      "$\\dfrac{vu'-uv'}{v^2}=\\dfrac{(x-1)-(x+1)}{(x-1)^2}$.",
+      "Top $=-2$.",
+      "<b>Answer:</b> $\\dfrac{-2}{(x-1)^2}$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "If $y=(3x^2+1)^5$, then $\\dfrac{dy}{dx}=$",
+     "o": [
+      "$15x(3x^2+1)^4$",
+      "$6x(3x^2+1)^4$",
+      "$30x(3x^2+1)^4$",
+      "$5(3x^2+1)^4$"
+     ],
+     "a": 2,
+     "exp": [
+      "Chain rule: outer function $u^5$, inner $u=3x^2+1$.",
+      "$\\dfrac{d}{du}u^5=5u^4$ and $\\dfrac{du}{dx}=6x$.",
+      "Multiply: $5(3x^2+1)^4\\times6x$.",
+      "<b>Answer:</b> $30x(3x^2+1)^4$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "If $f(x)=\\sqrt{x}+\\dfrac{1}{\\sqrt x}$, then $f'(1)=$",
+     "o": [
+      "$2$",
+      "$0$",
+      "$1$",
+      "$\\dfrac12$"
+     ],
+     "a": 1,
+     "exp": [
+      "Write $f(x)=x^{1/2}+x^{-1/2}$.",
+      "$f'(x)=\\dfrac12x^{-1/2}-\\dfrac12x^{-3/2}$.",
+      "At $x=1$: $\\dfrac12-\\dfrac12$.",
+      "<b>Answer:</b> $0$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "standard",
+   "title": "Derivatives of Standard Functions",
+   "notes": "<p>$\\dfrac{d}{dx}x^n=nx^{n-1}$, $\\ \\dfrac{d}{dx}e^x=e^x$, $\\ \\dfrac{d}{dx}a^x=a^x\\log a$, $\\ \\dfrac{d}{dx}\\log x=\\dfrac1x$.</p>\n<p>$\\dfrac{d}{dx}\\sin x=\\cos x$, $\\ \\dfrac{d}{dx}\\cos x=-\\sin x$, $\\ \\dfrac{d}{dx}\\tan x=\\sec^2x$,<br>\n$\\dfrac{d}{dx}\\sec x=\\sec x\\tan x$, $\\ \\dfrac{d}{dx}\\operatorname{cosec}x=-\\operatorname{cosec}x\\cot x$, $\\ \\dfrac{d}{dx}\\cot x=-\\operatorname{cosec}^2x$.</p>",
+   "formulas": [
+    [
+     "Power",
+     "\\dfrac{d}{dx}x^n=nx^{n-1}"
+    ],
+    [
+     "Exponential",
+     "\\dfrac{d}{dx}a^x=a^x\\log a"
+    ],
+    [
+     "Log",
+     "\\dfrac{d}{dx}\\log x=\\dfrac1x"
+    ],
+    [
+     "Trig",
+     "(\\sin x)'=\\cos x,\\ \\ (\\tan x)'=\\sec^2x"
+    ]
+   ],
+   "tip": "Signs to remember: every “co-” function ($\\cos$, $\\cot$, $\\operatorname{cosec}$) has a <b>minus</b> sign in its derivative.",
+   "qs": [
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "If $y=e^x\\log x$, then $\\dfrac{dy}{dx}=$",
+     "o": [
+      "$e^x\\left(\\log x+\\dfrac1x\\right)$",
+      "$e^x\\log x$",
+      "$\\dfrac{e^x}{x}$",
+      "$e^x\\left(\\log x-\\dfrac1x\\right)$"
+     ],
+     "a": 0,
+     "exp": [
+      "Product rule: $u=e^x$, $v=\\log x$.",
+      "$u'=e^x$, $v'=\\dfrac1x$.",
+      "$e^x\\cdot\\dfrac1x+\\log x\\cdot e^x$.",
+      "<b>Answer:</b> $e^x\\left(\\log x+\\dfrac1x\\right)$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "If $y=\\sin^2x$, then $\\dfrac{dy}{dx}=$",
+     "o": [
+      "$2\\sin x$",
+      "$\\sin2x$",
+      "$\\cos^2x$",
+      "$2\\cos x$"
+     ],
+     "a": 1,
+     "exp": [
+      "Chain rule: $y=u^2$ with $u=\\sin x$.",
+      "$\\dfrac{dy}{dx}=2\\sin x\\cdot\\cos x$.",
+      "$2\\sin x\\cos x=\\sin2x$.",
+      "<b>Answer:</b> $\\sin2x$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The slope of the tangent to $y=x^3-3x+2$ at $x=2$ is",
+     "o": [
+      "$4$",
+      "$6$",
+      "$12$",
+      "$9$"
+     ],
+     "a": 3,
+     "exp": [
+      "Slope of the tangent $=\\dfrac{dy}{dx}$.",
+      "$\\dfrac{dy}{dx}=3x^2-3$.",
+      "At $x=2$: $12-3$.",
+      "<b>Answer:</b> $9$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "If $y=2^x+x^2$, then $\\dfrac{dy}{dx}$ at $x=1$ is",
+     "o": [
+      "$2\\log2$",
+      "$4$",
+      "$2+\\log2$",
+      "$2\\log2+2$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\dfrac{d}{dx}2^x=2^x\\log2$ and $\\dfrac{d}{dx}x^2=2x$.",
+      "$\\dfrac{dy}{dx}=2^x\\log2+2x$.",
+      "At $x=1$: $2\\log2+2$.",
+      "<b>Answer:</b> $2\\log2+2$."
+     ]
+    }
+   ]
+  }
+ ]
+}

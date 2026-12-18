@@ -1,0 +1,444 @@
+{
+ "chapter": "Functions",
+ "math": true,
+ "total": 21,
+ "topics": [
+  {
+   "id": "domain-range",
+   "title": "Domain and Range",
+   "notes": "<h4>Domain — where the formula makes sense</h4>\n<ul><li>$\\sqrt{u}$ needs $u\\ge0$; $\\ \\dfrac1{\\sqrt u}$ needs $u>0$.</li>\n<li>$\\dfrac pq$ needs $q\\ne0$.</li>\n<li>$\\log u$ needs $u>0$.</li>\n<li>Several conditions together → take the <b>common</b> part (intersection).</li></ul>\n<h4>Range — what values come out</h4>\n<p>Solve $y=f(x)$ for $x$ and see which $y$ give an allowed $x$; or use known bounds like $a^x>0$, $-1\\le\\sin x\\le1$.</p>",
+   "formulas": [
+    [
+     "Square root",
+     "\\sqrt u:\\ u\\ge0"
+    ],
+    [
+     "Log",
+     "\\log u:\\ u>0"
+    ],
+    [
+     "Fraction",
+     "\\dfrac pq:\\ q\\ne0"
+    ]
+   ],
+   "tip": "Write each restriction separately, then take the common part on a number line.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2021 · 22 Sep (M)",
+     "q": "The domain of the function $f(x)=\\sqrt{x-1}+\\sqrt{6-x}$ is",
+     "o": [
+      "$[1,\\infty)$",
+      "$(-\\infty,6)$",
+      "$[1,6]$",
+      "$(1,6)$"
+     ],
+     "a": 2,
+     "exp": [
+      "First root: $x-1\\ge0\\Rightarrow x\\ge1$.",
+      "Second root: $6-x\\ge0\\Rightarrow x\\le6$.",
+      "Both must hold: $1\\le x\\le6$.",
+      "<b>Answer:</b> $[1,6]$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 20 Sep (M)",
+     "q": "The domain of the function $f(x)=\\dfrac{1}{\\sqrt{x+|x|}}$ is",
+     "o": [
+      "$(0,\\infty)$",
+      "$[0,\\infty)$",
+      "$(-\\infty,0)$",
+      "$(-\\infty,\\infty)$"
+     ],
+     "a": 0,
+     "exp": [
+      "We need $x+|x|>0$ (inside a root in the denominator).",
+      "If $x\\le0$: $|x|=-x$, so $x+|x|=0$ — not allowed.",
+      "If $x>0$: $x+|x|=2x>0$ ✔.",
+      "<b>Answer:</b> $(0,\\infty)$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 23 Sep (E)",
+     "q": "The domain of the function $\\log_{10}(x^2-5x+6)$ is",
+     "o": [
+      "$[2,3]$",
+      "$(2,3)$",
+      "$\\mathbb R-\\{2,3\\}$",
+      "$(-\\infty,2)\\cup(3,\\infty)$"
+     ],
+     "a": 3,
+     "exp": [
+      "Log needs $x^2-5x+6>0$.",
+      "Factor: $(x-2)(x-3)>0$.",
+      "A product of two factors is positive when both have the same sign: $x<2$ or $x>3$.",
+      "<b>Answer:</b> $(-\\infty,2)\\cup(3,\\infty)$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 23 Sep (M)",
+     "q": "The range of the function $f(x)=3+2^x+4^x$ is",
+     "o": [
+      "$(3,\\infty)$",
+      "$[3,\\infty)$",
+      "$(-\\infty,\\infty)$",
+      "$(-\\infty,3]$"
+     ],
+     "a": 0,
+     "exp": [
+      "$2^x>0$ and $4^x>0$ for every real $x$, so $f(x)>3$.",
+      "As $x\\to-\\infty$, both tend to 0, so $f(x)$ comes as close to 3 as we like but never equals it.",
+      "As $x\\to\\infty$, $f(x)\\to\\infty$.",
+      "<b>Answer:</b> $(3,\\infty)$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The range of $f(x)=\\dfrac{x}{1+x^2}$, $x\\in\\mathbb R$, is",
+     "o": [
+      "$\\left(-\\dfrac12,\\dfrac12\\right)$",
+      "$[0,1]$",
+      "$[-1,1]$",
+      "$\\left[-\\dfrac12,\\dfrac12\\right]$"
+     ],
+     "a": 3,
+     "exp": [
+      "$y=\\dfrac{x}{1+x^2}\\Rightarrow yx^2-x+y=0$; for real $x$ the discriminant must be $\\ge0$.",
+      "$1-4y^2\\ge0\\Rightarrow y^2\\le\\dfrac14$.",
+      "$y=\\pm\\dfrac12$ are reached at $x=\\pm1$.",
+      "<b>Answer:</b> $\\left[-\\dfrac12,\\dfrac12\\right]$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "composite",
+   "title": "Composite Functions",
+   "notes": "<p>$(f\\circ g)(x)=f\\big(g(x)\\big)$ — do $g$ first, then $f$. In general $f\\circ g\\ne g\\circ f$.</p>\n<ul><li>To find $f$ from $f(g(x))$: put $t=g(x)$, write $x$ in terms of $t$, and substitute.</li>\n<li>If $f(f(x))=x$, then $f$ is its own inverse, and $f(f(f(a)))=f(a)$.</li></ul>",
+   "formulas": [
+    [
+     "Composite",
+     "(f\\circ g)(x)=f\\big(g(x)\\big)"
+    ],
+    [
+     "Self-inverse",
+     "f\\circ f=I\\ \\Rightarrow\\ f^{-1}=f"
+    ]
+   ],
+   "tip": "To find $f$ from $f(g(x))$: call $g(x)=t$, express $x$ through $t$, substitute — then rename $t$ as $x$.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2019 · 2 May (M)",
+     "q": "If $f(x)=3x-2$ and $g(x)=x^2$, then $(f\\circ g)(x)=$",
+     "o": [
+      "$9x^2-2$",
+      "$3x^2+2$",
+      "$3x^2-2$",
+      "$(3x-2)^2$"
+     ],
+     "a": 2,
+     "exp": [
+      "$(f\\circ g)(x)=f\\big(g(x)\\big)=f(x^2)$.",
+      "Replace $x$ by $x^2$ in $f(x)=3x-2$.",
+      "$f(x^2)=3x^2-2$.",
+      "<b>Answer:</b> $3x^2-2$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2019 · 2 May (E)",
+     "q": "If $f(x)=3x+6$, $g(x)=4x+k$ and $(f\\circ g)(x)=(g\\circ f)(x)$, then $k=$",
+     "o": [
+      "$6$",
+      "$18$",
+      "$3$",
+      "$9$"
+     ],
+     "a": 3,
+     "exp": [
+      "$f(g(x))=3(4x+k)+6=12x+3k+6$.",
+      "$g(f(x))=4(3x+6)+k=12x+24+k$.",
+      "Equal: $3k+6=24+k\\Rightarrow2k=18$.",
+      "<b>Answer:</b> $k=9$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (E)",
+     "q": "If $g(x)=1-\\sqrt x$ and $f\\big(g(x)\\big)=5+4\\sqrt x+x$, then the value of $f(6)$ is",
+     "o": [
+      "$46$",
+      "$10$",
+      "$15$",
+      "$5$"
+     ],
+     "a": 1,
+     "exp": [
+      "Let $t=1-\\sqrt x$, so $\\sqrt x=1-t$ and $x=(1-t)^2$.",
+      "$f(t)=5+4(1-t)+(1-t)^2=t^2-6t+10$.",
+      "$f(6)=36-36+10$.",
+      "<b>Answer:</b> $10$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (M)",
+     "q": "If $g(x)=1+\\sqrt x$ and $f\\big(g(x)\\big)=3+2\\sqrt x+x$, then $f(x)=$",
+     "o": [
+      "$2+x^2$",
+      "$1+x^2$",
+      "$1+2x^2$",
+      "$x^2+2x$"
+     ],
+     "a": 0,
+     "exp": [
+      "Let $t=1+\\sqrt x$, so $\\sqrt x=t-1$ and $x=(t-1)^2$.",
+      "$f(t)=3+2(t-1)+(t-1)^2=3+2t-2+t^2-2t+1$.",
+      "The $2t$ terms cancel: $f(t)=t^2+2$.",
+      "<b>Answer:</b> $f(x)=2+x^2$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 14 Oct (E)",
+     "q": "If $f(x)=\\dfrac{3x+4}{5x-7}$, $x\\ne\\dfrac75$ and $g(x)=\\dfrac{7x+4}{5x-3}$, $x\\ne\\dfrac35$, then $(f\\circ g)(x)=$",
+     "o": [
+      "$x$",
+      "$\\dfrac1x$",
+      "$-x$",
+      "$\\dfrac{41}{x}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$f(g)=\\dfrac{3\\frac{7x+4}{5x-3}+4}{5\\frac{7x+4}{5x-3}-7}$; multiply top and bottom by $(5x-3)$.",
+      "Top: $21x+12+20x-12=41x$.",
+      "Bottom: $35x+20-35x+21=41$.",
+      "<b>Answer:</b> $\\dfrac{41x}{41}=x$ ($g$ is the inverse of $f$)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 12 Oct (E)",
+     "q": "If $f(x)=\\dfrac{4x+7}{7x-4}$, $x\\ne\\dfrac47$, then $f\\big(f(f(2))\\big)=$",
+     "o": [
+      "$\\dfrac{15}{4}$",
+      "$\\dfrac23$",
+      "$\\dfrac32$",
+      "$2$"
+     ],
+     "a": 2,
+     "exp": [
+      "Check $f(f(x))$: top $=\\dfrac{4(4x+7)+7(7x-4)}{7x-4}=\\dfrac{65x}{7x-4}$, bottom $=\\dfrac{7(4x+7)-4(7x-4)}{7x-4}=\\dfrac{65}{7x-4}$.",
+      "So $f(f(x))=x$, and $f(f(f(2)))=f(2)$.",
+      "$f(2)=\\dfrac{8+7}{14-4}=\\dfrac{15}{10}$.",
+      "<b>Answer:</b> $\\dfrac32$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 15 Oct (E)",
+     "q": "If $f(x)=2x^2+bx+c$ with $f(0)=3$ and $f(2)=1$, then $(f\\circ f)(1)=$",
+     "o": [
+      "$0$",
+      "$3$",
+      "$1$",
+      "$-2$"
+     ],
+     "a": 1,
+     "exp": [
+      "$f(0)=c=3$. $\\ f(2)=8+2b+3=1\\Rightarrow b=-5$.",
+      "$f(x)=2x^2-5x+3$, so $f(1)=2-5+3=0$.",
+      "$(f\\circ f)(1)=f(0)=3$.",
+      "<b>Answer:</b> $3$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inverse",
+   "title": "Inverse Functions and Functional Equations",
+   "notes": "<h4>Inverse</h4>\n<p>$f^{-1}$ exists when $f$ is one-one and onto. To find it: write $y=f(x)$, solve for $x$, then swap the letters.</p>\n<p>For $f(x)=\\dfrac{ax+b}{cx+d}$: $\\ f^{-1}(x)=\\dfrac{dx-b}{a-cx}$ (swap $a,d$ and change signs of $b,c$). If $d=-a$, $f$ is its own inverse.</p>\n<h4>Functional equations</h4>\n<p>If the equation has $f(x)$ and $f(\\text{something})$, replace $x$ by that something to get a second equation, then solve the two like simultaneous equations.</p>",
+   "formulas": [
+    [
+     "Inverse of (ax+b)/(cx+d)",
+     "f^{-1}(x)=\\dfrac{dx-b}{a-cx}"
+    ],
+    [
+     "Self-inverse test",
+     "d=-a"
+    ]
+   ],
+   "tip": "$f(x)$ and $f(1-x)$ (or $f(\\dfrac1x)$) in one equation → substitute to get a second equation and eliminate.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E)",
+     "q": "If $f(x)=\\dfrac{2x-1}{x+5}$, $x\\ne-5$, then $f^{-1}(x)=$",
+     "o": [
+      "$\\dfrac{5x+1}{2-x}$",
+      "$\\dfrac{x+5}{2x-1}$",
+      "$\\dfrac{5x-1}{2-x}$",
+      "$\\dfrac{2-x}{5x+1}$"
+     ],
+     "a": 0,
+     "exp": [
+      "Let $y=\\dfrac{2x-1}{x+5}$, so $xy+5y=2x-1$.",
+      "Collect $x$: $x(y-2)=-1-5y\\Rightarrow x=\\dfrac{5y+1}{2-y}$.",
+      "Swap $y$ to $x$.",
+      "<b>Answer:</b> $f^{-1}(x)=\\dfrac{5x+1}{2-x}$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 19 Oct (M)",
+     "q": "If $f:\\mathbb R\\to\\mathbb R$ is given by $f(x)=7x+8$, then $f^{-1}(x)=$",
+     "o": [
+      "$7x-8$",
+      "$\\dfrac{x-8}{7}$",
+      "$\\dfrac{1}{7x+8}$",
+      "$\\dfrac{x+8}{7}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$y=7x+8$.",
+      "$x=\\dfrac{y-8}{7}$.",
+      "Swap letters.",
+      "<b>Answer:</b> $f^{-1}(x)=\\dfrac{x-8}{7}$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 16 Oct (M)",
+     "q": "If $f(x)=\\dfrac{2x+3}{3x-2}$, $x\\ne\\dfrac23$, then $(f\\circ f)(x)=$",
+     "o": [
+      "$\\dfrac{2x+3}{3x-2}$",
+      "$x$",
+      "$\\dfrac1x$",
+      "$-x$"
+     ],
+     "a": 1,
+     "exp": [
+      "Here $a=2$, $d=-2$: $d=-a$, so $f$ should be its own inverse.",
+      "Check: $f(f(x))=\\dfrac{2(2x+3)+3(3x-2)}{3(2x+3)-2(3x-2)}$ (after clearing $3x-2$).",
+      "$=\\dfrac{13x}{13}$.",
+      "<b>Answer:</b> $x$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "If $f(x)+2f(1-x)=x^2+5$ for all real $x$, then $f(x)=$",
+     "o": [
+      "$\\dfrac{x^2-2x+5}{3}$",
+      "$\\dfrac{x^2+4x+7}{3}$",
+      "$x^2-4x+7$",
+      "$\\dfrac{x^2-4x+7}{3}$"
+     ],
+     "a": 3,
+     "exp": [
+      "Replace $x$ by $1-x$: $f(1-x)+2f(x)=(1-x)^2+5$.",
+      "Multiply this by 2 and subtract the original: $3f(x)=2\\big[(1-x)^2+5\\big]-(x^2+5)$.",
+      "$=2-4x+2x^2+10-x^2-5=x^2-4x+7$.",
+      "<b>Answer:</b> $f(x)=\\dfrac{x^2-4x+7}{3}$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 4 May (M)",
+     "q": "If $f(x)=\\log_e\\left(\\dfrac{1-x}{1+x}\\right)$, $|x|<1$, then $f(a)+f(b)=$",
+     "o": [
+      "$f(ab)$",
+      "$f\\left(\\dfrac{a+b}{1+ab}\\right)$",
+      "$f(a+b)$",
+      "$f\\left(\\dfrac{a-b}{1-ab}\\right)$"
+     ],
+     "a": 1,
+     "exp": [
+      "$f(a)+f(b)=\\log\\dfrac{(1-a)(1-b)}{(1+a)(1+b)}=\\log\\dfrac{1+ab-(a+b)}{1+ab+(a+b)}$.",
+      "Divide top and bottom by $1+ab$: $\\log\\dfrac{1-\\frac{a+b}{1+ab}}{1+\\frac{a+b}{1+ab}}$.",
+      "That is $f$ evaluated at $\\dfrac{a+b}{1+ab}$.",
+      "<b>Answer:</b> $f\\left(\\dfrac{a+b}{1+ab}\\right)$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 15 Oct (M)",
+     "q": "If $f(x)=x^2-3x+4$ and $f(x)=f(2x+1)$, then $x=$",
+     "o": [
+      "$0$ or $1$",
+      "$-1$ or $\\dfrac23$",
+      "$2$ or $\\dfrac13$",
+      "$1$ or $-\\dfrac23$"
+     ],
+     "a": 1,
+     "exp": [
+      "$f(2x+1)=(2x+1)^2-3(2x+1)+4=4x^2-2x+2$.",
+      "Set equal: $x^2-3x+4=4x^2-2x+2\\Rightarrow3x^2+x-2=0$.",
+      "$(3x-2)(x+1)=0$.",
+      "<b>Answer:</b> $x=\\dfrac23$ or $-1$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "special",
+   "title": "Special Functions: Modulus, Greatest Integer, Fractional Part",
+   "notes": "<ul><li><b>Modulus</b> $|x|$: $x$ if $x\\ge0$, $-x$ if $x<0$.</li>\n<li><b>Greatest integer</b> $[x]$: largest integer $\\le x$. $[2.7]=2$, $[-1.32]=-2$ (not $-1$!).</li>\n<li><b>Fractional part</b> $\\{x\\}=x-[x]$, always $0\\le\\{x\\}<1$. $\\{-0.32\\}=0.68$.</li>\n<li><b>Signum</b> $\\operatorname{sgn}x$: $1,\\ 0,\\ -1$ for $x>0,\\ x=0,\\ x<0$.</li></ul>",
+   "formulas": [
+    [
+     "Greatest integer",
+     "[x]\\le x<[x]+1"
+    ],
+    [
+     "Fractional part",
+     "\\{x\\}=x-[x],\\ \\ 0\\le\\{x\\}<1"
+    ],
+    [
+     "[x + n]",
+     "[x+n]=[x]+n\\ (n\\in\\mathbb Z)"
+    ]
+   ],
+   "tip": "For negative numbers, $[x]$ goes to the <b>more negative</b> integer: $[-1.3]=-2$.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2021 · 21 Sep (M)",
+     "q": "If $f(x)=3[x]+5\\{x+1\\}$, where $[x]$ is the greatest integer function and $\\{x\\}$ the fractional part function, then $f(-1.32)=$",
+     "o": [
+      "$-2.6$",
+      "$-7.4$",
+      "$-4.6$",
+      "$-1.6$"
+     ],
+     "a": 0,
+     "exp": [
+      "$[-1.32]=-2$ (the largest integer not more than $-1.32$).",
+      "$x+1=-0.32$, and $\\{-0.32\\}=-0.32-[-0.32]=-0.32-(-1)=0.68$.",
+      "$f=3(-2)+5(0.68)=-6+3.4$.",
+      "<b>Answer:</b> $-2.6$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The solution set of $[x]^2-5[x]+6=0$, where $[\\cdot]$ is the greatest integer function, is",
+     "o": [
+      "$[2,4)$",
+      "$\\{2,3\\}$",
+      "$(2,4)$",
+      "$[2,3]$"
+     ],
+     "a": 0,
+     "exp": [
+      "Treat $[x]$ as a variable: $([x]-2)([x]-3)=0$, so $[x]=2$ or $[x]=3$.",
+      "$[x]=2\\Rightarrow2\\le x<3$; $\\ [x]=3\\Rightarrow3\\le x<4$.",
+      "Join them: $2\\le x<4$.",
+      "<b>Answer:</b> $[2,4)$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "If $f(x)=|x-2|+|x+3|$, then $f(0)+f(-4)$ equals",
+     "o": [
+      "$12$",
+      "$10$",
+      "$7$",
+      "$5$"
+     ],
+     "a": 0,
+     "exp": [
+      "$f(0)=|-2|+|3|=2+3=5$.",
+      "$f(-4)=|-6|+|-1|=6+1=7$.",
+      "Add them.",
+      "<b>Answer:</b> $12$."
+     ]
+    }
+   ]
+  }
+ ]
+}

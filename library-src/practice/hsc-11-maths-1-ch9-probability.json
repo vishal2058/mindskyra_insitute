@@ -1,0 +1,329 @@
+{
+ "chapter": "Probability",
+ "math": true,
+ "total": 14,
+ "topics": [
+  {
+   "id": "basics",
+   "title": "Sample Space, Events and Odds",
+   "notes": "<h4>Classical probability</h4>\n<p>$P(A)=\\dfrac{\\text{favourable outcomes}}{\\text{total outcomes}}$, always $0\\le P(A)\\le1$, and $P(A')=1-P(A)$.</p>\n<ul><li>One die: 6 outcomes. Two dice: $6\\times6=36$. $n$ coins: $2^n$.</li>\n<li>A pack has 52 cards: 4 suits × 13; 12 face cards (J, Q, K).</li></ul>\n<h4>Odds</h4>\n<p>Odds <b>in favour</b> of $A$ $=a:b$ means $P(A)=\\dfrac{a}{a+b}$. Odds <b>against</b> $A$ $=b:a$.</p>",
+   "formulas": [
+    [
+     "Probability",
+     "P(A)=\\dfrac{n(A)}{n(S)}"
+    ],
+    [
+     "Complement",
+     "P(A')=1-P(A)"
+    ],
+    [
+     "Odds in favour a : b",
+     "P(A)=\\dfrac{a}{a+b}"
+    ]
+   ],
+   "tip": "Odds $a:b$ in favour ⇒ probability $\\dfrac{a}{a+b}$. Always add the two parts of the ratio to get the denominator.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (E)",
+     "q": "The probability that a non-leap year selected at random will contain $53$ Sundays is",
+     "o": [
+      "$\\dfrac{1}{53}$",
+      "$\\dfrac{53}{365}$",
+      "$\\dfrac27$",
+      "$\\dfrac17$"
+     ],
+     "a": 3,
+     "exp": [
+      "A non-leap year has $365=52\\times7+1$ days: 52 full weeks and 1 extra day.",
+      "52 full weeks already give 52 Sundays.",
+      "A 53rd Sunday needs the extra day to be a Sunday — 1 chance out of 7 days.",
+      "<b>Answer:</b> $\\dfrac17$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 9 May (M)",
+     "q": "$A$, $B$, $C$ are three events, one of which must and only one can happen. The odds in favour of $A$ are $4:6$ and the odds against $B$ are $7:3$. The odds against $C$ are",
+     "o": [
+      "$6:4$",
+      "$7:3$",
+      "$4:6$",
+      "$3:7$"
+     ],
+     "a": 1,
+     "exp": [
+      "$P(A)=\\dfrac{4}{4+6}=0.4$; odds against $B$ $7:3$ ⇒ $P(B)=\\dfrac{3}{10}=0.3$.",
+      "Exactly one happens: $P(A)+P(B)+P(C)=1$, so $P(C)=0.3$.",
+      "Odds against $C=P(C'):P(C)=0.7:0.3$.",
+      "<b>Answer:</b> $7:3$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Two fair dice are thrown. The probability that the sum of the numbers is $8$ is",
+     "o": [
+      "$\\dfrac{1}{9}$",
+      "$\\dfrac{7}{36}$",
+      "$\\dfrac{5}{36}$",
+      "$\\dfrac16$"
+     ],
+     "a": 2,
+     "exp": [
+      "Total outcomes $=36$.",
+      "Sum 8: $(2,6),(3,5),(4,4),(5,3),(6,2)$ — 5 outcomes.",
+      "$P=\\dfrac{5}{36}$.",
+      "<b>Answer:</b> $\\dfrac{5}{36}$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Two cards are drawn at random from a pack of 52. The probability that both are kings is",
+     "o": [
+      "$\\dfrac{1}{26}$",
+      "$\\dfrac{1}{169}$",
+      "$\\dfrac{2}{13}$",
+      "$\\dfrac{1}{221}$"
+     ],
+     "a": 3,
+     "exp": [
+      "Total ways $={}^{52}C_2=\\dfrac{52\\times51}{2}=1326$.",
+      "Ways to pick 2 kings from 4: ${}^4C_2=6$.",
+      "$P=\\dfrac{6}{1326}$.",
+      "<b>Answer:</b> $\\dfrac{1}{221}$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "addition",
+   "title": "Addition Theorem",
+   "notes": "<ul><li>$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$.</li>\n<li>Mutually exclusive ($A\\cap B=\\varnothing$): $P(A\\cup B)=P(A)+P(B)$.</li>\n<li>Three events: $P(A\\cup B\\cup C)=\\sum P(A)-\\sum P(A\\cap B)+P(A\\cap B\\cap C)$.</li>\n<li>Exactly one of $A,B$: $P(A)+P(B)-2P(A\\cap B)$.</li></ul>",
+   "formulas": [
+    [
+     "Addition theorem",
+     "P(A\\cup B)=P(A)+P(B)-P(A\\cap B)"
+    ],
+    [
+     "Exactly one",
+     "P(A)+P(B)-2P(A\\cap B)"
+    ],
+    [
+     "Neither",
+     "1-P(A\\cup B)"
+    ]
+   ],
+   "tip": "“A or B” means $A\\cup B$ — never forget to subtract the overlap $A\\cap B$.",
+   "qs": [
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "If $P(A)=0.5$, $P(B)=0.4$ and $P(A\\cap B)=0.2$, then $P(A\\cup B)=$",
+     "o": [
+      "$0.7$",
+      "$0.5$",
+      "$0.9$",
+      "$0.2$"
+     ],
+     "a": 0,
+     "exp": [
+      "Use $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$.",
+      "$=0.5+0.4-0.2$.",
+      "$=0.7$.",
+      "<b>Answer:</b> $0.7$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A number is chosen from $1$ to $20$. The probability that it is divisible by $3$ or $5$ is",
+     "o": [
+      "$\\dfrac{2}{5}$",
+      "$\\dfrac{1}{2}$",
+      "$\\dfrac{9}{20}$",
+      "$\\dfrac{11}{20}$"
+     ],
+     "a": 2,
+     "exp": [
+      "Divisible by 3: $3,6,\\ldots,18$ → 6 numbers. By 5: $5,10,15,20$ → 4 numbers.",
+      "By both (by 15): just $15$ → 1 number.",
+      "$n(A\\cup B)=6+4-1=9$.",
+      "<b>Answer:</b> $\\dfrac{9}{20}$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "conditional",
+   "title": "Conditional Probability and Independent Events",
+   "notes": "<ul><li>$P(A\\mid B)=\\dfrac{P(A\\cap B)}{P(B)}$ — the chance of $A$ when we know $B$ has happened.</li>\n<li>Multiplication theorem: $P(A\\cap B)=P(A)\\,P(B\\mid A)$.</li>\n<li><b>Independent</b> events: $P(A\\cap B)=P(A)P(B)$. Then $A',B'$ are independent too.</li>\n<li>“At least one” $=1-P(\\text{none})$ — the fastest route.</li></ul>",
+   "formulas": [
+    [
+     "Conditional",
+     "P(A\\mid B)=\\dfrac{P(A\\cap B)}{P(B)}"
+    ],
+    [
+     "Independent",
+     "P(A\\cap B)=P(A)P(B)"
+    ],
+    [
+     "At least one",
+     "1-P(A')P(B')P(C')\\cdots"
+    ]
+   ],
+   "tip": "“At least one” → $1-P(\\text{none})$. “Exactly one/two” → list each case and add.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "A husband and wife appear in an interview for two vacancies. The probability of the husband's selection is $\\dfrac15$ and that of the wife's selection is $\\dfrac17$. The probability that only one of them is selected is",
+     "o": [
+      "$\\dfrac{11}{35}$",
+      "$\\dfrac{1}{35}$",
+      "$\\dfrac27$",
+      "$\\dfrac17$"
+     ],
+     "a": 2,
+     "exp": [
+      "The selections are independent. $P(H)=\\dfrac15,\\ P(H')=\\dfrac45,\\ P(W)=\\dfrac17,\\ P(W')=\\dfrac67$.",
+      "Only husband: $\\dfrac15\\cdot\\dfrac67=\\dfrac6{35}$. Only wife: $\\dfrac45\\cdot\\dfrac17=\\dfrac4{35}$.",
+      "Add: $\\dfrac{6+4}{35}=\\dfrac{10}{35}$.",
+      "<b>Answer:</b> $\\dfrac27$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "Three ships $A$, $B$, $C$ sail from England to India. The odds in favour of their arriving safely are $2:5$, $3:7$ and $6:11$ respectively. The probability that exactly two of them arrive safely is",
+     "o": [
+      "$\\dfrac{12}{119}$",
+      "$\\dfrac{36}{119}$",
+      "$\\dfrac{24}{119}$",
+      "$\\dfrac{18}{595}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$P(A)=\\dfrac27,\\ P(B)=\\dfrac3{10},\\ P(C)=\\dfrac6{17}$; complements $\\dfrac57,\\ \\dfrac7{10},\\ \\dfrac{11}{17}$.",
+      "Exactly two $=\\dfrac27\\cdot\\dfrac3{10}\\cdot\\dfrac{11}{17}+\\dfrac27\\cdot\\dfrac7{10}\\cdot\\dfrac6{17}+\\dfrac57\\cdot\\dfrac3{10}\\cdot\\dfrac6{17}$.",
+      "$=\\dfrac{66+84+90}{1190}=\\dfrac{240}{1190}$.",
+      "<b>Answer:</b> $\\dfrac{24}{119}$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 10 May (E)",
+     "q": "Three ships A, B and C sail from India to Africa. If the odds in favour of the ships reaching safely are $2:5$, $3:7$ and $6:11$ respectively, then the probability of all of them arriving safely is",
+     "o": [
+      "$\\dfrac{11}{34}$",
+      "$\\dfrac{1}{595}$",
+      "$\\dfrac{18}{595}$",
+      "$\\dfrac{196}{217}$"
+     ],
+     "a": 2,
+     "exp": [
+      "Probabilities: $\\dfrac27$, $\\dfrac3{10}$, $\\dfrac6{17}$.",
+      "The ships sail independently, so multiply.",
+      "$\\dfrac27\\cdot\\dfrac3{10}\\cdot\\dfrac6{17}=\\dfrac{36}{1190}$.",
+      "<b>Answer:</b> $\\dfrac{18}{595}$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 9 May (E)",
+     "q": "Four persons can hit a target with probabilities $\\dfrac12,\\ \\dfrac13,\\ \\dfrac14$ and $\\dfrac15$ respectively. If all shoot independently, the probability that the target is hit is",
+     "o": [
+      "$\\dfrac35$",
+      "$\\dfrac45$",
+      "$\\dfrac25$",
+      "$\\dfrac15$"
+     ],
+     "a": 1,
+     "exp": [
+      "Target is hit if at least one hits: use $1-P(\\text{all miss})$.",
+      "$P(\\text{all miss})=\\dfrac12\\cdot\\dfrac23\\cdot\\dfrac34\\cdot\\dfrac45=\\dfrac15$ (it telescopes).",
+      "$1-\\dfrac15$.",
+      "<b>Answer:</b> $\\dfrac45$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "If $P(A)=0.6$, $P(B)=0.5$ and $P(A\\cap B)=0.3$, then $P(A\\mid B)$ is",
+     "o": [
+      "$0.3$",
+      "$0.8$",
+      "$0.6$",
+      "$0.5$"
+     ],
+     "a": 2,
+     "exp": [
+      "$P(A\\mid B)=\\dfrac{P(A\\cap B)}{P(B)}$.",
+      "$=\\dfrac{0.3}{0.5}$.",
+      "$=0.6$ — equal to $P(A)$, so $A$ and $B$ are independent.",
+      "<b>Answer:</b> $0.6$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bayes",
+   "title": "Total Probability and Bayes' Theorem",
+   "notes": "<p>If $E_1,E_2,\\ldots$ are mutually exclusive cases that cover everything, and $A$ is an event:</p>\n<ul><li><b>Total probability:</b> $P(A)=\\sum P(E_i)P(A\\mid E_i)$.</li>\n<li><b>Bayes:</b> $P(E_i\\mid A)=\\dfrac{P(E_i)P(A\\mid E_i)}{\\sum_j P(E_j)P(A\\mid E_j)}$ — “this path ÷ all paths”.</li></ul>\n<p>Draw a small tree: first the cases, then the event on each branch.</p>",
+   "formulas": [
+    [
+     "Total probability",
+     "P(A)=\\sum_i P(E_i)P(A\\mid E_i)"
+    ],
+    [
+     "Bayes' theorem",
+     "P(E_i\\mid A)=\\dfrac{P(E_i)P(A\\mid E_i)}{\\sum_j P(E_j)P(A\\mid E_j)}"
+    ]
+   ],
+   "tip": "Bayes in one line: (probability of the path you want) ÷ (sum of all paths that give the observed result).",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (E)",
+     "q": "Bag A contains $3$ white and $5$ black balls, while bag B contains $4$ white and $3$ black balls. One ball is drawn at random from A and put into B; then a ball is drawn from B. The probability that it is white is",
+     "o": [
+      "$\\dfrac{32}{64}$",
+      "$\\dfrac{35}{64}$",
+      "$\\dfrac{20}{64}$",
+      "$\\dfrac{31}{64}$"
+     ],
+     "a": 1,
+     "exp": [
+      "Case 1: white moved (prob $\\dfrac38$) ⇒ B has 5 W, 3 B ⇒ P(white) $=\\dfrac58$.",
+      "Case 2: black moved (prob $\\dfrac58$) ⇒ B has 4 W, 4 B ⇒ P(white) $=\\dfrac48$.",
+      "Total: $\\dfrac38\\cdot\\dfrac58+\\dfrac58\\cdot\\dfrac48=\\dfrac{15+20}{64}$.",
+      "<b>Answer:</b> $\\dfrac{35}{64}$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "A man is known to speak the truth in $75\\%$ of cases. He throws an unbiased die and reports that it is a six. (When he lies, he still reports a six.) The probability that it is actually a six is",
+     "o": [
+      "$\\dfrac34$",
+      "$\\dfrac18$",
+      "$\\dfrac58$",
+      "$\\dfrac38$"
+     ],
+     "a": 3,
+     "exp": [
+      "Path 1 — six and he tells the truth: $\\dfrac16\\times\\dfrac34=\\dfrac18$.",
+      "Path 2 — not six and he lies (reports six): $\\dfrac56\\times\\dfrac14=\\dfrac5{24}$.",
+      "Bayes: $\\dfrac{1/8}{1/8+5/24}=\\dfrac{3/24}{8/24}$.",
+      "<b>Answer:</b> $\\dfrac38$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Factory A makes $60\\%$ of the bulbs and factory B $40\\%$. $2\\%$ of A's and $3\\%$ of B's bulbs are defective. A bulb picked at random is defective. The probability that it came from A is",
+     "o": [
+      "$\\dfrac{1}{3}$",
+      "$\\dfrac25$",
+      "$\\dfrac35$",
+      "$\\dfrac12$"
+     ],
+     "a": 3,
+     "exp": [
+      "Path A: $0.6\\times0.02=0.012$.",
+      "Path B: $0.4\\times0.03=0.012$.",
+      "$P(A\\mid\\text{defective})=\\dfrac{0.012}{0.012+0.012}$.",
+      "<b>Answer:</b> $\\dfrac12$."
+     ]
+    }
+   ]
+  }
+ ]
+}

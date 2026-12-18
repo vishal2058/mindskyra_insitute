@@ -1,0 +1,397 @@
+{
+ "chapter": "Limits",
+ "math": true,
+ "total": 18,
+ "topics": [
+  {
+   "id": "algebraic",
+   "title": "Algebraic Limits",
+   "notes": "<h4>First try direct substitution</h4>\n<p>If you get a number, that is the limit. If you get $\\dfrac00$, simplify first:</p>\n<ul><li><b>Factorize</b> and cancel the common factor.</li>\n<li><b>Rationalize</b> (multiply by the conjugate) when there are square roots.</li>\n<li>Standard result: $\\displaystyle\\lim_{x\\to a}\\dfrac{x^n-a^n}{x-a}=na^{n-1}$.</li>\n<li>If $\\displaystyle\\lim_{x\\to a}\\dfrac{p(x)}{x-a}$ is finite, then $p(a)=0$ and the limit equals $p'(a)$.</li></ul>",
+   "formulas": [
+    [
+     "Standard limit",
+     "\\lim_{x\\to a}\\dfrac{x^n-a^n}{x-a}=na^{n-1}"
+    ],
+    [
+     "0/0 with a polynomial",
+     "\\lim_{x\\to a}\\dfrac{p(x)}{x-a}=p'(a)\\ \\text{when }p(a)=0"
+    ]
+   ],
+   "tip": "$\\dfrac00$ with roots → rationalize. $\\dfrac00$ with polynomials → factorize, or use $p'(a)$.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2023 · 13 May (M)",
+     "q": "If $f(x)=3x^{10}-7x^8+5x^6-21x^3+3x^2-7$, then $\\displaystyle\\lim_{\\alpha\\to0}\\dfrac{f(1-\\alpha)-f(1)}{\\alpha^3+3\\alpha}=$",
+     "o": [
+      "$-\\dfrac{53}{3}$",
+      "$\\dfrac{53}{3}$",
+      "$-\\dfrac{55}{3}$",
+      "$\\dfrac{55}{3}$"
+     ],
+     "a": 1,
+     "exp": [
+      "Write it as $\\dfrac{f(1-\\alpha)-f(1)}{-\\alpha}\\cdot\\dfrac{-1}{\\alpha^2+3}$.",
+      "The first fraction tends to $f'(1)$; the second tends to $-\\dfrac13$.",
+      "$f'(x)=30x^9-56x^7+30x^5-63x^2+6x$, so $f'(1)=30-56+30-63+6=-53$.",
+      "<b>Answer:</b> $-53\\times\\left(-\\dfrac13\\right)=\\dfrac{53}{3}$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 6 Aug (E)",
+     "q": "If $\\displaystyle\\lim_{x\\to1}\\dfrac{x^2-ax+b}{x-1}=5$, then $(a,b)=$",
+     "o": [
+      "$(-3,-4)$",
+      "$(3,-4)$",
+      "$(3,4)$",
+      "$(-3,4)$"
+     ],
+     "a": 0,
+     "exp": [
+      "The bottom is 0 at $x=1$, so the top must be 0 too: $1-a+b=0$.",
+      "Then the limit equals the derivative of the top at $x=1$: $2(1)-a=5\\Rightarrow a=-3$.",
+      "$b=a-1=-4$.",
+      "<b>Answer:</b> $a=-3$, $b=-4$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 10 May (E)",
+     "q": "$\\displaystyle\\lim_{x\\to a}\\dfrac{\\sqrt{a+2x}-\\sqrt{3x}}{\\sqrt{3a+x}-2\\sqrt x}=$",
+     "o": [
+      "$\\dfrac{3\\sqrt3}{2}$",
+      "$\\dfrac{2}{\\sqrt3}$",
+      "$\\dfrac{1}{3}$",
+      "$\\dfrac{2}{3\\sqrt3}$"
+     ],
+     "a": 3,
+     "exp": [
+      "Rationalize top and bottom: top $=\\dfrac{a-x}{\\sqrt{a+2x}+\\sqrt{3x}}$, bottom $=\\dfrac{3(a-x)}{\\sqrt{3a+x}+2\\sqrt x}$.",
+      "Cancel $(a-x)$: $\\dfrac{\\sqrt{3a+x}+2\\sqrt x}{3(\\sqrt{a+2x}+\\sqrt{3x})}$.",
+      "Put $x=a$: $\\dfrac{2\\sqrt a+2\\sqrt a}{3(\\sqrt{3a}+\\sqrt{3a})}=\\dfrac{4\\sqrt a}{6\\sqrt3\\sqrt a}$.",
+      "<b>Answer:</b> $\\dfrac{2}{3\\sqrt3}$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\displaystyle\\lim_{x\\to2}\\dfrac{x^5-32}{x-2}=$",
+     "o": [
+      "$40$",
+      "$16$",
+      "$32$",
+      "$80$"
+     ],
+     "a": 3,
+     "exp": [
+      "This is $\\dfrac{x^n-a^n}{x-a}$ with $n=5$, $a=2$.",
+      "Limit $=na^{n-1}=5\\times2^4$.",
+      "$=5\\times16$.",
+      "<b>Answer:</b> $80$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\displaystyle\\lim_{x\\to3}\\dfrac{x^2-9}{x^2-5x+6}=$",
+     "o": [
+      "$3$",
+      "$0$",
+      "$\\dfrac{6}{5}$",
+      "$6$"
+     ],
+     "a": 3,
+     "exp": [
+      "Direct substitution gives $\\dfrac00$, so factorize.",
+      "$\\dfrac{(x-3)(x+3)}{(x-3)(x-2)}=\\dfrac{x+3}{x-2}$ for $x\\ne3$.",
+      "Put $x=3$: $\\dfrac{6}{1}$.",
+      "<b>Answer:</b> $6$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "infinity",
+   "title": "Limits at Infinity",
+   "notes": "<ul><li>For a ratio of polynomials, divide top and bottom by the highest power of $x$. Equal degrees → ratio of leading coefficients; top smaller → $0$.</li>\n<li>For $\\infty-\\infty$ forms with roots, rationalize first.</li>\n<li>$\\displaystyle\\lim_{x\\to\\infty}\\left(1+\\dfrac ax\\right)^{bx}=e^{ab}$.</li></ul>",
+   "formulas": [
+    [
+     "Equal degrees",
+     "\\lim_{x\\to\\infty}\\dfrac{a_0x^n+\\cdots}{b_0x^n+\\cdots}=\\dfrac{a_0}{b_0}"
+    ],
+    [
+     "Exponential limit",
+     "\\lim_{x\\to\\infty}\\left(1+\\dfrac ax\\right)^{bx}=e^{ab}"
+    ]
+   ],
+   "tip": "At infinity, only the highest powers matter — divide everything by them.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2022 · 6 Aug (M)",
+     "q": "$\\displaystyle\\lim_{n\\to\\infty}n\\left(\\sqrt{n^2+9}-n\\right)=$",
+     "o": [
+      "$9$",
+      "$\\dfrac92$",
+      "$\\infty$",
+      "$0$"
+     ],
+     "a": 1,
+     "exp": [
+      "Rationalize: $\\sqrt{n^2+9}-n=\\dfrac{9}{\\sqrt{n^2+9}+n}$.",
+      "So the expression is $\\dfrac{9n}{\\sqrt{n^2+9}+n}$; divide top and bottom by $n$: $\\dfrac{9}{\\sqrt{1+9/n^2}+1}$.",
+      "As $n\\to\\infty$: $\\dfrac{9}{1+1}$.",
+      "<b>Answer:</b> $\\dfrac92$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\displaystyle\\lim_{x\\to\\infty}\\dfrac{3x^2+5x-1}{6x^2-x+4}=$",
+     "o": [
+      "$-\\dfrac14$",
+      "$\\infty$",
+      "$\\dfrac12$",
+      "$\\dfrac{1}{4}$"
+     ],
+     "a": 2,
+     "exp": [
+      "Same degree (2) on top and bottom.",
+      "Divide by $x^2$: $\\dfrac{3+5/x-1/x^2}{6-1/x+4/x^2}$.",
+      "As $x\\to\\infty$ the small terms vanish: $\\dfrac36$.",
+      "<b>Answer:</b> $\\dfrac12$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\displaystyle\\lim_{x\\to\\infty}\\left(1+\\dfrac2x\\right)^{3x}=$",
+     "o": [
+      "$e^6$",
+      "$e^{3/2}$",
+      "$e^{2/3}$",
+      "$1$"
+     ],
+     "a": 0,
+     "exp": [
+      "Use $\\displaystyle\\lim_{x\\to\\infty}\\left(1+\\dfrac ax\\right)^{bx}=e^{ab}$.",
+      "Here $a=2$, $b=3$.",
+      "$e^{2\\times3}$.",
+      "<b>Answer:</b> $e^6$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trig",
+   "title": "Trigonometric Limits",
+   "notes": "<h4>Key results ($x$ in radians)</h4>\n<p>$\\displaystyle\\lim_{x\\to0}\\dfrac{\\sin x}{x}=1,\\quad\\lim_{x\\to0}\\dfrac{\\tan x}{x}=1,\\quad\\lim_{x\\to0}\\dfrac{1-\\cos x}{x^2}=\\dfrac12$.</p>\n<h4>Quick replacements near $x=0$</h4>\n<p>$\\sin ax\\approx ax$, $\\ \\tan ax\\approx ax$, $\\ 1-\\cos ax\\approx\\dfrac{a^2x^2}{2}$ (use them only in products/quotients).</p>\n<p>If $x\\to a\\ne0$, put $x=a+h$ and let $h\\to0$.</p>",
+   "formulas": [
+    [
+     "sin x / x",
+     "\\lim_{x\\to0}\\dfrac{\\sin x}{x}=1"
+    ],
+    [
+     "tan x / x",
+     "\\lim_{x\\to0}\\dfrac{\\tan x}{x}=1"
+    ],
+    [
+     "1 − cos x",
+     "\\lim_{x\\to0}\\dfrac{1-\\cos x}{x^2}=\\dfrac12"
+    ]
+   ],
+   "tip": "Near 0, swap $\\sin ax\\to ax$, $\\tan ax\\to ax$, $1-\\cos ax\\to\\dfrac{a^2x^2}{2}$ — but only inside products and quotients.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2024 · 4 May (M)",
+     "q": "$\\displaystyle\\lim_{x\\to0}\\dfrac{(1-\\cos2x)(3+\\cos x)}{x\\tan4x}=$",
+     "o": [
+      "$2$",
+      "$1$",
+      "$\\dfrac12$",
+      "$4$"
+     ],
+     "a": 0,
+     "exp": [
+      "$1-\\cos2x\\approx\\dfrac{(2x)^2}{2}=2x^2$.",
+      "$3+\\cos x\\to3+1=4$, and $x\\tan4x\\approx x\\cdot4x=4x^2$.",
+      "Limit $=\\dfrac{2x^2\\times4}{4x^2}$.",
+      "<b>Answer:</b> $2$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (E)",
+     "q": "$\\displaystyle\\lim_{x\\to0}\\dfrac{1-\\cos(1-\\cos x)}{x^4}=$",
+     "o": [
+      "$\\dfrac14$",
+      "$1$",
+      "$\\dfrac12$",
+      "$\\dfrac18$"
+     ],
+     "a": 3,
+     "exp": [
+      "Let $u=1-\\cos x\\approx\\dfrac{x^2}{2}$; then $1-\\cos u\\approx\\dfrac{u^2}{2}$.",
+      "$\\dfrac{u^2}{2}\\approx\\dfrac12\\left(\\dfrac{x^2}{2}\\right)^2=\\dfrac{x^4}{8}$.",
+      "Divide by $x^4$.",
+      "<b>Answer:</b> $\\dfrac18$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (E)",
+     "q": "$\\displaystyle\\lim_{x\\to0}\\dfrac{\\sqrt{1+x\\sin x}-\\sqrt{\\cos x}}{\\tan^2\\frac x2}=$",
+     "o": [
+      "$1$",
+      "$2$",
+      "$-1$",
+      "$3$"
+     ],
+     "a": 3,
+     "exp": [
+      "Rationalize: numerator $=\\dfrac{1+x\\sin x-\\cos x}{\\sqrt{1+x\\sin x}+\\sqrt{\\cos x}}$; the new denominator tends to $2$.",
+      "$x\\sin x\\approx x^2$ and $1-\\cos x\\approx\\dfrac{x^2}{2}$, so the top $\\approx\\dfrac{3x^2}{2}$.",
+      "$\\tan^2\\dfrac x2\\approx\\dfrac{x^2}{4}$. Limit $=\\dfrac12\\cdot\\dfrac{3x^2/2}{x^2/4}=\\dfrac12\\cdot6$.",
+      "<b>Answer:</b> $3$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 5 Aug (M)",
+     "q": "$\\displaystyle\\lim_{x\\to0}\\dfrac{\\sin^2x}{\\sqrt2-\\sqrt{1+\\cos x}}=$",
+     "o": [
+      "$2\\sqrt2$",
+      "$\\sqrt2$",
+      "$\\dfrac{1}{4\\sqrt2}$",
+      "$4\\sqrt2$"
+     ],
+     "a": 3,
+     "exp": [
+      "Rationalize the bottom: $\\sqrt2-\\sqrt{1+\\cos x}=\\dfrac{2-(1+\\cos x)}{\\sqrt2+\\sqrt{1+\\cos x}}=\\dfrac{1-\\cos x}{\\sqrt2+\\sqrt{1+\\cos x}}$.",
+      "Near 0: $1-\\cos x\\approx\\dfrac{x^2}{2}$ and $\\sqrt2+\\sqrt{1+\\cos x}\\to2\\sqrt2$, so bottom $\\approx\\dfrac{x^2}{4\\sqrt2}$.",
+      "$\\sin^2x\\approx x^2$.",
+      "<b>Answer:</b> $\\dfrac{x^2}{x^2/(4\\sqrt2)}=4\\sqrt2$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (E)",
+     "q": "$\\displaystyle\\lim_{x\\to0}\\dfrac{x\\cot4x}{\\sin^2x\\cot^22x}=$",
+     "o": [
+      "$\\dfrac12$",
+      "$1$",
+      "$4$",
+      "$2$"
+     ],
+     "a": 1,
+     "exp": [
+      "Write cot as $\\dfrac{1}{\\tan}$: expression $=\\dfrac{x\\tan^22x}{\\sin^2x\\tan4x}$.",
+      "Near 0: $\\tan^22x\\approx4x^2$, $\\sin^2x\\approx x^2$, $\\tan4x\\approx4x$.",
+      "$\\dfrac{x\\cdot4x^2}{x^2\\cdot4x}$.",
+      "<b>Answer:</b> $1$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 9 May (M)",
+     "q": "$\\displaystyle\\lim_{x\\to\\frac{\\pi}{2}}\\dfrac{\\cot x-\\cos x}{(\\pi-2x)^3}=$",
+     "o": [
+      "$\\dfrac18$",
+      "$\\dfrac1{16}$",
+      "$\\dfrac14$",
+      "$\\dfrac1{24}$"
+     ],
+     "a": 1,
+     "exp": [
+      "Put $x=\\dfrac\\pi2-h$: $\\cot x=\\tan h$, $\\cos x=\\sin h$, and $\\pi-2x=2h$.",
+      "Expression $=\\dfrac{\\tan h-\\sin h}{8h^3}=\\dfrac{\\tan h(1-\\cos h)}{8h^3}$.",
+      "Near 0: $\\tan h\\approx h$, $1-\\cos h\\approx\\dfrac{h^2}{2}$ ⇒ $\\dfrac{h\\cdot h^2/2}{8h^3}$.",
+      "<b>Answer:</b> $\\dfrac1{16}$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exp-log",
+   "title": "Exponential and Logarithmic Limits",
+   "notes": "<p>$\\displaystyle\\lim_{x\\to0}\\dfrac{e^x-1}{x}=1,\\quad\\lim_{x\\to0}\\dfrac{a^x-1}{x}=\\log a,\\quad\\lim_{x\\to0}\\dfrac{\\log(1+x)}{x}=1,\\quad\\lim_{x\\to0}(1+x)^{1/x}=e$.</p>\n<ul><li>Near 0: $e^{ax}-1\\approx ax$, $\\ a^x-1\\approx x\\log a$, $\\ \\log(1+ax)\\approx ax$.</li>\n<li>Expressions like $a^x b^x-a^x-b^x+1$ factor as $(a^x-1)(b^x-1)$.</li>\n<li>For second-order cancellations use $\\log(1+x)\\approx x-\\dfrac{x^2}{2}$ and $e^x\\approx1+x+\\dfrac{x^2}{2}$.</li></ul>",
+   "formulas": [
+    [
+     "e^x − 1",
+     "\\lim_{x\\to0}\\dfrac{e^x-1}{x}=1"
+    ],
+    [
+     "a^x − 1",
+     "\\lim_{x\\to0}\\dfrac{a^x-1}{x}=\\log a"
+    ],
+    [
+     "log(1+x)",
+     "\\lim_{x\\to0}\\dfrac{\\log(1+x)}{x}=1"
+    ],
+    [
+     "1^∞ form",
+     "\\lim_{x\\to0}(1+x)^{1/x}=e"
+    ]
+   ],
+   "tip": "See $a^xb^x-a^x-b^x+1$? Factor it as $(a^x-1)(b^x-1)$ — each factor is about $x\\log a$, $x\\log b$.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (E)",
+     "q": "$\\displaystyle\\lim_{x\\to0}\\dfrac{e^{x^2}-\\cos3x}{\\sin x\\,\\log(1+2x)}=$",
+     "o": [
+      "$-\\dfrac32$",
+      "$\\dfrac{11}{4}$",
+      "$\\dfrac{11}{2}$",
+      "$\\dfrac32$"
+     ],
+     "a": 1,
+     "exp": [
+      "Split the top: $(e^{x^2}-1)+(1-\\cos3x)\\approx x^2+\\dfrac{9x^2}{2}=\\dfrac{11x^2}{2}$.",
+      "Bottom: $\\sin x\\approx x$ and $\\log(1+2x)\\approx2x$, so bottom $\\approx2x^2$.",
+      "$\\dfrac{11x^2/2}{2x^2}$.",
+      "<b>Answer:</b> $\\dfrac{11}{4}$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "$\\displaystyle\\lim_{h\\to0}\\dfrac{\\log_e(1+2h)-2\\log_e(1+h)}{h^2}=$",
+     "o": [
+      "$-1$",
+      "$1$",
+      "$2$",
+      "$0$"
+     ],
+     "a": 0,
+     "exp": [
+      "Use $\\log(1+u)\\approx u-\\dfrac{u^2}{2}$ (first-order terms will cancel).",
+      "$\\log(1+2h)\\approx2h-2h^2$ and $2\\log(1+h)\\approx2h-h^2$.",
+      "Difference $\\approx-h^2$; divide by $h^2$.",
+      "<b>Answer:</b> $-1$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 5 Aug (E)",
+     "q": "$\\displaystyle\\lim_{x\\to0}\\dfrac{27^x-9^x-3^x+1}{\\sqrt5-\\sqrt{4+\\cos x}}=$",
+     "o": [
+      "$8\\sqrt5\\log3$",
+      "$2\\sqrt5(\\log3)^2$",
+      "$8\\sqrt5(\\log3)^2$",
+      "$4\\sqrt5(\\log3)^2$"
+     ],
+     "a": 2,
+     "exp": [
+      "Top: $9^x\\cdot3^x-9^x-3^x+1=(9^x-1)(3^x-1)\\approx x\\log9\\cdot x\\log3=2x^2(\\log3)^2$.",
+      "Bottom: rationalize — $\\dfrac{5-(4+\\cos x)}{\\sqrt5+\\sqrt{4+\\cos x}}=\\dfrac{1-\\cos x}{\\sqrt5+\\sqrt{4+\\cos x}}\\approx\\dfrac{x^2/2}{2\\sqrt5}=\\dfrac{x^2}{4\\sqrt5}$.",
+      "Ratio: $2(\\log3)^2\\times4\\sqrt5$.",
+      "<b>Answer:</b> $8\\sqrt5(\\log3)^2$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\displaystyle\\lim_{x\\to0}\\dfrac{5^x-3^x}{x}=$",
+     "o": [
+      "$\\log\\dfrac53$",
+      "$\\dfrac53$",
+      "$2$",
+      "$\\log15$"
+     ],
+     "a": 0,
+     "exp": [
+      "Write as $\\dfrac{5^x-1}{x}-\\dfrac{3^x-1}{x}$.",
+      "Each tends to $\\log5$ and $\\log3$.",
+      "$\\log5-\\log3=\\log\\dfrac53$.",
+      "<b>Answer:</b> $\\log\\dfrac53$."
+     ]
+    }
+   ]
+  }
+ ]
+}

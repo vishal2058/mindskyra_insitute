@@ -1,0 +1,472 @@
+{
+ "chapter": "Conic Sections",
+ "math": true,
+ "total": 21,
+ "topics": [
+  {
+   "id": "parabola",
+   "title": "Parabola",
+   "notes": "<h4>Standard parabola $y^2=4ax$ ($a>0$)</h4>\n<ul><li>Vertex $(0,0)$, focus $S(a,0)$, directrix $x=-a$, axis: X-axis.</li>\n<li>Latus rectum: length $4a$, ends $(a,\\pm2a)$.</li>\n<li>Focal distance of $P(x_1,y_1)$: $SP=x_1+a$ (distance to the directrix).</li>\n<li>Parametric point: $(at^2,\\,2at)$.</li></ul>\n<h4>The other three positions</h4>\n<p>$y^2=-4ax$ (opens left), $\\ x^2=4ay$ (opens up: focus $(0,a)$, directrix $y=-a$, focal distance $y_1+a$), $\\ x^2=-4ay$ (opens down).</p>\n<h4>Tangent and normal to $y^2=4ax$</h4>\n<p>Tangent with slope $m$: $y=mx+\\dfrac am$. Normal with slope $m$: $y=mx-2am-am^3$.</p>",
+   "formulas": [
+    [
+     "Focus, directrix",
+     "y^2=4ax:\\ S(a,0),\\ x=-a"
+    ],
+    [
+     "Latus rectum",
+     "4a"
+    ],
+    [
+     "Focal distance",
+     "SP=x_1+a"
+    ],
+    [
+     "Tangent (slope m)",
+     "y=mx+\\dfrac am"
+    ],
+    [
+     "Normal (slope m)",
+     "y=mx-2am-am^3"
+    ]
+   ],
+   "tip": "Focal distance = distance from the directrix: $x_1+a$ for $y^2=4ax$, $y_1+a$ for $x^2=4ay$.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "The equation of the common tangent to the parabolas $y^2=4x$ and $x^2=32y$ is",
+     "o": [
+      "$2x+y+4=0$",
+      "$x+2y-4=0$",
+      "$x-2y+4=0$",
+      "$x+2y+4=0$"
+     ],
+     "a": 3,
+     "exp": [
+      "Any tangent to $y^2=4x$ ($a=1$): $y=mx+\\dfrac1m$.",
+      "For $x^2=32y$, put $y=mx+c$: $x^2-32mx-32c=0$ must have equal roots ⇒ $(32m)^2+128c=0\\Rightarrow c=-8m^2$.",
+      "Equal intercepts: $\\dfrac1m=-8m^2\\Rightarrow m^3=-\\dfrac18\\Rightarrow m=-\\dfrac12$, $c=-2$.",
+      "<b>Answer:</b> $y=-\\dfrac x2-2$, i.e. $x+2y+4=0$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 13 Oct (E)",
+     "q": "The focal distance of the point $(4,4)$ on the parabola with vertex at $(0,0)$ and symmetric about the Y-axis is",
+     "o": [
+      "$4$",
+      "$8$",
+      "$5$",
+      "$3$"
+     ],
+     "a": 2,
+     "exp": [
+      "Symmetric about the Y-axis, vertex at origin: $x^2=4ay$.",
+      "$(4,4)$ lies on it: $16=16a\\Rightarrow a=1$.",
+      "For $x^2=4ay$, focal distance $=y_1+a=4+1$.",
+      "<b>Answer:</b> $5$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2012",
+     "q": "If the line $2x+y+\\lambda=0$ is a normal to the parabola $y^2=8x$, then $\\lambda=$",
+     "o": [
+      "$-24$",
+      "$-8$",
+      "$24$",
+      "$12$"
+     ],
+     "a": 0,
+     "exp": [
+      "$y^2=8x$ has $a=2$. Normal with slope $m$: $y=mx-2am-am^3$.",
+      "The line $y=-2x-\\lambda$ has slope $m=-2$.",
+      "Constant term: $-2(2)(-2)-2(-2)^3=8+16=24$, so the normal is $y=-2x+24$.",
+      "<b>Answer:</b> $-\\lambda=24\\Rightarrow\\lambda=-24$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For the parabola $y^2=12x$, the focus and length of latus rectum are",
+     "o": [
+      "$(-3,0)$ and $12$",
+      "$(3,0)$ and $3$",
+      "$(0,3)$ and $12$",
+      "$(3,0)$ and $12$"
+     ],
+     "a": 3,
+     "exp": [
+      "Compare with $y^2=4ax$: $4a=12\\Rightarrow a=3$.",
+      "Focus $=(a,0)=(3,0)$.",
+      "Latus rectum $=4a=12$.",
+      "<b>Answer:</b> $(3,0)$ and $12$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The area of the triangle formed by the vertex and the ends of the latus rectum of $y^2=16x$ is",
+     "o": [
+      "$64$ sq. units",
+      "$8$ sq. units",
+      "$32$ sq. units",
+      "$16$ sq. units"
+     ],
+     "a": 2,
+     "exp": [
+      "$4a=16\\Rightarrow a=4$. Ends of latus rectum: $(4,8)$ and $(4,-8)$; vertex $(0,0)$.",
+      "Base (the latus rectum) $=16$; height = distance of vertex from $x=4$ $=4$.",
+      "Area $=\\dfrac12\\times16\\times4$.",
+      "<b>Answer:</b> $32$ sq. units (in general $2a^2$)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ellipse",
+   "title": "Ellipse",
+   "notes": "<h4>$\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$ with $a>b$</h4>\n<ul><li>$b^2=a^2(1-e^2)$, so $e=\\sqrt{1-\\dfrac{b^2}{a^2}}$ and $0<e<1$.</li>\n<li>Foci $(\\pm ae,0)$, directrices $x=\\pm\\dfrac ae$, latus rectum $\\dfrac{2b^2}{a}$.</li>\n<li>Major axis $2a$, minor axis $2b$. Sum of focal distances $SP+S'P=2a$.</li>\n<li>Parametric point (eccentric angle $\\theta$): $(a\\cos\\theta,\\,b\\sin\\theta)$.</li></ul>\n<p>If $b>a$ the major axis is along the Y-axis: use $a^2=b^2(1-e^2)$ and foci $(0,\\pm be)$.</p>\n<h4>Shifted ellipse</h4><p>Complete the squares to reach $\\dfrac{(x-h)^2}{A}+\\dfrac{(y-k)^2}{B}=1$; centre $(h,k)$.</p>",
+   "formulas": [
+    [
+     "Eccentricity",
+     "e=\\sqrt{1-\\dfrac{b^2}{a^2}}"
+    ],
+    [
+     "Foci",
+     "(\\pm ae,0)"
+    ],
+    [
+     "Latus rectum",
+     "\\dfrac{2b^2}{a}"
+    ],
+    [
+     "Focal sum",
+     "SP+S'P=2a"
+    ],
+    [
+     "Parametric",
+     "(a\\cos\\theta,\\ b\\sin\\theta)"
+    ]
+   ],
+   "tip": "Find which denominator is bigger first — that decides whether the foci are on the X-axis or the Y-axis.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "The point on the ellipse $\\dfrac{x^2}{25}+\\dfrac{y^2}{9}=1$ which is equidistant from its foci is",
+     "o": [
+      "$(0,5)$",
+      "$(0,3)$",
+      "$(3,0)$",
+      "$(5,0)$"
+     ],
+     "a": 1,
+     "exp": [
+      "Foci are $(\\pm4,0)$ (since $c^2=25-9=16$).",
+      "Points equidistant from $(4,0)$ and $(-4,0)$ lie on the Y-axis.",
+      "The ellipse meets the Y-axis at $(0,\\pm3)$; $(0,5)$ is not on it.",
+      "<b>Answer:</b> $(0,3)$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M)",
+     "q": "In an ellipse, $OB$ is the semi-minor axis, $S$ and $S'$ are its foci ($a>b$) and $\\angle SBS'$ is a right angle. The eccentricity of the ellipse is",
+     "o": [
+      "$\\dfrac12$",
+      "$\\dfrac1{\\sqrt2}$",
+      "$\\dfrac1{\\sqrt3}$",
+      "$\\dfrac13$"
+     ],
+     "a": 1,
+     "exp": [
+      "$B=(0,b)$, $S=(ae,0)$, $S'=(-ae,0)$. By symmetry $\\angle SBO=45^\\circ$, so $OB=OS$: $b=ae$.",
+      "Also $b^2=a^2(1-e^2)$.",
+      "$a^2e^2=a^2(1-e^2)\\Rightarrow2e^2=1$.",
+      "<b>Answer:</b> $e=\\dfrac1{\\sqrt2}$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (E)",
+     "q": "The eccentricity of the ellipse $9x^2+5y^2-30y=0$ is",
+     "o": [
+      "$\\dfrac{3}{4}$",
+      "$\\dfrac23$",
+      "$\\dfrac13$",
+      "$\\dfrac{\\sqrt5}{3}$"
+     ],
+     "a": 1,
+     "exp": [
+      "Complete the square: $9x^2+5(y^2-6y+9)=45\\Rightarrow9x^2+5(y-3)^2=45$.",
+      "Divide by 45: $\\dfrac{x^2}{5}+\\dfrac{(y-3)^2}{9}=1$ — major axis along Y ($9>5$).",
+      "$e=\\sqrt{1-\\dfrac59}=\\sqrt{\\dfrac49}$.",
+      "<b>Answer:</b> $\\dfrac23$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (E)",
+     "q": "The foci of the conic $25x^2+16y^2-150x=175$ are",
+     "o": [
+      "$(3,\\pm3)$",
+      "$(3,\\pm4)$",
+      "$(\\pm3,3)$",
+      "$(0,\\pm3)$"
+     ],
+     "a": 0,
+     "exp": [
+      "Complete the square: $25(x^2-6x+9)+16y^2=175+225\\Rightarrow25(x-3)^2+16y^2=400$.",
+      "$\\dfrac{(x-3)^2}{16}+\\dfrac{y^2}{25}=1$: centre $(3,0)$, major axis vertical ($25>16$).",
+      "$c=\\sqrt{25-16}=3$, so foci are $3$ units above and below the centre.",
+      "<b>Answer:</b> $(3,3)$ and $(3,-3)$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 5 May (E)",
+     "q": "The eccentric angle of the point $P(-6,2)$ of the ellipse $\\dfrac{x^2}{48}+\\dfrac{y^2}{16}=1$ is",
+     "o": [
+      "$30^\\circ$",
+      "$120^\\circ$",
+      "$135^\\circ$",
+      "$150^\\circ$"
+     ],
+     "a": 3,
+     "exp": [
+      "$a=\\sqrt{48}=4\\sqrt3$, $b=4$. Point $=(a\\cos\\theta,b\\sin\\theta)$.",
+      "$\\cos\\theta=\\dfrac{-6}{4\\sqrt3}=-\\dfrac{\\sqrt3}{2}$ and $\\sin\\theta=\\dfrac24=\\dfrac12$.",
+      "$\\cos$ negative, $\\sin$ positive ⇒ Q-II angle with reference $30^\\circ$.",
+      "<b>Answer:</b> $150^\\circ$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M)",
+     "q": "The eccentricity of the curve represented by $x=3(\\cos t+\\sin t)$, $y=4(\\cos t-\\sin t)$ is",
+     "o": [
+      "$\\dfrac{\\sqrt7}{4}$",
+      "$\\dfrac{\\sqrt7}{3}$",
+      "$\\dfrac{7}{16}$",
+      "$\\dfrac34$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\dfrac{x^2}{9}+\\dfrac{y^2}{16}=(\\cos t+\\sin t)^2+(\\cos t-\\sin t)^2=2$.",
+      "So $\\dfrac{x^2}{18}+\\dfrac{y^2}{32}=1$ — major axis along Y.",
+      "$e=\\sqrt{1-\\dfrac{18}{32}}=\\sqrt{\\dfrac{14}{32}}=\\sqrt{\\dfrac7{16}}$.",
+      "<b>Answer:</b> $\\dfrac{\\sqrt7}{4}$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 13 Oct (M)",
+     "q": "The co-ordinates of the foci of the ellipse $16x^2+9y^2=144$ are",
+     "o": [
+      "$(0,\\pm\\sqrt7)$",
+      "$(0,\\pm5)$",
+      "$(\\pm\\sqrt7,0)$",
+      "$(\\pm5,0)$"
+     ],
+     "a": 0,
+     "exp": [
+      "Divide by 144: $\\dfrac{x^2}{9}+\\dfrac{y^2}{16}=1$ — the bigger number is under $y^2$.",
+      "Major axis along Y: $c^2=16-9=7$.",
+      "Foci lie on the Y-axis at distance $\\sqrt7$.",
+      "<b>Answer:</b> $(0,\\pm\\sqrt7)$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hyperbola",
+   "title": "Hyperbola",
+   "notes": "<h4>$\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1$</h4>\n<ul><li>$b^2=a^2(e^2-1)$, so $e=\\sqrt{1+\\dfrac{b^2}{a^2}}$ and $e>1$.</li>\n<li>Foci $(\\pm ae,0)$, directrices $x=\\pm\\dfrac ae$, latus rectum $\\dfrac{2b^2}{a}$.</li>\n<li>Transverse axis $2a$, conjugate axis $2b$. $|SP-S'P|=2a$.</li>\n<li>Rectangular hyperbola: $a=b$, so $e=\\sqrt2$.</li>\n<li>Parametric point: $(a\\sec\\theta,\\,b\\tan\\theta)$.</li></ul>",
+   "formulas": [
+    [
+     "Eccentricity",
+     "e=\\sqrt{1+\\dfrac{b^2}{a^2}}"
+    ],
+    [
+     "Foci",
+     "(\\pm ae,0)"
+    ],
+    [
+     "Focal difference",
+     "|SP-S'P|=2a"
+    ],
+    [
+     "Rectangular",
+     "e=\\sqrt2"
+    ]
+   ],
+   "tip": "Ellipse: $c^2=a^2-b^2$. Hyperbola: $c^2=a^2+b^2$. Mixing these up is the most common mistake.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "The equation $16x^2-3y^2-32x+12y-44=0$ represents a hyperbola whose eccentricity is",
+     "o": [
+      "$\\sqrt{\\dfrac{19}{16}}$",
+      "$\\sqrt{\\dfrac{13}{3}}$",
+      "$\\sqrt{\\dfrac{19}{3}}$",
+      "$\\dfrac{19}{3}$"
+     ],
+     "a": 2,
+     "exp": [
+      "Complete the squares: $16(x^2-2x+1)-3(y^2-4y+4)=44+16-12$.",
+      "$16(x-1)^2-3(y-2)^2=48\\Rightarrow\\dfrac{(x-1)^2}{3}-\\dfrac{(y-2)^2}{16}=1$.",
+      "$a^2=3$, $b^2=16$: $e=\\sqrt{1+\\dfrac{16}{3}}$.",
+      "<b>Answer:</b> $e=\\sqrt{\\dfrac{19}{3}}$ (centre $(1,2)$)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (E)",
+     "q": "The foci of a hyperbola coincide with the foci of the ellipse $\\dfrac{x^2}{25}+\\dfrac{y^2}{9}=1$. The equation of the hyperbola with eccentricity $2$ is",
+     "o": [
+      "$\\dfrac{x^2}{4}-\\dfrac{y^2}{16}=1$",
+      "$\\dfrac{x^2}{16}-\\dfrac{y^2}{4}=1$",
+      "$\\dfrac{x^2}{4}-\\dfrac{y^2}{12}=1$",
+      "$\\dfrac{x^2}{12}-\\dfrac{y^2}{4}=1$"
+     ],
+     "a": 2,
+     "exp": [
+      "Ellipse foci: $c=\\sqrt{25-9}=4$, i.e. $(\\pm4,0)$.",
+      "Hyperbola: $ae=4$ with $e=2$ ⇒ $a=2$.",
+      "$b^2=a^2(e^2-1)=4\\times3=12$.",
+      "<b>Answer:</b> $\\dfrac{x^2}{4}-\\dfrac{y^2}{12}=1$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 15 Oct (M)",
+     "q": "If the foci of the ellipse $\\dfrac{x^2}{16}+\\dfrac{y^2}{b^2}=1$ and the hyperbola $\\dfrac{x^2}{144}-\\dfrac{y^2}{81}=\\dfrac1{25}$ coincide, then $b^2=$",
+     "o": [
+      "$9$",
+      "$5$",
+      "$7$",
+      "$1$"
+     ],
+     "a": 2,
+     "exp": [
+      "Hyperbola: multiply by 25: $\\dfrac{x^2}{144/25}-\\dfrac{y^2}{81/25}=1$.",
+      "Its $c^2=\\dfrac{144+81}{25}=9$, so foci $(\\pm3,0)$.",
+      "Ellipse: $c^2=16-b^2=9$.",
+      "<b>Answer:</b> $b^2=7$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (M)",
+     "q": "The centre of the hyperbola $9x^2-36x-16y^2+96y-252=0$ is",
+     "o": [
+      "$(3,2)$",
+      "$(2,3)$",
+      "$(2,-3)$",
+      "$(-2,-3)$"
+     ],
+     "a": 1,
+     "exp": [
+      "Group: $9(x^2-4x)-16(y^2-6y)=252$.",
+      "Complete squares: $9(x-2)^2-36-16(y-3)^2+144=252$.",
+      "$9(x-2)^2-16(y-3)^2=144$, so the centre is where $x-2=0$, $y-3=0$.",
+      "<b>Answer:</b> $(2,3)$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 19 Oct (M)",
+     "q": "The eccentricity of a rectangular hyperbola is",
+     "o": [
+      "$\\dfrac1{\\sqrt2}$",
+      "$1$",
+      "$\\sqrt2$",
+      "$2$"
+     ],
+     "a": 2,
+     "exp": [
+      "Rectangular hyperbola: $a=b$.",
+      "$e^2=1+\\dfrac{b^2}{a^2}=1+1=2$.",
+      "$e=\\sqrt2$.",
+      "<b>Answer:</b> $\\sqrt2$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2019 · 3 May (M)",
+     "q": "The eccentricity of the hyperbola $25x^2-9y^2=225$ is",
+     "o": [
+      "$\\dfrac{5}{3}$",
+      "$\\dfrac43$",
+      "$\\dfrac{\\sqrt{34}}{3}$",
+      "$\\dfrac{\\sqrt{34}}{5}$"
+     ],
+     "a": 2,
+     "exp": [
+      "Divide by 225: $\\dfrac{x^2}{9}-\\dfrac{y^2}{25}=1$.",
+      "$a^2=9$, $b^2=25$.",
+      "$e=\\sqrt{1+\\dfrac{25}{9}}=\\sqrt{\\dfrac{34}{9}}$.",
+      "<b>Answer:</b> $\\dfrac{\\sqrt{34}}{3}$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tangents",
+   "title": "Tangents to Ellipse and Hyperbola",
+   "notes": "<ul><li>Tangent at $(x_1,y_1)$: ellipse $\\dfrac{xx_1}{a^2}+\\dfrac{yy_1}{b^2}=1$; hyperbola $\\dfrac{xx_1}{a^2}-\\dfrac{yy_1}{b^2}=1$.</li>\n<li>$y=mx+c$ touches the ellipse if $c^2=a^2m^2+b^2$, and the hyperbola if $c^2=a^2m^2-b^2$.</li>\n<li>Chord of contact from $(x_1,y_1)$ has the same form as the tangent at $(x_1,y_1)$.</li></ul>",
+   "formulas": [
+    [
+     "Ellipse tangency",
+     "c^2=a^2m^2+b^2"
+    ],
+    [
+     "Hyperbola tangency",
+     "c^2=a^2m^2-b^2"
+    ],
+    [
+     "Tangent at a point (ellipse)",
+     "\\dfrac{xx_1}{a^2}+\\dfrac{yy_1}{b^2}=1"
+    ]
+   ],
+   "tip": "Tangent at a known point: replace $x^2\\to xx_1$, $y^2\\to yy_1$. For a given slope, use $c^2=a^2m^2\\pm b^2$.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "If the line $4x-3y+k=0$ touches the ellipse $5x^2+9y^2=45$, then the value of $k$ is",
+     "o": [
+      "$\\pm3\\sqrt{21}$",
+      "$21$",
+      "$63$",
+      "$\\pm3$"
+     ],
+     "a": 0,
+     "exp": [
+      "Ellipse: $\\dfrac{x^2}{9}+\\dfrac{y^2}{5}=1$, so $a^2=9$, $b^2=5$.",
+      "Line: $y=\\dfrac43x+\\dfrac k3$, so $m=\\dfrac43$ and $c=\\dfrac k3$.",
+      "$c^2=a^2m^2+b^2=9\\cdot\\dfrac{16}{9}+5=21\\Rightarrow\\dfrac{k^2}{9}=21$.",
+      "<b>Answer:</b> $k^2=189\\Rightarrow k=\\pm3\\sqrt{21}$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (M)",
+     "q": "If the line $4x+3y=7$ touches the hyperbola $x^2-y^2=7$, then the sum of the co-ordinates of the point of contact is",
+     "o": [
+      "$-1$",
+      "$7$",
+      "$5$",
+      "$1$"
+     ],
+     "a": 3,
+     "exp": [
+      "Tangent at $(x_1,y_1)$ to $x^2-y^2=7$: $xx_1-yy_1=7$.",
+      "Compare with $4x+3y=7$: $x_1=4$, $-y_1=3\\Rightarrow y_1=-3$.",
+      "Check: $16-9=7$ ✔ — the point lies on the hyperbola.",
+      "<b>Answer:</b> $x_1+y_1=4+(-3)=1$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (E)",
+     "q": "Tangents are drawn from the point $P(3,4)$ to the ellipse $\\dfrac{x^2}{9}+\\dfrac{y^2}{4}=1$, touching it at $A$ and $B$. The length of $AB$ is",
+     "o": [
+      "$\\dfrac{8\\sqrt{10}}{5}$",
+      "$\\dfrac{9\\sqrt{10}}{5}$",
+      "$\\dfrac{4\\sqrt2}{5}$",
+      "$\\dfrac{16\\sqrt2}{5}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$AB$ is the chord of contact: $\\dfrac{3x}{9}+\\dfrac{4y}{4}=1$, i.e. $x=3-3y$.",
+      "Put in the ellipse: $(1-y)^2+\\dfrac{y^2}{4}=1\\Rightarrow\\dfrac54y^2-2y=0\\Rightarrow y=0$ or $\\dfrac85$.",
+      "$A(3,0)$, $B\\left(-\\dfrac95,\\dfrac85\\right)$: $AB=\\sqrt{\\left(\\dfrac{24}{5}\\right)^2+\\left(\\dfrac85\\right)^2}=\\dfrac{\\sqrt{640}}{5}$.",
+      "<b>Answer:</b> $\\dfrac{8\\sqrt{10}}{5}$."
+     ]
+    }
+   ]
+  }
+ ]
+}
