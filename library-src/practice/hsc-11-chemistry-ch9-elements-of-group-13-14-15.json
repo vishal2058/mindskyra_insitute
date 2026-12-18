@@ -1,0 +1,1198 @@
+{
+ "chapter": "Elements of Group 13, 14 and 15",
+ "math": true,
+ "total": 78,
+ "topics": [
+  {
+   "id": "g13-trends",
+   "title": "Group 13 (Boron Family): Trends, Inert Pair Effect & Anomalous Boron",
+   "notes": "<p>B, Al, Ga, In, Tl — configuration <b>ns<sup>2</sup>np<sup>1</sup></b>, usual oxidation state <b>+3</b>.</p>\n<ul><li><b>Inert pair effect</b>: down the group the ns<sup>2</sup> pair is reluctant to take part in bonding, so the +1 state becomes more stable — Tl<sup>+</sup> is more stable than Tl<sup>3+</sup>.</li>\n<li>Atomic radius: B &lt; Ga &lt; Al &lt; In &lt; Tl (Ga is smaller than Al because of poor shielding by 3d electrons). Ionisation enthalpy does not fall smoothly for the same reason.</li>\n<li><b>Boron is anomalous</b>: a non-metal (metalloid), very small, high IE, forms only covalent compounds, max covalency 4 (no d orbitals), B<sub>2</sub>O<sub>3</sub> is acidic. Al and below are metals.</li>\n<li><b>Electron-deficient</b> trihalides (BF<sub>3</sub>, AlCl<sub>3</sub>) are <b>Lewis acids</b>. AlCl<sub>3</sub> exists as the dimer Al<sub>2</sub>Cl<sub>6</sub>. Lewis acidity of boron halides: BI<sub>3</sub> &gt; BBr<sub>3</sub> &gt; BCl<sub>3</sub> &gt; BF<sub>3</sub> (back-bonding is strongest in BF<sub>3</sub>).</li>\n<li>Oxides: B<sub>2</sub>O<sub>3</sub> acidic → Al<sub>2</sub>O<sub>3</sub>, Ga<sub>2</sub>O<sub>3</sub> <b>amphoteric</b> → In<sub>2</sub>O<sub>3</sub>, Tl<sub>2</sub>O<sub>3</sub> basic.</li></ul>",
+   "formulas": [
+    [
+     "Valence configuration",
+     "ns^2np^1"
+    ],
+    [
+     "Stability of lower state (inert pair)",
+     "\\text{Tl}^+>\\text{Tl}^{3+},\\ \\ \\text{B, Al: only }+3"
+    ]
+   ],
+   "tip": "Boron = non-metal, covalent, max covalency 4. Down the group the +1 state grows (inert pair effect: Tl⁺).",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 20 May (M) | MHT-CET 2026 · 13 Apr (E)",
+     "q": "Aluminium oxide, Al<sub>2</sub>O<sub>3</sub>, is",
+     "o": [
+      "neutral",
+      "acidic",
+      "basic",
+      "amphoteric"
+     ],
+     "a": 3,
+     "exp": [
+      "Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O and Al₂O₃ + 2NaOH → 2NaAlO₂ + H₂O.",
+      "It reacts with both acids and bases."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "In group 13, the stability of the +1 oxidation state increases down the group because of",
+     "o": [
+      "the inert pair effect",
+      "the diagonal relationship",
+      "the lanthanoid contraction",
+      "increasing electronegativity"
+     ],
+     "a": 0,
+     "exp": [
+      "The ns² electrons become less available for bonding down the group, so Tl⁺ is more stable than Tl³⁺."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which group 13 element is a non-metal (metalloid)?",
+     "o": [
+      "Gallium",
+      "Thallium",
+      "Aluminium",
+      "Boron"
+     ],
+     "a": 3,
+     "exp": [
+      "B is tiny with high IE, so it never forms B³⁺ ions and behaves as a non-metal; the rest are metals."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which is the correct order of atomic radius in group 13?",
+     "o": [
+      "Tl < In < Ga < Al < B",
+      "B < Ga < Al < In < Tl",
+      "B < Al < Ga < In < Tl",
+      "Al < B < Ga < In < Tl"
+     ],
+     "a": 1,
+     "exp": [
+      "Ga is slightly smaller than Al: the ten 3d electrons shield poorly, so Ga feels a larger effective nuclear charge."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "BF<sub>3</sub> and AlCl<sub>3</sub> behave as",
+     "o": [
+      "Lewis acids, because the central atom has an incomplete octet",
+      "neutral, non-reactive molecules",
+      "Brønsted bases",
+      "Lewis bases"
+     ],
+     "a": 0,
+     "exp": [
+      "B and Al have only 6 electrons around them and accept an electron pair (e.g. BF₃ + NH₃ → F₃B←NH₃)."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The correct order of Lewis acid strength of boron trihalides is",
+     "o": [
+      "All are equal",
+      "BF<sub>3</sub> > BCl<sub>3</sub> > BBr<sub>3</sub> > BI<sub>3</sub>",
+      "BCl<sub>3</sub> > BF<sub>3</sub> > BBr<sub>3</sub> > BI<sub>3</sub>",
+      "BI<sub>3</sub> > BBr<sub>3</sub> > BCl<sub>3</sub> > BF<sub>3</sub>"
+     ],
+     "a": 3,
+     "exp": [
+      "In BF₃ the small F atoms back-donate lone pairs into boron’s empty 2p orbital (pπ–pπ), reducing its electron deficiency. Back-bonding weakens as halogen size grows."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Anhydrous aluminium chloride exists in the vapour state (below 473 K) as",
+     "o": [
+      "the ionic solid Al<sup>3+</sup>3Cl<sup>−</sup>",
+      "a trimer Al<sub>3</sub>Cl<sub>9</sub>",
+      "monomer AlCl<sub>3</sub> only",
+      "the dimer Al<sub>2</sub>Cl<sub>6</sub>"
+     ],
+     "a": 3,
+     "exp": [
+      "Each Al completes its octet by accepting a lone pair from a Cl of the other AlCl₃ unit (two Cl bridges)."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which group 13 element shows the most stable +1 oxidation state?",
+     "o": [
+      "Thallium",
+      "Aluminium",
+      "Gallium",
+      "Boron"
+     ],
+     "a": 0,
+     "exp": [
+      "Inert pair effect is strongest at the bottom of the group."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The maximum covalency of boron is 4, while that of aluminium can be 6, because",
+     "o": [
+      "boron has a half-filled p subshell",
+      "aluminium is smaller than boron",
+      "boron is a metal",
+      "boron has no d orbitals in its valence shell"
+     ],
+     "a": 3,
+     "exp": [
+      "B (n = 2) has only 2s and 2p → max 4 bonds ([BF₄]⁻). Al can use 3d → [AlF₆]³⁻."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g13-compounds",
+   "title": "Boron & Aluminium Compounds: Borax, Boric Acid, Diborane, Alums, Uses",
+   "notes": "<ul><li><b>Borax</b> Na<sub>2</sub>B<sub>4</sub>O<sub>7</sub>·10H<sub>2</sub>O: on heating forms a transparent glassy bead (NaBO<sub>2</sub> + B<sub>2</sub>O<sub>3</sub>) — the <b>borax bead test</b> for coloured metal ions (Co → blue).</li>\n<li><b>Boric acid</b> H<sub>3</sub>BO<sub>3</sub>: a weak <b>monobasic Lewis acid</b> — it accepts OH<sup>−</sup> rather than giving H<sup>+</sup>: B(OH)<sub>3</sub> + H<sub>2</sub>O → [B(OH)<sub>4</sub>]<sup>−</sup> + H<sup>+</sup>. Layer structure with H-bonding; mild antiseptic.</li>\n<li><b>Diborane</b> B<sub>2</sub>H<sub>6</sub>: electron-deficient; 4 terminal B–H bonds (2c–2e) and 2 bridging <b>3-centre-2-electron “banana” bonds</b>; each B is sp<sup>3</sup>. Used in hydroboration.</li>\n<li><b>Aluminium</b>: from bauxite (Al<sub>2</sub>O<sub>3</sub>·2H<sub>2</sub>O). Bayer’s process: bauxite + NaOH → sodium meta-aluminate (NaAlO<sub>2</sub>), leaving Fe<sub>2</sub>O<sub>3</sub>; then Al(OH)<sub>3</sub> → Al<sub>2</sub>O<sub>3</sub>; electrolysis in molten <b>cryolite</b> (Na<sub>3</sub>AlF<sub>6</sub>). Hoope’s process refines Al. Al is made passive by conc. HNO<sub>3</sub>.</li>\n<li><b>Alloys</b>: duralumin (Al + Cu, Mg, Mn) — light and strong, for aircraft. <b>Alums</b>: M<sub>2</sub>SO<sub>4</sub>·M′<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>·24H<sub>2</sub>O (potash alum purifies water).</li></ul>",
+   "formulas": [
+    [
+     "Boric acid as Lewis acid",
+     "\\text{B(OH)}_3+2\\text{H}_2\\text{O}\\rightleftharpoons[\\text{B(OH)}_4]^-+\\text{H}_3\\text{O}^+"
+    ],
+    [
+     "Bayer’s process",
+     "\\text{Al}_2\\text{O}_3+2\\text{NaOH}\\to2\\text{NaAlO}_2+\\text{H}_2\\text{O}"
+    ]
+   ],
+   "tip": "Boric acid: monobasic LEWIS acid. Diborane: 2 banana bonds. Bauxite + NaOH → NaAlO₂.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2020 · 19 Oct (M)",
+     "q": "Duralumin is an alloy of aluminium with",
+     "o": [
+      "iron and carbon",
+      "copper, magnesium and manganese",
+      "zinc and tin",
+      "nickel and chromium"
+     ],
+     "a": 1,
+     "exp": [
+      "Duralumin ≈ 95 % Al + Cu (≈ 4 %), Mg and Mn — light and strong, used in aircraft bodies."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (E) | MHT-CET 2020 · 14 Oct (M) | MHT-CET 2019 · 03 May (M) | MHT-CET 2018",
+     "q": "When bauxite is treated with aqueous NaOH (leaching in Bayer’s process), the aluminium dissolves as",
+     "o": [
+      "sodium meta-aluminate, NaAlO<sub>2</sub>",
+      "aluminium hydroxide precipitate",
+      "AlCl<sub>3</sub>",
+      "Na<sub>3</sub>AlF<sub>6</sub>"
+     ],
+     "a": 0,
+     "exp": [
+      "Al₂O₃ (amphoteric) + 2NaOH → 2NaAlO₂ + H₂O; basic Fe₂O₃ impurity stays undissolved and is filtered off."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (M) | MHT-CET 2020 · 13 Oct (E)",
+     "q": "Which mineral contains aluminium?",
+     "o": [
+      "Calamine, ZnCO<sub>3</sub>",
+      "Cryolite, Na<sub>3</sub>AlF<sub>6</sub>",
+      "Galena, PbS",
+      "Cassiterite, SnO<sub>2</sub>"
+     ],
+     "a": 1,
+     "exp": [
+      "Aluminium minerals: bauxite (Al₂O₃·2H₂O), cryolite (Na₃AlF₆), corundum (Al₂O₃)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2017",
+     "q": "Aluminium is refined electrolytically by",
+     "o": [
+      "Mond’s process",
+      "Hoope’s process",
+      "van Arkel method",
+      "zone refining"
+     ],
+     "a": 1,
+     "exp": [
+      "Hoope’s three-layer cell refines impure Al. Mond’s process is for Ni; van Arkel for Ti/Zr."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2019 · 02 May (E)",
+     "q": "The total number of atoms in one formula unit of aluminium phosphate, AlPO<sub>4</sub>, is",
+     "o": [
+      "7",
+      "6",
+      "4",
+      "5"
+     ],
+     "a": 1,
+     "exp": [
+      "1 Al + 1 P + 4 O = 6."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Boric acid is",
+     "o": [
+      "a strong base",
+      "a dibasic acid",
+      "a weak monobasic Lewis acid",
+      "a strong tribasic protonic acid"
+     ],
+     "a": 2,
+     "exp": [
+      "B(OH)₃ accepts OH⁻ from water to form [B(OH)₄]⁻, releasing one H⁺ — so it is monobasic, and acts as a Lewis acid."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The number of 3-centre-2-electron (banana) bonds in diborane, B<sub>2</sub>H<sub>6</sub>, is",
+     "o": [
+      "0",
+      "6",
+      "2",
+      "4"
+     ],
+     "a": 2,
+     "exp": [
+      "B₂H₆ has 4 terminal B–H (normal) bonds and 2 bridging B–H–B bonds, each holding 2 electrons over 3 atoms."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "In diborane, the hybridisation of each boron atom is",
+     "o": [
+      "sp<sup>3</sup>",
+      "sp<sup>2</sup>",
+      "sp",
+      "dsp<sup>2</sup>"
+     ],
+     "a": 0,
+     "exp": [
+      "Each B forms 4 bonds (2 terminal + 2 bridging) in a distorted tetrahedral arrangement."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The borax bead test is used to identify",
+     "o": [
+      "coloured transition metal ions (e.g. Co<sup>2+</sup> gives a blue bead)",
+      "ammonium ions",
+      "sulphate ions",
+      "halide ions"
+     ],
+     "a": 0,
+     "exp": [
+      "Heated borax forms a glass of NaBO₂ + B₂O₃; B₂O₃ combines with metal oxides to give coloured metaborates."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Aluminium does not dissolve in concentrated nitric acid because",
+     "o": [
+      "aluminium is below hydrogen in the activity series",
+      "nitric acid is a reducing agent",
+      "aluminium is a non-metal",
+      "a thin protective oxide layer makes it passive"
+     ],
+     "a": 3,
+     "exp": [
+      "Conc. HNO₃ oxidises the surface to Al₂O₃, which protects the metal (passivity)."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "In the electrolytic extraction of aluminium, cryolite is added to alumina to",
+     "o": [
+      "act as a reducing agent",
+      "form an alloy with aluminium",
+      "lower the melting point and increase conductivity",
+      "remove iron impurities"
+     ],
+     "a": 2,
+     "exp": [
+      "Pure Al₂O₃ melts at ~2323 K; in molten cryolite the mixture works at ~1173 K and conducts well."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Potash alum is used",
+     "o": [
+      "as a rocket fuel",
+      "as a fertiliser",
+      "to soften hard water by ion exchange",
+      "to purify water (coagulates suspended impurities)"
+     ],
+     "a": 3,
+     "exp": [
+      "Al³⁺ ions neutralise negatively charged colloidal clay particles, which then settle."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g14",
+   "title": "Group 14 (Carbon Family): Trends, Allotropes, Oxides, Silicon Compounds",
+   "notes": "<p>C, Si, Ge, Sn, Pb — configuration <b>ns<sup>2</sup>np<sup>2</sup></b>, oxidation states +4 and +2 (inert pair effect: <b>Pb<sup>2+</sup> more stable than Pb<sup>4+</sup></b>, so PbO<sub>2</sub> is an oxidising agent; Sn<sup>2+</sup> is a reducing agent).</p>\n<ul><li>C is a non-metal, Si and Ge metalloids, Sn and Pb metals. <b>Catenation</b> (self-linking): C ≫ Si &gt; Ge ≈ Sn; carbon forms pπ–pπ multiple bonds.</li>\n<li>Carbon allotropes: <b>diamond</b> (each C sp<sup>3</sup>, 3-D network, hardest, insulator); <b>graphite</b> (sp<sup>2</sup> layers, delocalised electrons → conductor, lubricant); <b>fullerenes</b> C<sub>60</sub> (sp<sup>2</sup>, soccer-ball, 20 hexagons + 12 pentagons).</li>\n<li>Oxides: CO (neutral, toxic — binds haemoglobin), CO<sub>2</sub> (acidic; solid = dry ice), SiO<sub>2</sub> (acidic, network solid), SnO<sub>2</sub>, PbO, PbO<sub>2</sub> (amphoteric). Tin(IV) oxide = SnO<sub>2</sub> (cassiterite).</li>\n<li>Higher oxidation state halides are more covalent: SnCl<sub>4</sub> (liquid, covalent) vs SnCl<sub>2</sub> (solid, ionic).</li>\n<li><b>Silica</b> SiO<sub>2</sub>: every Si bonded tetrahedrally to 4 O. Crystalline polymorphs: quartz, tridymite, cristobalite; amorphous forms: silica gel, kieselguhr, fused silica. Basic unit of silicates: the <b>SiO<sub>4</sub><sup>4−</sup> tetrahedron</b>. Silica is attacked only by HF (glass etching) and hot alkalis.</li>\n<li><b>Silicones</b> (R<sub>2</sub>SiO)<sub>n</sub> — water-repellent polymers; <b>zeolites</b> — aluminosilicates used as catalysts (ZSM-5) and water softeners; <b>carborundum</b> SiC — very hard abrasive; Pyrex glass = borosilicate (mostly SiO<sub>2</sub> with B<sub>2</sub>O<sub>3</sub>).</li></ul>",
+   "formulas": [
+    [
+     "Valence configuration",
+     "ns^2np^2"
+    ],
+    [
+     "Silicate unit",
+     "\\text{SiO}_4^{4-}\\ (\\text{tetrahedron})"
+    ],
+    [
+     "Glass etching",
+     "\\text{SiO}_2+4\\text{HF}\\to\\text{SiF}_4+2\\text{H}_2\\text{O}"
+    ]
+   ],
+   "tip": "Inert pair effect: Pb²⁺ & Tl⁺ stable. Diamond sp³, graphite & fullerene sp². HF attacks glass.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M)",
+     "q": "The formula of tin(IV) oxide is",
+     "o": [
+      "SnO<sub>2</sub>",
+      "SnO",
+      "Sn<sub>4</sub>O",
+      "Sn<sub>2</sub>O<sub>3</sub>"
+     ],
+     "a": 0,
+     "exp": [
+      "Sn⁴⁺ with O²⁻ → SnO₂ (the ore cassiterite)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M)",
+     "q": "Which is NOT a crystalline (polymorphic) form of silica?",
+     "o": [
+      "Silica gel",
+      "Tridymite",
+      "Quartz",
+      "Cristobalite"
+     ],
+     "a": 0,
+     "exp": [
+      "Quartz, tridymite and cristobalite are the crystalline polymorphs; silica gel is amorphous."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2011",
+     "q": "The common basic structural unit of silica and all silicates is",
+     "o": [
+      "the SiO<sub>3</sub><sup>2−</sup> triangle",
+      "a linear O=Si=O molecule",
+      "the Si<sub>2</sub>O<sub>7</sub><sup>6−</sup> octahedron",
+      "the SiO<sub>4</sub><sup>4−</sup> tetrahedron"
+     ],
+     "a": 3,
+     "exp": [
+      "Si is sp³: each Si sits at the centre of a tetrahedron of 4 O atoms; tetrahedra share corners."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2007",
+     "q": "Carborundum is",
+     "o": [
+      "boron nitride",
+      "calcium carbide, CaC<sub>2</sub>",
+      "silicon carbide, SiC",
+      "aluminium oxide"
+     ],
+     "a": 2,
+     "exp": [
+      "SiC is nearly as hard as diamond — used as an abrasive."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2007",
+     "q": "Which reagent attacks (etches) glass?",
+     "o": [
+      "Sulphuric acid",
+      "Hydrochloric acid",
+      "Hydrofluoric acid",
+      "Nitric acid"
+     ],
+     "a": 2,
+     "exp": [
+      "SiO₂ + 4HF → SiF₄ + 2H₂O (and H₂SiF₆). Other acids do not attack silica."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2017",
+     "q": "The hybridisation of carbon atoms in fullerene (C<sub>60</sub>) is",
+     "o": [
+      "sp<sup>3</sup>",
+      "sp<sup>2</sup>",
+      "sp",
+      "sp<sup>3</sup>d"
+     ],
+     "a": 1,
+     "exp": [
+      "Each C in C₆₀ is bonded to 3 others (one double bond) — like graphite, sp²."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2017",
+     "q": "The chief constituent of Pyrex (borosilicate) glass is",
+     "o": [
+      "SiO<sub>2</sub> (with B<sub>2</sub>O<sub>3</sub>)",
+      "Al<sub>2</sub>O<sub>3</sub> only",
+      "PbO",
+      "CaCO<sub>3</sub>"
+     ],
+     "a": 0,
+     "exp": [
+      "Pyrex ≈ 80 % SiO₂ + 13 % B₂O₃ — low thermal expansion, heat resistant."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2019 · 03 May (M)",
+     "q": "Which tin chloride is more covalent?",
+     "o": [
+      "SnCl<sub>2</sub>",
+      "SnCl<sub>4</sub>",
+      "Both equally",
+      "Neither — both are ionic"
+     ],
+     "a": 1,
+     "exp": [
+      "Sn⁴⁺ is smaller and more highly charged → stronger polarising power (Fajans) → SnCl₄ is a covalent liquid."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (E) | MHT-CET 2019 · 02 May (M)",
+     "q": "Wolframite, the magnetic impurity in cassiterite (tin stone, SnO<sub>2</sub>), is removed by",
+     "o": [
+      "magnetic separation",
+      "froth flotation",
+      "leaching with NaOH",
+      "liquation"
+     ],
+     "a": 0,
+     "exp": [
+      "Wolframite (FeWO₄/MnWO₄) is magnetic; SnO₂ is not — so a magnetic separator separates them."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 19 Oct (M) | MHT-CET 2020 · 16 Oct (E)",
+     "q": "Crude tin (pig tin) containing high-melting impurities is purified by",
+     "o": [
+      "liquation (followed by poling)",
+      "zone refining",
+      "Mond’s process",
+      "van Arkel method"
+     ],
+     "a": 0,
+     "exp": [
+      "Tin melts at a low temperature (505 K); on a sloping hearth it flows away from infusible impurities."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 15 Oct (E)",
+     "q": "An alloy of tin with antimony and copper (pewter-like, for utensils) is",
+     "o": [
+      "Duralumin",
+      "Brass",
+      "Britannia metal",
+      "Bronze"
+     ],
+     "a": 2,
+     "exp": [
+      "Britannia metal ≈ 92 % Sn, 6 % Sb, 2 % Cu."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "In which allotrope of carbon is each carbon sp<sup>3</sup> hybridised?",
+     "o": [
+      "Graphite",
+      "Fullerene C<sub>60</sub>",
+      "Carbon nanotube",
+      "Diamond"
+     ],
+     "a": 3,
+     "exp": [
+      "Diamond: every C bonded tetrahedrally to 4 C → hardest, non-conductor."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Graphite conducts electricity because",
+     "o": [
+      "it contains free ions",
+      "each carbon is sp<sup>3</sup>",
+      "each carbon has one delocalised π electron that can move along the layers",
+      "it is a metal"
+     ],
+     "a": 2,
+     "exp": [
+      "sp² carbons use 3 electrons in σ bonds; the 4th is delocalised over the layer."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Carbon monoxide is poisonous because it",
+     "o": [
+      "forms a stable complex (carboxyhaemoglobin) with haemoglobin, blocking O<sub>2</sub> transport",
+      "dissolves red blood cells",
+      "is acidic",
+      "forms CO<sub>2</sub> in the blood"
+     ],
+     "a": 0,
+     "exp": [
+      "CO binds Fe²⁺ of haemoglobin about 300 times more strongly than O₂."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which statement is correct for lead?",
+     "o": [
+      "Pb<sup>4+</sup> is more stable than Pb<sup>2+</sup>",
+      "Lead shows catenation like carbon",
+      "Pb<sup>2+</sup> is more stable than Pb<sup>4+</sup>, so PbO<sub>2</sub> is a strong oxidising agent",
+      "PbO<sub>2</sub> is a reducing agent"
+     ],
+     "a": 2,
+     "exp": [
+      "Inert pair effect: Pb prefers +2, so Pb(IV) compounds readily gain electrons."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The tendency for catenation in group 14 is maximum for",
+     "o": [
+      "lead",
+      "silicon",
+      "tin",
+      "carbon"
+     ],
+     "a": 3,
+     "exp": [
+      "The C–C bond is very strong (≈ 348 kJ mol⁻¹); bond strength falls down the group."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Silicones are",
+     "o": [
+      "silicates of calcium",
+      "silicon carbides",
+      "organosilicon polymers with –R<sub>2</sub>Si–O– repeating units",
+      "pure silicon crystals"
+     ],
+     "a": 2,
+     "exp": [
+      "Made by hydrolysis and condensation of R₂SiCl₂; water repellent, heat stable — used in sealants, insulation."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Zeolite ZSM-5 is used to",
+     "o": [
+      "store hydrogen",
+      "make glass",
+      "convert alcohols directly into gasoline (shape-selective catalyst)",
+      "purify tin"
+     ],
+     "a": 2,
+     "exp": [
+      "Zeolites are porous aluminosilicates; ZSM-5 is a catalyst in petrochemistry and zeolites also soften water."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Solid carbon dioxide is called",
+     "o": [
+      "producer gas",
+      "silica gel",
+      "carborundum",
+      "dry ice"
+     ],
+     "a": 3,
+     "exp": [
+      "Solid CO₂ sublimes at 195 K and is used as a refrigerant."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g15-trends",
+   "title": "Group 15 (Nitrogen Family): Trends, Allotropy, Hydrides",
+   "notes": "<p>N, P, As, Sb, Bi — configuration <b>ns<sup>2</sup>np<sup>3</sup></b> (half-filled p → high IE). Oxidation states −3 to +5; +3 becomes more stable down the group (Bi<sup>3+</sup>; inert pair effect).</p>\n<ul><li><b>Nitrogen is anomalous</b>: small, highly electronegative, forms <b>pπ–pπ multiple bonds</b> (N≡N), exists as diatomic N<sub>2</sub>; max covalency 4. Other members form single bonds and exist as tetra-atomic molecules P<sub>4</sub>, As<sub>4</sub>, Sb<sub>4</sub>.</li>\n<li>Nitrogen has two stable isotopes, <sup>14</sup>N and <sup>15</sup>N.</li>\n<li><b>Allotropy</b>: P (white, red, black), As, Sb show it; N (only gaseous N<sub>2</sub>) and Bi do not.<br><b>White P</b>: P<sub>4</sub> tetrahedron, P–P–P angle <b>60°</b> (strained) → very reactive, glows in the dark, poisonous, soluble in CS<sub>2</sub>, stored under water. <b>Red P</b>: polymeric, stable, non-poisonous, insoluble in CS<sub>2</sub>, does not glow.</li>\n<li><b>Hydrides</b> MH<sub>3</sub>: basicity and stability NH<sub>3</sub> &gt; PH<sub>3</sub> &gt; AsH<sub>3</sub> &gt; SbH<sub>3</sub> &gt; BiH<sub>3</sub>; reducing power increases down (BiH<sub>3</sub> strongest reductant). NH<sub>3</sub> forms hydrogen bonds → highest boiling point among its neighbours except SbH<sub>3</sub>. In the −3 state (NH<sub>3</sub>) they act as Lewis bases.</li></ul>",
+   "formulas": [
+    [
+     "Valence configuration",
+     "ns^2np^3"
+    ],
+    [
+     "Hydride stability / basicity",
+     "\\text{NH}_3>\\text{PH}_3>\\text{AsH}_3>\\text{SbH}_3>\\text{BiH}_3"
+    ]
+   ],
+   "tip": "N: diatomic, pπ–pπ, H-bonding, no allotropes. P₄: 60° angle; white P glows & is poisonous, red P is safe.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2019 · 03 May (M)",
+     "q": "Which element does NOT belong to group 15?",
+     "o": [
+      "Antimony",
+      "Selenium",
+      "Bismuth",
+      "Arsenic"
+     ],
+     "a": 1,
+     "exp": [
+      "Group 15: N, P, As, Sb, Bi. Se is in group 16."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2017",
+     "q": "Which element readily forms pπ–pπ multiple bonds with itself?",
+     "o": [
+      "Nitrogen",
+      "Arsenic",
+      "Phosphorus",
+      "Antimony"
+     ],
+     "a": 0,
+     "exp": [
+      "Small N atoms allow effective sideways overlap of 2p orbitals: N≡N. Larger atoms prefer single bonds."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2018",
+     "q": "Which group 15 element does NOT exist as a tetra-atomic molecule?",
+     "o": [
+      "Antimony",
+      "Arsenic",
+      "Nitrogen",
+      "Phosphorus"
+     ],
+     "a": 2,
+     "exp": [
+      "N exists as N₂ (triple bond). P₄, As₄ and Sb₄ are tetrahedral molecules."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2017",
+     "q": "Which element does NOT form diatomic molecules in its elemental state?",
+     "o": [
+      "Phosphorus",
+      "Nitrogen",
+      "Oxygen",
+      "Chlorine"
+     ],
+     "a": 0,
+     "exp": [
+      "White phosphorus is P₄ (tetra-atomic)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (M)",
+     "q": "How many stable isotopes does nitrogen have?",
+     "o": [
+      "2 (<sup>14</sup>N and <sup>15</sup>N)",
+      "4",
+      "3",
+      "1"
+     ],
+     "a": 0,
+     "exp": [
+      "Natural nitrogen: 99.6 % ¹⁴N and 0.4 % ¹⁵N."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2019 · 02 May (M)",
+     "q": "Which group 15 element does NOT show allotropy?",
+     "o": [
+      "Phosphorus",
+      "Bismuth",
+      "Arsenic",
+      "Antimony"
+     ],
+     "a": 1,
+     "exp": [
+      "P, As and Sb have allotropes; Bi (and N) do not."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 12 Oct (M)",
+     "q": "The P–P–P bond angle in white phosphorus (P<sub>4</sub>) is",
+     "o": [
+      "120°",
+      "90°",
+      "109.5°",
+      "60°"
+     ],
+     "a": 3,
+     "exp": [
+      "P₄ is a tetrahedron with P atoms at the corners; each face is an equilateral triangle → 60° (high strain → reactive)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2019 · 02 May (M)",
+     "q": "Which is NOT a property of red phosphorus?",
+     "o": [
+      "It glows in the dark and is soluble in CS<sub>2</sub>",
+      "It is non-poisonous",
+      "It is polymeric",
+      "It is less reactive than white phosphorus"
+     ],
+     "a": 0,
+     "exp": [
+      "Glowing (chemiluminescence) and solubility in CS₂ are properties of WHITE phosphorus."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 13 Oct (E)",
+     "q": "Which group 15 hydride shows hydrogen bonding?",
+     "o": [
+      "PH<sub>3</sub>",
+      "SbH<sub>3</sub>",
+      "NH<sub>3</sub>",
+      "AsH<sub>3</sub>"
+     ],
+     "a": 2,
+     "exp": [
+      "Only N is small and electronegative enough: N–H…N bonds."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2019 · 02 May (E)",
+     "q": "Group 15 elements act as Lewis bases in which oxidation state?",
+     "o": [
+      "−3 (as in NH<sub>3</sub>, PH<sub>3</sub>)",
+      "0",
+      "+5",
+      "+3 in oxides"
+     ],
+     "a": 0,
+     "exp": [
+      "In MH₃ molecules the central atom keeps a lone pair it can donate."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2019 · 02 May (M)",
+     "q": "Which hydride is the strongest reducing agent?",
+     "o": [
+      "BiH<sub>3</sub>",
+      "NH<sub>3</sub>",
+      "PH<sub>3</sub>",
+      "AsH<sub>3</sub>"
+     ],
+     "a": 0,
+     "exp": [
+      "M–H bond strength falls down the group, so H is released most easily from BiH₃."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The correct order of basic strength of group 15 hydrides is",
+     "o": [
+      "PH<sub>3</sub> > NH<sub>3</sub> > AsH<sub>3</sub> > SbH<sub>3</sub>",
+      "NH<sub>3</sub> > PH<sub>3</sub> > AsH<sub>3</sub> > SbH<sub>3</sub>",
+      "All are equally basic",
+      "SbH<sub>3</sub> > AsH<sub>3</sub> > PH<sub>3</sub> > NH<sub>3</sub>"
+     ],
+     "a": 1,
+     "exp": [
+      "Lone pair is most concentrated on small N; it spreads out on larger atoms."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The H–M–H bond angle decreases in the order",
+     "o": [
+      "SbH<sub>3</sub> > AsH<sub>3</sub> > PH<sub>3</sub> > NH<sub>3</sub>",
+      "PH<sub>3</sub> > NH<sub>3</sub> > AsH<sub>3</sub> > SbH<sub>3</sub>",
+      "NH<sub>3</sub> (107°) > PH<sub>3</sub> (94°) > AsH<sub>3</sub> > SbH<sub>3</sub>",
+      "all are 109.5°"
+     ],
+     "a": 2,
+     "exp": [
+      "Bigger central atoms use almost pure p orbitals for bonding, so angles approach 90°."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "White phosphorus is stored under water because it",
+     "o": [
+      "is soluble in kerosene",
+      "absorbs CO<sub>2</sub>",
+      "reacts violently with water",
+      "catches fire spontaneously in air"
+     ],
+     "a": 3,
+     "exp": [
+      "White P ignites in air at about 303 K; it does not react with water."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The maximum covalency of nitrogen is",
+     "o": [
+      "5",
+      "4",
+      "3",
+      "6"
+     ],
+     "a": 1,
+     "exp": [
+      "N has only 2s and 2p (no d orbitals): e.g. NH₄⁺ has 4 bonds. P can show 5 (PCl₅) or 6 ([PCl₆]⁻)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g15-compounds",
+   "title": "Nitrogen & Phosphorus Compounds: NH₃, Oxides of N, HNO₃, PCl₅, Oxoacids of P",
+   "notes": "<ul><li><b>Ammonia</b>: Haber process N<sub>2</sub> + 3H<sub>2</sub> ⇌ 2NH<sub>3</sub> over <b>iron</b> catalyst (Mo or K<sub>2</sub>O + Al<sub>2</sub>O<sub>3</sub> promoters), 200 atm, ~700 K. With chlorine: excess NH<sub>3</sub> → NH<sub>4</sub>Cl + N<sub>2</sub>; excess Cl<sub>2</sub> → NCl<sub>3</sub> (explosive) + HCl. NH<sub>3</sub> + NaOCl (with glue) → hydrazine N<sub>2</sub>H<sub>4</sub> (Raschig).</li>\n<li><b>Oxides of nitrogen</b>: N<sub>2</sub>O (+1) <b>laughing gas</b>, colourless; NO (+2) colourless, paramagnetic; N<sub>2</sub>O<sub>3</sub> (+3) <b>nitrogen sesquioxide</b>, blue solid; NO<sub>2</sub> (+4) <b>brown</b> gas; N<sub>2</sub>O<sub>5</sub> (+5).</li>\n<li><b>Nitric acid</b> — Ostwald process: 4NH<sub>3</sub> + 5O<sub>2</sub> → 4NO + 6H<sub>2</sub>O over Pt/Rh gauze at 500 K → NO<sub>2</sub> → HNO<sub>3</sub>.</li>\n<li><b>PCl<sub>5</sub></b> (sp<sup>3</sup>d) is a chlorinating agent: R–OH → R–Cl, RCOOH → RCOCl. In the solid it is [PCl<sub>4</sub>]<sup>+</sup>[PCl<sub>6</sub>]<sup>−</sup>.</li>\n<li><b>Oxoacids of phosphorus</b>: H<sub>3</sub>PO<sub>2</sub> hypophosphorous (+1, monobasic, strong reductant — 2 P–H); H<sub>3</sub>PO<sub>3</sub> phosphorous (+3, dibasic, 1 P–H, disproportionates on heating: 4H<sub>3</sub>PO<sub>3</sub> → 3H<sub>3</sub>PO<sub>4</sub> + PH<sub>3</sub>); H<sub>3</sub>PO<sub>4</sub> orthophosphoric (+5, tribasic; from P<sub>4</sub>O<sub>10</sub> + 6H<sub>2</sub>O); H<sub>4</sub>P<sub>2</sub>O<sub>7</sub> pyrophosphoric (+5; 4 P–OH, 2 P=O, 1 P–O–P). Basicity = number of P–OH groups; P–H bonds make the acid reducing.</li>\n<li>BiCl<sub>3</sub> is hydrolysed on dilution: BiCl<sub>3</sub> + H<sub>2</sub>O → BiOCl↓ (white) + 2HCl.</li></ul>",
+   "formulas": [
+    [
+     "Haber process",
+     "\\text{N}_2+3\\text{H}_2\\underset{\\text{Fe}}{\\rightleftharpoons}2\\text{NH}_3,\\ \\ \\Delta H<0"
+    ],
+    [
+     "Ostwald process (step 1)",
+     "4\\text{NH}_3+5\\text{O}_2\\xrightarrow{\\text{Pt/Rh}}4\\text{NO}+6\\text{H}_2\\text{O}"
+    ],
+    [
+     "Basicity of a P oxoacid",
+     "\\text{basicity}=\\text{number of P–OH groups}"
+    ]
+   ],
+   "tip": "Basicity of P oxoacids = number of P–OH; P–H bonds make them reducing. NO₂ = brown; N₂O = laughing gas; N₂O₃ = sesquioxide.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 15 May (E) | MHT-CET 2024 · 11 May (M) | MHT-CET 2012",
+     "q": "Which catalyst is used in Haber’s process for ammonia?",
+     "o": [
+      "Nickel",
+      "Platinum gauze",
+      "Iron, with molybdenum or K<sub>2</sub>O/Al<sub>2</sub>O<sub>3</sub> as promoter",
+      "V<sub>2</sub>O<sub>5</sub>"
+     ],
+     "a": 2,
+     "exp": [
+      "N₂ + 3H₂ ⇌ 2NH₃ over finely divided Fe; K₂O and Al₂O₃ (or Mo) act as promoters. Pt/Rh is used in the Ostwald process; V₂O₅ in the contact process."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 05 Aug (E)",
+     "q": "Chlorine reacts with EXCESS ammonia to give",
+     "o": [
+      "NCl<sub>3</sub> and HCl",
+      "N<sub>2</sub>H<sub>4</sub> and HCl",
+      "NH<sub>2</sub>Cl only",
+      "NH<sub>4</sub>Cl and N<sub>2</sub>"
+     ],
+     "a": 3,
+     "exp": [
+      "8NH₃ + 3Cl₂ → 6NH₄Cl + N₂ (the HCl formed combines with excess NH₃)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 10 Aug (M)",
+     "q": "EXCESS chlorine reacts with ammonia to give",
+     "o": [
+      "N<sub>2</sub> and H<sub>2</sub>",
+      "N<sub>2</sub>O and HCl",
+      "NH<sub>4</sub>Cl and N<sub>2</sub>",
+      "NCl<sub>3</sub> and HCl"
+     ],
+     "a": 3,
+     "exp": [
+      "NH₃ + 3Cl₂ → NCl₃ (explosive) + 3HCl."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2018",
+     "q": "Excess ammonia treated with sodium hypochlorite in the presence of glue (gelatin) gives",
+     "o": [
+      "ammonium chloride only",
+      "hydroxylamine",
+      "hydrazine, N<sub>2</sub>H<sub>4</sub>",
+      "nitrogen trichloride"
+     ],
+     "a": 2,
+     "exp": [
+      "Raschig process: 2NH₃ + NaOCl → N₂H₄ + NaCl + H₂O; glue removes metal ions that would decompose hydrazine."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 16 Oct (E)",
+     "q": "Catalytic oxidation of ammonia (Ostwald process) over Pt/Rh gives",
+     "o": [
+      "NO<sub>2</sub> directly",
+      "N<sub>2</sub>O",
+      "nitric oxide, NO",
+      "N<sub>2</sub>"
+     ],
+     "a": 2,
+     "exp": [
+      "4NH₃ + 5O₂ → 4NO + 6H₂O at about 500 K; NO is then oxidised to NO₂ and absorbed in water → HNO₃."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 15 Oct (E) | MHT-CET 2020 · 13 Oct (M)",
+     "q": "Which oxide of nitrogen is a brown gas?",
+     "o": [
+      "NO",
+      "NO<sub>2</sub>",
+      "N<sub>2</sub>O",
+      "N<sub>2</sub>O<sub>5</sub>"
+     ],
+     "a": 1,
+     "exp": [
+      "NO₂ (an odd-electron molecule) is reddish-brown; it dimerises to colourless N₂O₄ on cooling."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 12 Oct (E) | MHT-CET 2012",
+     "q": "Laughing gas is",
+     "o": [
+      "NO<sub>2</sub>",
+      "N<sub>2</sub>O<sub>3</sub>",
+      "NO",
+      "N<sub>2</sub>O"
+     ],
+     "a": 3,
+     "exp": [
+      "Nitrous oxide (dinitrogen oxide), N in +1; a mild anaesthetic."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2019 · 02 May (M) | MHT-CET 2019 · 02 May (E)",
+     "q": "Nitrogen sesquioxide is",
+     "o": [
+      "N<sub>2</sub>O<sub>4</sub>",
+      "N<sub>2</sub>O<sub>5</sub>",
+      "NO",
+      "N<sub>2</sub>O<sub>3</sub>"
+     ],
+     "a": 3,
+     "exp": [
+      "Sesqui = 1½: O : N = 3 : 2 → N₂O₃ (N in +3, anhydride of HNO₂)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2018",
+     "q": "In which substance does nitrogen show its lowest oxidation state?",
+     "o": [
+      "NH<sub>3</sub>",
+      "NH<sub>2</sub>OH",
+      "N<sub>2</sub>",
+      "N<sub>2</sub>H<sub>4</sub>"
+     ],
+     "a": 0,
+     "exp": [
+      "NH₃ −3; N₂H₄ −2; NH₂OH −1; N₂ 0."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 16 Oct (E)",
+     "q": "Which reaction shows PCl<sub>5</sub> acting as a chlorinating agent?",
+     "o": [
+      "C<sub>2</sub>H<sub>5</sub>OH + PCl<sub>5</sub> → C<sub>2</sub>H<sub>5</sub>Cl + POCl<sub>3</sub> + HCl",
+      "P<sub>4</sub> + 10Cl<sub>2</sub> → 4PCl<sub>5</sub>",
+      "PCl<sub>5</sub> → PCl<sub>3</sub> + Cl<sub>2</sub>",
+      "PCl<sub>3</sub> + Cl<sub>2</sub> → PCl<sub>5</sub>"
+     ],
+     "a": 0,
+     "exp": [
+      "PCl₅ replaces –OH of alcohols/acids by –Cl."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 14 Oct (E)",
+     "q": "P<sub>4</sub>O<sub>10</sub> dissolves in water to give",
+     "o": [
+      "phosphine and O<sub>2</sub>",
+      "hypophosphorous acid",
+      "orthophosphoric acid, H<sub>3</sub>PO<sub>4</sub>",
+      "phosphorous acid, H<sub>3</sub>PO<sub>3</sub>"
+     ],
+     "a": 2,
+     "exp": [
+      "P₄O₁₀ + 6H₂O → 4H₃PO₄ (P stays +5). It is a powerful dehydrating agent."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (M)",
+     "q": "The formula of pyrophosphoric acid is",
+     "o": [
+      "H<sub>4</sub>P<sub>2</sub>O<sub>6</sub>",
+      "HPO<sub>3</sub>",
+      "H<sub>4</sub>P<sub>2</sub>O<sub>7</sub>",
+      "H<sub>3</sub>PO<sub>4</sub>"
+     ],
+     "a": 2,
+     "exp": [
+      "Two H₃PO₄ molecules condense with loss of one water: 2H₃PO₄ − H₂O = H₄P₂O₇."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 16 Oct (E)",
+     "q": "The numbers of P–OH and P=O bonds in pyrophosphoric acid are",
+     "o": [
+      "2 P–OH and 4 P=O",
+      "3 P–OH and 2 P=O",
+      "4 P–OH and 1 P=O",
+      "4 P–OH and 2 P=O"
+     ],
+     "a": 3,
+     "exp": [
+      "(HO)₂P(=O)–O–P(=O)(OH)₂: four –OH, two P=O and one bridging P–O–P (tetrabasic)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 19 Oct (E)",
+     "q": "The highest oxidation state of phosphorus shown in its oxoacids is",
+     "o": [
+      "+7",
+      "+3",
+      "+5",
+      "+1"
+     ],
+     "a": 2,
+     "exp": [
+      "P has 5 valence electrons: +5 in H₃PO₄, H₄P₂O₇, HPO₃."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 12 Oct (M)",
+     "q": "The lowest oxidation state of phosphorus in its oxoacids is shown in",
+     "o": [
+      "H<sub>3</sub>PO<sub>2</sub> (+1)",
+      "H<sub>3</sub>PO<sub>3</sub> (+3)",
+      "H<sub>3</sub>PO<sub>4</sub> (+5)",
+      "H<sub>4</sub>P<sub>2</sub>O<sub>7</sub> (+5)"
+     ],
+     "a": 0,
+     "exp": [
+      "Hypophosphorous acid: 3 + x − 4 = 0 → x = +1."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2018",
+     "q": "Which oxoacid of phosphorus disproportionates on heating?",
+     "o": [
+      "H<sub>3</sub>PO<sub>4</sub>",
+      "H<sub>3</sub>PO<sub>3</sub>",
+      "H<sub>4</sub>P<sub>2</sub>O<sub>7</sub>",
+      "HPO<sub>3</sub>"
+     ],
+     "a": 1,
+     "exp": [
+      "4H₃PO₃ → 3H₃PO₄ (+5) + PH₃ (−3): P(+3) is both oxidised and reduced."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2011",
+     "q": "Which oxoacid of phosphorus is a strong reducing agent?",
+     "o": [
+      "H<sub>3</sub>PO<sub>4</sub>",
+      "H<sub>4</sub>P<sub>2</sub>O<sub>7</sub>",
+      "HPO<sub>3</sub>",
+      "H<sub>3</sub>PO<sub>2</sub>"
+     ],
+     "a": 3,
+     "exp": [
+      "H₃PO₂ has two P–H bonds; acids with P–H bonds reduce (e.g. AgNO₃ to Ag)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2012",
+     "q": "BiCl<sub>3</sub> dissolved in dilute HCl gives a white precipitate when diluted with water. The precipitate is",
+     "o": [
+      "Bi<sub>2</sub>O<sub>3</sub>",
+      "BiH<sub>3</sub>",
+      "BiOCl",
+      "Bi(OH)<sub>3</sub>"
+     ],
+     "a": 2,
+     "exp": [
+      "BiCl₃ + H₂O ⇌ BiOCl↓ (bismuth oxychloride) + 2HCl; adding HCl dissolves it again."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The basicity of phosphorous acid, H<sub>3</sub>PO<sub>3</sub>, is",
+     "o": [
+      "3",
+      "0",
+      "1",
+      "2"
+     ],
+     "a": 3,
+     "exp": [
+      "Structure HP(=O)(OH)₂: only the two –OH hydrogens ionise; the P–H hydrogen does not."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The basicity of hypophosphorous acid, H<sub>3</sub>PO<sub>2</sub>, is",
+     "o": [
+      "3",
+      "1",
+      "2",
+      "0"
+     ],
+     "a": 1,
+     "exp": [
+      "H₂P(=O)OH: one P–OH, two P–H → monobasic."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "In the Haber process the conditions that favour more ammonia (Le Chatelier) are",
+     "o": [
+      "high pressure and moderate (low) temperature",
+      "low pressure and high temperature",
+      "low pressure and low temperature",
+      "pressure has no effect"
+     ],
+     "a": 0,
+     "exp": [
+      "4 mol gas → 2 mol gas: high pressure helps. The reaction is exothermic, so lower temperature helps, but ~700 K is used for a reasonable rate."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "In the solid state PCl<sub>5</sub> exists as",
+     "o": [
+      "P<sup>5+</sup> and 5Cl<sup>−</sup>",
+      "PCl<sub>3</sub> + Cl<sub>2</sub>",
+      "[PCl<sub>4</sub>]<sup>+</sup>[PCl<sub>6</sub>]<sup>−</sup>",
+      "discrete PCl<sub>5</sub> molecules"
+     ],
+     "a": 2,
+     "exp": [
+      "Tetrahedral PCl₄⁺ and octahedral PCl₆⁻ ions pack in the crystal."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Phosphine (PH<sub>3</sub>) is prepared in the laboratory by heating white phosphorus with",
+     "o": [
+      "dilute HCl",
+      "chlorine",
+      "concentrated NaOH in an inert atmosphere",
+      "water"
+     ],
+     "a": 2,
+     "exp": [
+      "P₄ + 3NaOH + 3H₂O → PH₃ + 3NaH₂PO₂ (a disproportionation)."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -273,4 +273,52 @@ r"""<ul><li><b>NaOH</b>: white, deliquescent, strong base, made by electrolysis 
    [r"3Cl₂ + 6NaOH (hot, conc.) → 5NaCl + NaClO₃ + 3H₂O (disproportionation).", r"With cold dilute NaOH: NaCl + NaOCl."]),
 ], tip=r"Solvay: NH₃ + CO₂ through brine → NaHCO₃; by-product CaCl₂. BaSO₄ = barium meal.")
 
+topic(T, "extra-practice", "Extra Practice (MHT-CET Level): Group 1 & 2 Trends and Compounds",
+r"""<p>Quick revision of the trends most often tested:</p>
+<ul><li>Solubility of hydroxides <b>increases</b> down group 2 (Be(OH)<sub>2</sub> least, Ba(OH)<sub>2</sub> most); solubility of sulphates <b>decreases</b> (BeSO<sub>4</sub> most soluble, BaSO<sub>4</sub> insoluble).</li>
+<li>Thermal stability of carbonates and nitrates <b>increases</b> down both groups; Li<sub>2</sub>CO<sub>3</sub> and LiNO<sub>3</sub> behave like group 2 salts.</li>
+<li>Flame colours: Li crimson red, Na golden yellow, K lilac, Ca brick red, Sr crimson, Ba apple green. Be and Mg give no flame colour (electrons too tightly held).</li>
+<li>Hydration enthalpy: Li<sup>+</sup> &gt; Na<sup>+</sup> &gt; K<sup>+</sup>; so Li is the strongest reducing agent in water (most negative E°) though it reacts less vigorously than Na/K.</li>
+<li>Plaster of Paris: CaSO<sub>4</sub>·½H<sub>2</sub>O; gypsum: CaSO<sub>4</sub>·2H<sub>2</sub>O; washing soda: Na<sub>2</sub>CO<sub>3</sub>·10H<sub>2</sub>O; Epsom salt: MgSO<sub>4</sub>·7H<sub>2</sub>O.</li></ul>""",
+[["Flame colours", r"\text{Li red, Na yellow, K lilac, Ca brick-red, Sr crimson, Ba green}"],
+ ["Plaster of Paris", r"\text{CaSO}_4\cdot2\text{H}_2\text{O}\xrightarrow{393\ \text{K}}\text{CaSO}_4\cdot\tfrac12\text{H}_2\text{O}+\tfrac32\text{H}_2\text{O}"]],
+[
+ q("P", r"Which alkaline-earth hydroxide is the most soluble in water?",
+   r"Ba(OH)<sub>2</sub>", [r"Be(OH)<sub>2</sub>", r"Mg(OH)<sub>2</sub>", r"Ca(OH)<sub>2</sub>"],
+   [r"Lattice enthalpy falls faster than hydration enthalpy down the group, so hydroxide solubility rises."]),
+ q("P", r"Which alkaline-earth sulphate is the least soluble in water?",
+   r"BaSO<sub>4</sub>", [r"BeSO<sub>4</sub>", r"MgSO<sub>4</sub>", r"CaSO<sub>4</sub>"],
+   [r"Hydration enthalpy of the large Ba²⁺ is too small to overcome the lattice enthalpy; that is why BaSO₄ is safe as a barium meal."]),
+ q("P", r"Which element imparts a brick-red colour to a flame?",
+   r"Calcium", [r"Strontium", r"Barium", r"Sodium"],
+   [r"Ca brick red; Sr crimson; Ba apple green; Na golden yellow."]),
+ q("P", r"Why do Be and Mg not impart colour to a flame?",
+   r"Their electrons are too strongly bound to be excited by the flame’s energy", [r"They are not metals", r"They form peroxides", r"They are radioactive"],
+   [r"Small atoms with high ionisation enthalpy need more energy than a Bunsen flame provides."]),
+ q("P", r"Lithium is the strongest reducing agent among alkali metals in aqueous solution because",
+   r"Li<sup>+</sup> has the highest hydration enthalpy", [r"Li has the lowest ionisation enthalpy", r"Li is the largest atom", r"Li forms a superoxide"],
+   [r"The very large hydration energy of small Li⁺ makes its E° the most negative (−3.04 V)."]),
+ q("P", r"The formula of Plaster of Paris is",
+   r"CaSO<sub>4</sub>·½H<sub>2</sub>O", [r"CaSO<sub>4</sub>·2H<sub>2</sub>O", r"CaSO<sub>4</sub>", r"CaCO<sub>3</sub>·H<sub>2</sub>O"],
+   [r"Gypsum (CaSO₄·2H₂O) heated to 393 K loses 1½ H₂O to give the hemihydrate."]),
+ q("P", r"Washing soda is",
+   r"Na<sub>2</sub>CO<sub>3</sub>·10H<sub>2</sub>O", [r"NaHCO<sub>3</sub>", r"Na<sub>2</sub>CO<sub>3</sub>", r"NaOH"],
+   [r"Sodium carbonate decahydrate; it loses water on exposure (efflorescence)."]),
+ q("P", r"Which carbonate is the most stable to heat?",
+   r"BaCO<sub>3</sub>", [r"BeCO<sub>3</sub>", r"MgCO<sub>3</sub>", r"Li<sub>2</sub>CO<sub>3</sub>"],
+   [r"Larger cations polarise the carbonate ion less, so decomposition needs a higher temperature."]),
+ q("P", r"Which alkali metal reacts least vigorously with water?",
+   r"Lithium", [r"Sodium", r"Potassium", r"Caesium"],
+   [r"Li has the highest ionisation enthalpy and a high melting point; it reacts slowly although its E° is the most negative."]),
+ q("P", r"Epsom salt is",
+   r"MgSO<sub>4</sub>·7H<sub>2</sub>O", [r"CaSO<sub>4</sub>·2H<sub>2</sub>O", r"Na<sub>2</sub>SO<sub>4</sub>·10H<sub>2</sub>O", r"MgCl<sub>2</sub>·6H<sub>2</sub>O"],
+   [r"Magnesium sulphate heptahydrate — a laxative."]),
+ q("P", r"Which statement is correct about beryllium chloride?",
+   r"It is covalent and exists as a chain polymer in the solid state", [r"It is ionic like CaCl<sub>2</sub>", r"It is insoluble in organic solvents", r"It is a strong reducing agent"],
+   [r"Small, highly charged Be²⁺ polarises Cl⁻ → covalent BeCl₂; Cl bridges form chains in the solid; it is a Lewis acid."]),
+ q("P", r"Hydrogen is placed with group 1 as well as group 17 because it",
+   r"has one electron and can either lose it (H<sup>+</sup>) or gain one (H<sup>−</sup>)", [r"is a metal", r"has a full outer shell", r"has two electrons"],
+   [r"1s¹: like ns¹ alkali metals; one electron short of He like halogens."]),
+], tip=r"Down group 2: hydroxide solubility ↑, sulphate solubility ↓, carbonate stability ↑.")
+
 write(T, "hsc-11-chemistry-ch8-elements-of-group-1-and-2", "Elements of Group 1 and Group 2")

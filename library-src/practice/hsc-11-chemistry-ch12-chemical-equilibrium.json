@@ -1,0 +1,388 @@
+{
+ "chapter": "Chemical Equilibrium",
+ "math": true,
+ "total": 22,
+ "topics": [
+  {
+   "id": "basics",
+   "title": "Reversible Reactions & Characteristics of Equilibrium",
+   "notes": "<p>In a <b>reversible reaction</b> products change back into reactants. <b>Chemical equilibrium</b> is reached when the rates of the forward and backward reactions become equal — concentrations then stay constant (dynamic, not static).</p>\n<ul><li>Equilibrium can be reached from either side, only in a closed system, at constant temperature.</li>\n<li>A catalyst does not change the equilibrium position; it only makes equilibrium reach faster.</li>\n<li><b>Homogeneous</b> equilibrium: all species in one phase (N<sub>2</sub> + 3H<sub>2</sub> ⇌ 2NH<sub>3</sub>). <b>Heterogeneous</b>: more than one phase (CaCO<sub>3</sub>(s) ⇌ CaO(s) + CO<sub>2</sub>(g)).</li>\n<li>Physical equilibria: ice ⇌ water at 273 K, liquid ⇌ vapour in a closed vessel, dissolution of a solid in a saturated solution.</li></ul>",
+   "formulas": [
+    [
+     "At equilibrium",
+     "r_f=r_b"
+    ]
+   ],
+   "tip": "Equilibrium is dynamic: rate forward = rate backward; concentrations constant, not equal.",
+   "qs": [
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "At chemical equilibrium,",
+     "o": [
+      "only the forward reaction occurs",
+      "the concentrations of reactants and products are always equal",
+      "the rates of the forward and backward reactions are equal",
+      "both reactions stop"
+     ],
+     "a": 2,
+     "exp": [
+      "Equilibrium is dynamic: both reactions continue at the same rate, so concentrations stay constant (not necessarily equal)."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which is an example of heterogeneous equilibrium?",
+     "o": [
+      "CaCO<sub>3</sub>(s) ⇌ CaO(s) + CO<sub>2</sub>(g)",
+      "H<sub>2</sub>(g) + I<sub>2</sub>(g) ⇌ 2HI(g)",
+      "CH<sub>3</sub>COOH(l) + C<sub>2</sub>H<sub>5</sub>OH(l) ⇌ ester + water",
+      "N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g)"
+     ],
+     "a": 0,
+     "exp": [
+      "Two solid phases and a gas phase are present."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Adding a catalyst to a reaction at equilibrium",
+     "o": [
+      "shifts the equilibrium to the left",
+      "increases the yield of product",
+      "does not change the equilibrium composition",
+      "changes the value of K"
+     ],
+     "a": 2,
+     "exp": [
+      "A catalyst speeds up the forward and backward reactions equally."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A chemical equilibrium can be established only in a",
+     "o": [
+      "system at changing temperature",
+      "system where products escape",
+      "open system",
+      "closed system"
+     ],
+     "a": 3,
+     "exp": [
+      "If a product escapes (e.g. CO₂ from an open vessel), the reaction just goes to completion."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k",
+   "title": "Law of Mass Action, K<sub>c</sub>, K<sub>p</sub> & Reaction Quotient",
+   "notes": "<p>For aA + bB ⇌ cC + dD: $K_c=\\dfrac{[C]^c[D]^d}{[A]^a[B]^b}$. Pure solids and liquids are left out (their activity is 1).</p>\n<ul><li>K<sub>p</sub> uses partial pressures. Relation: $K_p=K_c(RT)^{\\Delta n}$, Δn = moles of gaseous products − moles of gaseous reactants. If Δn = 0, K<sub>p</sub> = K<sub>c</sub>.</li>\n<li><b>Reverse</b> reaction: K′ = 1/K. Equation <b>multiplied by n</b>: K′ = K<sup>n</sup>. Equation halved: K′ = √K. Adding equations: multiply their K values.</li>\n<li>K depends <b>only on temperature</b> (not on concentration, pressure or catalyst).</li>\n<li>Large K (&gt; 10<sup>3</sup>) → products favoured; small K (&lt; 10<sup>−3</sup>) → reactants favoured.</li>\n<li><b>Reaction quotient Q</b> (same expression, any moment): Q &lt; K → reaction goes forward; Q &gt; K → backward; Q = K → at equilibrium.</li></ul>",
+   "formulas": [
+    [
+     "Equilibrium constant",
+     "K_c=\\dfrac{[C]^c[D]^d}{[A]^a[B]^b}"
+    ],
+    [
+     "K_p and K_c",
+     "K_p=K_c(RT)^{\\Delta n_g}"
+    ],
+    [
+     "Reverse / multiplied equations",
+     "K_{\\text{rev}}=\\dfrac1K,\\quad K_{(\\times n)}=K^n"
+    ]
+   ],
+   "tip": "Reverse → 1/K; ×n → Kⁿ; add equations → multiply K. Kp = Kc(RT)^Δn.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2020 · 16 Oct (E)",
+     "q": "The equilibrium constant of a reaction is 20. The equilibrium constant of the reverse reaction is",
+     "o": [
+      "400",
+      "20",
+      "0.05",
+      "−20"
+     ],
+     "a": 2,
+     "exp": [
+      "$K_{\\text{rev}}=\\dfrac1K=\\dfrac1{20}=0.05$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For N<sub>2</sub> + 3H<sub>2</sub> ⇌ 2NH<sub>3</sub>, K = 64. The equilibrium constant for ½N<sub>2</sub> + 3/2 H<sub>2</sub> ⇌ NH<sub>3</sub> is",
+     "o": [
+      "32",
+      "64",
+      "8",
+      "4096"
+     ],
+     "a": 2,
+     "exp": [
+      "Halving the equation gives K′ = √K = √64 = 8."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For which reaction is K<sub>p</sub> = K<sub>c</sub>?",
+     "o": [
+      "PCl<sub>5</sub>(g) ⇌ PCl<sub>3</sub>(g) + Cl<sub>2</sub>(g)",
+      "2SO<sub>2</sub>(g) + O<sub>2</sub>(g) ⇌ 2SO<sub>3</sub>(g)",
+      "N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g)",
+      "H<sub>2</sub>(g) + I<sub>2</sub>(g) ⇌ 2HI(g)"
+     ],
+     "a": 3,
+     "exp": [
+      "Δn = 2 − 2 = 0, so (RT)⁰ = 1."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For PCl<sub>5</sub>(g) ⇌ PCl<sub>3</sub>(g) + Cl<sub>2</sub>(g), the relation between K<sub>p</sub> and K<sub>c</sub> is",
+     "o": [
+      "K<sub>p</sub> = K<sub>c</sub>(RT)<sup>2</sup>",
+      "K<sub>p</sub> = K<sub>c</sub>(RT)",
+      "K<sub>p</sub> = K<sub>c</sub>",
+      "K<sub>p</sub> = K<sub>c</sub>/(RT)"
+     ],
+     "a": 1,
+     "exp": [
+      "Δn = 2 − 1 = +1."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For CaCO<sub>3</sub>(s) ⇌ CaO(s) + CO<sub>2</sub>(g), the equilibrium constant K<sub>p</sub> equals",
+     "o": [
+      "p<sub>CO₂</sub>",
+      "1/p<sub>CO₂</sub>",
+      "[CaO][CO<sub>2</sub>]",
+      "p<sub>CaO</sub> × p<sub>CO₂</sub> / p<sub>CaCO₃</sub>"
+     ],
+     "a": 0,
+     "exp": [
+      "Pure solids are omitted from the expression, leaving only the gas."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "At 500 K, [H<sub>2</sub>] = 0.2 M, [I<sub>2</sub>] = 0.2 M and [HI] = 0.8 M at equilibrium for H<sub>2</sub> + I<sub>2</sub> ⇌ 2HI. K<sub>c</sub> is",
+     "o": [
+      "4",
+      "20",
+      "0.0625",
+      "16"
+     ],
+     "a": 3,
+     "exp": [
+      "$K_c=\\dfrac{(0.8)^2}{0.2\\times0.2}=\\dfrac{0.64}{0.04}=16$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For a reaction Q = 5 while K = 20. The reaction will",
+     "o": [
+      "proceed in the backward direction",
+      "be at equilibrium",
+      "stop",
+      "proceed in the forward direction"
+     ],
+     "a": 3,
+     "exp": [
+      "Q < K: too few products, so more products form until Q = K."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The value of the equilibrium constant of a given reaction changes with",
+     "o": [
+      "addition of a catalyst",
+      "pressure",
+      "concentration of reactants",
+      "temperature only"
+     ],
+     "a": 3,
+     "exp": [
+      "K is constant at a fixed temperature; for exothermic reactions it decreases as T rises."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "K<sub>1</sub> and K<sub>2</sub> are the equilibrium constants of A ⇌ B and B ⇌ C. The equilibrium constant of A ⇌ C is",
+     "o": [
+      "K<sub>1</sub> × K<sub>2</sub>",
+      "K<sub>2</sub> − K<sub>1</sub>",
+      "K<sub>1</sub> + K<sub>2</sub>",
+      "K<sub>1</sub>/K<sub>2</sub>"
+     ],
+     "a": 0,
+     "exp": [
+      "Adding equations multiplies their equilibrium constants."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "le-chatelier",
+   "title": "Le Chatelier’s Principle & Industrial Applications",
+   "notes": "<p><b>Le Chatelier</b>: if a system at equilibrium is disturbed, it shifts so as to <b>oppose the change</b>.</p>\n<ul><li><b>Concentration</b>: adding a reactant (or removing a product) shifts forward.</li>\n<li><b>Pressure</b> (gases): increasing pressure shifts towards <b>fewer gas moles</b>. No effect when Δn<sub>g</sub> = 0. Adding inert gas at constant volume: no effect.</li>\n<li><b>Temperature</b>: raising T favours the <b>endothermic</b> direction (and changes K). For exothermic reactions (Haber, contact process) lower T increases yield.</li>\n<li><b>Haber</b>: N<sub>2</sub> + 3H<sub>2</sub> ⇌ 2NH<sub>3</sub>, ΔH &lt; 0 — high pressure (~200 atm), moderate temperature (~700 K), Fe catalyst. <b>Contact process</b>: 2SO<sub>2</sub> + O<sub>2</sub> ⇌ 2SO<sub>3</sub>, ΔH &lt; 0 — V<sub>2</sub>O<sub>5</sub>, ~720 K, ~2 bar.</li></ul>",
+   "formulas": [
+    [
+     "Pressure effect",
+     "P\\uparrow\\Rightarrow\\text{shift towards fewer gaseous moles}"
+    ],
+    [
+     "Temperature effect",
+     "T\\uparrow\\Rightarrow\\text{shift in the endothermic direction}"
+    ]
+   ],
+   "tip": "Le Chatelier: the system always works AGAINST the change you make.",
+   "qs": [
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g), ΔH = −92 kJ, the yield of NH<sub>3</sub> increases by",
+     "o": [
+      "increasing pressure and lowering temperature",
+      "removing N<sub>2</sub>",
+      "adding a catalyst",
+      "decreasing pressure and raising temperature"
+     ],
+     "a": 0,
+     "exp": [
+      "4 gas moles → 2: high pressure favours NH₃. Exothermic: lower temperature favours NH₃."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Pressure has no effect on the equilibrium",
+     "o": [
+      "PCl<sub>5</sub>(g) ⇌ PCl<sub>3</sub>(g) + Cl<sub>2</sub>(g)",
+      "2SO<sub>2</sub>(g) + O<sub>2</sub>(g) ⇌ 2SO<sub>3</sub>(g)",
+      "N<sub>2</sub>O<sub>4</sub>(g) ⇌ 2NO<sub>2</sub>(g)",
+      "H<sub>2</sub>(g) + I<sub>2</sub>(g) ⇌ 2HI(g)"
+     ],
+     "a": 3,
+     "exp": [
+      "Equal gaseous moles on both sides (Δn = 0)."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For the endothermic reaction N<sub>2</sub>O<sub>4</sub>(g) ⇌ 2NO<sub>2</sub>(g), raising the temperature",
+     "o": [
+      "has no effect",
+      "shifts it backward",
+      "stops the reaction",
+      "shifts the equilibrium forward (more brown NO<sub>2</sub>)"
+     ],
+     "a": 3,
+     "exp": [
+      "Heat behaves like a reactant in an endothermic reaction; adding heat pushes it forward and K increases."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "In PCl<sub>5</sub> ⇌ PCl<sub>3</sub> + Cl<sub>2</sub>, adding more Cl<sub>2</sub> at constant temperature",
+     "o": [
+      "has no effect",
+      "shifts the equilibrium backward (more PCl<sub>5</sub>)",
+      "changes K",
+      "shifts it forward"
+     ],
+     "a": 1,
+     "exp": [
+      "The system uses up the added Cl₂ by forming PCl₅; K is unchanged."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "In the contact process 2SO<sub>2</sub> + O<sub>2</sub> ⇌ 2SO<sub>3</sub>, the catalyst used is",
+     "o": [
+      "V<sub>2</sub>O<sub>5</sub>",
+      "Pt/Rh gauze",
+      "Fe",
+      "Ni"
+     ],
+     "a": 0,
+     "exp": [
+      "Vanadium pentoxide at about 720 K."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Adding an inert gas to an equilibrium mixture at constant volume",
+     "o": [
+      "doubles K",
+      "shifts it towards more moles",
+      "does not change the equilibrium",
+      "shifts it towards fewer moles"
+     ],
+     "a": 2,
+     "exp": [
+      "At constant volume the partial pressures (concentrations) of the reacting gases are unchanged."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dissociation",
+   "title": "Degree of Dissociation (Weak Electrolytes)",
+   "notes": "<p>For a weak acid HA ⇌ H<sup>+</sup> + A<sup>−</sup> of concentration c and degree of dissociation α (fraction ionised), <b>Ostwald’s dilution law</b>: $K_a=\\dfrac{c\\alpha^2}{1-\\alpha}\\approx c\\alpha^2$ (α small). So $\\alpha=\\sqrt{K_a/c}$ — dilution increases α. Percent dissociation = α × 100.</p>",
+   "formulas": [
+    [
+     "Ostwald’s dilution law",
+     "K_a\\approx c\\alpha^2\\ \\Rightarrow\\ \\alpha=\\sqrt{\\dfrac{K_a}{c}}"
+    ],
+    [
+     "Hydrogen-ion concentration",
+     "[\\text{H}^+]=c\\alpha=\\sqrt{K_ac}"
+    ]
+   ],
+   "tip": "α = √(K/c) for a weak electrolyte; dilution increases α.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2023 · 10 May (E)",
+     "q": "A 0.1 M weak acid HX has K<sub>a</sub> = 1 × 10<sup>−5</sup>. Its percent dissociation is",
+     "o": [
+      "0.1 %",
+      "10 %",
+      "0.01 %",
+      "1 %"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\alpha=\\sqrt{\\dfrac{10^{-5}}{0.1}}=\\sqrt{10^{-4}}=0.01$",
+      "Percent = 1 %."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 20 Sep (E)",
+     "q": "A weak monobasic acid is 0.5 % dissociated and has K<sub>a</sub> = 2.5 × 10<sup>−5</sup>. Its molar concentration is",
+     "o": [
+      "2.5 M",
+      "0.5 M",
+      "1.0 M",
+      "0.1 M"
+     ],
+     "a": 2,
+     "exp": [
+      "α = 0.005. $c=\\dfrac{K_a}{\\alpha^2}=\\dfrac{2.5\\times10^{-5}}{2.5\\times10^{-5}}=1.0$ M"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "On diluting a weak acid solution, its degree of dissociation",
+     "o": [
+      "decreases",
+      "remains constant",
+      "becomes zero",
+      "increases"
+     ],
+     "a": 3,
+     "exp": [
+      "α = √(K/c): smaller c → larger α."
+     ]
+    }
+   ]
+  }
+ ]
+}

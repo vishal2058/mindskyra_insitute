@@ -1,0 +1,409 @@
+{
+ "chapter": "Introduction to Analytical Chemistry",
+ "math": true,
+ "total": 24,
+ "topics": [
+  {
+   "id": "analysis",
+   "title": "Qualitative & Quantitative Analysis, Significant Figures",
+   "notes": "<p><b>Analytical chemistry</b> finds what is present (<b>qualitative</b> analysis) and how much is present (<b>quantitative</b> analysis: gravimetric, volumetric/titrimetric, instrumental).</p>\n<p><b>Significant figures</b> = all certain digits + the first uncertain digit. Rules:</p>\n<ul><li>All non-zero digits count: 285 → 3.</li><li>Zeros between non-zero digits count: 2005 → 4.</li>\n<li>Leading zeros never count: 0.0052 → 2.</li><li>Trailing zeros after a decimal point count: 2.500 → 4; in a whole number without a decimal point they are ambiguous (use scientific notation).</li>\n<li>Exact numbers (counted objects, defined values) have infinite significant figures.</li></ul>\n<p><b>Calculations</b>: in × and ÷, the answer has as many significant figures as the <b>least precise</b> number; in + and −, as many <b>decimal places</b> as the number with fewest decimal places. Rounding: if the dropped digit is &gt; 5 round up, &lt; 5 leave it; if exactly 5, make the preceding digit even.</p>",
+   "formulas": [
+    [
+     "Scientific notation",
+     "N\\times10^n,\\ \\ 1\\le N<10"
+    ],
+    [
+     "Multiplication/division",
+     "\\text{sig. figs of answer}=\\min(\\text{sig. figs of data})"
+    ]
+   ],
+   "tip": "Leading zeros never count; trailing zeros after a decimal point always count.",
+   "qs": [
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "How many significant figures are there in 0.00520?",
+     "o": [
+      "3",
+      "5",
+      "2",
+      "6"
+     ],
+     "a": 0,
+     "exp": [
+      "Leading zeros (0.00) are not significant.",
+      "5, 2 and the trailing zero after the decimal point are significant → 3."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The number of significant figures in 2.0050 is",
+     "o": [
+      "2",
+      "5",
+      "3",
+      "4"
+     ],
+     "a": 1,
+     "exp": [
+      "Zeros between non-zero digits count and the final zero after the decimal point counts: 2, 0, 0, 5, 0 → 5."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The number of significant figures in 6.022 × 10<sup>23</sup> is",
+     "o": [
+      "3",
+      "23",
+      "4",
+      "27"
+     ],
+     "a": 2,
+     "exp": [
+      "Only the digits of the coefficient (6.022) are significant; the power of ten only sets the size."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The result of 4.2 × 2.316 expressed to the correct significant figures is",
+     "o": [
+      "9.7272",
+      "9.7",
+      "10",
+      "9.73"
+     ],
+     "a": 1,
+     "exp": [
+      "4.2 has 2 significant figures (the least), so the product 9.7272 is rounded to 2 → 9.7."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "12.11 + 18.0 + 1.012 expressed to the correct significant figures is",
+     "o": [
+      "31.1",
+      "31.122",
+      "31.12",
+      "31"
+     ],
+     "a": 0,
+     "exp": [
+      "Sum = 31.122. In addition keep the fewest decimal places (18.0 has one) → 31.1."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Rounding 2.735 to three significant figures (using the even rule) gives",
+     "o": [
+      "2.735",
+      "2.73",
+      "2.7",
+      "2.74"
+     ],
+     "a": 3,
+     "exp": [
+      "Dropped digit is exactly 5 → make the preceding digit even: 3 → 4 → 2.74."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Rounding 2.745 to three significant figures (using the even rule) gives",
+     "o": [
+      "2.745",
+      "2.75",
+      "2.7",
+      "2.74"
+     ],
+     "a": 3,
+     "exp": [
+      "Dropped digit is 5; the preceding digit 4 is already even, so it stays → 2.74."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Finding which ions are present in a salt sample is",
+     "o": [
+      "quantitative analysis",
+      "titrimetric analysis",
+      "qualitative analysis",
+      "gravimetric analysis"
+     ],
+     "a": 2,
+     "exp": [
+      "Qualitative = what is present; quantitative = how much."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Determining the amount of chloride in a sample by precipitating and weighing AgCl is",
+     "o": [
+      "qualitative analysis",
+      "volumetric analysis",
+      "chromatography",
+      "gravimetric analysis"
+     ],
+     "a": 3,
+     "exp": [
+      "Gravimetric analysis measures the mass of a pure, stable precipitate."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Express 0.000 4508 in scientific notation.",
+     "o": [
+      "4.508 × 10<sup>4</sup>",
+      "0.4508 × 10<sup>−3</sup>",
+      "4.508 × 10<sup>−4</sup>",
+      "45.08 × 10<sup>−5</sup>"
+     ],
+     "a": 2,
+     "exp": [
+      "Move the decimal 4 places right so that 1 ≤ N < 10 → 4.508 × 10⁻⁴."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "errors",
+   "title": "Accuracy, Precision & Errors",
+   "notes": "<ul><li><b>Accuracy</b> = closeness of a measurement to the <b>true</b> value. <b>Precision</b> = closeness of repeated measurements to <b>each other</b>. Results can be precise without being accurate.</li>\n<li><b>Determinate (systematic) errors</b>: have a definite cause and direction — faulty instrument, impure reagent, wrong method, personal bias; can be corrected.</li>\n<li><b>Indeterminate (random) errors</b>: unpredictable small variations; reduced by taking the mean of many readings.</li></ul>",
+   "formulas": [
+    [
+     "Absolute error",
+     "E=x_{\\text{observed}}-x_{\\text{true}}"
+    ],
+    [
+     "Percent (relative) error",
+     "\\%\\ \\text{error}=\\dfrac{|x_o-x_t|}{x_t}\\times100"
+    ],
+    [
+     "Mean of n readings",
+     "\\bar x=\\dfrac{x_1+x_2+\\cdots+x_n}{n}"
+    ]
+   ],
+   "tip": "Accuracy → true value. Precision → repeat readings agree. Systematic errors can be corrected; random errors are averaged out.",
+   "qs": [
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Three students measure a 2.00 g sample: A gets 1.95, 1.93, 1.94 g; B gets 2.01, 1.99, 2.00 g. Which statement is correct?",
+     "o": [
+      "A’s results are accurate and precise",
+      "B’s results are both accurate and precise; A’s are precise but not accurate",
+      "B’s results are precise but not accurate",
+      "Both are inaccurate"
+     ],
+     "a": 1,
+     "exp": [
+      "A’s values agree with each other (precise) but are far from 2.00 (inaccurate).",
+      "B’s values agree and average exactly 2.00 → accurate and precise."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The true value of a measurement is 25.0 mL and the observed value is 24.5 mL. The percent error is",
+     "o": [
+      "2 %",
+      "4 %",
+      "20 %",
+      "0.5 %"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\dfrac{|24.5-25.0|}{25.0}\\times100=\\dfrac{0.5}{25}\\times100=2\\ \\%$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "An error caused by a wrongly calibrated burette is a",
+     "o": [
+      "determinate (systematic) error",
+      "gross accidental error that cannot be corrected",
+      "indeterminate error",
+      "random error"
+     ],
+     "a": 0,
+     "exp": [
+      "It always shifts the result in the same direction and can be found and corrected (recalibration)."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Random (indeterminate) errors can be reduced by",
+     "o": [
+      "using an impure reagent",
+      "changing the method once",
+      "ignoring all readings",
+      "taking the mean of a large number of readings"
+     ],
+     "a": 3,
+     "exp": [
+      "Random errors are equally likely to be positive or negative, so averaging cancels them out."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The mean of the readings 10.2, 10.4 and 10.3 mL is",
+     "o": [
+      "10.2 mL",
+      "30.9 mL",
+      "10.3 mL",
+      "10.4 mL"
+     ],
+     "a": 2,
+     "exp": [
+      "(10.2 + 10.4 + 10.3)/3 = 30.9/3 = 10.3 mL."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Precision refers to",
+     "o": [
+      "the number of instruments used",
+      "the agreement among repeated measurements",
+      "the agreement with the true value",
+      "the size of the sample"
+     ],
+     "a": 1,
+     "exp": [
+      "Precision is about reproducibility; accuracy is about correctness."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "titrimetry",
+   "title": "Mole Concept in Analysis: Titrimetric (Volumetric) Analysis",
+   "notes": "<p>In a <b>titration</b> a solution of known concentration (the <b>standard</b> solution, in the burette) reacts with a measured volume of the unknown. The <b>end point</b> is shown by an indicator.</p>\n<ul><li><b>Primary standards</b> (pure, stable, non-hygroscopic, high molar mass): oxalic acid H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>·2H<sub>2</sub>O, anhydrous Na<sub>2</sub>CO<sub>3</sub>, K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>. NaOH and KMnO<sub>4</sub> are secondary standards (NaOH absorbs moisture and CO<sub>2</sub>).</li>\n<li>Indicators: <b>phenolphthalein</b> (colourless in acid, pink in base; strong base vs any acid), <b>methyl orange</b> (red in acid, yellow in base; strong acid vs weak base). KMnO<sub>4</sub> titrations need no indicator (self-indicator).</li>\n<li>Use the balanced equation: moles of acid and base react in the stoichiometric ratio.</li></ul>",
+   "formulas": [
+    [
+     "Titration formula (a, b = stoichiometric coefficients)",
+     "\\dfrac{M_1V_1}{a}=\\dfrac{M_2V_2}{b}"
+    ],
+    [
+     "Moles in a solution",
+     "n=M\\times V\\ (\\text{L})"
+    ],
+    [
+     "Mass of solute for a standard solution",
+     "m=M\\times V\\ (\\text{L})\\times M_{\\text{molar}}"
+    ]
+   ],
+   "tip": "Titration: M₁V₁/a = M₂V₂/b, using the coefficients from the balanced equation.",
+   "qs": [
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "25.0 mL of NaOH is neutralised by 20.0 mL of 0.10 M HCl. The molarity of NaOH is",
+     "o": [
+      "0.20 M",
+      "0.125 M",
+      "0.080 M",
+      "0.10 M"
+     ],
+     "a": 2,
+     "exp": [
+      "NaOH + HCl → NaCl + H₂O (1 : 1).",
+      "$M=\\dfrac{0.10\\times20.0}{25.0}=0.080$ M"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "20 mL of 0.1 M H<sub>2</sub>SO<sub>4</sub> is neutralised by how many mL of 0.1 M NaOH?",
+     "o": [
+      "40 mL",
+      "80 mL",
+      "20 mL",
+      "10 mL"
+     ],
+     "a": 0,
+     "exp": [
+      "H₂SO₄ + 2NaOH: moles of NaOH = 2 × (0.1 × 0.020) = 0.004.",
+      "V = 0.004/0.1 = 0.040 L = 40 mL."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The mass of oxalic acid dihydrate (M = 126) needed to make 250 mL of 0.1 M solution is",
+     "o": [
+      "12.6 g",
+      "1.26 g",
+      "31.5 g",
+      "3.15 g"
+     ],
+     "a": 3,
+     "exp": [
+      "$m=0.1\\times0.250\\times126=3.15$ g"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a primary standard?",
+     "o": [
+      "Anhydrous sodium carbonate",
+      "Potassium permanganate",
+      "Sodium hydroxide",
+      "Hydrochloric acid"
+     ],
+     "a": 0,
+     "exp": [
+      "Na₂CO₃ is pure, stable and non-hygroscopic. NaOH absorbs H₂O and CO₂; KMnO₄ decomposes slowly; HCl is volatile."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which indicator is suitable for titrating a weak acid (acetic acid) with a strong base (NaOH)?",
+     "o": [
+      "Phenolphthalein",
+      "Starch",
+      "Methyl orange",
+      "No indicator works"
+     ],
+     "a": 0,
+     "exp": [
+      "The end point lies in the basic range (pH 8–10), where phenolphthalein changes from colourless to pink."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "In titrations with KMnO<sub>4</sub>, no separate indicator is needed because",
+     "o": [
+      "KMnO<sub>4</sub> acts as a self-indicator (its pink colour persists at the end point)",
+      "starch is formed automatically",
+      "KMnO<sub>4</sub> is colourless",
+      "the reaction is not a redox reaction"
+     ],
+     "a": 0,
+     "exp": [
+      "Purple MnO₄⁻ is decolourised (→ Mn²⁺) until all reductant is used; one extra drop gives a permanent pink."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Methyl orange shows which colours in acidic and basic solutions?",
+     "o": [
+      "blue in acid, red in base",
+      "yellow in acid, red in base",
+      "colourless in acid, pink in base",
+      "red in acid, yellow in base"
+     ],
+     "a": 3,
+     "exp": [
+      "Methyl orange changes in the range pH 3.1–4.4: red below, yellow above."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "0.53 g of Na<sub>2</sub>CO<sub>3</sub> (M = 106) is dissolved to make 100 mL of solution. Its molarity is",
+     "o": [
+      "0.005 M",
+      "0.5 M",
+      "0.05 M",
+      "5.3 M"
+     ],
+     "a": 2,
+     "exp": [
+      "n = 0.53/106 = 0.005 mol; M = 0.005/0.100 = 0.05 M."
+     ]
+    }
+   ]
+  }
+ ]
+}

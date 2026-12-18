@@ -1,0 +1,572 @@
+{
+ "chapter": "Nuclear Chemistry and Radioactivity",
+ "math": true,
+ "total": 35,
+ "topics": [
+  {
+   "id": "nucleus",
+   "title": "Nucleus, Isotopes/Isobars/Isotones, Mass Defect & Binding Energy",
+   "notes": "<ul><li>Nucleus contains protons (Z) and neutrons (N); A = Z + N. Isotopes: same Z; isobars: same A; isotones: same N.</li>\n<li>Nuclear stability depends on the <b>N/Z ratio</b> (≈ 1 for light nuclei, up to ≈ 1.5 for heavy ones). Nuclei with magic numbers of p or n (2, 8, 20, 28, 50, 82, 126) are extra stable; even–even nuclei are most common.</li>\n<li><b>Mass defect</b> Δm = (mass of separate nucleons) − (actual nuclear mass). It appears as <b>binding energy</b>: E = Δm c<sup>2</sup>; <b>1 u = 931.5 MeV</b>. Binding energy per nucleon is highest near Fe-56 (most stable).</li></ul>",
+   "formulas": [
+    [
+     "Mass–energy relation",
+     "E=\\Delta m\\,c^2,\\quad1\\ \\text{u}\\equiv931.5\\ \\text{MeV}"
+    ],
+    [
+     "Mass defect",
+     "\\Delta m=Zm_p+Nm_n-M_{\\text{nucleus}}"
+    ]
+   ],
+   "tip": "1 u = 931.5 MeV. Isotones = same neutrons.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2023 · 13 May (M)",
+     "q": "Which pair of nuclides are isotones?",
+     "o": [
+      "<sup>14</sup><sub>6</sub>C and <sup>15</sup><sub>7</sub>N",
+      "<sup>12</sup><sub>6</sub>C and <sup>14</sup><sub>6</sub>C",
+      "<sup>1</sup><sub>1</sub>H and <sup>2</sup><sub>1</sub>H",
+      "<sup>40</sup><sub>18</sub>Ar and <sup>40</sup><sub>20</sub>Ca"
+     ],
+     "a": 0,
+     "exp": [
+      "C-14: 14 − 6 = 8 n; N-15: 15 − 7 = 8 n → same number of neutrons."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 07 Aug (E)",
+     "q": "Which statement about isotones is TRUE?",
+     "o": [
+      "They have the same number of electrons and protons",
+      "They have the same mass number",
+      "They have the same number of neutrons but different atomic numbers",
+      "They have the same atomic number"
+     ],
+     "a": 2,
+     "exp": [
+      "Isotones: equal N. (Isotopes: equal Z; isobars: equal A.)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2008",
+     "q": "Which nuclide is an isobar of <sup>40</sup><sub>20</sub>Ca?",
+     "o": [
+      "<sup>39</sup><sub>19</sub>K",
+      "<sup>41</sup><sub>20</sub>Ca",
+      "<sup>42</sup><sub>20</sub>Ca",
+      "<sup>40</sup><sub>18</sub>Ar"
+     ],
+     "a": 3,
+     "exp": [
+      "Isobars have the same mass number (40) but different Z."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2010",
+     "q": "One atomic mass unit (1 u) is equivalent to an energy of about",
+     "o": [
+      "1.6 × 10<sup>−19</sup> J",
+      "931.5 MeV",
+      "1 MeV",
+      "9.31 MeV"
+     ],
+     "a": 1,
+     "exp": [
+      "$E=mc^2=1.6605\\times10^{-27}\\ \\text{kg}\\times(3\\times10^8)^2=1.49\\times10^{-10}$ J = 931.5 MeV."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The mass defect of a nucleus is 0.1 u. Its binding energy is about",
+     "o": [
+      "93.15 MeV",
+      "0.1 MeV",
+      "931.5 MeV",
+      "9.315 MeV"
+     ],
+     "a": 0,
+     "exp": [
+      "BE = 0.1 × 931.5 = 93.15 MeV."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which nucleus has the highest binding energy per nucleon (most stable)?",
+     "o": [
+      "<sup>56</sup>Fe",
+      "<sup>4</sup>He",
+      "<sup>235</sup>U",
+      "<sup>2</sup>H"
+     ],
+     "a": 0,
+     "exp": [
+      "The binding energy per nucleon curve peaks near A ≈ 56 (about 8.8 MeV)."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A nucleus with too high an N/Z ratio (too many neutrons) becomes stable by",
+     "o": [
+      "α emission only",
+      "positron emission",
+      "β<sup>−</sup> emission (n → p + e<sup>−</sup>)",
+      "electron capture"
+     ],
+     "a": 2,
+     "exp": [
+      "Converting a neutron into a proton lowers N/Z."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "decay",
+   "title": "Radioactive Decay: α, β, γ & Displacement Laws",
+   "notes": "<ul><li><b>α-decay</b>: emits <sup>4</sup><sub>2</sub>He → A decreases by 4, Z decreases by 2.</li>\n<li><b>β<sup>−</sup>-decay</b>: emits an electron (n → p) → A unchanged, Z increases by 1. <b>Positron</b> (β<sup>+</sup>) → Z decreases by 1.</li>\n<li><b>γ-rays</b>: high-energy electromagnetic radiation, no change in A or Z, travel at the speed of light.</li>\n<li>Penetrating power: γ &gt; β &gt; α; ionising power: α &gt; β &gt; γ.</li>\n<li>Counting particles: number of α = ΔA/4; then number of β = 2(number of α) − ΔZ.</li></ul>",
+   "formulas": [
+    [
+     "Number of α particles",
+     "n_\\alpha=\\dfrac{A_{\\text{initial}}-A_{\\text{final}}}{4}"
+    ],
+    [
+     "Number of β particles",
+     "n_\\beta=2n_\\alpha-(Z_{\\text{initial}}-Z_{\\text{final}})"
+    ]
+   ],
+   "tip": "α: A − 4, Z − 2. β⁻: Z + 1. n_α = ΔA/4, n_β = 2n_α − ΔZ.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2008",
+     "q": "Which radiation has the greatest penetrating power?",
+     "o": [
+      "γ-rays",
+      "α-particles",
+      "Protons",
+      "β-particles"
+     ],
+     "a": 0,
+     "exp": [
+      "γ-rays are uncharged, high-energy photons; they need thick lead or concrete to be stopped."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2009",
+     "q": "Which of the following travels with the speed of light?",
+     "o": [
+      "α-particles",
+      "γ-rays",
+      "Neutrons",
+      "β-particles"
+     ],
+     "a": 1,
+     "exp": [
+      "γ-rays are electromagnetic waves; α and β particles have mass and move slower."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2011",
+     "q": "<sup>228</sup><sub>90</sub>Th emits four α-particles and one β-particle. The number of neutrons in the daughter nucleus is",
+     "o": [
+      "125",
+      "131",
+      "129",
+      "128"
+     ],
+     "a": 2,
+     "exp": [
+      "A = 228 − 4 × 4 = 212. Z = 90 − 4 × 2 + 1 = 83.",
+      "Neutrons = 212 − 83 = 129."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2009",
+     "q": "<sup>238</sup><sub>92</sub>U emits 5 α-particles and 4 β-particles. The product contains",
+     "o": [
+      "86 protons and 132 neutrons",
+      "82 protons and 136 neutrons",
+      "84 protons and 134 neutrons",
+      "92 protons and 126 neutrons"
+     ],
+     "a": 0,
+     "exp": [
+      "A = 238 − 20 = 218; Z = 92 − 10 + 4 = 86.",
+      "Neutrons = 218 − 86 = 132."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2008 | MHT-CET 2007",
+     "q": "How many α and β particles are emitted when <sup>232</sup><sub>90</sub>Th decays to <sup>208</sup><sub>82</sub>Pb?",
+     "o": [
+      "6 α and 6 β",
+      "6 α and 4 β",
+      "8 α and 2 β",
+      "4 α and 6 β"
+     ],
+     "a": 1,
+     "exp": [
+      "n_α = (232 − 208)/4 = 6.",
+      "n_β = 2 × 6 − (90 − 82) = 12 − 8 = 4."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "In β<sup>−</sup> decay, the mass number and atomic number change by",
+     "o": [
+      "0 and −1",
+      "0 and +1",
+      "+1 and 0",
+      "−4 and −2"
+     ],
+     "a": 1,
+     "exp": [
+      "A neutron becomes a proton plus an electron (emitted)."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A nucleus emits one α-particle followed by two β-particles. The final nucleus is",
+     "o": [
+      "an isotope of the original nucleus",
+      "an isotone of the original",
+      "the same nucleus",
+      "an isobar of the original"
+     ],
+     "a": 0,
+     "exp": [
+      "Z: −2 then +1 +1 = 0 change; A decreases by 4 → same element, different mass → isotope."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which radiation is deflected most in an electric field?",
+     "o": [
+      "X-rays",
+      "α-particles",
+      "β-particles",
+      "γ-rays"
+     ],
+     "a": 2,
+     "exp": [
+      "β-particles are light (electrons) so they bend most; α are heavy and bend less; γ are not deflected."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kinetics",
+   "title": "Rate of Decay, Half-life & Decay Constant",
+   "notes": "<p>Radioactive decay is a <b>first-order</b> process: rate = λN. It is not affected by temperature, pressure or chemical state.</p>\n<ul><li>N = N<sub>0</sub>e<sup>−λt</sup>; λ = decay constant (unit: time<sup>−1</sup>, e.g. s<sup>−1</sup>).</li>\n<li><b>Half-life</b> t<sub>½</sub> = 0.693/λ — independent of the initial amount. After n half-lives the amount left is N<sub>0</sub>/2<sup>n</sup>.</li>\n<li>Average life τ = 1/λ = 1.44 t<sub>½</sub>.</li></ul>",
+   "formulas": [
+    [
+     "Decay law",
+     "N=N_0e^{-\\lambda t},\\quad \\lambda=\\dfrac{2.303}{t}\\log\\dfrac{N_0}{N}"
+    ],
+    [
+     "Half-life",
+     "t_{1/2}=\\dfrac{0.693}{\\lambda}"
+    ],
+    [
+     "Amount after n half-lives",
+     "N=\\dfrac{N_0}{2^n},\\ \\ n=\\dfrac{t}{t_{1/2}}"
+    ]
+   ],
+   "tip": "Count half-lives: amount left = N₀ ÷ 2ⁿ. t½ = 0.693/λ.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "Radioactive decay follows",
+     "o": [
+      "third-order kinetics",
+      "second-order kinetics",
+      "zero-order kinetics",
+      "first-order kinetics"
+     ],
+     "a": 3,
+     "exp": [
+      "The rate is proportional to the number of undecayed nuclei: −dN/dt = λN."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2011",
+     "q": "The SI unit of the radioactive decay constant (λ) is",
+     "o": [
+      "mol L<sup>−1</sup> s<sup>−1</sup>",
+      "s<sup>−1</sup>",
+      "Bq s",
+      "s"
+     ],
+     "a": 1,
+     "exp": [
+      "λ = rate/N has unit of (time)⁻¹."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "A radioactive substance has a half-life of 10 minutes. The time taken for it to decay to 1/8 of its original amount is",
+     "o": [
+      "40 minutes",
+      "80 minutes",
+      "30 minutes",
+      "20 minutes"
+     ],
+     "a": 2,
+     "exp": [
+      "1/8 = (1/2)³ → 3 half-lives = 3 × 10 = 30 min."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2007",
+     "q": "A sample has 600 radioactive atoms and a half-life of 30 minutes. The number left after 90 minutes is",
+     "o": [
+      "150",
+      "200",
+      "300",
+      "75"
+     ],
+     "a": 3,
+     "exp": [
+      "90/30 = 3 half-lives → 600/2³ = 75."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2008",
+     "q": "A radioisotope has a half-life of 10 days. After 30 days, 1 g of it remains. The initial mass was",
+     "o": [
+      "3 g",
+      "8 g",
+      "16 g",
+      "4 g"
+     ],
+     "a": 1,
+     "exp": [
+      "3 half-lives → N₀ = 1 × 2³ = 8 g."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The decay constant of an isotope with half-life 693 s is",
+     "o": [
+      "0.693 s<sup>−1</sup>",
+      "10<sup>−3</sup> s<sup>−1</sup>",
+      "10<sup>3</sup> s<sup>−1</sup>",
+      "1 s<sup>−1</sup>"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\lambda=\\dfrac{0.693}{693}=10^{-3}\\ \\text{s}^{-1}$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The half-life of a radioactive isotope",
+     "o": [
+      "doubles when the amount is doubled",
+      "decreases on heating",
+      "is independent of the initial amount and of temperature",
+      "depends on the chemical compound it is in"
+     ],
+     "a": 2,
+     "exp": [
+      "Nuclear decay is unaffected by physical or chemical conditions; first-order half-life has no concentration term."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "What fraction of a radioactive sample remains after 4 half-lives?",
+     "o": [
+      "1/4",
+      "1/32",
+      "1/8",
+      "1/16"
+     ],
+     "a": 3,
+     "exp": [
+      "(1/2)⁴ = 1/16."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "applications",
+   "title": "Fission, Fusion & Applications of Radioisotopes",
+   "notes": "<ul><li><b>Nuclear fission</b>: a heavy nucleus (<sup>235</sup>U) splits on neutron capture into two medium nuclei + 2–3 neutrons + huge energy → chain reaction. Nuclear reactor (atomic pile): fuel U-235 (or Pu-239), <b>moderator</b> (graphite, heavy water, beryllium) slows neutrons, <b>control rods</b> (cadmium, boron) absorb neutrons, coolant (water, liquid Na).</li>\n<li><b>Nuclear fusion</b>: light nuclei combine (<sup>2</sup>H + <sup>3</sup>H → <sup>4</sup>He + n); needs about <b>10<sup>7</sup> K</b> (thermonuclear) — powers the Sun.</li>\n<li><b>Radioisotopes</b>: Co-60 — cancer (radiotherapy); I-131 — thyroid; P-32 — leukaemia/agriculture; C-14 — carbon dating (t<sub>½</sub> 5730 y); Na-24 — blood clots/leaks.</li>\n<li>Radioactive elements: U, Th, Ra, Po, Rn, Tc, Pm, Fr, At. Minerals: <b>pitchblende</b> (U<sub>3</sub>O<sub>8</sub>, contains U and Ra), monazite (Th).</li></ul>",
+   "formulas": [
+    [
+     "Fission example",
+     "{}^{235}_{92}\\text{U}+{}^1_0\\text{n}\\to{}^{141}_{56}\\text{Ba}+{}^{92}_{36}\\text{Kr}+3\\,{}^1_0\\text{n}+\\text{energy}"
+    ]
+   ],
+   "tip": "Moderator slows neutrons (graphite, D₂O, Be); control rods absorb them (Cd, B). Co-60 → cancer, I-131 → thyroid, C-14 → dating.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "Which material is used as a moderator in nuclear reactors?",
+     "o": [
+      "Cadmium",
+      "Lead",
+      "Graphite (carbon)",
+      "Uranium"
+     ],
+     "a": 2,
+     "exp": [
+      "Moderators (graphite, heavy water, Be) slow fast neutrons; cadmium/boron rods absorb neutrons (control rods)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2007",
+     "q": "The fuel used in an atomic pile (nuclear reactor) is",
+     "o": [
+      "cadmium",
+      "uranium-235",
+      "radium",
+      "thorium-232 directly"
+     ],
+     "a": 1,
+     "exp": [
+      "U-235 undergoes fission with slow neutrons, releasing energy and more neutrons."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (E)",
+     "q": "Which radioisotope is used in the treatment of cancer?",
+     "o": [
+      "Uranium-238",
+      "Carbon-14",
+      "Cobalt-60",
+      "Hydrogen-3"
+     ],
+     "a": 2,
+     "exp": [
+      "Co-60 emits penetrating γ-rays used to destroy cancer cells (radiotherapy)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (E)",
+     "q": "Which mineral contains a radioactive element?",
+     "o": [
+      "Calcite",
+      "Bauxite",
+      "Pitchblende",
+      "Haematite"
+     ],
+     "a": 2,
+     "exp": [
+      "Pitchblende (U₃O₈) is the chief ore of uranium and also contains radium."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (M)",
+     "q": "Which of the following elements is NOT radioactive?",
+     "o": [
+      "Polonium",
+      "Lead",
+      "Radium",
+      "Uranium"
+     ],
+     "a": 1,
+     "exp": [
+      "Lead (Pb-206, 207, 208) is the stable end product of natural radioactive series."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 22 Sep (E)",
+     "q": "Which of the following elements is radioactive?",
+     "o": [
+      "Barium",
+      "Magnesium",
+      "Radium",
+      "Calcium"
+     ],
+     "a": 2,
+     "exp": [
+      "Radium (group 2) is radioactive; the others are stable."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2010",
+     "q": "The temperature needed for nuclear fusion is of the order of",
+     "o": [
+      "10<sup>15</sup> K",
+      "10<sup>7</sup> K",
+      "10<sup>3</sup> K",
+      "10<sup>2</sup> K"
+     ],
+     "a": 1,
+     "exp": [
+      "Nuclei must overcome strong electrostatic repulsion; millions of kelvin are needed (thermonuclear reactions)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 13 Oct (M)",
+     "q": "Which radioactive noble gas is used in radiotherapy for cancer?",
+     "o": [
+      "Helium",
+      "Radon",
+      "Neon",
+      "Argon"
+     ],
+     "a": 1,
+     "exp": [
+      "Radon (an α-emitter) sealed in tiny capsules was used to treat cancer."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Carbon dating is based on the half-life of",
+     "o": [
+      "uranium-238 only",
+      "cobalt-60",
+      "carbon-12",
+      "carbon-14 (about 5730 years)"
+     ],
+     "a": 3,
+     "exp": [
+      "Living things keep C-14 constant; after death it decays, so the C-14 left tells the age."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Control rods in a nuclear reactor are made of",
+     "o": [
+      "uranium",
+      "heavy water",
+      "graphite",
+      "cadmium or boron"
+     ],
+     "a": 3,
+     "exp": [
+      "Cd and B absorb neutrons strongly, so they control the rate of the chain reaction."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which radioisotope is used to treat thyroid disorders?",
+     "o": [
+      "Iodine-131",
+      "Carbon-14",
+      "Sodium-24",
+      "Cobalt-60"
+     ],
+     "a": 0,
+     "exp": [
+      "The thyroid absorbs iodine, so I-131 concentrates there."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The energy of the Sun comes from",
+     "o": [
+      "burning of hydrogen in oxygen",
+      "radioactive decay of radium",
+      "nuclear fusion of hydrogen into helium",
+      "nuclear fission of uranium"
+     ],
+     "a": 2,
+     "exp": [
+      "At about 10⁷ K in the core, hydrogen nuclei fuse to helium with a loss of mass converted to energy."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -381,25 +381,4 @@ r"""<ul><li><b>Inductive effect (I)</b>: permanent shift of σ-electrons along a
    [r"In aniline the N lone pair is delocalised into the benzene ring (+R), so it is less available to accept H⁺."]),
 ], tip=r"−I and −R groups strengthen acids and weaken bases; +I groups do the opposite.")
 
-topic(T, "purification", "Purification of Organic Compounds",
-r"""<ul><li><b>Sublimation</b>: one solid sublimes, the other does not — NH<sub>4</sub>Cl from NaCl; iodine from Na<sub>2</sub>SO<sub>4</sub>; camphor, naphthalene.</li>
-<li><b>Simple distillation</b>: liquids with a large boiling-point difference. <b>Fractional distillation</b>: small difference — acetone (56 °C) and benzene (80 °C); petroleum refining.</li>
-<li><b>Chromatography</b>: separation by differential adsorption/partition. In gas chromatography the mobile phase is an inert carrier gas (He or N<sub>2</sub>).</li>
-<li>Crystallisation (impure solids), steam distillation (steam-volatile, water-immiscible: aniline), solvent extraction.</li></ul>""",
-[["Choice of distillation", r"\Delta T_b\ \text{large}\to\text{simple};\ \ \Delta T_b\ \text{small}\to\text{fractional}"]],
-[
- q("201020E", r"A mixture of NaCl and NH<sub>4</sub>Cl can be separated by",
-   r"sublimation", [r"distillation", r"crystallisation", r"chromatography"],
-   [r"On heating, NH₄Cl sublimes (and re-forms on a cool surface) while NaCl stays behind."]),
- q("201016M", r"A mixture of iodine and sodium sulphate is best separated by",
-   r"sublimation", [r"filtration", r"fractional distillation", r"steam distillation"],
-   [r"Iodine sublimes on gentle heating; Na₂SO₄ does not."]),
- q("201012E", r"A mixture of acetone (b.p. 56 °C) and benzene (b.p. 80 °C) is separated by",
-   r"fractional distillation", [r"sublimation", r"steam distillation", r"crystallisation"],
-   [r"Both are miscible liquids with fairly close boiling points → fractional distillation."]),
- q("201015E", r"Which gas is commonly used as the carrier (mobile phase) in gas chromatography?",
-   r"Helium", [r"Oxygen", r"Chlorine", r"Hydrogen sulphide"],
-   [r"An inert, unreactive gas such as He or N₂ carries the vapour through the column."]),
-], tip=r"Sublimation separates a subliming solid (NH₄Cl, I₂, camphor) from a non-subliming one.")
-
 write(T, "hsc-11-chemistry-ch14-basic-principles-of-organic-chemistry", "Basic Principles of Organic Chemistry")

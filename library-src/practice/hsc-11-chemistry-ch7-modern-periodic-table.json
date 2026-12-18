@@ -1,0 +1,871 @@
+{
+ "chapter": "Modern Periodic Table",
+ "math": true,
+ "total": 55,
+ "topics": [
+  {
+   "id": "layout",
+   "title": "Modern Periodic Law, Long Form Table, Blocks & Position of Elements",
+   "notes": "<p><b>Modern periodic law</b> (Moseley): properties of elements are periodic functions of their <b>atomic numbers</b>.</p>\n<ul><li>Long form table: <b>7 periods</b> (horizontal rows = number of shells, n) and <b>18 groups</b> (vertical columns).</li>\n<li><b>Blocks</b> (by the subshell receiving the last electron): s-block groups 1–2 (ns<sup>1–2</sup>); p-block groups 13–18 (ns<sup>2</sup>np<sup>1–6</sup>); d-block groups <b>3–12</b> = transition elements ((n−1)d<sup>1–10</sup>ns<sup>0–2</sup>); f-block = lanthanoids (Ce–Lu) and actinoids (Th–Lr), placed separately at the bottom.</li>\n<li>Group names: 1 alkali metals, 2 alkaline-earth metals, 15 pnictogens, <b>16 chalcogens</b> (O, S, Se, Te, Po), <b>17 halogens</b> (F, Cl, Br, I, At), 18 noble gases.</li>\n<li>Finding the position: period = highest n; group for s-block = valence electrons; for p-block = 10 + valence electrons; for d-block = (n−1)d + ns electrons. Example: Cu [Ar]3d<sup>10</sup>4s<sup>1</sup> → period 4, group 11, d-block. La [Xe]5d<sup>1</sup>6s<sup>2</sup> → group 3, d-block.</li>\n<li>IUPAC temporary names for Z &gt; 100 use digits: 0 nil, 1 un, 2 bi, 3 tri, 4 quad, 5 pent, 6 hex… Z = 116 → ununhexium (Uuh), now named <b>livermorium (Lv)</b>.</li></ul>",
+   "formulas": [
+    [
+     "Period of an element",
+     "\\text{period}=n_{\\max}"
+    ],
+    [
+     "Group of a p-block element",
+     "\\text{group}=10+(ns+np\\ \\text{electrons})"
+    ],
+    [
+     "Group of a d-block element",
+     "\\text{group}=(n-1)d+ns\\ \\text{electrons}"
+    ]
+   ],
+   "tip": "Group of a p-block element = 10 + outer electrons; of a d-block element = (n−1)d + ns electrons.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2023 · 12 May (E) | MHT-CET 2022 · 06 Aug (M)",
+     "q": "In the long form of the periodic table, copper (Z = 29) is placed in",
+     "o": [
+      "period 3, group 11",
+      "period 4, group 11 (d-block)",
+      "period 4, group 1 (s-block)",
+      "period 4, group 13 (p-block)"
+     ],
+     "a": 1,
+     "exp": [
+      "Cu: [Ar] 3d¹⁰ 4s¹ → highest shell n = 4 → period 4.",
+      "Last electron enters 3d → d-block; group = 10 + 1 = 11."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "Lanthanum (Z = 57, [Xe] 5d<sup>1</sup> 6s<sup>2</sup>) is placed in the",
+     "o": [
+      "f-block (4f series)",
+      "p-block",
+      "s-block",
+      "d-block (group 3, period 6)"
+     ],
+     "a": 3,
+     "exp": [
+      "Its differentiating electron enters 5d, not 4f, so La is a d-block element of group 3 (the 4f series runs from Ce to Lu)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 10 May (E)",
+     "q": "Transition (d-block) elements occupy which groups of the long form periodic table?",
+     "o": [
+      "Groups 1 and 2",
+      "Groups 3 to 12",
+      "Only group 8",
+      "Groups 13 to 18"
+     ],
+     "a": 1,
+     "exp": [
+      "Ten columns in the middle (groups 3–12) are filled by (n−1)d electrons."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 09 May (E)",
+     "q": "Elements of which group are called chalcogens (ore-forming elements)?",
+     "o": [
+      "Group 15",
+      "Group 16",
+      "Group 17",
+      "Group 18"
+     ],
+     "a": 1,
+     "exp": [
+      "O, S, Se, Te, Po — many ores are oxides or sulphides, hence ‘chalcogens’."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (E) | MHT-CET 2024 · 10 May (E) | MHT-CET 2023 · 13 May (E)",
+     "q": "Which element does NOT belong to group 16?",
+     "o": [
+      "Selenium (Se)",
+      "Arsenic (As)",
+      "Polonium (Po)",
+      "Tellurium (Te)"
+     ],
+     "a": 1,
+     "exp": [
+      "As is in group 15. Group 16: O, S, Se, Te, Po (Lv)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 06 Aug (E) | MHT-CET 2021 · 22 Sep (M)",
+     "q": "Which of the following is a group 16 element?",
+     "o": [
+      "Bromine",
+      "Krypton",
+      "Selenium",
+      "Arsenic"
+     ],
+     "a": 2,
+     "exp": [
+      "Se (Z = 34): [Ar]3d¹⁰4s²4p⁴ → 6 valence electrons → group 16."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (E) | MHT-CET 2023 · 12 May (E)",
+     "q": "Astatine (At) belongs to which group?",
+     "o": [
+      "Group 17 (halogens)",
+      "Group 18",
+      "Group 1",
+      "Group 16"
+     ],
+     "a": 0,
+     "exp": [
+      "At is the heaviest (radioactive) halogen: ns²np⁵."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (M)",
+     "q": "Which element is in group 2 and period 5?",
+     "o": [
+      "Rubidium (Rb)",
+      "Barium (Ba)",
+      "Strontium (Sr)",
+      "Calcium (Ca)"
+     ],
+     "a": 2,
+     "exp": [
+      "Group 2: Be (2), Mg (3), Ca (4), Sr (5), Ba (6)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (E)",
+     "q": "Which element is in group 1 and period 5?",
+     "o": [
+      "Potassium (K)",
+      "Rubidium (Rb)",
+      "Strontium (Sr)",
+      "Caesium (Cs)"
+     ],
+     "a": 1,
+     "exp": [
+      "Group 1: Li (2), Na (3), K (4), Rb (5), Cs (6)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 14 Oct (E)",
+     "q": "The electronic configuration of the third element of group 2 is",
+     "o": [
+      "1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup>",
+      "[Kr] 5s<sup>2</sup>",
+      "1s<sup>2</sup> 2s<sup>2</sup>",
+      "1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup> 4s<sup>2</sup>"
+     ],
+     "a": 3,
+     "exp": [
+      "Group 2 order: Be, Mg, Ca → third element is Ca (Z = 20): [Ar] 4s²."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 14 Oct (M)",
+     "q": "The symbol of the element with atomic number 116 is",
+     "o": [
+      "Lv (livermorium); temporary IUPAC name ununhexium, Uuh",
+      "Ts",
+      "Og",
+      "Uuq"
+     ],
+     "a": 0,
+     "exp": [
+      "1-1-6 → un-un-hex-ium → Uuh. Its permanent name is livermorium (Lv). (Ts = 117, Og = 118, Uuq = 114.)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 09 May (M) | MHT-CET 2022 · 06 Aug (E)",
+     "q": "An element has the general outer configuration ns<sup>1</sup>. It is",
+     "o": [
+      "an alkaline-earth metal",
+      "a halogen",
+      "a noble gas",
+      "an alkali metal (group 1) with one valence electron"
+     ],
+     "a": 3,
+     "exp": [
+      "One electron in the outermost s orbital → group 1 (Li, Na, K…)."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "An element has configuration [Ne] 3s<sup>2</sup> 3p<sup>3</sup>. Its period, group and block are",
+     "o": [
+      "period 3, group 13, p-block",
+      "period 3, group 5, d-block",
+      "period 2, group 15, p-block",
+      "period 3, group 15, p-block"
+     ],
+     "a": 3,
+     "exp": [
+      "Highest n = 3 → period 3. Last electron in p → p-block; group = 10 + (2 + 3) = 15 (phosphorus)."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "An element has configuration [Ar] 3d<sup>5</sup> 4s<sup>2</sup>. Its group number is",
+     "o": [
+      "7",
+      "5",
+      "2",
+      "17"
+     ],
+     "a": 0,
+     "exp": [
+      "d-block group = (n−1)d + ns electrons = 5 + 2 = 7 (manganese)."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The modern periodic law states that properties of elements are periodic functions of their",
+     "o": [
+      "densities",
+      "number of neutrons",
+      "atomic numbers",
+      "atomic masses"
+     ],
+     "a": 2,
+     "exp": [
+      "Moseley showed atomic number (nuclear charge) is the fundamental property; Mendeleev had used atomic mass."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "How many elements are there in the 4th period of the long form periodic table?",
+     "o": [
+      "2",
+      "32",
+      "8",
+      "18"
+     ],
+     "a": 3,
+     "exp": [
+      "Period 4 fills 4s (2) + 3d (10) + 4p (6) = 18 elements (K to Kr)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "radius",
+   "title": "Atomic & Ionic Radius, Isoelectronic Species",
+   "notes": "<ul><li><b>Across a period</b> (left → right) atomic radius <b>decreases</b>: same shell, but nuclear charge (Z<sub>eff</sub>) increases and pulls electrons closer. Halogens (group 17) are the smallest in their periods (noble gases are quoted with larger van der Waals radii).</li>\n<li><b>Down a group</b> radius <b>increases</b>: a new shell is added each period.</li>\n<li>Cation &lt; parent atom (fewer electrons, same Z); anion &gt; parent atom.</li>\n<li><b>Isoelectronic species</b> (same electrons): the larger the nuclear charge, the smaller the ion: N<sup>3−</sup> &gt; O<sup>2−</sup> &gt; F<sup>−</sup> &gt; Na<sup>+</sup> &gt; Mg<sup>2+</sup> &gt; Al<sup>3+</sup>.</li></ul>",
+   "formulas": [
+    [
+     "Effective nuclear charge (S = screening constant)",
+     "Z_{\\text{eff}}=Z-S"
+    ],
+    [
+     "Isoelectronic ions",
+     "r\\propto\\dfrac{1}{Z}"
+    ]
+   ],
+   "tip": "Radius: decreases across, increases down. For isoelectronic ions, more protons = smaller ion.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (M)",
+     "q": "Elements of which group have the smallest atomic radii in their respective periods?",
+     "o": [
+      "Group 13",
+      "Group 2",
+      "Group 17 (halogens)",
+      "Group 1"
+     ],
+     "a": 2,
+     "exp": [
+      "Radius decreases across a period; halogens come at the end (noble gases are compared using larger van der Waals radii)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (M)",
+     "q": "Across a period of the p-block from left to right, the atomic size",
+     "o": [
+      "first increases then decreases",
+      "remains the same",
+      "decreases",
+      "increases"
+     ],
+     "a": 2,
+     "exp": [
+      "Electrons are added to the same shell while nuclear charge rises, so the atom contracts."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (E) | MHT-CET 2022 · 10 Aug (M)",
+     "q": "Which is the correct decreasing order of atomic radii?",
+     "o": [
+      "Si > Al > Mg > Na",
+      "Al > Si > Na > Mg",
+      "Na > Mg > Al > Si",
+      "Mg > Na > Si > Al"
+     ],
+     "a": 2,
+     "exp": [
+      "All are in period 3; radius falls from left to right."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (E) | MHT-CET 2024 · 10 May (E)",
+     "q": "Which element has the largest atomic size?",
+     "o": [
+      "Na",
+      "Mg",
+      "K",
+      "Cl"
+     ],
+     "a": 2,
+     "exp": [
+      "K is in period 4 (an extra shell) and at the left of its period → largest."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 06 Aug (M)",
+     "q": "Which element has the smallest atomic radius?",
+     "o": [
+      "Cl",
+      "F",
+      "N",
+      "O"
+     ],
+     "a": 1,
+     "exp": [
+      "F is at the right end of period 2. Cl has one more shell."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (E)",
+     "q": "Which pair is isoelectronic?",
+     "o": [
+      "Na and Ne",
+      "K<sup>+</sup> and Ne",
+      "Cl<sup>−</sup> and Ne",
+      "Na<sup>+</sup> and Ne"
+     ],
+     "a": 3,
+     "exp": [
+      "Na⁺ has 11 − 1 = 10 electrons, like Ne. Cl⁻ and K⁺ have 18 (isoelectronic with Ar)."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The correct decreasing order of radius of the isoelectronic ions is",
+     "o": [
+      "Na<sup>+</sup> > Mg<sup>2+</sup> > O<sup>2−</sup> > F<sup>−</sup>",
+      "F<sup>−</sup> > O<sup>2−</sup> > Mg<sup>2+</sup> > Na<sup>+</sup>",
+      "O<sup>2−</sup> > F<sup>−</sup> > Na<sup>+</sup> > Mg<sup>2+</sup>",
+      "Mg<sup>2+</sup> > Na<sup>+</sup> > F<sup>−</sup> > O<sup>2−</sup>"
+     ],
+     "a": 2,
+     "exp": [
+      "All have 10 electrons; Z = 8, 9, 11, 12. Higher Z pulls the same electrons closer → smaller ion."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which is larger in each pair: (i) Na or Na<sup>+</sup>, (ii) Cl or Cl<sup>−</sup>?",
+     "o": [
+      "Na and Cl",
+      "Na and Cl<sup>−</sup>",
+      "Na<sup>+</sup> and Cl<sup>−</sup>",
+      "Na<sup>+</sup> and Cl"
+     ],
+     "a": 1,
+     "exp": [
+      "Na⁺ loses its whole 3s shell → much smaller than Na. Cl⁻ gains an electron → more repulsion → larger than Cl."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Down group 1, atomic radius increases mainly because",
+     "o": [
+      "nuclear charge decreases",
+      "a new electron shell is added in each period",
+      "the number of valence electrons increases",
+      "electrons are added to the same shell"
+     ],
+     "a": 1,
+     "exp": [
+      "Each step down adds one principal shell; the extra shielding outweighs the higher nuclear charge."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ie",
+   "title": "Ionisation Enthalpy",
+   "notes": "<p><b>Ionisation enthalpy (IE)</b> = energy needed to remove the most loosely held electron from an isolated gaseous atom: M(g) → M<sup>+</sup>(g) + e<sup>−</sup>. Always positive (endothermic). IE<sub>1</sub> &lt; IE<sub>2</sub> &lt; IE<sub>3</sub>…; a huge jump appears when a noble-gas core is broken (Na<sup>+</sup> → Na<sup>2+</sup>).</p>\n<ul><li>Increases across a period; decreases down a group. Highest: He; lowest (stable elements): Cs.</li>\n<li><b>Exceptions</b> from stable half-filled/filled subshells: Be &gt; B (2s<sup>2</sup> full), N &gt; O (2p<sup>3</sup> half-filled), Mg &gt; Al, P &gt; S.</li>\n<li>Period 2 order: Ne &gt; F &gt; N &gt; O &gt; C &gt; Be &gt; B &gt; Li.</li></ul>",
+   "formulas": [
+    [
+     "First ionisation",
+     "\\text{M(g)}+\\text{IE}_1\\to\\text{M}^+\\text{(g)}+e^-"
+    ],
+    [
+     "Order of successive IEs",
+     "\\text{IE}_1<\\text{IE}_2<\\text{IE}_3"
+    ]
+   ],
+   "tip": "IE ↑ across, ↓ down. Remember the two exceptions in period 2: Be > B and N > O.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2024 · 09 May (E) | MHT-CET 2022 · 07 Aug (M)",
+     "q": "Which element has the highest first ionisation enthalpy?",
+     "o": [
+      "N",
+      "B",
+      "O",
+      "C"
+     ],
+     "a": 0,
+     "exp": [
+      "N (2p³) has a stable half-filled subshell, so removing an electron needs more energy than from O (2p⁴).",
+      "Order: N > O > C > B."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (M)",
+     "q": "Which element has the lowest first ionisation enthalpy?",
+     "o": [
+      "Cs",
+      "Li",
+      "K",
+      "Na"
+     ],
+     "a": 0,
+     "exp": [
+      "IE falls down group 1 as size increases; Cs (largest stable alkali metal) is lowest."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (E) | MHT-CET 2023 · 10 May (E)",
+     "q": "Which series is arranged in the correct DECREASING order of first ionisation enthalpy?",
+     "o": [
+      "B > C > O > N",
+      "N > O > C > B",
+      "C > N > O > B",
+      "O > N > C > B"
+     ],
+     "a": 1,
+     "exp": [
+      "General rise across period 2, but N > O (half-filled 2p) and C > B."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (E)",
+     "q": "Which is the correct decreasing order of ionisation enthalpy?",
+     "o": [
+      "Mg > Ca > Be",
+      "Mg > Be > Ca",
+      "Be > Mg > Ca",
+      "Ca > Mg > Be"
+     ],
+     "a": 2,
+     "exp": [
+      "Down a group the outer electron is farther from the nucleus → lower IE."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2011",
+     "q": "Which change needs the largest energy?",
+     "o": [
+      "Na<sup>+</sup>(g) → Na<sup>2+</sup>(g) + e<sup>−</sup>",
+      "Na(g) → Na<sup>+</sup>(g) + e<sup>−</sup>",
+      "Mg(g) → Mg<sup>+</sup>(g) + e<sup>−</sup>",
+      "Mg<sup>+</sup>(g) → Mg<sup>2+</sup>(g) + e<sup>−</sup>"
+     ],
+     "a": 0,
+     "exp": [
+      "Second IE of Na removes an electron from the stable neon core (2p⁶) — about 4560 kJ mol⁻¹, far more than the others."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The first ionisation enthalpy of Be is higher than that of B because",
+     "o": [
+      "B is smaller than Be",
+      "Be has fewer protons than B",
+      "B has a half-filled subshell",
+      "Be has a fully filled 2s subshell, while B loses a 2p electron that is better shielded"
+     ],
+     "a": 3,
+     "exp": [
+      "Removing B’s single 2p electron is easier (2p is higher in energy and shielded by 2s²)."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Ionisation enthalpy is always",
+     "o": [
+      "negative for noble gases",
+      "zero for metals",
+      "negative",
+      "positive (energy is absorbed)"
+     ],
+     "a": 3,
+     "exp": [
+      "Energy must be supplied to pull an electron away from the attracting nucleus."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which element has the highest first ionisation enthalpy of all?",
+     "o": [
+      "H",
+      "Ne",
+      "F",
+      "He"
+     ],
+     "a": 3,
+     "exp": [
+      "He’s 1s electrons are very close to the nucleus with no shielding: 2372 kJ mol⁻¹."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ege-en",
+   "title": "Electron Gain Enthalpy & Electronegativity",
+   "notes": "<p><b>Electron gain enthalpy (Δ<sub>eg</sub>H)</b>: enthalpy change when a gaseous atom gains an electron. Usually negative (exothermic): X(g) + e<sup>−</sup> → X<sup>−</sup>(g).</p>\n<ul><li>Most negative: <b>Cl</b> (−349 kJ mol<sup>−1</sup>), not F — F is so small that the added electron feels strong repulsion. Order: Cl &gt; F &gt; Br &gt; I.</li>\n<li><b>Positive</b> Δ<sub>eg</sub>H: noble gases (stable ns<sup>2</sup>np<sup>6</sup>), and Be, Mg (filled s) — energy must be supplied.</li></ul>\n<p><b>Electronegativity (EN)</b> = tendency of a bonded atom to attract shared electrons. Pauling values: F 4.0 (highest), O 3.5, N 3.0, Cl 3.0, C 2.5, H 2.1, Na 0.9, Cs/Fr 0.7 (lowest). Increases across a period, decreases down a group.</p>",
+   "formulas": [
+    [
+     "Electron gain",
+     "\\text{X(g)}+e^-\\to\\text{X}^-\\text{(g)};\\ \\ \\Delta_{eg}H"
+    ],
+    [
+     "EN order",
+     "\\text{F}>\\text{O}>\\text{N}\\approx\\text{Cl}>\\text{Br}>\\text{C}"
+    ]
+   ],
+   "tip": "Most negative Δ_egH = Cl; highest EN = F. Noble gases have positive Δ_egH.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 12 May (M) | MHT-CET 2017",
+     "q": "Which group 17 element has the most negative electron gain enthalpy?",
+     "o": [
+      "Fluorine",
+      "Chlorine",
+      "Iodine",
+      "Bromine"
+     ],
+     "a": 1,
+     "exp": [
+      "Cl: −349 kJ mol⁻¹; F: −328 (small 2p shell → electron–electron repulsion)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "Which group 17 element has the highest electronegativity?",
+     "o": [
+      "Fluorine",
+      "Bromine",
+      "Chlorine",
+      "Iodine"
+     ],
+     "a": 0,
+     "exp": [
+      "F is the most electronegative element of all (Pauling 4.0)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (E) | MHT-CET 2025 · 26 Apr (E) | MHT-CET 2025 · 23 Apr (E) | MHT-CET 2024 · 09 May (M)",
+     "q": "Which element is the most electronegative?",
+     "o": [
+      "O",
+      "Cl",
+      "N",
+      "F"
+     ],
+     "a": 3,
+     "exp": [
+      "EN: F 4.0 > O 3.5 > N 3.0 ≈ Cl 3.0."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 03 May (M) | MHT-CET 2020 · 19 Oct (M)",
+     "q": "Which element has the lowest electronegativity?",
+     "o": [
+      "Li",
+      "Na",
+      "K",
+      "Cs"
+     ],
+     "a": 3,
+     "exp": [
+      "EN decreases down group 1: Cs (0.7) is lowest among these."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (M)",
+     "q": "On the Pauling scale, the electronegativity of oxygen is about",
+     "o": [
+      "3.5",
+      "2.5",
+      "4.0",
+      "3.0"
+     ],
+     "a": 0,
+     "exp": [
+      "F 4.0, O 3.5 (3.44), N 3.0, C 2.5."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (M) | MHT-CET 2023 · 14 May (E)",
+     "q": "Which element has a positive electron gain enthalpy?",
+     "o": [
+      "F",
+      "Cl",
+      "O",
+      "Ne"
+     ],
+     "a": 3,
+     "exp": [
+      "Noble gases have filled shells; an added electron must enter the next shell → energy absorbed (positive Δ_egH)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (M)",
+     "q": "Which process is exothermic?",
+     "o": [
+      "O<sup>−</sup>(g) + e<sup>−</sup> → O<sup>2−</sup>(g)",
+      "Cl(g) + e<sup>−</sup> → Cl<sup>−</sup>(g)",
+      "Ne(g) + e<sup>−</sup> → Ne<sup>−</sup>(g)",
+      "Na(g) → Na<sup>+</sup>(g) + e<sup>−</sup>"
+     ],
+     "a": 1,
+     "exp": [
+      "First electron gain by Cl releases 349 kJ mol⁻¹.",
+      "Ionisation, second electron gain (into a negative ion) and electron gain by a noble gas all absorb energy."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Why is the second electron gain enthalpy of oxygen positive?",
+     "o": [
+      "Oxygen has a half-filled subshell",
+      "Oxygen is a metal",
+      "The second electron must be added to a negative O<sup>−</sup> ion, which repels it",
+      "Oxygen is very large"
+     ],
+     "a": 2,
+     "exp": [
+      "O⁻ + e⁻ → O²⁻ needs energy (about +780 kJ mol⁻¹) because of repulsion."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Electronegativity differs from electron gain enthalpy because electronegativity",
+     "o": [
+      "is measured for isolated gaseous atoms in kJ mol<sup>−1</sup>",
+      "is highest for chlorine",
+      "refers to an atom in a bond and has no units",
+      "is always negative"
+     ],
+     "a": 2,
+     "exp": [
+      "Δ_egH is a measurable energy of isolated atoms; EN is a relative tendency of bonded atoms (dimensionless)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "properties",
+   "title": "Metallic Character, Nature of Oxides, Valency & Diagonal Relationship",
+   "notes": "<ul><li><b>Metallic character</b> decreases across a period and increases down a group. Alkali metals are soft (cut with a knife).</li>\n<li><b>Oxides</b>: metals → basic (Na<sub>2</sub>O, MgO, CaO); non-metals → acidic (CO<sub>2</sub>, SO<sub>2</sub>, SO<sub>3</sub>, P<sub>4</sub>O<sub>10</sub>, Cl<sub>2</sub>O<sub>7</sub>); <b>amphoteric</b> (react with both acids and bases): <b>Al<sub>2</sub>O<sub>3</sub>, ZnO, BeO, SnO<sub>2</sub>, PbO, Ga<sub>2</sub>O<sub>3</sub>, As<sub>2</sub>O<sub>3</sub></b>. Neutral: CO, NO, N<sub>2</sub>O.</li>\n<li>Period 3 oxides: Na<sub>2</sub>O (strongly basic) → MgO → Al<sub>2</sub>O<sub>3</sub> (amphoteric) → SiO<sub>2</sub> → P<sub>4</sub>O<sub>10</sub> → SO<sub>3</sub> → Cl<sub>2</sub>O<sub>7</sub> (strongly acidic).</li>\n<li><b>Valency</b> of main-group elements = outer electrons (groups 1–14) or 8 − outer electrons (groups 15–17).</li>\n<li><b>Diagonal relationship</b> (similar charge/size ratio): Li–Mg, Be–Al, B–Si.</li>\n<li>Elements that reach a noble-gas configuration by losing one electron (+1 ion): alkali metals.</li></ul>",
+   "formulas": [
+    [
+     "Valency (groups 15–17)",
+     "\\text{valency}=8-\\text{valence electrons}"
+    ]
+   ],
+   "tip": "Amphoteric oxides to memorise: Al₂O₃, ZnO, BeO, SnO₂, PbO. Diagonal pairs: Li–Mg, Be–Al, B–Si.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (M) | MHT-CET 2022 · 10 Aug (M) | MHT-CET 2021 · 21 Sep (M) | MHT-CET 2020 · 14 Oct (E) | MHT-CET 2018 | MHT-CET 2007",
+     "q": "Which oxide is amphoteric?",
+     "o": [
+      "Al<sub>2</sub>O<sub>3</sub>",
+      "SO<sub>2</sub>",
+      "CaO",
+      "Na<sub>2</sub>O"
+     ],
+     "a": 0,
+     "exp": [
+      "Al₂O₃ dissolves in acids (→ Al³⁺ salts) and in alkalis (→ aluminates): amphoteric.",
+      "Na₂O and CaO are basic; SO₂ is acidic. ZnO, BeO, SnO₂ and PbO are also amphoteric."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which set contains only amphoteric oxides?",
+     "o": [
+      "CO, NO, N<sub>2</sub>O",
+      "ZnO, Al<sub>2</sub>O<sub>3</sub>, BeO",
+      "Na<sub>2</sub>O, MgO, CaO",
+      "CO<sub>2</sub>, SO<sub>2</sub>, P<sub>4</sub>O<sub>10</sub>"
+     ],
+     "a": 1,
+     "exp": [
+      "The other sets are basic, acidic and neutral oxides respectively."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (E) | MHT-CET 2021 · 23 Sep (E)",
+     "q": "Which oxide is acidic?",
+     "o": [
+      "SO<sub>2</sub>",
+      "MgO",
+      "Al<sub>2</sub>O<sub>3</sub>",
+      "Na<sub>2</sub>O"
+     ],
+     "a": 0,
+     "exp": [
+      "Non-metal oxides give acids with water: SO₂ + H₂O → H₂SO₃."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 27 Apr (E)",
+     "q": "Which compound is NOT acidic?",
+     "o": [
+      "Na<sub>2</sub>O",
+      "Cl<sub>2</sub>O<sub>7</sub>",
+      "P<sub>4</sub>O<sub>10</sub>",
+      "CO<sub>2</sub>"
+     ],
+     "a": 0,
+     "exp": [
+      "Na₂O + H₂O → 2NaOH (a strong base)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2016",
+     "q": "Which element does NOT form an acidic oxide?",
+     "o": [
+      "Calcium",
+      "Carbon",
+      "Phosphorus",
+      "Sulphur"
+     ],
+     "a": 0,
+     "exp": [
+      "Calcium is a metal: CaO is basic. S, P and C form acidic oxides (SO₂, P₄O₁₀, CO₂)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 07 Aug (E)",
+     "q": "Which element attains a noble-gas configuration in its +1 oxidation state?",
+     "o": [
+      "Sodium",
+      "Magnesium",
+      "Chlorine",
+      "Copper"
+     ],
+     "a": 0,
+     "exp": [
+      "Na⁺: 1s²2s²2p⁶ = [Ne]. Mg needs +2; Cu⁺ is 3d¹⁰ (not a noble gas configuration)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 24 Sep (M)",
+     "q": "Which element is soft enough to be cut with a knife?",
+     "o": [
+      "Carbon (diamond)",
+      "Silicon",
+      "Sodium",
+      "Iron"
+     ],
+     "a": 2,
+     "exp": [
+      "Alkali metals have weak metallic bonding (one valence electron) → soft."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 08 Aug (E) | MHT-CET 2021 · 24 Sep (M)",
+     "q": "Lithium shows a diagonal relationship with",
+     "o": [
+      "sodium",
+      "beryllium",
+      "magnesium",
+      "aluminium"
+     ],
+     "a": 2,
+     "exp": [
+      "Diagonal pairs: Li–Mg, Be–Al, B–Si (similar ionic potential)."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Boron shows a diagonal relationship with",
+     "o": [
+      "magnesium",
+      "aluminium",
+      "silicon",
+      "carbon"
+     ],
+     "a": 2,
+     "exp": [
+      "Both B and Si are metalloids, form acidic oxides and covalent hydrides; B–Si is a diagonal pair."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Across period 3, the nature of oxides changes from",
+     "o": [
+      "acidic → amphoteric → basic",
+      "basic → acidic → amphoteric",
+      "basic → amphoteric → acidic",
+      "neutral → basic → acidic"
+     ],
+     "a": 2,
+     "exp": [
+      "Na₂O, MgO basic; Al₂O₃ amphoteric; SiO₂, P₄O₁₀, SO₃, Cl₂O₇ acidic."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The valency of phosphorus with respect to hydrogen is",
+     "o": [
+      "5",
+      "3",
+      "2",
+      "1"
+     ],
+     "a": 1,
+     "exp": [
+      "P has 5 valence electrons: valency = 8 − 5 = 3 (PH₃)."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which statement about metallic character is correct?",
+     "o": [
+      "It decreases down a group",
+      "It increases across a period",
+      "It is the same for all elements of a period",
+      "It increases down a group and decreases across a period"
+     ],
+     "a": 3,
+     "exp": [
+      "Lower IE (down a group, left of a period) → easier loss of electrons → more metallic."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 23 Sep (M)",
+     "q": "Which formula is correctly written in Stock notation?",
+     "o": [
+      "Fe(IIII)Cl<sub>3</sub>",
+      "Fe(I)Cl<sub>3</sub>",
+      "Fe(3+)Cl",
+      "Fe(III)Cl<sub>3</sub>"
+     ],
+     "a": 3,
+     "exp": [
+      "In FeCl₃ iron is +3, written in Roman numerals in brackets: iron(III) chloride."
+     ]
+    }
+   ]
+  }
+ ]
+}

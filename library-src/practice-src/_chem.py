@@ -12,11 +12,17 @@ MON = {'01': 'Jan', '02': 'Feb', '03': 'Mar', '04': 'Apr', '05': 'May', '06': 'J
 
 
 def S(codes):
+    """yymmddM/E for a dated shift; Y2011 for an older paper whose date is not known; P for practice."""
     cs = codes.split()
-    real = sorted({c for c in cs if c != 'P'}, reverse=True)
-    for c in real:
+    dated = {c for c in cs if c != 'P' and not c.startswith('Y')}
+    undated = {c for c in cs if c.startswith('Y')}
+    for c in dated:
         assert len(c) == 7 and c[:6].isdigit() and c[6] in 'ME' and c[2:4] in MON, c
-    out = [f'MHT-CET 20{c[:2]} · {c[4:6]} {MON[c[2:4]]} ({c[6]})' for c in real]
+    for c in undated:
+        assert len(c) == 5 and c[1:].isdigit(), c
+    keyed = [(c[:6], f'MHT-CET 20{c[:2]} · {c[4:6]} {MON[c[2:4]]} ({c[6]})') for c in dated]
+    keyed += [(c[3:5] + '0000', f'MHT-CET {c[1:]}') for c in undated]
+    out = [t for _, t in sorted(keyed, reverse=True)]
     if not out:
         out = ['Practice (CET pattern)']
     return ' | '.join(out)
