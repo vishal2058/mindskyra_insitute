@@ -1,0 +1,1739 @@
+{
+ "chapter": "Some Basic Concepts of Chemistry",
+ "math": true,
+ "total": 105,
+ "topics": [
+  {
+   "id": "units-laws",
+   "title": "SI Units, Dalton’s Symbols & Laws of Chemical Combination",
+   "notes": "<p>Chemistry measures everything in <b>SI units</b>. Seven base quantities: length (m), mass (kg), time (s), current (A), temperature (K), amount of substance (mol) and <b>luminous intensity (candela, cd)</b>.</p>\n<ul><li>Derived units: density = kg m<sup>−3</sup>, pressure = pascal (Pa = N m<sup>−2</sup>), volume = m<sup>3</sup> (1 dm<sup>3</sup> = 1 L).</li>\n<li>Prefixes: 1 nm = 10<sup>−9</sup> m, 1 pm = 10<sup>−12</sup> m, so <b>1 nm = 1000 pm</b>.</li></ul>\n<p><b>Laws of chemical combination</b> (learn the name + one example each):</p>\n<ul><li><b>Conservation of mass</b> (Lavoisier): mass is neither created nor destroyed in a reaction.</li>\n<li><b>Definite proportions</b> (Proust): a compound always has the same elements in the same mass ratio — natural or lab-made CuCO<sub>3</sub> are identical.</li>\n<li><b>Multiple proportions</b> (Dalton): when two elements form more than one compound (H<sub>2</sub>O and H<sub>2</sub>O<sub>2</sub>; CO and CO<sub>2</sub>), the masses of one element that combine with a fixed mass of the other are in a simple whole-number ratio. It needs the <b>same two elements</b>.</li>\n<li><b>Gay-Lussac’s law of gaseous volumes</b>: gases react in simple whole-number ratios of volume (1 vol N<sub>2</sub> + 3 vol H<sub>2</sub> → 2 vol NH<sub>3</sub>).</li>\n<li><b>Avogadro’s law</b>: equal volumes of all gases at the same T and P contain equal numbers of molecules.</li></ul>\n<p><b>Atom economy</b> tells how much of the reactants ends up in the wanted product (green chemistry).</p>",
+   "formulas": [
+    [
+     "Atom economy — how green a reaction is",
+     "\\%\\ \\text{atom economy}=\\dfrac{\\text{formula mass of desired product}}{\\text{sum of formula masses of all reactants}}\\times100"
+    ],
+    [
+     "Length prefixes",
+     "1\\ \\text{nm}=10^{-9}\\ \\text{m}=1000\\ \\text{pm}"
+    ],
+    [
+     "Volume",
+     "1\\ \\text{dm}^3=1\\ \\text{L}=1000\\ \\text{cm}^3=10^{-3}\\ \\text{m}^3"
+    ]
+   ],
+   "tip": "Multiple proportions needs the SAME two elements in two compounds. Definite proportions is about ONE compound from different sources.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (M) | MHT-CET 2023 · 10 May (M)",
+     "q": "Which physical quantity is measured in candela (cd), one of the seven SI base units?",
+     "o": [
+      "Electric current",
+      "Amount of substance",
+      "Luminous intensity",
+      "Thermodynamic temperature"
+     ],
+     "a": 2,
+     "exp": [
+      "The seven SI base quantities and units: length (m), mass (kg), time (s), current (A), temperature (K), amount (mol), luminous intensity (cd).",
+      "So candela is the unit of luminous intensity."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 23 Sep (E)",
+     "q": "The SI unit of density is",
+     "o": [
+      "$\\text{g cm}^{-3}$",
+      "$\\text{g L}^{-1}$",
+      "$\\text{kg m}^{3}$",
+      "$\\text{kg m}^{-3}$"
+     ],
+     "a": 3,
+     "exp": [
+      "Density $=\\dfrac{\\text{mass}}{\\text{volume}}$.",
+      "SI unit of mass = kg, of volume = m³, so density is in kg m⁻³. (g cm⁻³ is common, but not SI.)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 15 Oct (M)",
+     "q": "The SI unit of pressure is",
+     "o": [
+      "bar",
+      "mm of Hg",
+      "pascal (N m<sup>−2</sup>)",
+      "atmosphere"
+     ],
+     "a": 2,
+     "exp": [
+      "Pressure $=\\dfrac{\\text{force}}{\\text{area}}=\\dfrac{\\text{N}}{\\text{m}^2}$ = pascal (Pa).",
+      "atm, bar and mm Hg are practical (non-SI) units."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 13 Oct (M)",
+     "q": "Which relation between nanometre and picometre is correct?",
+     "o": [
+      "1 nm = 100 pm",
+      "1 nm = 10<sup>6</sup> pm",
+      "1 pm = 1000 nm",
+      "1 nm = 1000 pm"
+     ],
+     "a": 3,
+     "exp": [
+      "$1\\ \\text{nm}=10^{-9}\\ \\text{m}$ and $1\\ \\text{pm}=10^{-12}\\ \\text{m}$.",
+      "$\\dfrac{10^{-9}}{10^{-12}}=10^3$, so 1 nm = 1000 pm."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 05 Aug (M)",
+     "q": "The density of water is $1\\ \\text{g cm}^{-3}$. Expressed in $\\text{kg dm}^{-3}$ it is",
+     "o": [
+      "$10\\ \\text{kg dm}^{-3}$",
+      "$0.001\\ \\text{kg dm}^{-3}$",
+      "$1000\\ \\text{kg dm}^{-3}$",
+      "$1\\ \\text{kg dm}^{-3}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$1\\ \\text{g}=10^{-3}\\ \\text{kg}$ and $1\\ \\text{cm}^3=10^{-3}\\ \\text{dm}^3$.",
+      "$\\dfrac{10^{-3}\\ \\text{kg}}{10^{-3}\\ \\text{dm}^3}=1\\ \\text{kg dm}^{-3}$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 12 Oct (M)",
+     "q": "In the atomic mass unit ‘u’, the letter u stands for",
+     "o": [
+      "unit",
+      "ultimate",
+      "unified",
+      "universal"
+     ],
+     "a": 2,
+     "exp": [
+      "‘u’ is the unified atomic mass unit: exactly $\\dfrac{1}{12}$ of the mass of one C-12 atom $=1.66\\times10^{-24}\\ \\text{g}$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (E) | MHT-CET 2020 · 16 Oct (M)",
+     "q": "In Dalton’s symbols, hydrogen is shown as a circle with a dot at its centre and oxygen as a plain circle. How did Dalton represent water?",
+     "o": [
+      "Two hydrogen symbols joined to one oxygen symbol",
+      "One hydrogen symbol joined to one oxygen symbol (he took water as HO)",
+      "A filled black circle",
+      "A circle with a cross inside"
+     ],
+     "a": 1,
+     "exp": [
+      "Dalton assumed the simplest 1 : 1 combination, so he wrote water as HO.",
+      "Its symbol was the hydrogen circle-with-dot placed next to the plain oxygen circle. (The correct formula H₂O came later from Avogadro’s hypothesis.)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 20 Sep (E)",
+     "q": "“Mass can neither be created nor destroyed in a chemical reaction” is the statement of",
+     "o": [
+      "Law of multiple proportions",
+      "Law of conservation of mass",
+      "Law of definite proportions",
+      "Gay-Lussac’s law of gaseous volumes"
+     ],
+     "a": 1,
+     "exp": [
+      "Lavoisier: total mass of reactants = total mass of products."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 03 May (E)",
+     "q": "“A given compound always contains exactly the same proportion of elements by mass” is the",
+     "o": [
+      "Law of conservation of mass",
+      "Law of combining volumes",
+      "Law of definite proportions",
+      "Law of multiple proportions"
+     ],
+     "a": 2,
+     "exp": [
+      "Proust’s law of definite (constant) composition."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (M)",
+     "q": "Copper carbonate obtained from nature and copper carbonate made in the laboratory have the same percentage of copper, carbon and oxygen. This illustrates the law of",
+     "o": [
+      "conservation of mass",
+      "definite proportions",
+      "multiple proportions",
+      "reciprocal proportions"
+     ],
+     "a": 1,
+     "exp": [
+      "Same compound from any source → same composition by mass → law of definite proportions."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 19 Oct (M)",
+     "q": "A 10 g sample of calcium carbonate contains 4 g of calcium. How much calcium is present in 25 g of calcium carbonate from a different source?",
+     "o": [
+      "4 g",
+      "10 g",
+      "16 g",
+      "6.25 g"
+     ],
+     "a": 1,
+     "exp": [
+      "Law of definite proportions: % Ca is fixed $=\\dfrac{4}{10}\\times100=40\\%$.",
+      "Ca in 25 g $=0.40\\times25=10\\ \\text{g}$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (E) | MHT-CET 2023 · 14 May (E)",
+     "q": "Hydrogen and oxygen form two compounds, H<sub>2</sub>O and H<sub>2</sub>O<sub>2</sub>. The masses of oxygen that combine with a fixed mass (2 g) of hydrogen are 16 g and 32 g. This illustrates the law of",
+     "o": [
+      "conservation of mass",
+      "multiple proportions",
+      "gaseous volumes",
+      "definite proportions"
+     ],
+     "a": 1,
+     "exp": [
+      "Same two elements, two compounds.",
+      "O per 2 g H: 16 g and 32 g → ratio 1 : 2 (simple whole numbers) → law of multiple proportions. CO and CO₂ (12 g C with 16 g and 32 g O) is another example."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (M) | MHT-CET 2024 · 03 May (M)",
+     "q": "Which pair of compounds can NOT be used to illustrate the law of multiple proportions?",
+     "o": [
+      "CO and CO<sub>2</sub>",
+      "NaCl and NaBr",
+      "H<sub>2</sub>O and H<sub>2</sub>O<sub>2</sub>",
+      "SO<sub>2</sub> and SO<sub>3</sub>"
+     ],
+     "a": 1,
+     "exp": [
+      "The law needs two compounds made of the SAME two elements.",
+      "NaCl (Na, Cl) and NaBr (Na, Br) have different elements, so they cannot show it."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 09 May (E)",
+     "q": "10 mL of N<sub>2</sub> reacts completely with 30 mL of H<sub>2</sub> at the same temperature and pressure. The volume of NH<sub>3</sub> formed is",
+     "o": [
+      "30 mL",
+      "10 mL",
+      "40 mL",
+      "20 mL"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\text{N}_2+3\\text{H}_2\\to2\\text{NH}_3$: volume ratio 1 : 3 : 2 (Gay-Lussac’s law).",
+      "10 mL N₂ gives $2\\times10=20\\ \\text{mL}$ NH₃."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (M)",
+     "q": "In a reaction the total formula mass of the reactants is 78 u and that of the desired product is 65 u. The percent atom economy is",
+     "o": [
+      "120 %",
+      "65 %",
+      "83.3 %",
+      "16.7 %"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\%\\ \\text{atom economy}=\\dfrac{65}{78}\\times100$",
+      "$=83.3\\ \\%$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 20 Sep (M)",
+     "q": "For a reaction, the formula mass of the desired product is 46 u and the total formula mass of the reactants is 92 u. The percent atom economy is",
+     "o": [
+      "92 %",
+      "50 %",
+      "46 %",
+      "200 %"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\dfrac{46}{92}\\times100=50\\ \\%$ — half the reactant atoms end up as waste."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "atomic-mass",
+   "title": "Atomic Mass, Average Atomic Mass & Molecular Mass",
+   "notes": "<p><b>Atomic mass</b> is measured in <b>u</b> (unified atomic mass unit). $1\\ \\text{u}=\\dfrac1{12}$ of a C-12 atom $=1.66\\times10^{-24}\\ \\text{g}$.</p>\n<ul><li>Mass of ONE atom in grams $=\\dfrac{\\text{atomic mass}}{N_A}$. Example: one O atom $=\\dfrac{16}{6.022\\times10^{23}}=2.66\\times10^{-23}$ g.</li>\n<li><b>Average atomic mass</b>: most elements are a mixture of isotopes, so we take a weighted average using % abundance.</li>\n<li><b>Molecular mass</b> = sum of atomic masses of all atoms in the molecule (e.g. CO<sub>2</sub> = 12 + 2×16 = 44 u). For ionic solids it is called formula mass.</li></ul>",
+   "formulas": [
+    [
+     "Average atomic mass (x = % abundance, A = isotope mass)",
+     "\\bar A=\\dfrac{x_1A_1+x_2A_2}{100}"
+    ],
+    [
+     "Mass of one atom / molecule in grams",
+     "m_{\\text{one}}=\\dfrac{M}{N_A}\\ \\text{g}"
+    ],
+    [
+     "Mass in u from mass in grams",
+     "\\text{mass (u)}=\\dfrac{\\text{mass (g)}}{1.66\\times10^{-24}}"
+    ]
+   ],
+   "tip": "Average atomic mass always lies between the isotope masses and closer to the more abundant one — use this to eliminate options fast.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "The mass of one atom of an element is $2.66\\times10^{-23}$ g. Its atomic mass is ($1\\ \\text{u}=1.66\\times10^{-24}$ g)",
+     "o": [
+      "32 u",
+      "12 u",
+      "16 u",
+      "2.66 u"
+     ],
+     "a": 2,
+     "exp": [
+      "Atomic mass $=\\dfrac{2.66\\times10^{-23}}{1.66\\times10^{-24}}$",
+      "$=16\\ \\text{u}$ (oxygen)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 09 May (M)",
+     "q": "The mass of one atom of sulphur (atomic mass 32) in grams is",
+     "o": [
+      "$32\\ \\text{g}$",
+      "$3.2\\times10^{-23}$ g",
+      "$1.88\\times10^{-22}$ g",
+      "$5.31\\times10^{-23}$ g"
+     ],
+     "a": 3,
+     "exp": [
+      "$m=\\dfrac{M}{N_A}=\\dfrac{32}{6.022\\times10^{23}}$",
+      "$=5.31\\times10^{-23}\\ \\text{g}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (M) | MHT-CET 2022 · 06 Aug (M)",
+     "q": "The mass of one O<sub>2</sub> molecule in amu and in grams is",
+     "o": [
+      "32 g and $5.31\\times10^{-23}$ u",
+      "32 u and $5.31\\times10^{-23}$ g",
+      "32 u and 32 g",
+      "16 u and $2.66\\times10^{-23}$ g"
+     ],
+     "a": 1,
+     "exp": [
+      "Molecular mass of O₂ = 2 × 16 = 32 u.",
+      "In grams: $\\dfrac{32}{6.022\\times10^{23}}=5.31\\times10^{-23}$ g."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (M) | MHT-CET 2026 · 19 Apr (E)",
+     "q": "Chlorine has two isotopes, Cl-35 (75 %) and Cl-37 (25 %). Its average atomic mass is",
+     "o": [
+      "36.5 u",
+      "35.0 u",
+      "35.5 u",
+      "36.0 u"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\bar A=\\dfrac{75\\times35+25\\times37}{100}$",
+      "$=\\dfrac{2625+925}{100}=35.5\\ \\text{u}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (E)",
+     "q": "An element has two isotopes of mass 65 u (70 %) and 67 u (30 %). Its average atomic mass is",
+     "o": [
+      "65.6 u",
+      "66.0 u",
+      "66.4 u",
+      "65.3 u"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\bar A=\\dfrac{70\\times65+30\\times67}{100}=\\dfrac{4550+2010}{100}$",
+      "$=65.6\\ \\text{u}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (M) | MHT-CET 2024 · 09 May (E)",
+     "q": "The average atomic mass of chlorine (isotopes Cl-35 and Cl-37) is 35.5. The ratio of abundance Cl-35 : Cl-37 is",
+     "o": [
+      "3 : 1",
+      "1 : 3",
+      "1 : 1",
+      "2 : 1"
+     ],
+     "a": 0,
+     "exp": [
+      "Let Cl-35 be x %: $\\dfrac{35x+37(100-x)}{100}=35.5$",
+      "$3700-2x=3550\\Rightarrow x=75$",
+      "So 75 % : 25 % = 3 : 1."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "The molar mass of the compound CH<sub>3</sub>–CH<sub>2</sub>–OH is (C = 12, H = 1, O = 16)",
+     "o": [
+      "32 g mol<sup>−1</sup>",
+      "44 g mol<sup>−1</sup>",
+      "46 g mol<sup>−1</sup>",
+      "45 g mol<sup>−1</sup>"
+     ],
+     "a": 2,
+     "exp": [
+      "Count atoms: C₂H₆O.",
+      "$2(12)+6(1)+16=46\\ \\text{g mol}^{-1}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "Aluminium sulphide (Al<sub>2</sub>S<sub>3</sub>) contains 4 g of sulphur. The mass of aluminium in it is (Al = 27, S = 32)",
+     "o": [
+      "1.5 g",
+      "4.5 g",
+      "2.25 g",
+      "3.0 g"
+     ],
+     "a": 2,
+     "exp": [
+      "In Al₂S₃ mass ratio Al : S = 54 : 96.",
+      "Al $=4\\times\\dfrac{54}{96}=2.25\\ \\text{g}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 07 Aug (E)",
+     "q": "Which of the following has the highest mass? (C = 12, H = 1, O = 16)",
+     "o": [
+      "½ mole of CH<sub>4</sub>",
+      "$3.011\\times10^{23}$ atoms of oxygen",
+      "1 g-atom of carbon",
+      "10 mL of water"
+     ],
+     "a": 2,
+     "exp": [
+      "1 g-atom C = 12 g.",
+      "½ mol CH₄ = 8 g; 10 mL water ≈ 10 g; $3.011\\times10^{23}$ O atoms = 0.5 mol = 8 g.",
+      "Highest = 12 g of carbon."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mole-concept",
+   "title": "Mole Concept: Counting Particles",
+   "notes": "<p>One <b>mole</b> = $6.022\\times10^{23}$ particles (Avogadro number, $N_A$). The mass of one mole in grams = molar mass.</p>\n<p><b>Always convert to moles first</b>, then to whatever is asked:</p>\n<ul><li>moles → molecules: × N<sub>A</sub></li><li>molecules → atoms: × atoms per molecule (H<sub>2</sub>O has 3 atoms, NH<sub>3</sub> has 4)</li>\n<li>molecules → electrons: × electrons per molecule (CH<sub>4</sub> has 6 + 4 = 10 electrons)</li><li>For ionic solids count ions: 1 CaCl<sub>2</sub> → 1 Ca<sup>2+</sup> + 2 Cl<sup>−</sup></li></ul>\n<p>To compare “which has most molecules/atoms”, just compare moles (× atoms per molecule). No need to multiply by N<sub>A</sub>.</p>",
+   "formulas": [
+    [
+     "Moles from mass (m in g, M = molar mass)",
+     "n=\\dfrac{m}{M}"
+    ],
+    [
+     "Number of particles (N_A = Avogadro number)",
+     "N=n\\times N_A,\\quad N_A=6.022\\times10^{23}\\ \\text{mol}^{-1}"
+    ],
+    [
+     "Atoms in a sample",
+     "\\text{atoms}=n\\times(\\text{atoms per molecule})\\times N_A"
+    ],
+    [
+     "Millimoles",
+     "\\text{mmol}=\\dfrac{\\text{mass (mg)}}{M}=n\\times1000"
+    ]
+   ],
+   "tip": "Electrons in a molecule = sum of atomic numbers (CH₄ = 6 + 4 = 10; H₂O = 10; NH₃ = 10). Ions in a salt: count from the formula.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 20 May (M) | MHT-CET 2026 · 13 Apr (M) | MHT-CET 2020 · 12 Oct (E)",
+     "q": "Which of the following contains the largest number of molecules?",
+     "o": [
+      "32 g O<sub>2</sub>",
+      "4 g H<sub>2</sub>",
+      "28 g N<sub>2</sub>",
+      "44 g CO<sub>2</sub>"
+     ],
+     "a": 1,
+     "exp": [
+      "Compare moles: H₂ = 4/2 = 2 mol; O₂ = 32/32 = 1; CO₂ = 44/44 = 1; N₂ = 28/28 = 1.",
+      "More moles → more molecules → 4 g H₂."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (M) | MHT-CET 2026 · 12 May (M) | MHT-CET 2020 · 15 Oct (E)",
+     "q": "Which of the following contains the largest number of atoms? (C = 12, Fe = 56, Al = 27, Ag = 108)",
+     "o": [
+      "56 g of iron",
+      "27 g of aluminium",
+      "108 g of silver",
+      "24 g of carbon"
+     ],
+     "a": 3,
+     "exp": [
+      "Moles of atoms: C = 24/12 = 2; Fe = 56/56 = 1; Al = 27/27 = 1; Ag = 108/108 = 1.",
+      "24 g carbon has the most atoms ($2N_A$)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "Which quantity of water contains the maximum number of molecules?",
+     "o": [
+      "22.4 mL of water vapour at STP",
+      "$10^{-3}$ mol of water",
+      "18 mL of liquid water",
+      "0.18 g of water"
+     ],
+     "a": 2,
+     "exp": [
+      "18 mL water ≈ 18 g = 1 mol.",
+      "0.18 g = 0.01 mol; $10^{-3}$ mol; 22.4 mL vapour = $10^{-3}$ mol.",
+      "So 18 mL liquid water has the most molecules."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 11 May (E)",
+     "q": "Which of the following contains exactly one mole of atoms?",
+     "o": [
+      "12 g of carbon-12",
+      "8 g of oxygen gas",
+      "12 g of magnesium",
+      "1 g of helium"
+     ],
+     "a": 0,
+     "exp": [
+      "12 g of C-12 is exactly 1 mol of atoms — this is how the mole is defined.",
+      "12 g Mg = 12/24 = 0.5 mol atoms; 1 g He = 1/4 = 0.25 mol atoms; 8 g O₂ = 0.25 mol molecules = 0.5 mol atoms."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M)",
+     "q": "The number of formula units in 2 mol of MgO is",
+     "o": [
+      "$3.011\\times10^{23}$",
+      "$2.4088\\times10^{24}$",
+      "$1.2044\\times10^{24}$",
+      "$6.022\\times10^{23}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$N=n\\times N_A=2\\times6.022\\times10^{23}$",
+      "$=1.2044\\times10^{24}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E)",
+     "q": "The number of molecules in 2.125 g of ammonia (NH<sub>3</sub>, M = 17) is",
+     "o": [
+      "$1.25\\times10^{23}$",
+      "$7.53\\times10^{22}$",
+      "$6.02\\times10^{22}$",
+      "$3.01\\times10^{22}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$n=\\dfrac{2.125}{17}=0.125\\ \\text{mol}$",
+      "$N=0.125\\times6.022\\times10^{23}=7.53\\times10^{22}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E)",
+     "q": "The number of molecules in 70 g of dinitrogen (N<sub>2</sub>) is",
+     "o": [
+      "$1.506\\times10^{24}$",
+      "$3.011\\times10^{24}$",
+      "$6.022\\times10^{23}$",
+      "$7.53\\times10^{23}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$n=\\dfrac{70}{28}=2.5\\ \\text{mol}$",
+      "$N=2.5\\times6.022\\times10^{23}=1.506\\times10^{24}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (E) | MHT-CET 2021 · 22 Sep (E)",
+     "q": "How many moles of urea, CO(NH<sub>2</sub>)<sub>2</sub> (M = 60), are present in 5.4 g, and how many molecules?",
+     "o": [
+      "0.09 mol; $5.42\\times10^{23}$ molecules",
+      "0.9 mol; $5.42\\times10^{23}$ molecules",
+      "0.18 mol; $1.08\\times10^{23}$ molecules",
+      "0.09 mol; $5.42\\times10^{22}$ molecules"
+     ],
+     "a": 3,
+     "exp": [
+      "$n=\\dfrac{5.4}{60}=0.09\\ \\text{mol}$",
+      "$N=0.09\\times6.022\\times10^{23}=5.42\\times10^{22}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 05 May (E)",
+     "q": "The number of hydrogen atoms in 5.4 g of urea, CO(NH<sub>2</sub>)<sub>2</sub>, is",
+     "o": [
+      "$5.42\\times10^{22}$",
+      "$4.34\\times10^{23}$",
+      "$2.17\\times10^{23}$",
+      "$1.08\\times10^{23}$"
+     ],
+     "a": 2,
+     "exp": [
+      "Moles of urea $=\\dfrac{5.4}{60}=0.09$.",
+      "Each molecule has 4 H atoms: $0.09\\times4=0.36$ mol H.",
+      "$0.36\\times6.022\\times10^{23}=2.17\\times10^{23}$ H atoms."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (M)",
+     "q": "The total number of electrons present in 3.2 g of methane (CH<sub>4</sub>) is",
+     "o": [
+      "$1.2044\\times10^{23}$",
+      "$3.011\\times10^{24}$",
+      "$1.2044\\times10^{24}$",
+      "$6.022\\times10^{23}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$n(\\text{CH}_4)=\\dfrac{3.2}{16}=0.2\\ \\text{mol}$",
+      "Electrons per CH₄ = 6 (C) + 4 (H) = 10 → 2 mol electrons.",
+      "$2\\times6.022\\times10^{23}=1.2044\\times10^{24}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M)",
+     "q": "The total number of electrons in 1.6 g of methane is",
+     "o": [
+      "$1.2044\\times10^{24}$",
+      "$3.011\\times10^{23}$",
+      "$6.022\\times10^{22}$",
+      "$6.022\\times10^{23}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$n=\\dfrac{1.6}{16}=0.1$ mol; × 10 electrons = 1 mol electrons.",
+      "$=6.022\\times10^{23}$ electrons."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (E)",
+     "q": "The number of millimoles in 0.160 g of NaOH (M = 40) is",
+     "o": [
+      "0.4",
+      "40",
+      "4",
+      "0.004"
+     ],
+     "a": 2,
+     "exp": [
+      "$n=\\dfrac{0.160}{40}=0.004\\ \\text{mol}$",
+      "$0.004\\times1000=4$ mmol"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (M)",
+     "q": "The number of chloride ions in 222 g of anhydrous CaCl<sub>2</sub> (M = 111) is",
+     "o": [
+      "$1.2044\\times10^{24}$",
+      "$3.613\\times10^{24}$",
+      "$6.022\\times10^{23}$",
+      "$2.409\\times10^{24}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$n(\\text{CaCl}_2)=\\dfrac{222}{111}=2\\ \\text{mol}$",
+      "Each unit gives 2 Cl⁻ → 4 mol Cl⁻.",
+      "$4\\times6.022\\times10^{23}=2.409\\times10^{24}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (E)",
+     "q": "The number of calcium ions in 222 g of anhydrous CaCl<sub>2</sub> is",
+     "o": [
+      "$6.022\\times10^{23}$",
+      "$3.011\\times10^{23}$",
+      "$1.2044\\times10^{24}$",
+      "$2.409\\times10^{24}$"
+     ],
+     "a": 2,
+     "exp": [
+      "2 mol CaCl₂ → 2 mol Ca²⁺.",
+      "$2\\times6.022\\times10^{23}=1.2044\\times10^{24}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (E)",
+     "q": "The number of carbon atoms in 0.35 mol of glucose (C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>) is",
+     "o": [
+      "$2.108\\times10^{23}$",
+      "$6.32\\times10^{23}$",
+      "$1.265\\times10^{24}$",
+      "$2.53\\times10^{24}$"
+     ],
+     "a": 2,
+     "exp": [
+      "Moles of C atoms $=0.35\\times6=2.1$",
+      "$2.1\\times6.022\\times10^{23}=1.265\\times10^{24}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (M) | MHT-CET 2021 · 24 Sep (E)",
+     "q": "The mass of 0.25 mol of water is",
+     "o": [
+      "72 g",
+      "2.25 g",
+      "4.5 g",
+      "18 g"
+     ],
+     "a": 2,
+     "exp": [
+      "$m=n\\times M=0.25\\times18=4.5\\ \\text{g}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 27 Apr (E)",
+     "q": "The mass of 0.25 mol of iron (M = 56 g mol<sup>−1</sup>) is",
+     "o": [
+      "224 g",
+      "28 g",
+      "14 g",
+      "56 g"
+     ],
+     "a": 2,
+     "exp": [
+      "$m=0.25\\times56=14\\ \\text{g}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (E)",
+     "q": "The mass of 2.5 mol of ammonia in kilograms is",
+     "o": [
+      "0.425 kg",
+      "42.5 kg",
+      "4.25 kg",
+      "0.0425 kg"
+     ],
+     "a": 3,
+     "exp": [
+      "$m=2.5\\times17=42.5\\ \\text{g}$",
+      "$=0.0425\\ \\text{kg}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 02 May (M)",
+     "q": "The mass of 5 mol of acetic acid (CH<sub>3</sub>COOH) in kg is",
+     "o": [
+      "3 kg",
+      "0.03 kg",
+      "300 kg",
+      "0.3 kg"
+     ],
+     "a": 3,
+     "exp": [
+      "M(CH₃COOH) = 60 g mol⁻¹.",
+      "$5\\times60=300\\ \\text{g}=0.3\\ \\text{kg}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (M)",
+     "q": "The number of moles of sodium atoms in 11.5 g of sodium (Na = 23) is",
+     "o": [
+      "0.5",
+      "0.25",
+      "1",
+      "2"
+     ],
+     "a": 0,
+     "exp": [
+      "$n=\\dfrac{11.5}{23}=0.5\\ \\text{mol}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (M) | MHT-CET 2024 · 04 May (E)",
+     "q": "How many moles of water are present in 36 g of water, and what is the mass of 3 mol of water?",
+     "o": [
+      "2 mol; 18 g",
+      "2 mol; 54 g",
+      "1 mol; 6 g",
+      "0.5 mol; 54 g"
+     ],
+     "a": 1,
+     "exp": [
+      "$n=\\dfrac{36}{18}=2$ mol.",
+      "$m=3\\times18=54$ g."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 02 May (E)",
+     "q": "The number of moles of carbon atoms in 3.6 kg of carbon is",
+     "o": [
+      "300",
+      "0.3",
+      "3000",
+      "30"
+     ],
+     "a": 0,
+     "exp": [
+      "$3.6\\ \\text{kg}=3600\\ \\text{g}$",
+      "$n=\\dfrac{3600}{12}=300\\ \\text{mol}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 10 May (E)",
+     "q": "The number of moles of nitrogen atoms in 8 g of ammonium nitrate, NH<sub>4</sub>NO<sub>3</sub> (M = 80), is",
+     "o": [
+      "0.05",
+      "0.2",
+      "0.1",
+      "0.4"
+     ],
+     "a": 1,
+     "exp": [
+      "$n(\\text{NH}_4\\text{NO}_3)=\\dfrac{8}{80}=0.1$ mol.",
+      "Each unit has 2 N atoms → 0.2 mol N atoms."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 11 Aug (M)",
+     "q": "The number of hydrogen atoms in 4.5 g of ethane (C<sub>2</sub>H<sub>6</sub>, M = 30) is",
+     "o": [
+      "$1.81\\times10^{23}$",
+      "$5.42\\times10^{23}$",
+      "$2.71\\times10^{23}$",
+      "$9.03\\times10^{22}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$n=\\dfrac{4.5}{30}=0.15$ mol; × 6 H = 0.9 mol H.",
+      "$0.9\\times6.022\\times10^{23}=5.42\\times10^{23}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (M)",
+     "q": "Tear gas (chloropicrin) has the formula CCl<sub>3</sub>NO<sub>2</sub>. In n moles of it, the moles of Cl atoms and N atoms are",
+     "o": [
+      "3n and 2n",
+      "3n and n",
+      "n and 3n",
+      "n and n"
+     ],
+     "a": 1,
+     "exp": [
+      "One molecule has 3 Cl and 1 N.",
+      "So n moles contain 3n mol Cl and n mol N."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (E)",
+     "q": "A mixture contains O<sub>2</sub> and CH<sub>4</sub> in the mass ratio 1 : 1. The ratio of the number of molecules O<sub>2</sub> : CH<sub>4</sub> is",
+     "o": [
+      "1 : 1",
+      "1 : 4",
+      "2 : 1",
+      "1 : 2"
+     ],
+     "a": 3,
+     "exp": [
+      "Take 32 g of each: O₂ = 32/32 = 1 mol; CH₄ = 32/16 = 2 mol.",
+      "Molecule ratio = 1 : 2."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (E)",
+     "q": "How many grams of H<sub>2</sub> contain the same number of molecules as 16 g of O<sub>2</sub>?",
+     "o": [
+      "1 g",
+      "0.5 g",
+      "2 g",
+      "16 g"
+     ],
+     "a": 0,
+     "exp": [
+      "16 g O₂ = 0.5 mol.",
+      "0.5 mol H₂ = 0.5 × 2 = 1 g."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (M)",
+     "q": "The density of water is 1 g cm<sup>−3</sup>. The volume occupied by one water molecule is",
+     "o": [
+      "$2.99\\times10^{-23}\\ \\text{cm}^3$",
+      "$18\\ \\text{cm}^3$",
+      "$3.0\\times10^{-22}\\ \\text{cm}^3$",
+      "$1.66\\times10^{-24}\\ \\text{cm}^3$"
+     ],
+     "a": 0,
+     "exp": [
+      "Volume of 1 mol water = 18 g ÷ 1 g cm⁻³ = 18 cm³.",
+      "Per molecule: $\\dfrac{18}{6.022\\times10^{23}}=2.99\\times10^{-23}\\ \\text{cm}^3$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "171 kg of cane sugar (C<sub>12</sub>H<sub>22</sub>O<sub>11</sub>, M = 342) costs Rs 6840. The cost of one mole of sugar is",
+     "o": [
+      "Rs 27.36",
+      "Rs 13.68",
+      "Rs 40",
+      "Rs 6.84"
+     ],
+     "a": 1,
+     "exp": [
+      "Cost per kg $=\\dfrac{6840}{171}=$ Rs 40, i.e. Rs 0.04 per g.",
+      "1 mol = 342 g → $342\\times0.04=$ Rs 13.68."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "molar-volume",
+   "title": "Molar Volume of Gases & Vapour Density",
+   "notes": "<p>By Avogadro’s law, one mole of <b>any</b> gas occupies the same volume at the same T and P. At <b>STP (273 K, 1 atm)</b> this molar volume is <b>22.4 L = 22.4 dm<sup>3</sup></b>. (With the newer 1 bar standard it is 22.7 L — some CET papers use this.)</p>\n<p><b>Vapour density</b> (VD) compares a gas with hydrogen: VD = M/2, so M = 2 × VD.</p>",
+   "formulas": [
+    [
+     "Moles of a gas at STP (V in L)",
+     "n=\\dfrac{V}{22.4}"
+    ],
+    [
+     "Volume at STP",
+     "V=n\\times22.4\\ \\text{L}"
+    ],
+    [
+     "Vapour density and molar mass",
+     "M=2\\times\\text{VD}"
+    ]
+   ],
+   "tip": "At STP: mass → moles (÷ M) → volume (× 22.4 L). Never use 22.4 L for a liquid or a solid.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "The volume occupied by 8 g of dioxygen (O<sub>2</sub>) at STP is",
+     "o": [
+      "2.8 L",
+      "22.4 L",
+      "11.2 L",
+      "5.6 L"
+     ],
+     "a": 3,
+     "exp": [
+      "$n=\\dfrac{8}{32}=0.25$ mol",
+      "$V=0.25\\times22.4=5.6\\ \\text{L}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (E)",
+     "q": "The volume of 11 g of CO<sub>2</sub> at STP is",
+     "o": [
+      "11.2 dm<sup>3</sup>",
+      "22.4 dm<sup>3</sup>",
+      "2.24 dm<sup>3</sup>",
+      "5.6 dm<sup>3</sup>"
+     ],
+     "a": 3,
+     "exp": [
+      "$n=\\dfrac{11}{44}=0.25$ mol",
+      "$V=0.25\\times22.4=5.6\\ \\text{dm}^3$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M) | MHT-CET 2021 · 24 Sep (M)",
+     "q": "The number of molecules in 2.24 dm<sup>3</sup> of CO<sub>2</sub> at STP is",
+     "o": [
+      "$6.022\\times10^{23}$",
+      "$6.022\\times10^{22}$",
+      "$2.24\\times10^{22}$",
+      "$1.2044\\times10^{23}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$n=\\dfrac{2.24}{22.4}=0.1$ mol",
+      "$N=0.1\\times6.022\\times10^{23}=6.022\\times10^{22}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (E)",
+     "q": "The volume of 56 g of dinitrogen at STP is",
+     "o": [
+      "44.8 L",
+      "22.4 L",
+      "56 L",
+      "11.2 L"
+     ],
+     "a": 0,
+     "exp": [
+      "$n=\\dfrac{56}{28}=2$ mol",
+      "$V=2\\times22.4=44.8\\ \\text{L}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M)",
+     "q": "A gas has vapour density 16. The volume occupied by 8 g of it at STP is",
+     "o": [
+      "2.8 L",
+      "5.6 L",
+      "11.2 L",
+      "22.4 L"
+     ],
+     "a": 1,
+     "exp": [
+      "$M=2\\times16=32$",
+      "$n=\\dfrac{8}{32}=0.25$ mol → $V=5.6$ L"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (M)",
+     "q": "The vapour density of O<sub>2</sub> is",
+     "o": [
+      "8",
+      "32",
+      "64",
+      "16"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\text{VD}=\\dfrac{M}{2}=\\dfrac{32}{2}=16$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (M)",
+     "q": "The number of moles of H<sub>2</sub> in 0.448 L at STP is",
+     "o": [
+      "0.04",
+      "0.2",
+      "0.02",
+      "0.002"
+     ],
+     "a": 2,
+     "exp": [
+      "$n=\\dfrac{0.448}{22.4}=0.02$ mol"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "The volume of 0.5 mol of CO<sub>2</sub> at STP is",
+     "o": [
+      "22.4 L",
+      "5.6 L",
+      "44.8 L",
+      "11.2 L"
+     ],
+     "a": 3,
+     "exp": [
+      "$V=0.5\\times22.4=11.2$ L"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (E)",
+     "q": "The mass in kg of 5.6 dm<sup>3</sup> of CO<sub>2</sub> at STP is",
+     "o": [
+      "11 kg",
+      "0.011 kg",
+      "0.044 kg",
+      "0.11 kg"
+     ],
+     "a": 1,
+     "exp": [
+      "$n=\\dfrac{5.6}{22.4}=0.25$ mol → $0.25\\times44=11$ g",
+      "$=0.011$ kg"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 11 Aug (M)",
+     "q": "The number of CO<sub>2</sub> molecules in 45.42 L of CO<sub>2</sub> at STP (molar volume 22.71 L) is",
+     "o": [
+      "$3.011\\times10^{23}$",
+      "$6.022\\times10^{23}$",
+      "$1.2044\\times10^{24}$",
+      "$2.73\\times10^{25}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$n=\\dfrac{45.42}{22.71}=2$ mol",
+      "$N=2\\times6.022\\times10^{23}=1.2044\\times10^{24}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 08 Aug (E)",
+     "q": "The volume of 2 g of helium at STP is",
+     "o": [
+      "44.8 L",
+      "22.4 L",
+      "11.2 L",
+      "5.6 L"
+     ],
+     "a": 2,
+     "exp": [
+      "He is monatomic, M = 4: $n=\\dfrac24=0.5$ mol.",
+      "$V=0.5\\times22.4=11.2$ L"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 08 Aug (M)",
+     "q": "The volume of 32 g of methane at STP is",
+     "o": [
+      "44.8 L",
+      "32 L",
+      "22.4 L",
+      "11.2 L"
+     ],
+     "a": 0,
+     "exp": [
+      "$n=\\dfrac{32}{16}=2$ mol → $V=44.8$ L"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 07 Aug (M)",
+     "q": "The number of moles of O<sub>2</sub> in 5.6 L at STP is",
+     "o": [
+      "0.25",
+      "0.125",
+      "0.5",
+      "4"
+     ],
+     "a": 0,
+     "exp": [
+      "$n=\\dfrac{5.6}{22.4}=0.25$ mol"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 23 Sep (E)",
+     "q": "The number of NH<sub>3</sub> molecules in 67.2 dm<sup>3</sup> of ammonia at STP is",
+     "o": [
+      "$1.807\\times10^{24}$",
+      "$6.022\\times10^{23}$",
+      "$1.2044\\times10^{24}$",
+      "$4.0\\times10^{24}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$n=\\dfrac{67.2}{22.4}=3$ mol",
+      "$3\\times6.022\\times10^{23}=1.807\\times10^{24}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 21 Sep (M)",
+     "q": "The volume of 75 g of ethane (C<sub>2</sub>H<sub>6</sub>) at STP is",
+     "o": [
+      "75 L",
+      "22.4 L",
+      "56 L",
+      "44.8 L"
+     ],
+     "a": 2,
+     "exp": [
+      "$n=\\dfrac{75}{30}=2.5$ mol",
+      "$V=2.5\\times22.4=56$ L"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (M) | MHT-CET 2020 · 13 Oct (E)",
+     "q": "For 5.6 L of ammonia at STP, the number of moles and the total number of atoms are",
+     "o": [
+      "4 mol; $2.4\\times10^{24}$ atoms",
+      "0.25 mol; $1.5\\times10^{23}$ atoms",
+      "0.25 mol; $6.022\\times10^{23}$ atoms",
+      "0.5 mol; $1.2\\times10^{24}$ atoms"
+     ],
+     "a": 2,
+     "exp": [
+      "$n=\\dfrac{5.6}{22.4}=0.25$ mol NH₃.",
+      "Atoms per NH₃ = 4 → 1 mol atoms = $6.022\\times10^{23}$ atoms.",
+      "(Likewise 22.4 dm³ of NH₃ at STP = 1 mol molecules = $4N_A$ atoms.)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (E)",
+     "q": "The number of water molecules in 1 mL of water vapour at STP is",
+     "o": [
+      "$6.022\\times10^{23}$",
+      "$2.69\\times10^{22}$",
+      "$2.69\\times10^{19}$",
+      "$3.35\\times10^{22}$"
+     ],
+     "a": 2,
+     "exp": [
+      "Vapour behaves as a gas: 22400 mL ↔ $N_A$ molecules.",
+      "$\\dfrac{6.022\\times10^{23}}{22400}=2.69\\times10^{19}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stoichiometry",
+   "title": "Stoichiometry: Calculations from Balanced Equations",
+   "notes": "<p>A balanced equation gives the <b>mole ratio</b> of reactants and products. Steps:</p>\n<ol><li>Write and balance the equation.</li><li>Convert what is given into moles (÷ M, or ÷ 22.4 L for a gas at STP).</li>\n<li>Use the mole ratio from the coefficients.</li><li>Convert the answer back to grams, litres or particles.</li></ol>\n<p>If two reactants are given, find the <b>limiting reagent</b> (the one that finishes first) — it decides how much product forms.</p>\n<p>Key equations for CET: 2KClO<sub>3</sub> → 2KCl + 3O<sub>2</sub>; CH<sub>4</sub> + 2O<sub>2</sub> → CO<sub>2</sub> + 2H<sub>2</sub>O; N<sub>2</sub> + 3H<sub>2</sub> → 2NH<sub>3</sub>; C<sub>12</sub>H<sub>22</sub>O<sub>11</sub> (sugar) + conc. H<sub>2</sub>SO<sub>4</sub> → 12C (charcoal) + 11H<sub>2</sub>O.</p>",
+   "formulas": [
+    [
+     "Mole ratio from the equation aA → bB",
+     "n_B=n_A\\times\\dfrac{b}{a}"
+    ],
+    [
+     "Decomposition of potassium chlorate",
+     "2\\text{KClO}_3\\to2\\text{KCl}+3\\text{O}_2"
+    ],
+    [
+     "Charring of sugar",
+     "\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}\\xrightarrow{\\text{conc. H}_2\\text{SO}_4}12\\text{C}+11\\text{H}_2\\text{O}"
+    ]
+   ],
+   "tip": "Always: given → moles → mole ratio → answer. For sugar + conc. H₂SO₄: 12 C and 11 H₂O per molecule.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M) | MHT-CET 2026 · 17 Apr (E) | MHT-CET 2023 · 13 May (E)",
+     "q": "How many moles of KClO<sub>3</sub> must be heated to give 6.72 L of O<sub>2</sub> at STP?",
+     "o": [
+      "0.45 mol",
+      "0.1 mol",
+      "0.3 mol",
+      "0.2 mol"
+     ],
+     "a": 3,
+     "exp": [
+      "$n(\\text{O}_2)=\\dfrac{6.72}{22.4}=0.3$ mol",
+      "$2\\text{KClO}_3\\to2\\text{KCl}+3\\text{O}_2$: KClO₃ = $0.3\\times\\dfrac23=0.2$ mol"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (E) | MHT-CET 2023 · 12 May (E)",
+     "q": "The mass of KClO<sub>3</sub> (M = 122.5) needed to liberate 22.4 L of O<sub>2</sub> at STP is",
+     "o": [
+      "40.8 g",
+      "245 g",
+      "122.5 g",
+      "81.67 g"
+     ],
+     "a": 3,
+     "exp": [
+      "22.4 L O₂ = 1 mol O₂.",
+      "KClO₃ needed $=1\\times\\dfrac23$ mol.",
+      "Mass $=\\dfrac23\\times122.5=81.67$ g"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 22 Sep (M) | MHT-CET 2020 · 12 Oct (M)",
+     "q": "0.2 mol of KClO<sub>3</sub> is completely decomposed. The mass of KCl formed (KCl = 74.5) is",
+     "o": [
+      "7.45 g",
+      "29.8 g",
+      "14.9 g",
+      "24.5 g"
+     ],
+     "a": 2,
+     "exp": [
+      "2 mol KClO₃ → 2 mol KCl, so 0.2 mol KCl forms.",
+      "$0.2\\times74.5=14.9$ g"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (E) | MHT-CET 2022 · 10 Aug (M) | MHT-CET 2020 · 20 Oct (E)",
+     "q": "How many molecules of H<sub>2</sub> are needed to make 3.4 g of NH<sub>3</sub>? (N<sub>2</sub> + 3H<sub>2</sub> → 2NH<sub>3</sub>)",
+     "o": [
+      "$3.011\\times10^{23}$",
+      "$1.2044\\times10^{23}$",
+      "$1.807\\times10^{23}$",
+      "$6.022\\times10^{23}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$n(\\text{NH}_3)=\\dfrac{3.4}{17}=0.2$ mol",
+      "H₂ needed $=0.2\\times\\dfrac32=0.3$ mol (= 0.6 g)",
+      "$0.3\\times6.022\\times10^{23}=1.807\\times10^{23}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (M)",
+     "q": "50 mL of 0.1 M AgNO<sub>3</sub> is mixed with 50 mL of 0.1 M KCl. The mass of AgCl precipitated (AgCl = 143.5) is about",
+     "o": [
+      "0.72 g",
+      "7.17 g",
+      "0.36 g",
+      "1.43 g"
+     ],
+     "a": 0,
+     "exp": [
+      "Moles of each $=0.1\\times0.050=0.005$ mol (1 : 1 reaction).",
+      "AgCl $=0.005\\times143.5=0.717\\approx0.72$ g"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (E)",
+     "q": "The number of CO<sub>2</sub> molecules formed when 0.6 g of carbon burns completely is",
+     "o": [
+      "$3.011\\times10^{22}$",
+      "$3.011\\times10^{23}$",
+      "$1.5\\times10^{22}$",
+      "$6.022\\times10^{22}$"
+     ],
+     "a": 0,
+     "exp": [
+      "C + O₂ → CO₂; $n(\\text{C})=\\dfrac{0.6}{12}=0.05$ mol → 0.05 mol CO₂.",
+      "$0.05\\times6.022\\times10^{23}=3.011\\times10^{22}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (M) | MHT-CET 2020 · 16 Oct (E)",
+     "q": "The volume of O<sub>2</sub> at STP needed to burn 0.25 mol of methane completely is",
+     "o": [
+      "11.2 L",
+      "5.6 L",
+      "44.8 L",
+      "22.4 L"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\text{CH}_4+2\\text{O}_2\\to\\text{CO}_2+2\\text{H}_2\\text{O}$",
+      "O₂ = 0.5 mol → $0.5\\times22.4=11.2$ L"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 11 Aug (M)",
+     "q": "17.1 g of cane sugar (M = 342) is charred with conc. H<sub>2</sub>SO<sub>4</sub>. The mass of charcoal (carbon) left is",
+     "o": [
+      "1.2 g",
+      "3.6 g",
+      "14.4 g",
+      "7.2 g"
+     ],
+     "a": 3,
+     "exp": [
+      "$n=\\dfrac{17.1}{342}=0.05$ mol sugar → $12\\times0.05=0.6$ mol C.",
+      "$0.6\\times12=7.2$ g"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 05 Aug (M)",
+     "q": "The mass of charcoal obtained from 342 g of sugar on treatment with conc. H<sub>2</sub>SO<sub>4</sub> is",
+     "o": [
+      "72 g",
+      "198 g",
+      "12 g",
+      "144 g"
+     ],
+     "a": 3,
+     "exp": [
+      "1 mol sugar → 12 mol C",
+      "$12\\times12=144$ g"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 10 Aug (M)",
+     "q": "The mass of water produced when 342 g of sucrose is completely dehydrated by conc. H<sub>2</sub>SO<sub>4</sub> is",
+     "o": [
+      "99 g",
+      "144 g",
+      "198 g",
+      "18 g"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}\\to12\\text{C}+11\\text{H}_2\\text{O}$",
+      "$11\\times18=198$ g"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 07 Aug (M)",
+     "q": "The mass of oxygen needed to burn 78 g of benzene completely is (2C<sub>6</sub>H<sub>6</sub> + 15O<sub>2</sub> → 12CO<sub>2</sub> + 6H<sub>2</sub>O)",
+     "o": [
+      "120 g",
+      "96 g",
+      "240 g",
+      "480 g"
+     ],
+     "a": 2,
+     "exp": [
+      "78 g C₆H₆ = 1 mol.",
+      "O₂ needed $=\\dfrac{15}{2}=7.5$ mol → $7.5\\times32=240$ g"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 06 Aug (E)",
+     "q": "2 mol of carbon is burnt in 16 g of O<sub>2</sub> to form CO<sub>2</sub>. The mass of CO<sub>2</sub> formed is",
+     "o": [
+      "44 g",
+      "22 g",
+      "88 g",
+      "11 g"
+     ],
+     "a": 1,
+     "exp": [
+      "C + O₂ → CO₂ (1 : 1). O₂ available $=\\dfrac{16}{32}=0.5$ mol — the limiting reagent.",
+      "CO₂ = 0.5 mol = 22 g (1.5 mol C is left over)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 05 Aug (E)",
+     "q": "The mass of water formed by complete combustion of 16 g of methane is",
+     "o": [
+      "18 g",
+      "9 g",
+      "72 g",
+      "36 g"
+     ],
+     "a": 3,
+     "exp": [
+      "1 mol CH₄ → 2 mol H₂O",
+      "$2\\times18=36$ g"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 20 Sep (M)",
+     "q": "The volume of O<sub>2</sub> at STP needed to form 9 g of water by reaction with H<sub>2</sub> is",
+     "o": [
+      "2.8 L",
+      "5.6 L",
+      "22.4 L",
+      "11.2 L"
+     ],
+     "a": 1,
+     "exp": [
+      "$2\\text{H}_2+\\text{O}_2\\to2\\text{H}_2\\text{O}$; 9 g water = 0.5 mol",
+      "O₂ = 0.25 mol → $0.25\\times22.4=5.6$ L"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 15 Oct (M)",
+     "q": "How many moles of ethene are needed to make 3 g of ethane by hydrogenation?",
+     "o": [
+      "1 mol",
+      "0.05 mol",
+      "0.1 mol",
+      "0.3 mol"
+     ],
+     "a": 2,
+     "exp": [
+      "C₂H₄ + H₂ → C₂H₆ (1 : 1).",
+      "3 g ethane $=\\dfrac{3}{30}=0.1$ mol → 0.1 mol ethene."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 15 Oct (E)",
+     "q": "2H<sub>2</sub>O<sub>2</sub> → 2H<sub>2</sub>O + O<sub>2</sub>. The volume of O<sub>2</sub> at STP from 68 g of H<sub>2</sub>O<sub>2</sub> is",
+     "o": [
+      "44.8 L",
+      "11.2 L",
+      "22.4 L",
+      "5.6 L"
+     ],
+     "a": 2,
+     "exp": [
+      "68 g H₂O₂ = 2 mol (M = 34).",
+      "2 mol H₂O₂ → 1 mol O₂ = 22.4 L"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "formulas",
+   "title": "Percentage Composition, Empirical & Molecular Formula",
+   "notes": "<p><b>Percentage composition</b> = mass of the element in one mole ÷ molar mass × 100.</p>\n<p><b>Empirical formula</b> = simplest whole-number ratio of atoms. Steps: % → divide by atomic mass → divide by the smallest → round to whole numbers.</p>\n<p><b>Molecular formula</b> = n × empirical formula, where n = molar mass ÷ empirical formula mass.</p>\n<p><b>Homologous series</b>: each member differs from the next by –CH<sub>2</sub>– (14 g mol<sup>−1</sup>).</p>",
+   "formulas": [
+    [
+     "Percentage of an element",
+     "\\%\\ \\text{element}=\\dfrac{\\text{mass of element in 1 mol}}{\\text{molar mass}}\\times100"
+    ],
+    [
+     "Molecular formula from empirical formula",
+     "n=\\dfrac{\\text{molar mass}}{\\text{empirical formula mass}},\\quad \\text{MF}=n\\times\\text{EF}"
+    ]
+   ],
+   "tip": "Empirical → molecular: find n = molar mass ÷ EF mass, then multiply every subscript by n.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2024 · 15 May (M)",
+     "q": "The percentage by mass of oxygen in NaOH (Na = 23) is",
+     "o": [
+      "2.5 %",
+      "40 %",
+      "57.5 %",
+      "16 %"
+     ],
+     "a": 1,
+     "exp": [
+      "M(NaOH) = 23 + 16 + 1 = 40",
+      "$\\%\\ \\text{O}=\\dfrac{16}{40}\\times100=40\\ \\%$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 14 Oct (M)",
+     "q": "The mass percent of carbon in urea, CO(NH<sub>2</sub>)<sub>2</sub>, is",
+     "o": [
+      "46.7 %",
+      "26.7 %",
+      "20 %",
+      "12 %"
+     ],
+     "a": 2,
+     "exp": [
+      "M = 12 + 16 + 2(14) + 4(1) = 60",
+      "$\\%\\ \\text{C}=\\dfrac{12}{60}\\times100=20\\ \\%$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 19 Oct (M)",
+     "q": "An organic compound contains C = 24.24 %, H = 4.04 % and Cl = 71.72 %. Its empirical formula is",
+     "o": [
+      "CH<sub>2</sub>Cl",
+      "CH<sub>3</sub>Cl",
+      "C<sub>2</sub>H<sub>4</sub>Cl<sub>2</sub>",
+      "CHCl"
+     ],
+     "a": 0,
+     "exp": [
+      "Moles: C $=\\dfrac{24.24}{12}=2.02$; H $=\\dfrac{4.04}{1}=4.04$; Cl $=\\dfrac{71.72}{35.5}=2.02$",
+      "Divide by 2.02: C : H : Cl = 1 : 2 : 1 → CH₂Cl."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 15 Oct (E)",
+     "q": "A compound has empirical formula CH<sub>2</sub>O and molar mass 180 g mol<sup>−1</sup>. Its molecular formula is",
+     "o": [
+      "C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>",
+      "CH<sub>2</sub>O",
+      "C<sub>3</sub>H<sub>6</sub>O<sub>3</sub>",
+      "C<sub>5</sub>H<sub>10</sub>O<sub>5</sub>"
+     ],
+     "a": 0,
+     "exp": [
+      "Empirical formula mass = 12 + 2 + 16 = 30",
+      "$n=\\dfrac{180}{30}=6$ → C₆H₁₂O₆"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 14 Oct (E)",
+     "q": "A compound has molar mass 129 g mol<sup>−1</sup> and its molecular formula is twice its empirical formula (n = 2). The empirical formula mass is",
+     "o": [
+      "129",
+      "43",
+      "64.5",
+      "258"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\text{EF mass}=\\dfrac{\\text{molar mass}}{n}=\\dfrac{129}{2}=64.5$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 02 May (E)",
+     "q": "The first member of a homologous series has molar mass 46 g mol<sup>−1</sup>. The molar mass of the third member is",
+     "o": [
+      "74 g mol<sup>−1</sup>",
+      "60 g mol<sup>−1</sup>",
+      "88 g mol<sup>−1</sup>",
+      "92 g mol<sup>−1</sup>"
+     ],
+     "a": 0,
+     "exp": [
+      "Each next member adds CH₂ = 14 g mol⁻¹.",
+      "Third member $=46+2\\times14=74$ g mol⁻¹"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "concentration",
+   "title": "Concentration of Solutions: Molarity, Molality, Mole Fraction",
+   "notes": "<ul><li><b>Mass percent</b> = mass of solute ÷ mass of solution × 100.</li>\n<li><b>Mole fraction</b> x = moles of one part ÷ total moles. x<sub>A</sub> + x<sub>B</sub> = 1 (no unit).</li>\n<li><b>Molarity (M)</b> = moles of solute per litre of <b>solution</b>. Volume changes with temperature, so <b>molarity depends on temperature</b>.</li>\n<li><b>Molality (m)</b> = moles of solute per kg of <b>solvent</b>. Based on mass only → independent of temperature. Mole fraction and mass % are also temperature independent.</li></ul>",
+   "formulas": [
+    [
+     "Molarity (V in mL of solution)",
+     "M=\\dfrac{n_{\\text{solute}}}{V\\ (\\text{L})}=\\dfrac{m\\times1000}{M_{\\text{solute}}\\times V\\ (\\text{mL})}"
+    ],
+    [
+     "Molality (W = mass of solvent in g)",
+     "m=\\dfrac{n_{\\text{solute}}\\times1000}{W_{\\text{solvent}}\\ (\\text{g})}"
+    ],
+    [
+     "Mole fraction",
+     "x_B=\\dfrac{n_B}{n_A+n_B}"
+    ],
+    [
+     "Mole fraction from molality (water as solvent)",
+     "x_B=\\dfrac{m}{m+55.5}"
+    ],
+    [
+     "Mass percent",
+     "\\%\\ (w/w)=\\dfrac{\\text{mass of solute}}{\\text{mass of solution}}\\times100"
+    ]
+   ],
+   "tip": "Molarity → litres of SOLUTION; molality → kg of SOLVENT. Only molarity changes with temperature.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2023 · 09 May (M) | MHT-CET 2020 · 13 Oct (M)",
+     "q": "Which concentration term depends on temperature?",
+     "o": [
+      "Mole fraction",
+      "Molality",
+      "Molarity",
+      "Mass percent"
+     ],
+     "a": 2,
+     "exp": [
+      "Molarity uses the volume of solution, and volume expands/contracts with temperature.",
+      "The other three use only masses or moles."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (E)",
+     "q": "The mass of Na<sub>2</sub>CO<sub>3</sub> (M = 106) needed to prepare 100 mL of 0.1 M solution is",
+     "o": [
+      "0.106 g",
+      "5.3 g",
+      "10.6 g",
+      "1.06 g"
+     ],
+     "a": 3,
+     "exp": [
+      "$n=M\\times V=0.1\\times0.1=0.01$ mol",
+      "$m=0.01\\times106=1.06$ g"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (E) | MHT-CET 2020 · 16 Oct (M) | MHT-CET 2020 · 12 Oct (E)",
+     "q": "4 g of NaOH (M = 40) is dissolved in water to make 500 mL of solution. Its molarity is",
+     "o": [
+      "0.4 M",
+      "0.1 M",
+      "2 M",
+      "0.2 M"
+     ],
+     "a": 3,
+     "exp": [
+      "$n=\\dfrac4{40}=0.1$ mol",
+      "$M=\\dfrac{0.1}{0.5}=0.2$ M"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M)",
+     "q": "A mixture contains 46 g of ethanol (M = 46) and 36 g of water. The mole fraction of ethanol is",
+     "o": [
+      "0.67",
+      "0.5",
+      "0.33",
+      "0.56"
+     ],
+     "a": 2,
+     "exp": [
+      "Ethanol = 1 mol; water = 36/18 = 2 mol.",
+      "$x=\\dfrac{1}{1+2}=0.33$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 27 Apr (E)",
+     "q": "120 g of urea (M = 60) is dissolved in 180 g of water. The mole fraction of urea is",
+     "o": [
+      "0.4",
+      "0.2",
+      "0.167",
+      "0.833"
+     ],
+     "a": 2,
+     "exp": [
+      "Urea = 2 mol; water = 10 mol.",
+      "$x=\\dfrac{2}{12}=0.167$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (E)",
+     "q": "A syrup contains 342 g of sugar (M = 342) in 180 g of water. The mole fraction of sugar is",
+     "o": [
+      "0.1",
+      "0.091",
+      "0.909",
+      "0.5"
+     ],
+     "a": 1,
+     "exp": [
+      "Sugar = 1 mol; water = 10 mol.",
+      "$x=\\dfrac{1}{11}=0.091$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 13 Oct (E)",
+     "q": "The mole fraction of the solute in a 2 molal aqueous solution is about",
+     "o": [
+      "0.2",
+      "0.35",
+      "0.02",
+      "0.035"
+     ],
+     "a": 3,
+     "exp": [
+      "2 mol solute in 1000 g water (55.5 mol).",
+      "$x=\\dfrac{2}{2+55.5}=0.035$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 11 Aug (M)",
+     "q": "For a solution with $W_2$ g of solute (molar mass $M_2$) in $W_1$ g of solvent, molality is",
+     "o": [
+      "$m=\\dfrac{W_2\\times M_2}{1000\\,W_1}$",
+      "$m=\\dfrac{W_2}{M_2\\times V}$",
+      "$m=\\dfrac{W_2\\times1000}{M_2\\times W_1}$",
+      "$m=\\dfrac{W_1\\times1000}{M_2\\times W_2}$"
+     ],
+     "a": 2,
+     "exp": [
+      "Molality = moles of solute per kg of solvent.",
+      "Moles $=\\dfrac{W_2}{M_2}$, kg solvent $=\\dfrac{W_1}{1000}$ → $m=\\dfrac{1000W_2}{M_2W_1}$ (inversely proportional to solute molar mass)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 16 Oct (E)",
+     "q": "6 g of acetic acid (M = 60) is dissolved in 500 g of water. The molality is",
+     "o": [
+      "0.012 m",
+      "0.1 m",
+      "2 m",
+      "0.2 m"
+     ],
+     "a": 3,
+     "exp": [
+      "$n=\\dfrac{6}{60}=0.1$ mol",
+      "$m=\\dfrac{0.1\\times1000}{500}=0.2$ mol kg⁻¹"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 14 Oct (E)",
+     "q": "3 g of urea (M = 60) is dissolved in 250 g of water. The molality is",
+     "o": [
+      "0.05 m",
+      "2 m",
+      "0.012 m",
+      "0.2 m"
+     ],
+     "a": 3,
+     "exp": [
+      "$n=\\dfrac3{60}=0.05$ mol",
+      "$m=\\dfrac{0.05\\times1000}{250}=0.2$ m"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 13 Oct (M)",
+     "q": "34.2 g of sugar (M = 342) is dissolved in 200 g of water. The molality of the syrup is",
+     "o": [
+      "0.1 m",
+      "0.5 m",
+      "1 m",
+      "0.171 m"
+     ],
+     "a": 1,
+     "exp": [
+      "$n=0.1$ mol",
+      "$m=\\dfrac{0.1\\times1000}{200}=0.5$ m"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 14 Oct (M)",
+     "q": "The mass of solvent in 200 g of a 15 % (w/w) aqueous solution of a solute is",
+     "o": [
+      "170 g",
+      "200 g",
+      "185 g",
+      "30 g"
+     ],
+     "a": 0,
+     "exp": [
+      "Solute = 15 % of 200 = 30 g.",
+      "Solvent = 200 − 30 = 170 g"
+     ]
+    }
+   ]
+  }
+ ]
+}

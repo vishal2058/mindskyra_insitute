@@ -1,0 +1,1616 @@
+{
+ "chapter": "Basic Principles of Organic Chemistry",
+ "math": true,
+ "total": 106,
+ "topics": [
+  {
+   "id": "classification",
+   "title": "Structural Formulas, Homologous Series & Heterocycles",
+   "notes": "<ul><li><b>Bond-line formula</b>: carbon atoms are corners/line ends; H on C is not drawn. Propan-1-ol = a zig-zag of 3 carbons ending in –OH.</li>\n<li><b>Homologous series</b>: same functional group, same general formula, similar chemical properties, gradation in physical properties; successive members differ by <b>–CH<sub>2</sub>–</b>, i.e. <b>14 g mol<sup>−1</sup></b>.</li>\n<li><b>Degree of carbon</b>: primary (1°) bonded to one other C, secondary (2°) to two, tertiary (3°) to three, quaternary (4°) to four.</li>\n<li><b>Heterocyclic compounds</b>: ring contains a hetero atom — furan (O, 2 C=C), thiophene (S), pyrrole (N), pyridine C<sub>5</sub>H<sub>5</sub>N (N), tetrahydrofuran (O, saturated).</li>\n<li><b>Aromatic</b> compounds follow Hückel’s rule: planar, cyclic, conjugated with (4n + 2) π electrons. Benzene and naphthalene (10 π e) are <b>benzenoid</b>; tropone, azulene and tropolone are <b>non-benzenoid aromatic</b> (aromatic but no benzene ring). Pyridine has 6 π electrons.</li></ul>",
+   "formulas": [
+    [
+     "Molar mass difference between members",
+     "\\Delta M=14\\ \\text{g mol}^{-1}\\ (\\text{CH}_2)"
+    ],
+    [
+     "Hückel’s rule",
+     "\\pi\\ \\text{electrons}=4n+2\\ \\ (n=0,1,2,\\ldots)"
+    ]
+   ],
+   "tip": "Homologous members differ by CH₂ = 14 g mol⁻¹. Aromatic = 4n + 2 π electrons.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 14 May (M) | MHT-CET 2026 · 17 Apr (M) | MHT-CET 2025 · 27 Apr (E) | MHT-CET 2021 · 22 Sep (M)",
+     "q": "Which statement about a homologous series is NOT true?",
+     "o": [
+      "All members have the same functional group",
+      "Successive members differ by an ethylene (–C<sub>2</sub>H<sub>4</sub>–) unit",
+      "Successive members differ by 14 g mol<sup>−1</sup>",
+      "All members have similar chemical properties"
+     ],
+     "a": 1,
+     "exp": [
+      "Successive members differ by one methylene group –CH₂– (14 g mol⁻¹), not C₂H₄.",
+      "So the 2nd and 4th members differ by 2 × 14 = 28 g mol⁻¹."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (E)",
+     "q": "The difference in molar masses of the 2nd and 4th members of a homologous series is",
+     "o": [
+      "28 g mol<sup>−1</sup>",
+      "14 g mol<sup>−1</sup>",
+      "42 g mol<sup>−1</sup>",
+      "56 g mol<sup>−1</sup>"
+     ],
+     "a": 0,
+     "exp": [
+      "Two –CH₂– steps: 2 × 14 = 28 g mol⁻¹."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (M) | MHT-CET 2023 · 09 May (E)",
+     "q": "The bond-line formula of propan-1-ol is",
+     "o": [
+      "a zig-zag of three carbons with –OH on the middle carbon",
+      "a straight line of two carbons with –OH",
+      "a zig-zag of three line-ends/corners with –OH on one end carbon",
+      "a triangle with –OH on a corner"
+     ],
+     "a": 2,
+     "exp": [
+      "Propan-1-ol: CH₃–CH₂–CH₂–OH → three carbons in a zig-zag, OH on C1.",
+      "OH on the middle carbon would be propan-2-ol; the triangle is a cyclopropane."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 05 Aug (M) | MHT-CET 2020 · 13 Oct (M)",
+     "q": "The number of primary carbon atoms in 3-ethyl-2,4-dimethylheptane is",
+     "o": [
+      "4",
+      "6",
+      "3",
+      "5"
+     ],
+     "a": 3,
+     "exp": [
+      "Primary carbons are the CH₃ groups: C1, C7, the 2-methyl, the 4-methyl and the CH₃ of the ethyl group.",
+      "Total = 5."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (E)",
+     "q": "In isobutane (2-methylpropane), the numbers of primary, secondary and tertiary carbon atoms are",
+     "o": [
+      "4, 0, 0",
+      "2, 1, 1",
+      "3, 1, 0",
+      "3, 0, 1"
+     ],
+     "a": 3,
+     "exp": [
+      "(CH₃)₃CH: three CH₃ groups (1°) and one central CH bonded to three carbons (3°). No 2° carbon."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 11 May (E)",
+     "q": "The number of secondary carbon atoms in isopentane (2-methylbutane) is",
+     "o": [
+      "1",
+      "2",
+      "0",
+      "3"
+     ],
+     "a": 0,
+     "exp": [
+      "CH₃–CH(CH₃)–CH₂–CH₃: only the CH₂ (C3) is bonded to two carbons.",
+      "Primary: 3 CH₃; tertiary: C2."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (M)",
+     "q": "How many moles of sp<sup>3</sup> hybridised carbon atoms are present in one mole of 2-methylbut-2-ene?",
+     "o": [
+      "3",
+      "4",
+      "2",
+      "5"
+     ],
+     "a": 0,
+     "exp": [
+      "(CH₃)₂C=CH–CH₃: the two doubly bonded carbons are sp²; the three CH₃ carbons are sp³."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (M) | MHT-CET 2023 · 14 May (E)",
+     "q": "How many sp<sup>3</sup> hybridised carbon atoms are present in propan-1-ol and how many sp<sup>2</sup>?",
+     "o": [
+      "1 and 2",
+      "0 and 3",
+      "2 and 1",
+      "3 and 0"
+     ],
+     "a": 3,
+     "exp": [
+      "CH₃CH₂CH₂OH is saturated — every carbon has four single bonds → all 3 are sp³."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 09 May (M)",
+     "q": "The number of sp hybridised carbon atoms in one molecule of hexa-1,4-diyne is",
+     "o": [
+      "4",
+      "2",
+      "6",
+      "3"
+     ],
+     "a": 0,
+     "exp": [
+      "HC≡C–CH₂–C≡C–CH₃: the four carbons of the two triple bonds are sp; CH₂ and CH₃ are sp³."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M) | MHT-CET 2024 · 16 May (E)",
+     "q": "Which compound contains oxygen as the hetero atom in its ring?",
+     "o": [
+      "Thiophene",
+      "Furan",
+      "Pyridine",
+      "Pyrrole"
+     ],
+     "a": 1,
+     "exp": [
+      "Furan: 5-membered ring with O. Thiophene has S; pyrrole and pyridine have N."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (E)",
+     "q": "Which compound has a sulphur atom in its ring?",
+     "o": [
+      "Thiophene",
+      "Furan",
+      "Pyridine",
+      "Pyrrole"
+     ],
+     "a": 0,
+     "exp": [
+      "Thio = sulphur. Thiophene: C₄H₄S."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (E) | MHT-CET 2024 · 11 May (M) | MHT-CET 2024 · 11 May (E) | MHT-CET 2023 · 14 May (M)",
+     "q": "Which compound has a nitrogen atom in its ring?",
+     "o": [
+      "Tetrahydrofuran",
+      "Thiophene",
+      "Furan",
+      "Pyridine"
+     ],
+     "a": 3,
+     "exp": [
+      "Pyridine C₅H₅N (and pyrrole) contain N. Furan and THF contain O; thiophene S."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 24 Sep (E)",
+     "q": "The molecular formula of pyridine is",
+     "o": [
+      "C<sub>5</sub>H<sub>5</sub>N",
+      "C<sub>5</sub>H<sub>10</sub>N",
+      "C<sub>6</sub>H<sub>5</sub>N",
+      "C<sub>4</sub>H<sub>5</sub>N"
+     ],
+     "a": 0,
+     "exp": [
+      "Benzene with one CH replaced by N → C₅H₅N."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 23 Sep (E)",
+     "q": "The hetero atom and the number of double bonds in furan are",
+     "o": [
+      "oxygen; 3",
+      "sulphur; 2",
+      "oxygen; 2",
+      "nitrogen; 2"
+     ],
+     "a": 2,
+     "exp": [
+      "Furan: 5-membered ring (4 C + 1 O) with two C=C double bonds."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 21 Sep (M)",
+     "q": "Which statement about tetrahydrofuran (THF) is TRUE?",
+     "o": [
+      "It is a saturated cyclic ether (heterocyclic, non-aromatic)",
+      "It is aromatic",
+      "It has two C=C double bonds",
+      "It contains nitrogen in the ring"
+     ],
+     "a": 0,
+     "exp": [
+      "THF = furan with all double bonds hydrogenated: a 5-membered ring with one O and only single bonds."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (M) | MHT-CET 2023 · 11 May (E) | MHT-CET 2022 · 06 Aug (M) | MHT-CET 2021 · 23 Sep (E)",
+     "q": "Which of the following is a non-benzenoid aromatic compound?",
+     "o": [
+      "Phenol",
+      "Naphthalene",
+      "Tropone",
+      "Aniline"
+     ],
+     "a": 2,
+     "exp": [
+      "Tropone (cycloheptatrienone) obeys Hückel’s rule but has no benzene ring.",
+      "Naphthalene, aniline and phenol contain benzene rings (benzenoid)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 07 Aug (E)",
+     "q": "The number of π electrons in pyridine is",
+     "o": [
+      "6",
+      "8",
+      "4",
+      "5"
+     ],
+     "a": 0,
+     "exp": [
+      "Three C=C/C=N double bonds give 6 π electrons; the N lone pair lies in the ring plane and is not part of the π system.",
+      "6 = 4n + 2 (n = 1) → aromatic."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 06 Aug (E)",
+     "q": "The number of π electrons in naphthalene responsible for its aromaticity is",
+     "o": [
+      "10",
+      "8",
+      "12",
+      "6"
+     ],
+     "a": 0,
+     "exp": [
+      "Naphthalene has 5 double bonds → 10 π electrons = 4n + 2 with n = 2."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (M)",
+     "q": "A cyclic π molecular orbital formed by overlap of p orbitals is aromatic only if it contains",
+     "o": [
+      "4n π electrons",
+      "(4n + 2) π electrons",
+      "exactly 8 π electrons",
+      "an odd number of π electrons"
+     ],
+     "a": 1,
+     "exp": [
+      "Hückel’s rule: planar, cyclic, fully conjugated with 2, 6, 10, 14… π electrons."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iupac",
+   "title": "IUPAC Nomenclature, Priority of Functional Groups & Common Names",
+   "notes": "<p><b>Steps</b>: (1) choose the principal functional group (highest priority) → suffix; (2) longest chain containing it; (3) number from the end that gives it the lowest number; (4) other groups as prefixes in alphabetical order.</p>\n<p><b>Priority (high → low)</b>: –COOH &gt; –SO<sub>3</sub>H &gt; anhydride &gt; ester &gt; acid halide &gt; amide &gt; –CN &gt; –CHO &gt; &gt;C=O &gt; –OH &gt; –NH<sub>2</sub> &gt; C=C &gt; C≡C. Halogens, –NO<sub>2</sub>, –OR are always prefixes.</p>\n<table><tr><th>Common name</th><th>IUPAC name</th></tr>\n<tr><td>acetaldehyde CH<sub>3</sub>CHO</td><td>ethanal</td></tr><tr><td>glyoxal OHC–CHO</td><td>ethanedial</td></tr>\n<tr><td>acrolein CH<sub>2</sub>=CH–CHO</td><td>prop-2-enal</td></tr><tr><td>acrylic acid CH<sub>2</sub>=CH–COOH</td><td>prop-2-enoic acid</td></tr>\n<tr><td>allyl bromide CH<sub>2</sub>=CH–CH<sub>2</sub>Br</td><td>3-bromoprop-1-ene</td></tr><tr><td>allylamine CH<sub>2</sub>=CH–CH<sub>2</sub>NH<sub>2</sub></td><td>prop-2-en-1-amine</td></tr>\n<tr><td>crotonyl alcohol CH<sub>3</sub>CH=CHCH<sub>2</sub>OH</td><td>but-2-en-1-ol</td></tr><tr><td>propylene glycol</td><td>propane-1,2-diol</td></tr>\n<tr><td>glycerol</td><td>propane-1,2,3-triol</td></tr><tr><td>isobutyl chloride (CH<sub>3</sub>)<sub>2</sub>CHCH<sub>2</sub>Cl</td><td>1-chloro-2-methylpropane</td></tr>\n<tr><td>neopentyl chloride</td><td>1-chloro-2,2-dimethylpropane</td></tr><tr><td>mesityl oxide (CH<sub>3</sub>)<sub>2</sub>C=CHCOCH<sub>3</sub></td><td>4-methylpent-3-en-2-one</td></tr>\n<tr><td>anisole C<sub>6</sub>H<sub>5</sub>OCH<sub>3</sub></td><td>methoxybenzene</td></tr><tr><td>aniline</td><td>benzenamine</td></tr>\n<tr><td>benzylamine C<sub>6</sub>H<sub>5</sub>CH<sub>2</sub>NH<sub>2</sub></td><td>phenylmethanamine</td></tr><tr><td>o-tolualdehyde</td><td>2-methylbenzaldehyde</td></tr>\n<tr><td>catechol / resorcinol / hydroquinone</td><td>benzene-1,2- / 1,3- / 1,4-diol</td></tr><tr><td>pyrogallol / phloroglucinol</td><td>benzene-1,2,3- / 1,3,5-triol</td></tr>\n<tr><td>picric acid</td><td>2,4,6-trinitrophenol</td></tr><tr><td>phthalic acid</td><td>benzene-1,2-dicarboxylic acid</td></tr></table>\n<p><b>Carbinol system</b>: alcohols named as derivatives of methanol (“carbinol”): (CH<sub>3</sub>)<sub>3</sub>COH = trimethylcarbinol; CH<sub>3</sub>CH<sub>2</sub>CH(OH)CH<sub>3</sub> = ethylmethylcarbinol.</p>",
+   "formulas": [
+    [
+     "Name skeleton",
+     "\\text{prefixes (A→Z)}+\\text{root (chain)}+\\text{unsaturation}+\\text{suffix (principal group)}"
+    ]
+   ],
+   "tip": "Principal group gets the lowest number; everything else is a prefix in alphabetical order.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (M) | MHT-CET 2025 · 21 Apr (M) | MHT-CET 2025 · 20 Apr (M) | MHT-CET 2024 · 09 May (E) | MHT-CET 2024 · 03 May (M) | MHT-CET 2024 · 02 May (M) | MHT-CET 2023 · 12 May (E)",
+     "q": "Which functional group gets the highest priority when choosing the principal group for IUPAC naming?",
+     "o": [
+      "–OH (alcohol)",
+      "–NH<sub>2</sub> (amine)",
+      "–CHO (aldehyde)",
+      "–COOH (carboxylic acid)"
+     ],
+     "a": 3,
+     "exp": [
+      "Order: –COOH > –SO₃H > ester > acid halide > amide > –CN > –CHO > >C=O > –OH > –NH₂ > C=C > C≡C.",
+      "Among alcohol and amine, the amine ranks lower; halo and nitro groups are only prefixes."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "The IUPAC name of acetaldehyde, CH<sub>3</sub>CHO, is",
+     "o": [
+      "methanal",
+      "ethanol",
+      "ethanal",
+      "acetal"
+     ],
+     "a": 2,
+     "exp": [
+      "Two carbons (eth-) + aldehyde suffix (-al) → ethanal."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "The IUPAC name of allyl bromide, CH<sub>2</sub>=CH–CH<sub>2</sub>Br, is",
+     "o": [
+      "1-bromoprop-1-ene",
+      "3-bromopropane",
+      "3-bromoprop-1-ene",
+      "1-bromoprop-2-ene"
+     ],
+     "a": 2,
+     "exp": [
+      "The double bond must get the lowest locant (C1=C2), so Br is on C3."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 27 Apr (E) | MHT-CET 2023 · 09 May (E) | MHT-CET 2022 · 06 Aug (M)",
+     "q": "The IUPAC name of allylamine, CH<sub>2</sub>=CH–CH<sub>2</sub>–NH<sub>2</sub>, is",
+     "o": [
+      "prop-2-en-1-amine",
+      "prop-1-en-1-amine",
+      "propenylamine",
+      "prop-1-en-3-amine"
+     ],
+     "a": 0,
+     "exp": [
+      "–NH₂ (principal group, suffix -amine) gets C1; the double bond is then between C2 and C3."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (E)",
+     "q": "The IUPAC name of o-tolualdehyde is",
+     "o": [
+      "2-methylbenzaldehyde",
+      "3-methylbenzaldehyde",
+      "4-methylbenzaldehyde",
+      "2-methylbenzoic acid"
+     ],
+     "a": 0,
+     "exp": [
+      "Tolualdehyde = methyl-substituted benzaldehyde; ortho = positions 1, 2 → 2-methylbenzaldehyde."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M)",
+     "q": "The IUPAC name of aniline is",
+     "o": [
+      "phenylmethanamine",
+      "cyclohexanamine",
+      "aminobenzene-1-ol",
+      "benzenamine"
+     ],
+     "a": 3,
+     "exp": [
+      "C₆H₅NH₂ = benzenamine (IUPAC also accepts ‘aniline’). Phenylmethanamine is benzylamine."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (E)",
+     "q": "The IUPAC name of a benzene ring carrying two –NH<sub>2</sub> groups para to each other is",
+     "o": [
+      "4-aminoaniline-1-amine",
+      "benzene-1,4-diamine",
+      "benzene-1,2-diamine",
+      "benzene-1,3-diamine"
+     ],
+     "a": 1,
+     "exp": [
+      "para = 1,4 positions → benzene-1,4-diamine (p-phenylenediamine)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 27 Apr (E) | MHT-CET 2025 · 19 Apr (M)",
+     "q": "The IUPAC name of pyrogallol is",
+     "o": [
+      "benzene-1,2,3-triol",
+      "benzene-1,3,5-triol",
+      "benzene-1,2-diol",
+      "benzene-1,2,4-triol"
+     ],
+     "a": 0,
+     "exp": [
+      "Pyrogallol has three adjacent –OH groups. (Phloroglucinol is benzene-1,3,5-triol.)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (E)",
+     "q": "The common name of benzene-1,2,3-triol is",
+     "o": [
+      "catechol",
+      "pyrogallol",
+      "resorcinol",
+      "phloroglucinol"
+     ],
+     "a": 1,
+     "exp": [
+      "1,2,3-triol = pyrogallol."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 24 Sep (E)",
+     "q": "The IUPAC name of phloroglucinol is",
+     "o": [
+      "benzene-1,3,5-triol",
+      "benzene-1,2,3-triol",
+      "benzene-1,2,4-triol",
+      "benzene-1,3-diol"
+     ],
+     "a": 0,
+     "exp": [
+      "Phloroglucinol: alternate positions 1, 3, 5."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (E) | MHT-CET 2023 · 12 May (E) | MHT-CET 2021 · 23 Sep (E)",
+     "q": "The IUPAC name of catechol is",
+     "o": [
+      "benzene-1,4-diol",
+      "benzene-1,2,3-triol",
+      "benzene-1,3-diol",
+      "benzene-1,2-diol"
+     ],
+     "a": 3,
+     "exp": [
+      "Catechol: two –OH groups ortho (1,2)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (E) | MHT-CET 2024 · 04 May (E) | MHT-CET 2020 · 16 Oct (E)",
+     "q": "The IUPAC name of hydroquinone (quinol) is",
+     "o": [
+      "benzene-1,2-diol",
+      "cyclohexane-1,4-diol",
+      "benzene-1,4-diol",
+      "benzene-1,3-diol"
+     ],
+     "a": 2,
+     "exp": [
+      "Hydroquinone: two –OH groups para (1,4)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (M) | MHT-CET 2023 · 10 May (M)",
+     "q": "The common name of benzene-1,3-diol is",
+     "o": [
+      "resorcinol",
+      "catechol",
+      "quinol",
+      "phloroglucinol"
+     ],
+     "a": 0,
+     "exp": [
+      "1,2 catechol; 1,3 resorcinol; 1,4 quinol (hydroquinone)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 27 Apr (E)",
+     "q": "tert-Butyl alcohol, (CH<sub>3</sub>)<sub>3</sub>C–OH, in the carbinol system is named",
+     "o": [
+      "trimethylcarbinol",
+      "isopropylcarbinol",
+      "dimethylcarbinol",
+      "ethyldimethylcarbinol"
+     ],
+     "a": 0,
+     "exp": [
+      "Carbinol = C–OH carbon of methanol; three methyl groups replace its three H atoms → trimethylcarbinol."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (E)",
+     "q": "sec-Butyl alcohol, CH<sub>3</sub>CH<sub>2</sub>CH(OH)CH<sub>3</sub>, in the carbinol system is named",
+     "o": [
+      "ethylmethylcarbinol",
+      "trimethylcarbinol",
+      "diethylcarbinol",
+      "propylcarbinol"
+     ],
+     "a": 0,
+     "exp": [
+      "The carbinol carbon carries one ethyl, one methyl and one H → ethylmethylcarbinol."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (M)",
+     "q": "The IUPAC name of acrylic acid, CH<sub>2</sub>=CH–COOH, is",
+     "o": [
+      "propanoic acid",
+      "prop-2-enoic acid",
+      "prop-1-enoic acid",
+      "acrylic ethanoic acid"
+     ],
+     "a": 1,
+     "exp": [
+      "COOH carbon = C1; double bond between C2 and C3 → prop-2-enoic acid."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (M)",
+     "q": "The IUPAC name of ethylmethylisopropylamine is",
+     "o": [
+      "2-ethylmethylaminopropane",
+      "N-ethyl-N-methylpropan-2-amine",
+      "N-methyl-N-propylethanamine",
+      "N-ethyl-N-isopropylmethanamine"
+     ],
+     "a": 1,
+     "exp": [
+      "Parent chain = the longest alkyl on N: isopropyl → propan-2-amine.",
+      "The smaller groups on N are prefixes with N-: N-ethyl-N-methyl."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 03 May (M) | MHT-CET 2023 · 09 May (E)",
+     "q": "The IUPAC name of propylene glycol, CH<sub>3</sub>–CH(OH)–CH<sub>2</sub>OH, is",
+     "o": [
+      "propane-1,2-diol",
+      "propane-1,3-diol",
+      "propane-1,2,3-triol",
+      "propan-2-ol"
+     ],
+     "a": 0,
+     "exp": [
+      "Two –OH groups on C1 and C2 of propane. (Glycerol is propane-1,2,3-triol.)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (M)",
+     "q": "The IUPAC name of crotonyl alcohol, CH<sub>3</sub>–CH=CH–CH<sub>2</sub>OH, is",
+     "o": [
+      "but-2-en-4-ol",
+      "butan-1-ol",
+      "but-3-en-1-ol",
+      "but-2-en-1-ol"
+     ],
+     "a": 3,
+     "exp": [
+      "OH (principal group) gets C1; the double bond is then C2=C3."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 10 Aug (M)",
+     "q": "Benzene with two –COOH groups on adjacent carbons is named",
+     "o": [
+      "benzene-1,3-dicarboxylic acid",
+      "2-carboxybenzaldehyde",
+      "benzene-1,4-dicarboxylic acid",
+      "benzene-1,2-dicarboxylic acid (phthalic acid)"
+     ],
+     "a": 3,
+     "exp": [
+      "Adjacent = ortho = 1,2. Common name phthalic acid (1,4 is terephthalic acid)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 08 Aug (M)",
+     "q": "The IUPAC name of anisole is",
+     "o": [
+      "methylphenol",
+      "methoxybenzene",
+      "benzyl methyl ether",
+      "phenoxymethane"
+     ],
+     "a": 1,
+     "exp": [
+      "C₆H₅–O–CH₃: the alkoxy group is named as a prefix on benzene → methoxybenzene."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 07 Aug (E) | MHT-CET 2020 · 14 Oct (M)",
+     "q": "The IUPAC name of mesityl oxide, (CH<sub>3</sub>)<sub>2</sub>C=CH–CO–CH<sub>3</sub>, is",
+     "o": [
+      "4-methylpent-2-en-3-one",
+      "2-methylpent-3-en-2-one",
+      "4-methylpent-3-en-2-one",
+      "2-methylpent-2-en-4-one"
+     ],
+     "a": 2,
+     "exp": [
+      "Ketone gets the lowest number: C=O at C2; chain of 5 C; C=C between C3 and C4; CH₃ on C4."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 07 Aug (M)",
+     "q": "The IUPAC name of picric acid is",
+     "o": [
+      "2,4-dinitrophenol",
+      "2,4,6-trinitrophenol",
+      "1,3,5-trinitrobenzene",
+      "2,4,6-trinitrotoluene"
+     ],
+     "a": 1,
+     "exp": [
+      "Phenol with –NO₂ at 2, 4 and 6 positions."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 23 Sep (M)",
+     "q": "The IUPAC name of glyoxal, OHC–CHO, is",
+     "o": [
+      "ethane-1,2-diol",
+      "oxalaldehyde acid",
+      "ethanal",
+      "ethanedial"
+     ],
+     "a": 3,
+     "exp": [
+      "Two carbons, both aldehydes → ethanedial."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 19 Oct (M) | MHT-CET 2020 · 14 Oct (E)",
+     "q": "The IUPAC name of isobutyl chloride, (CH<sub>3</sub>)<sub>2</sub>CH–CH<sub>2</sub>Cl, is",
+     "o": [
+      "2-methyl-3-chloropropane",
+      "1-chlorobutane",
+      "1-chloro-2-methylpropane",
+      "2-chloro-2-methylpropane"
+     ],
+     "a": 2,
+     "exp": [
+      "Longest chain = 3 C; Cl on C1, CH₃ on C2. (Isobutyl bromide likewise = 1-bromo-2-methylpropane.)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 16 Oct (E)",
+     "q": "The common name of 1-chloro-2,2-dimethylpropane is",
+     "o": [
+      "isobutyl chloride",
+      "isopentyl chloride",
+      "tert-pentyl chloride",
+      "neopentyl chloride"
+     ],
+     "a": 3,
+     "exp": [
+      "(CH₃)₃C–CH₂Cl: the neopentyl group."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 14 Oct (E)",
+     "q": "The IUPAC name of acrolein, CH<sub>2</sub>=CH–CHO, is",
+     "o": [
+      "prop-1-enal",
+      "propanal",
+      "prop-2-en-1-ol",
+      "prop-2-enal"
+     ],
+     "a": 3,
+     "exp": [
+      "CHO carbon = C1; C=C between C2 and C3."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 14 Oct (E)",
+     "q": "The molecular formula of allyl chloride (3-chloropropene) is",
+     "o": [
+      "C<sub>3</sub>H<sub>6</sub>Cl",
+      "C<sub>3</sub>H<sub>7</sub>Cl",
+      "C<sub>3</sub>H<sub>5</sub>Cl",
+      "C<sub>2</sub>H<sub>3</sub>Cl"
+     ],
+     "a": 2,
+     "exp": [
+      "CH₂=CH–CH₂Cl: 3 C, 5 H, 1 Cl. (3-bromopropene is C₃H₅Br.)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 14 Oct (M)",
+     "q": "The IUPAC name of 3-chloropropyl ethyl ether, Cl–CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>–O–C<sub>2</sub>H<sub>5</sub>, is",
+     "o": [
+      "1-ethoxy-3-chloropropane",
+      "3-chloro-1-ethoxypropane",
+      "chloropropoxyethane",
+      "1-chloro-3-ethoxypropane"
+     ],
+     "a": 3,
+     "exp": [
+      "Larger alkyl (propyl) is the parent; ethoxy and chloro are prefixes in alphabetical order (chloro before ethoxy), numbered to give the lowest set."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 12 Oct (E)",
+     "q": "The IUPAC name of benzylamine, C<sub>6</sub>H<sub>5</sub>CH<sub>2</sub>NH<sub>2</sub>, is",
+     "o": [
+      "benzenamine",
+      "2-phenylethanamine",
+      "phenylmethanamine",
+      "aminotoluene"
+     ],
+     "a": 2,
+     "exp": [
+      "Parent: methanamine (CH₃NH₂) with a phenyl on the carbon."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (E)",
+     "q": "The molecular formula of p-toluidine is",
+     "o": [
+      "C<sub>8</sub>H<sub>11</sub>N",
+      "C<sub>7</sub>H<sub>9</sub>N",
+      "C<sub>6</sub>H<sub>7</sub>N",
+      "C<sub>7</sub>H<sub>7</sub>N"
+     ],
+     "a": 1,
+     "exp": [
+      "p-Toluidine = 4-methylaniline, CH₃–C₆H₄–NH₂ → C₇H₉N."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 07 Aug (M)",
+     "q": "Which compound is WRONGLY matched with its common name?",
+     "o": [
+      "HCHO — formaldehyde",
+      "CH<sub>3</sub>COCH<sub>3</sub> — acetaldehyde",
+      "C<sub>6</sub>H<sub>5</sub>OH — carbolic acid",
+      "CH<sub>3</sub>COOH — acetic acid"
+     ],
+     "a": 1,
+     "exp": [
+      "CH₃COCH₃ is acetone (propanone); acetaldehyde is CH₃CHO."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "structural-isomers",
+   "title": "Structural Isomerism: Chain, Position, Functional, Metamerism, Tautomerism",
+   "notes": "<p><b>Isomers</b>: same molecular formula, different structures.</p>\n<ul><li><b>Chain</b>: different carbon skeleton — n-pentane, isopentane, neopentane. Number of alkane isomers: C<sub>4</sub>H<sub>10</sub> 2, C<sub>5</sub>H<sub>12</sub> 3, C<sub>6</sub>H<sub>14</sub> 5.</li>\n<li><b>Position</b>: same skeleton, functional group/double bond at a different position — propan-1-ol/propan-2-ol, but-1-ene/but-2-ene.</li>\n<li><b>Functional</b>: different functional groups — alcohol ⇄ ether (propan-1-ol & methoxyethane), aldehyde ⇄ ketone, acid ⇄ ester.</li>\n<li><b>Metamerism</b>: different alkyl groups on either side of the same functional group — ethoxyethane & 1-methoxypropane.</li>\n<li><b>Tautomerism</b>: two isomers in rapid equilibrium by moving an H atom (keto ⇌ enol).</li></ul>\n<p>Amines C<sub>4</sub>H<sub>11</sub>N: 4 primary, 3 secondary, 1 tertiary (8 in all).</p>",
+   "formulas": [
+    [
+     "Alkane chain isomers",
+     "\\text{C}_4\\!:\\!2,\\ \\ \\text{C}_5\\!:\\!3,\\ \\ \\text{C}_6\\!:\\!5,\\ \\ \\text{C}_7\\!:\\!9"
+    ]
+   ],
+   "tip": "Metamers: same functional group, different alkyl groups on its two sides. Functional isomers: different functional groups.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (E) | MHT-CET 2024 · 02 May (M)",
+     "q": "The number of structural isomers of hexane (C<sub>6</sub>H<sub>14</sub>) is",
+     "o": [
+      "3",
+      "4",
+      "6",
+      "5"
+     ],
+     "a": 3,
+     "exp": [
+      "n-hexane, 2-methylpentane, 3-methylpentane, 2,2-dimethylbutane, 2,3-dimethylbutane.",
+      "So the alkane with five isomers has 6 carbons."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (E) | MHT-CET 2023 · 12 May (E)",
+     "q": "An alkane has exactly three structural isomers. Its molecular formula is",
+     "o": [
+      "C<sub>4</sub>H<sub>10</sub>",
+      "C<sub>6</sub>H<sub>14</sub>",
+      "C<sub>3</sub>H<sub>8</sub>",
+      "C<sub>5</sub>H<sub>12</sub>"
+     ],
+     "a": 3,
+     "exp": [
+      "Pentane: n-pentane, isopentane, neopentane (5 mol C per mole)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 10 May (E)",
+     "q": "An alkane has only two structural isomers. Its molecular formula is",
+     "o": [
+      "C<sub>5</sub>H<sub>12</sub>",
+      "C<sub>6</sub>H<sub>14</sub>",
+      "C<sub>4</sub>H<sub>10</sub>",
+      "C<sub>3</sub>H<sub>8</sub>"
+     ],
+     "a": 2,
+     "exp": [
+      "Butane: n-butane and isobutane."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (M)",
+     "q": "Neopentane and n-pentane show",
+     "o": [
+      "position isomerism",
+      "functional isomerism",
+      "metamerism",
+      "chain isomerism"
+     ],
+     "a": 3,
+     "exp": [
+      "Same formula C₅H₁₂, different carbon skeletons."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 05 Aug (E) | MHT-CET 2021 · 20 Sep (E)",
+     "q": "Which pair shows position isomerism?",
+     "o": [
+      "But-1-ene and but-2-ene",
+      "Ethoxyethane and methoxypropane",
+      "Ethanol and methoxymethane",
+      "Butane and isobutane"
+     ],
+     "a": 0,
+     "exp": [
+      "Same chain, double bond at a different position."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "Ethers are functional isomers of",
+     "o": [
+      "alcohols",
+      "aldehydes",
+      "esters",
+      "ketones"
+     ],
+     "a": 0,
+     "exp": [
+      "CₙH₂ₙ₊₂O fits both alcohols and ethers (e.g. ethanol and methoxymethane)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (E) | MHT-CET 2025 · 23 Apr (M) | MHT-CET 2021 · 20 Sep (E)",
+     "q": "Methoxyethane and propan-1-ol are",
+     "o": [
+      "metamers",
+      "position isomers",
+      "chain isomers",
+      "functional isomers"
+     ],
+     "a": 3,
+     "exp": [
+      "Both C₃H₈O, but one is an ether and the other an alcohol."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (M)",
+     "q": "Which compound is a functional isomer of pentan-2-ol?",
+     "o": [
+      "1-Ethoxypropane",
+      "Pentan-3-ol",
+      "2-Methylbutan-2-ol",
+      "Pentanal"
+     ],
+     "a": 0,
+     "exp": [
+      "C₅H₁₂O ether (C₂H₅–O–C₃H₇) is a functional isomer of the alcohol.",
+      "Pentan-3-ol is a position isomer; pentanal has a different formula (C₅H₁₀O)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M) | MHT-CET 2024 · 04 May (M) | MHT-CET 2022 · 11 Aug (E) | MHT-CET 2022 · 10 Aug (E) | MHT-CET 2021 · 21 Sep (E)",
+     "q": "Ethoxyethane and 1-methoxypropane are",
+     "o": [
+      "metamers",
+      "chain isomers",
+      "functional isomers",
+      "tautomers"
+     ],
+     "a": 0,
+     "exp": [
+      "Both are C₄H₁₀O ethers; the alkyl groups on either side of –O– differ (C₂H₅/C₂H₅ vs CH₃/C₃H₇) → metamerism."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "Two isomers that exist in rapid equilibrium by migration of a hydrogen atom (e.g. keto and enol forms) show",
+     "o": [
+      "optical isomerism",
+      "metamerism",
+      "tautomerism",
+      "chain isomerism"
+     ],
+     "a": 2,
+     "exp": [
+      "CH₃COCH₃ (keto) ⇌ CH₂=C(OH)CH₃ (enol): tautomers."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (E)",
+     "q": "Which pair are NOT isomers?",
+     "o": [
+      "Butane and isobutane",
+      "Ethanol and ethanal",
+      "Ethanol and methoxymethane",
+      "Propanal and propanone"
+     ],
+     "a": 1,
+     "exp": [
+      "Ethanol C₂H₆O and ethanal C₂H₄O have different formulas, so they cannot be isomers."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (M)",
+     "q": "The number of secondary amines with formula C<sub>4</sub>H<sub>11</sub>N is",
+     "o": [
+      "3",
+      "2",
+      "1",
+      "4"
+     ],
+     "a": 0,
+     "exp": [
+      "CH₃NHCH₂CH₂CH₃, CH₃NHCH(CH₃)₂, C₂H₅NHC₂H₅."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (M)",
+     "q": "The number of tertiary amines with formula C<sub>4</sub>H<sub>11</sub>N is",
+     "o": [
+      "2",
+      "0",
+      "3",
+      "1"
+     ],
+     "a": 3,
+     "exp": [
+      "Only (CH₃)₂N–C₂H₅ (N,N-dimethylethanamine)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 19 Oct (M)",
+     "q": "The number of primary amines with formula C<sub>4</sub>H<sub>11</sub>N is",
+     "o": [
+      "8",
+      "4",
+      "3",
+      "2"
+     ],
+     "a": 1,
+     "exp": [
+      "Butan-1-amine, butan-2-amine, 2-methylpropan-1-amine, 2-methylpropan-2-amine."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stereo",
+   "title": "Stereoisomerism: Geometrical & Optical Isomerism, Chirality",
+   "notes": "<p><b>Geometrical (cis–trans)</b> isomerism needs restricted rotation (C=C) <b>and</b> two different groups on each double-bonded carbon. No cis–trans if either carbon has two identical groups (propene, but-1-ene, 2-methylpropene).</p>\n<p><b>Optical isomerism</b>: a <b>chiral</b> molecule is not superimposable on its mirror image — usually it has a carbon with <b>four different groups</b> (chiral/asymmetric carbon, stereocentre).</p>\n<ul><li><b>Enantiomers</b>: identical physical and chemical properties (mp, bp, solubility) except the <b>direction of rotation</b> of plane-polarised light and reactions with other chiral substances.</li>\n<li><b>Racemic mixture</b>: 1 : 1 mixture of enantiomers → optically inactive (external compensation).</li>\n<li>n different chiral centres → up to <b>2<sup>n</sup></b> optical isomers. If the molecule has symmetry, a <b>meso</b> form appears (butane-2,3-diol: 3 stereoisomers, only 2 optically active).</li></ul>\n<p>3-D drawings: wedge–dash formula, Fischer projection, Newman projection (front carbon = point, rear carbon = circle), sawhorse.</p>",
+   "formulas": [
+    [
+     "Maximum optical isomers",
+     "N=2^n\\ \\ (n=\\text{number of different chiral carbons})"
+    ]
+   ],
+   "tip": "Chiral carbon = four DIFFERENT groups. Two identical groups (two CH₃) on a carbon → not chiral.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (E) | MHT-CET 2024 · 15 May (E) | MHT-CET 2024 · 04 May (M) | MHT-CET 2022 · 11 Aug (M)",
+     "q": "Which alkene does NOT show cis–trans (geometrical) isomerism?",
+     "o": [
+      "But-2-ene",
+      "2-Methylpropene",
+      "Pent-2-ene",
+      "1,2-Dichloroethene"
+     ],
+     "a": 1,
+     "exp": [
+      "(CH₃)₂C=CH₂: one carbon has two identical CH₃ groups (and the other two H) → no cis/trans."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E) | MHT-CET 2024 · 16 May (E) | MHT-CET 2024 · 04 May (M) | MHT-CET 2024 · 02 May (E) | MHT-CET 2023 · 12 May (M) | MHT-CET 2023 · 09 May (M) | MHT-CET 2022 · 08 Aug (E) | MHT-CET 2022 · 07 Aug (E) | MHT-CET 2021 · 23 Sep (E)",
+     "q": "Which molecule has a chiral carbon?",
+     "o": [
+      "Ethanol",
+      "2-Methylpropan-2-ol",
+      "Butan-2-ol",
+      "Propan-2-ol"
+     ],
+     "a": 2,
+     "exp": [
+      "Butan-2-ol: C2 carries H, OH, CH₃ and C₂H₅ — four different groups.",
+      "Propan-2-ol and 2-methylpropan-2-ol have two/three identical CH₃ groups on the OH carbon."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (M)",
+     "q": "The number of chiral carbon atoms in 2-chlorobutane is",
+     "o": [
+      "0",
+      "1",
+      "2",
+      "3"
+     ],
+     "a": 1,
+     "exp": [
+      "CH₃–C*H(Cl)–CH₂–CH₃: only C2 has four different groups."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M) | MHT-CET 2026 · 17 Apr (E) | MHT-CET 2025 · 23 Apr (E) | MHT-CET 2021 · 20 Sep (M)",
+     "q": "The number of chiral carbon atoms in 2-bromo-3,4,5-trimethylhexane is",
+     "o": [
+      "4",
+      "5",
+      "2",
+      "3"
+     ],
+     "a": 3,
+     "exp": [
+      "Chain: C1H₃–C2H(Br)–C3H(CH₃)–C4H(CH₃)–C5H(CH₃)–C6H₃.",
+      "C2, C3, C4 each have four different groups. C5 carries two CH₃ groups (its 5-methyl and C6) → not chiral.",
+      "Same answer (3) for the 2-chloro and 2-iodo analogues."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (M)",
+     "q": "The number of chiral carbon atoms in 2-chloro-3,4-dimethylhexane is",
+     "o": [
+      "1",
+      "3",
+      "4",
+      "2"
+     ],
+     "a": 1,
+     "exp": [
+      "C2 (H, Cl, CH₃, rest), C3 (H, CH₃, C2-side, C4-side) and C4 (H, CH₃, C3-side, C₂H₅) are all chiral."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (M)",
+     "q": "The number of chiral carbon atoms in 3,4-dibromohexane is",
+     "o": [
+      "2",
+      "4",
+      "1",
+      "3"
+     ],
+     "a": 0,
+     "exp": [
+      "CH₃CH₂–C*H(Br)–C*H(Br)–CH₂CH₃: C3 and C4."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (E)",
+     "q": "The number of chiral carbon atoms in threose (an aldotetrose, CHO–CHOH–CHOH–CH<sub>2</sub>OH) is",
+     "o": [
+      "1",
+      "4",
+      "2",
+      "3"
+     ],
+     "a": 2,
+     "exp": [
+      "Only the two middle CHOH carbons carry four different groups."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "How many optically active stereoisomers does butane-2,3-diol have?",
+     "o": [
+      "1",
+      "2",
+      "4",
+      "3"
+     ],
+     "a": 1,
+     "exp": [
+      "Two identical chiral centres → (R,R), (S,S) and meso (R,S).",
+      "The meso form is inactive (internal mirror plane) → only 2 optically active forms."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (M)",
+     "q": "The number of optical isomers of 3,4-dichloropentan-2-ol is",
+     "o": [
+      "6",
+      "8",
+      "16",
+      "4"
+     ],
+     "a": 1,
+     "exp": [
+      "CH₃–C*H(OH)–C*H(Cl)–C*H(Cl)–CH₃: three different chiral carbons.",
+      "$2^3=8$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (M) | MHT-CET 2020 · 14 Oct (M) | MHT-CET 2020 · 13 Oct (E)",
+     "q": "A compound has four different asymmetric carbon atoms. The number of its optical isomers is",
+     "o": [
+      "4",
+      "32",
+      "8",
+      "16"
+     ],
+     "a": 3,
+     "exp": [
+      "$2^n=2^4=16$ (and three different chiral carbons give $2^3=8$)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 May (M) | MHT-CET 2026 · 12 May (E) | MHT-CET 2025 · 26 Apr (M) | MHT-CET 2025 · 25 Apr (E) | MHT-CET 2024 · 16 May (M) | MHT-CET 2022 · 06 Aug (E) | MHT-CET 2021 · 20 Sep (E) | MHT-CET 2020 · 16 Oct (E)",
+     "q": "Which compound is optically inactive (has no chiral carbon)?",
+     "o": [
+      "Lactic acid",
+      "Butan-2-ol",
+      "2-Chlorobutane",
+      "Propan-2-ol"
+     ],
+     "a": 3,
+     "exp": [
+      "(CH₃)₂CHOH: the central carbon has two identical CH₃ groups → achiral.",
+      "The other three each have one chiral carbon."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 23 Sep (M)",
+     "q": "Which alkane is optically active?",
+     "o": [
+      "2-Methylpentane",
+      "2,2-Dimethylbutane",
+      "3-Methylpentane",
+      "3-Methylhexane"
+     ],
+     "a": 3,
+     "exp": [
+      "3-Methylhexane: C3 carries H, CH₃, C₂H₅ and C₃H₇ — four different groups.",
+      "3-Methylpentane has two ethyl groups on C3 → not chiral."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "A racemic mixture is",
+     "o": [
+      "laevorotatory",
+      "dextrorotatory",
+      "a single pure enantiomer",
+      "optically inactive, being an equimolar mixture of two enantiomers"
+     ],
+     "a": 3,
+     "exp": [
+      "Rotation by the (+) form is exactly cancelled by the (−) form (external compensation)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (E) | MHT-CET 2024 · 03 May (M) | MHT-CET 2023 · 14 May (M)",
+     "q": "Which statement about enantiomers is FALSE?",
+     "o": [
+      "They have identical chemical properties towards achiral reagents",
+      "They are non-superimposable mirror images",
+      "They rotate plane-polarised light in opposite directions",
+      "They have different melting and boiling points"
+     ],
+     "a": 3,
+     "exp": [
+      "Enantiomers have identical physical properties; only the direction of optical rotation differs."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (M)",
+     "q": "In which 3-D representation is the front carbon shown as a point and the rear carbon as a circle?",
+     "o": [
+      "Sawhorse formula",
+      "Fischer projection",
+      "Wedge–dash formula",
+      "Newman projection"
+     ],
+     "a": 3,
+     "exp": [
+      "Newman: looking along the C–C bond, bonds of the front carbon meet at a point; the rear carbon is a circle."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "intermediates",
+   "title": "Bond Fission, Reaction Intermediates, Electrophiles & Nucleophiles",
+   "notes": "<ul><li><b>Homolytic fission</b>: each atom takes one electron → <b>free radicals</b> (needs light/heat/peroxide). <b>Heterolytic fission</b>: one atom takes both electrons → <b>ions</b> (carbocation + anion, or carbanion + cation).</li>\n<li><b>Carbocation</b> (C<sup>+</sup>, sp<sup>2</sup>, 6 e<sup>−</sup>) and <b>free radical</b> (7 e<sup>−</sup> around C) stability: <b>3° &gt; 2° &gt; 1° &gt; CH<sub>3</sub></b> (more alkyl groups → more +I and hyperconjugation). Benzyl and allyl are extra stable (resonance). The least stable is the most reactive.</li>\n<li><b>Carbanion</b> stability is the reverse: CH<sub>3</sub><sup>−</sup> &gt; 1° &gt; 2° &gt; 3°.</li>\n<li><b>Electrophiles</b> (electron-loving, Lewis acids): H<sup>+</sup>, NO<sub>2</sub><sup>+</sup>, Cl<sup>+</sup>, R<sup>+</sup>, BF<sub>3</sub>, AlCl<sub>3</sub>, SO<sub>3</sub>. <b>Nucleophiles</b> (nucleus-loving, Lewis bases): OH<sup>−</sup>, CN<sup>−</sup>, RO<sup>−</sup>, NH<sub>3</sub>, H<sub>2</sub>O. A stronger base (CH<sub>3</sub>O<sup>−</sup>) is usually a stronger nucleophile than a weaker one (H<sub>2</sub>O).</li></ul>",
+   "formulas": [
+    [
+     "Carbocation / radical stability",
+     "3^\\circ>2^\\circ>1^\\circ>\\text{CH}_3"
+    ],
+    [
+     "Carbanion stability",
+     "\\text{CH}_3^->1^\\circ>2^\\circ>3^\\circ"
+    ]
+   ],
+   "tip": "Carbocations and free radicals: 3° most stable, CH₃ least. Carbanions: exactly the reverse.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2021 · 23 Sep (M) | MHT-CET 2021 · 21 Sep (E)",
+     "q": "Which statement about bond fission is correct?",
+     "o": [
+      "Both always give ions",
+      "Heterolytic fission gives free radicals",
+      "Homolytic fission gives a carbocation and a carbanion",
+      "Homolytic fission gives free radicals; heterolytic fission gives ions"
+     ],
+     "a": 3,
+     "exp": [
+      "Homolysis splits the shared pair equally (one e⁻ each); heterolysis gives both electrons to one atom."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 19 Oct (E)",
+     "q": "How many electrons are present around the carbon of a methyl free radical (•CH<sub>3</sub>)?",
+     "o": [
+      "5",
+      "7",
+      "6",
+      "8"
+     ],
+     "a": 1,
+     "exp": [
+      "3 C–H bond pairs (6 e⁻) + 1 unpaired electron = 7."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (E) | MHT-CET 2026 · 13 Apr (E)",
+     "q": "Which carbocation is the most stable?",
+     "o": [
+      "(CH<sub>3</sub>)<sub>3</sub>C<sup>+</sup>",
+      "CH<sub>3</sub><sup>+</sup>",
+      "CH<sub>3</sub>CH<sub>2</sub><sup>+</sup>",
+      "(CH<sub>3</sub>)<sub>2</sub>CH<sup>+</sup>"
+     ],
+     "a": 0,
+     "exp": [
+      "tert-Butyl cation: three methyl groups push electrons (+I) and give 9 hyperconjugation structures."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (E) | MHT-CET 2024 · 03 May (E) | MHT-CET 2020 · 16 Oct (E)",
+     "q": "Which carbocation is the least stable (most reactive)?",
+     "o": [
+      "C<sub>6</sub>H<sub>5</sub>CH<sub>2</sub><sup>+</sup>",
+      "(CH<sub>3</sub>)<sub>2</sub>CH<sup>+</sup>",
+      "(CH<sub>3</sub>)<sub>3</sub>C<sup>+</sup>",
+      "CH<sub>3</sub><sup>+</sup>"
+     ],
+     "a": 3,
+     "exp": [
+      "The methyl cation has no alkyl groups to stabilise the positive charge."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (E)",
+     "q": "Which species is the most stable?",
+     "o": [
+      "Ethyl carbocation",
+      "Vinyl carbocation",
+      "Benzyl carbocation, C<sub>6</sub>H<sub>5</sub>CH<sub>2</sub><sup>+</sup>",
+      "Methyl carbocation"
+     ],
+     "a": 2,
+     "exp": [
+      "The positive charge of benzyl cation is delocalised over the ring by resonance."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 23 Sep (M) | MHT-CET 2020 · 13 Oct (E)",
+     "q": "Which free radical is the most stable?",
+     "o": [
+      "(CH<sub>3</sub>)<sub>2</sub>CH•",
+      "(CH<sub>3</sub>)<sub>3</sub>C•",
+      "CH<sub>3</sub>•",
+      "CH<sub>3</sub>CH<sub>2</sub>•"
+     ],
+     "a": 1,
+     "exp": [
+      "Free radical stability: 3° > 2° > 1° > methyl (hyperconjugation)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 08 Aug (M)",
+     "q": "Which free radical is the least stable?",
+     "o": [
+      "•CH<sub>3</sub>",
+      "(CH<sub>3</sub>)<sub>3</sub>C•",
+      "(CH<sub>3</sub>)<sub>2</sub>CH•",
+      "CH<sub>2</sub>=CH–CH<sub>2</sub>• (allyl)"
+     ],
+     "a": 0,
+     "exp": [
+      "The methyl radical has no α-hydrogens/alkyl groups to stabilise it."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E)",
+     "q": "Which series contains only electrophiles?",
+     "o": [
+      "H<sup>+</sup>, NO<sub>2</sub><sup>+</sup>, AlCl<sub>3</sub>",
+      "BF<sub>3</sub>, OH<sup>−</sup>, H<sub>2</sub>O",
+      "OH<sup>−</sup>, CN<sup>−</sup>, NH<sub>3</sub>",
+      "H<sub>2</sub>O, NH<sub>3</sub>, Cl<sup>−</sup>"
+     ],
+     "a": 0,
+     "exp": [
+      "Electrophiles are electron-deficient: H⁺, NO₂⁺ (nitronium), AlCl₃ (incomplete octet).",
+      "OH⁻, CN⁻, NH₃, H₂O, Cl⁻ are nucleophiles."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (E)",
+     "q": "Which species has the highest nucleophilicity?",
+     "o": [
+      "CH<sub>3</sub>OH",
+      "CH<sub>3</sub>O<sup>−</sup>",
+      "CH<sub>3</sub>COO<sup>−</sup>",
+      "H<sub>2</sub>O"
+     ],
+     "a": 1,
+     "exp": [
+      "A negatively charged, strongly basic oxygen donates its lone pair most readily.",
+      "Acetate is stabilised by resonance (weaker); neutral CH₃OH and H₂O are weaker still."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 13 Oct (M)",
+     "q": "In the energy profile of alkaline hydrolysis of tert-butyl bromide (S<sub>N</sub>1), the highest energy peak represents",
+     "o": [
+      "the final product",
+      "the carbocation intermediate",
+      "the transition state of the fast step with OH<sup>−</sup>",
+      "the transition state of the slow step forming the carbocation"
+     ],
+     "a": 3,
+     "exp": [
+      "S_N1 has two steps; the slow (rate-determining) ionisation to (CH₃)₃C⁺ has the higher activation energy, so its transition state is the highest peak. The carbocation sits in the valley between the peaks."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "electronic-effects",
+   "title": "Electronic Effects: Inductive, Resonance, Electromeric, Hyperconjugation; Acid & Base Strength",
+   "notes": "<ul><li><b>Inductive effect (I)</b>: permanent shift of σ-electrons along a chain. <b>−I</b> groups pull electrons: –NO<sub>2</sub> &gt; –CN &gt; –COOH &gt; –F &gt; –Cl &gt; –Br &gt; –I &gt; –OH. <b>+I</b> groups push: alkyl groups, (CH<sub>3</sub>)<sub>3</sub>C– &gt; (CH<sub>3</sub>)<sub>2</sub>CH– &gt; C<sub>2</sub>H<sub>5</sub>– &gt; CH<sub>3</sub>–. It acts through σ bonds and fades after ~3 bonds.</li>\n<li><b>Resonance / mesomeric effect (R or M)</b>: delocalisation of <b>π electrons</b> or lone pairs through a conjugated system. <b>+R</b> (donate): –OH, –OR, –NH<sub>2</sub>, –X. <b>−R</b> (withdraw): –NO<sub>2</sub>, –CHO, &gt;C=O, –COOH, –CN.</li>\n<li><b>Electromeric effect</b>: temporary, complete shift of a π pair when a reagent attacks.</li>\n<li><b>Hyperconjugation</b> (no-bond resonance): delocalisation of α C–H σ electrons into an adjacent empty p orbital or π bond. Number of hyperconjugation structures = number of α-H atoms (isopropyl cation: 6; tert-butyl: 9; CH<sub>3</sub><sup>+</sup>: none).</li></ul>\n<p><b>Acid strength</b> rises with −I groups (FCH<sub>2</sub>COOH &gt; ClCH<sub>2</sub>COOH &gt; CH<sub>3</sub>COOH; CCl<sub>3</sub>COOH is very strong). <b>Base strength</b> of amines in water: (CH<sub>3</sub>)<sub>2</sub>NH &gt; CH<sub>3</sub>NH<sub>2</sub> &gt; (CH<sub>3</sub>)<sub>3</sub>N &gt; NH<sub>3</sub> &gt; C<sub>6</sub>H<sub>5</sub>NH<sub>2</sub> (aniline weakest: lone pair delocalised into the ring).</p>",
+   "formulas": [
+    [
+     "Hyperconjugation structures",
+     "\\text{no. of structures}=\\text{no. of }\\alpha\\text{-H atoms}"
+    ]
+   ],
+   "tip": "−I and −R groups strengthen acids and weaken bases; +I groups do the opposite.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 14 May (E) | MHT-CET 2022 · 11 Aug (M)",
+     "q": "Which group shows a −I (electron-withdrawing inductive) effect?",
+     "o": [
+      "–C<sub>2</sub>H<sub>5</sub>",
+      "–NO<sub>2</sub>",
+      "–CH<sub>3</sub>",
+      "–C(CH<sub>3</sub>)<sub>3</sub>"
+     ],
+     "a": 1,
+     "exp": [
+      "–NO₂ is strongly electronegative and pulls σ electrons. Alkyl groups are +I."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M)",
+     "q": "Which effect involves delocalisation of π electrons?",
+     "o": [
+      "Resonance (mesomeric) effect",
+      "Steric effect",
+      "Inductive effect",
+      "Hyperconjugation"
+     ],
+     "a": 0,
+     "exp": [
+      "Resonance moves π electrons/lone pairs through conjugation; inductive moves σ electrons; hyperconjugation involves σ C–H electrons."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (M)",
+     "q": "Which statement is TRUE?",
+     "o": [
+      "The inductive effect does not weaken with distance",
+      "The resonance effect is a temporary effect",
+      "The inductive effect operates through π bonds",
+      "The inductive effect operates through σ bonds; the resonance effect through π bonds"
+     ],
+     "a": 3,
+     "exp": [
+      "I effect: permanent, through σ bonds, decreasing quickly along the chain. R effect: permanent, through conjugated π systems."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (E) | MHT-CET 2021 · 24 Sep (E)",
+     "q": "Match: inductive effect, hyperconjugation, resonance effect —",
+     "o": [
+      "delocalisation of α C–H electrons; π delocalisation; σ shift",
+      "delocalisation of π electrons; σ-electron shift; delocalisation of α C–H electrons",
+      "σ-electron shift along a chain; delocalisation of α C–H σ electrons; delocalisation of π electrons",
+      "temporary π shift; σ-electron shift; delocalisation of π electrons"
+     ],
+     "a": 2,
+     "exp": [
+      "Inductive = σ shift; hyperconjugation = σ(C–H)–π/p overlap; resonance = π delocalisation."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (M) | MHT-CET 2020 · 20 Oct (M) | MHT-CET 2020 · 15 Oct (M)",
+     "q": "Which group exhibits a +R (electron-donating resonance) effect?",
+     "o": [
+      "–CHO",
+      "–COOH",
+      "–OH",
+      "–NO<sub>2</sub>"
+     ],
+     "a": 2,
+     "exp": [
+      "–OH donates its lone pair into the ring/π system (+R). –NO₂, –CHO and –COOH withdraw (−R)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 05 Aug (E) | MHT-CET 2021 · 22 Sep (E)",
+     "q": "Which group shows an electron-withdrawing resonance (−R) effect?",
+     "o": [
+      "–CHO",
+      "–Cl",
+      "–OCH<sub>3</sub>",
+      "–NH<sub>2</sub>"
+     ],
+     "a": 0,
+     "exp": [
+      "The C=O of the aldehyde pulls π electrons from the ring. –NH₂, –OCH₃ and –Cl are +R."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "The number of hyperconjugation structures of the isopropyl carbocation, (CH<sub>3</sub>)<sub>2</sub>CH<sup>+</sup>, is",
+     "o": [
+      "3",
+      "2",
+      "6",
+      "9"
+     ],
+     "a": 2,
+     "exp": [
+      "α-hydrogens = H atoms on carbons next to C⁺: two CH₃ groups → 6 α-H → 6 structures."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 10 Aug (M)",
+     "q": "In which species is hyperconjugation NOT possible?",
+     "o": [
+      "(CH<sub>3</sub>)<sub>3</sub>C<sup>+</sup>",
+      "(CH<sub>3</sub>)<sub>2</sub>CH<sup>+</sup>",
+      "CH<sub>3</sub>CH<sub>2</sub><sup>+</sup>",
+      "CH<sub>3</sub><sup>+</sup>"
+     ],
+     "a": 3,
+     "exp": [
+      "Hyperconjugation needs α C–H bonds. The methyl cation has no α-carbon at all."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "Which statement on electronic effects is TRUE?",
+     "o": [
+      "Alkyl groups show −I effect",
+      "Hyperconjugation involves lone pairs",
+      "The electromeric effect is temporary and occurs only in the presence of an attacking reagent",
+      "The inductive effect is temporary"
+     ],
+     "a": 2,
+     "exp": [
+      "Electromeric = complete transfer of a π pair at the demand of a reagent; disappears when the reagent is removed."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 05 Aug (E)",
+     "q": "Which carboxylic acid is the strongest?",
+     "o": [
+      "BrCH<sub>2</sub>COOH",
+      "ClCH<sub>2</sub>COOH",
+      "CH<sub>3</sub>COOH",
+      "FCH<sub>2</sub>COOH"
+     ],
+     "a": 3,
+     "exp": [
+      "F has the strongest −I effect, which stabilises the carboxylate anion most."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (M) | MHT-CET 2025 · 23 Apr (M) | MHT-CET 2024 · 15 May (E)",
+     "q": "Which of the following is the strongest base in aqueous solution?",
+     "o": [
+      "C<sub>6</sub>H<sub>5</sub>NH<sub>2</sub>",
+      "(CH<sub>3</sub>)<sub>2</sub>NH",
+      "NH<sub>3</sub>",
+      "(CH<sub>3</sub>)<sub>3</sub>N"
+     ],
+     "a": 1,
+     "exp": [
+      "Order in water: (CH₃)₂NH > CH₃NH₂ > (CH₃)₃N > NH₃ > C₆H₅NH₂ (+I effect, hydration and steric balance)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 23 Sep (M)",
+     "q": "Which compound is the weakest base?",
+     "o": [
+      "Methylamine",
+      "Aniline (C<sub>6</sub>H<sub>5</sub>NH<sub>2</sub>)",
+      "Ammonia",
+      "Dimethylamine"
+     ],
+     "a": 1,
+     "exp": [
+      "In aniline the N lone pair is delocalised into the benzene ring (+R), so it is less available to accept H⁺."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "purification",
+   "title": "Purification of Organic Compounds",
+   "notes": "<ul><li><b>Sublimation</b>: one solid sublimes, the other does not — NH<sub>4</sub>Cl from NaCl; iodine from Na<sub>2</sub>SO<sub>4</sub>; camphor, naphthalene.</li>\n<li><b>Simple distillation</b>: liquids with a large boiling-point difference. <b>Fractional distillation</b>: small difference — acetone (56 °C) and benzene (80 °C); petroleum refining.</li>\n<li><b>Chromatography</b>: separation by differential adsorption/partition. In gas chromatography the mobile phase is an inert carrier gas (He or N<sub>2</sub>).</li>\n<li>Crystallisation (impure solids), steam distillation (steam-volatile, water-immiscible: aniline), solvent extraction.</li></ul>",
+   "formulas": [
+    [
+     "Choice of distillation",
+     "\\Delta T_b\\ \\text{large}\\to\\text{simple};\\ \\ \\Delta T_b\\ \\text{small}\\to\\text{fractional}"
+    ]
+   ],
+   "tip": "Sublimation separates a subliming solid (NH₄Cl, I₂, camphor) from a non-subliming one.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (E)",
+     "q": "A mixture of NaCl and NH<sub>4</sub>Cl can be separated by",
+     "o": [
+      "crystallisation",
+      "distillation",
+      "sublimation",
+      "chromatography"
+     ],
+     "a": 2,
+     "exp": [
+      "On heating, NH₄Cl sublimes (and re-forms on a cool surface) while NaCl stays behind."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 16 Oct (M)",
+     "q": "A mixture of iodine and sodium sulphate is best separated by",
+     "o": [
+      "sublimation",
+      "filtration",
+      "steam distillation",
+      "fractional distillation"
+     ],
+     "a": 0,
+     "exp": [
+      "Iodine sublimes on gentle heating; Na₂SO₄ does not."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 12 Oct (E)",
+     "q": "A mixture of acetone (b.p. 56 °C) and benzene (b.p. 80 °C) is separated by",
+     "o": [
+      "steam distillation",
+      "sublimation",
+      "fractional distillation",
+      "crystallisation"
+     ],
+     "a": 2,
+     "exp": [
+      "Both are miscible liquids with fairly close boiling points → fractional distillation."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 15 Oct (E)",
+     "q": "Which gas is commonly used as the carrier (mobile phase) in gas chromatography?",
+     "o": [
+      "Hydrogen sulphide",
+      "Chlorine",
+      "Oxygen",
+      "Helium"
+     ],
+     "a": 3,
+     "exp": [
+      "An inert, unreactive gas such as He or N₂ carries the vapour through the column."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,739 @@
+{
+ "chapter": "Chemistry in Everyday Life",
+ "math": true,
+ "total": 47,
+ "topics": [
+  {
+   "id": "food",
+   "title": "Food Chemistry: Rancidity, Antioxidants, Preservatives & Sweeteners",
+   "notes": "<ul><li><b>Rancidity</b>: fats and oils develop a bad smell/taste. <b>Oxidative rancidity</b> is caused by <b>oxidation</b> (free-radical auto-oxidation by air) of unsaturated fatty acids; hydrolytic rancidity is caused by hydrolysis.</li>\n<li><b>Antioxidants</b> slow oxidation. Natural: <b>vitamin E (tocopherols)</b>, vitamin C, β-carotene. Synthetic: <b>BHA</b> (butylated hydroxyanisole, C<sub>11</sub>H<sub>16</sub>O<sub>2</sub>), <b>BHT</b> (butylated hydroxytoluene, 2,6-di-tert-butyl-4-methylphenol — 7 methyl groups), propyl gallate.</li>\n<li><b>Preservatives</b>: salt, sugar, vinegar, sodium benzoate, potassium metabisulphite. <b>Baking powder</b> = NaHCO<sub>3</sub> + tartaric acid/cream of tartar + starch.</li>\n<li><b>Artificial sweeteners</b>: saccharin, aspartame, alitame, <b>sucralose</b> (a chlorinated sugar — contains Cl).</li></ul>",
+   "formulas": [
+    [
+     "Antioxidant action",
+     "\\text{ROO}^\\bullet+\\text{ArOH}\\to\\text{ROOH}+\\text{ArO}^\\bullet\\ (\\text{stable})"
+    ]
+   ],
+   "tip": "Natural antioxidant = vitamin E; synthetic = BHA, BHT. Sucralose contains chlorine.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "Oxidative rancidity of fats and oils is due to",
+     "o": [
+      "reduction",
+      "oxidation (free-radical auto-oxidation by air)",
+      "hydrolysis",
+      "polymerisation"
+     ],
+     "a": 1,
+     "exp": [
+      "Oxygen attacks the C=C of unsaturated fatty acids via free radicals, forming smelly aldehydes and ketones."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (M)",
+     "q": "Which substance is a natural antioxidant?",
+     "o": [
+      "Sodium benzoate",
+      "Vitamin E (tocopherol)",
+      "BHA",
+      "BHT"
+     ],
+     "a": 1,
+     "exp": [
+      "Vitamin E occurs naturally in vegetable oils. BHA and BHT are synthetic antioxidants; sodium benzoate is a preservative."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E) | MHT-CET 2020 · 16 Oct (M)",
+     "q": "Which of the following is a synthetic antioxidant?",
+     "o": [
+      "BHT (butylated hydroxytoluene)",
+      "β-Carotene",
+      "Vitamin E",
+      "Vitamin C"
+     ],
+     "a": 0,
+     "exp": [
+      "BHT and BHA are added to foods to prevent oxidative rancidity."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (M)",
+     "q": "The number of methyl groups in one molecule of BHT (2,6-di-tert-butyl-4-methylphenol) is",
+     "o": [
+      "6",
+      "4",
+      "7",
+      "3"
+     ],
+     "a": 2,
+     "exp": [
+      "Each tert-butyl group has 3 CH₃ (2 × 3 = 6) plus the 4-methyl group = 7."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 19 Oct (M)",
+     "q": "The molecular formula of BHA (butylated hydroxyanisole) is",
+     "o": [
+      "C<sub>7</sub>H<sub>8</sub>O",
+      "C<sub>11</sub>H<sub>16</sub>O<sub>2</sub>",
+      "C<sub>15</sub>H<sub>24</sub>O",
+      "C<sub>11</sub>H<sub>14</sub>O"
+     ],
+     "a": 1,
+     "exp": [
+      "BHA = tert-butyl-4-methoxyphenol: C₆H₃(OH)(OCH₃)(C(CH₃)₃) → C₁₁H₁₆O₂."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 16 Oct (M)",
+     "q": "Which ingredient is NOT present in baking powder?",
+     "o": [
+      "Sodium chloride",
+      "Starch",
+      "Sodium bicarbonate",
+      "Tartaric acid (or cream of tartar)"
+     ],
+     "a": 0,
+     "exp": [
+      "Baking powder = NaHCO₃ (gives CO₂) + a solid acid + starch (keeps it dry)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 14 Oct (E)",
+     "q": "Which artificial sweetener contains chlorine?",
+     "o": [
+      "Aspartame",
+      "Saccharin",
+      "Alitame",
+      "Sucralose"
+     ],
+     "a": 3,
+     "exp": [
+      "Sucralose is a trichloro derivative of sucrose — very sweet and heat stable."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 14 Oct (E)",
+     "q": "Which method is NOT used for food preservation?",
+     "o": [
+      "Adding DDT",
+      "Salting",
+      "Adding sugar syrup",
+      "Refrigeration"
+     ],
+     "a": 0,
+     "exp": [
+      "DDT is a poisonous insecticide — never added to food."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "analgesics",
+   "title": "Drugs: Analgesics, Antipyretics & Aspirin",
+   "notes": "<ul><li><b>Analgesics</b> relieve pain <b>without loss of consciousness</b>. Non-narcotic (NSAIDs): aspirin, paracetamol, ibuprofen; narcotic: morphine, codeine.</li>\n<li><b>Antipyretics</b> lower body temperature in fever (aspirin, paracetamol).</li>\n<li><b>Aspirin</b> = <b>acetylsalicylic acid</b> (2-acetoxybenzoic acid), made by acetylating salicylic acid with acetic anhydride. Salicylic acid came from the bark of the <b>willow</b> tree (Salix). Aspirin is analgesic, antipyretic, anti-inflammatory and an anti-clotting agent; it can irritate the stomach.</li>\n<li><b>Paracetamol</b> contains an <b>amide</b> linkage (–NH–CO–).</li>\n<li><b>Methyl salicylate</b> (oil of wintergreen) is used as a counter-irritant ointment for muscle and joint pain.</li></ul>",
+   "formulas": [
+    [
+     "Making aspirin",
+     "\\text{salicylic acid}+(\\text{CH}_3\\text{CO})_2\\text{O}\\to\\text{acetylsalicylic acid}+\\text{CH}_3\\text{COOH}"
+    ]
+   ],
+   "tip": "Aspirin = acetylsalicylic acid, from willow; analgesic + antipyretic; non-narcotic.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (E)",
+     "q": "Drugs that relieve pain without causing loss of consciousness are called",
+     "o": [
+      "antiseptics",
+      "antibiotics",
+      "anaesthetics",
+      "analgesics"
+     ],
+     "a": 3,
+     "exp": [
+      "Analgesics act on pain only. Anaesthetics cause loss of sensation/consciousness."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M)",
+     "q": "Which of the following is used as a pain-killer?",
+     "o": [
+      "Penicillin",
+      "Chloroxylenol",
+      "Aspirin",
+      "Saccharin"
+     ],
+     "a": 2,
+     "exp": [
+      "Aspirin is a common non-narcotic analgesic."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (M) | MHT-CET 2020 · 12 Oct (E)",
+     "q": "Aspirin belongs to which class of drugs?",
+     "o": [
+      "Tranquilizer",
+      "Antiseptic",
+      "Analgesic and antipyretic (non-narcotic)",
+      "Antibiotic"
+     ],
+     "a": 2,
+     "exp": [
+      "Aspirin relieves pain and fever and reduces inflammation; it can irritate the stomach."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (M)",
+     "q": "Antipyretic drugs are used to",
+     "o": [
+      "induce sleep",
+      "lower body temperature during fever",
+      "reduce acidity",
+      "kill bacteria"
+     ],
+     "a": 1,
+     "exp": [
+      "Pyrexia = fever; antipyretics bring the temperature down (aspirin, paracetamol)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E) | MHT-CET 2020 · 15 Oct (M)",
+     "q": "The chemical name of aspirin is",
+     "o": [
+      "salicylic acid",
+      "phenyl salicylate",
+      "methyl salicylate",
+      "acetylsalicylic acid"
+     ],
+     "a": 3,
+     "exp": [
+      "Aspirin = 2-acetoxybenzoic acid (o-acetylsalicylic acid)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (E)",
+     "q": "Salicylic acid reacts with acetic anhydride. The product is",
+     "o": [
+      "benzoic acid",
+      "aspirin (acetylsalicylic acid)",
+      "methyl salicylate",
+      "phenol"
+     ],
+     "a": 1,
+     "exp": [
+      "The phenolic –OH of salicylic acid is acetylated."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E) | MHT-CET 2025 · 26 Apr (E)",
+     "q": "The natural source of salicylic acid (the parent of aspirin) is",
+     "o": [
+      "Indian gooseberry (amla)",
+      "cinnamon",
+      "turmeric",
+      "the willow tree"
+     ],
+     "a": 3,
+     "exp": [
+      "Salicin from willow (Salix) bark was the first source of salicylic acid."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (E) | MHT-CET 2020 · 13 Oct (E)",
+     "q": "Which statement about aspirin is FALSE?",
+     "o": [
+      "It prevents clotting of blood",
+      "It is an antipyretic",
+      "It is a narcotic drug",
+      "It is an analgesic"
+     ],
+     "a": 2,
+     "exp": [
+      "Aspirin is NON-narcotic. Morphine and codeine are narcotic analgesics."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (M)",
+     "q": "Which medicinal compound contains an amide linkage?",
+     "o": [
+      "Aspirin",
+      "Paracetamol",
+      "Methyl salicylate",
+      "Salicylic acid"
+     ],
+     "a": 1,
+     "exp": [
+      "Paracetamol = N-(4-hydroxyphenyl)acetamide: –NH–CO–CH₃. Aspirin has an ester group."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M)",
+     "q": "Methyl salicylate (oil of wintergreen) is used medicinally as",
+     "o": [
+      "a counter-irritant for muscle and joint pain",
+      "an antacid",
+      "an antibiotic",
+      "a tranquilizer"
+     ],
+     "a": 0,
+     "exp": [
+      "Applied as an ointment, it produces a warming sensation that masks deep pain."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "antimicrobials",
+   "title": "Antimicrobials: Antibiotics, Antiseptics, Disinfectants & Sulpha Drugs",
+   "notes": "<ul><li><b>Antibiotics</b> kill or stop microbes inside the body: penicillin, chloramphenicol (broad spectrum), <b>salvarsan</b> (arsphenamine, Paul Ehrlich, for syphilis — contains <b>arsenic</b>; it has As, C, H, N, O but no sulphur).</li>\n<li><b>Sulpha drugs</b> (sulphonamides): prontosil, sulphanilamide, <b>sulphapyridine</b> — antibacterials.</li>\n<li><b>Antiseptics</b> are applied to living tissue: Dettol (<b>chloroxylenol</b> = 4-chloro-3,5-dimethylphenol + terpineol), tincture of iodine, boric acid, 0.2 % phenol, <b>bithionol</b> (in medicated soap).</li>\n<li><b>Disinfectants</b> are used on non-living objects: 1 % phenol, chlorine, SO<sub>2</sub>. The same substance can be antiseptic at low concentration and disinfectant at high (phenol).</li>\n<li><b>Cationic detergents</b> (quaternary ammonium salts, e.g. cetyltrimethylammonium bromide) are germicidal.</li></ul>",
+   "formulas": [
+    [
+     "Phenol use by concentration",
+     "0.2\\%\\to\\text{antiseptic},\\quad1\\%\\to\\text{disinfectant}"
+    ]
+   ],
+   "tip": "Salvarsan → arsenic. Dettol → chloroxylenol + terpineol. Phenol 0.2 % antiseptic, 1 % disinfectant.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "An antibiotic that contains arsenic is",
+     "o": [
+      "prontosil",
+      "penicillin",
+      "salvarsan",
+      "chloramphenicol"
+     ],
+     "a": 2,
+     "exp": [
+      "Salvarsan (arsphenamine) was Ehrlich’s arsenic drug for syphilis."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (M) | MHT-CET 2020 · 15 Oct (E)",
+     "q": "Which element is NOT present in salvarsan?",
+     "o": [
+      "Oxygen",
+      "Arsenic",
+      "Sulphur",
+      "Nitrogen"
+     ],
+     "a": 2,
+     "exp": [
+      "Salvarsan contains C, H, N, O and As (As=As linkage), but no S."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (E) | MHT-CET 2026 · 19 Apr (M) | MHT-CET 2025 · 21 Apr (E)",
+     "q": "Which compound has antiseptic action?",
+     "o": [
+      "BHT",
+      "Aspirin",
+      "Saccharin",
+      "Chloroxylenol"
+     ],
+     "a": 3,
+     "exp": [
+      "Chloroxylenol is the antiseptic in Dettol."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M)",
+     "q": "The correct structure of chloroxylenol is",
+     "o": [
+      "4-chloro-3,5-dimethylphenol",
+      "4-chloro-2-methylaniline",
+      "2,4,6-trichlorophenol",
+      "2-chloro-4-methylphenol"
+     ],
+     "a": 0,
+     "exp": [
+      "Phenol ring with Cl at C4 and two CH₃ at C3 and C5."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 14 Oct (M)",
+     "q": "Which antiseptic is added to medicated soaps?",
+     "o": [
+      "Equanil",
+      "Bithionol",
+      "Iodoform",
+      "Chloramphenicol"
+     ],
+     "a": 1,
+     "exp": [
+      "Bithionol (bithional) gives soaps antiseptic properties."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 19 Oct (M)",
+     "q": "Which substance can act as an antiseptic or a disinfectant depending on its concentration?",
+     "o": [
+      "Aspirin",
+      "Paracetamol",
+      "Penicillin",
+      "Phenol"
+     ],
+     "a": 3,
+     "exp": [
+      "0.2 % phenol is antiseptic; 1 % phenol is a disinfectant."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 19 Oct (E)",
+     "q": "Which of the following is NOT an antiseptic?",
+     "o": [
+      "Dettol",
+      "Equanil",
+      "Boric acid",
+      "Tincture of iodine"
+     ],
+     "a": 1,
+     "exp": [
+      "Equanil (meprobamate) is a tranquilizer."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 13 Oct (M)",
+     "q": "Which is used as a disinfectant (on floors, drains)?",
+     "o": [
+      "Paracetamol",
+      "1 % phenol solution",
+      "0.2 % phenol solution",
+      "Aspirin"
+     ],
+     "a": 1,
+     "exp": [
+      "Disinfectants are too strong for living tissue; 1 % phenol is a disinfectant."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 13 Oct (E)",
+     "q": "Sulphapyridine is classified as",
+     "o": [
+      "an antacid",
+      "a sulpha drug (antibacterial)",
+      "a tranquilizer",
+      "an antihistamine"
+     ],
+     "a": 1,
+     "exp": [
+      "Sulphonamides such as sulphapyridine and sulphanilamide are antibacterial drugs."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (E) | MHT-CET 2026 · 16 Apr (M) | MHT-CET 2026 · 15 Apr (M)",
+     "q": "Cationic detergents (quaternary ammonium salts) are used as",
+     "o": [
+      "germicides and in hair conditioners",
+      "food sweeteners",
+      "rocket fuels",
+      "antacids"
+     ],
+     "a": 0,
+     "exp": [
+      "Cationic detergents such as cetyltrimethylammonium bromide are germicidal and good conditioners."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "other-drugs",
+   "title": "Tranquilizers, Antihistamines, Antacids, Antifertility & Traditional Medicines",
+   "notes": "<ul><li><b>Tranquilizers</b> (CNS depressants) reduce anxiety/stress: <b>Equanil</b> (meprobamate), <b>Valium</b> (diazepam), <b>Veronal</b> (barbiturate), luminal, serotonin. <b>Iproniazid</b> and phenelzine are <b>antidepressants</b>.</li>\n<li><b>Antacids</b> neutralise excess stomach acid: Mg(OH)<sub>2</sub>, Al(OH)<sub>3</sub>, NaHCO<sub>3</sub>, ranitidine, <b>cimetidine</b> (an H<sub>2</sub>-blocker with a –C≡N group).</li>\n<li><b>Antifertility</b>: <b>Novestrol</b> (ethynylestradiol, a synthetic oestrogen), norethindrone.</li>\n<li><b>Traditional medicines</b>: turmeric (<b>curcumin</b> — anti-inflammatory, antioxidant, antiseptic); clove (<b>eugenol</b> — analgesic/antiseptic for toothache; clove also contains caryophyllene); tulsi and neem (antimicrobial); willow (salicylic acid); tannins (astringent, from tea, amla).</li>\n<li>Chemical warfare: <b>mustard gas</b> = (ClCH<sub>2</sub>CH<sub>2</sub>)<sub>2</sub>S. Insecticides: DDT (non-biodegradable, accumulates in food chains), gammexane (BHC, C<sub>6</sub>H<sub>6</sub>Cl<sub>6</sub>).</li></ul>",
+   "formulas": [
+    [
+     "Mustard gas",
+     "\\text{Cl–CH}_2\\text{CH}_2\\text{–S–CH}_2\\text{CH}_2\\text{–Cl}"
+    ]
+   ],
+   "tip": "Equanil, Valium, Veronal = tranquilizers; Novestrol = antifertility; clove = eugenol; turmeric = curcumin.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (E) | MHT-CET 2020 · 19 Oct (E)",
+     "q": "Which of the following drugs is NOT a tranquilizer?",
+     "o": [
+      "Valium",
+      "Veronal",
+      "Novestrol",
+      "Equanil"
+     ],
+     "a": 2,
+     "exp": [
+      "Novestrol (ethynylestradiol) is a synthetic oestrogen used in birth-control pills."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (M)",
+     "q": "Drugs that depress the central nervous system and relieve anxiety are",
+     "o": [
+      "antibiotics",
+      "antacids",
+      "analgesics",
+      "tranquilizers"
+     ],
+     "a": 3,
+     "exp": [
+      "Tranquilizers (sedatives) such as Equanil and Valium calm the CNS."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 14 Oct (M)",
+     "q": "Which compound has antidepressant action?",
+     "o": [
+      "Penicillin",
+      "Cimetidine",
+      "Iproniazid",
+      "Aspirin"
+     ],
+     "a": 2,
+     "exp": [
+      "Iproniazid (and phenelzine) inhibit monoamine oxidase and act as antidepressants."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 15 Oct (E)",
+     "q": "Which of the following is a synthetic oestrogen derivative used in antifertility drugs?",
+     "o": [
+      "Novestrol (ethynylestradiol)",
+      "Cimetidine",
+      "Equanil",
+      "Salvarsan"
+     ],
+     "a": 0,
+     "exp": [
+      "Ethynylestradiol mimics oestrogen and prevents ovulation."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 15 Oct (M)",
+     "q": "Which of the following is NOT an antacid?",
+     "o": [
+      "NaHCO<sub>3</sub>",
+      "Mg(OH)<sub>2</sub>",
+      "Aspirin",
+      "Al(OH)<sub>3</sub>"
+     ],
+     "a": 2,
+     "exp": [
+      "Aspirin is an acid (and can irritate the stomach). The others neutralise stomach acid."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 12 Oct (M)",
+     "q": "Which antacid (H<sub>2</sub>-receptor blocker) contains a –C≡N group?",
+     "o": [
+      "Milk of magnesia",
+      "Omeprazole",
+      "Cimetidine",
+      "Ranitidine"
+     ],
+     "a": 2,
+     "exp": [
+      "Cimetidine has a cyanoguanidine group (–N–C≡N)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (E)",
+     "q": "Curcumin, from turmeric, is medicinally known for its",
+     "o": [
+      "antacid action",
+      "sweetening property",
+      "anti-inflammatory and antioxidant (antiseptic) action",
+      "tranquilizing action"
+     ],
+     "a": 2,
+     "exp": [
+      "Turmeric is a traditional antiseptic; curcumin is a strong antioxidant and anti-inflammatory."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M) | MHT-CET 2025 · 25 Apr (E) | MHT-CET 2025 · 23 Apr (M)",
+     "q": "Eugenol is obtained mainly from",
+     "o": [
+      "willow bark",
+      "turmeric",
+      "neem",
+      "clove"
+     ],
+     "a": 3,
+     "exp": [
+      "Clove oil is rich in eugenol, an analgesic and antiseptic used for toothache."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 15 Oct (M)",
+     "q": "Caryophyllene is found in",
+     "o": [
+      "amla",
+      "clove (and black pepper)",
+      "turmeric",
+      "neem"
+     ],
+     "a": 1,
+     "exp": [
+      "β-Caryophyllene is a sesquiterpene in clove and black pepper oils."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (E)",
+     "q": "Which medicinal plant is traditionally used against cold and cough for its antimicrobial compounds?",
+     "o": [
+      "Tulsi (holy basil)",
+      "Cotton",
+      "Willow",
+      "Sugarcane"
+     ],
+     "a": 0,
+     "exp": [
+      "Tulsi leaves contain eugenol and other antimicrobial compounds used for colds."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 05 May (E)",
+     "q": "Which statement about tannins is INCORRECT?",
+     "o": [
+      "They occur in tea leaves and amla",
+      "They have astringent properties",
+      "They are synthetic drugs",
+      "They are polyphenolic compounds"
+     ],
+     "a": 2,
+     "exp": [
+      "Tannins are natural plant polyphenols, not synthetic drugs."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (M) | MHT-CET 2021 · 24 Sep (M)",
+     "q": "The formula of mustard gas is",
+     "o": [
+      "(ClCH<sub>2</sub>CH<sub>2</sub>)<sub>2</sub>O",
+      "COCl<sub>2</sub>",
+      "(ClCH<sub>2</sub>CH<sub>2</sub>)<sub>2</sub>S",
+      "CCl<sub>3</sub>NO<sub>2</sub>"
+     ],
+     "a": 2,
+     "exp": [
+      "Mustard gas = bis(2-chloroethyl) sulphide. (CCl₃NO₂ is tear gas; COCl₂ is phosgene.)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M)",
+     "q": "Which is a property of DDT?",
+     "o": [
+      "It is easily biodegradable",
+      "It is an antibiotic",
+      "It is a sweetener",
+      "It is non-biodegradable and accumulates in food chains"
+     ],
+     "a": 3,
+     "exp": [
+      "DDT persists in the environment and builds up in fatty tissue (biomagnification)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 11 May (M)",
+     "q": "Which statement about gammexane is TRUE?",
+     "o": [
+      "It is an insecticide, hexachlorocyclohexane (C<sub>6</sub>H<sub>6</sub>Cl<sub>6</sub>)",
+      "It is an artificial sweetener",
+      "It is an aromatic compound with a benzene ring",
+      "It is an antibiotic"
+     ],
+     "a": 0,
+     "exp": [
+      "Gammexane (BHC, 666) is the γ-isomer of C₆H₆Cl₆, used as an insecticide."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cleansing",
+   "title": "Cleansing Agents: Soaps & Synthetic Detergents",
+   "notes": "<ul><li><b>Soap</b> = sodium or potassium salt of a long-chain fatty acid (sodium stearate C<sub>17</sub>H<sub>35</sub>COONa). Made by saponification of fats with NaOH (hard soap) or <b>KOH (soft soap)</b>.</li>\n<li>A soap ion has a <b>hydrophobic hydrocarbon tail</b> (dissolves in oil/grease) and a <b>hydrophilic –COO<sup>−</sup> head</b> (dissolves in water). Micelles trap grease.</li>\n<li>In <b>hard water</b>, soap forms insoluble calcium/magnesium salts (<b>scum</b>) and is wasted.</li>\n<li><b>Synthetic detergents</b> work in hard water too. Anionic: <b>sodium lauryl sulphate</b> (C<sub>12</sub>H<sub>25</sub>OSO<sub>3</sub><sup>−</sup>Na<sup>+</sup>), sodium alkylbenzenesulphonates; cationic: quaternary ammonium salts; non-ionic: polyethylene glycol esters.</li></ul>",
+   "formulas": [
+    [
+     "Saponification",
+     "\\text{fat}+3\\text{NaOH}\\to3\\,\\text{RCOONa}\\ (\\text{soap})+\\text{glycerol}"
+    ],
+    [
+     "Scum in hard water",
+     "2\\text{RCOONa}+\\text{Ca}^{2+}\\to(\\text{RCOO})_2\\text{Ca}\\downarrow+2\\text{Na}^+"
+    ]
+   ],
+   "tip": "Soap = Na/K salt of fatty acid; KOH → soft soap. Detergents work in hard water; soaps form scum.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (E)",
+     "q": "When soap is used in hard water,",
+     "o": [
+      "soap acts as a cationic detergent",
+      "more lather is formed",
+      "the water becomes soft without loss of soap",
+      "an insoluble scum of calcium/magnesium salts is formed"
+     ],
+     "a": 3,
+     "exp": [
+      "Ca²⁺/Mg²⁺ precipitate the fatty-acid anions, wasting soap."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 11 Aug (E) | MHT-CET 2022 · 10 Aug (E)",
+     "q": "Which of the following is a soap molecule?",
+     "o": [
+      "C<sub>17</sub>H<sub>35</sub>COONa",
+      "CH<sub>3</sub>COONa",
+      "C<sub>12</sub>H<sub>25</sub>OSO<sub>3</sub>Na",
+      "C<sub>6</sub>H<sub>5</sub>SO<sub>3</sub>Na"
+     ],
+     "a": 0,
+     "exp": [
+      "Soap = sodium salt of a long-chain fatty acid (sodium stearate). C₁₂H₂₅OSO₃Na is a detergent; CH₃COONa is too short."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 13 Oct (E)",
+     "q": "Which alkali metal hydroxide is used to make soft soap?",
+     "o": [
+      "KOH",
+      "NaOH",
+      "LiOH",
+      "CsOH"
+     ],
+     "a": 0,
+     "exp": [
+      "Potassium soaps are softer and more soluble (shaving creams, liquid soaps)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 12 Oct (E)",
+     "q": "The long hydrocarbon part of a soap molecule dissolves in",
+     "o": [
+      "water",
+      "salt solution",
+      "acids",
+      "oil and grease"
+     ],
+     "a": 3,
+     "exp": [
+      "The non-polar tail is hydrophobic/lipophilic; the –COO⁻ head is hydrophilic."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (M)",
+     "q": "Which statement about sodium lauryl sulphate is correct?",
+     "o": [
+      "It is a non-ionic detergent",
+      "It is an anionic synthetic detergent",
+      "It is a cationic detergent",
+      "It is a soap"
+     ],
+     "a": 1,
+     "exp": [
+      "C₁₂H₂₅OSO₃⁻ Na⁺: the active part is the negative sulphate ion → anionic detergent; works in hard water."
+     ]
+    }
+   ]
+  }
+ ]
+}

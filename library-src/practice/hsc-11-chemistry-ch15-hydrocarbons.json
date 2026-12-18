@@ -1,0 +1,1283 @@
+{
+ "chapter": "Hydrocarbons",
+ "math": true,
+ "total": 81,
+ "topics": [
+  {
+   "id": "alkanes",
+   "title": "Alkanes: Structure, Homologues, Boiling Points & Uses",
+   "notes": "<p>Alkanes C<sub>n</sub>H<sub>2n+2</sub> are saturated (all C sp<sup>3</sup>, C–C 154 pm). Each next member adds CH<sub>2</sub> (14 g mol<sup>−1</sup>): CH<sub>4</sub> 16, C<sub>2</sub>H<sub>6</sub> 30, C<sub>3</sub>H<sub>8</sub> 44 (third member) …</p>\n<ul><li><b>Boiling point</b> rises with chain length (stronger London forces) and falls with branching (less surface contact): n-pentane (309 K) &gt; isopentane &gt; neopentane (282.5 K). n-hexane has the highest bp of the C<sub>6</sub>H<sub>14</sub> isomers.</li>\n<li><b>Uses / sources</b>: LPG C<sub>3</sub>–C<sub>4</sub>; petrol C<sub>5</sub>–C<sub>10</sub>; diesel C<sub>15</sub>–C<sub>18</sub>; <b>paraffin wax C<sub>20</sub>–C<sub>30</sub></b>; heavy alkanes above C<sub>30</sub> (asphalt/bitumen) for <b>road surfacing</b>. Cockroaches secrete <b>undecane</b> (C<sub>11</sub>H<sub>24</sub>) as a sex attractant.</li></ul>",
+   "formulas": [
+    [
+     "General formula",
+     "\\text{C}_n\\text{H}_{2n+2}"
+    ],
+    [
+     "Molar mass of an alkane",
+     "M=14n+2"
+    ]
+   ],
+   "tip": "Branching lowers the boiling point; longer chains raise it.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2024 · 16 May (M) | MHT-CET 2021 · 20 Sep (M)",
+     "q": "The molecular formula of undecane is",
+     "o": [
+      "C<sub>12</sub>H<sub>26</sub>",
+      "C<sub>10</sub>H<sub>22</sub>",
+      "C<sub>11</sub>H<sub>22</sub>",
+      "C<sub>11</sub>H<sub>24</sub>"
+     ],
+     "a": 3,
+     "exp": [
+      "Undec- = 11 carbons; CₙH₂ₙ₊₂ → C₁₁H₂₄. So undecane has 11 carbon atoms."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 15 Oct (E)",
+     "q": "Which alkane is secreted by cockroaches to attract the opposite sex?",
+     "o": [
+      "Nonane",
+      "Octane",
+      "Decane",
+      "Undecane"
+     ],
+     "a": 3,
+     "exp": [
+      "Undecane (C₁₁H₂₄) acts as a sex pheromone in cockroaches."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 21 Sep (M)",
+     "q": "The number of –CH<sub>2</sub>– groups in dodecane (n-C<sub>12</sub>H<sub>26</sub>) is",
+     "o": [
+      "12",
+      "10",
+      "8",
+      "11"
+     ],
+     "a": 1,
+     "exp": [
+      "CH₃–(CH₂)₁₀–CH₃: two end CH₃ groups and 10 CH₂ groups."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (M) | MHT-CET 2025 · 23 Apr (E) | MHT-CET 2025 · 22 Apr (E) | MHT-CET 2024 · 15 May (M) | MHT-CET 2020 · 19 Oct (M)",
+     "q": "The difference in molar mass between undecane and dodecane (or any two neighbouring alkanes) is",
+     "o": [
+      "14 g mol<sup>−1</sup>",
+      "16 g mol<sup>−1</sup>",
+      "28 g mol<sup>−1</sup>",
+      "12 g mol<sup>−1</sup>"
+     ],
+     "a": 0,
+     "exp": [
+      "Neighbouring members differ by one CH₂ = 12 + 2 = 14 g mol⁻¹."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (M)",
+     "q": "The molar mass of the third member of the alkane series is",
+     "o": [
+      "58 g mol<sup>−1</sup>",
+      "44 g mol<sup>−1</sup>",
+      "30 g mol<sup>−1</sup>",
+      "16 g mol<sup>−1</sup>"
+     ],
+     "a": 1,
+     "exp": [
+      "Third alkane = propane C₃H₈: 36 + 8 = 44."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 12 Oct (M)",
+     "q": "The decreasing order of boiling points of the pentane isomers is",
+     "o": [
+      "all three are equal",
+      "neopentane > isopentane > n-pentane",
+      "isopentane > n-pentane > neopentane",
+      "n-pentane > isopentane > neopentane"
+     ],
+     "a": 3,
+     "exp": [
+      "More branching → more compact (spherical) → less surface contact → weaker London forces → lower bp."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (M) | MHT-CET 2024 · 03 May (E) | MHT-CET 2023 · 11 May (M) | MHT-CET 2023 · 09 May (E) | MHT-CET 2021 · 21 Sep (E)",
+     "q": "Which C<sub>6</sub>H<sub>14</sub> isomer has the highest boiling point?",
+     "o": [
+      "2,2-Dimethylbutane",
+      "2,3-Dimethylbutane",
+      "n-Hexane",
+      "2-Methylpentane"
+     ],
+     "a": 2,
+     "exp": [
+      "The unbranched chain has the largest surface area → strongest London forces → highest bp."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (E) | MHT-CET 2021 · 21 Sep (E)",
+     "q": "Which hydrocarbon has the strongest London dispersion forces?",
+     "o": [
+      "Neopentane",
+      "n-Octane",
+      "Propane",
+      "n-Butane"
+     ],
+     "a": 1,
+     "exp": [
+      "London forces increase with molecular size (more electrons) and decrease with branching."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 19 Oct (E)",
+     "q": "Paraffin wax is a mixture of alkanes containing about",
+     "o": [
+      "C<sub>1</sub> to C<sub>4</sub>",
+      "C<sub>20</sub> to C<sub>30</sub>",
+      "C<sub>11</sub> to C<sub>14</sub>",
+      "C<sub>5</sub> to C<sub>10</sub>"
+     ],
+     "a": 1,
+     "exp": [
+      "Higher solid alkanes (about 20–30 carbons) make up paraffin wax."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 12 Oct (E)",
+     "q": "Diesel oil consists mainly of alkanes containing about",
+     "o": [
+      "C<sub>15</sub> to C<sub>18</sub>",
+      "C<sub>1</sub> to C<sub>4</sub>",
+      "C<sub>30</sub> to C<sub>40</sub>",
+      "C<sub>5</sub> to C<sub>10</sub>"
+     ],
+     "a": 0,
+     "exp": [
+      "Diesel is a middle fraction, heavier than petrol (C₅–C₁₀) and lighter than lubricating oil/wax."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (E) | MHT-CET 2022 · 08 Aug (M)",
+     "q": "Alkanes used for road surfacing (asphalt) contain",
+     "o": [
+      "1 to 4 carbon atoms",
+      "11 to 15 carbon atoms",
+      "5 to 10 carbon atoms",
+      "more than 30 carbon atoms"
+     ],
+     "a": 3,
+     "exp": [
+      "The heaviest, non-volatile residue of petroleum (asphalt/bitumen) is used for roads."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "alkane-prep",
+   "title": "Preparation of Alkanes: Wurtz Reaction, Decarboxylation, Reduction & Grignard",
+   "notes": "<ul><li><b>Wurtz reaction</b>: 2R–X + 2Na → R–R + 2NaX (dry ether). Gives a symmetrical alkane with double the carbons. With two different halides R–X and R′–X you get a mixture: R–R, R–R′ and R′–R′ (all with even or mixed carbon counts — never fewer carbons than the smallest pair).</li>\n<li><b>Decarboxylation</b> (soda-lime, NaOH + CaO): RCOONa → R–H + Na<sub>2</sub>CO<sub>3</sub>. The alkane has <b>one carbon less</b> than the salt (sodium propanoate → ethane; sodium benzoate → benzene).</li>\n<li><b>Reduction</b>: CH<sub>3</sub>I + 2[H] (Zn/HCl) → CH<sub>4</sub> + HI.</li>\n<li><b>Grignard reagent</b> RMgX + H<sub>2</sub>O → R–H + Mg(OH)X (1 mol water per mol).</li>\n<li><b>Hydrogenation</b>: alkene/alkyne + H<sub>2</sub> over Ni, Pd or Pt → alkane.</li></ul>",
+   "formulas": [
+    [
+     "Wurtz reaction",
+     "2\\text{R–X}+2\\text{Na}\\xrightarrow{\\text{dry ether}}\\text{R–R}+2\\text{NaX}"
+    ],
+    [
+     "Decarboxylation",
+     "\\text{RCOONa}+\\text{NaOH}\\xrightarrow{\\text{CaO},\\ \\Delta}\\text{R–H}+\\text{Na}_2\\text{CO}_3"
+    ],
+    [
+     "Grignard hydrolysis",
+     "\\text{RMgX}+\\text{H}_2\\text{O}\\to\\text{R–H}+\\text{Mg(OH)X}"
+    ]
+   ],
+   "tip": "Wurtz with two different halides: list every pair (R–R, R–R′, R′–R′). Decarboxylation removes one carbon.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 12 May (M) | MHT-CET 2022 · 08 Aug (E)",
+     "q": "Alkyl halides react with sodium in dry ether to give higher alkanes. This is the",
+     "o": [
+      "Kolbe reaction",
+      "Friedel–Crafts reaction",
+      "Wurtz reaction",
+      "Fittig reaction"
+     ],
+     "a": 2,
+     "exp": [
+      "2R–X + 2Na → R–R + 2NaX (Wurtz)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (M)",
+     "q": "2 mol of methyl bromide are treated with sodium in dry ether. The molar mass of the hydrocarbon formed is",
+     "o": [
+      "44 g mol<sup>−1</sup>",
+      "28 g mol<sup>−1</sup>",
+      "16 g mol<sup>−1</sup>",
+      "30 g mol<sup>−1</sup>"
+     ],
+     "a": 3,
+     "exp": [
+      "2CH₃Br + 2Na → CH₃–CH₃ (ethane) + 2NaBr; M(C₂H₆) = 30."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M) | MHT-CET 2024 · 10 May (E) | MHT-CET 2021 · 23 Sep (M)",
+     "q": "Which alkane is NOT formed in the Wurtz reaction of a mixture of methyl bromide and ethyl bromide?",
+     "o": [
+      "Propane",
+      "Ethane",
+      "Methane",
+      "Butane"
+     ],
+     "a": 2,
+     "exp": [
+      "Possible couplings: CH₃–CH₃ (ethane), CH₃–C₂H₅ (propane), C₂H₅–C₂H₅ (butane). Methane cannot form."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M) | MHT-CET 2024 · 02 May (M)",
+     "q": "Which alkane is NOT formed by Wurtz coupling of ethyl iodide and n-propyl iodide?",
+     "o": [
+      "Hexane",
+      "Propane",
+      "Pentane",
+      "Butane"
+     ],
+     "a": 1,
+     "exp": [
+      "C₂ + C₂ = butane; C₂ + C₃ = pentane; C₃ + C₃ = hexane. Propane (C₃) is impossible."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 22 Sep (E)",
+     "q": "Which alkyl halide gives 2,2,3,3-tetramethylbutane on Wurtz reaction?",
+     "o": [
+      "n-Butyl chloride",
+      "tert-Butyl chloride, (CH<sub>3</sub>)<sub>3</sub>CCl",
+      "Isobutyl chloride",
+      "sec-Butyl chloride"
+     ],
+     "a": 1,
+     "exp": [
+      "2(CH₃)₃C–Cl + 2Na → (CH₃)₃C–C(CH₃)₃ = 2,2,3,3-tetramethylbutane."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M)",
+     "q": "Which alkyl chloride gives 2,2,5,5-tetramethylhexane on Wurtz reaction?",
+     "o": [
+      "Neopentyl chloride, (CH<sub>3</sub>)<sub>3</sub>C–CH<sub>2</sub>Cl",
+      "tert-Butyl chloride",
+      "Isobutyl chloride",
+      "n-Pentyl chloride"
+     ],
+     "a": 0,
+     "exp": [
+      "2(CH₃)₃C–CH₂Cl → (CH₃)₃C–CH₂–CH₂–C(CH₃)₃: a 6-carbon chain with two CH₃ on C2 and two on C5."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (E)",
+     "q": "Sodium propanoate is heated with soda-lime. The product X is",
+     "o": [
+      "propane",
+      "methane",
+      "ethane",
+      "butane"
+     ],
+     "a": 2,
+     "exp": [
+      "CH₃CH₂COONa + NaOH → CH₃CH₃ + Na₂CO₃ — one carbon less."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (M)",
+     "q": "How many moles of nascent hydrogen are needed to make 1 mol of methane from iodomethane?",
+     "o": [
+      "1",
+      "4",
+      "3",
+      "2"
+     ],
+     "a": 3,
+     "exp": [
+      "CH₃I + 2[H] → CH₄ + HI."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 10 May (E)",
+     "q": "The general formula of a Grignard reagent is",
+     "o": [
+      "MgX<sub>2</sub>",
+      "RMg",
+      "R<sub>2</sub>Mg",
+      "RMgX"
+     ],
+     "a": 3,
+     "exp": [
+      "Alkyl magnesium halide, e.g. CH₃MgI, made from R–X and Mg in dry ether."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 09 May (M)",
+     "q": "n mol of methylmagnesium iodide gives n mol of methane on treatment with",
+     "o": [
+      "n/2 mol of water",
+      "n mol of water",
+      "no water (it decomposes alone)",
+      "2n mol of water"
+     ],
+     "a": 1,
+     "exp": [
+      "CH₃MgI + H₂O → CH₄ + Mg(OH)I — 1 : 1."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (E)",
+     "q": "Phenylmagnesium bromide is treated with dry ice (solid CO<sub>2</sub>) and then dilute HCl. The product is",
+     "o": [
+      "phenol",
+      "benzoic acid",
+      "benzaldehyde",
+      "benzene"
+     ],
+     "a": 1,
+     "exp": [
+      "C₆H₅MgBr + CO₂ → C₆H₅COOMgBr → (H₃O⁺) → C₆H₅COOH."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 21 Sep (M)",
+     "q": "Which catalyst is used to hydrogenate ethene to ethane?",
+     "o": [
+      "Anhydrous AlCl<sub>3</sub>",
+      "Lindlar’s catalyst",
+      "Finely divided Ni (or Pd/Pt)",
+      "V<sub>2</sub>O<sub>5</sub>"
+     ],
+     "a": 2,
+     "exp": [
+      "CH₂=CH₂ + H₂ → CH₃CH₃ over Ni at 523–573 K (Pt or Pd at room temperature)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 14 Oct (E)",
+     "q": "The volume of H<sub>2</sub> at STP needed to hydrogenate 28 g of ethene completely is",
+     "o": [
+      "44.8 L",
+      "5.6 L",
+      "11.2 L",
+      "22.4 L"
+     ],
+     "a": 3,
+     "exp": [
+      "28 g C₂H₄ = 1 mol → needs 1 mol H₂ = 22.4 L."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "alkane-reactions",
+   "title": "Reactions of Alkanes: Halogenation & Oxidation",
+   "notes": "<p><b>Free-radical halogenation</b> (light/heat): initiation Cl<sub>2</sub> → 2Cl•; <b>propagation</b>: Cl• + CH<sub>4</sub> → •CH<sub>3</sub> + HCl and •CH<sub>3</sub> + Cl<sub>2</sub> → CH<sub>3</sub>Cl + Cl•; termination: radicals combine.</p>\n<ul><li>Excess CH<sub>4</sub> → mainly CH<sub>3</sub>Cl; excess Cl<sub>2</sub> → CCl<sub>4</sub>.</li>\n<li>Bromination is selective: 3° H &gt; 2° H &gt; 1° H. Propane + Br<sub>2</sub> → mainly 2-bromopropane; isobutane → tert-butyl bromide.</li>\n<li>Controlled oxidation with KMnO<sub>4</sub> turns a 3° C–H into an alcohol: (CH<sub>3</sub>)<sub>3</sub>CH → (CH<sub>3</sub>)<sub>3</sub>COH.</li></ul>",
+   "formulas": [
+    [
+     "Propagation steps",
+     "\\text{Cl}^\\bullet+\\text{CH}_4\\to{}^\\bullet\\text{CH}_3+\\text{HCl};\\ \\ {}^\\bullet\\text{CH}_3+\\text{Cl}_2\\to\\text{CH}_3\\text{Cl}+\\text{Cl}^\\bullet"
+    ]
+   ],
+   "tip": "Bromine is selective (3° > 2° > 1°); chlorine is less selective. Excess Cl₂ → CCl₄.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E)",
+     "q": "Which step is a chain-propagation step in the chlorination of methane?",
+     "o": [
+      "Cl• + CH<sub>4</sub> → •CH<sub>3</sub> + HCl",
+      "Cl• + Cl• → Cl<sub>2</sub>",
+      "Cl<sub>2</sub> → 2Cl•",
+      "•CH<sub>3</sub> + •CH<sub>3</sub> → C<sub>2</sub>H<sub>6</sub>"
+     ],
+     "a": 0,
+     "exp": [
+      "Propagation consumes one radical and creates another, so the chain continues.",
+      "Cl₂ → 2Cl• is initiation; radical + radical steps are termination."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 05 May (E) | MHT-CET 2025 · 27 Apr (E)",
+     "q": "Excess methane reacts with chlorine in UV light. The major product is",
+     "o": [
+      "CH<sub>2</sub>Cl<sub>2</sub>",
+      "CH<sub>3</sub>Cl",
+      "CCl<sub>4</sub>",
+      "CHCl<sub>3</sub>"
+     ],
+     "a": 1,
+     "exp": [
+      "With methane in excess, a Cl• mostly meets CH₄, so mono-substitution dominates."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M)",
+     "q": "Methane reacts with excess chlorine in sunlight. The final major product is",
+     "o": [
+      "C<sub>2</sub>H<sub>6</sub>",
+      "CH<sub>2</sub>Cl<sub>2</sub>",
+      "CH<sub>3</sub>Cl",
+      "CCl<sub>4</sub>"
+     ],
+     "a": 3,
+     "exp": [
+      "With chlorine in excess all four H atoms are replaced step by step → carbon tetrachloride."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (M) | MHT-CET 2021 · 21 Sep (M)",
+     "q": "Propane reacts with Br<sub>2</sub> in UV light. The major product is",
+     "o": [
+      "1,2-dibromopropane",
+      "1-bromopropane",
+      "2,2-dibromopropane",
+      "2-bromopropane"
+     ],
+     "a": 3,
+     "exp": [
+      "Bromination is selective for the more stable 2° radical (CH₃ĊHCH₃) → 2-bromopropane (~97 %)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (E)",
+     "q": "Bromination of 2-methylpropane (isobutane) in light gives mainly",
+     "o": [
+      "n-butyl bromide",
+      "isobutyl bromide",
+      "1,2-dibromo-2-methylpropane",
+      "tert-butyl bromide"
+     ],
+     "a": 3,
+     "exp": [
+      "Br• abstracts the single 3° H to form the stable 3° radical → (CH₃)₃CBr."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 08 Aug (E)",
+     "q": "Which reagent converts alkanes such as isobutane into alcohols (controlled oxidation)?",
+     "o": [
+      "H<sub>2</sub>/Ni",
+      "KMnO<sub>4</sub>",
+      "Br<sub>2</sub>/hν",
+      "Na/dry ether"
+     ],
+     "a": 1,
+     "exp": [
+      "(CH₃)₃CH + [O] (KMnO₄) → (CH₃)₃C–OH."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 12 Oct (E)",
+     "q": "How many structural monobromo derivatives can 2-methylbutane give?",
+     "o": [
+      "4",
+      "5",
+      "2",
+      "3"
+     ],
+     "a": 0,
+     "exp": [
+      "(CH₃)₂CH–CH₂–CH₃ has four kinds of H: the two equivalent CH₃ on C2, C2–H, C3–H₂ and C4–H₃ → 4 monobromo isomers."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "alkenes",
+   "title": "Alkenes: Stability, Preparation & Addition Reactions (Markovnikov, Peroxide, Hydroboration)",
+   "notes": "<p>Alkenes C<sub>n</sub>H<sub>2n</sub>; C=C (σ + π), sp<sup>2</sup>. <b>Stability</b> rises with more alkyl groups on the double bond (hyperconjugation): R<sub>2</sub>C=CR<sub>2</sub> &gt; R<sub>2</sub>C=CHR &gt; RCH=CHR &gt; RCH=CH<sub>2</sub> &gt; CH<sub>2</sub>=CH<sub>2</sub>.</p>\n<p><b>Preparation</b>: dehydrohalogenation with <b>alcoholic KOH</b> ((CH<sub>3</sub>)<sub>3</sub>CBr → isobutylene); dehalogenation of vicinal dihalides with <b>Zn</b> (1,2-dibromopropane → propene); partial hydrogenation of alkynes.</p>\n<ul><li><b>Markovnikov’s rule</b>: in HX addition, H goes to the carbon that already has more H; X goes to the more substituted carbon (via the more stable carbocation). Propene + HBr → 2-bromopropane.</li>\n<li><b>Peroxide (Kharasch) effect</b>: <b>only HBr</b> with peroxide adds anti-Markovnikov (free radical): propene → 1-bromopropane. HCl and HI do not show it.</li>\n<li><b>Hydroboration–oxidation</b> (B<sub>2</sub>H<sub>6</sub>, then H<sub>2</sub>O<sub>2</sub>/OH<sup>−</sup>): anti-Markovnikov alcohol — propene → propan-1-ol.</li>\n<li>Br<sub>2</sub> water is decolourised (test for C=C); alkanes and benzene do not decolourise it.</li></ul>",
+   "formulas": [
+    [
+     "Markovnikov addition",
+     "\\text{CH}_3\\text{CH=CH}_2+\\text{HBr}\\to\\text{CH}_3\\text{CHBrCH}_3"
+    ],
+    [
+     "Anti-Markovnikov (peroxide)",
+     "\\text{CH}_3\\text{CH=CH}_2+\\text{HBr}\\xrightarrow{\\text{ROOR}}\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{Br}"
+    ],
+    [
+     "Hydroboration–oxidation",
+     "\\text{RCH=CH}_2\\xrightarrow{\\text{B}_2\\text{H}_6;\\ \\text{H}_2\\text{O}_2/\\text{OH}^-}\\text{RCH}_2\\text{CH}_2\\text{OH}"
+    ]
+   ],
+   "tip": "Peroxide effect = HBr only. Hydroboration gives the anti-Markovnikov alcohol.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M) | MHT-CET 2024 · 15 May (E) | MHT-CET 2024 · 11 May (E) | MHT-CET 2024 · 10 May (M) | MHT-CET 2023 · 11 May (M)",
+     "q": "Which alkene is the most stable?",
+     "o": [
+      "2,3-Dimethylbut-2-ene",
+      "But-1-ene",
+      "Propene",
+      "Ethene"
+     ],
+     "a": 0,
+     "exp": [
+      "(CH₃)₂C=C(CH₃)₂ is tetrasubstituted — 12 α-H atoms for hyperconjugation → most stable."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (M)",
+     "q": "tert-Butyl bromide is converted to isobutylene by reagent R. R is",
+     "o": [
+      "aqueous KOH",
+      "Zn dust",
+      "alcoholic KOH",
+      "H<sub>2</sub>/Ni"
+     ],
+     "a": 2,
+     "exp": [
+      "Alcoholic KOH causes dehydrohalogenation (elimination of HBr). Aqueous KOH would give the alcohol (substitution)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 14 Oct (M)",
+     "q": "Propylene dibromide (1,2-dibromopropane) is heated with zinc dust in alcohol. The product is",
+     "o": [
+      "propan-1,2-diol",
+      "propene",
+      "propyne",
+      "propane"
+     ],
+     "a": 1,
+     "exp": [
+      "Zn removes both Br atoms from adjacent carbons (dehalogenation): CH₃CHBrCH₂Br + Zn → CH₃CH=CH₂ + ZnBr₂."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (M)",
+     "q": "Which compound adds HBr according to Markovnikov’s rule (with two different products possible)?",
+     "o": [
+      "2,3-Dimethylbut-2-ene",
+      "But-2-ene",
+      "Ethene",
+      "Propene"
+     ],
+     "a": 3,
+     "exp": [
+      "Markovnikov’s rule matters only for unsymmetrical alkenes. Propene (CH₃CH=CH₂) is unsymmetrical; the others are symmetrical."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 12 Oct (E)",
+     "q": "Isobutylene, (CH<sub>3</sub>)<sub>2</sub>C=CH<sub>2</sub>, reacts with HBr (no peroxide). The major product is",
+     "o": [
+      "n-butyl bromide",
+      "sec-butyl bromide",
+      "isobutyl bromide",
+      "tert-butyl bromide"
+     ],
+     "a": 3,
+     "exp": [
+      "H⁺ adds to CH₂ (more H) giving the 3° carbocation (CH₃)₃C⁺, which takes Br⁻."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (E) | MHT-CET 2021 · 20 Sep (M)",
+     "q": "2-Methylbut-2-ene reacts with HCl. The major product is",
+     "o": [
+      "2-chloro-3-methylbutane",
+      "1-chloro-2-methylbutane",
+      "2-chloro-2-methylbutane",
+      "3-chloro-2-methylbutane"
+     ],
+     "a": 2,
+     "exp": [
+      "(CH₃)₂C=CH–CH₃: H adds to the CH carbon, giving the 3° cation (CH₃)₂C⁺–CH₂CH₃ → Cl on C2."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (E)",
+     "q": "Propene reacts with HBr in the presence of a peroxide. The major product is",
+     "o": [
+      "1-bromopropane",
+      "1,2-dibromopropane",
+      "propan-2-ol",
+      "2-bromopropane"
+     ],
+     "a": 0,
+     "exp": [
+      "Peroxide (Kharasch) effect: Br• adds first to the CH₂ end, giving the more stable 2° radical → anti-Markovnikov product."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (E)",
+     "q": "2-Methylbut-2-ene reacts with HBr in the presence of a peroxide. The major product is",
+     "o": [
+      "1-bromo-2-methylbutane",
+      "2-bromo-3-methylbutane",
+      "2-bromo-2-methylbutane",
+      "1-bromo-3-methylbutane"
+     ],
+     "a": 1,
+     "exp": [
+      "Br• adds to the less substituted carbon (C3), leaving the 3° radical at C2, which takes H.",
+      "Product: (CH₃)₂CH–CHBr–CH₃ = 2-bromo-3-methylbutane."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 15 Oct (M)",
+     "q": "Propene reacts with HCl in the presence of a peroxide (e.g. Na<sub>2</sub>O<sub>2</sub>). The major product is",
+     "o": [
+      "1-chloropropane",
+      "2-chloropropane",
+      "propan-1-ol",
+      "1,2-dichloropropane"
+     ],
+     "a": 1,
+     "exp": [
+      "The peroxide effect works only with HBr. HCl still adds by Markovnikov’s rule."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (M) | MHT-CET 2024 · 16 May (M)",
+     "q": "But-1-ene undergoes hydroboration–oxidation. The product is",
+     "o": [
+      "butan-2-one",
+      "butanal",
+      "butan-2-ol",
+      "butan-1-ol"
+     ],
+     "a": 3,
+     "exp": [
+      "B₂H₆ puts B on the terminal carbon; H₂O₂/OH⁻ replaces B by OH → anti-Markovnikov alcohol."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (E)",
+     "q": "Propene is treated with diborane and then alkaline H<sub>2</sub>O<sub>2</sub>. The product is",
+     "o": [
+      "propan-1-ol",
+      "propane-1,2-diol",
+      "propanal",
+      "propan-2-ol"
+     ],
+     "a": 0,
+     "exp": [
+      "Hydroboration–oxidation → anti-Markovnikov hydration → CH₃CH₂CH₂OH."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (E)",
+     "q": "Which compound does NOT decolourise bromine water?",
+     "o": [
+      "Cyclohexene",
+      "Ethyne",
+      "Cyclohexane",
+      "Ethene"
+     ],
+     "a": 2,
+     "exp": [
+      "Br₂ water is decolourised by addition across C=C or C≡C. Cyclohexane is saturated."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (E)",
+     "q": "Which structure represents buta-1,3-diene?",
+     "o": [
+      "CH<sub>3</sub>–CH=CH–CH<sub>3</sub>",
+      "CH<sub>2</sub>=CH–CH=CH<sub>2</sub>",
+      "CH<sub>2</sub>=C=CH–CH<sub>3</sub>",
+      "CH≡C–CH<sub>2</sub>–CH<sub>3</sub>"
+     ],
+     "a": 1,
+     "exp": [
+      "Double bonds at C1 and C3 (conjugated diene). CH₂=C=CHCH₃ is buta-1,2-diene (cumulated)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (M)",
+     "q": "Which of the following is an alkadiene?",
+     "o": [
+      "CH<sub>2</sub>=CH–CH=CH<sub>2</sub>",
+      "CH<sub>2</sub>=CH<sub>2</sub>",
+      "CH≡CH",
+      "C<sub>6</sub>H<sub>6</sub>"
+     ],
+     "a": 0,
+     "exp": [
+      "An alkadiene has two C=C double bonds (CₙH₂ₙ₋₂)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 10 May (E)",
+     "q": "Ethylene reacts with oxygen in the presence of a silver catalyst at about 523 K to give",
+     "o": [
+      "ethylene oxide (oxirane)",
+      "ethanol",
+      "CO<sub>2</sub> and H<sub>2</sub>O only",
+      "acetic acid"
+     ],
+     "a": 0,
+     "exp": [
+      "2CH₂=CH₂ + O₂ → 2 (CH₂)₂O (epoxide) over Ag."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "alkene-oxidation",
+   "title": "Oxidation of Alkenes: Baeyer’s Reagent, Acidic KMnO₄ & Ozonolysis",
+   "notes": "<ul><li><b>Cold, dilute, alkaline KMnO<sub>4</sub> (Baeyer’s reagent)</b>: adds two –OH groups → <b>vicinal diol</b> (ethene → ethane-1,2-diol). The purple colour disappears — <b>test for unsaturation</b>.</li>\n<li><b>Hot acidic KMnO<sub>4</sub></b> (KMnO<sub>4</sub>/dil. H<sub>2</sub>SO<sub>4</sub>): C=C breaks completely. =CH<sub>2</sub> → CO<sub>2</sub> + H<sub>2</sub>O; =CHR → RCOOH; =CR<sub>2</sub> → ketone.<br>\nBut-2-ene → 2CH<sub>3</sub>COOH; propene → CH<sub>3</sub>COOH + CO<sub>2</sub>; cyclohexene → <b>adipic acid</b>; styrene (phenylethene) → benzoic acid + CO<sub>2</sub>.</li>\n<li><b>Ozonolysis</b> (O<sub>3</sub>, then Zn/H<sub>2</sub>O): C=C breaks into two C=O (aldehydes/ketones). Propene → HCHO + CH<sub>3</sub>CHO; but-2-ene → 2CH<sub>3</sub>CHO.</li></ul>",
+   "formulas": [
+    [
+     "Baeyer’s test",
+     "\\text{CH}_2\\text{=CH}_2+\\text{H}_2\\text{O}+[\\text{O}]\\xrightarrow{\\text{cold dil. KMnO}_4}\\text{HOCH}_2\\text{CH}_2\\text{OH}"
+    ],
+    [
+     "Ozonolysis",
+     "\\text{R}_2\\text{C=CR'}_2\\xrightarrow{\\text{O}_3;\\ \\text{Zn/H}_2\\text{O}}\\text{R}_2\\text{C=O}+\\text{O=CR'}_2"
+    ]
+   ],
+   "tip": "Cold dilute KMnO₄ → diol; hot acidic KMnO₄ → acids/CO₂/ketones; ozonolysis → aldehydes/ketones.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 20 May (M) | MHT-CET 2025 · 26 Apr (E) | MHT-CET 2025 · 21 Apr (M) | MHT-CET 2024 · 16 May (M)",
+     "q": "Ethene reacts with cold, dilute alkaline KMnO<sub>4</sub>. The product is",
+     "o": [
+      "ethanoic acid",
+      "ethanol",
+      "ethane-1,2-diol (ethylene glycol)",
+      "CO<sub>2</sub> and H<sub>2</sub>O"
+     ],
+     "a": 2,
+     "exp": [
+      "Baeyer’s reagent hydroxylates the double bond: syn addition of two –OH groups."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (E)",
+     "q": "Baeyer’s reagent is used",
+     "o": [
+      "to test for unsaturation (C=C or C≡C)",
+      "to dry gases",
+      "to test for aldehydes",
+      "to prepare alkyl halides"
+     ],
+     "a": 0,
+     "exp": [
+      "Cold, dilute alkaline KMnO₄ loses its pink-purple colour when it reacts with an unsaturated compound."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (M)",
+     "q": "But-2-ene is oxidised with KMnO<sub>4</sub> in dilute H<sub>2</sub>SO<sub>4</sub>. The product is",
+     "o": [
+      "acetaldehyde",
+      "propanoic acid and CO<sub>2</sub>",
+      "acetic acid (2 molecules)",
+      "butane-2,3-diol"
+     ],
+     "a": 2,
+     "exp": [
+      "CH₃CH=CHCH₃ → 2CH₃COOH (each =CHR end becomes RCOOH)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M) | MHT-CET 2024 · 04 May (E)",
+     "q": "Propene is oxidised with acidic KMnO<sub>4</sub>. The products are",
+     "o": [
+      "propane-1,2-diol",
+      "two molecules of acetic acid",
+      "acetic acid and CO<sub>2</sub>",
+      "acetone and CO<sub>2</sub>"
+     ],
+     "a": 2,
+     "exp": [
+      "CH₃CH= → CH₃COOH; =CH₂ → CO₂ + H₂O."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (M) | MHT-CET 2026 · 11 Apr (E) | MHT-CET 2025 · 25 Apr (M) | MHT-CET 2020 · 12 Oct (E)",
+     "q": "Which alkene gives adipic acid on oxidation with acidic KMnO<sub>4</sub>?",
+     "o": [
+      "Cyclohexene",
+      "Hex-1-ene",
+      "Cyclopentene",
+      "Hex-3-ene"
+     ],
+     "a": 0,
+     "exp": [
+      "Breaking the ring double bond gives a 6-carbon chain with COOH at both ends: HOOC–(CH₂)₄–COOH (adipic acid)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (E)",
+     "q": "Phenylethene (styrene) is oxidised with KMnO<sub>4</sub> in dilute acid. The aromatic product is",
+     "o": [
+      "phenylacetic acid",
+      "benzaldehyde",
+      "phenol",
+      "benzoic acid"
+     ],
+     "a": 3,
+     "exp": [
+      "C₆H₅–CH=CH₂ → C₆H₅COOH + CO₂ (the =CH₂ end goes to CO₂)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (E) | MHT-CET 2021 · 22 Sep (M)",
+     "q": "The products of ozonolysis of propene are",
+     "o": [
+      "acetic acid and CO<sub>2</sub>",
+      "acetone and formaldehyde",
+      "formaldehyde and acetaldehyde",
+      "two molecules of acetaldehyde"
+     ],
+     "a": 2,
+     "exp": [
+      "CH₃CH=CH₂ → CH₃CHO + HCHO."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (E)",
+     "q": "The product of ozonolysis of but-2-ene is",
+     "o": [
+      "acetic acid",
+      "acetaldehyde (2 molecules)",
+      "propanal and formaldehyde",
+      "acetone"
+     ],
+     "a": 1,
+     "exp": [
+      "CH₃CH=CHCH₃ splits in the middle into two CH₃CHO."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "Which compound is a product of ozonolysis of 2-methylpropene?",
+     "o": [
+      "Acetone",
+      "Propanal",
+      "Acetaldehyde",
+      "Acetic acid"
+     ],
+     "a": 0,
+     "exp": [
+      "(CH₃)₂C=CH₂ → (CH₃)₂C=O (acetone) + HCHO."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "alkynes",
+   "title": "Alkynes: Preparation, Acidity, Lindlar Reduction & Hydration",
+   "notes": "<ul><li><b>Preparation</b>: CaC<sub>2</sub> + 2H<sub>2</sub>O → HC≡CH + Ca(OH)<sub>2</sub>. Vicinal dihalide + alcoholic KOH then NaNH<sub>2</sub> → alkyne (1,2-dibromoethane → ethyne).</li>\n<li><b>Acidity</b>: H on an sp carbon (50 % s) is acidic: HC≡CH &gt; CH<sub>2</sub>=CH<sub>2</sub> &gt; CH<sub>3</sub>CH<sub>3</sub>. Only <b>terminal</b> alkynes (–C≡C–H) have it; they form sodium/lithium acetylides with NaNH<sub>2</sub>/LiNH<sub>2</sub>, which react with R–X to lengthen the chain.</li>\n<li><b>Lindlar’s catalyst</b> (Pd on CaCO<sub>3</sub>/BaSO<sub>4</sub>, poisoned with quinoline/lead acetate) + H<sub>2</sub> → <b>cis-alkene</b>. Na in liquid NH<sub>3</sub> → trans-alkene.</li>\n<li><b>Hydration</b> (dil. H<sub>2</sub>SO<sub>4</sub> + HgSO<sub>4</sub>, 333 K): ethyne → acetaldehyde; propyne → <b>acetone</b> (Markovnikov, via enol tautomer).</li></ul>",
+   "formulas": [
+    [
+     "From calcium carbide",
+     "\\text{CaC}_2+2\\text{H}_2\\text{O}\\to\\text{C}_2\\text{H}_2+\\text{Ca(OH)}_2"
+    ],
+    [
+     "Lindlar reduction",
+     "\\text{R–C≡C–R}+\\text{H}_2\\xrightarrow{\\text{Pd/CaCO}_3,\\ \\text{quinoline}}\\textit{cis}\\text{-RCH=CHR}"
+    ],
+    [
+     "Hydration of propyne",
+     "\\text{CH}_3\\text{C≡CH}+\\text{H}_2\\text{O}\\xrightarrow{\\text{HgSO}_4/\\text{H}_2\\text{SO}_4}\\text{CH}_3\\text{COCH}_3"
+    ]
+   ],
+   "tip": "Lindlar = cis; Na/NH₃ = trans. Propyne + water (Hg²⁺) = acetone, ethyne + water = acetaldehyde.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "Which hydrocarbon has the most acidic hydrogen atom?",
+     "o": [
+      "Ethane",
+      "Ethene",
+      "Methane",
+      "Ethyne"
+     ],
+     "a": 3,
+     "exp": [
+      "Acidity of C–H rises with s-character: sp (50 %) > sp² (33 %) > sp³ (25 %)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E)",
+     "q": "Which compound is NOT a terminal alkyne?",
+     "o": [
+      "But-2-yne",
+      "But-1-yne",
+      "Propyne",
+      "Ethyne"
+     ],
+     "a": 0,
+     "exp": [
+      "CH₃–C≡C–CH₃ has no H on a triple-bonded carbon. Terminal alkynes have –C≡C–H."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (E) | MHT-CET 2025 · 23 Apr (E)",
+     "q": "Calcium carbide reacts with water to give Ca(OH)<sub>2</sub> and A. A is",
+     "o": [
+      "methane",
+      "ethene",
+      "acetylene (ethyne)",
+      "propyne"
+     ],
+     "a": 2,
+     "exp": [
+      "CaC₂ + 2H₂O → HC≡CH + Ca(OH)₂."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (M)",
+     "q": "1,2-Dibromoethane is heated with alcoholic KOH and the product is then treated with sodamide (NaNH<sub>2</sub>). The final product B is",
+     "o": [
+      "ethyne",
+      "ethanol",
+      "vinyl alcohol",
+      "ethene"
+     ],
+     "a": 0,
+     "exp": [
+      "Two successive eliminations of HBr: BrCH₂CH₂Br → CH₂=CHBr → HC≡CH."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (E)",
+     "q": "But-1-yne is treated with lithium amide and then with bromoethane. The product is",
+     "o": [
+      "hex-1-yne",
+      "but-2-yne",
+      "hexane",
+      "hex-3-yne"
+     ],
+     "a": 3,
+     "exp": [
+      "LiNH₂ removes the acidic terminal H: CH₃CH₂C≡C⁻Li⁺.",
+      "The acetylide attacks C₂H₅Br: CH₃CH₂C≡C–CH₂CH₃ = hex-3-yne."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M)",
+     "q": "But-2-yne is hydrogenated with H<sub>2</sub> over Lindlar’s catalyst. The product is",
+     "o": [
+      "but-1-ene",
+      "trans-but-2-ene",
+      "butane",
+      "cis-but-2-ene"
+     ],
+     "a": 3,
+     "exp": [
+      "Lindlar’s catalyst stops at the alkene and adds both H atoms from the same side (syn) → cis."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (M) | MHT-CET 2024 · 03 May (M) | MHT-CET 2021 · 24 Sep (E)",
+     "q": "Which reagent converts an alkyne into a cis-alkene?",
+     "o": [
+      "Zn and HCl",
+      "H<sub>2</sub> with Ni at high temperature",
+      "H<sub>2</sub> with Pd/CaCO<sub>3</sub> poisoned by quinoline (Lindlar’s catalyst)",
+      "Na in liquid NH<sub>3</sub>"
+     ],
+     "a": 2,
+     "exp": [
+      "Lindlar → cis; Na/liquid NH₃ → trans; Ni/H₂ in excess → alkane."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M)",
+     "q": "Propyne reacts with water in the presence of dilute H<sub>2</sub>SO<sub>4</sub> and HgSO<sub>4</sub>. The product is",
+     "o": [
+      "propan-1-ol",
+      "propan-2-ol",
+      "propanal",
+      "acetone"
+     ],
+     "a": 3,
+     "exp": [
+      "Markovnikov addition gives the enol CH₃C(OH)=CH₂, which tautomerises to CH₃COCH₃."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aromatic",
+   "title": "Benzene & Aromatic Hydrocarbons: Preparation, Structure, Electrophilic Substitution",
+   "notes": "<ul><li>Benzene: planar hexagon, all C–C bonds equal, <b>139 pm</b> (resonance). It is <b>carcinogenic</b> and toxic.</li>\n<li><b>Preparation</b>: decarboxylation of sodium benzoate with soda-lime; aromatisation of n-hexane over Cr<sub>2</sub>O<sub>3</sub>/V<sub>2</sub>O<sub>5</sub>/Mo<sub>2</sub>O<sub>3</sub> on alumina (773 K, 10–20 atm); polymerisation of ethyne in a red-hot iron tube.</li>\n<li><b>Fittig</b>: 2 C<sub>6</sub>H<sub>5</sub>Br + 2Na → biphenyl. <b>Wurtz–Fittig</b>: C<sub>6</sub>H<sub>5</sub>Br + CH<sub>3</sub>Br + 2Na → toluene.</li>\n<li><b>Electrophilic substitution</b>: nitration (conc. HNO<sub>3</sub> + H<sub>2</sub>SO<sub>4</sub>, NO<sub>2</sub><sup>+</sup>); halogenation (Cl<sub>2</sub>/Br<sub>2</sub> with FeCl<sub>3</sub>/Fe, dark); <b>sulphonation is reversible</b>; <b>Friedel–Crafts</b> alkylation (R–Cl) and acylation (RCOCl) with <b>anhydrous AlCl<sub>3</sub></b>.</li>\n<li><b>Directing groups</b>: –CH<sub>3</sub>, –OH, –OCH<sub>3</sub>, –NH<sub>2</sub>, –Cl → <b>ortho/para</b> (para usually major); –NO<sub>2</sub>, –CHO, –COOH, –CN → <b>meta</b>.</li>\n<li>Benzene + 3O<sub>3</sub> → benzene triozonide → (Zn/H<sub>2</sub>O) 3 glyoxal (OHC–CHO).</li></ul>",
+   "formulas": [
+    [
+     "Friedel–Crafts alkylation",
+     "\\text{C}_6\\text{H}_6+\\text{CH}_3\\text{Cl}\\xrightarrow{\\text{anhyd. AlCl}_3}\\text{C}_6\\text{H}_5\\text{CH}_3+\\text{HCl}"
+    ],
+    [
+     "Friedel–Crafts acylation",
+     "\\text{C}_6\\text{H}_6+\\text{CH}_3\\text{COCl}\\xrightarrow{\\text{anhyd. AlCl}_3}\\text{C}_6\\text{H}_5\\text{COCH}_3+\\text{HCl}"
+    ],
+    [
+     "Wurtz–Fittig",
+     "\\text{C}_6\\text{H}_5\\text{Br}+\\text{CH}_3\\text{Br}+2\\text{Na}\\to\\text{C}_6\\text{H}_5\\text{CH}_3+2\\text{NaBr}"
+    ]
+   ],
+   "tip": "Fittig = aryl + aryl; Wurtz–Fittig = aryl + alkyl. FC needs ANHYDROUS AlCl₃. Sulphonation is reversible.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (M)",
+     "q": "Which hydrocarbon is carcinogenic and highly toxic?",
+     "o": [
+      "Hexane",
+      "Benzene",
+      "Methane",
+      "Ethene"
+     ],
+     "a": 1,
+     "exp": [
+      "Long exposure to benzene causes leukaemia — it is a known carcinogen."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 06 Aug (E)",
+     "q": "The C–C bond length in benzene is about",
+     "o": [
+      "139 pm",
+      "134 pm",
+      "154 pm",
+      "120 pm"
+     ],
+     "a": 0,
+     "exp": [
+      "Due to resonance all six C–C bonds are equal and lie between single (154) and double (134 pm)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (E)",
+     "q": "Anhydrous sodium benzoate is heated with soda-lime. The product is",
+     "o": [
+      "phenol",
+      "toluene",
+      "benzene",
+      "benzoic acid"
+     ],
+     "a": 2,
+     "exp": [
+      "C₆H₅COONa + NaOH → C₆H₆ + Na₂CO₃ (decarboxylation)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E) | MHT-CET 2026 · 15 Apr (M)",
+     "q": "n-Hexane is heated at 773 K and 10–20 atm over V<sub>2</sub>O<sub>5</sub> (or Cr<sub>2</sub>O<sub>3</sub>) on alumina. The product is",
+     "o": [
+      "cyclohexane",
+      "toluene",
+      "benzene",
+      "hex-1-ene"
+     ],
+     "a": 2,
+     "exp": [
+      "Aromatisation: cyclisation + dehydrogenation of n-hexane gives benzene (+ 4H₂)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (M) | MHT-CET 2022 · 08 Aug (M)",
+     "q": "Aryl halides react with sodium in dry ether to give biphenyl. The reaction is called",
+     "o": [
+      "Fittig reaction",
+      "Wurtz reaction",
+      "Wurtz–Fittig reaction",
+      "Friedel–Crafts reaction"
+     ],
+     "a": 0,
+     "exp": [
+      "2C₆H₅Br + 2Na → C₆H₅–C₆H₅ + 2NaBr."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (E) | MHT-CET 2025 · 21 Apr (M)",
+     "q": "Which of the following is a Fittig reaction?",
+     "o": [
+      "C<sub>6</sub>H<sub>6</sub> + CH<sub>3</sub>Cl → C<sub>6</sub>H<sub>5</sub>CH<sub>3</sub> + HCl",
+      "2C<sub>6</sub>H<sub>5</sub>Cl + 2Na → C<sub>6</sub>H<sub>5</sub>–C<sub>6</sub>H<sub>5</sub> + 2NaCl",
+      "2CH<sub>3</sub>Cl + 2Na → C<sub>2</sub>H<sub>6</sub> + 2NaCl",
+      "C<sub>6</sub>H<sub>5</sub>Cl + CH<sub>3</sub>Cl + 2Na → C<sub>6</sub>H<sub>5</sub>CH<sub>3</sub> + 2NaCl"
+     ],
+     "a": 1,
+     "exp": [
+      "Fittig = two ARYL halides. Two alkyl halides = Wurtz; aryl + alkyl = Wurtz–Fittig; the last one is Friedel–Crafts."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (M) | MHT-CET 2025 · 21 Apr (E) | MHT-CET 2025 · 20 Apr (E)",
+     "q": "Bromobenzene and bromomethane react with sodium in dry ether to give toluene. This is the",
+     "o": [
+      "Wurtz–Fittig reaction",
+      "Friedel–Crafts reaction",
+      "Wurtz reaction",
+      "Fittig reaction"
+     ],
+     "a": 0,
+     "exp": [
+      "Aryl halide + alkyl halide + Na → alkylbenzene."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (E) | MHT-CET 2026 · 11 Apr (E)",
+     "q": "Which catalyst is used in Friedel–Crafts alkylation and acylation?",
+     "o": [
+      "Aqueous AlCl<sub>3</sub>",
+      "Conc. H<sub>2</sub>SO<sub>4</sub>",
+      "Ni",
+      "Anhydrous AlCl<sub>3</sub>"
+     ],
+     "a": 3,
+     "exp": [
+      "Anhydrous AlCl₃ (a Lewis acid) generates the electrophile R⁺ or RCO⁺. Water would destroy it."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (E)",
+     "q": "The reactants in a Friedel–Crafts alkylation are",
+     "o": [
+      "benzene, an alkyl halide and anhydrous AlCl<sub>3</sub>",
+      "benzene, HNO<sub>3</sub> and H<sub>2</sub>SO<sub>4</sub>",
+      "benzene, an alcohol and NaOH",
+      "benzene, H<sub>2</sub> and Ni"
+     ],
+     "a": 0,
+     "exp": [
+      "e.g. C₆H₆ + CH₃Cl → C₆H₅CH₃ + HCl (anhydrous AlCl₃)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "Benzene is converted to acetophenone by",
+     "o": [
+      "CH<sub>3</sub>COOH with Ni",
+      "CH<sub>3</sub>COCl with anhydrous AlCl<sub>3</sub>",
+      "CH<sub>3</sub>Cl with anhydrous AlCl<sub>3</sub>",
+      "CH<sub>3</sub>CHO with H<sub>2</sub>SO<sub>4</sub>"
+     ],
+     "a": 1,
+     "exp": [
+      "Friedel–Crafts acylation introduces the acetyl group: C₆H₆ + CH₃COCl → C₆H₅COCH₃ + HCl."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 27 Apr (E)",
+     "q": "Chlorobenzene reacts with acetyl chloride and anhydrous AlCl<sub>3</sub>. The major product A is",
+     "o": [
+      "2-chloroacetophenone (ortho)",
+      "3-chloroacetophenone (meta)",
+      "acetophenone",
+      "4-chloroacetophenone (para)"
+     ],
+     "a": 3,
+     "exp": [
+      "–Cl is ortho/para directing; the para product is major (less steric hindrance)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 08 Aug (M)",
+     "q": "Anisole reacts with acetyl chloride and anhydrous AlCl<sub>3</sub>. The major product is",
+     "o": [
+      "2-methoxyacetophenone",
+      "4-methoxyacetophenone",
+      "phenyl acetate",
+      "3-methoxyacetophenone"
+     ],
+     "a": 1,
+     "exp": [
+      "–OCH₃ is a strong o/p director (+R); para acylation is major."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "Toluene reacts with bromine in the presence of iron in the dark. The products are",
+     "o": [
+      "m-bromotoluene only",
+      "benzyl bromide (side-chain substitution)",
+      "bromobenzene and CH<sub>3</sub>Br",
+      "o- and p-bromotoluene (ring substitution)"
+     ],
+     "a": 3,
+     "exp": [
+      "Fe/FeBr₃ in the dark gives Br⁺ → electrophilic ring substitution at o/p (–CH₃ is o/p directing).",
+      "In sunlight without catalyst, side-chain (benzylic) bromination happens instead."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 08 Aug (E)",
+     "q": "Which group is meta-directing in electrophilic substitution of benzene?",
+     "o": [
+      "–Cl",
+      "–OH",
+      "–NO<sub>2</sub>",
+      "–CH<sub>3</sub>"
+     ],
+     "a": 2,
+     "exp": [
+      "–NO₂ withdraws electrons (−I, −R), deactivating o/p positions more, so the electrophile goes meta."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (M)",
+     "q": "Which electrophilic substitution of benzene is reversible?",
+     "o": [
+      "Chlorination",
+      "Nitration",
+      "Sulphonation",
+      "Friedel–Crafts acylation"
+     ],
+     "a": 2,
+     "exp": [
+      "C₆H₆ + H₂SO₄ (fuming) ⇌ C₆H₅SO₃H + H₂O; heating with dilute acid removes –SO₃H."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (M) | MHT-CET 2023 · 10 May (M) | MHT-CET 2022 · 10 Aug (E)",
+     "q": "Benzene reacts with excess ozone and the product is hydrolysed (Zn/H<sub>2</sub>O). The final product is",
+     "o": [
+      "formaldehyde",
+      "benzaldehyde",
+      "acetaldehyde",
+      "glyoxal (3 molecules)"
+     ],
+     "a": 3,
+     "exp": [
+      "Benzene + 3O₃ → benzene triozonide → 3 OHC–CHO (glyoxal)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 23 Sep (E)",
+     "q": "Which statement about tropone is TRUE?",
+     "o": [
+      "It contains a benzene ring",
+      "It is an alkane",
+      "It is non-aromatic because it has a C=O group",
+      "It is a non-benzenoid aromatic compound"
+     ],
+     "a": 3,
+     "exp": [
+      "Tropone (cycloheptatrienone) is aromatic by Hückel’s rule but has no benzene ring."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Ethylbenzene is heated with alkaline KMnO<sub>4</sub> and then acidified. The product is",
+     "o": [
+      "benzoic acid",
+      "acetophenone",
+      "benzaldehyde",
+      "phenylacetic acid"
+     ],
+     "a": 0,
+     "exp": [
+      "Any alkyl side chain with a benzylic H is oxidised all the way to –COOH; extra carbons are lost as CO₂."
+     ]
+    }
+   ]
+  }
+ ]
+}

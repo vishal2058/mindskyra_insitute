@@ -1,0 +1,1074 @@
+{
+ "chapter": "Elements of Group 1 and Group 2",
+ "math": true,
+ "total": 68,
+ "topics": [
+  {
+   "id": "hydrogen",
+   "title": "Hydrogen: Position, Isotopes, Preparation & Hydrides",
+   "notes": "<p>Hydrogen (1s<sup>1</sup>) is the <b>most abundant element in the universe</b> (oxygen is the most abundant on Earth). It resembles both alkali metals (loses 1 e<sup>−</sup> → H<sup>+</sup>) and halogens (gains 1 e<sup>−</sup> → H<sup>−</sup>, exists as diatomic H<sub>2</sub>).</p>\n<ul><li><b>Isotopes</b>: protium <sup>1</sup>H, deuterium <sup>2</sup>H (D), tritium <sup>3</sup>H (T) — <b>tritium is radioactive</b> (unstable).</li>\n<li><b>Water gas</b> (syngas) = CO + H<sub>2</sub> (steam over hot coke). <b>Water-gas shift</b>: CO + H<sub>2</sub>O → CO<sub>2</sub> + H<sub>2</sub> over <b>iron chromate</b> catalyst. In the Bosch process the iron oxide catalyst uses Cr<sub>2</sub>O<sub>3</sub> as promoter.</li>\n<li>Very pure H<sub>2</sub> (&gt; 99.5 %): electrolysis of warm aqueous Ba(OH)<sub>2</sub> with nickel electrodes.</li>\n<li><b>Hydrides</b>: ionic/saline (NaH, CaH<sub>2</sub> = hydrolith, LiH), molecular/covalent (CH<sub>4</sub>, NH<sub>3</sub>, H<sub>2</sub>O), electron-deficient (B<sub>2</sub>H<sub>6</sub>), metallic. Alkali metals + H<sub>2</sub> (heat) → MH; alkaline-earth metals → MH<sub>2</sub>.</li>\n<li>Uses of H<sub>2</sub>: Haber process (NH<sub>3</sub>), hydrogenation of oils (Ni), methanol, rocket fuel.</li></ul>",
+   "formulas": [
+    [
+     "Water gas",
+     "\\text{C}+\\text{H}_2\\text{O}\\xrightarrow{1270\\ \\text{K}}\\underbrace{\\text{CO}+\\text{H}_2}_{\\text{water gas}}"
+    ],
+    [
+     "Water-gas shift",
+     "\\text{CO}+\\text{H}_2\\text{O}\\xrightarrow{\\text{iron chromate}}\\text{CO}_2+\\text{H}_2"
+    ],
+    [
+     "Alkali metal hydride",
+     "2\\text{M}+\\text{H}_2\\xrightarrow{\\Delta}2\\text{MH}"
+    ]
+   ],
+   "tip": "Water gas = CO + H₂; tritium = radioactive; hydrolith = CaH₂; lithium imide = Li₂NH.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M) | MHT-CET 2026 · 15 Apr (E)",
+     "q": "The most abundant element in the universe is",
+     "o": [
+      "hydrogen",
+      "helium",
+      "nitrogen",
+      "oxygen"
+     ],
+     "a": 0,
+     "exp": [
+      "Hydrogen makes up about 70 % of the mass of the universe (stars are mostly H)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 10 May (E)",
+     "q": "The most abundant element on (in the crust of) the Earth is",
+     "o": [
+      "iron",
+      "silicon",
+      "oxygen",
+      "hydrogen"
+     ],
+     "a": 2,
+     "exp": [
+      "Oxygen ≈ 46 % of the Earth’s crust by mass (silicates, water, oxides)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "Which isotope of hydrogen is unstable (radioactive)?",
+     "o": [
+      "Deuterium",
+      "Tritium",
+      "Protium",
+      "All three are stable"
+     ],
+     "a": 1,
+     "exp": [
+      "Tritium (³H, 1 p + 2 n) is radioactive, emitting β-particles (half-life ≈ 12.3 years)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 12 Oct (E)",
+     "q": "Which is the heaviest isotopic form of water?",
+     "o": [
+      "D<sub>2</sub>O",
+      "H<sub>2</sub>O",
+      "T<sub>2</sub>O",
+      "HDO"
+     ],
+     "a": 2,
+     "exp": [
+      "Tritium is the heaviest hydrogen isotope (mass 3), so T₂O (M ≈ 22) is the heaviest water."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 12 Oct (M)",
+     "q": "The boiling point of heavy water (D<sub>2</sub>O) is",
+     "o": [
+      "104.5 °C",
+      "101.4 °C",
+      "100.0 °C",
+      "98.6 °C"
+     ],
+     "a": 1,
+     "exp": [
+      "D₂O boils at 101.4 °C (374.4 K) and freezes at 3.8 °C — slightly higher than ordinary water."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 13 Oct (M)",
+     "q": "Which property of hydrogen resembles the halogens?",
+     "o": [
+      "It gains one electron to form a uninegative ion (H<sup>−</sup>)",
+      "It acts as a reducing agent",
+      "It has one electron in its outermost shell",
+      "It loses one electron to form H<sup>+</sup>"
+     ],
+     "a": 0,
+     "exp": [
+      "Like halogens (X + e⁻ → X⁻), hydrogen forms hydride ion H⁻ (as in NaH) and exists as diatomic molecules.",
+      "The other properties resemble alkali metals."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (E) | MHT-CET 2026 · 16 Apr (E)",
+     "q": "Which statement about dihydrogen is INCORRECT?",
+     "o": [
+      "It burns in air with a pale blue flame",
+      "It is the most abundant element on the Earth’s crust",
+      "It is the lightest gas",
+      "It is used to make ammonia in the Haber process"
+     ],
+     "a": 1,
+     "exp": [
+      "H₂ is the lightest gas and the most abundant element in the universe, but on Earth’s crust oxygen is most abundant (H is about 0.15 %)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 03 May (M) | MHT-CET 2021 · 22 Sep (M)",
+     "q": "Water gas is a mixture of",
+     "o": [
+      "CO and H<sub>2</sub>",
+      "CO and N<sub>2</sub>",
+      "CO<sub>2</sub> and H<sub>2</sub>",
+      "CH<sub>4</sub> and H<sub>2</sub>O"
+     ],
+     "a": 0,
+     "exp": [
+      "Steam over red-hot coke: C + H₂O → CO + H₂ (also called syngas)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (M)",
+     "q": "Which catalyst converts the CO of water gas into CO<sub>2</sub> (water-gas shift reaction)?",
+     "o": [
+      "Iron chromate",
+      "Platinum",
+      "Vanadium pentoxide",
+      "Nickel"
+     ],
+     "a": 0,
+     "exp": [
+      "CO + H₂O → CO₂ + H₂ at 673 K over iron chromate; CO₂ is then removed (scrubbed) to get more H₂."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 13 Oct (E)",
+     "q": "In Bosch’s process for hydrogen, the iron(III) oxide catalyst is used with which promoter?",
+     "o": [
+      "V<sub>2</sub>O<sub>5</sub>",
+      "Cr<sub>2</sub>O<sub>3</sub>",
+      "Al<sub>2</sub>O<sub>3</sub>",
+      "K<sub>2</sub>O"
+     ],
+     "a": 1,
+     "exp": [
+      "Water gas + steam over Fe₂O₃ catalyst with chromium(III) oxide (Cr₂O₃) as promoter."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (E) | MHT-CET 2021 · 22 Sep (E)",
+     "q": "Dihydrogen of purity greater than 99.5 % is obtained by",
+     "o": [
+      "electrolysing warm aqueous Ba(OH)<sub>2</sub> with nickel electrodes",
+      "reaction of Zn with dilute HCl",
+      "heating coke with steam",
+      "electrolysing brine"
+     ],
+     "a": 0,
+     "exp": [
+      "Electrolysis of warm barium hydroxide solution between Ni electrodes gives very pure H₂ (> 99.5 %)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 20 Sep (E)",
+     "q": "Which process does NOT use dihydrogen?",
+     "o": [
+      "Haber process for NH<sub>3</sub>",
+      "Manufacture of methanol",
+      "Hydrogenation of vegetable oils",
+      "Contact process for H<sub>2</sub>SO<sub>4</sub>"
+     ],
+     "a": 3,
+     "exp": [
+      "The contact process uses SO₂ + O₂ over V₂O₅ — no hydrogen."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (M)",
+     "q": "Alkali metals react with dihydrogen at high temperature to give",
+     "o": [
+      "ionic hydrides, MH",
+      "metal hydroxides",
+      "metal oxides and water",
+      "covalent hydrides, MH<sub>2</sub>"
+     ],
+     "a": 0,
+     "exp": [
+      "2M + H₂ → 2M⁺H⁻ (saline/ionic hydrides, e.g. NaH, LiH)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M)",
+     "q": "Which metal does NOT form a hydride of the type MH when heated with dihydrogen?",
+     "o": [
+      "Potassium",
+      "Sodium",
+      "Lithium",
+      "Calcium"
+     ],
+     "a": 3,
+     "exp": [
+      "Group 1 metals form MH. Calcium (group 2) forms CaH₂ (hydrolith)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 19 Oct (E)",
+     "q": "The formula of hydrolith is",
+     "o": [
+      "MgH<sub>2</sub>",
+      "NaH",
+      "CaH<sub>2</sub>",
+      "LiH"
+     ],
+     "a": 2,
+     "exp": [
+      "Calcium hydride, CaH₂, is called hydrolith — it releases H₂ with water."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 19 Oct (M)",
+     "q": "Which of the following is a molecular (covalent) hydride?",
+     "o": [
+      "LiH",
+      "NaH",
+      "CH<sub>4</sub>",
+      "CaH<sub>2</sub>"
+     ],
+     "a": 2,
+     "exp": [
+      "Non-metals form molecular hydrides (CH₄, NH₃, H₂O). NaH, CaH₂, LiH are ionic."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 15 Oct (M)",
+     "q": "Which hydride is electron-deficient (hydrogen-deficient)?",
+     "o": [
+      "B<sub>2</sub>H<sub>6</sub>",
+      "CH<sub>4</sub>",
+      "NH<sub>3</sub>",
+      "H<sub>2</sub>O"
+     ],
+     "a": 0,
+     "exp": [
+      "Diborane has too few electrons for normal 2-electron bonds; it has 3-centre-2-electron (banana) bonds.",
+      "CH₄ is electron-precise; NH₃ and H₂O are electron-rich."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 16 Oct (E) | MHT-CET 2020 · 12 Oct (E)",
+     "q": "The formula of lithium imide is",
+     "o": [
+      "Li<sub>2</sub>NH",
+      "Li<sub>3</sub>N",
+      "LiN<sub>3</sub>",
+      "LiNH<sub>2</sub>"
+     ],
+     "a": 0,
+     "exp": [
+      "Imide ion = NH²⁻ → Li₂NH. (Amide NH₂⁻ → LiNH₂; nitride N³⁻ → Li₃N.)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "water-h2o2",
+   "title": "Water, Hardness & Hydrogen Peroxide",
+   "notes": "<ul><li>In ice, each O is surrounded tetrahedrally by <b>4 H atoms</b> (2 covalent + 2 hydrogen bonds) — an open cage, so ice is less dense than water.</li>\n<li><b>Hard water</b> contains Ca<sup>2+</sup> and Mg<sup>2+</sup> ions (bicarbonates → temporary; chlorides/sulphates → permanent). Soap forms scum (insoluble Ca/Mg salts) in hard water.</li>\n<li><b>H<sub>2</sub>O<sub>2</sub></b>: <b>Merck’s process</b> — hydrated barium peroxide with dilute H<sub>2</sub>SO<sub>4</sub>: BaO<sub>2</sub>·8H<sub>2</sub>O + H<sub>2</sub>SO<sub>4</sub> → BaSO<sub>4</sub>↓ + H<sub>2</sub>O<sub>2</sub> + 8H<sub>2</sub>O. Industrially: electrolysis of 50 % H<sub>2</sub>SO<sub>4</sub> gives peroxodisulphuric acid, whose hydrolysis gives H<sub>2</sub>O<sub>2</sub>.</li>\n<li>H<sub>2</sub>O<sub>2</sub> is a weak acid, acts as both oxidising and reducing agent, decomposes on standing (stored with glycerol/urea as negative catalyst, in dark bottles).</li>\n<li>Boiling points of hydrogen halides: HF (H-bonding) &gt; HI &gt; HBr &gt; HCl.</li></ul>",
+   "formulas": [
+    [
+     "Merck’s process",
+     "\\text{BaO}_2\\cdot8\\text{H}_2\\text{O}+\\text{H}_2\\text{SO}_4\\to\\text{BaSO}_4+\\text{H}_2\\text{O}_2+8\\text{H}_2\\text{O}"
+    ],
+    [
+     "From peroxodisulphuric acid",
+     "\\text{H}_2\\text{S}_2\\text{O}_8+2\\text{H}_2\\text{O}\\to2\\text{H}_2\\text{SO}_4+\\text{H}_2\\text{O}_2"
+    ]
+   ],
+   "tip": "Merck’s process uses BaO₂·8H₂O; H₂O₂ is stored in dark bottles with a little glycerol or urea.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2020 · 19 Oct (E)",
+     "q": "In ice, each oxygen atom is surrounded by how many hydrogen atoms?",
+     "o": [
+      "6",
+      "2",
+      "3",
+      "4"
+     ],
+     "a": 3,
+     "exp": [
+      "2 H atoms by covalent bonds + 2 H atoms of neighbouring molecules by hydrogen bonds, arranged tetrahedrally."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (E)",
+     "q": "Hardness of water is caused by the presence of",
+     "o": [
+      "dissolved O<sub>2</sub> and CO<sub>2</sub>",
+      "Ca<sup>2+</sup> and Mg<sup>2+</sup> ions",
+      "Cl<sup>−</sup> ions only",
+      "Na<sup>+</sup> and K<sup>+</sup> ions"
+     ],
+     "a": 1,
+     "exp": [
+      "Calcium and magnesium salts (bicarbonates, chlorides, sulphates) make water hard."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (E) | MHT-CET 2025 · 25 Apr (M)",
+     "q": "In Merck’s process for H<sub>2</sub>O<sub>2</sub>, aqueous H<sub>2</sub>SO<sub>4</sub> is treated with",
+     "o": [
+      "manganese dioxide",
+      "sodium peroxide",
+      "hydrated barium peroxide (BaO<sub>2</sub>·8H<sub>2</sub>O)",
+      "potassium superoxide"
+     ],
+     "a": 2,
+     "exp": [
+      "BaO₂·8H₂O + H₂SO₄ → BaSO₄↓ + H₂O₂ + 8H₂O; insoluble BaSO₄ is filtered off."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 27 Apr (E)",
+     "q": "Electrolysis of 50 % H<sub>2</sub>SO<sub>4</sub> followed by hydrolysis of the product gives",
+     "o": [
+      "O<sub>3</sub>",
+      "H<sub>2</sub>",
+      "H<sub>2</sub>O<sub>2</sub>",
+      "SO<sub>2</sub>"
+     ],
+     "a": 2,
+     "exp": [
+      "Electrolysis gives peroxodisulphuric acid H₂S₂O₈ at the anode; hydrolysis: H₂S₂O₈ + 2H₂O → 2H₂SO₄ + H₂O₂."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (E)",
+     "q": "Which property does NOT belong to hydrogen peroxide?",
+     "o": [
+      "It decomposes slowly on standing",
+      "It acts as an oxidising agent",
+      "It is a strong base",
+      "It acts as a reducing agent"
+     ],
+     "a": 2,
+     "exp": [
+      "H₂O₂ is a very weak ACID, not a base. It can oxidise and reduce, and slowly gives H₂O + O₂."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (E)",
+     "q": "The decreasing order of boiling points of the hydrogen halides is",
+     "o": [
+      "HCl > HBr > HI > HF",
+      "HI > HBr > HCl > HF",
+      "HF > HCl > HBr > HI",
+      "HF > HI > HBr > HCl"
+     ],
+     "a": 3,
+     "exp": [
+      "HF has strong intermolecular hydrogen bonding → highest bp.",
+      "For HCl, HBr, HI the bp rises with size (stronger London forces)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "alkali",
+   "title": "Alkali Metals (Group 1): Trends, Reactions & Uses",
+   "notes": "<p>Li, Na, K, Rb, Cs, Fr (radioactive). Configuration ns<sup>1</sup>, ON +1. Largest atoms of their periods, lowest ionisation enthalpy → strong <b>reducing agents</b>, very reactive (kept under kerosene). A fresh cut surface quickly tarnishes in air. Li is the smallest and has the highest IE; Cs<sup>+</sup> (Fr<sup>+</sup>) is the largest +1 ion.</p>\n<ul><li><b>With O<sub>2</sub></b>: Li → Li<sub>2</sub>O (normal oxide), Na → Na<sub>2</sub>O<sub>2</sub> (peroxide), K, Rb, Cs → MO<sub>2</sub> (superoxides).</li>\n<li><b>With water</b>: 2M + 2H<sub>2</sub>O → 2MOH + H<sub>2</sub> (all, vigorously).</li>\n<li><b>In liquid NH<sub>3</sub></b>: deep <b>blue</b>, conducting solutions (ammoniated electrons); concentrated → bronze. Same for alkaline-earth metals.</li>\n<li>Halides MX are ionic; LiCl is partly covalent and crystallises as <b>LiCl·2H<sub>2</sub>O</b>; NaCl has no water of crystallisation.</li>\n<li>Li<sub>2</sub>CO<sub>3</sub> decomposes on heating (Li<sub>2</sub>O + CO<sub>2</sub>); LiNO<sub>3</sub> gives NO<sub>2</sub> + O<sub>2</sub> — unlike other alkali salts. Li resembles Mg (<b>diagonal relationship</b>).</li></ul>\n<p><b>Uses</b>: Cs (and K) — photoelectric cells; liquid Na — coolant in fast breeder reactors; KO<sub>2</sub> — oxygen source in breathing equipment (mountaineers, submarines, space).</p>",
+   "formulas": [
+    [
+     "Reaction with water",
+     "2\\text{M}+2\\text{H}_2\\text{O}\\to2\\text{MOH}+\\text{H}_2"
+    ],
+    [
+     "Oxides formed in air",
+     "\\text{Li}_2\\text{O},\\ \\text{Na}_2\\text{O}_2,\\ \\text{KO}_2"
+    ],
+    [
+     "Superoxide as O₂ source",
+     "4\\text{KO}_2+2\\text{CO}_2\\to2\\text{K}_2\\text{CO}_3+3\\text{O}_2"
+    ]
+   ],
+   "tip": "Li → oxide, Na → peroxide, K/Rb/Cs → superoxide. Cs → photo-cells; liquid Na → reactor coolant; KO₂ → breathing kits.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2023 · 11 May (M)",
+     "q": "Which property is characteristic of the alkali metals?",
+     "o": [
+      "They form +2 ions",
+      "They are found free in nature",
+      "They are strong reducing agents",
+      "They have high ionisation enthalpies"
+     ],
+     "a": 2,
+     "exp": [
+      "Low ionisation enthalpy → they lose their ns¹ electron easily → strong reductants. They are too reactive to occur free."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (M) | MHT-CET 2021 · 24 Sep (E) | MHT-CET 2021 · 23 Sep (E)",
+     "q": "Which element is an alkali metal?",
+     "o": [
+      "Strontium",
+      "Rubidium",
+      "Gallium",
+      "Barium"
+     ],
+     "a": 1,
+     "exp": [
+      "Group 1: Li, Na, K, Rb, Cs, Fr. Ba, Sr are group 2; Ga is group 13."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (M)",
+     "q": "Which alkali metal has the smallest atomic size?",
+     "o": [
+      "Lithium",
+      "Caesium",
+      "Potassium",
+      "Sodium"
+     ],
+     "a": 0,
+     "exp": [
+      "Size increases down the group; Li (period 2) is the smallest."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (E)",
+     "q": "Which alkali metal and which alkaline-earth metal have the highest first ionisation enthalpies?",
+     "o": [
+      "Cs and Ba",
+      "Li and Be",
+      "Na and Mg",
+      "K and Ca"
+     ],
+     "a": 1,
+     "exp": [
+      "IE decreases down a group (bigger atoms hold the outer electron less tightly).",
+      "The top members Li (group 1) and Be (group 2) have the highest IE."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (E)",
+     "q": "Which ion with +1 oxidation state has the largest ionic radius?",
+     "o": [
+      "Cs<sup>+</sup>",
+      "Li<sup>+</sup>",
+      "Na<sup>+</sup>",
+      "K<sup>+</sup>"
+     ],
+     "a": 0,
+     "exp": [
+      "Ionic radius increases down group 1: Li⁺ < Na⁺ < K⁺ < Rb⁺ < Cs⁺."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (E)",
+     "q": "Which element rapidly loses its lustre and tarnishes in air?",
+     "o": [
+      "Potassium",
+      "Beryllium",
+      "Barium",
+      "Magnesium"
+     ],
+     "a": 0,
+     "exp": [
+      "Alkali metals react quickly with O₂ and moisture, so the freshly cut shiny surface dulls at once. Be and Mg are protected by oxide films."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (M)",
+     "q": "Which element forms a peroxide on burning in oxygen?",
+     "o": [
+      "Li",
+      "K",
+      "Na",
+      "Mg"
+     ],
+     "a": 2,
+     "exp": [
+      "2Na + O₂ → Na₂O₂ (sodium peroxide). Li gives Li₂O; K gives KO₂; Mg gives MgO."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (M) | MHT-CET 2025 · 21 Apr (E)",
+     "q": "Which elements form superoxides on burning in air?",
+     "o": [
+      "Li only",
+      "K, Rb and Cs",
+      "Li and Na",
+      "Be and Mg"
+     ],
+     "a": 1,
+     "exp": [
+      "Large cations stabilise the large O₂⁻ ion: K + O₂ → KO₂ (also RbO₂, CsO₂)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 08 Aug (M) | MHT-CET 2020 · 15 Oct (M)",
+     "q": "Which substance is used in breathing equipment for mountaineers and in submarines as a source of oxygen?",
+     "o": [
+      "KO<sub>2</sub>",
+      "MgO",
+      "Na<sub>2</sub>O",
+      "CaO"
+     ],
+     "a": 0,
+     "exp": [
+      "Potassium superoxide absorbs exhaled CO₂ and releases O₂: 4KO₂ + 2CO₂ → 2K₂CO₃ + 3O₂."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (E) | MHT-CET 2024 · 04 May (M)",
+     "q": "Alkali (and alkaline-earth) metals dissolve in liquid ammonia to give a solution of colour",
+     "o": [
+      "deep blue",
+      "green",
+      "deep red",
+      "colourless"
+     ],
+     "a": 0,
+     "exp": [
+      "M + (x + y)NH₃ → [M(NH₃)ₓ]⁺ + [e(NH₃)ᵧ]⁻. The ammoniated electron absorbs red light → blue colour; the solution conducts and is paramagnetic."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (M) | MHT-CET 2024 · 02 May (M) | MHT-CET 2022 · 11 Aug (M) | MHT-CET 2020 · 14 Oct (M)",
+     "q": "Which element is used in photoelectric cells?",
+     "o": [
+      "Lithium",
+      "Caesium",
+      "Sodium",
+      "Beryllium"
+     ],
+     "a": 1,
+     "exp": [
+      "Cs has the lowest ionisation enthalpy, so even visible light ejects its electrons. Cs is also used in atomic clocks."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 19 Oct (M)",
+     "q": "Which alkali metal (in liquid form) is used as a coolant in fast breeder nuclear reactors?",
+     "o": [
+      "Sodium",
+      "Caesium",
+      "Rubidium",
+      "Lithium"
+     ],
+     "a": 0,
+     "exp": [
+      "Liquid sodium has high heat capacity and conductivity and a wide liquid range."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E)",
+     "q": "The general formula of an alkali metal halide is (M = metal, X = halogen)",
+     "o": [
+      "MX",
+      "MX<sub>2</sub>",
+      "MX<sub>3</sub>",
+      "M<sub>2</sub>X"
+     ],
+     "a": 0,
+     "exp": [
+      "Alkali metals are +1 and halides −1 → MX (NaCl, KBr)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (E)",
+     "q": "Which metal chloride has no water of crystallisation?",
+     "o": [
+      "CaCl<sub>2</sub>",
+      "LiCl",
+      "MgCl<sub>2</sub>",
+      "NaCl"
+     ],
+     "a": 3,
+     "exp": [
+      "Small, highly hydrated cations (Li⁺, Mg²⁺, Ca²⁺) form hydrated chlorides (LiCl·2H₂O, MgCl₂·6H₂O, CaCl₂·6H₂O).",
+      "NaCl crystallises anhydrous."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 20 Sep (M) | MHT-CET 2020 · 13 Oct (M)",
+     "q": "The number of water molecules in crystalline lithium chloride is",
+     "o": [
+      "6",
+      "2 (LiCl·2H<sub>2</sub>O)",
+      "1",
+      "0"
+     ],
+     "a": 1,
+     "exp": [
+      "Li⁺ is small and strongly hydrated → LiCl·2H₂O. Other alkali chlorides are anhydrous."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "On heating, lithium carbonate decomposes to give",
+     "o": [
+      "Li and CO<sub>2</sub>",
+      "Li<sub>2</sub>O and CO<sub>2</sub>",
+      "LiOH and CO",
+      "It does not decompose"
+     ],
+     "a": 1,
+     "exp": [
+      "Li₂CO₃ → Li₂O + CO₂ (small Li⁺ polarises the carbonate). Other alkali carbonates are stable to heat."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "Which nitrate gives an oxide of nitrogen (NO<sub>2</sub>) on heating?",
+     "o": [
+      "KNO<sub>3</sub>",
+      "NaNO<sub>3</sub>",
+      "LiNO<sub>3</sub>",
+      "CsNO<sub>3</sub>"
+     ],
+     "a": 2,
+     "exp": [
+      "4LiNO₃ → 2Li₂O + 4NO₂ + O₂ (like Mg(NO₃)₂ — diagonal relationship).",
+      "Other alkali nitrates give nitrite + O₂: 2NaNO₃ → 2NaNO₂ + O₂."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "Which element resembles lithium in its properties?",
+     "o": [
+      "Beryllium",
+      "Sodium",
+      "Magnesium",
+      "Aluminium"
+     ],
+     "a": 2,
+     "exp": [
+      "Li and Mg are diagonally related (similar size and charge density): both form nitrides, normal oxides, decomposable carbonates and nitrates."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "Which of the following elements is radioactive?",
+     "o": [
+      "Barium",
+      "Caesium",
+      "Francium",
+      "Rubidium"
+     ],
+     "a": 2,
+     "exp": [
+      "Francium (group 1) is radioactive with a very short half-life. (Radium is the radioactive member of group 2.)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "alkaline-earth",
+   "title": "Alkaline Earth Metals (Group 2): Trends, Reactions & Be Anomaly",
+   "notes": "<p>Be, Mg, Ca, Sr, Ba, Ra (radioactive). Configuration ns<sup>2</sup>, ON <b>+2</b>. Smaller and harder than group 1; higher IE.</p>\n<ul><li><b>With water</b>: Be does <b>not</b> react even when heated; Mg reacts with hot water/steam; Ca, Sr, Ba react with cold water. Reactivity: Be &lt; Mg &lt; Ca &lt; Sr &lt; Ba.</li>\n<li><b>Mg burns in air</b> with a dazzling light giving MgO and Mg<sub>3</sub>N<sub>2</sub>.</li>\n<li>BeO and Be(OH)<sub>2</sub> are <b>amphoteric</b> (BeO + 2HCl → BeCl<sub>2</sub> + H<sub>2</sub>O; BeO + 2NaOH → Na<sub>2</sub>BeO<sub>2</sub> + H<sub>2</sub>O). Others (MgO, CaO, BaO) are basic.</li>\n<li>Carbonates decompose on heating (MCO<sub>3</sub> → MO + CO<sub>2</sub>); stability increases down the group, so <b>BeCO<sub>3</sub> decomposes most easily</b>.</li>\n<li><b>Be shows diagonal relationship with Al</b> (amphoteric oxides, covalent chlorides).</li>\n<li>Mg<sup>2+</sup> is the central metal ion of <b>chlorophyll</b>. Be is used as a moderator/reflector in nuclear reactors.</li>\n<li>Ores: barytes = BaSO<sub>4</sub>; apatite = Ca<sub>5</sub>(PO<sub>4</sub>)<sub>3</sub>F (Ca, P, O, F).</li></ul>",
+   "formulas": [
+    [
+     "Thermal decomposition of carbonates",
+     "\\text{MCO}_3\\xrightarrow{\\Delta}\\text{MO}+\\text{CO}_2"
+    ],
+    [
+     "Mg burning in air",
+     "2\\text{Mg}+\\text{O}_2\\to2\\text{MgO};\\quad3\\text{Mg}+\\text{N}_2\\to\\text{Mg}_3\\text{N}_2"
+    ]
+   ],
+   "tip": "Beryllium is the odd one: no reaction with water, amphoteric BeO, covalent BeCl₂, diagonal with Al.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2023 · 14 May (M) | MHT-CET 2023 · 13 May (M) | MHT-CET 2023 · 13 May (E) | MHT-CET 2023 · 11 May (E)",
+     "q": "Which statement is true for the group 2 elements?",
+     "o": [
+      "They show the +1 oxidation state",
+      "They are more reactive than group 1 metals",
+      "They have ns<sup>1</sup> configuration",
+      "They have ns<sup>2</sup> configuration and show the +2 oxidation state"
+     ],
+     "a": 3,
+     "exp": [
+      "Alkaline-earth metals lose both ns² electrons → M²⁺. They are less reactive than group 1 metals of the same period."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M)",
+     "q": "Which element is in group 2 and the sixth period?",
+     "o": [
+      "Radium",
+      "Barium",
+      "Strontium",
+      "Caesium"
+     ],
+     "a": 1,
+     "exp": [
+      "Group 2 periods: Be (2), Mg (3), Ca (4), Sr (5), Ba (6), Ra (7)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (M) | MHT-CET 2024 · 09 May (E) | MHT-CET 2024 · 03 May (E) | MHT-CET 2022 · 11 Aug (E) | MHT-CET 2022 · 10 Aug (E) | MHT-CET 2021 · 23 Sep (M)",
+     "q": "Which group 2 element does NOT react with water (cold or hot) to form a hydroxide and hydrogen?",
+     "o": [
+      "Beryllium",
+      "Calcium",
+      "Barium",
+      "Strontium"
+     ],
+     "a": 0,
+     "exp": [
+      "Be has a protective oxide film and high ionisation enthalpy, so it does not react with water even on heating."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 15 Oct (E)",
+     "q": "The increasing order of reactivity of alkaline-earth metals with water is",
+     "o": [
+      "Mg < Be < Ca < Ba < Sr",
+      "Be < Mg < Ca < Sr < Ba",
+      "Ca < Mg < Be < Sr < Ba",
+      "Ba < Sr < Ca < Mg < Be"
+     ],
+     "a": 1,
+     "exp": [
+      "Reactivity rises down the group as ionisation enthalpy falls."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (M)",
+     "q": "When magnesium burns in air, the products are",
+     "o": [
+      "Mg(OH)<sub>2</sub> and H<sub>2</sub>",
+      "MgO and Mg<sub>3</sub>N<sub>2</sub>",
+      "MgO only",
+      "MgO<sub>2</sub>"
+     ],
+     "a": 1,
+     "exp": [
+      "Mg reacts with both O₂ and N₂ of air: MgO and magnesium nitride Mg₃N₂."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "Which hydroxide is amphoteric?",
+     "o": [
+      "Ca(OH)<sub>2</sub>",
+      "Be(OH)<sub>2</sub>",
+      "Ba(OH)<sub>2</sub>",
+      "Mg(OH)<sub>2</sub>"
+     ],
+     "a": 1,
+     "exp": [
+      "Be(OH)₂ dissolves in acids (→ Be²⁺) and in alkalis (→ [Be(OH)₄]²⁻). The others are basic."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (E)",
+     "q": "Beryllium oxide is treated separately with aqueous HCl and aqueous NaOH. The products are",
+     "o": [
+      "BeCl<sub>2</sub> only; no reaction with NaOH",
+      "Be(OH)<sub>2</sub> in both",
+      "No reaction with either",
+      "BeCl<sub>2</sub> and Na<sub>2</sub>BeO<sub>2</sub>"
+     ],
+     "a": 3,
+     "exp": [
+      "BeO is amphoteric: BeO + 2HCl → BeCl₂ + H₂O; BeO + 2NaOH → Na₂BeO₂ (sodium beryllate) + H₂O."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (E)",
+     "q": "Which oxide is basic?",
+     "o": [
+      "Al<sub>2</sub>O<sub>3</sub>",
+      "BeO",
+      "BaO",
+      "ZnO"
+     ],
+     "a": 2,
+     "exp": [
+      "BaO + H₂O → Ba(OH)₂ (strong base). BeO, Al₂O₃ and ZnO are amphoteric."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (E) | MHT-CET 2023 · 12 May (M) | MHT-CET 2023 · 09 May (E)",
+     "q": "Beryllium shows a diagonal relationship with",
+     "o": [
+      "lithium",
+      "magnesium",
+      "boron",
+      "aluminium"
+     ],
+     "a": 3,
+     "exp": [
+      "Be (group 2, period 2) and Al (group 13, period 3) have similar charge-to-radius ratio → both have amphoteric oxides, covalent chlorides, are rendered passive by HNO₃."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (E)",
+     "q": "Which alkaline-earth carbonate decomposes most easily on heating?",
+     "o": [
+      "BaCO<sub>3</sub>",
+      "MgCO<sub>3</sub>",
+      "BeCO<sub>3</sub>",
+      "CaCO<sub>3</sub>"
+     ],
+     "a": 2,
+     "exp": [
+      "The small Be²⁺ ion strongly polarises CO₃²⁻, making it easy to break into BeO + CO₂.",
+      "Thermal stability increases down the group."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (M)",
+     "q": "Which cation is present in chlorophyll?",
+     "o": [
+      "Co<sup>3+</sup>",
+      "Ca<sup>2+</sup>",
+      "Mg<sup>2+</sup>",
+      "Fe<sup>2+</sup>"
+     ],
+     "a": 2,
+     "exp": [
+      "Chlorophyll is a porphyrin complex of magnesium. (Haemoglobin contains Fe²⁺.)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 05 Aug (M)",
+     "q": "Which element is used as a moderator (and reflector) in nuclear reactors?",
+     "o": [
+      "Beryllium",
+      "Sodium",
+      "Barium",
+      "Caesium"
+     ],
+     "a": 0,
+     "exp": [
+      "Be has a low neutron-absorption cross-section and slows down neutrons well."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 09 May (E)",
+     "q": "The elements present in barytes are",
+     "o": [
+      "Ca, S and O",
+      "Ba, S and O",
+      "Ba, Cl and O",
+      "Ba, C and O"
+     ],
+     "a": 1,
+     "exp": [
+      "Barytes = barium sulphate, BaSO₄."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (M)",
+     "q": "Which set of elements is present in apatite?",
+     "o": [
+      "Ca, C and O",
+      "Ba, S and O",
+      "Mg, Si and O",
+      "Ca, P, O and F"
+     ],
+     "a": 3,
+     "exp": [
+      "Fluorapatite: Ca₅(PO₄)₃F — the mineral of bones and teeth."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 09 May (M) | MHT-CET 2021 · 21 Sep (M) | MHT-CET 2021 · 21 Sep (E)",
+     "q": "Which statement about alkaline-earth metals is NOT true?",
+     "o": [
+      "They are more reactive than the alkali metals of the same period",
+      "Their hydroxides are less basic than alkali hydroxides",
+      "They show +2 oxidation state",
+      "Beryllium shows anomalous behaviour"
+     ],
+     "a": 0,
+     "exp": [
+      "Group 2 atoms are smaller with higher ionisation enthalpies, so they are LESS reactive than group 1 metals."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "compounds",
+   "title": "Important s-Block Compounds: NaOH, Na₂CO₃ (Solvay), Lime, Bleaching Powder, BaSO₄",
+   "notes": "<ul><li><b>NaOH</b>: white, deliquescent, strong base, made by electrolysis of brine (Castner–Kellner).</li>\n<li><b>Na<sub>2</sub>CO<sub>3</sub> — Solvay process</b>: brine is saturated with <b>NH<sub>3</sub></b>, then <b>CO<sub>2</sub></b> is passed → NaHCO<sub>3</sub> precipitates → heated to Na<sub>2</sub>CO<sub>3</sub>. NH<sub>3</sub> is recovered from NH<sub>4</sub>Cl by <b>slaked lime</b>; by-product <b>CaCl<sub>2</sub></b>.</li>\n<li><b>NaHCO<sub>3</sub></b> (baking soda) is used in fire extinguishers and as an antacid.</li>\n<li><b>Quicklime</b> CaO is made by heating limestone (CaCO<sub>3</sub>). CaO + H<sub>2</sub>O → Ca(OH)<sub>2</sub> (slaked lime). CO<sub>2</sub> through lime water → CaCO<sub>3</sub> (milky); excess CO<sub>2</sub> → soluble Ca(HCO<sub>3</sub>)<sub>2</sub>.</li>\n<li><b>Bleaching powder</b>: Cl<sub>2</sub> + dry slaked lime → CaOCl<sub>2</sub>. Cl<sub>2</sub> + hot conc. NaOH → NaCl + NaClO<sub>3</sub> + H<sub>2</sub>O.</li>\n<li><b>BaSO<sub>4</sub></b> (“barium meal”) is insoluble and opaque to X-rays — used for X-ray imaging of the gut.</li></ul>",
+   "formulas": [
+    [
+     "Solvay process",
+     "\\text{NaCl}+\\text{NH}_3+\\text{CO}_2+\\text{H}_2\\text{O}\\to\\text{NaHCO}_3\\downarrow+\\text{NH}_4\\text{Cl}"
+    ],
+    [
+     "Ammonia recovery",
+     "2\\text{NH}_4\\text{Cl}+\\text{Ca(OH)}_2\\to2\\text{NH}_3+\\text{CaCl}_2+2\\text{H}_2\\text{O}"
+    ],
+    [
+     "Bleaching powder",
+     "\\text{Ca(OH)}_2+\\text{Cl}_2\\to\\text{CaOCl}_2+\\text{H}_2\\text{O}"
+    ],
+    [
+     "Chlorine with hot conc. alkali",
+     "3\\text{Cl}_2+6\\text{NaOH}\\to5\\text{NaCl}+\\text{NaClO}_3+3\\text{H}_2\\text{O}"
+    ]
+   ],
+   "tip": "Solvay: NH₃ + CO₂ through brine → NaHCO₃; by-product CaCl₂. BaSO₄ = barium meal.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 13 May (E) | MHT-CET 2024 · 02 May (E)",
+     "q": "Which compound is used as a ‘barium meal’ for X-ray examination of the intestines?",
+     "o": [
+      "BaSO<sub>4</sub>",
+      "Ba(NO<sub>3</sub>)<sub>2</sub>",
+      "BaCO<sub>3</sub>",
+      "BaCl<sub>2</sub>"
+     ],
+     "a": 0,
+     "exp": [
+      "BaSO₄ is insoluble (so not poisonous) and absorbs X-rays, outlining the gut. Soluble barium salts are toxic."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E)",
+     "q": "Which statement about sodium hydroxide is FALSE?",
+     "o": [
+      "It is a white crystalline solid",
+      "It is a strong base",
+      "It is not deliquescent",
+      "It is made by electrolysis of brine"
+     ],
+     "a": 2,
+     "exp": [
+      "NaOH is deliquescent — it absorbs moisture from air and dissolves in it."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 12 Oct (M)",
+     "q": "In the Solvay process, which gases are passed through brine?",
+     "o": [
+      "Cl<sub>2</sub> and H<sub>2</sub>",
+      "SO<sub>2</sub> and O<sub>2</sub>",
+      "CO<sub>2</sub> only",
+      "NH<sub>3</sub> first, then CO<sub>2</sub>"
+     ],
+     "a": 3,
+     "exp": [
+      "Brine is saturated with ammonia, then carbonated with CO₂ → NaHCO₃ precipitates."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (M)",
+     "q": "The by-product of the Solvay process is",
+     "o": [
+      "NaHCO<sub>3</sub>",
+      "CaCO<sub>3</sub>",
+      "NH<sub>4</sub>Cl",
+      "CaCl<sub>2</sub>"
+     ],
+     "a": 3,
+     "exp": [
+      "NH₄Cl is treated with Ca(OH)₂ to recover NH₃; CaCl₂ is left as the by-product."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (M)",
+     "q": "In the Solvay process, what is recovered when ammonium chloride is treated with slaked lime?",
+     "o": [
+      "NaCl",
+      "Cl<sub>2</sub>",
+      "CO<sub>2</sub>",
+      "NH<sub>3</sub>"
+     ],
+     "a": 3,
+     "exp": [
+      "2NH₄Cl + Ca(OH)₂ → 2NH₃ + CaCl₂ + 2H₂O — ammonia is reused."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (E)",
+     "q": "Which compound is used in fire extinguishers?",
+     "o": [
+      "CaCl<sub>2</sub>",
+      "KO<sub>2</sub>",
+      "NaHCO<sub>3</sub>",
+      "NaCl"
+     ],
+     "a": 2,
+     "exp": [
+      "Sodium bicarbonate releases CO₂ (with acid or heat), which smothers the fire."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (E)",
+     "q": "Quicklime is prepared by heating",
+     "o": [
+      "CaCl<sub>2</sub>",
+      "Ca(OH)<sub>2</sub>",
+      "CaSO<sub>4</sub>",
+      "CaCO<sub>3</sub> (limestone)"
+     ],
+     "a": 3,
+     "exp": [
+      "CaCO₃ → CaO + CO₂ (at about 1070–1270 K in a lime kiln)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 10 May (E)",
+     "q": "When CO<sub>2</sub> is bubbled (in limited amount) through lime water, the compound formed is",
+     "o": [
+      "Ca(HCO<sub>3</sub>)<sub>2</sub>",
+      "CaCO<sub>3</sub>",
+      "CaO",
+      "CaC<sub>2</sub>"
+     ],
+     "a": 1,
+     "exp": [
+      "Ca(OH)₂ + CO₂ → CaCO₃↓ + H₂O (milkiness).",
+      "With excess CO₂ the milkiness disappears: CaCO₃ + CO₂ + H₂O → Ca(HCO₃)₂."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "Chlorine reacts with dry slaked lime to give",
+     "o": [
+      "Ca(ClO<sub>3</sub>)<sub>2</sub>",
+      "CaO",
+      "CaCl<sub>2</sub> only",
+      "bleaching powder, CaOCl<sub>2</sub>"
+     ],
+     "a": 3,
+     "exp": [
+      "Ca(OH)₂ + Cl₂ → CaOCl₂ + H₂O."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 11 Aug (E)",
+     "q": "Chlorine reacts with hot, concentrated NaOH to give",
+     "o": [
+      "NaCl and NaOCl",
+      "NaCl and NaClO<sub>3</sub>",
+      "NaClO<sub>4</sub> only",
+      "NaCl and H<sub>2</sub>"
+     ],
+     "a": 1,
+     "exp": [
+      "3Cl₂ + 6NaOH (hot, conc.) → 5NaCl + NaClO₃ + 3H₂O (disproportionation).",
+      "With cold dilute NaOH: NaCl + NaOCl."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1011 @@
+{
+ "chapter": "Adsorption and Colloids",
+ "math": true,
+ "total": 64,
+ "topics": [
+  {
+   "id": "adsorption",
+   "title": "Adsorption: Physisorption vs Chemisorption",
+   "notes": "<p><b>Adsorption</b> = molecules collect only on the <b>surface</b> of a solid (charcoal adsorbs gases). <b>Absorption</b> = uniform spreading through the bulk (water in a sponge). When both happen together it is <b>sorption</b> (chalk dipped in ink: dye stays on the surface, solvent soaks in).</p>\n<p>Adsorption is <b>exothermic</b> (ΔH &lt; 0) and the gas loses freedom (ΔS &lt; 0); it is spontaneous only because ΔG = ΔH − TΔS &lt; 0.</p>\n<table><tr><th>Physisorption</th><th>Chemisorption</th></tr>\n<tr><td>van der Waals forces</td><td>chemical (covalent/ionic) bonds</td></tr>\n<tr><td>low enthalpy, 20–40 kJ mol<sup>−1</sup></td><td>high enthalpy, 80–240 kJ mol<sup>−1</sup></td></tr>\n<tr><td>reversible, not specific, multilayer</td><td>irreversible, highly specific, monolayer</td></tr>\n<tr><td>decreases as temperature rises; favoured at low T</td><td>needs activation energy; first rises then falls with T</td></tr></table>\n<p>Example of chemisorption: O<sub>2</sub> on tungsten forms a surface layer of WO<sub>3</sub>; H<sub>2</sub> on nickel.</p>",
+   "formulas": [
+    [
+     "Spontaneous adsorption",
+     "\\Delta G=\\Delta H-T\\Delta S<0,\\ \\ \\Delta H<0,\\ \\Delta S<0"
+    ]
+   ],
+   "tip": "Physisorption: weak, reversible, multilayer, low T. Chemisorption: bonds, irreversible, monolayer, specific.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 13 May (M) | MHT-CET 2025 · 19 Apr (E) | MHT-CET 2022 · 06 Aug (E)",
+     "q": "When adsorption and absorption take place together, the process is called",
+     "o": [
+      "occlusion",
+      "desorption",
+      "chemisorption",
+      "sorption"
+     ],
+     "a": 3,
+     "exp": [
+      "Example: chalk stick dipped in ink — colour is adsorbed on the surface while the solvent is absorbed inside."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (E)",
+     "q": "Which statement about ABSORPTION is NOT true?",
+     "o": [
+      "It is a surface phenomenon",
+      "Water soaked by a sponge is an example",
+      "The substance is uniformly distributed throughout the bulk",
+      "It occurs at a uniform rate"
+     ],
+     "a": 0,
+     "exp": [
+      "Absorption is a bulk phenomenon. Adsorption is the surface phenomenon."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (M)",
+     "q": "Which is correct for the spontaneous adsorption of a gas on a solid?",
+     "o": [
+      "ΔH = 0, ΔS < 0 and ΔG < 0",
+      "ΔH > 0, ΔS > 0 and ΔG < 0",
+      "ΔH < 0, ΔS < 0 and ΔG < 0",
+      "ΔH < 0, ΔS > 0 and ΔG > 0"
+     ],
+     "a": 2,
+     "exp": [
+      "Gas molecules become restricted on the surface → ΔS negative.",
+      "For ΔG to be negative, ΔH must be negative enough → adsorption is exothermic."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (E)",
+     "q": "Which force is responsible for physisorption?",
+     "o": [
+      "covalent bonds",
+      "van der Waals forces",
+      "ionic bonds",
+      "metallic bonds"
+     ],
+     "a": 1,
+     "exp": [
+      "Physical adsorption involves weak intermolecular (van der Waals) attractions."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (M) | MHT-CET 2026 · 11 Apr (M) | MHT-CET 2021 · 21 Sep (M)",
+     "q": "Which statement is correct for physisorption?",
+     "o": [
+      "It involves formation of covalent bonds",
+      "It is reversible and not specific",
+      "Its enthalpy is 80–240 kJ mol<sup>−1</sup>",
+      "It is favoured by high temperature"
+     ],
+     "a": 1,
+     "exp": [
+      "Weak van der Waals forces → easily reversed, any gas on any surface, low enthalpy (20–40 kJ mol⁻¹), favoured at LOW temperature."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 11 May (M)",
+     "q": "Which is an example of physisorption?",
+     "o": [
+      "Adsorption of CO on hot iron",
+      "Adsorption of N<sub>2</sub> on charcoal at low temperature",
+      "O<sub>2</sub> on tungsten forming WO<sub>3</sub>",
+      "Adsorption of H<sub>2</sub> on nickel to form a hydride layer"
+     ],
+     "a": 1,
+     "exp": [
+      "Gases on charcoal at low temperature are held by van der Waals forces — reversible physisorption.",
+      "The other three form chemical bonds (chemisorption)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 05 May (E) | MHT-CET 2022 · 07 Aug (M)",
+     "q": "Which is NOT a characteristic of chemisorption?",
+     "o": [
+      "It is highly specific",
+      "It forms multimolecular layers",
+      "It has a high enthalpy of adsorption",
+      "It is irreversible"
+     ],
+     "a": 1,
+     "exp": [
+      "Chemisorption forms only a monolayer (each surface site bonds one molecule). Multilayers occur in physisorption."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 22 Sep (M)",
+     "q": "Which statement is TRUE for chemisorption?",
+     "o": [
+      "It is not specific",
+      "It requires activation energy",
+      "It decreases continuously with rise in temperature",
+      "It is due to van der Waals forces"
+     ],
+     "a": 1,
+     "exp": [
+      "Bond formation needs activation energy, so chemisorption first increases with temperature, then decreases."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (E)",
+     "q": "When oxygen is chemisorbed on tungsten, the compound formed on the surface is",
+     "o": [
+      "W<sub>2</sub>O<sub>5</sub>",
+      "WO<sub>3</sub>",
+      "WO<sub>4</sub>",
+      "WO"
+     ],
+     "a": 1,
+     "exp": [
+      "Chemisorption of O₂ on W forms a surface layer of tungsten(VI) oxide, WO₃."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 May (M) | MHT-CET 2023 · 13 May (M) | MHT-CET 2022 · 11 Aug (E) | MHT-CET 2022 · 10 Aug (E) | MHT-CET 2021 · 23 Sep (E)",
+     "q": "Which statement about adsorption is FALSE?",
+     "o": [
+      "Adsorption decreases the surface energy of the adsorbent",
+      "Adsorption is an endothermic process",
+      "Finely divided adsorbents adsorb more",
+      "Adsorption is a surface phenomenon"
+     ],
+     "a": 1,
+     "exp": [
+      "Adsorption always releases heat (exothermic), because residual surface forces are satisfied and surface energy falls."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "factors",
+   "title": "Factors Affecting Adsorption & Freundlich Isotherm",
+   "notes": "<ul><li><b>Nature of gas</b>: gases with higher critical temperature (easily liquefied) are adsorbed more: SO<sub>2</sub> &gt; NH<sub>3</sub> &gt; CO<sub>2</sub> &gt; CH<sub>4</sub> &gt; N<sub>2</sub> &gt; H<sub>2</sub>.</li>\n<li><b>Surface area</b>: finely divided, porous adsorbents (activated charcoal, silica gel) adsorb more.</li>\n<li><b>Pressure</b>: adsorption increases with pressure and then reaches saturation.</li>\n<li><b>Temperature</b>: physisorption falls as temperature rises (exothermic, Le Chatelier) — extent of adsorption is inversely related to temperature.</li></ul>\n<p><b>Freundlich adsorption isotherm</b>: $\\dfrac xm=kP^{1/n}$ (n &gt; 1). Taking logs: $\\log\\dfrac xm=\\log k+\\dfrac1n\\log P$. Plot of log(x/m) vs log P is a straight line with <b>slope 1/n</b> and <b>intercept log k</b>.</p>",
+   "formulas": [
+    [
+     "Freundlich isotherm (x = mass adsorbed, m = mass of adsorbent)",
+     "\\dfrac{x}{m}=kP^{1/n}"
+    ],
+    [
+     "Log form",
+     "\\log\\dfrac xm=\\log k+\\dfrac1n\\log P"
+    ]
+   ],
+   "tip": "Freundlich: slope = 1/n, intercept = log k. Easily liquefied gases (high T_c) are adsorbed most.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (E) | MHT-CET 2020 · 13 Oct (M)",
+     "q": "Freundlich’s adsorption isotherm is represented as",
+     "o": [
+      "$\\dfrac{x}{m}=kP^{1/n}$",
+      "$x\\,m=kP$",
+      "$\\dfrac{x}{m}=\\dfrac{k}{P}$",
+      "$\\dfrac{x}{m}=kP^{n}$ with n < 1"
+     ],
+     "a": 0,
+     "exp": [
+      "Extent of adsorption x/m rises with pressure as P^(1/n), where n > 1."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (M)",
+     "q": "In the Freundlich plot of log(x/m) against log P, the slope equals",
+     "o": [
+      "log k",
+      "n",
+      "1/n",
+      "k"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\log\\dfrac xm=\\log k+\\dfrac1n\\log P$ → y = c + mx form with slope 1/n."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 23 Sep (M)",
+     "q": "In the Freundlich plot of log(x/m) against log P, the intercept on the y-axis equals",
+     "o": [
+      "n",
+      "1/n",
+      "log k",
+      "k"
+     ],
+     "a": 2,
+     "exp": [
+      "At log P = 0, log(x/m) = log k."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 08 Aug (E)",
+     "q": "For adsorption of a gas at constant temperature, the extent of adsorption with increase in pressure",
+     "o": [
+      "increases without limit",
+      "remains constant",
+      "decreases continuously",
+      "increases and then becomes constant (saturation)"
+     ],
+     "a": 3,
+     "exp": [
+      "As P rises more sites fill; once the surface is covered, extent reaches a limit."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (M)",
+     "q": "For physical adsorption, which factor is inversely related to the extent of adsorption?",
+     "o": [
+      "Temperature",
+      "Pressure",
+      "Surface area of adsorbent",
+      "Critical temperature of the gas"
+     ],
+     "a": 0,
+     "exp": [
+      "Adsorption is exothermic, so raising temperature lowers adsorption (Le Chatelier)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M)",
+     "q": "On a graph of extent of adsorption against temperature at constant pressure (physisorption), the maximum adsorption occurs at",
+     "o": [
+      "the same at all temperatures",
+      "the highest temperature",
+      "an intermediate temperature",
+      "the lowest temperature"
+     ],
+     "a": 3,
+     "exp": [
+      "Physisorption decreases steadily with temperature, so it is largest at the lowest temperature shown."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (E) | MHT-CET 2025 · 20 Apr (E) | MHT-CET 2023 · 14 May (E) | MHT-CET 2021 · 21 Sep (E)",
+     "q": "Under the same conditions, which gas is adsorbed most by the same mass of charcoal?",
+     "o": [
+      "N<sub>2</sub>",
+      "H<sub>2</sub>",
+      "SO<sub>2</sub>",
+      "CH<sub>4</sub>"
+     ],
+     "a": 2,
+     "exp": [
+      "More easily liquefiable gases (higher critical temperature, stronger van der Waals forces) are adsorbed more.",
+      "T_c: SO₂ 430 K ≫ CH₄ 190 K > N₂ 126 K > H₂ 33 K."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (M)",
+     "q": "Under the same temperature and pressure, which gas is least adsorbed on activated charcoal?",
+     "o": [
+      "NH<sub>3</sub>",
+      "SO<sub>2</sub>",
+      "CO<sub>2</sub>",
+      "H<sub>2</sub>"
+     ],
+     "a": 3,
+     "exp": [
+      "H₂ has the lowest critical temperature (≈ 33 K) and the weakest attractions → least adsorbed."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (E)",
+     "q": "In the titration of NaCl with AgNO<sub>3</sub> using fluorescein as an adsorption indicator, at the end point",
+     "o": [
+      "the precipitate turns pink as the dye is adsorbed on it",
+      "the solution turns blue",
+      "the precipitate becomes colourless",
+      "the solution turns yellow-green and the precipitate dissolves"
+     ],
+     "a": 0,
+     "exp": [
+      "After all Cl⁻ is used, excess Ag⁺ is adsorbed on AgCl, making it positive; the fluorescein anion is then adsorbed and the precipitate becomes pink/red."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "catalysis",
+   "title": "Catalysis: Homogeneous, Heterogeneous, Promoters & Inhibitors",
+   "notes": "<p>A <b>catalyst</b> changes the rate of a reaction without being used up. It lowers activation energy, does not change ΔH or the equilibrium position (it only helps reach equilibrium faster), and is often specific. A small amount is enough.</p>\n<ul><li><b>Homogeneous</b>: catalyst in the same phase (NO in the lead-chamber process).</li>\n<li><b>Heterogeneous</b>: different phase, usually a solid surface — Haber process N<sub>2</sub> + 3H<sub>2</sub> → 2NH<sub>3</sub> on <b>Fe</b>; hydrogenation of oils on <b>Ni</b>; 2SO<sub>2</sub> + O<sub>2</sub> → 2SO<sub>3</sub> on V<sub>2</sub>O<sub>5</sub>/Pt; CO + Cl<sub>2</sub> → COCl<sub>2</sub> on charcoal.</li>\n<li><b>Promoter</b>: increases the catalyst’s activity (Mo, or K<sub>2</sub>O and Al<sub>2</sub>O<sub>3</sub>, with Fe in the Haber process).</li>\n<li><b>Negative catalyst / inhibitor</b>: slows a reaction — glycerol or acetanilide slows the decomposition of H<sub>2</sub>O<sub>2</sub>.</li>\n<li>MnO<sub>2</sub> catalyses the decomposition of KClO<sub>3</sub>.</li></ul>\n<p><b>Adsorption theory of heterogeneous catalysis</b>: (1) diffusion of reactants to the surface → (2) adsorption → (3) reaction on the surface → (4) desorption of products → (5) diffusion away.</p>",
+   "formulas": [
+    [
+     "Catalyst effect",
+     "E_a\\downarrow,\\ \\ \\Delta H\\ \\text{and}\\ K\\ \\text{unchanged}"
+    ]
+   ],
+   "tip": "Fe → Haber; Ni → hydrogenation; MnO₂ → KClO₃; charcoal → COCl₂; glycerol → slows H₂O₂ decomposition.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2020 · 12 Oct (M)",
+     "q": "Which statement about a catalyst is correct?",
+     "o": [
+      "It does not change the position of equilibrium",
+      "It is needed in large amounts",
+      "It changes the enthalpy of the reaction",
+      "It is consumed during the reaction"
+     ],
+     "a": 0,
+     "exp": [
+      "A catalyst speeds up both forward and backward reactions equally, so equilibrium is reached faster but not shifted."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (E)",
+     "q": "Which catalyst is used in Haber’s process for ammonia?",
+     "o": [
+      "Platinum (Pt)",
+      "Nickel (Ni)",
+      "Iron (Fe)",
+      "V<sub>2</sub>O<sub>5</sub>"
+     ],
+     "a": 2,
+     "exp": [
+      "N₂ + 3H₂ ⇌ 2NH₃ over finely divided iron, with molybdenum or K₂O/Al₂O₃ as promoters."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E)",
+     "q": "In Haber’s process, Al<sub>2</sub>O<sub>3</sub> (with K<sub>2</sub>O) added to the iron catalyst acts as a",
+     "o": [
+      "adsorbent",
+      "negative catalyst",
+      "poison",
+      "promoter"
+     ],
+     "a": 3,
+     "exp": [
+      "Promoters increase the activity and life of the Fe catalyst."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (E) | MHT-CET 2026 · 12 May (M)",
+     "q": "Which catalyst is used for the hydrogenation of vegetable oils?",
+     "o": [
+      "Nickel",
+      "Iron",
+      "Platinum black",
+      "Copper"
+     ],
+     "a": 0,
+     "exp": [
+      "Oil (liquid) + H₂ (gas) → vanaspati (solid fat) over finely divided Ni — heterogeneous catalysis."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (E) | MHT-CET 2025 · 26 Apr (E)",
+     "q": "In the decomposition of H<sub>2</sub>O<sub>2</sub>, glycerol acts as",
+     "o": [
+      "a positive catalyst",
+      "a negative catalyst (inhibitor)",
+      "a promoter",
+      "an autocatalyst"
+     ],
+     "a": 1,
+     "exp": [
+      "Glycerol slows down the decomposition 2H₂O₂ → 2H₂O + O₂, so it is added to stored H₂O₂."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (M)",
+     "q": "Which catalyst is used in the decomposition of potassium chlorate to give oxygen?",
+     "o": [
+      "MnO<sub>2</sub>",
+      "Ni",
+      "Fe",
+      "V<sub>2</sub>O<sub>5</sub>"
+     ],
+     "a": 0,
+     "exp": [
+      "2KClO₃ → 2KCl + 3O₂ goes fast at a lower temperature with MnO₂."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 08 Aug (E)",
+     "q": "Which conversion is carried out using charcoal as a catalyst?",
+     "o": [
+      "2SO<sub>2</sub> + O<sub>2</sub> → 2SO<sub>3</sub>",
+      "Oil + H<sub>2</sub> → fat",
+      "N<sub>2</sub> + 3H<sub>2</sub> → 2NH<sub>3</sub>",
+      "CO + Cl<sub>2</sub> → COCl<sub>2</sub>"
+     ],
+     "a": 3,
+     "exp": [
+      "Phosgene (carbonyl chloride) is made by passing CO and Cl₂ over activated charcoal."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (M) | MHT-CET 2024 · 02 May (M) | MHT-CET 2023 · 11 May (M)",
+     "q": "Which is an example of heterogeneous catalysis?",
+     "o": [
+      "N<sub>2</sub>(g) + 3H<sub>2</sub>(g) → 2NH<sub>3</sub>(g) over Fe(s)",
+      "Hydrolysis of ester with H<sup>+</sup>(aq)",
+      "2SO<sub>2</sub>(g) + O<sub>2</sub>(g) → 2SO<sub>3</sub>(g) with NO(g)",
+      "Inversion of cane sugar with H<sup>+</sup>(aq)"
+     ],
+     "a": 0,
+     "exp": [
+      "Gaseous reactants with a solid catalyst → different phases → heterogeneous.",
+      "The others have catalyst and reactants in the same phase (homogeneous)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 24 Sep (E)",
+     "q": "According to the adsorption theory, the first step in heterogeneous catalysis is",
+     "o": [
+      "diffusion of reactant molecules to the catalyst surface",
+      "desorption of products",
+      "reaction between adsorbed molecules",
+      "diffusion of products away from the surface"
+     ],
+     "a": 0,
+     "exp": [
+      "Order: diffusion of reactants to surface → adsorption → surface reaction → desorption → diffusion of products away."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "colloid-types",
+   "title": "Colloids: Size, Types of Dispersions & Classification",
+   "notes": "<p>Colloidal particles are between true solution and suspension: about <b>1 nm to 1000 nm</b>. A colloid has a <b>dispersed phase</b> spread in a <b>dispersion medium</b>.</p>\n<table><tr><th>Dispersed in medium</th><th>Name</th><th>Examples</th></tr>\n<tr><td>liquid in gas</td><td>aerosol</td><td>fog, mist, <b>cloud</b></td></tr><tr><td>solid in gas</td><td>aerosol</td><td>smoke, dust</td></tr>\n<tr><td>gas in liquid</td><td>foam</td><td><b>soap lather</b>, whipped cream</td></tr><tr><td>liquid in liquid</td><td>emulsion</td><td><b>milk</b>, hair cream</td></tr>\n<tr><td>solid in liquid</td><td>sol</td><td>paints, gold sol, starch in water</td></tr><tr><td>liquid in solid</td><td>gel</td><td><b>cheese</b>, butter, jellies</td></tr>\n<tr><td>gas in solid</td><td>solid foam</td><td>pumice, foam rubber</td></tr></table>\n<ul><li><b>Lyophilic</b> (solvent-loving): starch, gum, gelatin, proteins — form by simple mixing, reversible, stable.</li>\n<li><b>Lyophobic</b> (solvent-hating): metal sols, As<sub>2</sub>S<sub>3</sub>, Fe(OH)<sub>3</sub> — need special methods, irreversible, easily coagulated by electrolytes.</li>\n<li><b>Multimolecular</b>: many small atoms/molecules aggregate (gold sol, sulphur sol S<sub>8</sub>). <b>Macromolecular</b>: single giant molecules (starch, cellulose, proteins, rubber, nylon). <b>Associated</b> (micelles): soap/detergent ions with a hydrophilic head and hydrophobic tail cluster above the CMC.</li></ul>",
+   "formulas": [
+    [
+     "Colloidal size range",
+     "1\\ \\text{nm}<d<1000\\ \\text{nm}"
+    ]
+   ],
+   "tip": "Cloud/fog = aerosol; milk = emulsion; lather = foam; cheese = gel. Starch = macromolecular; gold sol = multimolecular; soap = associated.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2022 · 06 Aug (M)",
+     "q": "The particle size range of the colloidal state is about",
+     "o": [
+      "more than 1000 nm",
+      "less than 1 nm",
+      "0.01 nm to 0.1 nm",
+      "1 nm to 1000 nm"
+     ],
+     "a": 3,
+     "exp": [
+      "True solution < 1 nm < colloid < 1000 nm < suspension."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (E) | MHT-CET 2025 · 23 Apr (E)",
+     "q": "A cloud (or fog) is a colloid of",
+     "o": [
+      "gas dispersed in liquid (foam)",
+      "solid dispersed in gas",
+      "liquid dispersed in gas (aerosol)",
+      "liquid dispersed in liquid (emulsion)"
+     ],
+     "a": 2,
+     "exp": [
+      "Tiny water droplets (dispersed phase) in air (dispersion medium) → aerosol."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (M)",
+     "q": "In fog, the dispersed phase and dispersion medium are respectively",
+     "o": [
+      "solid and gas",
+      "liquid and gas",
+      "gas and liquid",
+      "liquid and liquid"
+     ],
+     "a": 1,
+     "exp": [
+      "Water droplets (liquid) dispersed in air (gas)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E) | MHT-CET 2024 · 09 May (M)",
+     "q": "Milk is a colloid of the type",
+     "o": [
+      "emulsion (liquid in liquid)",
+      "gel (liquid in solid)",
+      "sol (solid in liquid)",
+      "foam (gas in liquid)"
+     ],
+     "a": 0,
+     "exp": [
+      "Liquid fat droplets dispersed in water → oil-in-water emulsion."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (M)",
+     "q": "Soap lather is a colloid of the type",
+     "o": [
+      "gel",
+      "aerosol",
+      "foam (gas in liquid)",
+      "emulsion"
+     ],
+     "a": 2,
+     "exp": [
+      "Air bubbles (gas) dispersed in soap solution (liquid)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 02 May (E)",
+     "q": "In cheese, the dispersed phase and dispersion medium are",
+     "o": [
+      "liquid in solid (gel)",
+      "solid in liquid (sol)",
+      "liquid in liquid (emulsion)",
+      "gas in solid (solid foam)"
+     ],
+     "a": 0,
+     "exp": [
+      "Water/fat (liquid) trapped in a solid protein network → gel."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 09 May (E)",
+     "q": "Which of the following colloids is NOT a gel?",
+     "o": [
+      "Jelly",
+      "Cheese",
+      "Butter",
+      "Milk"
+     ],
+     "a": 3,
+     "exp": [
+      "Milk is an emulsion (liquid in liquid). Cheese, butter and jelly have liquid dispersed in a solid."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (M) | MHT-CET 2023 · 10 May (M)",
+     "q": "Which statement is correct about a lyophilic colloid?",
+     "o": [
+      "It is solvent-loving and reversible",
+      "It is solvent-hating",
+      "It can be made only by special methods",
+      "It is irreversible"
+     ],
+     "a": 0,
+     "exp": [
+      "Lyophilic sols (starch, gum, gelatin) form directly on mixing with the solvent, can be re-formed after drying, and are stable."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (M)",
+     "q": "Which statement about lyophilic colloids is NOT true?",
+     "o": [
+      "They are reversible",
+      "Particles have strong affinity for the dispersion medium",
+      "They are self-stabilised by solvation",
+      "They are coagulated by very small amounts of electrolytes"
+     ],
+     "a": 3,
+     "exp": [
+      "Strong solvation protects lyophilic particles, so small amounts of electrolyte do not coagulate them. That is true of lyophobic sols."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 14 Oct (E)",
+     "q": "Which is an example of a hydrophobic (lyophobic) sol?",
+     "o": [
+      "Gelatin in water",
+      "Starch solution",
+      "Gum in water",
+      "Arsenious sulphide (As<sub>2</sub>S<sub>3</sub>) sol"
+     ],
+     "a": 3,
+     "exp": [
+      "Metal sulphides and metal sols are hydrophobic. Starch, gum and gelatin are hydrophilic."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 14 Oct (M)",
+     "q": "Which substance forms a colloidal sol directly when shaken with water?",
+     "o": [
+      "Sand",
+      "Common salt",
+      "Sugar",
+      "Starch"
+     ],
+     "a": 3,
+     "exp": [
+      "Starch molecules are big enough (macromolecules) to give a lyophilic sol. Sugar and salt give true solutions; sand settles."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E) | MHT-CET 2025 · 25 Apr (E)",
+     "q": "Which of the following is a macromolecular colloid?",
+     "o": [
+      "Gold sol",
+      "Starch",
+      "Soap solution",
+      "Sulphur sol"
+     ],
+     "a": 1,
+     "exp": [
+      "Each starch molecule is itself of colloidal size. Gold and sulphur sols are multimolecular; soap gives associated colloids."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 03 May (E) | MHT-CET 2022 · 11 Aug (M)",
+     "q": "Which is NOT an example of a macromolecular colloid?",
+     "o": [
+      "Starch",
+      "Cellulose",
+      "Proteins",
+      "Sulphur sol"
+     ],
+     "a": 3,
+     "exp": [
+      "Sulphur sol is made of aggregates of many S₈ molecules → multimolecular."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (M) | MHT-CET 2024 · 03 May (M) | MHT-CET 2022 · 05 Aug (M) | MHT-CET 2021 · 20 Sep (M) | MHT-CET 2020 · 16 Oct (E)",
+     "q": "Which of the following is a multimolecular colloid?",
+     "o": [
+      "Protein",
+      "Soap solution",
+      "Gold sol",
+      "Starch"
+     ],
+     "a": 2,
+     "exp": [
+      "A gold sol contains clusters of many gold atoms held by van der Waals forces → multimolecular."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 05 Aug (E)",
+     "q": "A colloidal particle with a hydrophilic polar head and a long hydrophobic tail is formed by",
+     "o": [
+      "soap (sodium stearate) — an associated colloid",
+      "gold",
+      "starch",
+      "ferric hydroxide"
+     ],
+     "a": 0,
+     "exp": [
+      "Above the critical micelle concentration, soap anions cluster into micelles: tails inward, heads outward."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "colloid-props",
+   "title": "Properties of Colloids: Tyndall Effect, Brownian Motion, Charge & Electrophoresis",
+   "notes": "<ul><li><b>Tyndall effect</b>: colloidal particles <b>scatter light</b>, making the beam’s path visible. The colour of a sol depends on particle size (scattering).</li>\n<li><b>Brownian motion</b>: zig-zag motion of particles caused by unequal bombardment by medium molecules — it helps keep the sol stable.</li>\n<li><b>Electric charge</b>: all particles of a sol carry the same charge (by preferential adsorption of ions), so they repel each other.<br>\n<b>Positive sols</b>: Fe(OH)<sub>3</sub>/Fe<sub>2</sub>O<sub>3</sub>, Al(OH)<sub>3</sub>, TiO<sub>2</sub>, haemoglobin, basic dyes (methylene blue).<br>\n<b>Negative sols</b>: As<sub>2</sub>S<sub>3</sub>, metal sols (Au, Ag, Cu), starch, gum, clay, acid dyes (eosin).</li>\n<li>AgI sol: AgNO<sub>3</sub> added to excess KI/NaI → AgI adsorbs I<sup>−</sup> → negative (AgI/I<sup>−</sup>); KI added to excess AgNO<sub>3</sub> → positive (AgI/Ag<sup>+</sup>).</li>\n<li><b>Electrophoresis</b>: movement of colloidal particles towards an electrode under an electric field (used to find the sign of charge and to separate proteins). <b>Electro-osmosis</b>: the medium moves when particles are held by a membrane.</li>\n<li><b>Dialysis</b>: purification of a sol through a semi-permeable membrane. <b>Peptization</b>: turning a fresh precipitate into a sol by adding a little electrolyte.</li></ul>",
+   "formulas": [
+    [
+     "Sign of a sol formed by adsorption",
+     "\\text{particle adsorbs the ion that is in excess}"
+    ]
+   ],
+   "tip": "Hydroxide/oxide sols and basic dyes are POSITIVE; sulphides, metals, starch and acid dyes are NEGATIVE.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2020 · 15 Oct (M)",
+     "q": "The Tyndall effect is caused by",
+     "o": [
+      "electric charge on the particles",
+      "reflection of light from the container",
+      "scattering of light by colloidal particles",
+      "absorption of light by the medium"
+     ],
+     "a": 2,
+     "exp": [
+      "Particles of colloidal size scatter light, so the beam becomes visible from the side."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "The colour of a colloidal sol is mainly due to",
+     "o": [
+      "the charge on the particles",
+      "scattering of light, which depends on particle size",
+      "the viscosity of the medium",
+      "Brownian motion"
+     ],
+     "a": 1,
+     "exp": [
+      "The wavelength scattered depends on the size of the particles (e.g. gold sols change from red to blue as particles grow)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (M)",
+     "q": "Match: Brownian motion, Tyndall effect, electrophoresis, dialysis. The correct pairs are",
+     "o": [
+      "purification; movement in electric field; scattering; zig-zag motion",
+      "scattering of light; zig-zag motion; purification; movement in electric field",
+      "movement in electric field; purification; zig-zag motion; scattering of light",
+      "zig-zag motion; scattering of light; movement in electric field; purification through membrane"
+     ],
+     "a": 3,
+     "exp": [
+      "Brownian = random zig-zag motion; Tyndall = light scattering; electrophoresis = particles move to an electrode; dialysis = removal of dissolved ions through a membrane."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (M) | MHT-CET 2024 · 16 May (E) | MHT-CET 2023 · 11 May (E)",
+     "q": "Which of the following sols is positively charged?",
+     "o": [
+      "As<sub>2</sub>S<sub>3</sub> sol",
+      "Gold sol",
+      "Fe(OH)<sub>3</sub> sol",
+      "Starch sol"
+     ],
+     "a": 2,
+     "exp": [
+      "Metal hydroxides/oxides (Fe(OH)₃, Al(OH)₃) adsorb their own cations (Fe³⁺) → positive.",
+      "As₂S₃, gold and starch sols are negative."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 27 Apr (E) | MHT-CET 2022 · 07 Aug (E) | MHT-CET 2021 · 20 Sep (E)",
+     "q": "Which of the following sols is negatively charged?",
+     "o": [
+      "As<sub>2</sub>S<sub>3</sub> sol",
+      "Fe(OH)<sub>3</sub> sol",
+      "Al(OH)<sub>3</sub> sol",
+      "Haemoglobin"
+     ],
+     "a": 0,
+     "exp": [
+      "Arsenious sulphide adsorbs S²⁻/HS⁻ ions → negative."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (M)",
+     "q": "Which sol is NOT negatively charged?",
+     "o": [
+      "Methylene blue sol",
+      "Gold sol",
+      "Clay",
+      "Starch sol"
+     ],
+     "a": 0,
+     "exp": [
+      "Methylene blue is a basic dye → positive sol. Gold, starch and clay sols are negative."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 19 Oct (M)",
+     "q": "When dilute AgNO<sub>3</sub> is added to excess NaI solution, the AgI colloid adsorbs",
+     "o": [
+      "Na<sup>+</sup> ions, giving a positive sol",
+      "NO<sub>3</sub><sup>−</sup> ions, giving a negative sol",
+      "Ag<sup>+</sup> ions, giving a positive sol",
+      "I<sup>−</sup> ions, giving a negative sol"
+     ],
+     "a": 3,
+     "exp": [
+      "The precipitate adsorbs the common ion present in excess — here I⁻ → AgI/I⁻ (negative)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (M) | MHT-CET 2026 · 19 Apr (M)",
+     "q": "The movement of colloidal particles towards an electrode under an applied electric potential (no membrane) is called",
+     "o": [
+      "dialysis",
+      "electro-osmosis",
+      "Brownian motion",
+      "electrophoresis"
+     ],
+     "a": 3,
+     "exp": [
+      "In electrophoresis the particles move; in electro-osmosis particles are held by a membrane and the medium moves.",
+      "Electrophoresis is also used to measure how fast sol particles migrate."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (M)",
+     "q": "Colloidal particles move towards an electrode in an electric field because of their",
+     "o": [
+      "electric charge",
+      "ability to scatter light",
+      "Brownian motion",
+      "large size"
+     ],
+     "a": 0,
+     "exp": [
+      "Particles of a sol carry like charges, so they migrate to the oppositely charged electrode."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 13 Oct (E)",
+     "q": "Electrophoresis is used to",
+     "o": [
+      "prepare lyophilic sols",
+      "increase the viscosity of a sol",
+      "find the charge on colloidal particles and separate proteins",
+      "measure the Tyndall effect"
+     ],
+     "a": 2,
+     "exp": [
+      "The direction of movement reveals the sign of charge; different proteins move at different rates and separate."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "Match the process with its use: dialysis, peptization, emulsification, electrophoresis",
+     "o": [
+      "digestion of fats; separating proteins; making a sol; artificial kidney",
+      "artificial kidney; making a sol from a precipitate; digestion of fats; separating proteins",
+      "making a sol from a precipitate; artificial kidney; separating proteins; digestion of fats",
+      "separating proteins; digestion of fats; artificial kidney; making a sol"
+     ],
+     "a": 1,
+     "exp": [
+      "Dialysis purifies blood in an artificial kidney; peptization converts a precipitate into a sol; bile salts emulsify fats; electrophoresis separates proteins."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "coagulation",
+   "title": "Coagulation & Hardy–Schulze Rule",
+   "notes": "<p><b>Coagulation</b> (flocculation) = settling of a sol after its charge is neutralised. Caused by: adding an electrolyte, electrophoresis, mixing two oppositely charged sols, boiling, prolonged dialysis.</p>\n<p><b>Hardy–Schulze rule</b>: the ion with charge opposite to the sol does the coagulating; the <b>higher its charge, the greater its coagulating (flocculating) power</b>.</p>\n<ul><li>Negative sol (As<sub>2</sub>S<sub>3</sub>): Al<sup>3+</sup> &gt; Ba<sup>2+</sup> &gt; Na<sup>+</sup>.</li>\n<li>Positive sol (Fe(OH)<sub>3</sub>, Fe<sub>2</sub>O<sub>3</sub>): [Fe(CN)<sub>6</sub>]<sup>4−</sup> &gt; PO<sub>4</sub><sup>3−</sup> &gt; SO<sub>4</sub><sup>2−</sup> &gt; Cl<sup>−</sup>.</li></ul>\n<p>Adding a lyophilic colloid (gelatin, gum) <b>protects</b> a lyophobic sol from coagulation.</p>",
+   "formulas": [
+    [
+     "Hardy–Schulze rule",
+     "\\text{coagulating power}\\propto\\text{charge of the oppositely charged ion}"
+    ]
+   ],
+   "tip": "Opposite charge does the job; bigger charge does it better (Hardy–Schulze).",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 15 May (E) | MHT-CET 2023 · 14 May (M) | MHT-CET 2020 · 12 Oct (E)",
+     "q": "Which cation has the maximum coagulating power for a negatively charged As<sub>2</sub>S<sub>3</sub> sol?",
+     "o": [
+      "Ba<sup>2+</sup>",
+      "Na<sup>+</sup>",
+      "Al<sup>3+</sup>",
+      "K<sup>+</sup>"
+     ],
+     "a": 2,
+     "exp": [
+      "Negative sol → coagulated by cations; highest charge wins: Al³⁺ > Ba²⁺ > Na⁺."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (M) | MHT-CET 2021 · 22 Sep (E)",
+     "q": "The correct order of coagulating power of cations for As<sub>2</sub>S<sub>3</sub> sol is",
+     "o": [
+      "Ba<sup>2+</sup> > Al<sup>3+</sup> > Na<sup>+</sup>",
+      "Na<sup>+</sup> > Ba<sup>2+</sup> > Al<sup>3+</sup>",
+      "Al<sup>3+</sup> > Ba<sup>2+</sup> > Na<sup>+</sup>",
+      "Ba<sup>2+</sup> > Na<sup>+</sup> > Al<sup>3+</sup>"
+     ],
+     "a": 2,
+     "exp": [
+      "Hardy–Schulze: coagulating power increases with the charge on the cation."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M) | MHT-CET 2025 · 22 Apr (E) | MHT-CET 2024 · 09 May (E)",
+     "q": "Which anion has the greatest coagulating power for a positively charged Fe(OH)<sub>3</sub> sol?",
+     "o": [
+      "Cl<sup>−</sup>",
+      "SO<sub>4</sub><sup>2−</sup>",
+      "[Fe(CN)<sub>6</sub>]<sup>4−</sup>",
+      "PO<sub>4</sub><sup>3−</sup>"
+     ],
+     "a": 2,
+     "exp": [
+      "Positive sol → anions coagulate; charge 4− is the highest."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (E) | MHT-CET 2024 · 04 May (E) | MHT-CET 2020 · 15 Oct (E)",
+     "q": "Which ion has the minimum coagulating power for a positive ferric oxide sol?",
+     "o": [
+      "PO<sub>4</sub><sup>3−</sup>",
+      "[Fe(CN)<sub>6</sub>]<sup>4−</sup>",
+      "SO<sub>4</sub><sup>2−</sup>",
+      "Cl<sup>−</sup>"
+     ],
+     "a": 3,
+     "exp": [
+      "Lowest charge (1−) → least coagulating power."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (M)",
+     "q": "Which of the following does NOT cause coagulation of a lyophobic sol?",
+     "o": [
+      "Adding an electrolyte",
+      "Adding a small amount of gelatin",
+      "Prolonged electrophoresis",
+      "Mixing with an oppositely charged sol"
+     ],
+     "a": 1,
+     "exp": [
+      "Gelatin is a lyophilic (protective) colloid — it coats the particles and prevents coagulation."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "emulsions",
+   "title": "Emulsions & Applications of Colloids",
+   "notes": "<p>An <b>emulsion</b> is a liquid dispersed in another immiscible liquid.</p>\n<ul><li><b>Oil-in-water (O/W)</b>: oil drops in water — milk, vanishing cream. Can be diluted with water; conducts electricity.</li>\n<li><b>Water-in-oil (W/O)</b>: water drops in oil — butter, cold cream, cod-liver oil. Can be diluted with oil.</li>\n<li>Emulsions are stabilised by <b>emulsifiers</b> (soap, detergents, proteins, gums) and can be broken (demulsified) by heating, freezing or centrifuging.</li></ul>\n<p>Applications of colloids: cleansing by soap (micelles), artificial kidney (dialysis), smoke precipitation (Cottrell), purification of water by alum (coagulation), rubber plating, delta formation at river mouths.</p>",
+   "formulas": [
+    [
+     "Type test",
+     "\\text{dilutes with water}\\Rightarrow\\text{O/W};\\ \\text{dilutes with oil}\\Rightarrow\\text{W/O}"
+    ]
+   ],
+   "tip": "Milk and vanishing cream = O/W; butter and cold cream = W/O.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2024 · 11 May (E) | MHT-CET 2020 · 20 Oct (M)",
+     "q": "Which of the following is an emulsion?",
+     "o": [
+      "Smoke",
+      "Milk",
+      "Gold sol",
+      "Pumice"
+     ],
+     "a": 1,
+     "exp": [
+      "Milk = liquid fat dispersed in water. Smoke is an aerosol, gold sol is a sol, pumice is a solid foam."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (E)",
+     "q": "Which of the following is a water-in-oil emulsion?",
+     "o": [
+      "Ice cream mix",
+      "Milk",
+      "Vanishing cream",
+      "Butter"
+     ],
+     "a": 3,
+     "exp": [
+      "Butter and cold cream: water drops in fat/oil (W/O). Milk and vanishing cream are O/W."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M)",
+     "q": "Which is NOT an example of an oil-in-water emulsion?",
+     "o": [
+      "Milk",
+      "Vanishing cream",
+      "Mayonnaise",
+      "Cold cream"
+     ],
+     "a": 3,
+     "exp": [
+      "Cold cream is a water-in-oil emulsion."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (E) | MHT-CET 2022 · 10 Aug (M)",
+     "q": "Which statement is NOT true for an oil-in-water emulsion?",
+     "o": [
+      "Water is the dispersion medium",
+      "Oil is the dispersion medium",
+      "Milk is an example",
+      "It can be diluted with water"
+     ],
+     "a": 1,
+     "exp": [
+      "In O/W, oil is the DISPERSED phase and water is the dispersion medium."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (E)",
+     "q": "Which property is NOT true of emulsions?",
+     "o": [
+      "Emulsions can never be broken into separate layers",
+      "They are stabilised by emulsifying agents",
+      "They show Tyndall effect and Brownian motion",
+      "They can be diluted by the dispersion medium"
+     ],
+     "a": 0,
+     "exp": [
+      "Emulsions can be broken (demulsified) by heating, freezing, centrifuging or adding electrolytes."
+     ]
+    }
+   ]
+  }
+ ]
+}

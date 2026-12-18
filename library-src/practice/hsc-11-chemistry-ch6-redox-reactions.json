@@ -1,0 +1,1058 @@
+{
+ "chapter": "Redox Reactions",
+ "math": true,
+ "total": 66,
+ "topics": [
+  {
+   "id": "concept",
+   "title": "Oxidation, Reduction, Oxidising & Reducing Agents",
+   "notes": "<table><tr><th></th><th>Oxidation</th><th>Reduction</th></tr>\n<tr><td>Classical</td><td>add O / electronegative element; remove H / electropositive element</td><td>remove O / electronegative element; add H / electropositive element</td></tr>\n<tr><td>Electronic</td><td><b>loss</b> of electrons</td><td><b>gain</b> of electrons</td></tr>\n<tr><td>Oxidation number</td><td>ON <b>increases</b></td><td>ON <b>decreases</b></td></tr></table>\n<p>Memory trick: <b>OIL RIG</b> — Oxidation Is Loss, Reduction Is Gain.</p>\n<ul><li><b>Oxidising agent (oxidant)</b>: takes electrons, so it is itself <b>reduced</b> (ON falls). Strongest: F<sub>2</sub>. Also KMnO<sub>4</sub>, K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>, H<sub>2</sub>O<sub>2</sub> (bleaches wood pulp, hair, silk).</li>\n<li><b>Reducing agent (reductant)</b>: gives electrons, so it is itself <b>oxidised</b> (ON rises). Good reductants: alkali metals, H<sub>2</sub>, C, Sn<sup>2+</sup>. F<sup>−</sup> is the weakest reductant.</li>\n<li>Non-metals with high electronegativity (O, F, Cl) tend to be <b>reduced</b>; metals tend to be <b>oxidised</b>.</li></ul>",
+   "formulas": [
+    [
+     "Oxidation",
+     "\\text{M}\\to\\text{M}^{n+}+n\\,e^-\\ (\\text{ON}\\uparrow)"
+    ],
+    [
+     "Reduction",
+     "\\text{X}+n\\,e^-\\to\\text{X}^{n-}\\ (\\text{ON}\\downarrow)"
+    ]
+   ],
+   "tip": "Oxidising agent is REDUCED; reducing agent is OXIDISED. Track the oxidation number of each element.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (E)",
+     "q": "Which of the following represents oxidation?",
+     "o": [
+      "Gain of electrons",
+      "Addition of an electropositive element",
+      "Addition of an electronegative element",
+      "Removal of oxygen"
+     ],
+     "a": 2,
+     "exp": [
+      "Oxidation = add oxygen/electronegative element, or remove hydrogen/electropositive element, or lose electrons.",
+      "The other three options describe reduction."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 11 Aug (M)",
+     "q": "Which change represents reduction?",
+     "o": [
+      "Fe<sup>2+</sup> → Fe<sup>3+</sup> + e<sup>−</sup>",
+      "Zn → Zn<sup>2+</sup> + 2e<sup>−</sup>",
+      "Fe<sup>3+</sup> + e<sup>−</sup> → Fe<sup>2+</sup>",
+      "2Cl<sup>−</sup> → Cl<sub>2</sub> + 2e<sup>−</sup>"
+     ],
+     "a": 2,
+     "exp": [
+      "Reduction = gain of electrons = decrease in oxidation number.",
+      "Fe goes from +3 to +2 by gaining one electron."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "Which property is shown by a reducing agent?",
+     "o": [
+      "It undergoes oxidation",
+      "It accepts electrons",
+      "Its oxidation number decreases",
+      "It undergoes reduction"
+     ],
+     "a": 0,
+     "exp": [
+      "A reducing agent donates electrons to another species.",
+      "By losing electrons, its own oxidation number rises — it is oxidised."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (E)",
+     "q": "Which element shows a usual tendency to undergo reduction?",
+     "o": [
+      "Ni",
+      "Cu",
+      "Mg",
+      "O"
+     ],
+     "a": 3,
+     "exp": [
+      "Highly electronegative non-metals gain electrons: O + 2e⁻ → O²⁻ (reduction).",
+      "Mg, Ni, Cu are metals — they lose electrons (oxidation)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (E)",
+     "q": "Which species is the strongest oxidising agent?",
+     "o": [
+      "Br<sub>2</sub>",
+      "Cl<sub>2</sub>",
+      "F<sub>2</sub>",
+      "I<sub>2</sub>"
+     ],
+     "a": 2,
+     "exp": [
+      "F₂ has the highest standard reduction potential (+2.87 V) — it grabs electrons most strongly."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M)",
+     "q": "Which is the weakest reducing agent?",
+     "o": [
+      "Br<sup>−</sup>",
+      "Cl<sup>−</sup>",
+      "F<sup>−</sup>",
+      "I<sup>−</sup>"
+     ],
+     "a": 2,
+     "exp": [
+      "F₂ is the strongest oxidant, so its partner F⁻ holds its electron most tightly → weakest reductant.",
+      "Reducing power: I⁻ > Br⁻ > Cl⁻ > F⁻."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 10 Aug (M)",
+     "q": "Which substance is a good reducing agent?",
+     "o": [
+      "Oxygen",
+      "Potassium permanganate",
+      "Fluorine",
+      "Sodium"
+     ],
+     "a": 3,
+     "exp": [
+      "Alkali metals lose their single valence electron very easily → strong reducing agents."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 16 Oct (E)",
+     "q": "Which compound is used as an oxidising agent to bleach wood pulp, silk and hair?",
+     "o": [
+      "SO<sub>2</sub>",
+      "H<sub>2</sub>S",
+      "NaCl",
+      "H<sub>2</sub>O<sub>2</sub>"
+     ],
+     "a": 3,
+     "exp": [
+      "Hydrogen peroxide releases nascent oxygen, which oxidises coloured matter.",
+      "(SO₂ bleaches by reduction.)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (E) | MHT-CET 2021 · 22 Sep (M) | MHT-CET 2021 · 22 Sep (E) | MHT-CET 2021 · 20 Sep (M) | MHT-CET 2020 · 19 Oct (M)",
+     "q": "In the reaction Sn<sup>2+</sup> + 2Fe<sup>3+</sup> → Sn<sup>4+</sup> + 2Fe<sup>2+</sup>, the reducing agent is",
+     "o": [
+      "Fe<sup>3+</sup>",
+      "Sn<sup>2+</sup>",
+      "Fe<sup>2+</sup>",
+      "Sn<sup>4+</sup>"
+     ],
+     "a": 1,
+     "exp": [
+      "Sn: +2 → +4 (loses 2 e⁻, oxidised) → it is the reducing agent.",
+      "Fe: +3 → +2 (gains e⁻, reduced) → Fe³⁺ is the oxidising agent."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 03 May (M) | MHT-CET 2022 · 05 Aug (M)",
+     "q": "In the reaction Zn + CuSO<sub>4</sub> → ZnSO<sub>4</sub> + Cu, the oxidising agent and the element reduced are",
+     "o": [
+      "ZnSO<sub>4</sub>; sulphur",
+      "Zn; zinc",
+      "CuSO<sub>4</sub>; zinc",
+      "CuSO<sub>4</sub>; copper"
+     ],
+     "a": 3,
+     "exp": [
+      "Cu²⁺ (+2) → Cu (0): gains electrons — reduced. So CuSO₄ is the oxidising agent.",
+      "Zn (0) → Zn²⁺ (+2): oxidised — reducing agent."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 10 May (E)",
+     "q": "In 2H<sub>2</sub>S + SO<sub>2</sub> → 3S + 2H<sub>2</sub>O, which element is reduced and which is oxidised?",
+     "o": [
+      "S of SO<sub>2</sub> is reduced; S of H<sub>2</sub>S is oxidised",
+      "O is reduced; H is oxidised",
+      "S of H<sub>2</sub>S is reduced; S of SO<sub>2</sub> is oxidised",
+      "H is reduced; O is oxidised"
+     ],
+     "a": 0,
+     "exp": [
+      "SO₂: S is +4 → 0 (reduced). H₂S: S is −2 → 0 (oxidised).",
+      "Both sulphurs end up as elemental S (comproportionation)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (E)",
+     "q": "In NH<sub>4</sub><sup>+</sup> + NO<sub>2</sub><sup>−</sup> → N<sub>2</sub> + 2H<sub>2</sub>O, which statement about nitrogen is TRUE?",
+     "o": [
+      "Both nitrogens are oxidised",
+      "Both nitrogens are reduced",
+      "N of NH<sub>4</sub><sup>+</sup> is reduced and N of NO<sub>2</sub><sup>−</sup> is oxidised",
+      "N of NH<sub>4</sub><sup>+</sup> is oxidised (−3 → 0) and N of NO<sub>2</sub><sup>−</sup> is reduced (+3 → 0)"
+     ],
+     "a": 3,
+     "exp": [
+      "NH₄⁺: N = −3; NO₂⁻: N = +3; N₂: N = 0.",
+      "−3 → 0 is oxidation; +3 → 0 is reduction."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "on-rules",
+   "title": "Oxidation Number Rules — O, H, Alkali Metals & Special Cases",
+   "notes": "<ol><li>Free element (Na, O<sub>2</sub>, P<sub>4</sub>, S<sub>8</sub>) = 0.</li>\n<li>Sum of ONs = 0 for a neutral compound, = charge for an ion.</li>\n<li>Group 1 = +1, Group 2 = +2, F = −1 always.</li>\n<li>H = +1 (but −1 in metal hydrides like NaH).</li>\n<li>O = −2 normally, but: <b>peroxides</b> (H<sub>2</sub>O<sub>2</sub>, Na<sub>2</sub>O<sub>2</sub>, O<sub>2</sub><sup>2−</sup>) −1; <b>superoxides</b> (KO<sub>2</sub>, O<sub>2</sub><sup>−</sup>) −½; <b>OF<sub>2</sub></b> +2; O<sub>2</sub>F<sub>2</sub> +1.</li></ol>\n<p>Average ONs can be fractions (Fe<sub>3</sub>O<sub>4</sub> = +8/3), but each real atom has a whole-number ON.</p>",
+   "formulas": [
+    [
+     "Sum rule",
+     "\\sum \\text{ON}=\\text{charge on the species}"
+    ]
+   ],
+   "tip": "O is −2 except: peroxide −1, superoxide −½, OF₂ +2.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "The oxidation state of oxygen in H<sub>2</sub>O<sub>2</sub> is",
+     "o": [
+      "−½",
+      "+1",
+      "−2",
+      "−1"
+     ],
+     "a": 3,
+     "exp": [
+      "2(+1) + 2x = 0 → x = −1 (peroxide, –O–O– linkage)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 06 Aug (E)",
+     "q": "The oxidation state of oxygen in the peroxide ion, O<sub>2</sub><sup>2−</sup>, is",
+     "o": [
+      "0",
+      "−½",
+      "−1",
+      "−2"
+     ],
+     "a": 2,
+     "exp": [
+      "2x = −2 → x = −1."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (E) | MHT-CET 2026 · 16 Apr (M) | MHT-CET 2022 · 08 Aug (M)",
+     "q": "The oxidation number of oxygen in a superoxide such as KO<sub>2</sub> is",
+     "o": [
+      "−2",
+      "−½",
+      "−1",
+      "+½"
+     ],
+     "a": 1,
+     "exp": [
+      "K = +1: (+1) + 2x = 0 → x = −½ (superoxide ion O₂⁻)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (E) | MHT-CET 2022 · 05 Aug (E)",
+     "q": "The oxidation states of oxygen in OF<sub>2</sub> and in KO<sub>2</sub> are respectively",
+     "o": [
+      "−2 and −½",
+      "+2 and −1",
+      "+2 and −½",
+      "−1 and −2"
+     ],
+     "a": 2,
+     "exp": [
+      "OF₂: F is always −1 → x + 2(−1) = 0 → O = +2 (fluorine is more electronegative than O).",
+      "KO₂: O = −½."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M) | MHT-CET 2020 · 12 Oct (E)",
+     "q": "The sum of the oxidation numbers of all atoms in the sulphate ion, SO<sub>4</sub><sup>2−</sup>, is",
+     "o": [
+      "+6",
+      "0",
+      "−8",
+      "−2"
+     ],
+     "a": 3,
+     "exp": [
+      "For an ion, the sum of ONs equals its charge: −2.",
+      "(Check: S = +6, 4 O = −8 → +6 − 8 = −2.)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 14 Oct (E)",
+     "q": "The sum of the oxidation states of all atoms in the dichromate ion, Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>, is",
+     "o": [
+      "0",
+      "−2",
+      "−14",
+      "+12"
+     ],
+     "a": 1,
+     "exp": [
+      "Sum = charge = −2. (2 × (+6) + 7 × (−2) = 12 − 14 = −2.)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (M)",
+     "q": "In which compound is the metal NOT in a fractional (average) oxidation state?",
+     "o": [
+      "Fe<sub>3</sub>O<sub>4</sub>",
+      "Pb<sub>3</sub>O<sub>4</sub>",
+      "Fe<sub>2</sub>O<sub>3</sub>",
+      "Mn<sub>3</sub>O<sub>4</sub>"
+     ],
+     "a": 2,
+     "exp": [
+      "Fe₂O₃: 2x = 6 → x = +3 (whole number).",
+      "Fe₃O₄, Pb₃O₄, Mn₃O₄: 3x = 8 → x = +8/3 (mixed oxides)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "on-carbon",
+   "title": "Oxidation Number of Carbon",
+   "notes": "<p>Carbon can show every ON from −4 (CH<sub>4</sub>) to +4 (CO<sub>2</sub>, CCl<sub>4</sub>). Use the sum rule with H = +1, O = −2.</p>\n<ul><li>CH<sub>4</sub> −4 · CH<sub>3</sub>OH −2 · HCHO (methanal) 0 · C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> (average) 0 · HCOOH +2 · H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> (oxalic acid) +3 · CO<sub>2</sub> +4.</li>\n<li>CaC<sub>2</sub>: C = −1 (C<sub>2</sub><sup>2−</sup> ion). KCN: C = +2. K<sub>2</sub>C<sub>2</sub>O<sub>4</sub>: C = +3.</li></ul>",
+   "formulas": [
+    [
+     "Carbon in CₓHᵧO_z (average)",
+     "x\\,\\text{ON(C)}+y(+1)+z(-2)=0"
+    ]
+   ],
+   "tip": "Organic compound? Count H as +1 and O as −2, then share the rest equally among the carbons (average ON).",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "In which compound does carbon have the lowest oxidation state?",
+     "o": [
+      "CO<sub>2</sub>",
+      "CH<sub>3</sub>OH",
+      "CH<sub>4</sub>",
+      "HCHO"
+     ],
+     "a": 2,
+     "exp": [
+      "CH₄: x + 4 = 0 → −4 (lowest possible). CH₃OH −2; HCHO 0; CO₂ +4."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 27 Apr (E) | MHT-CET 2020 · 20 Oct (M)",
+     "q": "In which compound does carbon show its maximum oxidation state?",
+     "o": [
+      "CH<sub>4</sub>",
+      "HCOOH",
+      "CO<sub>2</sub>",
+      "CO"
+     ],
+     "a": 2,
+     "exp": [
+      "CO₂: x − 4 = 0 → +4 (maximum). CO +2; HCOOH +2; CH₄ −4."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (E)",
+     "q": "The oxidation number of carbon in methanal (HCHO) is",
+     "o": [
+      "0",
+      "−2",
+      "+4",
+      "+2"
+     ],
+     "a": 0,
+     "exp": [
+      "2(+1) + x + (−2) = 0 → x = 0."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E)",
+     "q": "The oxidation number of carbon in oxalic acid, H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>, is",
+     "o": [
+      "+4",
+      "+3",
+      "−3",
+      "+2"
+     ],
+     "a": 1,
+     "exp": [
+      "2(+1) + 2x + 4(−2) = 0 → 2x = 6 → x = +3."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 12 Oct (M)",
+     "q": "The (average) oxidation number of carbon in glucose, C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>, is",
+     "o": [
+      "+6",
+      "+2",
+      "0",
+      "−6"
+     ],
+     "a": 2,
+     "exp": [
+      "6x + 12(+1) + 6(−2) = 0 → 6x = 0 → x = 0."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (M) | MHT-CET 2020 · 20 Oct (E)",
+     "q": "The oxidation number of carbon in potassium oxalate, K<sub>2</sub>C<sub>2</sub>O<sub>4</sub>, is",
+     "o": [
+      "+3",
+      "+6",
+      "+4",
+      "+2"
+     ],
+     "a": 0,
+     "exp": [
+      "2(+1) + 2x + 4(−2) = 0 → x = +3."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 09 May (M)",
+     "q": "The oxidation states of carbon in CaC<sub>2</sub> and in CO<sub>2</sub> are respectively",
+     "o": [
+      "−2 and +4",
+      "−1 and +4",
+      "−4 and +4",
+      "+1 and +2"
+     ],
+     "a": 1,
+     "exp": [
+      "CaC₂: +2 + 2x = 0 → x = −1 (acetylide ion C₂²⁻).",
+      "CO₂: +4."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "on-main-group",
+   "title": "Oxidation Number of N, P, As, S, Halogens & Xe",
+   "notes": "<p><b>Nitrogen</b>: NH<sub>3</sub>/NH<sub>4</sub><sup>+</sup> −3 · N<sub>2</sub> 0 · N<sub>2</sub>O +1 · NO +2 · HNO<sub>2</sub>/NO<sub>2</sub><sup>−</sup> +3 · NO<sub>2</sub> +4 · HNO<sub>3</sub>/NO<sub>3</sub><sup>−</sup> +5. NH<sub>4</sub>NO<sub>3</sub> has N in two states (−3 and +5).</p>\n<p><b>Phosphorus/Arsenic</b>: H<sub>3</sub>PO<sub>2</sub> +1 · H<sub>3</sub>PO<sub>3</sub> +3 · H<sub>3</sub>PO<sub>4</sub>, PO<sub>4</sub><sup>3−</sup>, Ca<sub>3</sub>(PO<sub>4</sub>)<sub>2</sub> +5 · H<sub>3</sub>AsO<sub>3</sub> +3 · H<sub>3</sub>AsO<sub>4</sub> +5.</p>\n<p><b>Sulphur</b>: H<sub>2</sub>S −2 · SO<sub>2</sub>, H<sub>2</sub>SO<sub>3</sub> +4 · H<sub>2</sub>SO<sub>4</sub> (oil of vitriol), SO<sub>4</sub><sup>2−</sup> +6 · H<sub>2</sub>S<sub>2</sub>O<sub>8</sub> (Marshall’s acid) +6 (has a peroxide O–O, not +7) · S<sub>2</sub>O<sub>3</sub><sup>2−</sup> +2 (average) · S<sub>4</sub>O<sub>6</sub><sup>2−</sup> +2.5 average (two end S = +5, two middle S = 0).</p>\n<p><b>Chlorine</b>: HOCl +1 · HClO<sub>2</sub> (HOClO) +3 · HClO<sub>3</sub>, KClO<sub>3</sub> +5 · HClO<sub>4</sub>, ClO<sub>4</sub><sup>−</sup> +7. Iodine: highest +7 in IO<sub>4</sub><sup>−</sup>/HIO<sub>4</sub>; I<sub>3</sub><sup>−</sup> = −⅓.</p>\n<p><b>Xenon</b>: XeF<sub>2</sub> +2 · XeF<sub>4</sub> +4 · XeF<sub>6</sub>, XeOF<sub>4</sub>, XeO<sub>3</sub> +6.</p>",
+   "formulas": [
+    [
+     "Oxyacid HₐXO_b",
+     "a(+1)+x+b(-2)=0\\Rightarrow x=2b-a"
+    ]
+   ],
+   "tip": "For an oxyacid HₐXO_b: ON of X = 2b − a. Then check for peroxide links (Marshall’s acid, CrO₅).",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 13 May (M)",
+     "q": "In which compound is nitrogen present in two different oxidation states?",
+     "o": [
+      "HNO<sub>3</sub>",
+      "NH<sub>4</sub>Cl",
+      "N<sub>2</sub>O<sub>5</sub>",
+      "NH<sub>4</sub>NO<sub>3</sub>"
+     ],
+     "a": 3,
+     "exp": [
+      "NH₄⁺: N = −3; NO₃⁻: N = +5.",
+      "The other compounds have only one kind of N."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (E) | MHT-CET 2022 · 07 Aug (M) | MHT-CET 2021 · 24 Sep (M)",
+     "q": "The oxidation numbers of nitrogen in N<sub>2</sub>O and NO<sub>2</sub> are respectively",
+     "o": [
+      "+1 and +4",
+      "−1 and +4",
+      "+2 and +4",
+      "+1 and +2"
+     ],
+     "a": 0,
+     "exp": [
+      "N₂O: 2x − 2 = 0 → +1. NO₂: x − 4 = 0 → +4."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (M)",
+     "q": "Nitric acid is reduced to nitrous oxide (N<sub>2</sub>O). The change in the oxidation number of nitrogen is",
+     "o": [
+      "3",
+      "4",
+      "2",
+      "5"
+     ],
+     "a": 1,
+     "exp": [
+      "HNO₃: N = +5. N₂O: N = +1.",
+      "Change = 5 − 1 = 4 (a decrease → reduction)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (E)",
+     "q": "When NO<sub>3</sub><sup>−</sup> is reduced to NH<sub>4</sub><sup>+</sup>, the change in the oxidation number of nitrogen is",
+     "o": [
+      "5",
+      "8",
+      "2",
+      "3"
+     ],
+     "a": 1,
+     "exp": [
+      "NO₃⁻: +5 → NH₄⁺: −3.",
+      "Change = 5 − (−3) = 8 electrons gained per N."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (E) | MHT-CET 2025 · 25 Apr (M) | MHT-CET 2024 · 16 May (M)",
+     "q": "The oxidation number of phosphorus in calcium phosphate, Ca<sub>3</sub>(PO<sub>4</sub>)<sub>2</sub> (and in PO<sub>4</sub><sup>3−</sup>), is",
+     "o": [
+      "−3",
+      "+4",
+      "+5",
+      "+3"
+     ],
+     "a": 2,
+     "exp": [
+      "PO₄³⁻: x + 4(−2) = −3 → x = +5."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (M)",
+     "q": "The oxidation numbers of P in H<sub>3</sub>PO<sub>2</sub>, H<sub>3</sub>PO<sub>3</sub> and H<sub>3</sub>PO<sub>4</sub> are",
+     "o": [
+      "+5, +3, +1",
+      "+1, +3, +5",
+      "+3, +3, +5",
+      "+1, +2, +3"
+     ],
+     "a": 1,
+     "exp": [
+      "Use x = 2b − a with a = 3 (H atoms): H₃PO₂ → 4 − 3 = +1; H₃PO₃ → 6 − 3 = +3; H₃PO₄ → 8 − 3 = +5.",
+      "Salts keep the same P state (e.g. NaH₂PO₂ +1, Na₂HPO₄ +5)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 16 Oct (M) | MHT-CET 2020 · 13 Oct (E)",
+     "q": "The oxidation numbers of arsenic in H<sub>3</sub>AsO<sub>3</sub> and H<sub>3</sub>AsO<sub>4</sub> are",
+     "o": [
+      "+3 and +3",
+      "+5 and +3",
+      "−3 and +5",
+      "+3 and +5"
+     ],
+     "a": 3,
+     "exp": [
+      "H₃AsO₃: 3 + x − 6 = 0 → +3. H₃AsO₄: 3 + x − 8 = 0 → +5."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (E) | MHT-CET 2020 · 19 Oct (M)",
+     "q": "The oxidation state of sulphur in oil of vitriol (H<sub>2</sub>SO<sub>4</sub>) and in the sulphate ion is",
+     "o": [
+      "−2",
+      "+6",
+      "+2",
+      "+4"
+     ],
+     "a": 1,
+     "exp": [
+      "H₂SO₄: 2 + x − 8 = 0 → x = +6. SO₄²⁻: x − 8 = −2 → +6."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (E) | MHT-CET 2023 · 11 May (E)",
+     "q": "The oxidation numbers of sulphur in H<sub>2</sub>S, H<sub>2</sub>SO<sub>3</sub> and H<sub>2</sub>SO<sub>4</sub> are",
+     "o": [
+      "−2, +4, +6",
+      "−2, +3, +6",
+      "+2, +4, +6",
+      "−2, +6, +4"
+     ],
+     "a": 0,
+     "exp": [
+      "H₂S: 2 + x = 0 → −2. H₂SO₃: 2 + x − 6 = 0 → +4. H₂SO₄: +6."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M)",
+     "q": "The oxidation number of sulphur in Marshall’s acid, H<sub>2</sub>S<sub>2</sub>O<sub>8</sub>, is",
+     "o": [
+      "+6",
+      "+7",
+      "+8",
+      "+5"
+     ],
+     "a": 0,
+     "exp": [
+      "Simple sum gives +7, but S cannot exceed +6 (6 valence electrons).",
+      "The molecule has one peroxide link (–O–O–, each O = −1): 2 + 2x + 6(−2) + 2(−1) = 0 → x = +6."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (E) | MHT-CET 2025 · 25 Apr (E) | MHT-CET 2024 · 11 May (M)",
+     "q": "The (average) oxidation numbers of sulphur in S<sub>2</sub>O<sub>3</sub><sup>2−</sup> and S<sub>2</sub>O<sub>8</sub><sup>2−</sup> are",
+     "o": [
+      "+3 and +7",
+      "+2 and +7",
+      "+4 and +6",
+      "+2 and +6"
+     ],
+     "a": 3,
+     "exp": [
+      "S₂O₃²⁻: 2x − 6 = −2 → x = +2.",
+      "S₂O₈²⁻ (peroxodisulphate, one O–O link): 2x − 12 − 2 = −2 → x = +6."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "In the tetrathionate ion, S<sub>4</sub>O<sub>6</sub><sup>2−</sup>, the oxidation states of the four S atoms (S1 to S4) are",
+     "o": [
+      "+2.5 each",
+      "+6, −1, −1, +6",
+      "+5, 0, 0, +5",
+      "+4, +1, +1, +4"
+     ],
+     "a": 2,
+     "exp": [
+      "Structure: ⁻O₃S–S–S–SO₃⁻. The two middle S atoms are bonded only to S → 0.",
+      "Each end S (bonded to 3 O): x − 6 = −1 → +5. Average = (5 + 0 + 0 + 5)/4 = 2.5."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E) | MHT-CET 2026 · 16 Apr (E)",
+     "q": "The oxidation state of chlorine in chlorous acid, HClO<sub>2</sub> (HOClO), is",
+     "o": [
+      "+7",
+      "+3",
+      "+5",
+      "+1"
+     ],
+     "a": 1,
+     "exp": [
+      "1 + x + 2(−2) = 0 → x = +3."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 19 Oct (M)",
+     "q": "The oxidation state of chlorine in hypochlorous acid, HOCl, is",
+     "o": [
+      "+3",
+      "0",
+      "−1",
+      "+1"
+     ],
+     "a": 3,
+     "exp": [
+      "1 + x − 2 = 0 → x = +1."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 07 Aug (E) | MHT-CET 2020 · 15 Oct (E)",
+     "q": "The oxidation state of chlorine in chloric acid (HClO<sub>3</sub>) and in KClO<sub>3</sub> is",
+     "o": [
+      "+7",
+      "+1",
+      "+5",
+      "+3"
+     ],
+     "a": 2,
+     "exp": [
+      "HClO₃: 1 + x − 6 = 0 → +5. KClO₃ is its salt → +5."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (E) | MHT-CET 2024 · 03 May (E)",
+     "q": "In which species does chlorine have the highest oxidation state?",
+     "o": [
+      "ClO<sub>4</sub><sup>−</sup>",
+      "ClO<sub>2</sub><sup>−</sup>",
+      "ClO<sub>3</sub><sup>−</sup>",
+      "OCl<sup>−</sup>"
+     ],
+     "a": 0,
+     "exp": [
+      "ClO₄⁻: x − 8 = −1 → +7 (highest). ClO₃⁻ +5, ClO₂⁻ +3, OCl⁻ +1."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (M)",
+     "q": "In which compound is iodine in its highest oxidation state?",
+     "o": [
+      "KI",
+      "KIO<sub>3</sub>",
+      "KIO<sub>4</sub>",
+      "I<sub>2</sub>"
+     ],
+     "a": 2,
+     "exp": [
+      "KIO₄: 1 + x − 8 = 0 → +7. KIO₃ +5, KI −1, I₂ 0."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (M)",
+     "q": "The oxidation state of iodine in the tri-iodide ion, I<sub>3</sub><sup>−</sup>, is",
+     "o": [
+      "−1",
+      "−⅓",
+      "+⅓",
+      "0"
+     ],
+     "a": 1,
+     "exp": [
+      "3x = −1 → x = −⅓ (average)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E) | MHT-CET 2025 · 22 Apr (E)",
+     "q": "The oxidation state of xenon in XeOF<sub>4</sub> is",
+     "o": [
+      "+8",
+      "+6",
+      "+2",
+      "+4"
+     ],
+     "a": 1,
+     "exp": [
+      "x + (−2) + 4(−1) = 0 → x = +6.",
+      "(XeF₂ +2, XeF₄ +4, XeF₆ +6.)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "on-metals",
+   "title": "Oxidation Number of Transition Metals & Stock Notation",
+   "notes": "<ul><li>Mn: MnO<sub>4</sub><sup>−</sup> +7 · MnO<sub>4</sub><sup>2−</sup> +6 · MnO<sub>2</sub> +4 · Mn<sup>2+</sup> +2.</li>\n<li>Cr: K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>, CrO<sub>4</sub><sup>2−</sup> +6 · Cr<sup>3+</sup> +3.</li>\n<li>Fe in K<sub>4</sub>[Fe(CN)<sub>6</sub>] +2 and K<sub>3</sub>[Fe(CN)<sub>6</sub>] +3 (CN<sup>−</sup> = −1).</li>\n<li>Highest known oxidation state is <b>+8</b> (Os, Ru in OsO<sub>4</sub>, RuO<sub>4</sub>).</li></ul>\n<p><b>Stock notation</b>: write the ON of a metal (that shows variable ON) in Roman numerals in brackets after its name: MnO<sub>2</sub> = manganese(IV) oxide, FeCl<sub>3</sub> = iron(III) chloride. It is used for metals with variable oxidation states, and the number is the ON of the metal, not its valency count of atoms.</p>",
+   "formulas": [
+    [
+     "Charge balance in a complex",
+     "\\text{ON(metal)}+\\sum\\text{ligand charges}=\\text{charge of complex ion}"
+    ]
+   ],
+   "tip": "Same ON on both sides (chromate ⇌ dichromate) → NOT a redox reaction.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2024 · 16 May (E) | MHT-CET 2022 · 06 Aug (M)",
+     "q": "The oxidation state of manganese in the permanganate ion, MnO<sub>4</sub><sup>−</sup>, is",
+     "o": [
+      "+6",
+      "+5",
+      "+7",
+      "+4"
+     ],
+     "a": 2,
+     "exp": [
+      "x + 4(−2) = −1 → x = +7."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 19 Oct (E)",
+     "q": "The oxidation number of manganese in the manganate ion, MnO<sub>4</sub><sup>2−</sup>, is",
+     "o": [
+      "+7",
+      "+4",
+      "+6",
+      "+2"
+     ],
+     "a": 2,
+     "exp": [
+      "x − 8 = −2 → x = +6."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (M)",
+     "q": "The difference between the oxidation numbers of Mn in MnO<sub>4</sub><sup>−</sup> and MnO<sub>4</sub><sup>2−</sup> is",
+     "o": [
+      "0",
+      "3",
+      "1",
+      "2"
+     ],
+     "a": 2,
+     "exp": [
+      "+7 − (+6) = 1."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 21 Sep (M) | MHT-CET 2020 · 15 Oct (E) | MHT-CET 2020 · 14 Oct (M)",
+     "q": "The oxidation state of chromium in potassium dichromate, K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>, is",
+     "o": [
+      "+12",
+      "+6",
+      "+3",
+      "+7"
+     ],
+     "a": 1,
+     "exp": [
+      "2(+1) + 2x + 7(−2) = 0 → 2x = 12 → x = +6."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (M)",
+     "q": "The oxidation numbers of Cr in CrO<sub>4</sub><sup>2−</sup> and in Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> are",
+     "o": [
+      "+4 and +6",
+      "+3 and +6",
+      "+6 and +6",
+      "+6 and +7"
+     ],
+     "a": 2,
+     "exp": [
+      "CrO₄²⁻: x − 8 = −2 → +6. Cr₂O₇²⁻: 2x − 14 = −2 → +6.",
+      "So chromate ⇌ dichromate is NOT a redox change."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 15 Oct (M)",
+     "q": "The oxidation number of iron in K<sub>4</sub>[Fe(CN)<sub>6</sub>] is",
+     "o": [
+      "+6",
+      "+4",
+      "+2",
+      "+3"
+     ],
+     "a": 2,
+     "exp": [
+      "4(+1) + x + 6(−1) = 0 → x = +2."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 13 Oct (M)",
+     "q": "Which pair of elements shows the highest oxidation state of +8?",
+     "o": [
+      "Mn and Cr",
+      "Cu and Zn",
+      "Fe and Co",
+      "Os and Ru"
+     ],
+     "a": 3,
+     "exp": [
+      "Osmium and ruthenium form OsO₄ and RuO₄ with ON +8 — the highest known."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "The correct Stock notation for manganese dioxide (MnO<sub>2</sub>) is",
+     "o": [
+      "Mn<sub>2</sub>(IV)O",
+      "Mn(II)O<sub>2</sub>",
+      "Mn(VI)O<sub>2</sub>",
+      "Mn(IV)O<sub>2</sub> — manganese(IV) oxide"
+     ],
+     "a": 3,
+     "exp": [
+      "x + 2(−2) = 0 → Mn = +4 → written as (IV)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (M)",
+     "q": "Which statement about Stock notation is NOT correct?",
+     "o": [
+      "It shows the number of atoms of the metal in the formula",
+      "It is used for metals that show variable oxidation states",
+      "The oxidation number is written in Roman numerals",
+      "The numeral is placed in brackets after the metal symbol or name"
+     ],
+     "a": 0,
+     "exp": [
+      "Stock notation shows the OXIDATION NUMBER of the metal (e.g. Fe(III)), not the count of atoms."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (E)",
+     "q": "In a compound, X has oxidation number +3, Y has +5 and Z has −2. A possible formula is",
+     "o": [
+      "XYZ<sub>3</sub>",
+      "XYZ<sub>4</sub>",
+      "X<sub>3</sub>YZ<sub>4</sub>",
+      "X<sub>2</sub>YZ<sub>3</sub>"
+     ],
+     "a": 1,
+     "exp": [
+      "Check XYZ₄: +3 + 5 + 4(−2) = 0 ✓ (like BPO₄ or AlPO₄)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 23 Sep (E)",
+     "q": "Elements X, Y and Z have oxidation states +2, +5 and −2. Their compound is",
+     "o": [
+      "X<sub>2</sub>(YZ<sub>4</sub>)<sub>3</sub>",
+      "X<sub>3</sub>(YZ<sub>4</sub>)<sub>2</sub>",
+      "X(YZ<sub>4</sub>)<sub>2</sub>",
+      "X<sub>3</sub>(YZ<sub>3</sub>)<sub>2</sub>"
+     ],
+     "a": 1,
+     "exp": [
+      "YZ₄: +5 − 8 = −3 (like PO₄³⁻).",
+      "X²⁺ with YZ₄³⁻ → X₃(YZ₄)₂: 3(+2) + 2(−3) = 0 ✓ (like Ca₃(PO₄)₂)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "electrons-balancing",
+   "title": "Identifying Redox Reactions, Electrons Transferred & Balancing",
+   "notes": "<p><b>Is it redox?</b> Find the ON of every element on both sides. If some ON goes up and some goes down → redox. Neutralisation (HCl + NaOH), precipitation (AgNO<sub>3</sub> + NaCl) and CrO<sub>4</sub><sup>2−</sup> ⇌ Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> are NOT redox.</p>\n<p><b>Electrons transferred</b> = change in ON × number of atoms. Common: MnO<sub>4</sub><sup>−</sup> → Mn<sup>2+</sup> (acid) 5 e<sup>−</sup>; MnO<sub>4</sub><sup>−</sup> → MnO<sub>2</sub> (neutral/basic) 3 e<sup>−</sup>; Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> → 2Cr<sup>3+</sup> 6 e<sup>−</sup>; ClO<sub>3</sub><sup>−</sup> → Cl<sup>−</sup> 6 e<sup>−</sup>.</p>\n<p><b>Balancing (ion-electron / half-reaction method, acidic medium)</b>: split into two half-reactions → balance atoms other than O and H → balance O with H<sub>2</sub>O → balance H with H<sup>+</sup> → balance charge with e<sup>−</sup> → multiply so electrons cancel → add.</p>",
+   "formulas": [
+    [
+     "Moles of electrons to reduce Mⁿ⁺ to M",
+     "n_{e^-}=n\\times\\text{moles of M}^{n+}"
+    ],
+    [
+     "Permanganate in acid",
+     "\\text{MnO}_4^-+8\\text{H}^++5e^-\\to\\text{Mn}^{2+}+4\\text{H}_2\\text{O}"
+    ],
+    [
+     "Dichromate in acid",
+     "\\text{Cr}_2\\text{O}_7^{2-}+14\\text{H}^++6e^-\\to2\\text{Cr}^{3+}+7\\text{H}_2\\text{O}"
+    ]
+   ],
+   "tip": "Electrons lost by the reductant = electrons gained by the oxidant. That single rule balances every redox equation.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M) | MHT-CET 2026 · 13 Apr (M) | MHT-CET 2025 · 19 Apr (E) | MHT-CET 2021 · 24 Sep (E)",
+     "q": "Which reaction is NOT a redox reaction?",
+     "o": [
+      "Zn + 2HCl → ZnCl<sub>2</sub> + H<sub>2</sub>",
+      "Cl<sub>2</sub> + 2KI → 2KCl + I<sub>2</sub>",
+      "NaOH + HCl → NaCl + H<sub>2</sub>O",
+      "2Mg + O<sub>2</sub> → 2MgO"
+     ],
+     "a": 2,
+     "exp": [
+      "Neutralisation: Na +1, O −2, H +1, Cl −1 on both sides — no ON changes.",
+      "The other three involve Zn/Mg/I being oxidised and H⁺/O₂/Cl₂ being reduced."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 11 Aug (E) | MHT-CET 2022 · 10 Aug (E)",
+     "q": "Which conversion involves neither oxidation nor reduction?",
+     "o": [
+      "MnO<sub>4</sub><sup>−</sup> → Mn<sup>2+</sup>",
+      "Cr → Cr<sup>3+</sup>",
+      "Fe<sup>2+</sup> → Fe<sup>3+</sup>",
+      "CrO<sub>4</sub><sup>2−</sup> → Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>"
+     ],
+     "a": 3,
+     "exp": [
+      "Cr is +6 in both chromate and dichromate.",
+      "2CrO₄²⁻ + 2H⁺ → Cr₂O₇²⁻ + H₂O is an acid–base change."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (E)",
+     "q": "How many moles of electrons are needed to reduce 2 mol of Al<sup>3+</sup> ions to aluminium metal?",
+     "o": [
+      "6",
+      "3",
+      "1.5",
+      "2"
+     ],
+     "a": 0,
+     "exp": [
+      "Al³⁺ + 3e⁻ → Al: 3 mol e⁻ per mol.",
+      "2 mol × 3 = 6 mol e⁻."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "How many moles of electrons are needed to reduce 0.5 mol of Zn<sup>2+</sup> ions to zinc?",
+     "o": [
+      "2",
+      "1",
+      "0.25",
+      "0.5"
+     ],
+     "a": 1,
+     "exp": [
+      "Zn²⁺ + 2e⁻ → Zn.",
+      "0.5 × 2 = 1 mol e⁻."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (M) | MHT-CET 2024 · 09 May (E) | MHT-CET 2023 · 14 May (M)",
+     "q": "Which change involves the transfer of 5 electrons?",
+     "o": [
+      "MnO<sub>4</sub><sup>2−</sup> → MnO<sub>4</sub><sup>−</sup>",
+      "Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> → 2Cr<sup>3+</sup>",
+      "MnO<sub>4</sub><sup>−</sup> → Mn<sup>2+</sup>",
+      "MnO<sub>4</sub><sup>−</sup> → MnO<sub>2</sub>"
+     ],
+     "a": 2,
+     "exp": [
+      "Mn: +7 → +2 = 5 electrons gained (acidic KMnO₄).",
+      "MnO₄⁻ → MnO₂: 3 e⁻; dichromate → 2Cr³⁺: 6 e⁻; manganate → permanganate: 1 e⁻."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (E)",
+     "q": "How many electrons are gained by Mn when MnO<sub>4</sub><sup>−</sup> is converted to MnO<sub>2</sub>?",
+     "o": [
+      "5",
+      "3",
+      "4",
+      "2"
+     ],
+     "a": 1,
+     "exp": [
+      "+7 → +4: 3 electrons gained (neutral or weakly basic medium)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (E) | MHT-CET 2022 · 05 Aug (M)",
+     "q": "The number of moles of electrons required to reduce 1 mol of Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> to Cr<sup>3+</sup> is",
+     "o": [
+      "2",
+      "6",
+      "5",
+      "3"
+     ],
+     "a": 1,
+     "exp": [
+      "Each Cr: +6 → +3 = 3 e⁻; two Cr atoms → 6 e⁻ per dichromate ion."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E)",
+     "q": "How many electrons are gained by chlorine when ClO<sub>3</sub><sup>−</sup> is converted to Cl<sup>−</sup>?",
+     "o": [
+      "6",
+      "5",
+      "7",
+      "4"
+     ],
+     "a": 0,
+     "exp": [
+      "Cl: +5 → −1 → 6 electrons gained."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (M) | MHT-CET 2023 · 10 May (M) | MHT-CET 2021 · 20 Sep (E)",
+     "q": "In the balanced equation MnO<sub>4</sub><sup>−</sup> + x Fe<sup>2+</sup> + 8H<sup>+</sup> → Mn<sup>2+</sup> + x Fe<sup>3+</sup> + 4H<sub>2</sub>O, the value of x is",
+     "o": [
+      "3",
+      "5",
+      "8",
+      "2"
+     ],
+     "a": 1,
+     "exp": [
+      "Mn gains 5 e⁻ (+7 → +2); each Fe²⁺ loses 1 e⁻.",
+      "Electrons must balance → 5 Fe²⁺. Charge check: −1 + 10 + 8 = 17 on left; +2 + 15 = 17 on right ✓."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (M)",
+     "q": "When 2Mn<sup>2+</sup> + 5BiO<sub>3</sub><sup>−</sup> + x H<sup>+</sup> → 2MnO<sub>4</sub><sup>−</sup> + 5Bi<sup>3+</sup> + 7H<sub>2</sub>O is balanced, x is",
+     "o": [
+      "10",
+      "12",
+      "7",
+      "14"
+     ],
+     "a": 3,
+     "exp": [
+      "Balance H: 7 H₂O contains 14 H → x = 14.",
+      "Charge check: left 4 − 5 + 14 = 13; right −2 + 15 = 13 ✓."
+     ]
+    }
+   ]
+  }
+ ]
+}

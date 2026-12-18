@@ -221,6 +221,8 @@ def build_practice(c, s, ch, ready, idx):
     lvl = c.get('level', 'Class 12')
     url = chapter_url(c, s, ch)
     total = data['total']; topics = data['topics']
+    asked = sum(len([t for t in q['tag'].split(' | ') if not t.startswith('Practice')]) for t_ in data['topics'] for q in t_['qs'])
+    asked_chip = f'<span>{asked} exam appearances covered</span>' if asked > total else ''
     items = [('Home', SITE + '/'), ('Free Library', SITE + '/free-library.html'), (c['name'], SITE + f'/free-library/{c["slug"]}.html'),
              (f'{s["short"]} · Ch {ch["n"]} {ch["title"]}', url)]
     title = f'{ch["title"]} MHT-CET PYQs with Solutions, Formulas & Topic-wise MCQs | {lvl} {s["short"]} Ch {ch["n"]} | MindSkyra'
@@ -238,7 +240,10 @@ def build_practice(c, s, ch, ready, idx):
             exp_html = (f'<p class="exp">{fm(exp)}</p>' if isinstance(exp, str) else
                         '<div class="exp"><ol class="steps">' + ''.join(f'<li>{fm(x)}</li>' for x in exp) + '</ol></div>')
             pr = ' pr' if q['tag'].startswith('Practice') else ''
-            qh += (f'<div class="qc" id="q{qn}" data-a="{q["a"]}" data-n="{qn}"><div class="qtop"><span class="qn">Q{qn}</span><span class="src{pr}">{E(q["tag"])}</span></div>'
+            tags = q['tag'].split(' | ')          # one question asked in several shifts: newest first
+            more = (f'<span class="src more">+{len(tags) - 1} more</span>' if len(tags) > 1 else '')
+            also = (f'<p class="also"><b>Also asked in:</b> {E(" · ".join(t.replace("MHT-CET ", "") for t in tags[1:]))}</p>' if len(tags) > 1 else '')
+            qh += (f'<div class="qc" id="q{qn}" data-a="{q["a"]}" data-n="{qn}"><div class="qtop"><span class="qn">Q{qn}</span><span class="src{pr}">{E(tags[0])}</span>{more}</div>{also}'
                    f'<p class="qt">{fm(q["q"])}</p><div class="opts" role="group" aria-label="Options for question {qn}">{opts}</div>'
                    f'<div class="fb" aria-live="polite"><div class="msg"></div><div class="ca"></div><div class="exl">Explanation</div>{exp_html}<button class="again" type="button">↺ Try this question again</button></div></div>')
         tip = f'<div class="tip"><i>💡</i><div><b>CET tip:</b> {fm(t["tip"])}</div></div>' if t.get('tip') else ''
@@ -277,7 +282,7 @@ def build_practice(c, s, ch, ready, idx):
   {crumbs_html(items)}
   <h1>{E(ch["title"])} – MHT-CET PYQs, Formulas &amp; Topic-wise Practice</h1>
   <p class="lead">{E(c["board"])} · {E(s["name"])} · Chapter {ch["n"]}. Every topic explained in short, the formulas you need, and {total} MHT-CET previous year questions — tap an option to check it instantly.</p>
-  <div class="chips"><span>{E(lvl)} · PCM</span><span>{E(s["short"])} · Ch {ch["n"]}</span><span>{total} PYQs · {len(topics)} topics</span><span>100% Free</span></div>
+  <div class="chips"><span>{E(lvl)} · PCM</span><span>{E(s["short"])} · Ch {ch["n"]}</span><span>{total} PYQs · {len(topics)} topics</span>{asked_chip}<span>100% Free</span></div>
   <div class="trust"><span><i>✓</i>No login needed</span><span><i>✓</i>No marks recorded — practise freely</span><span><i>✓</i>Progress saved on your device</span><span><i>✓</i>Simple explanation for every answer</span></div>
   <div class="acts">
     <a class="btn b1" href="#{topics[0]["id"]}">Start practising →</a>
@@ -512,7 +517,7 @@ for c in DATA['classes']:
                      + (f'<span class="lx-q">{q} PYQs</span>' if q else '') + f'</span><span class="lx-go">Start {ICON["arrow"]}</span></a>')
         if soon:
             rows += ('<div class="lx-soon"><b>' + ICON['bell'] + ' Coming soon</b>' +
-                     ''.join(f'<span>Ch {ch["n"]} · {E(ch["title"])}</span>' for ch in soon) + '</div>')
+                     ''.join(f'<span>Ch {ch["n"]} · {E(ch["title"])}' + (' <em>(not in MHT-CET)</em>' if ch.get('not_cet') else '') + '</span>' for ch in soon) + '</div>')
         if not s['chapters']:
             rows = (f'<div class="lx-empty">{ICON["bell"]}<div><b>{E(s["name"])} is being prepared</b><p>Formulas, concepts and solved PYQs for every chapter are on the way. '
                     f'<a href="https://wa.me/{WA}?text=' + quote(f'Hi MindSkyra, please notify me when {c["name"]} {s["name"]} chapters are live.') + '" target="_blank" rel="noopener">Get notified on WhatsApp →</a></p></div></div>')

@@ -1,0 +1,1359 @@
+{
+ "chapter": "Structure of Atom",
+ "math": true,
+ "total": 81,
+ "topics": [
+  {
+   "id": "particles-isotopes",
+   "title": "Subatomic Particles, Isotopes, Isobars, Isotones & Isoelectronic Species",
+   "notes": "<p>An atom has protons (p) and neutrons (n) in the nucleus and electrons (e) outside.</p>\n<ul><li><b>Atomic number Z</b> = number of protons (= electrons in a neutral atom). <b>Mass number A</b> = p + n = number of <b>nucleons</b>. So n = A − Z.</li>\n<li>For an ion: electrons = Z − charge. (P<sup>3−</sup>: 15 + 3 = 18 e; Mg<sup>2+</sup>: 12 − 2 = 10 e)</li>\n<li><b>Isotopes</b>: same Z, different A (<sup>1</sup>H, <sup>2</sup>H deuterium, <sup>3</sup>H tritium). Same chemical properties.</li>\n<li><b>Isobars</b>: same A, different Z (<sup>40</sup>Ar and <sup>40</sup>Ca). Different chemical properties.</li>\n<li><b>Isotones</b>: same number of neutrons (<sup>14</sup>C, <sup>15</sup>N, <sup>16</sup>O all have 8 n).</li>\n<li><b>Isoelectronic</b>: same number of electrons (N<sup>3−</sup>, O<sup>2−</sup>, F<sup>−</sup>, Ne, Na<sup>+</sup>, Mg<sup>2+</sup>, Al<sup>3+</sup> all have 10 e).</li>\n<li>Charge of one electron = 1.602 × 10<sup>−19</sup> C.</li></ul>",
+   "formulas": [
+    [
+     "Neutrons from mass number",
+     "n=A-Z"
+    ],
+    [
+     "Electrons in an ion of charge q",
+     "e^-=Z-q"
+    ],
+    [
+     "Electrons that make 1 coulomb",
+     "N=\\dfrac{1}{1.602\\times10^{-19}}=6.24\\times10^{18}"
+    ]
+   ],
+   "tip": "Electrons in an ion = Z − charge. A negative charge ADDS electrons.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2022 · 08 Aug (E)",
+     "q": "An atom has 29 electrons and 34 neutrons. The number of nucleons in it is",
+     "o": [
+      "34",
+      "5",
+      "29",
+      "63"
+     ],
+     "a": 3,
+     "exp": [
+      "Neutral atom: protons = electrons = 29.",
+      "Nucleons = p + n = 29 + 34 = 63."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "The numbers of protons, electrons and neutrons in the ion <sup>31</sup>P<sup>3−</sup> (Z = 15) are",
+     "o": [
+      "18, 15, 16",
+      "15, 18, 16",
+      "15, 15, 16",
+      "15, 12, 16"
+     ],
+     "a": 1,
+     "exp": [
+      "p = Z = 15; e = 15 + 3 = 18 (three extra electrons).",
+      "n = 31 − 15 = 16."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "The total number of protons, neutrons and electrons in one mole of <sup>20</sup>Ne atoms is",
+     "o": [
+      "$6.022\\times10^{23}$",
+      "$1.2044\\times10^{25}$",
+      "$1.807\\times10^{25}$",
+      "$6.022\\times10^{24}$"
+     ],
+     "a": 2,
+     "exp": [
+      "One Ne-20 atom: 10 p + 10 n + 10 e = 30 particles.",
+      "One mole: $30\\times6.022\\times10^{23}=1.807\\times10^{25}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M)",
+     "q": "The number of neutrons in tritium, <sup>3</sup><sub>1</sub>H, is",
+     "o": [
+      "2",
+      "1",
+      "3",
+      "0"
+     ],
+     "a": 0,
+     "exp": [
+      "n = A − Z = 3 − 1 = 2."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 03 May (M)",
+     "q": "An element has mass number 40 and 21 neutrons. Its correct representation is",
+     "o": [
+      "<sup>40</sup><sub>19</sub>K",
+      "<sup>40</sup><sub>18</sub>Ar",
+      "<sup>40</sup><sub>20</sub>Ca",
+      "<sup>40</sup><sub>21</sub>Sc"
+     ],
+     "a": 0,
+     "exp": [
+      "Z = A − n = 40 − 21 = 19 → potassium."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (M) | MHT-CET 2024 · 04 May (M)",
+     "q": "Which pair of species are isobars?",
+     "o": [
+      "<sup>14</sup><sub>6</sub>C and <sup>16</sup><sub>8</sub>O",
+      "<sup>40</sup><sub>18</sub>Ar and <sup>40</sup><sub>20</sub>Ca",
+      "<sup>1</sup><sub>1</sub>H and <sup>2</sup><sub>1</sub>H",
+      "<sup>12</sup><sub>6</sub>C and <sup>14</sup><sub>6</sub>C"
+     ],
+     "a": 1,
+     "exp": [
+      "Isobars: same mass number, different atomic number.",
+      "Ar-40 and Ca-40 both have A = 40 but Z = 18 and 20. They have different chemical properties."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (M)",
+     "q": "Which pair of atoms are isotones?",
+     "o": [
+      "<sup>35</sup><sub>17</sub>Cl and <sup>37</sup><sub>17</sub>Cl",
+      "<sup>40</sup><sub>18</sub>Ar and <sup>40</sup><sub>20</sub>Ca",
+      "<sup>14</sup><sub>6</sub>C and <sup>16</sup><sub>8</sub>O",
+      "<sup>12</sup><sub>6</sub>C and <sup>13</sup><sub>6</sub>C"
+     ],
+     "a": 2,
+     "exp": [
+      "Isotones have equal neutrons.",
+      "C-14: 14 − 6 = 8; O-16: 16 − 8 = 8 → isotones."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (E)",
+     "q": "Which statement about isotopes is NOT true?",
+     "o": [
+      "They have the same atomic number",
+      "They have different chemical properties",
+      "They have different mass numbers",
+      "They differ in the number of neutrons"
+     ],
+     "a": 1,
+     "exp": [
+      "Chemical properties depend on electrons (same Z → same electrons).",
+      "So isotopes have the SAME chemical properties; only physical properties like mass differ."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (M)",
+     "q": "Match each species with its number of neutrons: <sup>23</sup><sub>11</sub>Na, <sup>27</sup><sub>13</sub>Al, <sup>39</sup><sub>19</sub>K",
+     "o": [
+      "23, 27, 39",
+      "11, 13, 19",
+      "12, 14, 20",
+      "12, 13, 20"
+     ],
+     "a": 2,
+     "exp": [
+      "n = A − Z: Na = 23 − 11 = 12; Al = 27 − 13 = 14; K = 39 − 19 = 20."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M) | MHT-CET 2023 · 12 May (M) | MHT-CET 2023 · 11 May (E)",
+     "q": "Which set contains only isoelectronic species?",
+     "o": [
+      "Ca<sup>2+</sup>, Ar, K, Cl<sup>−</sup>",
+      "Na<sup>+</sup>, Cl<sup>−</sup>, O<sup>2−</sup>, Ne",
+      "N<sup>3−</sup>, O<sup>2−</sup>, F<sup>−</sup>, Na<sup>+</sup>",
+      "Na, Mg, O, F"
+     ],
+     "a": 2,
+     "exp": [
+      "Count electrons: N³⁻ = 7 + 3 = 10; O²⁻ = 10; F⁻ = 10; Na⁺ = 11 − 1 = 10.",
+      "All have 10 electrons → isoelectronic. (In the other sets Cl⁻ = 18 or K = 19 breaks the pattern.)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 02 May (M) | MHT-CET 2023 · 10 May (M)",
+     "q": "Which species does NOT have the same number of electrons as the other three?",
+     "o": [
+      "O<sup>2−</sup>",
+      "F<sup>−</sup>",
+      "Ne",
+      "Na"
+     ],
+     "a": 3,
+     "exp": [
+      "Ne = 10, O²⁻ = 8 + 2 = 10, F⁻ = 9 + 1 = 10.",
+      "Neutral Na has 11 electrons — the odd one out (Na⁺ would have 10)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (M) | MHT-CET 2022 · 06 Aug (E)",
+     "q": "Which of the following species contains 20 electrons?",
+     "o": [
+      "Ca",
+      "Ar",
+      "K<sup>+</sup>",
+      "Cl<sup>−</sup>"
+     ],
+     "a": 0,
+     "exp": [
+      "Ca (Z = 20) neutral → 20 electrons.",
+      "K⁺ = 18, Cl⁻ = 18, Ar = 18."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (M)",
+     "q": "The number of electrons that together carry a charge of 1 coulomb is",
+     "o": [
+      "$9.65\\times10^{4}$",
+      "$6.24\\times10^{18}$",
+      "$6.022\\times10^{23}$",
+      "$1.602\\times10^{-19}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$N=\\dfrac{1\\ \\text{C}}{1.602\\times10^{-19}\\ \\text{C}}=6.24\\times10^{18}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "radiation",
+   "title": "Electromagnetic Radiation: Wavelength, Frequency, Wavenumber & Energy",
+   "notes": "<p>Light is an electromagnetic wave. Its speed $c=3\\times10^8$ m s<sup>−1</sup> = wavelength × frequency.</p>\n<ul><li><b>Frequency (ν)</b>: number of waves passing a point per second (Hz = s<sup>−1</sup>).</li>\n<li><b>Wavenumber (ν̄)</b> = 1/λ: number of waves per unit length (m<sup>−1</sup> or cm<sup>−1</sup>).</li>\n<li><b>Planck</b>: energy of one photon $E=h\\nu=\\dfrac{hc}{\\lambda}$. Shorter λ → higher energy.</li>\n<li>Visible order (high → low energy): <b>violet > blue > green > yellow > orange > red</b>.</li>\n<li>Whole spectrum (high → low energy): γ-rays > X-rays > UV > visible > IR > microwaves > radio waves.</li></ul>\n<p>Common CET values ($\\nu=c/\\lambda$): 400 nm → 7.5 × 10<sup>14</sup> Hz; 440 nm → 6.82; 460 nm → 6.52; 480 nm → 6.25; 580 nm → 5.17; 600 nm → 5.0; 750 nm → 4.0 × 10<sup>14</sup> Hz.</p>",
+   "formulas": [
+    [
+     "Wave equation (c = 3×10⁸ m/s)",
+     "c=\\nu\\lambda\\ \\Rightarrow\\ \\nu=\\dfrac{c}{\\lambda}"
+    ],
+    [
+     "Wavenumber",
+     "\\bar\\nu=\\dfrac{1}{\\lambda}=\\dfrac{\\nu}{c}"
+    ],
+    [
+     "Energy of a photon (h = 6.626×10⁻³⁴ J s)",
+     "E=h\\nu=\\dfrac{hc}{\\lambda}"
+    ],
+    [
+     "Energy per mole of photons",
+     "E_m=N_A\\dfrac{hc}{\\lambda}"
+    ],
+    [
+     "Frequency of an emitted photon",
+     "\\nu=\\dfrac{\\Delta E}{h}"
+    ]
+   ],
+   "tip": "Shorter wavelength = higher frequency = higher energy. VIBGYOR: V has the most energy, R the least.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 19 May (M) | MHT-CET 2024 · 10 May (E)",
+     "q": "Violet light has a wavelength of 400 nm. Its frequency is",
+     "o": [
+      "$1.2\\times10^{15}$ Hz",
+      "$1.33\\times10^{14}$ Hz",
+      "$7.5\\times10^{5}$ Hz",
+      "$7.5\\times10^{14}$ Hz"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\lambda=400\\ \\text{nm}=4\\times10^{-7}\\ \\text{m}$",
+      "$\\nu=\\dfrac{c}{\\lambda}=\\dfrac{3\\times10^8}{4\\times10^{-7}}=7.5\\times10^{14}$ Hz"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (E)",
+     "q": "The frequency of radiation of wavelength 750 nm is",
+     "o": [
+      "$2.5\\times10^{14}$ Hz",
+      "$4.0\\times10^{5}$ Hz",
+      "$4.0\\times10^{14}$ Hz",
+      "$7.5\\times10^{14}$ Hz"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\nu=\\dfrac{3\\times10^8}{750\\times10^{-9}}=4.0\\times10^{14}$ Hz"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 05 May (E) | MHT-CET 2021 · 23 Sep (E)",
+     "q": "Orange light has a wavelength of 600 nm. Its frequency is",
+     "o": [
+      "$1.8\\times10^{14}$ Hz",
+      "$5.0\\times10^{14}$ Hz",
+      "$5.0\\times10^{15}$ Hz",
+      "$2.0\\times10^{14}$ Hz"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\nu=\\dfrac{3\\times10^8}{6\\times10^{-7}}=5.0\\times10^{14}$ Hz",
+      "(Yellow light of 580 nm gives $5.17\\times10^{14}$ Hz the same way.)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (M) | MHT-CET 2021 · 22 Sep (M) | MHT-CET 2021 · 21 Sep (M)",
+     "q": "Blue light has a wavelength of 480 nm. Its frequency is",
+     "o": [
+      "$6.25\\times10^{12}$ Hz",
+      "$1.6\\times10^{14}$ Hz",
+      "$6.25\\times10^{14}$ Hz",
+      "$4.8\\times10^{14}$ Hz"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\nu=\\dfrac{3\\times10^8}{4.8\\times10^{-7}}=6.25\\times10^{14}$ Hz",
+      "Same method: 440 nm (blue) → $6.82\\times10^{14}$ Hz; 460 nm (caesium line) → $6.52\\times10^{14}$ Hz."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 21 Sep (E)",
+     "q": "The wavelength of a wave of frequency 50 Hz (speed $3\\times10^8$ m s<sup>−1</sup>) is",
+     "o": [
+      "$6\\times10^{6}$ m",
+      "$1.67\\times10^{-7}$ m",
+      "$1.5\\times10^{10}$ m",
+      "$6\\times10^{-6}$ m"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\lambda=\\dfrac{c}{\\nu}=\\dfrac{3\\times10^8}{50}=6\\times10^6$ m"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (M) | MHT-CET 2024 · 04 May (M)",
+     "q": "The wavenumber of radiation of wavelength 250 nm is",
+     "o": [
+      "$4\\times10^{2}\\ \\text{cm}^{-1}$",
+      "$4\\times10^{6}\\ \\text{cm}^{-1}$",
+      "$4\\times10^{4}\\ \\text{cm}^{-1}$",
+      "$2.5\\times10^{-5}\\ \\text{cm}^{-1}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\lambda=250\\ \\text{nm}=2.5\\times10^{-5}\\ \\text{cm}$",
+      "$\\bar\\nu=\\dfrac1\\lambda=4\\times10^4\\ \\text{cm}^{-1}$",
+      "(Reverse: wavelength = 1 ÷ wavenumber.)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (E)",
+     "q": "The number of waves that pass a given point in one second is called",
+     "o": [
+      "wavenumber",
+      "frequency",
+      "amplitude",
+      "wavelength"
+     ],
+     "a": 1,
+     "exp": [
+      "Frequency ν is the number of waves per second (Hz). Wavenumber is waves per unit length."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E) | MHT-CET 2023 · 12 May (E)",
+     "q": "Wavelengths: violet 410 nm, blue 470 nm, yellow 580 nm, red 750 nm. Which colour has the highest energy?",
+     "o": [
+      "Yellow",
+      "Red",
+      "Blue",
+      "Violet"
+     ],
+     "a": 3,
+     "exp": [
+      "$E=\\dfrac{hc}{\\lambda}$ — energy is inversely proportional to wavelength.",
+      "Violet has the shortest λ → highest energy."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M)",
+     "q": "Which colour of visible light has the lowest energy?",
+     "o": [
+      "Green",
+      "Red",
+      "Violet",
+      "Blue"
+     ],
+     "a": 1,
+     "exp": [
+      "Red has the longest wavelength (~700–750 nm), so $E=hc/\\lambda$ is lowest."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (E)",
+     "q": "Which electromagnetic radiation has the lowest energy?",
+     "o": [
+      "Radio waves",
+      "Ultraviolet rays",
+      "X-rays",
+      "Visible light"
+     ],
+     "a": 0,
+     "exp": [
+      "Order of energy: γ > X > UV > visible > IR > microwave > radio.",
+      "Radio waves have the longest wavelength → lowest energy."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (M)",
+     "q": "The energy of one mole of photons of wavelength 400 nm is ($h=6.626\\times10^{-34}$ J s)",
+     "o": [
+      "$2.99\\times10^{5}$ J mol<sup>−1</sup>",
+      "$2.99\\times10^{2}$ J mol<sup>−1</sup>",
+      "$1.5\\times10^{5}$ J mol<sup>−1</sup>",
+      "$4.97\\times10^{-19}$ J mol<sup>−1</sup>"
+     ],
+     "a": 0,
+     "exp": [
+      "One photon: $E=\\dfrac{6.626\\times10^{-34}\\times3\\times10^8}{4\\times10^{-7}}=4.97\\times10^{-19}$ J",
+      "Per mole: $4.97\\times10^{-19}\\times6.022\\times10^{23}=2.99\\times10^5$ J mol⁻¹ (≈ 299 kJ mol⁻¹)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 20 Sep (E)",
+     "q": "An electron transition releases $3.0\\times10^{-19}$ J. The frequency of the emitted radiation is",
+     "o": [
+      "$2.2\\times10^{-15}$ Hz",
+      "$1.99\\times10^{-52}$ Hz",
+      "$4.53\\times10^{14}$ Hz",
+      "$9.0\\times10^{14}$ Hz"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\nu=\\dfrac{\\Delta E}{h}=\\dfrac{3.0\\times10^{-19}}{6.626\\times10^{-34}}$",
+      "$=4.53\\times10^{14}$ Hz"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bohr",
+   "title": "Rutherford & Bohr Model: Radius, Energy, Angular Momentum",
+   "notes": "<p><b>Rutherford</b>: tiny, heavy, positive nucleus; electrons revolve around it. Limitation: could not explain the stability of the atom or the line spectrum of hydrogen.</p>\n<p><b>Bohr’s postulates</b> (only for one-electron species: H, He<sup>+</sup>, Li<sup>2+</sup>, Be<sup>3+</sup> — called <b>hydrogen-like</b>):</p>\n<ul><li>Electrons move in fixed circular orbits (stationary states) without losing energy.</li>\n<li>Angular momentum is quantised: $mvr=\\dfrac{nh}{2\\pi}$.</li>\n<li>Energy is emitted or absorbed only when the electron jumps between orbits: $\\Delta E=h\\nu$.</li></ul>\n<p>Radius grows as n<sup>2</sup>/Z; energy is negative and becomes less negative (higher) as n increases. Bohr’s model fails for multi-electron atoms and ignores the wave nature of electrons.</p>",
+   "formulas": [
+    [
+     "Angular momentum in the nth orbit",
+     "mvr=\\dfrac{nh}{2\\pi}"
+    ],
+    [
+     "Radius of the nth orbit (Z = nuclear charge)",
+     "r_n=52.9\\,\\dfrac{n^2}{Z}\\ \\text{pm}"
+    ],
+    [
+     "Energy of the nth orbit",
+     "E_n=-2.18\\times10^{-18}\\dfrac{Z^2}{n^2}\\ \\text{J}=-13.6\\,\\dfrac{Z^2}{n^2}\\ \\text{eV}"
+    ],
+    [
+     "Energy in terms of the ground state",
+     "E_n=\\dfrac{E_1}{n^2}\\ \\ (\\text{H atom})"
+    ]
+   ],
+   "tip": "Radius ∝ n²/Z and Energy ∝ −Z²/n². Write these two once and every orbit question becomes one line.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2024 · 11 May (M) | MHT-CET 2023 · 11 May (M)",
+     "q": "According to Bohr, the angular momentum of an electron in a stationary orbit is given by",
+     "o": [
+      "$mvr=\\dfrac{nh}{2\\pi}$",
+      "$mvr=nh$",
+      "$mvr=\\dfrac{h}{2\\pi n}$",
+      "$mvr=\\dfrac{2\\pi}{nh}$"
+     ],
+     "a": 0,
+     "exp": [
+      "Bohr’s quantisation condition: angular momentum is a whole-number multiple of $\\dfrac{h}{2\\pi}$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (M)",
+     "q": "The angular momentum of an electron in the first orbit of hydrogen is",
+     "o": [
+      "$\\dfrac{2h}{\\pi}$",
+      "$\\dfrac{h}{2\\pi}$",
+      "$h$",
+      "$\\dfrac{h}{\\pi}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$mvr=\\dfrac{nh}{2\\pi}$ with n = 1."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (E) | MHT-CET 2023 · 10 May (E)",
+     "q": "The angular momentum of an electron in the fourth stationary state of hydrogen is",
+     "o": [
+      "$\\dfrac{2h}{\\pi}$",
+      "$\\dfrac{4h}{\\pi}$",
+      "$\\dfrac{h}{2\\pi}$",
+      "$\\dfrac{h}{4\\pi}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$mvr=\\dfrac{4h}{2\\pi}=\\dfrac{2h}{\\pi}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "An electron in a hydrogen atom has angular momentum $\\dfrac{3h}{2\\pi}$. Its energy is",
+     "o": [
+      "$-7.27\\times10^{-19}$ J",
+      "$-2.18\\times10^{-18}$ J",
+      "$-5.45\\times10^{-19}$ J",
+      "$-2.42\\times10^{-19}$ J"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\dfrac{nh}{2\\pi}=\\dfrac{3h}{2\\pi}$ → n = 3.",
+      "$E_3=-\\dfrac{2.18\\times10^{-18}}{9}=-2.42\\times10^{-19}$ J"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M) | MHT-CET 2021 · 22 Sep (E)",
+     "q": "The energy of an electron in the second orbit (n = 2) of a hydrogen atom is",
+     "o": [
+      "$-2.18\\times10^{-18}$ J",
+      "$-2.42\\times10^{-19}$ J",
+      "$-5.45\\times10^{-19}$ J",
+      "$-1.09\\times10^{-18}$ J"
+     ],
+     "a": 2,
+     "exp": [
+      "$E_2=-\\dfrac{2.18\\times10^{-18}}{2^2}=-5.45\\times10^{-19}$ J"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 02 May (M)",
+     "q": "The energy of the fourth orbit of a hydrogen atom ($R_H=2.18\\times10^{-18}$ J) is",
+     "o": [
+      "$-1.36\\times10^{-19}$ J",
+      "$-5.45\\times10^{-19}$ J",
+      "$-8.72\\times10^{-18}$ J",
+      "$-5.45\\times10^{-20}$ J"
+     ],
+     "a": 0,
+     "exp": [
+      "$E_4=-\\dfrac{2.18\\times10^{-18}}{16}=-1.36\\times10^{-19}$ J"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (E) | MHT-CET 2026 · 13 Apr (E)",
+     "q": "The energy of the ground state of hydrogen is −E. The energy of the third Bohr orbit is",
+     "o": [
+      "$-\\dfrac{E}{3}$",
+      "$-9E$",
+      "$-\\dfrac{E}{9}$",
+      "$-3E$"
+     ],
+     "a": 2,
+     "exp": [
+      "$E_n=\\dfrac{E_1}{n^2}$ → $E_3=-\\dfrac{E}{9}$.",
+      "Likewise the second orbit has $-\\dfrac{E}{4}$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 03 May (M) | MHT-CET 2024 · 03 May (E)",
+     "q": "The energy associated with the first orbit of He<sup>+</sup> is",
+     "o": [
+      "$-4.36\\times10^{-18}$ J",
+      "$-8.72\\times10^{-18}$ J",
+      "$-2.18\\times10^{-18}$ J",
+      "$-5.45\\times10^{-19}$ J"
+     ],
+     "a": 1,
+     "exp": [
+      "He⁺: Z = 2, n = 1.",
+      "$E=-2.18\\times10^{-18}\\times\\dfrac{4}{1}=-8.72\\times10^{-18}$ J"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (M) | MHT-CET 2022 · 05 Aug (E)",
+     "q": "The energy of the first orbit of Li<sup>2+</sup> is",
+     "o": [
+      "$-2.18\\times10^{-18}$ J",
+      "$-6.54\\times10^{-18}$ J",
+      "$-8.72\\times10^{-18}$ J",
+      "$-1.962\\times10^{-17}$ J"
+     ],
+     "a": 3,
+     "exp": [
+      "Li²⁺: Z = 3 → $E_1=-2.18\\times10^{-18}\\times9=-1.962\\times10^{-17}$ J.",
+      "For its 3rd orbit: $E_3=-2.18\\times10^{-18}\\times\\dfrac{9}{9}=-2.18\\times10^{-18}$ J (same as H ground state)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (E) | MHT-CET 2024 · 10 May (M)",
+     "q": "The radius of the first orbit of He<sup>+</sup> is (Bohr radius 52.9 pm)",
+     "o": [
+      "26.45 pm",
+      "13.2 pm",
+      "105.8 pm",
+      "52.9 pm"
+     ],
+     "a": 0,
+     "exp": [
+      "$r=52.9\\times\\dfrac{n^2}{Z}=52.9\\times\\dfrac{1}{2}=26.45$ pm"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (M)",
+     "q": "The radius of the first orbit of Li<sup>2+</sup> is",
+     "o": [
+      "158.7 pm",
+      "26.45 pm",
+      "17.63 pm",
+      "52.9 pm"
+     ],
+     "a": 2,
+     "exp": [
+      "$r=\\dfrac{52.9}{3}=17.63$ pm"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 10 Aug (M)",
+     "q": "The radius of the first orbit of Be<sup>3+</sup> is",
+     "o": [
+      "211.6 pm",
+      "52.9 pm",
+      "26.45 pm",
+      "13.23 pm"
+     ],
+     "a": 3,
+     "exp": [
+      "Be: Z = 4 → $r=\\dfrac{52.9}{4}=13.23$ pm"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (M) | MHT-CET 2023 · 10 May (E)",
+     "q": "The radius of the fourth orbit of Be<sup>3+</sup> is",
+     "o": [
+      "52.9 pm",
+      "846.4 pm",
+      "211.6 pm",
+      "13.2 pm"
+     ],
+     "a": 2,
+     "exp": [
+      "$r=52.9\\times\\dfrac{16}{4}=211.6$ pm"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (E)",
+     "q": "The radius of the fourth orbit of B<sup>4+</sup> (Z = 5) is",
+     "o": [
+      "211.6 pm",
+      "169.3 pm",
+      "846.4 pm",
+      "42.3 pm"
+     ],
+     "a": 1,
+     "exp": [
+      "$r=52.9\\times\\dfrac{16}{5}=169.3$ pm"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (M)",
+     "q": "The radius of the third orbit of He<sup>+</sup> is",
+     "o": [
+      "26.45 pm",
+      "476.1 pm",
+      "158.7 pm",
+      "238.05 pm"
+     ],
+     "a": 3,
+     "exp": [
+      "$r=52.9\\times\\dfrac{9}{2}=238.05$ pm"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (M) | MHT-CET 2023 · 12 May (E)",
+     "q": "The radius of the first orbit of hydrogen is R pm (= 52.9 pm). The radius of its fourth orbit is",
+     "o": [
+      "16R = 846.4 pm",
+      "4R = 211.6 pm",
+      "8R = 423.2 pm",
+      "2R = 105.8 pm"
+     ],
+     "a": 0,
+     "exp": [
+      "$r\\propto n^2$ → $r_4=16R=16\\times52.9=846.4$ pm"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 11 Aug (M)",
+     "q": "For a hydrogen-like species, the radius of an orbit is related to the orbit number n and nuclear charge Z as",
+     "o": [
+      "$r\\propto n^2Z$",
+      "$r\\propto\\dfrac{Z^2}{n}$",
+      "$r\\propto\\dfrac{n^2}{Z}$",
+      "$r\\propto\\dfrac{Z}{n^2}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$r_n=52.9\\dfrac{n^2}{Z}$ pm — bigger shell, bigger radius; bigger nuclear charge, smaller radius."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (M) | MHT-CET 2022 · 11 Aug (E) | MHT-CET 2022 · 10 Aug (E)",
+     "q": "Which of the following is NOT a hydrogen-like species?",
+     "o": [
+      "Li<sup>2+</sup>",
+      "He",
+      "Be<sup>3+</sup>",
+      "He<sup>+</sup>"
+     ],
+     "a": 1,
+     "exp": [
+      "Hydrogen-like species have only ONE electron.",
+      "He has 2 electrons; He⁺, Li²⁺ and Be³⁺ each have 1."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (E) | MHT-CET 2023 · 11 May (E)",
+     "q": "Which statement about Bohr’s model is NOT correct?",
+     "o": [
+      "It explains the spectra of multi-electron atoms",
+      "Energy is emitted when an electron jumps to a lower orbit",
+      "Angular momentum of the electron is quantised",
+      "Electrons revolve in fixed circular orbits"
+     ],
+     "a": 0,
+     "exp": [
+      "Bohr’s model works only for one-electron species (H, He⁺, Li²⁺…).",
+      "It cannot explain spectra of multi-electron atoms, the Zeeman/Stark effects or the wave nature of the electron."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 09 May (E)",
+     "q": "Which statement about Rutherford’s atomic model is NOT true?",
+     "o": [
+      "It explains the stability of the atom",
+      "Most of the atom is empty space",
+      "Electrons revolve around the nucleus",
+      "The positive charge and mass are in a small nucleus"
+     ],
+     "a": 0,
+     "exp": [
+      "A revolving charged electron should radiate energy and spiral into the nucleus.",
+      "Rutherford’s model could not explain why this does not happen — it fails on stability."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spectrum",
+   "title": "Hydrogen Line Spectrum: Lyman, Balmer, Paschen",
+   "notes": "<p>When the electron falls from a higher orbit n<sub>2</sub> to a lower orbit n<sub>1</sub>, light of one fixed wavenumber is emitted. All such lines form series named by the <b>lower (final) level</b>:</p>\n<ul><li>n<sub>1</sub> = 1: <b>Lyman</b> (UV) · n<sub>1</sub> = 2: <b>Balmer</b> (<b>visible</b>) · n<sub>1</sub> = 3: <b>Paschen</b> (IR) · n<sub>1</sub> = 4: Brackett · n<sub>1</sub> = 5: Pfund.</li>\n<li><b>Longest wavelength</b> (lowest energy, “first line”) = n<sub>1</sub> → n<sub>1</sub> + 1. <b>Shortest wavelength</b> (series limit) = ∞ → n<sub>1</sub>.</li></ul>",
+   "formulas": [
+    [
+     "Rydberg formula (R_H = 109677 cm⁻¹)",
+     "\\bar\\nu=\\dfrac1\\lambda=R_H\\left(\\dfrac{1}{n_1^2}-\\dfrac{1}{n_2^2}\\right)"
+    ],
+    [
+     "First (longest λ) line of Lyman",
+     "\\bar\\nu=\\tfrac34R_H=82258\\ \\text{cm}^{-1},\\ \\lambda=121.6\\ \\text{nm}"
+    ],
+    [
+     "First line of Balmer",
+     "\\bar\\nu=\\tfrac{5}{36}R_H=15233\\ \\text{cm}^{-1},\\ \\lambda=656.5\\ \\text{nm}"
+    ],
+    [
+     "Series limit of Lyman",
+     "\\lambda_{\\min}=\\dfrac{1}{R_H}=91.2\\ \\text{nm}"
+    ]
+   ],
+   "tip": "Series name = LOWER level (1 Lyman, 2 Balmer, 3 Paschen). First line = smallest jump = longest wavelength.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2024 · 16 May (E)",
+     "q": "Which series of the hydrogen spectrum lies in the visible region?",
+     "o": [
+      "Paschen",
+      "Balmer",
+      "Brackett",
+      "Lyman"
+     ],
+     "a": 1,
+     "exp": [
+      "Lines ending at n = 2 (Balmer) fall in 400–700 nm: visible. Lyman is UV; Paschen and Brackett are IR."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 11 May (M)",
+     "q": "An electron in hydrogen jumps from n = 5 to n = 3. The line belongs to the",
+     "o": [
+      "Balmer series",
+      "Lyman series",
+      "Pfund series",
+      "Paschen series"
+     ],
+     "a": 3,
+     "exp": [
+      "The series is named by the final (lower) level: n₁ = 3 → Paschen."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (E) | MHT-CET 2025 · 19 Apr (E) | MHT-CET 2024 · 03 May (E) | MHT-CET 2023 · 14 May (M) | MHT-CET 2023 · 13 May (E) | MHT-CET 2023 · 09 May (M) | MHT-CET 2023 · 09 May (E) | MHT-CET 2022 · 05 Aug (M)",
+     "q": "Calculate the wavenumber of the photon emitted when the electron in hydrogen falls from n = 3 to n = 2 ($R_H=109677\\ \\text{cm}^{-1}$).",
+     "o": [
+      "$82258\\ \\text{cm}^{-1}$",
+      "$97491\\ \\text{cm}^{-1}$",
+      "$5331\\ \\text{cm}^{-1}$",
+      "$15233\\ \\text{cm}^{-1}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\bar\\nu=109677\\left(\\dfrac14-\\dfrac19\\right)=109677\\times\\dfrac{5}{36}$",
+      "$=15233\\ \\text{cm}^{-1}$ (first, lowest Balmer line).",
+      "Same method for other jumps: 2→1: 82258; 4→2: 20564; 4→1: 102822 cm⁻¹. Wavelength = 1 ÷ wavenumber."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "The longest wavelength in the Balmer series of hydrogen is ($R_H=109677\\ \\text{cm}^{-1}$)",
+     "o": [
+      "486.2 nm",
+      "121.6 nm",
+      "364.6 nm",
+      "656.5 nm"
+     ],
+     "a": 3,
+     "exp": [
+      "Longest λ = smallest energy jump: n = 3 → 2.",
+      "$\\dfrac1\\lambda=\\dfrac{5R_H}{36}=15233\\ \\text{cm}^{-1}$",
+      "$\\lambda=6.565\\times10^{-5}\\ \\text{cm}=656.5$ nm (red H-α line)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "The longest wavelength in the Lyman series of hydrogen is",
+     "o": [
+      "102.6 nm",
+      "91.2 nm",
+      "656.5 nm",
+      "121.6 nm"
+     ],
+     "a": 3,
+     "exp": [
+      "Jump n = 2 → 1: $\\dfrac1\\lambda=\\dfrac34R_H=82258\\ \\text{cm}^{-1}$",
+      "$\\lambda=1.216\\times10^{-5}\\ \\text{cm}=121.6$ nm"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (M)",
+     "q": "The wavenumber of the lowest-energy transition in the Lyman series is",
+     "o": [
+      "$109677\\ \\text{cm}^{-1}$",
+      "$15233\\ \\text{cm}^{-1}$",
+      "$27419\\ \\text{cm}^{-1}$",
+      "$82258\\ \\text{cm}^{-1}$"
+     ],
+     "a": 3,
+     "exp": [
+      "Lowest energy = n 2 → 1: $\\dfrac34\\times109677=82258\\ \\text{cm}^{-1}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (E)",
+     "q": "The shortest wavelength in the Lyman series of hydrogen is",
+     "o": [
+      "656.5 nm",
+      "364.6 nm",
+      "91.2 nm",
+      "121.6 nm"
+     ],
+     "a": 2,
+     "exp": [
+      "Shortest λ = series limit, n = ∞ → 1: $\\bar\\nu=R_H$.",
+      "$\\lambda=\\dfrac1{109677}\\ \\text{cm}=9.12\\times10^{-6}$ cm = 91.2 nm"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (M)",
+     "q": "The wavenumber of the lowest-energy transition in the Paschen series is",
+     "o": [
+      "$15233\\ \\text{cm}^{-1}$",
+      "$2468\\ \\text{cm}^{-1}$",
+      "$12186\\ \\text{cm}^{-1}$",
+      "$5331\\ \\text{cm}^{-1}$"
+     ],
+     "a": 3,
+     "exp": [
+      "Lowest energy in Paschen: n = 4 → 3.",
+      "$\\bar\\nu=109677\\left(\\dfrac19-\\dfrac1{16}\\right)=109677\\times\\dfrac{7}{144}=5331\\ \\text{cm}^{-1}$"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dual-nature",
+   "title": "Dual Nature of Matter & Heisenberg’s Uncertainty Principle",
+   "notes": "<p><b>de Broglie</b>: every moving particle behaves like a wave with $\\lambda=\\dfrac{h}{mv}=\\dfrac hp$. It matters only for tiny particles like electrons.</p>\n<p><b>Heisenberg’s uncertainty principle</b>: it is impossible to know the exact position and exact momentum of an electron at the same time: $\\Delta x\\cdot\\Delta p\\ge\\dfrac{h}{4\\pi}$. That is why we speak of <b>orbitals</b> (probability regions), not fixed orbits.</p>\n<p>Useful values: $h=6.626\\times10^{-34}$ J s, electron mass $m=9.11\\times10^{-31}$ kg.</p>",
+   "formulas": [
+    [
+     "de Broglie wavelength",
+     "\\lambda=\\dfrac{h}{mv}=\\dfrac{h}{p}"
+    ],
+    [
+     "Momentum from wavelength",
+     "p=\\dfrac{h}{\\lambda}"
+    ],
+    [
+     "Uncertainty principle",
+     "\\Delta x\\cdot m\\Delta v\\ge\\dfrac{h}{4\\pi}"
+    ]
+   ],
+   "tip": "de Broglie: λ = h/mv. Uncertainty: Δx·mΔv ≥ h/4π (note 4π, not 2π).",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (M) | MHT-CET 2026 · 15 Apr (E)",
+     "q": "An electron in the first Bohr orbit moves at $2.18\\times10^{6}$ m s<sup>−1</sup>. Its de Broglie wavelength is ($m=9.11\\times10^{-31}$ kg)",
+     "o": [
+      "334 pm",
+      "52.9 pm",
+      "3.34 nm",
+      "33.4 pm"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\lambda=\\dfrac{h}{mv}=\\dfrac{6.626\\times10^{-34}}{9.11\\times10^{-31}\\times2.18\\times10^6}$",
+      "$=3.34\\times10^{-10}$ m = 334 pm (= circumference $2\\pi r_1$ of the orbit)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (E)",
+     "q": "The de Broglie wavelength of a ball of mass 0.1 kg moving at 10 m s<sup>−1</sup> is",
+     "o": [
+      "$6.626\\times10^{-32}$ m",
+      "$6.626\\times10^{-35}$ m",
+      "$1.5\\times10^{33}$ m",
+      "$6.626\\times10^{-34}$ m"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\lambda=\\dfrac{6.626\\times10^{-34}}{0.1\\times10}=6.626\\times10^{-34}$ m — far too small to notice for everyday objects."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 27 Apr (E)",
+     "q": "An electron has a de Broglie wavelength of 58 nm. Its velocity is",
+     "o": [
+      "$5.8\\times10^{4}$ m s<sup>−1</sup>",
+      "$1.25\\times10^{6}$ m s<sup>−1</sup>",
+      "$1.25\\times10^{4}$ m s<sup>−1</sup>",
+      "$1.25\\times10^{2}$ m s<sup>−1</sup>"
+     ],
+     "a": 2,
+     "exp": [
+      "$v=\\dfrac{h}{m\\lambda}=\\dfrac{6.626\\times10^{-34}}{9.11\\times10^{-31}\\times58\\times10^{-9}}$",
+      "$=1.25\\times10^4$ m s⁻¹"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 02 May (E)",
+     "q": "The momentum of a particle whose de Broglie wavelength is 6.0 Å is",
+     "o": [
+      "$1.10\\times10^{-14}$ kg m s<sup>−1</sup>",
+      "$1.10\\times10^{-24}$ kg m s<sup>−1</sup>",
+      "$3.98\\times10^{-43}$ kg m s<sup>−1</sup>",
+      "$9.06\\times10^{23}$ kg m s<sup>−1</sup>"
+     ],
+     "a": 1,
+     "exp": [
+      "$p=\\dfrac h\\lambda=\\dfrac{6.626\\times10^{-34}}{6.0\\times10^{-10}}=1.10\\times10^{-24}$ kg m s⁻¹"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (M) | MHT-CET 2024 · 09 May (M)",
+     "q": "Which principle states that the exact position and exact momentum of an electron cannot be determined simultaneously?",
+     "o": [
+      "Aufbau principle",
+      "Heisenberg’s uncertainty principle",
+      "de Broglie hypothesis",
+      "Pauli’s exclusion principle"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\Delta x\\cdot\\Delta p\\ge\\dfrac{h}{4\\pi}$ — measuring one precisely makes the other uncertain."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M)",
+     "q": "The uncertainty in the position of an electron is 50 pm. The minimum uncertainty in its velocity is ($m=9.11\\times10^{-31}$ kg)",
+     "o": [
+      "$1.16\\times10^{4}$ m s<sup>−1</sup>",
+      "$1.16\\times10^{6}$ m s<sup>−1</sup>",
+      "$5.8\\times10^{5}$ m s<sup>−1</sup>",
+      "$2.3\\times10^{6}$ m s<sup>−1</sup>"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\Delta v=\\dfrac{h}{4\\pi m\\Delta x}=\\dfrac{6.626\\times10^{-34}}{4\\times3.14\\times9.11\\times10^{-31}\\times50\\times10^{-12}}$",
+      "$=1.16\\times10^6$ m s⁻¹"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantum-numbers",
+   "title": "Quantum Numbers, Orbitals, Nodes & Energy Order",
+   "notes": "<p>Four quantum numbers describe an electron:</p>\n<ul><li><b>n</b> (principal, 1, 2, 3…): shell, size and energy. Shell n has <b>n<sup>2</sup> orbitals</b> and holds <b>2n<sup>2</sup> electrons</b>.</li>\n<li><b>l</b> (azimuthal, 0 to n−1): subshell and <b>shape</b>. l = 0 s, 1 p, 2 d, 3 f. A subshell holds 2(2l + 1) electrons.</li>\n<li><b>m<sub>l</sub></b> (magnetic, −l … +l): <b>orientation</b> of the orbital; 2l + 1 values.</li>\n<li><b>m<sub>s</sub></b> (spin, +½ or −½): spin. Two electrons in one orbital differ only in spin.</li></ul>\n<p><b>Nodes</b>: radial = n − l − 1; angular = l; total = n − 1. Four d orbitals are cloverleaf shaped; <b>d<sub>z²</sub></b> has a different shape (dumb-bell with a ring).</p>\n<p><b>Energy order (n + l rule)</b>: lower n + l → lower energy; if equal, lower n first. 1s &lt; 2s &lt; 2p &lt; 3s &lt; 3p &lt; 4s &lt; 3d &lt; 4p &lt; 5s… In the <b>H atom</b> energy depends only on n, so 3s, 3p, 3d are <b>degenerate</b>.</p>",
+   "formulas": [
+    [
+     "Orbitals and electrons in shell n",
+     "\\text{orbitals}=n^2,\\quad \\text{electrons}=2n^2"
+    ],
+    [
+     "Values of m for a given l",
+     "m_l=-l\\ldots+l\\ \\ (2l+1\\ \\text{values})"
+    ],
+    [
+     "Electrons in a subshell",
+     "2(2l+1)"
+    ],
+    [
+     "Nodes",
+     "\\text{radial}=n-l-1,\\ \\text{angular}=l,\\ \\text{total}=n-1"
+    ]
+   ],
+   "tip": "n + l rule: smaller sum fills first; for a tie, smaller n first. In H-atom only n decides energy.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2022 · 07 Aug (M)",
+     "q": "The magnetic quantum number describes",
+     "o": [
+      "the size of an orbital",
+      "the shape of an orbital",
+      "the spin of an electron",
+      "the orientation of an orbital in space"
+     ],
+     "a": 3,
+     "exp": [
+      "n → size/energy, l → shape, m<sub>l</sub> → orientation, m<sub>s</sub> → spin."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 23 Sep (M)",
+     "q": "Two electrons occupying the same orbital are distinguished by the",
+     "o": [
+      "principal quantum number",
+      "magnetic quantum number",
+      "azimuthal quantum number",
+      "spin quantum number"
+     ],
+     "a": 3,
+     "exp": [
+      "Same orbital → same n, l, m<sub>l</sub>. By Pauli’s principle they must differ in m<sub>s</sub> (+½ and −½)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E) | MHT-CET 2024 · 15 May (E) | MHT-CET 2024 · 10 May (E) | MHT-CET 2021 · 20 Sep (M)",
+     "q": "An electron has n = 4, l = 3, m<sub>l</sub> = 0. It is in a",
+     "o": [
+      "4p orbital",
+      "4f orbital",
+      "4d orbital",
+      "3f orbital"
+     ],
+     "a": 1,
+     "exp": [
+      "l = 3 means f; n = 4 → 4f.",
+      "Key: l = 0 s, 1 p, 2 d, 3 f (e.g. n = 3, l = 1 → 3p; n = 5, l = 2 → 5d)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M)",
+     "q": "Which set of quantum numbers is NOT possible?",
+     "o": [
+      "n = 2, l = 2, m<sub>l</sub> = 0",
+      "n = 3, l = 2, m<sub>l</sub> = −2",
+      "n = 1, l = 0, m<sub>l</sub> = 0",
+      "n = 4, l = 3, m<sub>l</sub> = +3"
+     ],
+     "a": 0,
+     "exp": [
+      "l can only be 0 to n − 1. For n = 2, l can be 0 or 1 — never 2.",
+      "(m<sub>l</sub> must lie between −l and +l.)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "Which set of quantum numbers is correct for an electron in a 3d orbital?",
+     "o": [
+      "n = 3, l = 2, m<sub>l</sub> = −1, m<sub>s</sub> = +½",
+      "n = 3, l = 1, m<sub>l</sub> = −2, m<sub>s</sub> = −½",
+      "n = 2, l = 2, m<sub>l</sub> = 0, m<sub>s</sub> = +½",
+      "n = 3, l = 3, m<sub>l</sub> = +1, m<sub>s</sub> = +½"
+     ],
+     "a": 0,
+     "exp": [
+      "3d → n = 3, l = 2; m<sub>l</sub> can be −2 … +2; m<sub>s</sub> = ±½."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 24 Sep (M)",
+     "q": "For a given value of l, the number of allowed values of m<sub>l</sub> is",
+     "o": [
+      "2l",
+      "2l + 1",
+      "l + 1",
+      "n − 1"
+     ],
+     "a": 1,
+     "exp": [
+      "m<sub>l</sub> runs from −l to +l including 0 → 2l + 1 values (p: 3, d: 5, f: 7)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 24 Sep (E)",
+     "q": "The maximum number of electrons in a subshell with l = 2 is",
+     "o": [
+      "6",
+      "2",
+      "10",
+      "14"
+     ],
+     "a": 2,
+     "exp": [
+      "l = 2 → d subshell: 5 orbitals × 2 = 10 electrons."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (M) | MHT-CET 2023 · 14 May (M)",
+     "q": "The total number of orbitals in the N shell and the maximum electrons it can hold are",
+     "o": [
+      "8 orbitals, 16 electrons",
+      "16 orbitals, 32 electrons",
+      "16 orbitals, 16 electrons",
+      "4 orbitals, 8 electrons"
+     ],
+     "a": 1,
+     "exp": [
+      "N shell: n = 4.",
+      "Orbitals $=n^2=16$; electrons $=2n^2=32$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (E)",
+     "q": "The number of nodes in a 2s orbital is",
+     "o": [
+      "2",
+      "0",
+      "1",
+      "3"
+     ],
+     "a": 2,
+     "exp": [
+      "Radial nodes = n − l − 1 = 2 − 0 − 1 = 1; angular nodes = l = 0.",
+      "Total = 1."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M)",
+     "q": "Which d orbital has a shape different from the other four?",
+     "o": [
+      "d<sub>xy</sub>",
+      "d<sub>yz</sub>",
+      "d<sub>z²</sub>",
+      "d<sub>x²−y²</sub>"
+     ],
+     "a": 2,
+     "exp": [
+      "d<sub>xy</sub>, d<sub>yz</sub>, d<sub>xz</sub>, d<sub>x²−y²</sub> are cloverleaf (four lobes).",
+      "d<sub>z²</sub> has two lobes along z with a ring (doughnut) round the middle."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E) | MHT-CET 2024 · 02 May (E)",
+     "q": "Which orbital has the same value of (n + l) as the 3d orbital?",
+     "o": [
+      "4s",
+      "3s",
+      "2p",
+      "4p"
+     ],
+     "a": 3,
+     "exp": [
+      "3d: n + l = 3 + 2 = 5.",
+      "4p: 4 + 1 = 5 ✓; 4s: 4; 3s: 3; 2p: 3. (5s also has 5.)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (E)",
+     "q": "Which orbital has the highest energy in a multi-electron atom?",
+     "o": [
+      "4p",
+      "5s",
+      "4s",
+      "3d"
+     ],
+     "a": 1,
+     "exp": [
+      "n + l: 4s = 4, 3d = 5, 4p = 5, 5s = 5.",
+      "For equal n + l, higher n has higher energy → 5s > 4p > 3d."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (E)",
+     "q": "Which orbital has the lowest energy in a multi-electron atom?",
+     "o": [
+      "4p",
+      "4s",
+      "3d",
+      "5s"
+     ],
+     "a": 1,
+     "exp": [
+      "n + l: 4s = 4 (smallest) → lowest energy. (3d = 5, 4p = 5, 5s = 5.)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 10 May (M)",
+     "q": "Which orbitals are degenerate (same energy) in a hydrogen atom?",
+     "o": [
+      "2s and 3s",
+      "2p and 3p",
+      "3s, 3p and 3d",
+      "3d and 4s"
+     ],
+     "a": 2,
+     "exp": [
+      "For one-electron species energy depends only on n.",
+      "So all orbitals with n = 3 (3s, 3p, 3d) have equal energy."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "configuration",
+   "title": "Electronic Configuration: Aufbau, Pauli, Hund & Unpaired Electrons",
+   "notes": "<ul><li><b>Aufbau principle</b>: electrons fill orbitals in order of increasing energy (n + l rule).</li>\n<li><b>Pauli’s exclusion principle</b>: no two electrons in an atom can have all four quantum numbers the same → max 2 electrons per orbital, with opposite spins.</li>\n<li><b>Hund’s rule of maximum multiplicity</b>: in a subshell, pairing does not start until every orbital has one electron (with parallel spins).</li></ul>\n<p><b>Exceptions</b> (half-filled and fully filled d are extra stable): Cr = [Ar] 3d<sup>5</sup> 4s<sup>1</sup> (not 3d<sup>4</sup> 4s<sup>2</sup>); Cu = [Ar] 3d<sup>10</sup> 4s<sup>1</sup>.</p>\n<p>For ions of d-block elements, remove 4s electrons first: Fe<sup>2+</sup> = [Ar] 3d<sup>6</sup>, Cu<sup>2+</sup> = [Ar] 3d<sup>9</sup>.</p>",
+   "formulas": [
+    [
+     "Unpaired electrons in dⁿ (n ≤ 5)",
+     "\\text{unpaired}=n"
+    ],
+    [
+     "Unpaired electrons in dⁿ (n > 5)",
+     "\\text{unpaired}=10-n"
+    ]
+   ],
+   "tip": "Cr and Cu are the two configuration exceptions every year: 3d⁵4s¹ and 3d¹⁰4s¹.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (E)",
+     "q": "“Pairing of electrons in the orbitals of a subshell does not take place until each orbital is singly occupied.” This is",
+     "o": [
+      "Aufbau principle",
+      "Heisenberg’s principle",
+      "Pauli’s exclusion principle",
+      "Hund’s rule of maximum multiplicity"
+     ],
+     "a": 3,
+     "exp": [
+      "Hund’s rule: fill singly first (parallel spins), then pair."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (E) | MHT-CET 2023 · 09 May (M)",
+     "q": "“No two electrons in an atom can have the same set of all four quantum numbers.” This is",
+     "o": [
+      "Aufbau principle",
+      "Hund’s rule",
+      "de Broglie’s hypothesis",
+      "Pauli’s exclusion principle"
+     ],
+     "a": 3,
+     "exp": [
+      "Pauli’s principle — hence an orbital holds at most 2 electrons of opposite spin."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (E)",
+     "q": "How many electrons are present in s orbitals and in p orbitals of argon (Z = 18)?",
+     "o": [
+      "8 in s, 10 in p",
+      "6 in s, 10 in p",
+      "4 in s, 14 in p",
+      "6 in s, 12 in p"
+     ],
+     "a": 3,
+     "exp": [
+      "Ar: 1s² 2s² 2p⁶ 3s² 3p⁶.",
+      "s: 2 + 2 + 2 = 6; p: 6 + 6 = 12."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (E)",
+     "q": "The numbers of unpaired electrons in ground-state Si (Z = 14) and Cr (Z = 24) are",
+     "o": [
+      "4 and 6",
+      "0 and 5",
+      "2 and 4",
+      "2 and 6"
+     ],
+     "a": 3,
+     "exp": [
+      "Si: [Ne] 3s² 3p² → two p electrons in separate orbitals → 2 unpaired.",
+      "Cr: [Ar] 3d⁵ 4s¹ → 5 + 1 = 6 unpaired."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M)",
+     "q": "The numbers of unpaired electrons in Cu<sup>2+</sup> and Fe are",
+     "o": [
+      "2 and 6",
+      "1 and 4",
+      "1 and 2",
+      "0 and 4"
+     ],
+     "a": 1,
+     "exp": [
+      "Cu²⁺: [Ar] 3d⁹ → 1 unpaired.",
+      "Fe: [Ar] 3d⁶ 4s² → 3d⁶ has 4 unpaired."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (E)",
+     "q": "Which element has the maximum number of unpaired electrons in its ground state?",
+     "o": [
+      "Fe (Z = 26)",
+      "Cu (Z = 29)",
+      "Cr (Z = 24)",
+      "Mn (Z = 25)"
+     ],
+     "a": 2,
+     "exp": [
+      "Cr: 3d⁵ 4s¹ → 6; Mn: 3d⁵ 4s² → 5; Fe: 3d⁶ → 4; Cu: 3d¹⁰ 4s¹ → 1."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 08 Aug (M) | MHT-CET 2022 · 07 Aug (M) | MHT-CET 2020 · 20 Oct (M)",
+     "q": "Chromium’s expected configuration is [Ar] 3d<sup>4</sup> 4s<sup>2</sup>, but its observed configuration has how many unpaired electrons?",
+     "o": [
+      "4",
+      "6",
+      "2",
+      "5"
+     ],
+     "a": 1,
+     "exp": [
+      "Observed: [Ar] 3d⁵ 4s¹ — a half-filled d subshell is extra stable.",
+      "Unpaired = 5 (3d) + 1 (4s) = 6. (Copper is the other exception: [Ar] 3d¹⁰ 4s¹.)"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (E)",
+     "q": "Which element has only one electron in its 4s orbital and no d electrons?",
+     "o": [
+      "Potassium (Z = 19)",
+      "Calcium (Z = 20)",
+      "Scandium (Z = 21)",
+      "Zinc (Z = 30)"
+     ],
+     "a": 0,
+     "exp": [
+      "K: [Ar] 4s¹.",
+      "Ca: 4s²; Sc: 3d¹ 4s²; Zn: 3d¹⁰ 4s². (Cr and Cu also have 4s¹ but contain d electrons.)"
+     ]
+    }
+   ]
+  }
+ ]
+}
