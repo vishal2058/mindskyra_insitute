@@ -1,0 +1,34 @@
+// ─────────────────────────────────────────────────────────────
+// Student self-entered marks  →  teacher approval
+// Paste this block INSIDE `match /databases/{database}/documents { ... }`
+// in Firebase Console → Firestore Database → Rules, then Publish.
+// (Adjust isTeacher()/isAdmin() if your rules already define helpers.)
+// ─────────────────────────────────────────────────────────────
+
+function msRole() {
+  return get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role;
+}
+
+match /markClaims/{claimId} {
+  // Student can read their own requests; teachers/admins can read all.
+  allow read: if request.auth != null &&
+    (resource.data.studentId == request.auth.uid || msRole() in ['teacher', 'admin']);
+
+  // Student can create/update ONLY their own request, ONLY as "pending",
+  // ONLY with the fixed doc id  <testId>_<uid>,
+  // and NOT once the teacher has approved it.
+  allow create, update: if request.auth != null
+    && msRole() == 'student'
+    && claimId == request.resource.data.testId + '_' + request.auth.uid
+    && request.resource.data.studentId == request.auth.uid
+    && request.resource.data.status == 'pending'
+    && request.resource.data.claimedMarks is number
+    && request.resource.data.claimedMarks >= 0
+    && (resource == null || resource.data.status != 'approved');
+
+  // Teachers/admins approve, correct, reject or delete.
+  allow update, delete: if request.auth != null && msRole() in ['teacher', 'admin'];
+}
+
+// IMPORTANT: keep testMarks writable by teachers/admins only (students read their own).
+// Students must NOT be able to write testMarks directly, or the approval step is pointless.
