@@ -540,8 +540,8 @@ function buildClasses(){
 async function cdata(k = S.cls, force){
   if (!force && S.cache[k]) return S.cache[k];
   const q = c => db.collection(c).where('class','==',k).get().then(s => s.docs.map(d => ({id:d.id, ...d.data()}))).catch(() => []);
-  const [att, marks, fb] = await Promise.all([q('attendance'), q('testMarks'), q('adminFeedback')]);
-  return S.cache[k] = { att, marks, fb };
+  const [att, marks, fb, claims] = await Promise.all([q('attendance'), q('testMarks'), q('adminFeedback'), q('markClaims')]);
+  return S.cache[k] = { att, marks, fb, claims };
 }
 async function sync(){ toast('Refreshing data…'); await loadAll(); render(); toast('Everything is up to date'); }
 
@@ -1081,11 +1081,14 @@ async function pTests(){
   $('main').innerHTML = head('Tests & marks', esc(clsLabel(S.cls)), `<button class="btn b-pri" onclick="testForm()">${ic('plus')}New test</button>`) + `<div class="panel" id="tl">${tests.length ? skel(3) : empty('clip','No tests yet','Create a test, then enter marks for each student.', `<button class="btn b-pri" onclick="testForm()">${ic('plus')}New test</button>`)}</div>`;
   if (!tests.length) return;
   const data = await cdata(); if (S.page !== 'tests') return; const n = cStudents().length;
+  const pend = (data.claims||[]).filter(c => c.status === 'pending'), ids = new Set(tests.map(t => t.id)), pAll = pend.filter(c => ids.has(c.testId)).length;
+  $('tl').insertAdjacentHTML('beforebegin', pAll ? `<div class="panel" style="padding:12px 16px;margin-bottom:12px;background:var(--indbg);border-color:var(--indline)"><b style="color:var(--ind)">${pAll} student-entered mark${pAll>1?'s':''} waiting for your approval</b><div class="muted" style="font-size:.85rem;margin-top:2px">Open a test with the blue tag, check each mark, correct any wrong ones, then press Save marks.</div></div>` : '');
   $('tl').innerHTML = tests.map(t => {
+    const pc_ = pend.filter(c => c.testId === t.id).length;
     const g = data.marks.filter(m => m.testId === t.id && typeof m.marksObtained === 'number'), avg = g.length ? pc(g.reduce((a,m) => a + m.marksObtained, 0) / g.length, t.maxMarks) : null, top = g.length ? Math.max(...g.map(m => m.marksObtained)) : null;
     return `<div class="it wrap"><div class="tile t-test">${ic('clip')}</div>
       <div class="tx click" style="cursor:pointer" onclick="marksDlg('${t.id}')"><b>${esc(t.title)}</b><span>${esc(t.subjectName||'—')} · ${fmt(t.testDate)} · out of ${t.maxMarks}</span>
-        <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:6px">${g.length ? `<span class="tag">${g.length}/${n} graded</span><span class="tag tg-${tone(avg)}">Average ${avg}%</span><span class="tag tg-gold">Top ${top}</span>` : '<span class="tag tg-warn">Marks not entered</span>'}${t.paperUrl ? `<a class="tag" href="${esc(t.paperUrl)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${ic('ext',12)}Paper</a>` : ''}</div></div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:6px">${g.length ? `<span class="tag">${g.length}/${n} graded</span><span class="tag tg-${tone(avg)}">Average ${avg}%</span><span class="tag tg-gold">Top ${top}</span>` : '<span class="tag tg-warn">Marks not entered</span>'}${pc_ ? `<span class="tag tg-ind">${pc_} to approve</span>` : ''}${t.paperUrl ? `<a class="tag" href="${esc(t.paperUrl)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${ic('ext',12)}Paper</a>` : ''}</div></div>
       <button class="btn b-sm b-pri" onclick="marksDlg('${t.id}')">Marks</button><button class="btn b-ic dsk" onclick="testForm('${t.id}')" title="Edit">${ic('edit',16)}</button><button class="btn b-ic del dsk" onclick="delTest('${t.id}')" title="Delete">${ic('trash',16)}</button></div>`; }).join('');
 }
 function testForm(id){
@@ -1113,37 +1116,51 @@ function testForm(id){
 async function delTest(id){
   const t = S.tests.find(x => x.id === id);
   if (!await ask(`Delete ${esc(t.title)}?`, 'The test and all marks entered for it will be deleted.')) return;
-  try { const s = await db.collection('testMarks').where('testId','==',id).get(); await commit([{ref:db.collection('tests').doc(id), del:1}, ...s.docs.map(d => ({ref:d.ref, del:1}))]);
+  try { const s = await db.collection('testMarks').where('testId','==',id).get(), c = await db.collection('markClaims').where('testId','==',id).get().catch(() => ({docs:[]}));
+    await commit([{ref:db.collection('tests').doc(id), del:1}, ...s.docs.map(d => ({ref:d.ref, del:1})), ...c.docs.map(d => ({ref:d.ref, del:1}))]);
     S.tests = S.tests.filter(x => x.id !== id); delete S.cache[S.cls]; render(); toast('Test deleted'); } catch(e) { fail(e); }
 }
 async function marksDlg(id){
   const t = S.tests.find(x => x.id === id); if (!t) return;
   openDlg(esc(t.title), skel(4), true);
-  const snap = await db.collection('testMarks').where('testId','==',id).get().catch(() => ({docs:[]})), ex = {};
+  const [snap, csnap] = await Promise.all([db.collection('testMarks').where('testId','==',id).get().catch(() => ({docs:[]})), db.collection('markClaims').where('testId','==',id).get().catch(() => ({docs:[]}))]), ex = {}, cl = {};
   snap.docs.forEach(d => ex[d.data().studentId] = {id:d.id, ...d.data()});
-  const studs = cStudents(String(t.class));
+  csnap.docs.forEach(d => { const c = {id:d.id, ...d.data()}; if (c.status === 'pending') cl[c.studentId] = c; });
+  const studs = cStudents(String(t.class)), nP = Object.keys(cl).length;
   openDlg(esc(t.title), `
     <div style="display:flex;gap:6px;flex-wrap:wrap;margin:-6px 0 12px"><span class="tag tg-ind">${esc(t.subjectName||'')}</span><span class="tag">${fmt(t.testDate)}</span><span class="tag tg-gold">Out of ${t.maxMarks}</span>${t.paperUrl ? `<a class="tag" href="${esc(t.paperUrl)}" target="_blank" rel="noopener">${ic('ext',12)}Question paper</a>` : ''}</div>
+    ${nP ? `<div style="padding:10px 12px;border-radius:12px;background:var(--indbg);color:var(--ind);font-size:.86rem;margin-bottom:10px"><b>${nP} student${nP>1?'s have':' has'} entered their own marks.</b> They are filled in below with a blue border. Check each one, change any wrong mark, then press <b>Save marks</b> to approve.</div>` : ''}
     <p class="muted" style="margin-bottom:6px">Type marks and save. Clear a box to remove that student's mark. Leave empty if absent.</p>
-    <div style="margin:0 -18px">${studs.map(s => `<div class="it"><div class="av">${esc(initials(sname(s)))}</div><div class="tx"><b>${esc(sname(s))}</b><span>${sroll(s) ? 'Roll '+esc(sroll(s)) : ''}</span></div>
-      <input class="in mk" style="width:86px;text-align:center;font-weight:700" type="number" inputmode="decimal" min="0" max="${t.maxMarks}" data-sid="${s.id}" data-doc="${ex[s.id]?.id||''}" value="${ex[s.id]?.marksObtained ?? ''}" placeholder="—"><span class="muted" style="width:34px">/${t.maxMarks}</span></div>`).join('') || empty('users','No students in this class')}</div>
+    <div style="margin:0 -18px">${studs.map(s => { const c = cl[s.id], val = c ? c.claimedMarks : ex[s.id]?.marksObtained;
+      return `<div class="it"><div class="av">${esc(initials(sname(s)))}</div><div class="tx"><b>${esc(sname(s))}</b><span>${sroll(s) ? 'Roll '+esc(sroll(s)) : ''}</span>${c ? `<div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:4px"><span class="tag tg-ind">Student entered ${esc(c.claimedMarks)}${typeof ex[s.id]?.marksObtained === 'number' ? ` · was ${esc(ex[s.id].marksObtained)}` : ''}</span><button class="btn b-sm b-out" style="height:26px;padding:0 10px" onclick="rejectClaim('${c.id}','${id}')">Reject</button></div>${c.note ? `<span style="font-style:italic">“${esc(c.note)}”</span>` : ''}` : ''}</div>
+      <input class="in mk" style="width:86px;text-align:center;font-weight:700${c ? ';border-color:var(--ind);background:var(--indbg)' : ''}" type="number" inputmode="decimal" min="0" max="${t.maxMarks}" data-sid="${s.id}" data-doc="${ex[s.id]?.id||''}" data-claim="${c?.id||''}" data-claimed="${c ? c.claimedMarks : ''}" value="${val ?? ''}" placeholder="—"><span class="muted" style="width:34px">/${t.maxMarks}</span></div>`; }).join('') || empty('users','No students in this class')}</div>
     <div class="dl-f"><button class="btn b-out" onclick="closeDlg()">Cancel</button><button class="btn b-pri" id="mkS" onclick="saveMarks('${id}')">Save marks</button></div>
     <div style="display:flex;gap:10px;margin-top:10px"><button class="btn b-out b-sm" style="flex:1" onclick="testForm('${id}')">${ic('edit',15)}Edit test</button><button class="btn b-bad b-sm" style="flex:1" onclick="delTest('${id}')">${ic('trash',15)}Delete test</button></div>`, true);
 }
 async function saveMarks(id){
-  const t = S.tests.find(x => x.id === id), ops = []; let bad = 0, n = 0;
+  const t = S.tests.find(x => x.id === id), ops = []; let bad = 0, n = 0, ap = 0, fx = 0;
   document.querySelectorAll('#dl input.mk').forEach(i => {
     const ref = i.dataset.doc ? db.collection('testMarks').doc(i.dataset.doc) : null;
     if (i.value === '') { if (ref) ops.push({ref, del:1}); return; }
     const v = parseFloat(i.value);
     if (isNaN(v) || v < 0 || v > t.maxMarks) { bad++; i.style.borderColor = 'var(--bad)'; return; }
     const s = S.students.find(x => x.id === i.dataset.sid); n++;
-    ops.push({ref:ref || db.collection('testMarks').doc(), data:{testId:id, studentId:s.id, studentName:sname(s), class:String(t.class), subjectName:t.subjectName||'', marksObtained:v, remarks:'', gradedAt:TS()}});
+    const md = {testId:id, studentId:s.id, studentName:sname(s), class:String(t.class), subjectName:t.subjectName||'', marksObtained:v, remarks:'', gradedAt:TS()};
+    if (i.dataset.claim) { const cm = parseFloat(i.dataset.claimed), ed = cm !== v; ap++; if (ed) fx++;
+      Object.assign(md, {source:'student', claimedMarks:cm, approvedBy:S.me.uid, remarks: ed ? `Corrected by teacher (you entered ${cm})` : ''});
+      ops.push({ref:db.collection('markClaims').doc(i.dataset.claim), data:{status:'approved', approvedMarks:v, edited:ed, reviewedAt:TS(), reviewedBy:S.me.uid}}); }
+    ops.push({ref:ref || db.collection('testMarks').doc(), data:md});
   });
   if (bad) return toast(`Marks must be between 0 and ${t.maxMarks}`, true);
   if (!ops.length) return toast('Nothing to save', true);
   $('mkS').disabled = true;
-  try { await commit(ops); delete S.cache[S.cls]; closeDlg(); toast(`Marks saved for ${n} students`); render(); } catch(e) { fail(e); $('mkS').disabled = false; }
+  try { await commit(ops); delete S.cache[S.cls]; closeDlg(); toast(`Marks saved for ${n} students` + (ap ? ` · ${ap} approved${fx ? `, ${fx} corrected` : ''}` : '')); render(); } catch(e) { fail(e); $('mkS').disabled = false; }
+}
+function rejectClaim(cid, tid){
+  form('Reject student marks', [{k:'reason', label:'Tell the student what to fix', type:'textarea', ph:'e.g. Please re-check question 4 and enter again'}], async v => {
+    await db.collection('markClaims').doc(cid).set({status:'rejected', reason:v.reason||'', reviewedAt:TS(), reviewedBy:S.me.uid}, {merge:true});
+    delete S.cache[S.cls]; toast('Marks rejected — the student can enter them again'); marksDlg(tid); if (S.page === 'tests') pTests();
+  }, 'Reject');
 }
 
 /* ════════════ STUDENTS ════════════ */

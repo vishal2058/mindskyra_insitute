@@ -1903,6 +1903,8 @@ let allTests        = [];   // raw test docs for this student's class
 let allTestMarks    = {};   // testId -> marks doc
 let _testsUnsub      = null;
 let _marksUnsub       = null;
+let allMarkClaims    = {};   // testId -> student's own submitted marks (pending / approved / rejected)
+let _claimsUnsub     = null;
 let tsSubjectFilter  = 'all';
 
 async function loadTestSeries() {
@@ -1914,6 +1916,7 @@ async function loadTestSeries() {
 
     if (_testsUnsub) _testsUnsub();
     if (_marksUnsub) _marksUnsub();
+    if (_claimsUnsub) _claimsUnsub();
 
     let testsQuery = db.collection('tests').where('class','==',cls).orderBy('testDate','desc');
     _testsUnsub = testsQuery.onSnapshot((snap) => {
@@ -1947,6 +1950,16 @@ async function loadTestSeries() {
             renderTsProgressStats();
             drawTsProgressChart();
         }, (err) => console.error('Marks load error:', err));
+
+    _claimsUnsub = db.collection('markClaims').where('studentId','==',currentUser.uid)
+        .onSnapshot((snap) => {
+            const c = {};
+            snap.forEach(doc => { const d = doc.data(); c[d.testId] = { id: doc.id, ...d }; });
+            allMarkClaims = c;
+            renderTestSeriesList();
+            const m = document.getElementById('testViewModal');
+            if (_openTestId && m && m.classList.contains('show') && !document.getElementById('claimMarksIn')?.matches(':focus')) renderMarkEntry(_openTestId);
+        }, (err) => console.error('Mark claims load error:', err));
 }
 
 function buildTsSubjectFilterBar() {
@@ -1992,8 +2005,12 @@ function renderTestSeriesList() {
             const pct = test.maxMarks ? Math.round((mark.marksObtained / test.maxMarks) * 100) : 0;
             const color = pct >= 75 ? '#22C55E' : pct >= 40 ? '#F59E0B' : '#EF4444';
             statusHtml = `<span style="font-size:0.8rem;font-weight:800;padding:5px 12px;border-radius:9999px;background:${color}1A;color:${color};font-family:'Plus Jakarta Sans',sans-serif">${mark.marksObtained}/${test.maxMarks||'—'} · ${pct}%</span>`;
+        } else if (allMarkClaims[test.id]?.status === 'pending') {
+            statusHtml = `<span style="font-size:0.72rem;font-weight:700;padding:4px 10px;border-radius:9999px;background:rgba(79,70,229,0.12);color:#4F46E5">🕓 ${allMarkClaims[test.id].claimedMarks}/${test.maxMarks||'—'} · Awaiting approval</span>`;
+        } else if (allMarkClaims[test.id]?.status === 'rejected') {
+            statusHtml = `<span style="font-size:0.72rem;font-weight:700;padding:4px 10px;border-radius:9999px;background:rgba(239,68,68,0.12);color:#EF4444">⚠️ Re-enter marks</span>`;
         } else {
-            statusHtml = `<span style="font-size:0.72rem;font-weight:700;padding:4px 10px;border-radius:9999px;background:rgba(251,191,36,0.12);color:#F59E0B">⏳ Pending</span>`;
+            statusHtml = `<span style="font-size:0.72rem;font-weight:700;padding:4px 10px;border-radius:9999px;background:rgba(251,191,36,0.12);color:#F59E0B">✏️ Enter your marks</span>`;
         }
         return `<div class="card p-4 cursor-pointer" onclick="openTestViewer('${test.id}')">
             <div style="display:flex;align-items:flex-start;gap:12px">
@@ -2153,9 +2170,72 @@ function testSortDate(t) {
 }
 
 // ── Test Viewer Modal ────────────────────────────────────────────
+let _openTestId = null;
+function escH(v) { return String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+
+// Student enters their own marks → saved as a request in markClaims → teacher approves (or corrects) from the teacher panel.
+function renderMarkEntry(testId) {
+    const test = allTests.find(t => t.id === testId), box = document.getElementById('testViewMarksPending');
+    if (!test || !box) return;
+    const mark = allTestMarks[testId];
+    if (mark && typeof mark.marksObtained === 'number') { box.style.display = 'none'; return; }
+    const claim = allMarkClaims[testId], max = test.maxMarks;
+    const inBox = (val) => `
+        <div style="display:flex;gap:8px;align-items:center;margin-top:10px">
+            <input id="claimMarksIn" type="number" inputmode="decimal" min="0" ${max ? `max="${max}"` : ''} step="any" value="${val ?? ''}" placeholder="Your marks" style="flex:1;min-width:0;padding:10px 12px;border-radius:0.75rem;border:1px solid var(--card-border);background:var(--card);color:var(--text);font-weight:700;font-size:1rem">
+            <span style="font-weight:700;color:var(--text2)">/ ${max || '—'}</span>
+        </div>
+        <input id="claimNoteIn" type="text" maxlength="200" placeholder="Note for teacher (optional)" value="${escH(claim?.note || '')}" style="width:100%;margin-top:8px;padding:9px 12px;border-radius:0.75rem;border:1px solid var(--card-border);background:var(--card);color:var(--text);font-size:.85rem">
+        <button id="claimSubmitBtn" onclick="submitMarkClaim('${testId}')" style="width:100%;margin-top:10px;padding:11px;border:0;border-radius:0.875rem;background:var(--grad-primary);color:#fff;font-weight:700;font-size:.9rem;cursor:pointer">${claim ? 'Update & send for approval' : 'Send to teacher for approval'}</button>`;
+    let html;
+    if (claim?.status === 'pending') {
+        html = `<div style="font-size:.88rem;color:#4F46E5;font-weight:700">🕓 You entered ${escH(claim.claimedMarks)} / ${max || '—'} — waiting for teacher approval</div>
+            <div style="font-size:.78rem;color:var(--text2);margin-top:4px">Made a mistake? You can change it until your teacher approves.</div>${inBox(claim.claimedMarks)}`;
+        box.style.background = 'rgba(79,70,229,0.08)'; box.style.borderColor = 'rgba(79,70,229,0.25)';
+    } else if (claim?.status === 'rejected') {
+        html = `<div style="font-size:.88rem;color:#EF4444;font-weight:700">⚠️ Your teacher did not approve ${escH(claim.claimedMarks)} / ${max || '—'}</div>
+            ${claim.reason ? `<div style="font-size:.82rem;color:var(--text2);margin-top:4px;font-style:italic">💬 ${escH(claim.reason)}</div>` : ''}
+            <div style="font-size:.78rem;color:var(--text2);margin-top:4px">Please check your paper and enter the correct marks again.</div>${inBox('')}`;
+        box.style.background = 'rgba(239,68,68,0.08)'; box.style.borderColor = 'rgba(239,68,68,0.25)';
+    } else {
+        html = `<div style="font-size:.88rem;color:#D97706;font-weight:700">✏️ Enter the marks you got in this test</div>
+            <div style="font-size:.78rem;color:var(--text2);margin-top:4px">Your teacher will check and approve them.</div>${inBox('')}`;
+        box.style.background = 'rgba(245,158,11,0.10)'; box.style.borderColor = 'rgba(245,158,11,0.25)';
+    }
+    box.innerHTML = html;
+    box.style.display = 'block';
+}
+
+async function submitMarkClaim(testId) {
+    const test = allTests.find(t => t.id === testId);
+    if (!test) return;
+    if (allTestMarks[testId] && typeof allTestMarks[testId].marksObtained === 'number') return showToast('Marks already approved by your teacher', 'error');
+    const inp = document.getElementById('claimMarksIn'), btn = document.getElementById('claimSubmitBtn');
+    const v = parseFloat(inp.value);
+    if (inp.value === '' || isNaN(v)) { inp.focus(); return showToast('Please enter your marks', 'error'); }
+    if (v < 0 || (test.maxMarks && v > test.maxMarks)) { inp.focus(); return showToast(`Marks must be between 0 and ${test.maxMarks}`, 'error'); }
+    const name = studentData.fullName || ((studentData.firstName||'') + ' ' + (studentData.lastName||'')).trim() || currentUser.name || 'Student';
+    btn.disabled = true; btn.textContent = 'Sending…';
+    try {
+        await db.collection('markClaims').doc(`${testId}_${currentUser.uid}`).set({
+            testId, studentId: currentUser.uid, studentName: name,
+            class: String(test.class || studentData.class || studentData.roleData?.class || ''),
+            subjectName: test.subjectName || '', testTitle: test.title || '', maxMarks: test.maxMarks || null,
+            claimedMarks: v, note: (document.getElementById('claimNoteIn')?.value || '').trim().slice(0, 200),
+            status: 'pending', reason: '', submittedAt: firebase.firestore.FieldValue.serverTimestamp()
+        });
+        showToast('Marks sent to your teacher for approval ✅');
+    } catch (e) {
+        console.error('Mark claim error:', e);
+        showToast('Could not send marks. Please try again.', 'error');
+        btn.disabled = false; btn.textContent = 'Send to teacher for approval';
+    }
+}
+
 function openTestViewer(testId) {
     const test = allTests.find(t => t.id === testId);
     if (!test) return;
+    _openTestId = testId;
     const mark = allTestMarks[testId];
 
     document.getElementById('testViewTitle').textContent = test.title || 'Test';
@@ -2174,13 +2254,14 @@ function openTestViewer(testId) {
         document.getElementById('testViewMarksPct').style.color = color;
         document.getElementById('testViewMarksBar').style.width = pct + '%';
         document.getElementById('testViewMarksBar').style.background = pct >= 75 ? 'linear-gradient(90deg,#22C55E,#22C55E)' : pct >= 40 ? 'linear-gradient(90deg,#F59E0B,#f59e0b)' : 'linear-gradient(90deg,#EF4444,#ef4444)';
-        if (mark.remarks) { remarksEl.style.display = 'block'; remarksEl.textContent = '💬 ' + mark.remarks; }
+        const rmk = mark.remarks || (mark.source === 'student' ? '✅ Approved by your teacher' : '');
+        if (rmk) { remarksEl.style.display = 'block'; remarksEl.textContent = (mark.remarks ? '💬 ' : '') + rmk; }
         else { remarksEl.style.display = 'none'; }
         marksCard.style.display = 'block';
         pendingCard.style.display = 'none';
     } else {
         marksCard.style.display = 'none';
-        pendingCard.style.display = 'block';
+        renderMarkEntry(testId);
     }
 
     // Paper viewer body
