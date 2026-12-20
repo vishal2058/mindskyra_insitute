@@ -1,0 +1,527 @@
+{
+ "chapter": "Applications of Derivatives",
+ "math": true,
+ "total": 25,
+ "topics": [
+  {
+   "id": "tangents",
+   "title": "Tangents & Normals",
+   "notes": "<ul><li>Slope of the tangent at $(x_1,y_1)$: $m=\\left(\\dfrac{dy}{dx}\\right)_{(x_1,y_1)}$. Tangent: $y-y_1=m(x-x_1)$.</li>\n<li>Normal: slope $-\\dfrac1m$; $\\ y-y_1=-\\dfrac1m(x-x_1)$.</li>\n<li>Tangent parallel to the X-axis ⇔ $\\dfrac{dy}{dx}=0$; parallel to the Y-axis ⇔ $\\dfrac{dx}{dy}=0$.</li>\n<li>Tangent parallel to a line of slope $k$ ⇔ $\\dfrac{dy}{dx}=k$.</li></ul>",
+   "formulas": [
+    [
+     "Tangent",
+     "y-y_1=\\left(\\dfrac{dy}{dx}\\right)(x-x_1)"
+    ],
+    [
+     "Normal",
+     "y-y_1=-\\dfrac{1}{dy/dx}(x-x_1)"
+    ],
+    [
+     "Horizontal tangent",
+     "\\dfrac{dy}{dx}=0"
+    ]
+   ],
+   "tip": "Normal slope = −1 ÷ (tangent slope). Read carefully whether the question wants tangent or normal.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 12 May (M)",
+     "q": "The sum of abscissa of the points on the curve $y=x^3-3x^2+x-2$ at which the tangent is parallel to the line $y=x$ is ___",
+     "o": [
+      "-2",
+      "3",
+      "2",
+      "0"
+     ],
+     "a": 2,
+     "exp": [
+      "Slope of tangent $= 3x^2-6x+1$. Parallel to $y=x$: $3x^2-6x+1 = 1 \\Rightarrow 3x(x-2) = 0$.",
+      "$x = 0$ or $x = 2$; sum of abscissae $= 2$.",
+      "<b>Answer:</b> 2"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 5 May (E)",
+     "q": "The minimum value of the slope of the tangent to curve $y=x^3-3x^2+2x+93$ is",
+     "o": [
+      "-3",
+      "2",
+      "0",
+      "-1"
+     ],
+     "a": 3,
+     "exp": [
+      "Slope $m(x) = 3x^2-6x+2 = 3(x-1)^2-1$.",
+      "Its least value is $-1$ (at $x=1$).",
+      "<b>Answer:</b> -1"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The equation of the tangent to $y=x^2-3x+2$ at $(3,2)$ is",
+     "o": [
+      "$3y=x+3$",
+      "$y=3x+7$",
+      "$y=-3x+11$",
+      "$y=3x-7$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\dfrac{dy}{dx}=2x-3=3$ at $x=3$.",
+      "$y-2=3(x-3)\\Rightarrow y=3x-7$.",
+      "<b>Answer:</b> $y=3x-7$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The points on $y=x^3-12x$ where the tangent is parallel to the X-axis are",
+     "o": [
+      "$(2,16)$ and $(-2,-16)$",
+      "$(4,16)$ and $(-4,-16)$",
+      "$(0,0)$ only",
+      "$(2,-16)$ and $(-2,16)$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\dfrac{dy}{dx}=3x^2-12=0\\Rightarrow x=\\pm2$.",
+      "$y(2)=8-24=-16$, $y(-2)=-8+24=16$.",
+      "<b>Answer:</b> $(2,-16)$ and $(-2,16)$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The slope of the normal to $y=2x^2+3\\sin x$ at $x=0$ is",
+     "o": [
+      "$-\\dfrac13$",
+      "$-3$",
+      "$\\dfrac13$",
+      "$3$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\dfrac{dy}{dx}=4x+3\\cos x=3$ at $x=0$.",
+      "Normal slope $=-\\dfrac13$.",
+      "<b>Answer:</b> $-\\dfrac13$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rate",
+   "title": "Rate of Change",
+   "notes": "<p>$\\dfrac{dy}{dt}=\\dfrac{dy}{dx}\\cdot\\dfrac{dx}{dt}$. Write the formula connecting the quantities, differentiate w.r.t. $t$, then substitute the given instant.</p>\n<ul><li>Circle: $A=\\pi r^2\\Rightarrow\\dfrac{dA}{dt}=2\\pi r\\dfrac{dr}{dt}$. Sphere: $V=\\dfrac43\\pi r^3\\Rightarrow\\dfrac{dV}{dt}=4\\pi r^2\\dfrac{dr}{dt}$.</li>\n<li>Cube: $V=x^3$, $S=6x^2$.</li></ul>",
+   "formulas": [
+    [
+     "Chain in time",
+     "\\dfrac{dy}{dt}=\\dfrac{dy}{dx}\\cdot\\dfrac{dx}{dt}"
+    ],
+    [
+     "Sphere volume",
+     "\\dfrac{dV}{dt}=4\\pi r^2\\dfrac{dr}{dt}"
+    ],
+    [
+     "Circle area",
+     "\\dfrac{dA}{dt}=2\\pi r\\dfrac{dr}{dt}"
+    ]
+   ],
+   "tip": "Differentiate the formula BEFORE substituting the instant’s values.",
+   "qs": [
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The radius of a circle increases at $0.5$ cm/s. The rate of increase of its area when $r=4$ cm is",
+     "o": [
+      "$2\\pi$ cm²/s",
+      "$16\\pi$ cm²/s",
+      "$8\\pi$ cm²/s",
+      "$4\\pi$ cm²/s"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\dfrac{dA}{dt}=2\\pi r\\dfrac{dr}{dt}=2\\pi(4)(0.5)$.",
+      "<b>Answer:</b> $4\\pi$ cm²/s."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Air is pumped into a spherical balloon at $100$ cm³/s. The rate at which its radius increases when $r=10$ cm is",
+     "o": [
+      "$\\dfrac{1}{4\\pi}$ cm/s",
+      "$\\dfrac{1}{40\\pi}$ cm/s",
+      "$4\\pi$ cm/s",
+      "$\\dfrac{1}{\\pi}$ cm/s"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\dfrac{dV}{dt}=4\\pi r^2\\dfrac{dr}{dt}\\Rightarrow100=4\\pi(100)\\dfrac{dr}{dt}$.",
+      "<b>Answer:</b> $\\dfrac{1}{4\\pi}$ cm/s."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "approximation",
+   "title": "Approximations",
+   "notes": "<p>For a small change $h$: $f(a+h)\\approx f(a)+h\\,f'(a)$. Choose $a$ so that $f(a)$ is easy (a perfect square/cube, a standard angle).</p>\n<ul><li>Percentage error in $y=x^n$ ≈ $n\\times$ (percentage error in $x$).</li></ul>",
+   "formulas": [
+    [
+     "Linear approximation",
+     "f(a+h)\\approx f(a)+h\\,f'(a)"
+    ],
+    [
+     "Small change",
+     "\\delta y\\approx\\dfrac{dy}{dx}\\,\\delta x"
+    ]
+   ],
+   "tip": "Pick a near value a with an easy root/power; h is the small leftover.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2024 · 2 May (E)",
+     "q": "The approximate value of $\\sqrt[3]{0.026}$ is",
+     "o": [
+      "0.2692",
+      "0.2762",
+      "0.2632",
+      "0.2963"
+     ],
+     "a": 3,
+     "exp": [
+      "$f(x) = x^{1/3}$, $a = 0.027$, $h = -0.001$: $f(a) = 0.3$, $f^{\\prime}(a) = \\dfrac{1}{3(0.09)} = 3.7037$.",
+      "$f(a+h) \\approx 0.3 - 0.001\\times3.7037 = 0.2963$.",
+      "<b>Answer:</b> 0.2963"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Using differentials, the approximate value of $\\sqrt{25.2}$ is",
+     "o": [
+      "$5.002$",
+      "$5.02$",
+      "$5.04$",
+      "$5.2$"
+     ],
+     "a": 1,
+     "exp": [
+      "$f(x)=\\sqrt x$, $a=25$, $h=0.2$, $f'(25)=\\dfrac{1}{10}$.",
+      "$\\sqrt{25.2}\\approx5+0.2\\times0.1$.",
+      "<b>Answer:</b> $5.02$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "If the radius of a sphere is measured with an error of $1\\%$, the approximate percentage error in its volume is",
+     "o": [
+      "$3\\%$",
+      "$2\\%$",
+      "$1\\%$",
+      "$4\\%$"
+     ],
+     "a": 0,
+     "exp": [
+      "$V\\propto r^3$, so the relative error in $V$ is $3\\times$ that in $r$.",
+      "<b>Answer:</b> $3\\%$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rolle-mvt",
+   "title": "Rolle’s Theorem & Lagrange’s Mean Value Theorem",
+   "notes": "<ul><li><b>Rolle:</b> $f$ continuous on $[a,b]$, differentiable on $(a,b)$ and $f(a)=f(b)$ ⇒ some $c\\in(a,b)$ has $f'(c)=0$.</li>\n<li><b>LMVT:</b> $f$ continuous on $[a,b]$, differentiable on $(a,b)$ ⇒ some $c\\in(a,b)$ has $f'(c)=\\dfrac{f(b)-f(a)}{b-a}$.</li>\n<li>For a quadratic $px^2+qx+r$ on $[a,b]$, LMVT always gives $c=\\dfrac{a+b}{2}$.</li></ul>",
+   "formulas": [
+    [
+     "Rolle",
+     "f(a)=f(b)\\Rightarrow f'(c)=0"
+    ],
+    [
+     "LMVT",
+     "f'(c)=\\dfrac{f(b)-f(a)}{b-a}"
+    ],
+    [
+     "Quadratic shortcut",
+     "c=\\dfrac{a+b}{2}"
+    ]
+   ],
+   "tip": "Check all three conditions of Rolle’s theorem — CET loves asking which one fails.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (M)",
+     "q": "If the function $f(x)=x(x+3)e^{-x/2}$ satisfies all the conditions of Rolle's theorem in $[-3,0]$, then $c$ is",
+     "o": [
+      "$-\\dfrac32$",
+      "3",
+      "-1",
+      "-2"
+     ],
+     "a": 3,
+     "exp": [
+      "$f^{\\prime}(x) = e^{-x/2}\\left[(2x+3)-\\dfrac{x(x+3)}{2}\\right] = -\\dfrac{e^{-x/2}}{2}(x^2-x-6)$.",
+      "$x^2-x-6 = (x-3)(x+2) = 0$; the root in $(-3,0)$ is $c = -2$.",
+      "<b>Answer:</b> -2"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M)",
+     "q": "If Rolle's theorem holds for the function $x^3+ax^2+bx,\\ 1\\le x\\le2$ at the point $\\dfrac43$, then the values of $a$ and $b$ are respectively",
+     "o": [
+      "-5, -8",
+      "8, -5",
+      "-5, 8",
+      "5, -8"
+     ],
+     "a": 2,
+     "exp": [
+      "$f(1) = f(2)$: $1+a+b = 8+4a+2b \\Rightarrow 3a+b = -7$.",
+      "$f^{\\prime}\\left(\\tfrac43\\right) = 0$: $\\tfrac{16}{3}+\\tfrac{8a}{3}+b = 0 \\Rightarrow 8a+3b = -16$.",
+      "Solving: $a = -5,\\ b = 8$.",
+      "<b>Answer:</b> -5, 8"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 2 May (M)",
+     "q": "If Rolle's theorem holds for the function $f(x)=x^3+bx^2+ax+5$ on $[1,3]$ with $c=2+\\dfrac{1}{\\sqrt3}$, then the values of $a$ and $b$ respectively are",
+     "o": [
+      "-11, -6",
+      "6, 11",
+      "11, -6",
+      "11, 6"
+     ],
+     "a": 2,
+     "exp": [
+      "$f(1)=f(3)$: $6+a+b = 32+3a+9b \\Rightarrow a+4b = -13$.",
+      "$f^{\\prime}(c) = 3c^2+2bc+a = 0$ at $c = 2+\\tfrac{1}{\\sqrt3}$: with $b=-6$, $3c^2-12c+a = 0$ has roots $2\\pm\\tfrac{1}{\\sqrt3}$ when $a = 11$.",
+      "Check: $a+4b = 11-24 = -13$. So $a = 11,\\ b = -6$.",
+      "<b>Answer:</b> 11, -6"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (E)",
+     "q": "The number of values of $c$ that satisfy the conclusion of Rolle's theorem in case of the following function $f(x)=\\sin2\\pi x,\\ x\\in[-1,1]$ is",
+     "o": [
+      "02",
+      "04",
+      "zero",
+      "03"
+     ],
+     "a": 1,
+     "exp": [
+      "$f(-1) = f(1) = 0$ and $f$ is differentiable. $f^{\\prime}(c) = 2\\pi\\cos2\\pi c = 0 \\Rightarrow 2\\pi c = \\pm\\tfrac{\\pi}{2}, \\pm\\tfrac{3\\pi}{2}$.",
+      "$c = \\pm\\tfrac14,\\ \\pm\\tfrac34$ — four values in $(-1,1)$.",
+      "<b>Answer:</b> 04"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 11 May (M)",
+     "q": "Value of $c$ satisfying the conditions and conclusions of Rolle's theorem for the function $f(x)=x\\sqrt{x+6},\\ x\\in[-6,0]$ is",
+     "o": [
+      "-4",
+      "-3",
+      "3",
+      "4"
+     ],
+     "a": 0,
+     "exp": [
+      "$f(-6) = f(0) = 0$. $f^{\\prime}(x) = \\sqrt{x+6}+\\dfrac{x}{2\\sqrt{x+6}} = \\dfrac{3x+12}{2\\sqrt{x+6}}$.",
+      "$f^{\\prime}(c) = 0 \\Rightarrow c = -4 \\in (-6,0)$.",
+      "<b>Answer:</b> -4"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 10 May (E)",
+     "q": "The value of $c$ for the function $f(x)=\\log x$ on $[1,e]$ if LMVT can be applied, is",
+     "o": [
+      "$\\dfrac{e+1}{2}$",
+      "$e-1$",
+      "$\\dfrac{1}{e-1}$",
+      "$\\dfrac{e}{2}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$f^{\\prime}(c) = \\dfrac{f(e)-f(1)}{e-1} = \\dfrac{1}{e-1}$.",
+      "$\\dfrac1c = \\dfrac{1}{e-1} \\Rightarrow c = e-1 \\in (1,e)$.",
+      "<b>Answer:</b> $e-1$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The value of $c$ in Rolle’s theorem for $f(x)=x^2-4x+3$ on $[1,3]$ is",
+     "o": [
+      "3",
+      "1",
+      "$\\dfrac52$",
+      "2"
+     ],
+     "a": 3,
+     "exp": [
+      "$f(1)=0=f(3)$. $f'(c)=2c-4=0$.",
+      "<b>Answer:</b> $c=2$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The value of $c$ in LMVT for $f(x)=x^3$ on $[0,3]$ is",
+     "o": [
+      "$\\sqrt3$",
+      "$\\sqrt2$",
+      "$3$",
+      "$\\dfrac32$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\dfrac{f(3)-f(0)}{3}=9$. $f'(c)=3c^2=9\\Rightarrow c=\\sqrt3$ (in $(0,3)$).",
+      "<b>Answer:</b> $\\sqrt3$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Rolle’s theorem cannot be applied to $f(x)=|x|$ on $[-1,1]$ because",
+     "o": [
+      "$f(-1)\\ne f(1)$",
+      "$f$ is not continuous on $[-1,1]$",
+      "$f'(x)=0$ has no root",
+      "$f$ is not differentiable at $x=0$"
+     ],
+     "a": 3,
+     "exp": [
+      "$f(-1)=f(1)=1$ and $|x|$ is continuous, but it has a corner at $x=0$.",
+      "<b>Answer:</b> not differentiable at $x=0$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "monotonic",
+   "title": "Increasing & Decreasing Functions",
+   "notes": "<ul><li>$f'(x)>0$ on an interval ⇒ $f$ is strictly increasing there; $f'(x)<0$ ⇒ strictly decreasing.</li>\n<li>Find critical points ($f'(x)=0$), split the number line and test the sign of $f'$ in each part.</li></ul>",
+   "formulas": [
+    [
+     "Increasing",
+     "f'(x)>0"
+    ],
+    [
+     "Decreasing",
+     "f'(x)<0"
+    ]
+   ],
+   "tip": "Factorise f′(x) and use a sign chart — never guess from a single test point.",
+   "qs": [
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The function $f(x)=2x^3-9x^2+12x+5$ is decreasing in",
+     "o": [
+      "$(0,1)$",
+      "$(1,2)$",
+      "$(2,\\infty)$",
+      "$(-\\infty,1)$"
+     ],
+     "a": 1,
+     "exp": [
+      "$f'(x)=6x^2-18x+12=6(x-1)(x-2)$.",
+      "$f'<0$ between the roots.",
+      "<b>Answer:</b> $(1,2)$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The function $f(x)=x+\\dfrac1x$ is increasing for",
+     "o": [
+      "$x>0$ only",
+      "$|x|<1$",
+      "$|x|>1$",
+      "all $x\\ne0$"
+     ],
+     "a": 2,
+     "exp": [
+      "$f'(x)=1-\\dfrac{1}{x^2}>0\\Rightarrow x^2>1$.",
+      "<b>Answer:</b> $|x|>1$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maxima-minima",
+   "title": "Maxima & Minima",
+   "notes": "<ul><li>Critical points: $f'(x)=0$.</li>\n<li><b>Second derivative test:</b> $f''(c)<0$ ⇒ local maximum; $f''(c)>0$ ⇒ local minimum.</li>\n<li>For word problems, write the quantity in one variable, then use the test.</li>\n<li>Useful results: for a fixed perimeter, the square has the largest area; $x+\\dfrac{a}{x}$ is minimum $2\\sqrt a$ at $x=\\sqrt a$ ($x>0$).</li></ul>",
+   "formulas": [
+    [
+     "Critical point",
+     "f'(c)=0"
+    ],
+    [
+     "Maximum",
+     "f''(c)<0"
+    ],
+    [
+     "Minimum",
+     "f''(c)>0"
+    ]
+   ],
+   "tip": "Always confirm max vs min with f″ — the CET options often include the value at the other critical point.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (M)",
+     "q": "The function $x^5-5x^4+5x^3-10$ has a maximum, when $x$ is equal to",
+     "o": [
+      "3",
+      "2",
+      "0",
+      "1"
+     ],
+     "a": 3,
+     "exp": [
+      "$f^{\\prime}(x) = 5x^4-20x^3+15x^2 = 5x^2(x-1)(x-3)$.",
+      "$f^{\\prime}$ changes from + to − at $x=1$ (maximum), from − to + at $x=3$ (minimum), and does not change sign at $x=0$.",
+      "<b>Answer:</b> 1"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The maximum value of $f(x)=x^3-6x^2+9x+1$ is",
+     "o": [
+      "5",
+      "3",
+      "9",
+      "1"
+     ],
+     "a": 0,
+     "exp": [
+      "$f'(x)=3x^2-12x+9=3(x-1)(x-3)$.",
+      "$f''(x)=6x-12$: $f''(1)=-6<0$ ⇒ maximum at $x=1$.",
+      "$f(1)=1-6+9+1=5$.",
+      "<b>Answer:</b> 5."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Two positive numbers have sum $20$. The maximum value of their product is",
+     "o": [
+      "100",
+      "96",
+      "75",
+      "50"
+     ],
+     "a": 0,
+     "exp": [
+      "$P=x(20-x)$, $P'=20-2x=0\\Rightarrow x=10$, $P''=-2<0$.",
+      "$P=10\\times10$.",
+      "<b>Answer:</b> 100."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The minimum value of $x\\log x$ ($x>0$) is",
+     "o": [
+      "$\\dfrac1e$",
+      "$-e$",
+      "$0$",
+      "$-\\dfrac1e$"
+     ],
+     "a": 3,
+     "exp": [
+      "$f'(x)=\\log x+1=0\\Rightarrow x=\\dfrac1e$; $f''(x)=\\dfrac1x>0$.",
+      "$f\\left(\\dfrac1e\\right)=\\dfrac1e\\log\\dfrac1e=-\\dfrac1e$.",
+      "<b>Answer:</b> $-\\dfrac1e$."
+     ]
+    }
+   ]
+  }
+ ]
+}

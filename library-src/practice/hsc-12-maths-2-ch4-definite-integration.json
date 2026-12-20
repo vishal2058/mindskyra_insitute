@@ -1,0 +1,417 @@
+{
+ "chapter": "Definite Integration",
+ "math": true,
+ "total": 22,
+ "topics": [
+  {
+   "id": "fundamental",
+   "title": "Fundamental Theorem & Evaluation",
+   "notes": "<ul><li>If $F'(x)=f(x)$, then $\\displaystyle\\int_a^bf(x)\\,dx=F(b)-F(a)$ (no $+c$).</li>\n<li>With substitution, <b>change the limits</b> too.</li>\n<li>Definite integral as a limit of a sum: $\\displaystyle\\int_a^bf(x)dx=\\lim_{n\\to\\infty}h\\sum_{r=1}^{n}f(a+rh)$, $h=\\dfrac{b-a}{n}$.</li>\n<li>$\\dfrac{d}{dx}\\displaystyle\\int_{a}^{g(x)}f(t)\\,dt=f(g(x))\\,g'(x)$ (Leibniz rule).</li></ul>",
+   "formulas": [
+    [
+     "Fundamental theorem",
+     "\\int_a^bf(x)dx=F(b)-F(a)"
+    ],
+    [
+     "Limit of a sum",
+     "\\lim_{n\\to\\infty}h\\sum_{r=1}^{n}f(a+rh),\\ h=\\dfrac{b-a}{n}"
+    ],
+    [
+     "Leibniz rule",
+     "\\dfrac{d}{dx}\\int_a^{g(x)}f(t)dt=f(g(x))g'(x)"
+    ]
+   ],
+   "tip": "Changed the variable? Change the limits too — then you never need to go back to x.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 5 May (E)",
+     "q": "$\\displaystyle\\int_0^1\\log(x+1)\\,dx=$",
+     "o": [
+      "$2\\log2-1$",
+      "$\\log2-1$",
+      "$\\log2$",
+      "$2\\log2$"
+     ],
+     "a": 0,
+     "exp": [
+      "By parts: $\\left[(x+1)\\log(x+1)-(x+1)\\right]_0^1$.",
+      "$= (2\\log2-2)-(0-1) = 2\\log2-1$.",
+      "<b>Answer:</b> $2\\log2-1$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\displaystyle\\int_0^{\\pi/4}\\sec^2x\\,dx=$",
+     "o": [
+      "1",
+      "0",
+      "$\\dfrac{\\pi}{4}$",
+      "$\\sqrt2$"
+     ],
+     "a": 0,
+     "exp": [
+      "$[\\tan x]_0^{\\pi/4}=1-0$.",
+      "<b>Answer:</b> 1."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\displaystyle\\int_0^{1}\\dfrac{dx}{1+x^2}=$",
+     "o": [
+      "$\\dfrac{\\pi}{4}$",
+      "$\\dfrac{\\pi}{2}$",
+      "$1$",
+      "$\\log2$"
+     ],
+     "a": 0,
+     "exp": [
+      "$[\\tan^{-1}x]_0^1=\\dfrac\\pi4$.",
+      "<b>Answer:</b> $\\dfrac{\\pi}{4}$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\displaystyle\\int_1^{e}\\dfrac{\\log x}{x}\\,dx=$",
+     "o": [
+      "1",
+      "$e$",
+      "$\\dfrac{e}{2}$",
+      "$\\dfrac12$"
+     ],
+     "a": 3,
+     "exp": [
+      "Put $t=\\log x$: limits become $0$ to $1$, $\\int_0^1t\\,dt=\\dfrac12$.",
+      "<b>Answer:</b> $\\dfrac12$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "If $F(x)=\\displaystyle\\int_0^{x^2}\\sqrt{1+t}\\,dt$, then $F'(1)=$",
+     "o": [
+      "$\\sqrt2$",
+      "$2$",
+      "$\\dfrac{\\sqrt2}{2}$",
+      "$2\\sqrt2$"
+     ],
+     "a": 3,
+     "exp": [
+      "Leibniz: $F'(x)=\\sqrt{1+x^2}\\cdot2x$.",
+      "At $x=1$: $2\\sqrt2$.",
+      "<b>Answer:</b> $2\\sqrt2$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\displaystyle\\lim_{n\\to\\infty}\\dfrac1n\\left[\\dfrac{1}{1+\\frac1n}+\\dfrac{1}{1+\\frac2n}+\\cdots+\\dfrac{1}{1+\\frac nn}\\right]=$",
+     "o": [
+      "$\\dfrac12$",
+      "$\\log3$",
+      "$\\log2$",
+      "1"
+     ],
+     "a": 2,
+     "exp": [
+      "This is $\\displaystyle\\int_0^1\\dfrac{dx}{1+x}$ written as a limit of a sum.",
+      "$=[\\log(1+x)]_0^1=\\log2$.",
+      "<b>Answer:</b> $\\log2$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "properties",
+   "title": "Properties of Definite Integrals",
+   "notes": "<ul><li>$\\displaystyle\\int_a^bf(x)dx=\\int_a^bf(a+b-x)dx$ (the ‘King’s rule’); in particular $\\displaystyle\\int_0^af(x)dx=\\int_0^af(a-x)dx$.</li>\n<li>$\\displaystyle\\int_{-a}^{a}f(x)dx=2\\int_0^af(x)dx$ if $f$ is even, $=0$ if $f$ is odd.</li>\n<li>$\\displaystyle\\int_0^{2a}f(x)dx=2\\int_0^af(x)dx$ if $f(2a-x)=f(x)$, and $0$ if $f(2a-x)=-f(x)$.</li>\n<li>Classic: $\\displaystyle\\int_0^{\\pi/2}\\dfrac{\\sin^nx}{\\sin^nx+\\cos^nx}dx=\\dfrac\\pi4$; $\\displaystyle\\int_0^{\\pi/2}\\log\\sin x\\,dx=-\\dfrac\\pi2\\log2$.</li>\n<li>For King’s rule questions: $I=\\dfrac{b-a}{2}$ when $f(x)+f(a+b-x)=1$.</li></ul>",
+   "formulas": [
+    [
+     "King's rule",
+     "\\int_a^bf(x)dx=\\int_a^bf(a+b-x)dx"
+    ],
+    [
+     "Even / odd",
+     "\\int_{-a}^{a}f=2\\int_0^af\\ \\text{(even)},\\quad 0\\ \\text{(odd)}"
+    ],
+    [
+     "Classic",
+     "\\int_0^{\\pi/2}\\dfrac{\\sin^nx}{\\sin^nx+\\cos^nx}dx=\\dfrac{\\pi}{4}"
+    ],
+    [
+     "log sin",
+     "\\int_0^{\\pi/2}\\log\\sin x\\,dx=-\\dfrac{\\pi}{2}\\log2"
+    ]
+   ],
+   "tip": "Limits symmetric about 0? Check odd/even first. Expression with x and (a+b−x) mirror images? Use King’s rule and add.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (M)",
+     "q": "If $\\displaystyle\\int_{-\\pi/2}^{\\pi/2}(\\sin^2x+\\sin^3x)\\,dx=k$, then the value of $k$ is",
+     "o": [
+      "0",
+      "$\\pi$",
+      "$\\dfrac{\\pi}{2}$",
+      "$\\dfrac{\\pi}{4}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\sin^3x$ is odd, so its integral over $\\left[-\\tfrac{\\pi}{2},\\tfrac{\\pi}{2}\\right]$ is 0.",
+      "$\\displaystyle\\int_{-\\pi/2}^{\\pi/2}\\sin^2x\\,dx = 2\\int_0^{\\pi/2}\\sin^2x\\,dx = 2\\cdot\\dfrac{\\pi}{4} = \\dfrac{\\pi}{2}$.",
+      "<b>Answer:</b> $\\dfrac{\\pi}{2}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (E)",
+     "q": "$\\displaystyle\\int_0^{\\frac{\\pi}{2}}\\dfrac{300\\sin x+100\\cos x}{\\sin x+\\cos x}dx=\\ldots$",
+     "o": [
+      "$150\\pi$",
+      "$200\\pi$",
+      "$50\\pi$",
+      "$100\\pi$"
+     ],
+     "a": 3,
+     "exp": [
+      "Using $\\displaystyle\\int_0^a f(x)dx = \\int_0^a f(a-x)dx$: $I = \\displaystyle\\int_0^{\\pi/2}\\dfrac{300\\cos x+100\\sin x}{\\cos x+\\sin x}dx$.",
+      "Adding the two forms: $2I = \\displaystyle\\int_0^{\\pi/2}400\\,dx = 200\\pi$, so $I = 100\\pi$.",
+      "<b>Answer:</b> $100\\pi$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M)",
+     "q": "$\\displaystyle\\int_1^3\\dfrac{\\log x^2}{\\log\\left(16x^2-8x^3+x^4\\right)}dx=$",
+     "o": [
+      "$\\log3$",
+      "$\\dfrac12$",
+      "1",
+      "2"
+     ],
+     "a": 2,
+     "exp": [
+      "$16x^2-8x^3+x^4 = x^2(4-x)^2$, so $I = \\displaystyle\\int_1^3\\dfrac{\\log x^2}{\\log x^2+\\log(4-x)^2}dx$.",
+      "Replace $x$ by $1+3-x = 4-x$: $I = \\displaystyle\\int_1^3\\dfrac{\\log(4-x)^2}{\\log(4-x)^2+\\log x^2}dx$.",
+      "Adding: $2I = \\displaystyle\\int_1^3dx = 2$, so $I = 1$.",
+      "<b>Answer:</b> 1"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (E)",
+     "q": "$\\displaystyle\\int_0^{\\frac{\\pi}{2}}\\dfrac{dx}{1+(\\cot x)^{101}}=$",
+     "o": [
+      "$\\dfrac{101\\pi}{4}$",
+      "$\\dfrac{\\pi}{4}$",
+      "$\\dfrac{\\pi}{2}$",
+      "0"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\dfrac{1}{1+\\cot^{101}x} = \\dfrac{\\tan^{101}x}{\\tan^{101}x+1}$; replacing $x$ by $\\tfrac{\\pi}{2}-x$ gives $\\dfrac{1}{1+\\tan^{101}x}$.",
+      "Adding the two forms: $2I = \\displaystyle\\int_0^{\\pi/2}dx = \\dfrac{\\pi}{2}$, so $I = \\dfrac{\\pi}{4}$.",
+      "<b>Answer:</b> $\\dfrac{\\pi}{4}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (E)",
+     "q": "The value of the integral $\\displaystyle\\int_0^{\\frac{\\pi}{2}}\\dfrac{\\sqrt{\\cot x}}{\\sqrt{\\cot x}+\\sqrt{\\tan x}}\\,dx$ is",
+     "o": [
+      "$\\dfrac{\\pi}{2}$",
+      "$\\dfrac{\\pi}{4}$",
+      "$\\dfrac{\\pi}{6}$",
+      "$\\pi$"
+     ],
+     "a": 1,
+     "exp": [
+      "Replacing $x$ by $\\tfrac{\\pi}{2}-x$ swaps $\\cot$ and $\\tan$: $I = \\displaystyle\\int_0^{\\pi/2}\\dfrac{\\sqrt{\\tan x}}{\\sqrt{\\tan x}+\\sqrt{\\cot x}}dx$.",
+      "$2I = \\displaystyle\\int_0^{\\pi/2}dx = \\dfrac{\\pi}{2}$, so $I = \\dfrac{\\pi}{4}$.",
+      "<b>Answer:</b> $\\dfrac{\\pi}{4}$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\displaystyle\\int_{-1}^{1}x^3\\cos x\\,dx=$",
+     "o": [
+      "1",
+      "2",
+      "$2\\sin1$",
+      "0"
+     ],
+     "a": 3,
+     "exp": [
+      "$x^3\\cos x$ is odd ($x^3$ odd × $\\cos x$ even).",
+      "<b>Answer:</b> 0."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\displaystyle\\int_2^{5}\\dfrac{\\sqrt x}{\\sqrt x+\\sqrt{7-x}}\\,dx=$",
+     "o": [
+      "$\\dfrac52$",
+      "3",
+      "$\\dfrac32$",
+      "$\\dfrac72$"
+     ],
+     "a": 2,
+     "exp": [
+      "King’s rule with $a+b=7$: adding $I$ to its reflected form gives $2I=\\int_2^5 1\\,dx=3$.",
+      "<b>Answer:</b> $\\dfrac32$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\displaystyle\\int_0^{\\pi}\\dfrac{x\\sin x}{1+\\cos^2x}\\,dx=$",
+     "o": [
+      "$\\dfrac{\\pi^2}{4}$",
+      "$\\dfrac{\\pi}{4}$",
+      "$\\pi^2$",
+      "$\\dfrac{\\pi^2}{2}$"
+     ],
+     "a": 0,
+     "exp": [
+      "King’s rule: $I=\\int_0^\\pi\\dfrac{(\\pi-x)\\sin x}{1+\\cos^2x}dx$, so $2I=\\pi\\int_0^\\pi\\dfrac{\\sin x}{1+\\cos^2x}dx$.",
+      "Put $t=\\cos x$: $\\int_{-1}^{1}\\dfrac{dt}{1+t^2}=\\dfrac\\pi2$. So $2I=\\dfrac{\\pi^2}{2}$.",
+      "<b>Answer:</b> $\\dfrac{\\pi^2}{4}$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\displaystyle\\int_{-\\pi/2}^{\\pi/2}\\cos x\\,dx=$",
+     "o": [
+      "$\\pi$",
+      "2",
+      "1",
+      "0"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\cos x$ is even: $2\\int_0^{\\pi/2}\\cos x\\,dx=2[\\sin x]_0^{\\pi/2}$.",
+      "<b>Answer:</b> 2."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "modulus-gif",
+   "title": "Integrals with Modulus & Greatest Integer Function",
+   "notes": "<ul><li>$|f(x)|$: find where $f(x)=0$, split the interval there and remove the modulus with the right sign on each part.</li>\n<li>$[x]$ is constant on each $[n,n+1)$: split at the integers.</li>\n<li>$\\displaystyle\\int_0^n[x]\\,dx=\\dfrac{n(n-1)}{2}$ for a natural number $n$.</li></ul>",
+   "formulas": [
+    [
+     "Split at zeros",
+     "\\int_a^b|f|=\\int_a^c f-\\int_c^b f\\ \\ (f\\text{ changes sign at } c)"
+    ],
+    [
+     "GIF",
+     "\\int_0^n[x]\\,dx=\\dfrac{n(n-1)}{2}"
+    ]
+   ],
+   "tip": "Modulus or [x]? Split the interval first — never integrate across a sign change or a jump.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (E)",
+     "q": "$\\displaystyle\\int_0^1x\\left|x-\\frac12\\right|dx=$",
+     "o": [
+      "$\\dfrac18$",
+      "$\\dfrac{1}{24}$",
+      "$\\dfrac14$",
+      "$\\dfrac{5}{48}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\displaystyle\\int_0^{1/2}x\\left(\\tfrac12-x\\right)dx = \\tfrac{1}{16}-\\tfrac{1}{24} = \\tfrac{1}{48}$.",
+      "$\\displaystyle\\int_{1/2}^1x\\left(x-\\tfrac12\\right)dx = \\left(\\tfrac13-\\tfrac14\\right)-\\left(\\tfrac{1}{24}-\\tfrac{1}{16}\\right) = \\tfrac{5}{48}$. Total $= \\tfrac{6}{48} = \\tfrac18$.",
+      "<b>Answer:</b> $\\dfrac18$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "The value of $\\displaystyle\\int_1^4\\log[x]\\,dx$, where $[x]$ is the greatest integer function less than or equal to $x$ is equal to",
+     "o": [
+      "$\\log6$",
+      "$3\\log2$",
+      "$\\log24$",
+      "$\\log3$"
+     ],
+     "a": 0,
+     "exp": [
+      "On $[1,2)$: $\\log1 = 0$; on $[2,3)$: $\\log2$; on $[3,4)$: $\\log3$ — each interval has length 1.",
+      "Total $= 0+\\log2+\\log3 = \\log6$.",
+      "<b>Answer:</b> $\\log6$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (M)",
+     "q": "$\\displaystyle\\int_0^{\\pi/2}|\\sin x-\\cos x|\\,dx$ has the value",
+     "o": [
+      "0",
+      "$2\\sqrt2$",
+      "$\\sqrt2-1$",
+      "$2(\\sqrt2-1)$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\cos x>\\sin x$ on $\\left(0,\\tfrac{\\pi}{4}\\right)$ and $\\sin x>\\cos x$ on $\\left(\\tfrac{\\pi}{4},\\tfrac{\\pi}{2}\\right)$.",
+      "$\\displaystyle\\int_0^{\\pi/4}(\\cos x-\\sin x)dx+\\int_{\\pi/4}^{\\pi/2}(\\sin x-\\cos x)dx = (\\sqrt2-1)+(\\sqrt2-1) = 2(\\sqrt2-1)$.",
+      "<b>Answer:</b> $2(\\sqrt2-1)$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 4 May (M)",
+     "q": "The integral $\\displaystyle\\int_{-1/2}^{1/2}\\left([x]+\\log_e\\left(\\dfrac{1+x}{1-x}\\right)\\right)dx$, where $[x]$ represents greatest integer function, equals",
+     "o": [
+      "$-\\dfrac12$",
+      "$2\\log_e3$",
+      "0",
+      "$\\dfrac12$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\log\\dfrac{1+x}{1-x}$ is odd, so its integral over $\\left[-\\tfrac12,\\tfrac12\\right]$ is 0.",
+      "$[x] = -1$ on $\\left[-\\tfrac12,0\\right)$ and $0$ on $\\left[0,\\tfrac12\\right)$: $\\displaystyle\\int[x]dx = -\\tfrac12$.",
+      "<b>Answer:</b> $-\\dfrac12$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\displaystyle\\int_{-2}^{2}|x|\\,dx=$",
+     "o": [
+      "4",
+      "8",
+      "2",
+      "0"
+     ],
+     "a": 0,
+     "exp": [
+      "$|x|$ is even: $2\\int_0^2x\\,dx=2\\cdot2$.",
+      "<b>Answer:</b> 4."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\displaystyle\\int_0^{3}[x]\\,dx$, where $[x]$ is the greatest integer function, is",
+     "o": [
+      "3",
+      "$\\dfrac92$",
+      "6",
+      "2"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\int_0^1 0+\\int_1^2 1+\\int_2^3 2=0+1+2$.",
+      "<b>Answer:</b> 3."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\displaystyle\\int_0^{2}|x-1|\\,dx=$",
+     "o": [
+      "0",
+      "1",
+      "2",
+      "$\\dfrac12$"
+     ],
+     "a": 1,
+     "exp": [
+      "Split at $x=1$: $\\int_0^1(1-x)dx+\\int_1^2(x-1)dx=\\dfrac12+\\dfrac12$.",
+      "<b>Answer:</b> 1."
+     ]
+    }
+   ]
+  }
+ ]
+}

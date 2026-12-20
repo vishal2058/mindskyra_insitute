@@ -1,0 +1,253 @@
+{
+ "chapter": "Binomial Distribution",
+ "math": true,
+ "total": 13,
+ "topics": [
+  {
+   "id": "binomial-prob",
+   "title": "Bernoulli Trials & Binomial Probabilities",
+   "notes": "<ul><li><b>Bernoulli trials:</b> fixed number $n$ of independent trials, each with only success/failure and the same $p$ ($q=1-p$).</li>\n<li>$X\\sim B(n,p)$: $\\ P(X=r)={}^nC_r\\,p^rq^{n-r}$, $r=0,1,\\dots,n$.</li>\n<li>$P(X\\ge1)=1-q^n$ (“at least one”).</li>\n<li>Ratio trick: $\\dfrac{P(X=r+1)}{P(X=r)}=\\dfrac{n-r}{r+1}\\cdot\\dfrac pq$.</li></ul>",
+   "formulas": [
+    [
+     "Binomial p.m.f.",
+     "P(X=r)={}^nC_r\\,p^rq^{n-r}"
+    ],
+    [
+     "At least one",
+     "P(X\\ge1)=1-q^n"
+    ],
+    [
+     "Ratio",
+     "\\dfrac{P(r+1)}{P(r)}=\\dfrac{n-r}{r+1}\\cdot\\dfrac pq"
+    ]
+   ],
+   "tip": "‘At least one’ ⇒ 1 − P(none). It’s the fastest route every time.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2024 · 9 May (E)",
+     "q": "If the mean and the variance of a Binomial variate $X$ are 2 and 1 respectively, then the probability that $X$ takes a value greater than one is equal to",
+     "o": [
+      "$\\dfrac{11}{16}$",
+      "$\\dfrac{15}{16}$",
+      "$\\dfrac{5}{16}$",
+      "$\\dfrac{1}{16}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$np = 2$, $npq = 1 \\Rightarrow q = p = \\tfrac12$, $n = 4$.",
+      "$P(X>1) = 1-P(0)-P(1) = 1-\\dfrac{1+4}{16} = \\dfrac{11}{16}$.",
+      "<b>Answer:</b> $\\dfrac{11}{16}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 11 May (M)",
+     "q": "A binomial random variable $X$ satisfies $9\\cdot P(X=4)=P(X=2)$ when $n=6$. Then $p$ is equal to",
+     "o": [
+      "$\\dfrac12$",
+      "$\\dfrac14$",
+      "$\\dfrac15$",
+      "$\\dfrac18$"
+     ],
+     "a": 1,
+     "exp": [
+      "$9\\cdot{}^6C_4p^4q^2 = {}^6C_2p^2q^4 \\Rightarrow 9p^2 = q^2 \\Rightarrow q = 3p$.",
+      "$p+3p = 1 \\Rightarrow p = \\tfrac14$.",
+      "<b>Answer:</b> $\\dfrac14$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A fair coin is tossed 6 times. The probability of exactly 4 heads is",
+     "o": [
+      "$\\dfrac{15}{64}$",
+      "$\\dfrac{3}{32}$",
+      "$\\dfrac{1}{4}$",
+      "$\\dfrac{5}{16}$"
+     ],
+     "a": 0,
+     "exp": [
+      "${}^6C_4\\left(\\dfrac12\\right)^6=\\dfrac{15}{64}$.",
+      "<b>Answer:</b> $\\dfrac{15}{64}$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A die is thrown 4 times. The probability of getting at least one six is",
+     "o": [
+      "$\\left(\\dfrac56\\right)^4$",
+      "$\\left(\\dfrac16\\right)^4$",
+      "$\\dfrac46$",
+      "$1-\\left(\\dfrac56\\right)^4$"
+     ],
+     "a": 3,
+     "exp": [
+      "$P(X\\ge1)=1-P(X=0)=1-q^4$ with $q=\\dfrac56$.",
+      "<b>Answer:</b> $1-\\left(\\dfrac56\\right)^4$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "If 10% of bulbs are defective, the probability that a sample of 5 has no defective bulb is",
+     "o": [
+      "$5(0.1)(0.9)^4$",
+      "$(0.9)^5$",
+      "$1-(0.9)^5$",
+      "$(0.1)^5$"
+     ],
+     "a": 1,
+     "exp": [
+      "$p=0.1$, $q=0.9$, $P(X=0)=q^5$.",
+      "<b>Answer:</b> $(0.9)^5$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mean-variance",
+   "title": "Mean & Variance of a Binomial Distribution",
+   "notes": "<ul><li>Mean $=np$, Variance $=npq$, S.D. $=\\sqrt{npq}$.</li>\n<li>Variance is always less than the mean ($q<1$): $\\dfrac{\\text{Var}}{\\text{Mean}}=q$.</li>\n<li>Given mean and variance: $q=\\dfrac{\\text{Var}}{\\text{Mean}}$, then $p=1-q$, $n=\\dfrac{\\text{Mean}}{p}$.</li></ul>",
+   "formulas": [
+    [
+     "Mean",
+     "\\mu=np"
+    ],
+    [
+     "Variance",
+     "\\sigma^2=npq"
+    ],
+    [
+     "q from mean & variance",
+     "q=\\dfrac{\\sigma^2}{\\mu}"
+    ]
+   ],
+   "tip": "q = variance ÷ mean. If that comes out ≥ 1, the data is impossible — a favourite CET trap.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2023 · 11 May (E)",
+     "q": "Let a random variable $X$ have a Binomial distribution with mean 8 and variance 4. If $P(X\\le2)=\\dfrac{K}{2^{16}}$, then $K$ is",
+     "o": [
+      "17",
+      "136",
+      "137",
+      "121"
+     ],
+     "a": 2,
+     "exp": [
+      "$np = 8$, $npq = 4 \\Rightarrow q = \\tfrac12,\\ p = \\tfrac12,\\ n = 16$.",
+      "$P(X\\le2) = \\dfrac{{}^{16}C_0+{}^{16}C_1+{}^{16}C_2}{2^{16}} = \\dfrac{1+16+120}{2^{16}}$, so $K = 137$.",
+      "<b>Answer:</b> 137"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 9 May (M)",
+     "q": "In a Binomial distribution with $n=4$, if $2P(X=3)=3P(X=2)$, then the variance is",
+     "o": [
+      "$\\dfrac{16}{169}$",
+      "$\\dfrac{36}{169}$",
+      "$\\dfrac{144}{169}$",
+      "$\\dfrac{9}{169}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$2\\cdot4p^3q = 3\\cdot6p^2q^2 \\Rightarrow 8p = 18q \\Rightarrow p = \\tfrac{9}{13},\\ q = \\tfrac{4}{13}$.",
+      "Variance $= npq = 4\\cdot\\tfrac{9}{13}\\cdot\\tfrac{4}{13} = \\tfrac{144}{169}$.",
+      "<b>Answer:</b> $\\dfrac{144}{169}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (M)",
+     "q": "Let $X$ be random variable having Binomial distribution $B(7,p)$. If $P[X=3]=5P[X=4]$, then variance of $X$ is",
+     "o": [
+      "$\\dfrac{35}{36}$",
+      "$\\dfrac76$",
+      "$\\dfrac{35}{6}$",
+      "$\\dfrac{5}{6}$"
+     ],
+     "a": 0,
+     "exp": [
+      "${}^7C_3p^3q^4 = 5\\cdot{}^7C_4p^4q^3$ and ${}^7C_3 = {}^7C_4$, so $q = 5p \\Rightarrow p = \\tfrac16$.",
+      "Variance $= npq = 7\\cdot\\tfrac16\\cdot\\tfrac56 = \\tfrac{35}{36}$.",
+      "<b>Answer:</b> $\\dfrac{35}{36}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 10 May (E)",
+     "q": "If the sum of mean and variance of a Binomial Distribution is $\\dfrac{15}{2}$ for 10 trials, then the variance is",
+     "o": [
+      "4.5",
+      "3.5",
+      "1.5",
+      "2.5"
+     ],
+     "a": 3,
+     "exp": [
+      "$10p+10p(1-p) = 7.5 \\Rightarrow 10p^2-20p+7.5 = 0 \\Rightarrow p^2-2p+0.75 = 0$.",
+      "$p = 0.5$ (the other root 1.5 is not a probability). Variance $= 10(0.5)(0.5) = 2.5$.",
+      "<b>Answer:</b> 2.5"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 20 Sep (E)",
+     "q": "If the sum of mean and variance of a binomial distribution for 5 trials is 1.8, then probability of a success is",
+     "o": [
+      "0.8",
+      "0.18",
+      "0.4",
+      "0.2"
+     ],
+     "a": 3,
+     "exp": [
+      "$5p+5p(1-p) = 1.8 \\Rightarrow 5p^2-10p+1.8 = 0$.",
+      "$p = \\dfrac{10-\\sqrt{100-36}}{10} = 0.2$ (the other root 1.8 is not a probability).",
+      "<b>Answer:</b> 0.2"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For a binomial distribution with mean 4 and variance 3, $n=$",
+     "o": [
+      "12",
+      "8",
+      "4",
+      "16"
+     ],
+     "a": 3,
+     "exp": [
+      "$q=\\dfrac34$, $p=\\dfrac14$, $n=\\dfrac{4}{1/4}$.",
+      "<b>Answer:</b> 16."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For $X\\sim B\\left(10,\\dfrac25\\right)$, the variance is",
+     "o": [
+      "$\\dfrac{6}{5}$",
+      "4",
+      "$\\dfrac{8}{5}$",
+      "$\\dfrac{12}{5}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$npq=10\\cdot\\dfrac25\\cdot\\dfrac35=\\dfrac{60}{25}$.",
+      "<b>Answer:</b> $\\dfrac{12}{5}$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A binomial distribution has mean 5 and variance 6. This is",
+     "o": [
+      "$n=25,\\ p=\\dfrac15$",
+      "impossible",
+      "$n=30,\\ p=\\dfrac16$",
+      "$n=10,\\ p=\\dfrac12$"
+     ],
+     "a": 1,
+     "exp": [
+      "$q=\\dfrac{6}{5}>1$, which cannot happen.",
+      "<b>Answer:</b> impossible (variance must be less than the mean)."
+     ]
+    }
+   ]
+  }
+ ]
+}

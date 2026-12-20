@@ -1,0 +1,288 @@
+{
+ "chapter": "Application of Definite Integration",
+ "math": true,
+ "total": 14,
+ "topics": [
+  {
+   "id": "curve-axis",
+   "title": "Area under a Curve (with an Axis)",
+   "notes": "<ul><li>Area between $y=f(x)$, the X-axis and $x=a$, $x=b$: $\\ A=\\displaystyle\\int_a^b|y|\\,dx$.</li>\n<li>Area between $x=g(y)$, the Y-axis and $y=c$, $y=d$: $\\ A=\\displaystyle\\int_c^d|x|\\,dy$.</li>\n<li>If the curve goes below the axis, take that part with a minus sign (area is always positive).</li>\n<li>Symmetry saves time: for $y^2=4ax$ use twice the upper half.</li></ul>",
+   "formulas": [
+    [
+     "About X-axis",
+     "A=\\int_a^b|y|\\,dx"
+    ],
+    [
+     "About Y-axis",
+     "A=\\int_c^d|x|\\,dy"
+    ]
+   ],
+   "tip": "Area is never negative — split where the curve crosses the axis.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (E)",
+     "q": "The area bounded by the curve $y=4x-x^2$ and X-axis in square units, is ______",
+     "o": [
+      "8",
+      "$\\dfrac{16}{3}$",
+      "$\\dfrac{32}{3}$",
+      "$\\dfrac{64}{3}$"
+     ],
+     "a": 2,
+     "exp": [
+      "The curve meets the X-axis at $x = 0$ and $x = 4$ and is above it in between.",
+      "Area $= \\displaystyle\\int_0^4(4x-x^2)dx = 32-\\dfrac{64}{3} = \\dfrac{32}{3}$.",
+      "<b>Answer:</b> $\\dfrac{32}{3}$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The area bounded by $y=x^2$, the X-axis and the lines $x=1$, $x=3$ is",
+     "o": [
+      "$\\dfrac{26}{3}$ sq. units",
+      "$8$ sq. units",
+      "$9$ sq. units",
+      "$\\dfrac{28}{3}$ sq. units"
+     ],
+     "a": 0,
+     "exp": [
+      "$A=\\int_1^3x^2\\,dx=\\left[\\dfrac{x^3}{3}\\right]_1^3=9-\\dfrac13$.",
+      "<b>Answer:</b> $\\dfrac{26}{3}$ sq. units."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The area bounded by $y=\\sin x$ and the X-axis between $x=0$ and $x=2\\pi$ is",
+     "o": [
+      "2 sq. units",
+      "4 sq. units",
+      "$2\\pi$ sq. units",
+      "0"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\int_0^\\pi\\sin x\\,dx=2$, and the part from $\\pi$ to $2\\pi$ is below the axis with area $2$.",
+      "Total $=2+2$. (Integrating straight through would wrongly give $0$.)",
+      "<b>Answer:</b> 4 sq. units."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The area bounded by the curve $y^2=4x$, the Y-axis and the line $y=2$ is",
+     "o": [
+      "$\\dfrac13$ sq. units",
+      "$2$ sq. units",
+      "$\\dfrac43$ sq. units",
+      "$\\dfrac23$ sq. units"
+     ],
+     "a": 3,
+     "exp": [
+      "About the Y-axis: $x=\\dfrac{y^2}{4}$, $A=\\int_0^2\\dfrac{y^2}{4}dy=\\dfrac{8}{12}$.",
+      "<b>Answer:</b> $\\dfrac23$ sq. units."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "between-curves",
+   "title": "Area between Two Curves",
+   "notes": "<ul><li>Find the intersection points first — they give the limits.</li>\n<li>$A=\\displaystyle\\int_a^b[\\text{upper}-\\text{lower}]\\,dx$ (or right − left with $dy$).</li>\n<li>Standard results: area between $y^2=4ax$ and $x^2=4by$ is $\\dfrac{16ab}{3}$; between $y^2=4ax$ and $y=mx$ is $\\dfrac{8a^2}{3m^3}$.</li></ul>",
+   "formulas": [
+    [
+     "Between curves",
+     "A=\\int_a^b(y_{\\text{upper}}-y_{\\text{lower}})\\,dx"
+    ],
+    [
+     "Two parabolas",
+     "y^2=4ax,\\ x^2=4by:\\ A=\\dfrac{16ab}{3}"
+    ],
+    [
+     "Parabola & line",
+     "y^2=4ax,\\ y=mx:\\ A=\\dfrac{8a^2}{3m^3}"
+    ]
+   ],
+   "tip": "Sketch quickly: which curve is on top between the intersection points? Upper − lower, always.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 5 May (E)",
+     "q": "The area of the region bounded by the parabola $y^2=27x$ and the line $x=1$ is ________ sq. units.",
+     "o": [
+      "$4\\sqrt3$",
+      "$2\\sqrt3$",
+      "$3\\sqrt3$",
+      "$6\\sqrt3$"
+     ],
+     "a": 0,
+     "exp": [
+      "By symmetry about the X-axis: Area $= 2\\displaystyle\\int_0^1\\sqrt{27x}\\,dx = 2\\cdot3\\sqrt3\\cdot\\dfrac23$.",
+      "$= 4\\sqrt3$ sq. units.",
+      "<b>Answer:</b> $4\\sqrt3$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M)",
+     "q": "The area bounded by the parabolas $y=9x^2$, $y=\\dfrac{x^2}{16}$ and the line $y=1$ is",
+     "o": [
+      "$\\dfrac{22}{9}$ sq. units",
+      "$\\dfrac{44}{9}$ sq. units",
+      "$\\dfrac{88}{9}$ sq. units",
+      "$\\dfrac{11}{3}$ sq. units"
+     ],
+     "a": 1,
+     "exp": [
+      "In terms of $y$: $x = \\dfrac{\\sqrt y}{3}$ (inner parabola) and $x = 4\\sqrt y$ (outer). Width on each side $= \\dfrac{11}{3}\\sqrt y$.",
+      "Area $= 2\\displaystyle\\int_0^1\\dfrac{11}{3}\\sqrt y\\,dy = 2\\cdot\\dfrac{11}{3}\\cdot\\dfrac23 = \\dfrac{44}{9}$.",
+      "<b>Answer:</b> $\\dfrac{44}{9}$ sq. units"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 3 May (E)",
+     "q": "The area of the region, bounded by the parabola $y=x^2+2$ and the lines $y=x$, $x=0$ and $x=3$, is",
+     "o": [
+      "$\\dfrac{27}{2}$ sq. units",
+      "9 sq. units",
+      "$\\dfrac{15}{2}$ sq. units",
+      "$\\dfrac{21}{2}$ sq. units"
+     ],
+     "a": 3,
+     "exp": [
+      "$x^2+2>x$ for all $x$, so Area $= \\displaystyle\\int_0^3(x^2+2-x)\\,dx$.",
+      "$= 9+6-\\dfrac92 = \\dfrac{21}{2}$.",
+      "<b>Answer:</b> $\\dfrac{21}{2}$ sq. units"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 20 Sep (M)",
+     "q": "The area of the region bounded by the parabola $x^2=y$ and the line $y=x$ is",
+     "o": [
+      "$\\dfrac23$ sq. units",
+      "$\\dfrac13$ sq. units",
+      "$\\dfrac12$ sq. units",
+      "$\\dfrac16$ sq. units"
+     ],
+     "a": 3,
+     "exp": [
+      "The curves meet where $x^2 = x$: $x = 0, 1$. On $(0,1)$ the line is above the parabola.",
+      "Area $= \\displaystyle\\int_0^1(x-x^2)dx = \\dfrac12-\\dfrac13 = \\dfrac16$.",
+      "<b>Answer:</b> $\\dfrac16$ sq. units"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 22 Sep (M)",
+     "q": "The area bounded between the curve $x^2=y$ and the line $y=4x$ is",
+     "o": [
+      "$\\dfrac{16}{3}$ sq. units",
+      "$\\dfrac{64}{3}$ sq. units",
+      "$\\dfrac{32}{3}$ sq. units",
+      "$\\dfrac83$ sq. units"
+     ],
+     "a": 2,
+     "exp": [
+      "Intersections: $x^2 = 4x \\Rightarrow x = 0, 4$; the line is above the parabola in between.",
+      "Area $= \\displaystyle\\int_0^4(4x-x^2)dx = 32-\\dfrac{64}{3} = \\dfrac{32}{3}$.",
+      "<b>Answer:</b> $\\dfrac{32}{3}$ sq. units"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The area enclosed between $y=x$ and $y=x^2$ is",
+     "o": [
+      "$\\dfrac23$ sq. units",
+      "$\\dfrac12$ sq. units",
+      "$\\dfrac16$ sq. units",
+      "$\\dfrac13$ sq. units"
+     ],
+     "a": 2,
+     "exp": [
+      "They meet at $x=0,1$; on $(0,1)$, $x>x^2$.",
+      "$A=\\int_0^1(x-x^2)dx=\\dfrac12-\\dfrac13$.",
+      "<b>Answer:</b> $\\dfrac16$ sq. units."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The area between the parabolas $y^2=4x$ and $x^2=4y$ is",
+     "o": [
+      "$\\dfrac{16}{3}$ sq. units",
+      "$16$ sq. units",
+      "$\\dfrac{32}{3}$ sq. units",
+      "$\\dfrac{8}{3}$ sq. units"
+     ],
+     "a": 0,
+     "exp": [
+      "Standard result $\\dfrac{16ab}{3}$ with $a=b=1$.",
+      "(Directly: $\\int_0^4\\left(2\\sqrt x-\\dfrac{x^2}{4}\\right)dx=\\dfrac{32}{3}-\\dfrac{16}{3}$.)",
+      "<b>Answer:</b> $\\dfrac{16}{3}$ sq. units."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The area bounded by $y^2=4x$ and the line $y=x$ is",
+     "o": [
+      "$\\dfrac83$ sq. units",
+      "$\\dfrac43$ sq. units",
+      "$\\dfrac{32}{3}$ sq. units",
+      "$\\dfrac{16}{3}$ sq. units"
+     ],
+     "a": 0,
+     "exp": [
+      "They meet at $x=0,4$. $A=\\int_0^4(2\\sqrt x-x)dx=\\dfrac{32}{3}-8$.",
+      "<b>Answer:</b> $\\dfrac83$ sq. units."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "standard-areas",
+   "title": "Areas of Circle & Ellipse",
+   "notes": "<ul><li>Circle $x^2+y^2=a^2$: area $\\pi a^2$ (by $4\\int_0^a\\sqrt{a^2-x^2}dx$).</li>\n<li>Ellipse $\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$: area $\\pi ab$.</li>\n<li>Part of a circle cut by a line: use $\\int\\sqrt{a^2-x^2}dx=\\dfrac x2\\sqrt{a^2-x^2}+\\dfrac{a^2}{2}\\sin^{-1}\\dfrac xa$.</li></ul>",
+   "formulas": [
+    [
+     "Circle",
+     "\\pi a^2"
+    ],
+    [
+     "Ellipse",
+     "\\pi ab"
+    ],
+    [
+     "Quarter circle",
+     "\\int_0^a\\sqrt{a^2-x^2}dx=\\dfrac{\\pi a^2}{4}"
+    ]
+   ],
+   "tip": "Learn πab for the ellipse — it turns a long integral into one line.",
+   "qs": [
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The area of the ellipse $\\dfrac{x^2}{16}+\\dfrac{y^2}{9}=1$ is",
+     "o": [
+      "$25\\pi$ sq. units",
+      "$7\\pi$ sq. units",
+      "$144\\pi$ sq. units",
+      "$12\\pi$ sq. units"
+     ],
+     "a": 3,
+     "exp": [
+      "$a=4$, $b=3$: area $\\pi ab$.",
+      "<b>Answer:</b> $12\\pi$ sq. units."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The area of the region in the first quadrant enclosed by $x^2+y^2=16$ and the axes is",
+     "o": [
+      "$8\\pi$ sq. units",
+      "$2\\pi$ sq. units",
+      "$4\\pi$ sq. units",
+      "$16\\pi$ sq. units"
+     ],
+     "a": 2,
+     "exp": [
+      "Quarter of the circle of radius 4: $\\dfrac{16\\pi}{4}$.",
+      "<b>Answer:</b> $4\\pi$ sq. units."
+     ]
+    }
+   ]
+  }
+ ]
+}

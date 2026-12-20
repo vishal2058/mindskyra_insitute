@@ -1,0 +1,459 @@
+{
+ "chapter": "Differential Equations",
+ "math": true,
+ "total": 23,
+ "topics": [
+  {
+   "id": "order-degree",
+   "title": "Order, Degree & Formation",
+   "notes": "<ul><li><b>Order</b> = order of the highest derivative. <b>Degree</b> = power of that highest derivative after the equation is free of radicals and fractions in derivatives (not defined if a derivative sits inside $\\sin$, $e^{(\\ )}$, $\\log$ …).</li>\n<li><b>Formation:</b> a family with $n$ arbitrary constants gives a DE of order $n$ — differentiate $n$ times and eliminate the constants.</li>\n<li>Count only <b>independent</b> constants: $(C_1+C_2)$ is one constant.</li></ul>",
+   "formulas": [
+    [
+     "Order",
+     "\\text{highest derivative}"
+    ],
+    [
+     "Constants → order",
+     "n\\ \\text{arbitrary constants}\\Rightarrow\\text{order } n"
+    ]
+   ],
+   "tip": "Two arbitrary constants ⇒ the DE has order 2. Remove radicals before reading the degree.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "The order and degree of differential equation of all tangent lines to the parabola $x^2=4y$ is respectively",
+     "o": [
+      "2, 2",
+      "1, 2",
+      "3, 1",
+      "2, 1"
+     ],
+     "a": 1,
+     "exp": [
+      "Tangents to $x^2 = 4y$: $y = mx-m^2$ (one parameter $m$). Here $m = \\dfrac{dy}{dx}$.",
+      "So $y = x\\dfrac{dy}{dx}-\\left(\\dfrac{dy}{dx}\\right)^2$: order 1, degree 2.",
+      "<b>Answer:</b> 1, 2"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (E)",
+     "q": "The order of the differential equation whose general solution is given by $y=(C_1+C_2)\\sin(x+C_3)-C_4e^x+C_5$ (where $C_1,\\dots,C_5$ are arbitrary constants) is",
+     "o": [
+      "5",
+      "3",
+      "2",
+      "4"
+     ],
+     "a": 3,
+     "exp": [
+      "$C_1+C_2$ is a single constant $A$, and $A\\sin(x+C_3) = P\\sin x+Q\\cos x$ with two independent constants.",
+      "So $y = P\\sin x+Q\\cos x-C_4e^x+C_5$ has 4 essential arbitrary constants; the order is 4.",
+      "<b>Answer:</b> 4"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The order and degree of $\\left(\\dfrac{d^2y}{dx^2}\\right)^3+\\left(\\dfrac{dy}{dx}\\right)^4+y=0$ are",
+     "o": [
+      "2 and 4",
+      "3 and 2",
+      "4 and 2",
+      "2 and 3"
+     ],
+     "a": 3,
+     "exp": [
+      "Highest derivative is $\\dfrac{d^2y}{dx^2}$ (order 2) and its power is 3.",
+      "<b>Answer:</b> order 2, degree 3."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The degree of $\\sqrt{1+\\left(\\dfrac{dy}{dx}\\right)^2}=\\dfrac{d^2y}{dx^2}$ is",
+     "o": [
+      "2",
+      "1",
+      "4",
+      "$\\dfrac12$"
+     ],
+     "a": 0,
+     "exp": [
+      "Square both sides: $1+\\left(\\dfrac{dy}{dx}\\right)^2=\\left(\\dfrac{d^2y}{dx^2}\\right)^2$.",
+      "Highest derivative $y''$ appears with power 2.",
+      "<b>Answer:</b> 2."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The differential equation of the family $y=Ae^{2x}+Be^{-2x}$ is",
+     "o": [
+      "$\\dfrac{d^2y}{dx^2}=-4y$",
+      "$\\dfrac{d^2y}{dx^2}=4y$",
+      "$\\dfrac{d^2y}{dx^2}=2y$",
+      "$\\dfrac{dy}{dx}=2y$"
+     ],
+     "a": 1,
+     "exp": [
+      "$y'=2Ae^{2x}-2Be^{-2x}$, $y''=4Ae^{2x}+4Be^{-2x}=4y$.",
+      "<b>Answer:</b> $\\dfrac{d^2y}{dx^2}=4y$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "separable",
+   "title": "Variables Separable",
+   "notes": "<p>If the DE can be written $f(y)\\,dy=g(x)\\,dx$, integrate both sides.</p>\n<ul><li>Form $\\dfrac{dy}{dx}=f(ax+by+c)$: put $v=ax+by+c$.</li>\n<li>For a particular solution, use the given condition to find $c$.</li></ul>",
+   "formulas": [
+    [
+     "Separable",
+     "\\int f(y)\\,dy=\\int g(x)\\,dx+c"
+    ]
+   ],
+   "tip": "Get all y’s with dy and all x’s with dx before integrating.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "If $y=y(x)$ satisfies $\\left(\\dfrac{2+\\sin x}{1+y}\\right)\\dfrac{dy}{dx}=-\\cos x$ such that $y(0)=2$, then $y\\left(\\dfrac{\\pi}{2}\\right)$ is equal to",
+     "o": [
+      "2",
+      "$\\dfrac13$",
+      "1",
+      "0"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\dfrac{dy}{1+y} = -\\dfrac{\\cos x}{2+\\sin x}dx \\Rightarrow \\log(1+y) = -\\log(2+\\sin x)+c$, i.e. $(1+y)(2+\\sin x) = k$.",
+      "$y(0) = 2$: $k = 3\\cdot2 = 6$. At $x = \\tfrac{\\pi}{2}$: $(1+y)\\cdot3 = 6 \\Rightarrow y = 1$.",
+      "<b>Answer:</b> 1"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "The solution of the differential equation $x\\dfrac{d^2y}{dx^2}=1$ at $x=y=1$ with $\\dfrac{dy}{dx}=0$ at $x=1$, is",
+     "o": [
+      "$x\\log x-x=y$",
+      "$y=x\\log x+x+2$",
+      "$y=x\\log x-x+2$",
+      "$x=x\\log x+2$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\dfrac{d^2y}{dx^2} = \\dfrac1x \\Rightarrow \\dfrac{dy}{dx} = \\log x+c_1$; $\\dfrac{dy}{dx}=0$ at $x=1$ gives $c_1 = 0$.",
+      "$y = x\\log x-x+c_2$; $y(1) = 1$ gives $c_2 = 2$. So $y = x\\log x-x+2$.",
+      "<b>Answer:</b> $y=x\\log x-x+2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 4 May (E)",
+     "q": "The general solution of the differential equation $\\dfrac1x\\dfrac{dy}{dx}=\\tan^{-1}x$ is",
+     "o": [
+      "$y=\\dfrac{x^2\\tan^{-1}x}{2}-\\dfrac12\\left(x+\\tan^{-1}x\\right)+c$",
+      "$y=\\dfrac{x^2\\tan^{-1}x}{2}+\\dfrac12\\left(x-\\tan^{-1}x\\right)+c$",
+      "$y=x^2\\tan^{-1}x-\\left(x-\\tan^{-1}x\\right)+c$",
+      "$y=\\dfrac{x^2\\tan^{-1}x}{2}-\\dfrac12\\left(x-\\tan^{-1}x\\right)+c$"
+     ],
+     "a": 3,
+     "exp": [
+      "$y = \\displaystyle\\int x\\tan^{-1}x\\,dx = \\dfrac{x^2}{2}\\tan^{-1}x-\\displaystyle\\int\\dfrac{x^2}{2(1+x^2)}dx$ (by parts).",
+      "$\\displaystyle\\int\\dfrac{x^2}{1+x^2}dx = x-\\tan^{-1}x$, so $y = \\dfrac{x^2\\tan^{-1}x}{2}-\\dfrac12(x-\\tan^{-1}x)+c$.",
+      "<b>Answer:</b> $y=\\dfrac{x^2\\tan^{-1}x}{2}-\\dfrac12\\left(x-\\tan^{-1}x\\right)+c$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 20 Sep (E)",
+     "q": "The general solution of the differential equation $\\cos x\\cdot\\sin y\\,dx+\\sin x\\cdot\\cos y\\,dy=0$ is",
+     "o": [
+      "$\\tan x\\cdot\\tan y=c$",
+      "$\\sin x+\\sin y=c$",
+      "$\\cos x\\cdot\\cos y=c$",
+      "$\\sin x\\cdot\\sin y=c$"
+     ],
+     "a": 3,
+     "exp": [
+      "The left side is $d(\\sin x\\sin y)$ (product rule).",
+      "So $\\sin x\\sin y = c$.",
+      "<b>Answer:</b> $\\sin x\\cdot\\sin y=c$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The general solution of $\\dfrac{dy}{dx}=e^{x-y}$ is",
+     "o": [
+      "$e^y=e^{-x}+c$",
+      "$e^{-y}=e^x+c$",
+      "$y=x+c$",
+      "$e^y=e^x+c$"
+     ],
+     "a": 3,
+     "exp": [
+      "$e^y\\,dy=e^x\\,dx$.",
+      "<b>Answer:</b> $e^y=e^x+c$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The solution of $\\dfrac{dy}{dx}=\\dfrac{y}{x}$ with $y(1)=2$ is",
+     "o": [
+      "$xy=2$",
+      "$y=x+1$",
+      "$y=x^2+1$",
+      "$y=2x$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\dfrac{dy}{y}=\\dfrac{dx}{x}\\Rightarrow\\log y=\\log x+\\log c\\Rightarrow y=cx$.",
+      "$y(1)=2\\Rightarrow c=2$.",
+      "<b>Answer:</b> $y=2x$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The general solution of $(1+x^2)\\,dy=(1+y^2)\\,dx$ is",
+     "o": [
+      "$\\tan^{-1}y+\\tan^{-1}x=c$",
+      "$\\tan^{-1}y-\\tan^{-1}x=c$",
+      "$\\tan^{-1}(y-x)=c$",
+      "$\\log(1+y^2)=\\log(1+x^2)+c$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\dfrac{dy}{1+y^2}=\\dfrac{dx}{1+x^2}$.",
+      "<b>Answer:</b> $\\tan^{-1}y-\\tan^{-1}x=c$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "homogeneous",
+   "title": "Homogeneous Differential Equations",
+   "notes": "<p>$\\dfrac{dy}{dx}=\\dfrac{f(x,y)}{g(x,y)}$ with $f,g$ homogeneous of the same degree. Put $y=vx$, so $\\dfrac{dy}{dx}=v+x\\dfrac{dv}{dx}$; the equation becomes separable in $v$ and $x$.</p>",
+   "formulas": [
+    [
+     "Substitution",
+     "y=vx,\\quad\\dfrac{dy}{dx}=v+x\\dfrac{dv}{dx}"
+    ]
+   ],
+   "tip": "Every term of the same total degree? It’s homogeneous — put y = vx.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M)",
+     "q": "For the differential equation $(x^2+y^2)\\,dy=xy\\,dx$, it is given that $y(1)=1$ and $y(x_0)=e$, then the value of $x_0$ is",
+     "o": [
+      "$\\sqrt{2e^2-1}$",
+      "$\\sqrt2\\,e$",
+      "$\\sqrt3\\,e$",
+      "$\\dfrac{e}{\\sqrt3}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\dfrac{dx}{dy} = \\dfrac xy+\\dfrac yx$. Put $x = vy$: $y\\dfrac{dv}{dy} = \\dfrac1v \\Rightarrow \\dfrac{v^2}{2} = \\log y+c$.",
+      "$y(1)=1$: $c = \\tfrac12$, so $x^2 = y^2(2\\log y+1)$.",
+      "At $y = e$: $x_0^2 = 3e^2 \\Rightarrow x_0 = \\sqrt3\\,e$.",
+      "<b>Answer:</b> $\\sqrt3\\,e$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 23 Sep (M)",
+     "q": "The particular solution of differential equation $(x+y)\\,dy+(x-y)\\,dx=0$ at $x=y=1$ is",
+     "o": [
+      "$\\log(x^2+y^2)-2\\tan^{-1}\\left(\\dfrac yx\\right)=\\log2-\\dfrac{\\pi}{2}$",
+      "$\\log(x^2-y^2)+2\\tan^{-1}\\left(\\dfrac yx\\right)=\\dfrac{\\pi}{2}$",
+      "$\\log(x^2+y^2)+2\\tan^{-1}\\left(\\dfrac yx\\right)=\\log2+\\dfrac{\\pi}{2}$",
+      "$\\log(x^2+y^2)+\\tan^{-1}\\left(\\dfrac yx\\right)=\\log2+\\dfrac{\\pi}{4}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\dfrac{dy}{dx} = \\dfrac{y-x}{y+x}$. Put $y = vx$: $x\\dfrac{dv}{dx} = -\\dfrac{1+v^2}{1+v} \\Rightarrow \\dfrac{(1+v)\\,dv}{1+v^2} = -\\dfrac{dx}{x}$.",
+      "$\\tfrac12\\log(1+v^2)+\\tan^{-1}v = -\\log x+c$, i.e. $\\log(x^2+y^2)+2\\tan^{-1}\\dfrac yx = C$.",
+      "At $(1,1)$: $C = \\log2+\\dfrac{\\pi}{2}$.",
+      "<b>Answer:</b> $\\log(x^2+y^2)+2\\tan^{-1}\\left(\\dfrac yx\\right)=\\log2+\\dfrac{\\pi}{2}$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The solution of $\\dfrac{dy}{dx}=\\dfrac{x+y}{x}$ is",
+     "o": [
+      "$y=x^2+cx$",
+      "$y=\\log|x|+cx$",
+      "$x=y\\log|y|+cy$",
+      "$y=x\\log|x|+cx$"
+     ],
+     "a": 3,
+     "exp": [
+      "$y=vx$: $v+x\\dfrac{dv}{dx}=1+v\\Rightarrow dv=\\dfrac{dx}{x}$.",
+      "$v=\\log|x|+c\\Rightarrow y=x\\log|x|+cx$.",
+      "<b>Answer:</b> $y=x\\log|x|+cx$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "To solve $x\\dfrac{dy}{dx}=y+\\sqrt{x^2+y^2}$ we put",
+     "o": [
+      "$y=vx$",
+      "$y=\\log v$",
+      "$y=x+v$",
+      "$x=v^2$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\dfrac{dy}{dx}=\\dfrac{y+\\sqrt{x^2+y^2}}{x}$ is homogeneous of degree 1.",
+      "<b>Answer:</b> $y=vx$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "linear",
+   "title": "Linear Differential Equations",
+   "notes": "<p>$\\dfrac{dy}{dx}+Py=Q$ ($P,Q$ functions of $x$). Integrating factor $\\text{I.F.}=e^{\\int P\\,dx}$; solution $y\\cdot\\text{I.F.}=\\displaystyle\\int Q\\cdot\\text{I.F.}\\,dx+c$.</p>\n<ul><li>If it is linear in $x$: $\\dfrac{dx}{dy}+P_1x=Q_1$, I.F. $=e^{\\int P_1dy}$.</li>\n<li>Remember $e^{\\log f(x)}=f(x)$.</li></ul>",
+   "formulas": [
+    [
+     "Standard form",
+     "\\dfrac{dy}{dx}+Py=Q"
+    ],
+    [
+     "Integrating factor",
+     "\\text{I.F.}=e^{\\int P\\,dx}"
+    ],
+    [
+     "Solution",
+     "y\\cdot\\text{I.F.}=\\int Q\\cdot\\text{I.F.}\\,dx+c"
+    ]
+   ],
+   "tip": "Make the coefficient of dy/dx equal to 1 before reading P.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (E)",
+     "q": "The equation of the curve passing through origin and satisfying $(1+x^2)\\dfrac{dy}{dx}+2xy=4x^2$ is",
+     "o": [
+      "$(1+x^2)y=4x^3$",
+      "$3(1+x^2)y=4x^2$",
+      "$3(1+x^2)y=2x^3$",
+      "$3(1+x^2)y=4x^3$"
+     ],
+     "a": 3,
+     "exp": [
+      "The left side is $\\dfrac{d}{dx}\\left[(1+x^2)y\\right]$, so $(1+x^2)y = \\dfrac{4x^3}{3}+c$.",
+      "Through the origin: $c = 0$. Hence $3(1+x^2)y = 4x^3$.",
+      "<b>Answer:</b> $3(1+x^2)y=4x^3$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 9 May (M)",
+     "q": "If $y=y(x)$ is the solution of the differential equation $x\\dfrac{dy}{dx}+2y=x^2$ satisfying $y(1)=1$, then the value of $y\\left(\\dfrac12\\right)$ is",
+     "o": [
+      "$\\dfrac{49}{16}$",
+      "$\\dfrac{7}{64}$",
+      "$\\dfrac14$",
+      "$\\dfrac{13}{6}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\dfrac{dy}{dx}+\\dfrac2xy = x$; I.F. $= x^2$: $\\dfrac{d}{dx}(x^2y) = x^3 \\Rightarrow x^2y = \\dfrac{x^4}{4}+c$.",
+      "$y(1)=1$ gives $c = \\tfrac34$. At $x = \\tfrac12$: $\\tfrac14y = \\tfrac{1}{64}+\\tfrac34 \\Rightarrow y = \\dfrac{49}{16}$.",
+      "<b>Answer:</b> $\\dfrac{49}{16}$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The integrating factor of $x\\dfrac{dy}{dx}-y=x^2\\log x$ is",
+     "o": [
+      "$x$",
+      "$\\log x$",
+      "$\\dfrac1x$",
+      "$-x$"
+     ],
+     "a": 2,
+     "exp": [
+      "Divide by $x$: $\\dfrac{dy}{dx}-\\dfrac yx=x\\log x$, so $P=-\\dfrac1x$.",
+      "I.F. $=e^{-\\log x}=\\dfrac1x$.",
+      "<b>Answer:</b> $\\dfrac1x$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The solution of $\\dfrac{dy}{dx}+y=e^{x}$ is",
+     "o": [
+      "$ye^x=e^x+c$",
+      "$y=e^x+ce^{-x}$",
+      "$y=\\dfrac{e^x}{2}+ce^{-x}$",
+      "$y=\\dfrac{e^{-x}}{2}+ce^{x}$"
+     ],
+     "a": 2,
+     "exp": [
+      "I.F. $=e^x$: $ye^x=\\int e^{2x}dx=\\dfrac{e^{2x}}{2}+c$.",
+      "<b>Answer:</b> $y=\\dfrac{e^x}{2}+ce^{-x}$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The integrating factor of $\\dfrac{dy}{dx}+y\\tan x=\\sec x$ is",
+     "o": [
+      "$\\tan x$",
+      "$e^{\\tan x}$",
+      "$\\sec x$",
+      "$\\cos x$"
+     ],
+     "a": 2,
+     "exp": [
+      "$e^{\\int\\tan x\\,dx}=e^{\\log\\sec x}=\\sec x$.",
+      "<b>Answer:</b> $\\sec x$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "applications",
+   "title": "Applications – Growth, Decay & Cooling",
+   "notes": "<ul><li>Growth/decay: $\\dfrac{dx}{dt}=kx\\Rightarrow x=x_0e^{kt}$ ($k>0$ growth, $k<0$ decay).</li>\n<li>Half-life $T$: $x_0e^{kT}=\\dfrac{x_0}{2}\\Rightarrow T=\\dfrac{\\log2}{|k|}$.</li>\n<li>Newton’s law of cooling: $\\dfrac{d\\theta}{dt}=-k(\\theta-\\theta_0)\\Rightarrow\\theta-\\theta_0=Ce^{-kt}$.</li></ul>",
+   "formulas": [
+    [
+     "Growth/decay",
+     "x=x_0e^{kt}"
+    ],
+    [
+     "Half-life",
+     "T=\\dfrac{\\log2}{|k|}"
+    ],
+    [
+     "Newton's cooling",
+     "\\theta-\\theta_0=Ce^{-kt}"
+    ]
+   ],
+   "tip": "Growth/decay always gives an exponential — doubling/halving times make the arithmetic instant.",
+   "qs": [
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A population doubles in 10 years and grows at a rate proportional to its size. It becomes 8 times in",
+     "o": [
+      "30 years",
+      "20 years",
+      "80 years",
+      "40 years"
+     ],
+     "a": 0,
+     "exp": [
+      "$P=P_0e^{kt}$ with $e^{10k}=2$.",
+      "$8=2^3=e^{30k}$.",
+      "<b>Answer:</b> 30 years."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A substance decays at a rate proportional to the amount present. If half of it remains after 5 years, the fraction left after 15 years is",
+     "o": [
+      "$\\dfrac14$",
+      "$\\dfrac16$",
+      "$\\dfrac13$",
+      "$\\dfrac18$"
+     ],
+     "a": 3,
+     "exp": [
+      "Every 5 years the amount halves: $\\left(\\dfrac12\\right)^3$.",
+      "<b>Answer:</b> $\\dfrac18$."
+     ]
+    }
+   ]
+  }
+ ]
+}

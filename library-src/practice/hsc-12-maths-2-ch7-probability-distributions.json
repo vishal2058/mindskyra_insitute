@@ -1,0 +1,351 @@
+{
+ "chapter": "Probability Distributions",
+ "math": true,
+ "total": 18,
+ "topics": [
+  {
+   "id": "pmf",
+   "title": "Random Variables & Probability Mass Function",
+   "notes": "<ul><li>A <b>random variable</b> $X$ assigns a number to every outcome. Discrete: countable values.</li>\n<li><b>p.m.f.</b> $p_i=P(X=x_i)$ with $p_i\\ge0$ and $\\sum p_i=1$ — use this to find an unknown $k$.</li>\n<li><b>c.d.f.</b> $F(x)=P(X\\le x)$.</li></ul>",
+   "formulas": [
+    [
+     "p.m.f. conditions",
+     "p_i\\ge0,\\quad\\sum p_i=1"
+    ],
+    [
+     "c.d.f.",
+     "F(x)=P(X\\le x)"
+    ]
+   ],
+   "tip": "An unknown k in a p.m.f. table is always found from Σp = 1 (and check every p ≥ 0).",
+   "qs": [
+    {
+     "tag": "MHT-CET 2024 · 2 May (M)",
+     "q": "If a discrete random variable $X$ takes values $0,1,2,3,\\ldots$ with probability $P(X=x)=k(x+1)5^{-x}$, where $k$ is a constant, then $P(X=0)$ is",
+     "o": [
+      "$\\dfrac{18}{25}$",
+      "$\\dfrac{4}{5}$",
+      "$\\dfrac{7}{25}$",
+      "$\\dfrac{16}{25}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\displaystyle\\sum_{x\\ge0}(x+1)t^x = \\dfrac{1}{(1-t)^2}$; with $t = \\tfrac15$ the sum is $\\dfrac{25}{16}$.",
+      "So $k\\cdot\\tfrac{25}{16} = 1 \\Rightarrow k = \\tfrac{16}{25}$, and $P(X=0) = k = \\tfrac{16}{25}$.",
+      "<b>Answer:</b> $\\dfrac{16}{25}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (E)",
+     "q": "A random variable $X$ has the probability distribution $\\begin{array}{|c|c|c|c|c|c|c|c|c|}\\hline X=x&1&2&3&4&5&6&7&8\\\\\\hline P(X=x)&0.15&0.23&0.12&0.20&0.08&0.10&0.05&0.07\\\\\\hline\\end{array}$ For the events $E=\\{X$ is a prime number$\\}$ and $F=\\{X<5\\}$, $P(E\\cup F)$ is",
+     "o": [
+      "0.63",
+      "0.75",
+      "0.90",
+      "0.83"
+     ],
+     "a": 3,
+     "exp": [
+      "$E = \\{2,3,5,7\\}$, $F = \\{1,2,3,4\\}$, so $E\\cup F = \\{1,2,3,4,5,7\\}$.",
+      "$P(E\\cup F) = 0.15+0.23+0.12+0.20+0.08+0.05 = 0.83$.",
+      "<b>Answer:</b> 0.83"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (M)",
+     "q": "A random variable $X$ has the following probability distribution $\\begin{array}{|c|c|c|c|}\\hline X=x&0&1&2\\\\\\hline P(X=x)&4k-10k^2&5k-1&3k^3\\\\\\hline\\end{array}$ then $P(X<2)$ is",
+     "o": [
+      "$\\dfrac29$",
+      "$\\dfrac89$",
+      "$\\dfrac13$",
+      "$\\dfrac59$"
+     ],
+     "a": 1,
+     "exp": [
+      "Total probability: $3k^3-10k^2+9k-1 = 1 \\Rightarrow (k-1)(3k-1)(k-2) = 0$.",
+      "Only $k = \\tfrac13$ gives probabilities in $[0,1]$: $P(0) = \\tfrac29,\\ P(1) = \\tfrac23,\\ P(2) = \\tfrac19$.",
+      "$P(X<2) = \\tfrac29+\\tfrac23 = \\tfrac89$.",
+      "<b>Answer:</b> $\\dfrac89$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$X$ takes the values $0,1,2,3$ with probabilities $k,\\ 2k,\\ 3k,\\ 4k$. Then $k=$",
+     "o": [
+      "$\\dfrac{1}{6}$",
+      "$\\dfrac{1}{4}$",
+      "$\\dfrac{1}{10}$",
+      "$\\dfrac{1}{8}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$k+2k+3k+4k=1\\Rightarrow10k=1$.",
+      "<b>Answer:</b> $\\dfrac{1}{10}$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$X$ takes the values $0,1,2,3$ with probabilities $0.1,\\ 0.2,\\ 0.3,\\ 0.4$. Then $P(X\\ge2)=$",
+     "o": [
+      "$\\dfrac{9}{10}$",
+      "$\\dfrac{4}{10}$",
+      "$\\dfrac{7}{10}$",
+      "$\\dfrac{3}{10}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$P(X=2)+P(X=3)=\\dfrac{3}{10}+\\dfrac{4}{10}$.",
+      "<b>Answer:</b> $\\dfrac{7}{10}$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Two fair coins are tossed and $X$ = number of heads. Then $P(X=1)=$",
+     "o": [
+      "$\\dfrac14$",
+      "$\\dfrac13$",
+      "$\\dfrac34$",
+      "$\\dfrac12$"
+     ],
+     "a": 3,
+     "exp": [
+      "Outcomes HT, TH out of 4.",
+      "<b>Answer:</b> $\\dfrac12$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mean-variance",
+   "title": "Expectation (Mean) & Variance",
+   "notes": "<ul><li>$E(X)=\\mu=\\sum x_ip_i$.</li>\n<li>$\\operatorname{Var}(X)=\\sum x_i^2p_i-\\mu^2=E(X^2)-[E(X)]^2$; $\\ \\sigma=\\sqrt{\\operatorname{Var}(X)}$.</li>\n<li>$E(aX+b)=aE(X)+b$, $\\ \\operatorname{Var}(aX+b)=a^2\\operatorname{Var}(X)$.</li></ul>",
+   "formulas": [
+    [
+     "Mean",
+     "E(X)=\\sum x_ip_i"
+    ],
+    [
+     "Variance",
+     "\\operatorname{Var}(X)=\\sum x_i^2p_i-\\mu^2"
+    ],
+    [
+     "Linear change",
+     "\\operatorname{Var}(aX+b)=a^2\\operatorname{Var}(X)"
+    ]
+   ],
+   "tip": "Variance = E(X²) − [E(X)]². Adding a constant never changes the variance.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (E)",
+     "q": "A random variable $X$ has the following probability distribution: $\\begin{array}{|c|c|c|c|c|}\\hline X=x&1&2&3&4\\\\\\hline P(X=x)&0.1&0.2&0.3&0.4\\\\\\hline\\end{array}$ The mean and standard deviation of $X$ are respectively",
+     "o": [
+      "3 and 1",
+      "3 and 1.5",
+      "3 and 2",
+      "2.5 and 1"
+     ],
+     "a": 0,
+     "exp": [
+      "$E(X) = 0.1+0.4+0.9+1.6 = 3$; $E(X^2) = 0.1+0.8+2.7+6.4 = 10$.",
+      "$\\mathrm{Var}(X) = 10-9 = 1$, so the standard deviation is 1.",
+      "<b>Answer:</b> 3 and 1"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (E)",
+     "q": "The probability distribution of a random variable $X$ is given by $\\begin{array}{|c|c|c|c|c|c|}\\hline X=x_i&0&1&2&3&4\\\\\\hline P(X=x_i)&0.4&0.3&0.1&0.1&0.1\\\\\\hline\\end{array}$ Then the variance of $X$ is",
+     "o": [
+      "1.44",
+      "3.2",
+      "1.2",
+      "1.76"
+     ],
+     "a": 3,
+     "exp": [
+      "$E(X) = 0.3+0.2+0.3+0.4 = 1.2$; $E(X^2) = 0.3+0.4+0.9+1.6 = 3.2$.",
+      "$\\mathrm{Var}(X) = 3.2-1.44 = 1.76$.",
+      "<b>Answer:</b> 1.76"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (E)",
+     "q": "A random variable $X$ assumes values $1,2,3,\\ldots,n$ with equal probabilities. If $\\operatorname{var}(X):E(X)=4:1$, then $n$ is equal to",
+     "o": [
+      "49",
+      "24",
+      "13",
+      "25"
+     ],
+     "a": 3,
+     "exp": [
+      "$E(X) = \\dfrac{n+1}{2}$ and $\\operatorname{var}(X) = \\dfrac{n^2-1}{12}$.",
+      "$\\dfrac{n^2-1}{12} = 4\\cdot\\dfrac{n+1}{2} \\Rightarrow \\dfrac{n-1}{12} = 2 \\Rightarrow n = 25$.",
+      "<b>Answer:</b> 25"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 9 May (M)",
+     "q": "If $X$ is a random variable with distribution given below $\\begin{array}{|c|c|c|c|c|}\\hline X=x_i&0&1&2&3\\\\\\hline P(X=x_i)&k&3k&3k&k\\\\\\hline\\end{array}$ Then the value of $k$ and its variance are",
+     "o": [
+      "$\\dfrac18$ and $3$",
+      "$\\dfrac18$ and $0.75$",
+      "$\\dfrac18$ and $1.5$",
+      "$\\dfrac16$ and $0.75$"
+     ],
+     "a": 1,
+     "exp": [
+      "$8k = 1 \\Rightarrow k = \\tfrac18$. $E(X) = \\dfrac{3+6+3}{8} = 1.5$, $E(X^2) = \\dfrac{3+12+9}{8} = 3$.",
+      "$\\operatorname{var}(X) = 3-2.25 = 0.75$.",
+      "<b>Answer:</b> $\\dfrac18$ and $0.75$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (E)",
+     "q": "Three fair coins with faces numbered 1 and 0 are tossed simultaneously. Then variance $\\mathrm{Var}(X)$ of the probability distribution of random variable $X$, where $X$ is the sum of numbers on the uppermost faces, is",
+     "o": [
+      "0.65",
+      "0.7",
+      "0.6",
+      "0.75"
+     ],
+     "a": 3,
+     "exp": [
+      "$X$ takes 0, 1, 2, 3 with probabilities $\\tfrac18, \\tfrac38, \\tfrac38, \\tfrac18$.",
+      "$E(X) = \\tfrac32$, $E(X^2) = \\tfrac{0+3+12+9}{8} = 3$, so $\\mathrm{Var}(X) = 3-\\tfrac94 = 0.75$.",
+      "<b>Answer:</b> 0.75"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (M)",
+     "q": "The p.m.f. of random variate $X$ is $P(X)=\\begin{cases}\\dfrac{2x}{n(n+1)}, & x=1,2,3,\\ldots,n\\\\ 0, & \\text{otherwise}\\end{cases}$ Then $E(X)=$",
+     "o": [
+      "$\\dfrac{n(n+1)}{3}$",
+      "$\\dfrac{2n+1}{6}$",
+      "$\\dfrac{2n+1}{3}$",
+      "$\\dfrac{n+1}{2}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$E(X) = \\displaystyle\\sum_{x=1}^n x\\cdot\\dfrac{2x}{n(n+1)} = \\dfrac{2}{n(n+1)}\\cdot\\dfrac{n(n+1)(2n+1)}{6}$.",
+      "$= \\dfrac{2n+1}{3}$.",
+      "<b>Answer:</b> $\\dfrac{2n+1}{3}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 11 May (M)",
+     "q": "From a lot of 20 baskets, which includes 6 defective baskets, a sample of 2 baskets is drawn at random one by one without replacement. The expected value of number of defective basket is",
+     "o": [
+      "0.06",
+      "0.006",
+      "1.07",
+      "0.6"
+     ],
+     "a": 3,
+     "exp": [
+      "$P(X=0) = \\tfrac{14}{20}\\cdot\\tfrac{13}{19} = \\tfrac{91}{190}$, $P(X=1) = 2\\cdot\\tfrac{6}{20}\\cdot\\tfrac{14}{19} = \\tfrac{84}{190}$, $P(X=2) = \\tfrac{6}{20}\\cdot\\tfrac{5}{19} = \\tfrac{15}{190}$.",
+      "$E(X) = \\dfrac{84+30}{190} = \\dfrac{114}{190} = 0.6$.",
+      "<b>Answer:</b> 0.6"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A fair die is thrown and $X$ is the number shown. $E(X)=$",
+     "o": [
+      "$4$",
+      "$3$",
+      "$\\dfrac72$",
+      "$\\dfrac{35}{12}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\dfrac{1+2+3+4+5+6}{6}=\\dfrac{21}{6}$.",
+      "<b>Answer:</b> $\\dfrac72$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For the number $X$ on a fair die, $\\operatorname{Var}(X)=$",
+     "o": [
+      "$\\dfrac{35}{12}$",
+      "$\\dfrac{91}{6}$",
+      "$\\dfrac72$",
+      "$\\dfrac{49}{4}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$E(X^2)=\\dfrac{1+4+9+16+25+36}{6}=\\dfrac{91}{6}$.",
+      "$\\operatorname{Var}=\\dfrac{91}{6}-\\dfrac{49}{4}=\\dfrac{182-147}{12}$.",
+      "<b>Answer:</b> $\\dfrac{35}{12}$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "If $\\operatorname{Var}(X)=4$, then $\\operatorname{Var}(3X+5)=$",
+     "o": [
+      "12",
+      "36",
+      "17",
+      "41"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\operatorname{Var}(aX+b)=a^2\\operatorname{Var}(X)=9\\times4$.",
+      "<b>Answer:</b> 36."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "continuous",
+   "title": "Continuous Random Variables (p.d.f.)",
+   "notes": "<ul><li>p.d.f. $f(x)\\ge0$ with $\\displaystyle\\int_{-\\infty}^{\\infty}f(x)\\,dx=1$.</li>\n<li>$P(a<X<b)=\\displaystyle\\int_a^bf(x)\\,dx$; $\\ P(X=a)=0$.</li>\n<li>c.d.f. $F(x)=\\displaystyle\\int_{-\\infty}^{x}f(t)\\,dt$ and $f(x)=F'(x)$.</li></ul>",
+   "formulas": [
+    [
+     "Total probability",
+     "\\int_{-\\infty}^{\\infty}f(x)dx=1"
+    ],
+    [
+     "Probability",
+     "P(a<X<b)=\\int_a^bf(x)dx"
+    ],
+    [
+     "c.d.f.",
+     "F(x)=\\int_{-\\infty}^xf(t)dt"
+    ]
+   ],
+   "tip": "For a p.d.f., the area under f over its whole range is 1 — that finds k.",
+   "qs": [
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "If $f(x)=kx^2$ for $0<x<3$ (and $0$ otherwise) is a p.d.f., then $k=$",
+     "o": [
+      "$\\dfrac19$",
+      "$\\dfrac{1}{27}$",
+      "$9$",
+      "$\\dfrac13$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\int_0^3kx^2dx=9k=1$.",
+      "<b>Answer:</b> $\\dfrac19$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For the p.d.f. $f(x)=\\dfrac{x^2}{9}$, $0<x<3$, $P(X<1)=$",
+     "o": [
+      "$\\dfrac{2}{27}$",
+      "$\\dfrac13$",
+      "$\\dfrac19$",
+      "$\\dfrac{1}{27}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\int_0^1\\dfrac{x^2}{9}dx=\\dfrac{1}{27}$.",
+      "<b>Answer:</b> $\\dfrac{1}{27}$."
+     ]
+    }
+   ]
+  }
+ ]
+}

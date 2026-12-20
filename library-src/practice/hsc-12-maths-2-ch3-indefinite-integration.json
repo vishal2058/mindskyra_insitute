@@ -1,0 +1,497 @@
+{
+ "chapter": "Indefinite Integration",
+ "math": true,
+ "total": 24,
+ "topics": [
+  {
+   "id": "standard",
+   "title": "Standard Integrals & Trigonometric Integrands",
+   "notes": "<ul><li>$\\int x^n\\,dx=\\dfrac{x^{n+1}}{n+1}+c\\ (n\\ne-1)$, $\\ \\int\\dfrac1x\\,dx=\\log|x|+c$, $\\ \\int e^x\\,dx=e^x+c$, $\\ \\int a^x\\,dx=\\dfrac{a^x}{\\log a}+c$.</li>\n<li>$\\int\\sec^2x=\\tan x$, $\\int\\operatorname{cosec}^2x=-\\cot x$, $\\int\\tan x=\\log|\\sec x|$, $\\int\\sec x=\\log|\\sec x+\\tan x|$, $\\int\\operatorname{cosec}x=\\log|\\operatorname{cosec}x-\\cot x|$.</li>\n<li>Use identities first: $\\sin^2x=\\dfrac{1-\\cos2x}{2}$, $\\cos^2x=\\dfrac{1+\\cos2x}{2}$, $\\ 2\\sin A\\cos B=\\sin(A+B)+\\sin(A-B)$.</li>\n<li>$\\dfrac{1}{1\\pm\\cos x}$ or $\\dfrac{1}{1\\pm\\sin x}$: multiply by the conjugate.</li></ul>",
+   "formulas": [
+    [
+     "Power rule",
+     "\\int x^n\\,dx=\\dfrac{x^{n+1}}{n+1}+c"
+    ],
+    [
+     "tan x",
+     "\\int\\tan x\\,dx=\\log|\\sec x|+c"
+    ],
+    [
+     "sec x",
+     "\\int\\sec x\\,dx=\\log|\\sec x+\\tan x|+c"
+    ],
+    [
+     "sin²x",
+     "\\int\\sin^2x\\,dx=\\dfrac x2-\\dfrac{\\sin2x}{4}+c"
+    ]
+   ],
+   "tip": "Before integrating trig functions, simplify with an identity — the CET answer is usually a two-term expression.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 5 May (E)",
+     "q": "$\\displaystyle\\int\\dfrac{dx}{\\cos x(1+\\cos x)}=$",
+     "o": [
+      "$\\log(\\sec x+\\tan x)-2\\tan\\left(\\dfrac x2\\right)+c$",
+      "$\\log(\\sec x+\\tan x)+\\tan\\left(\\dfrac x2\\right)+c$",
+      "$\\log(\\sec x+\\tan x)+2\\tan\\left(\\dfrac x2\\right)+c$",
+      "$\\log(\\sec x+\\tan x)-\\tan\\left(\\dfrac x2\\right)+c$"
+     ],
+     "a": 3,
+     "exp": [
+      "Partial fractions in $\\cos x$: $\\dfrac{1}{\\cos x(1+\\cos x)} = \\sec x-\\dfrac{1}{1+\\cos x} = \\sec x-\\tfrac12\\sec^2\\tfrac x2$.",
+      "Integrate: $\\log(\\sec x+\\tan x)-\\tan\\tfrac x2+c$.",
+      "<b>Answer:</b> $\\log(\\sec x+\\tan x)-\\tan\\left(\\dfrac x2\\right)+c$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 23 Sep (M)",
+     "q": "If $\\displaystyle\\int\\dfrac{\\sin x}{\\sin(x-\\alpha)}dx=Ax+B\\log\\sin(x-\\alpha)+c$, then the value of $A$ and $B$ are respectively (where $c$ is a constant of integration)",
+     "o": [
+      "$-\\cos\\alpha,\\ \\sin\\alpha$",
+      "$\\cos\\alpha,\\ -\\sin\\alpha$",
+      "$\\sin\\alpha,\\ \\cos\\alpha$",
+      "$\\cos\\alpha,\\ \\sin\\alpha$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\sin x = \\sin[(x-\\alpha)+\\alpha] = \\sin(x-\\alpha)\\cos\\alpha+\\cos(x-\\alpha)\\sin\\alpha$.",
+      "So the integrand is $\\cos\\alpha+\\sin\\alpha\\cot(x-\\alpha)$; integrating: $x\\cos\\alpha+\\sin\\alpha\\log\\sin(x-\\alpha)+c$.",
+      "<b>Answer:</b> $\\cos\\alpha,\\ \\sin\\alpha$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\displaystyle\\int\\dfrac{\\sin^2x}{1+\\cos x}\\,dx=$",
+     "o": [
+      "$-\\cos x+c$",
+      "$\\sin x-x+c$",
+      "$x-\\sin x+c$",
+      "$x+\\sin x+c$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\sin^2x=(1-\\cos x)(1+\\cos x)$, so the integrand is $1-\\cos x$.",
+      "<b>Answer:</b> $x-\\sin x+c$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\displaystyle\\int\\dfrac{dx}{\\sin^2x\\cos^2x}=$",
+     "o": [
+      "$\\tan x-\\cot x+c$",
+      "$\\tan x+\\cot x+c$",
+      "$\\cot x-\\tan x+c$",
+      "$-\\tan x-\\cot x+c$"
+     ],
+     "a": 0,
+     "exp": [
+      "$1=\\sin^2x+\\cos^2x$, so $\\dfrac{1}{\\sin^2x\\cos^2x}=\\sec^2x+\\operatorname{cosec}^2x$.",
+      "$\\int=\\tan x-\\cot x+c$.",
+      "<b>Answer:</b> $\\tan x-\\cot x+c$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\displaystyle\\int\\dfrac{dx}{1+\\sin x}=$",
+     "o": [
+      "$\\tan x+\\sec x+c$",
+      "$\\sec x-\\tan x+c$",
+      "$\\log(1+\\sin x)+c$",
+      "$\\tan x-\\sec x+c$"
+     ],
+     "a": 3,
+     "exp": [
+      "Multiply by $1-\\sin x$: $\\dfrac{1-\\sin x}{\\cos^2x}=\\sec^2x-\\sec x\\tan x$.",
+      "<b>Answer:</b> $\\tan x-\\sec x+c$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "substitution",
+   "title": "Integration by Substitution",
+   "notes": "<ul><li>If the integrand looks like $f(g(x))\\,g'(x)$, put $t=g(x)$.</li>\n<li>$\\displaystyle\\int\\dfrac{f'(x)}{f(x)}dx=\\log|f(x)|+c$; $\\ \\displaystyle\\int\\dfrac{f'(x)}{\\sqrt{f(x)}}dx=2\\sqrt{f(x)}+c$; $\\ \\displaystyle\\int[f(x)]^nf'(x)\\,dx=\\dfrac{[f(x)]^{n+1}}{n+1}+c$.</li>\n<li>$\\displaystyle\\int\\dfrac{a\\sin x+b\\cos x}{c\\sin x+d\\cos x}dx$: write numerator $=A(\\text{denominator})+B(\\text{its derivative})$.</li></ul>",
+   "formulas": [
+    [
+     "f′/f",
+     "\\int\\dfrac{f'(x)}{f(x)}dx=\\log|f(x)|+c"
+    ],
+    [
+     "f′/√f",
+     "\\int\\dfrac{f'(x)}{\\sqrt{f(x)}}dx=2\\sqrt{f(x)}+c"
+    ],
+    [
+     "Power of f",
+     "\\int[f(x)]^nf'(x)dx=\\dfrac{[f(x)]^{n+1}}{n+1}+c"
+    ]
+   ],
+   "tip": "Spot the derivative of something sitting next to it — that something is your t.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (E)",
+     "q": "$\\displaystyle\\int\\dfrac{dx}{(x+a)^{\\frac97}(x-b)^{\\frac57}}=$",
+     "o": [
+      "$\\dfrac{7}{a+b}\\left(\\dfrac{x-b}{x+a}\\right)^{\\frac97}+c$",
+      "$\\dfrac{7}{a+b}\\left(\\dfrac{x-b}{x+a}\\right)^{\\frac57}+c$",
+      "$\\dfrac{7}{a+b}\\left(\\dfrac{x-b}{x+a}\\right)^{\\frac17}+c$",
+      "$\\dfrac{7}{2(a+b)}\\left(\\dfrac{x-b}{x+a}\\right)^{\\frac27}+c$"
+     ],
+     "a": 3,
+     "exp": [
+      "Write the integrand as $\\dfrac{1}{(x+a)^2}\\left(\\dfrac{x-b}{x+a}\\right)^{-5/7}$ and put $t = \\dfrac{x-b}{x+a}$, $dt = \\dfrac{a+b}{(x+a)^2}dx$.",
+      "$\\dfrac{1}{a+b}\\displaystyle\\int t^{-5/7}dt = \\dfrac{1}{a+b}\\cdot\\dfrac72t^{2/7}+c = \\dfrac{7}{2(a+b)}\\left(\\dfrac{x-b}{x+a}\\right)^{2/7}+c$.",
+      "<b>Answer:</b> $\\dfrac{7}{2(a+b)}\\left(\\dfrac{x-b}{x+a}\\right)^{\\frac27}+c$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (M)",
+     "q": "$\\displaystyle\\int\\dfrac{dx}{e^x-1}=$",
+     "o": [
+      "$\\log\\left(e^x-1\\right)-x+c$",
+      "$\\log\\left(e^x-1\\right)+x+c$",
+      "$x-\\log\\left(e^x-1\\right)+c$",
+      "$\\log\\left(e^x-1\\right)-xe^x+c$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\dfrac{1}{e^x-1} = \\dfrac{e^{-x}}{1-e^{-x}}$; with $t = 1-e^{-x}$, $dt = e^{-x}dx$: $\\displaystyle\\int\\dfrac{dt}{t} = \\log(1-e^{-x})$.",
+      "$\\log(1-e^{-x}) = \\log\\dfrac{e^x-1}{e^x} = \\log(e^x-1)-x$.",
+      "<b>Answer:</b> $\\log\\left(e^x-1\\right)-x+c$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (M)",
+     "q": "$\\displaystyle\\int\\dfrac{dx}{\\sqrt x+x}=$",
+     "o": [
+      "$\\log\\sqrt x+c$",
+      "$\\log(\\sqrt x+x)+c$",
+      "$2\\log(1+\\sqrt x)+c$",
+      "$\\log(1+\\sqrt x)+c$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\sqrt x+x = \\sqrt x(1+\\sqrt x)$. Put $t = 1+\\sqrt x$, $dt = \\dfrac{dx}{2\\sqrt x}$.",
+      "$\\displaystyle\\int\\dfrac{2\\,dt}{t} = 2\\log(1+\\sqrt x)+c$.",
+      "<b>Answer:</b> $2\\log(1+\\sqrt x)+c$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 24 Sep (E)",
+     "q": "$\\displaystyle\\int\\dfrac{dx}{e^x+e^{-x}+2}=$",
+     "o": [
+      "$\\dfrac{1}{e^x}+c$",
+      "$\\dfrac{1}{e^{2x}+1}+c$",
+      "$\\dfrac{-1}{e^x+1}+c$",
+      "$\\dfrac{-1}{e^x}+c$"
+     ],
+     "a": 2,
+     "exp": [
+      "Multiply by $e^x$: $\\displaystyle\\int\\dfrac{e^x\\,dx}{(e^x+1)^2}$. Put $t = e^x+1$.",
+      "$\\displaystyle\\int\\dfrac{dt}{t^2} = -\\dfrac1t+c = \\dfrac{-1}{e^x+1}+c$.",
+      "<b>Answer:</b> $\\dfrac{-1}{e^x+1}+c$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\displaystyle\\int\\dfrac{2x+3}{x^2+3x+5}\\,dx=$",
+     "o": [
+      "$\\log|x^2+3x+5|+c$",
+      "$2\\log|x^2+3x+5|+c$",
+      "$\\tan^{-1}(2x+3)+c$",
+      "$\\dfrac{1}{x^2+3x+5}+c$"
+     ],
+     "a": 0,
+     "exp": [
+      "The numerator is the derivative of the denominator.",
+      "<b>Answer:</b> $\\log|x^2+3x+5|+c$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\displaystyle\\int\\dfrac{(\\log x)^2}{x}\\,dx=$",
+     "o": [
+      "$2\\log x+c$",
+      "$(\\log x)^3+c$",
+      "$\\dfrac{(\\log x)^3}{3}+c$",
+      "$\\dfrac{(\\log x)^2}{2}+c$"
+     ],
+     "a": 2,
+     "exp": [
+      "Put $t=\\log x$, $dt=\\dfrac{dx}{x}$: $\\int t^2\\,dt=\\dfrac{t^3}{3}$.",
+      "<b>Answer:</b> $\\dfrac{(\\log x)^3}{3}+c$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\displaystyle\\int\\dfrac{e^{\\tan^{-1}x}}{1+x^2}\\,dx=$",
+     "o": [
+      "$\\tan^{-1}(e^x)+c$",
+      "$e^x\\tan^{-1}x+c$",
+      "$e^{\\tan^{-1}x}+c$",
+      "$\\dfrac{e^{\\tan^{-1}x}}{1+x^2}+c$"
+     ],
+     "a": 2,
+     "exp": [
+      "Put $t=\\tan^{-1}x$, $dt=\\dfrac{dx}{1+x^2}$: $\\int e^t\\,dt$.",
+      "<b>Answer:</b> $e^{\\tan^{-1}x}+c$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\displaystyle\\int\\dfrac{\\sin x}{\\sin x+\\cos x}\\,dx=$",
+     "o": [
+      "$\\dfrac x2+\\dfrac12\\log|\\sin x+\\cos x|+c$",
+      "$x-\\log|\\sin x+\\cos x|+c$",
+      "$\\log|\\sin x+\\cos x|+c$",
+      "$\\dfrac x2-\\dfrac12\\log|\\sin x+\\cos x|+c$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\sin x=\\dfrac12(\\sin x+\\cos x)-\\dfrac12(\\cos x-\\sin x)$, and $\\cos x-\\sin x$ is the derivative of the denominator.",
+      "$\\int=\\dfrac x2-\\dfrac12\\log|\\sin x+\\cos x|+c$.",
+      "<b>Answer:</b> $\\dfrac x2-\\dfrac12\\log|\\sin x+\\cos x|+c$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "special-forms",
+   "title": "Special Standard Integrals",
+   "notes": "<ul><li>$\\displaystyle\\int\\dfrac{dx}{x^2+a^2}=\\dfrac1a\\tan^{-1}\\dfrac xa$, $\\ \\displaystyle\\int\\dfrac{dx}{x^2-a^2}=\\dfrac{1}{2a}\\log\\left|\\dfrac{x-a}{x+a}\\right|$, $\\ \\displaystyle\\int\\dfrac{dx}{a^2-x^2}=\\dfrac{1}{2a}\\log\\left|\\dfrac{a+x}{a-x}\\right|$.</li>\n<li>$\\displaystyle\\int\\dfrac{dx}{\\sqrt{a^2-x^2}}=\\sin^{-1}\\dfrac xa$, $\\ \\displaystyle\\int\\dfrac{dx}{\\sqrt{x^2\\pm a^2}}=\\log\\left|x+\\sqrt{x^2\\pm a^2}\\right|$.</li>\n<li>$\\displaystyle\\int\\sqrt{a^2-x^2}\\,dx=\\dfrac x2\\sqrt{a^2-x^2}+\\dfrac{a^2}{2}\\sin^{-1}\\dfrac xa$.</li>\n<li>Quadratic in the denominator: complete the square first.</li></ul>",
+   "formulas": [
+    [
+     "1/(x²+a²)",
+     "\\dfrac1a\\tan^{-1}\\dfrac xa"
+    ],
+    [
+     "1/(x²−a²)",
+     "\\dfrac{1}{2a}\\log\\left|\\dfrac{x-a}{x+a}\\right|"
+    ],
+    [
+     "1/√(a²−x²)",
+     "\\sin^{-1}\\dfrac xa"
+    ],
+    [
+     "1/√(x²±a²)",
+     "\\log\\left|x+\\sqrt{x^2\\pm a^2}\\right|"
+    ],
+    [
+     "√(a²−x²)",
+     "\\dfrac x2\\sqrt{a^2-x^2}+\\dfrac{a^2}{2}\\sin^{-1}\\dfrac xa"
+    ]
+   ],
+   "tip": "Complete the square, match the form, read off a. Keep the 1/a or 1/2a factor!",
+   "qs": [
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\displaystyle\\int\\dfrac{dx}{x^2+4x+13}=$",
+     "o": [
+      "$\\dfrac12\\tan^{-1}\\left(\\dfrac{x+2}{2}\\right)+c$",
+      "$\\dfrac13\\tan^{-1}\\left(\\dfrac{x-2}{3}\\right)+c$",
+      "$\\tan^{-1}\\left(\\dfrac{x+2}{3}\\right)+c$",
+      "$\\dfrac13\\tan^{-1}\\left(\\dfrac{x+2}{3}\\right)+c$"
+     ],
+     "a": 3,
+     "exp": [
+      "$x^2+4x+13=(x+2)^2+3^2$.",
+      "<b>Answer:</b> $\\dfrac13\\tan^{-1}\\left(\\dfrac{x+2}{3}\\right)+c$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\displaystyle\\int\\dfrac{dx}{\\sqrt{9-4x^2}}=$",
+     "o": [
+      "$\\dfrac13\\sin^{-1}\\left(\\dfrac{2x}{3}\\right)+c$",
+      "$\\sin^{-1}\\left(\\dfrac{2x}{3}\\right)+c$",
+      "$\\dfrac12\\sin^{-1}\\left(\\dfrac{3x}{2}\\right)+c$",
+      "$\\dfrac12\\sin^{-1}\\left(\\dfrac{2x}{3}\\right)+c$"
+     ],
+     "a": 3,
+     "exp": [
+      "Put $u=2x$: $\\dfrac12\\displaystyle\\int\\dfrac{du}{\\sqrt{9-u^2}}=\\dfrac12\\sin^{-1}\\dfrac u3$.",
+      "<b>Answer:</b> $\\dfrac12\\sin^{-1}\\left(\\dfrac{2x}{3}\\right)+c$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\displaystyle\\int\\dfrac{dx}{x^2-9}=$",
+     "o": [
+      "$\\dfrac13\\log\\left|\\dfrac{x-3}{x+3}\\right|+c$",
+      "$\\dfrac13\\tan^{-1}\\dfrac x3+c$",
+      "$\\dfrac16\\log\\left|\\dfrac{x+3}{x-3}\\right|+c$",
+      "$\\dfrac16\\log\\left|\\dfrac{x-3}{x+3}\\right|+c$"
+     ],
+     "a": 3,
+     "exp": [
+      "Formula with $a=3$: $\\dfrac{1}{2a}=\\dfrac16$.",
+      "<b>Answer:</b> $\\dfrac16\\log\\left|\\dfrac{x-3}{x+3}\\right|+c$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "by-parts",
+   "title": "Integration by Parts & eˣ[f(x) + f′(x)]",
+   "notes": "<ul><li>$\\displaystyle\\int uv\\,dx=u\\int v\\,dx-\\int\\left(u'\\int v\\,dx\\right)dx$. Choose $u$ by <b>LIATE</b>: Log, Inverse trig, Algebraic, Trig, Exponential.</li>\n<li>$\\displaystyle\\int e^x[f(x)+f'(x)]\\,dx=e^xf(x)+c$ — spot $f$ and $f'$ together.</li>\n<li>$\\displaystyle\\int\\log x\\,dx=x\\log x-x+c$; $\\ \\displaystyle\\int e^{ax}\\sin bx\\,dx=\\dfrac{e^{ax}}{a^2+b^2}(a\\sin bx-b\\cos bx)+c$.</li></ul>",
+   "formulas": [
+    [
+     "By parts",
+     "\\int uv\\,dx=u\\int v\\,dx-\\int\\left(u'\\int v\\,dx\\right)dx"
+    ],
+    [
+     "eˣ rule",
+     "\\int e^x[f(x)+f'(x)]dx=e^xf(x)+c"
+    ],
+    [
+     "log x",
+     "\\int\\log x\\,dx=x\\log x-x+c"
+    ]
+   ],
+   "tip": "See eˣ times a bracket? Check whether the bracket is f + f′ before doing parts.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (E)",
+     "q": "$\\displaystyle\\int x^2\\cos x\\,dx=$",
+     "o": [
+      "$x^2\\sin x-2x\\cos x+2\\sin x+c$",
+      "$x^2\\sin x+2x\\cos x-2\\sin x+c$",
+      "$x^2\\sin x+2x\\cos x+2\\sin x+c$",
+      "$x^2\\sin x-2x\\cos x-2\\sin x+c$"
+     ],
+     "a": 1,
+     "exp": [
+      "By parts: $x^2\\sin x-\\displaystyle\\int2x\\sin x\\,dx$.",
+      "$\\displaystyle\\int2x\\sin x\\,dx = -2x\\cos x+2\\sin x$, so the answer is $x^2\\sin x+2x\\cos x-2\\sin x+c$.",
+      "<b>Answer:</b> $x^2\\sin x+2x\\cos x-2\\sin x+c$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 24 Sep (E)",
+     "q": "$\\displaystyle\\int e^x\\left(\\dfrac{1+\\sin x}{1+\\cos x}\\right)dx=$",
+     "o": [
+      "$e^x\\cot\\dfrac x2+c$",
+      "$e^x\\sin\\dfrac x2+c$",
+      "$e^x\\tan\\dfrac x2+c$",
+      "$e^x\\cos\\dfrac x2+c$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\dfrac{1+\\sin x}{1+\\cos x} = \\dfrac{1+2\\sin\\frac x2\\cos\\frac x2}{2\\cos^2\\frac x2} = \\tfrac12\\sec^2\\tfrac x2+\\tan\\tfrac x2$.",
+      "This is $f+f^{\\prime}$ with $f = \\tan\\tfrac x2$, so the integral is $e^x\\tan\\tfrac x2+c$.",
+      "<b>Answer:</b> $e^x\\tan\\dfrac x2+c$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\displaystyle\\int xe^x\\,dx=$",
+     "o": [
+      "$\\dfrac{x^2e^x}{2}+c$",
+      "$e^x(x-1)+c$",
+      "$xe^x+c$",
+      "$e^x(x+1)+c$"
+     ],
+     "a": 1,
+     "exp": [
+      "$u=x$, $v=e^x$: $xe^x-\\int e^x\\,dx$.",
+      "<b>Answer:</b> $e^x(x-1)+c$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\displaystyle\\int e^x\\left(\\dfrac1x-\\dfrac{1}{x^2}\\right)dx=$",
+     "o": [
+      "$e^x\\log x+c$",
+      "$\\dfrac{e^x}{x^2}+c$",
+      "$-\\dfrac{e^x}{x^2}+c$",
+      "$\\dfrac{e^x}{x}+c$"
+     ],
+     "a": 3,
+     "exp": [
+      "$f(x)=\\dfrac1x$ has $f'(x)=-\\dfrac1{x^2}$.",
+      "<b>Answer:</b> $\\dfrac{e^x}{x}+c$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\displaystyle\\int\\tan^{-1}x\\,dx=$",
+     "o": [
+      "$x\\tan^{-1}x-\\log(1+x^2)+c$",
+      "$x\\tan^{-1}x-\\dfrac12\\log(1+x^2)+c$",
+      "$\\dfrac{1}{1+x^2}+c$",
+      "$x\\tan^{-1}x+\\dfrac12\\log(1+x^2)+c$"
+     ],
+     "a": 1,
+     "exp": [
+      "$u=\\tan^{-1}x$, $v=1$: $x\\tan^{-1}x-\\displaystyle\\int\\dfrac{x}{1+x^2}dx$.",
+      "<b>Answer:</b> $x\\tan^{-1}x-\\dfrac12\\log(1+x^2)+c$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "partial-fractions",
+   "title": "Integration by Partial Fractions",
+   "notes": "<ul><li>$\\dfrac{px+q}{(x-a)(x-b)}=\\dfrac{A}{x-a}+\\dfrac{B}{x-b}$ — find $A,B$ by putting $x=a$, $x=b$ (cover-up).</li>\n<li>Repeated factor: $\\dfrac{A}{x-a}+\\dfrac{B}{(x-a)^2}$. Quadratic factor: $\\dfrac{Bx+C}{x^2+k}$.</li>\n<li>If the degree of the numerator ≥ degree of the denominator, divide first.</li></ul>",
+   "formulas": [
+    [
+     "Linear factors",
+     "\\dfrac{px+q}{(x-a)(x-b)}=\\dfrac{A}{x-a}+\\dfrac{B}{x-b}"
+    ],
+    [
+     "Repeated factor",
+     "\\dfrac{A}{x-a}+\\dfrac{B}{(x-a)^2}"
+    ]
+   ],
+   "tip": "Cover-up rule: for A over (x − a), cover (x − a) and put x = a in the rest.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (M)",
+     "q": "$\\displaystyle\\int\\left(\\dfrac{x-3}{x^2+9}\\right)^2dx=$",
+     "o": [
+      "$\\tan^{-1}\\left(\\dfrac x3\\right)+\\dfrac{3}{x^2+9}+c$",
+      "$\\dfrac13\\tan^{-1}\\left(\\dfrac x3\\right)+\\dfrac{6}{x^2+9}+c$",
+      "$\\dfrac13\\tan^{-1}\\left(\\dfrac x3\\right)-\\dfrac{3}{x^2+9}+c$",
+      "$\\dfrac13\\tan^{-1}\\left(\\dfrac x3\\right)+\\dfrac{3}{x^2+9}+c$"
+     ],
+     "a": 3,
+     "exp": [
+      "$(x-3)^2 = (x^2+9)-6x$, so the integrand is $\\dfrac{1}{x^2+9}-\\dfrac{6x}{(x^2+9)^2}$.",
+      "$\\displaystyle\\int\\dfrac{dx}{x^2+9} = \\tfrac13\\tan^{-1}\\tfrac x3$ and $\\displaystyle\\int\\dfrac{6x\\,dx}{(x^2+9)^2} = -\\dfrac{3}{x^2+9}$.",
+      "Answer: $\\tfrac13\\tan^{-1}\\tfrac x3+\\dfrac{3}{x^2+9}+c$.",
+      "<b>Answer:</b> $\\dfrac13\\tan^{-1}\\left(\\dfrac x3\\right)+\\dfrac{3}{x^2+9}+c$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\displaystyle\\int\\dfrac{dx}{(x-1)(x-2)}=$",
+     "o": [
+      "$\\log|(x-1)(x-2)|+c$",
+      "$\\log\\left|\\dfrac{x-1}{x-2}\\right|+c$",
+      "$\\dfrac12\\log\\left|\\dfrac{x-2}{x-1}\\right|+c$",
+      "$\\log\\left|\\dfrac{x-2}{x-1}\\right|+c$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\dfrac{1}{(x-1)(x-2)}=\\dfrac{-1}{x-1}+\\dfrac{1}{x-2}$.",
+      "<b>Answer:</b> $\\log\\left|\\dfrac{x-2}{x-1}\\right|+c$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\displaystyle\\int\\dfrac{x\\,dx}{(x+1)(x+2)}=$",
+     "o": [
+      "$2\\log|x+2|-\\log|x+1|+c$",
+      "$\\log|x+2|-2\\log|x+1|+c$",
+      "$\\log|(x+1)(x+2)|+c$",
+      "$2\\log|x+1|-\\log|x+2|+c$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\dfrac{x}{(x+1)(x+2)}=\\dfrac{-1}{x+1}+\\dfrac{2}{x+2}$ (cover-up at $x=-1$ and $x=-2$).",
+      "<b>Answer:</b> $2\\log|x+2|-\\log|x+1|+c$."
+     ]
+    }
+   ]
+  }
+ ]
+}

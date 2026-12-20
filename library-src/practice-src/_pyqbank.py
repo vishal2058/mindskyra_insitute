@@ -17,11 +17,15 @@ def _items():
 
 
 def add_bank(T, chapter, mapping, cl=12):
+    """chapter may be one bank chapter name or a list of them; a bank topic mapped to None is skipped."""
+    chapters = [chapter] if isinstance(chapter, str) else list(chapter)
     n = 0
     for it in _items():
-        if it['c'] != chapter or it['cl'] != cl or not it['src'].startswith('MHT-CET'):
+        if it['c'] not in chapters or it['cl'] != cl or not it['src'].startswith('MHT-CET'):
             continue
         tid = mapping[it['t']]
+        if tid is None:
+            continue
         topic = next(t for t in T if t['id'] == tid)
         steps = list(it['sol']) + [r'<b>Answer:</b> ' + it['right']]
         topic['qs'].append((it['src'], it['q'], it['right'], it['opts'][1:], steps))
