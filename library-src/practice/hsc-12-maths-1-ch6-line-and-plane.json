@@ -1,0 +1,541 @@
+{
+ "chapter": "Line and Plane",
+ "math": true,
+ "total": 25,
+ "topics": [
+  {
+   "id": "line-equation",
+   "title": "Equation of a Line in Space",
+   "notes": "<ul><li>Through $A(\\bar a)$, parallel to $\\bar b$: $\\ \\bar r=\\bar a+\\lambda\\bar b$. Cartesian: $\\dfrac{x-x_1}{a}=\\dfrac{y-y_1}{b}=\\dfrac{z-z_1}{c}$ ($a,b,c$ = direction ratios).</li>\n<li>Through two points: $\\bar r=\\bar a+\\lambda(\\bar b-\\bar a)$, i.e. $\\dfrac{x-x_1}{x_2-x_1}=\\dfrac{y-y_1}{y_2-y_1}=\\dfrac{z-z_1}{z_2-z_1}$.</li>\n<li>Always bring a line to the standard form (coefficient of $x,y,z$ equal to 1) before reading its direction ratios: $\\dfrac{1-x}{2}$ means d.r. $-2$.</li></ul>",
+   "formulas": [
+    [
+     "Vector form",
+     "\\bar r=\\bar a+\\lambda\\bar b"
+    ],
+    [
+     "Cartesian form",
+     "\\dfrac{x-x_1}{a}=\\dfrac{y-y_1}{b}=\\dfrac{z-z_1}{c}"
+    ],
+    [
+     "Two-point form",
+     "\\dfrac{x-x_1}{x_2-x_1}=\\dfrac{y-y_1}{y_2-y_1}=\\dfrac{z-z_1}{z_2-z_1}"
+    ]
+   ],
+   "tip": "Before reading direction ratios, make sure x, y, z each have coefficient +1 in the numerators.",
+   "qs": [
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The direction ratios of the line $\\dfrac{1-x}{2}=\\dfrac{2y+3}{4}=\\dfrac{z}{-1}$ are",
+     "o": [
+      "$2,\\ 4,\\ -1$",
+      "$-2,\\ 4,\\ -1$",
+      "$-2,\\ 2,\\ -1$",
+      "$2,\\ 2,\\ 1$"
+     ],
+     "a": 2,
+     "exp": [
+      "Standard form: $\\dfrac{x-1}{-2}=\\dfrac{y+\\frac32}{2}=\\dfrac{z}{-1}$.",
+      "<b>Answer:</b> $-2,\\ 2,\\ -1$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The Cartesian equation of the line through $(1,2,3)$ and $(3,-1,5)$ is",
+     "o": [
+      "$\\dfrac{x-1}{2}=\\dfrac{y-2}{3}=\\dfrac{z-3}{2}$",
+      "$\\dfrac{x-1}{2}=\\dfrac{y-2}{-3}=\\dfrac{z-3}{2}$",
+      "$\\dfrac{x+1}{2}=\\dfrac{y+2}{-3}=\\dfrac{z+3}{2}$",
+      "$\\dfrac{x-1}{3}=\\dfrac{y-2}{-1}=\\dfrac{z-3}{5}$"
+     ],
+     "a": 1,
+     "exp": [
+      "Direction ratios $=(3-1,\\ -1-2,\\ 5-3)=(2,-3,2)$.",
+      "<b>Answer:</b> $\\dfrac{x-1}{2}=\\dfrac{y-2}{-3}=\\dfrac{z-3}{2}$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The line $\\dfrac{x-2}{3}=\\dfrac{y+1}{2}=\\dfrac{z-3}{-6}$ meets the XY-plane at",
+     "o": [
+      "$\\left(\\dfrac72,\\ 0,\\ 0\\right)$",
+      "$\\left(\\dfrac52,\\ -\\dfrac23,\\ 0\\right)$",
+      "$(5,1,0)$",
+      "$(2,-1,0)$"
+     ],
+     "a": 0,
+     "exp": [
+      "On the XY-plane $z=0$: $\\dfrac{0-3}{-6}=\\dfrac12=\\lambda$.",
+      "$x=2+3\\cdot\\dfrac12=\\dfrac72$, $y=-1+2\\cdot\\dfrac12=0$.",
+      "<b>Answer:</b> $\\left(\\dfrac72,\\ 0,\\ 0\\right)$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "angle-lines",
+   "title": "Angle between Two Lines",
+   "notes": "<p>For direction ratios $(a_1,b_1,c_1)$ and $(a_2,b_2,c_2)$:</p>\n<p>$\\cos\\theta=\\dfrac{|a_1a_2+b_1b_2+c_1c_2|}{\\sqrt{a_1^2+b_1^2+c_1^2}\\sqrt{a_2^2+b_2^2+c_2^2}}$</p>\n<ul><li>Perpendicular ⇔ $a_1a_2+b_1b_2+c_1c_2=0$.</li><li>Parallel ⇔ $\\dfrac{a_1}{a_2}=\\dfrac{b_1}{b_2}=\\dfrac{c_1}{c_2}$.</li></ul>",
+   "formulas": [
+    [
+     "Angle",
+     "\\cos\\theta=\\dfrac{|a_1a_2+b_1b_2+c_1c_2|}{\\sqrt{\\sum a_1^2}\\sqrt{\\sum a_2^2}}"
+    ],
+    [
+     "Perpendicular",
+     "a_1a_2+b_1b_2+c_1c_2=0"
+    ],
+    [
+     "Parallel",
+     "\\dfrac{a_1}{a_2}=\\dfrac{b_1}{b_2}=\\dfrac{c_1}{c_2}"
+    ]
+   ],
+   "tip": "Perpendicular lines: dot product of direction ratios = 0. This one condition is asked every year.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (E)",
+     "q": "The angle between the lines $x=y,\\ z=0$ and $y=0,\\ z=0$ is",
+     "o": [
+      "$45^\\circ$",
+      "$30^\\circ$",
+      "$60^\\circ$",
+      "$90^\\circ$"
+     ],
+     "a": 0,
+     "exp": [
+      "Direction ratios: $x=y,\\ z=0$ has $1,1,0$; $y=0,\\ z=0$ (the X-axis) has $1,0,0$.",
+      "$\\cos\\theta = \\dfrac{1}{\\sqrt2\\cdot1} = \\dfrac{1}{\\sqrt2}$, so $\\theta = 45^\\circ$.",
+      "<b>Answer:</b> $45^\\circ$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The lines $\\dfrac{x-1}{2}=\\dfrac{y}{k}=\\dfrac{z+1}{3}$ and $\\dfrac{x}{3}=\\dfrac{y-2}{-3}=\\dfrac{z}{1}$ are perpendicular if $k=$",
+     "o": [
+      "−3",
+      "1",
+      "3",
+      "2"
+     ],
+     "a": 2,
+     "exp": [
+      "$2\\cdot3+k(-3)+3\\cdot1=0\\Rightarrow9-3k=0$.",
+      "<b>Answer:</b> $k=3$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The acute angle between the lines with direction ratios $1,1,0$ and $1,0,1$ is",
+     "o": [
+      "$90^\\circ$",
+      "$30^\\circ$",
+      "$60^\\circ$",
+      "$45^\\circ$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\cos\\theta=\\dfrac{1+0+0}{\\sqrt2\\sqrt2}=\\dfrac12$.",
+      "<b>Answer:</b> $60^\\circ$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "line-distance",
+   "title": "Distance from a Line, Skew Lines & Shortest Distance",
+   "notes": "<ul><li><b>Distance of $P$ from the line</b> $\\bar r=\\bar a+\\lambda\\bar b$: $\\ d=\\dfrac{|(\\bar p-\\bar a)\\times\\bar b|}{|\\bar b|}$. (Or take the foot $Q$ on the line with $\\overline{PQ}\\perp\\bar b$.)</li>\n<li><b>Skew lines</b> $\\bar r=\\bar a_1+\\lambda\\bar b_1$, $\\bar r=\\bar a_2+\\mu\\bar b_2$: $\\ SD=\\dfrac{|(\\bar a_2-\\bar a_1)\\cdot(\\bar b_1\\times\\bar b_2)|}{|\\bar b_1\\times\\bar b_2|}$.</li>\n<li>Lines <b>intersect</b> (are coplanar) ⇔ $(\\bar a_2-\\bar a_1)\\cdot(\\bar b_1\\times\\bar b_2)=0$.</li>\n<li><b>Parallel lines</b> $\\bar r=\\bar a_1+\\lambda\\bar b$, $\\bar r=\\bar a_2+\\mu\\bar b$: $d=\\dfrac{|(\\bar a_2-\\bar a_1)\\times\\bar b|}{|\\bar b|}$.</li></ul>",
+   "formulas": [
+    [
+     "Point to line",
+     "d=\\dfrac{|(\\bar p-\\bar a)\\times\\bar b|}{|\\bar b|}"
+    ],
+    [
+     "Shortest distance",
+     "SD=\\dfrac{|(\\bar a_2-\\bar a_1)\\cdot(\\bar b_1\\times\\bar b_2)|}{|\\bar b_1\\times\\bar b_2|}"
+    ],
+    [
+     "Intersecting lines",
+     "(\\bar a_2-\\bar a_1)\\cdot(\\bar b_1\\times\\bar b_2)=0"
+    ],
+    [
+     "Parallel lines",
+     "d=\\dfrac{|(\\bar a_2-\\bar a_1)\\times\\bar b|}{|\\bar b|}"
+    ]
+   ],
+   "tip": "Shortest distance = |(ā₂ − ā₁)·(b̄₁ × b̄₂)| ÷ |b̄₁ × b̄₂|. If the numerator is 0, the lines intersect.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "The distance of the point $(-3,2,3)$ from the line passing through $(4,6,-2)$ and having direction ratios $-1,2,3$ is ______ units.",
+     "o": [
+      "$2\\sqrt{17}$",
+      "$4\\sqrt{19}$",
+      "$2\\sqrt{19}$",
+      "$4\\sqrt{17}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\overline{AP} = (-7,-4,5)$, $\\bar b = (-1,2,3)$, $\\overline{AP}\\times\\bar b = (-22,16,-18)$.",
+      "Distance $= \\dfrac{|\\overline{AP}\\times\\bar b|}{|\\bar b|} = \\dfrac{\\sqrt{1064}}{\\sqrt{14}} = \\sqrt{76} = 2\\sqrt{19}$.",
+      "<b>Answer:</b> $2\\sqrt{19}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (M)",
+     "q": "If the shortest distance between the lines $\\dfrac{x-k}{2}=\\dfrac{y-4}{3}=\\dfrac{z-3}{4}$ and $\\dfrac{x-2}{4}=\\dfrac{y-4}{6}=\\dfrac{z-7}{8}$ is $\\dfrac{13}{\\sqrt{29}}$, then $k=$",
+     "o": [
+      "2",
+      "-1",
+      "-2",
+      "1"
+     ],
+     "a": 3,
+     "exp": [
+      "The lines are parallel (direction $2,3,4$). Distance $= \\dfrac{|(\\bar a_2-\\bar a_1)\\times\\bar b|}{|\\bar b|}$ with $\\bar a_2-\\bar a_1 = (2-k,0,4)$.",
+      "$(2-k,0,4)\\times(2,3,4) = (-12,\\,2k+4,\\,6-3k)$; squared length $= 144+(2k+4)^2+(6-3k)^2$.",
+      "Setting $\\dfrac{13k^2-20k+196}{29} = \\dfrac{169}{29}$ gives $k = 1$ or $k = \\tfrac{11}{25}$; of the options, $k = 1$.",
+      "<b>Answer:</b> 1"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (E)",
+     "q": "The shortest distance between lines $\\bar r=(\\hat i+2\\hat j-\\hat k)+\\lambda(2\\hat i+\\hat j-3\\hat k)$ and $\\bar r=(2\\hat i-\\hat j+2\\hat k)+\\mu(\\hat i-\\hat j+\\hat k)$ is",
+     "o": [
+      "$\\dfrac{2\\sqrt2}{\\sqrt{19}}$ units",
+      "$\\dfrac{3\\sqrt2}{\\sqrt{19}}$ units",
+      "$\\dfrac{\\sqrt2}{\\sqrt{19}}$ units",
+      "$\\dfrac{4\\sqrt2}{19}$ units"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\bar b_1\\times\\bar b_2 = (2,1,-3)\\times(1,-1,1) = (-2,-5,-3)$, $|\\bar b_1\\times\\bar b_2| = \\sqrt{38}$.",
+      "$\\bar a_2-\\bar a_1 = (1,-3,3)$; $(\\bar a_2-\\bar a_1)\\cdot(\\bar b_1\\times\\bar b_2) = -2+15-9 = 4$.",
+      "Shortest distance $= \\dfrac{4}{\\sqrt{38}} = \\dfrac{2\\sqrt2}{\\sqrt{19}}$ units.",
+      "<b>Answer:</b> $\\dfrac{2\\sqrt2}{\\sqrt{19}}$ units"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (E)",
+     "q": "If the line $\\dfrac{x-1}{2}=\\dfrac{y+1}{3}=\\dfrac{z-1}{4}$ and $\\dfrac{x-3}{1}=\\dfrac{y-k}{2}=\\dfrac{z}{1}$ intersect, then the value of $k$ is",
+     "o": [
+      "$\\dfrac32$",
+      "$-\\dfrac32$",
+      "$\\dfrac92$",
+      "$-\\dfrac29$"
+     ],
+     "a": 2,
+     "exp": [
+      "General points: $(1+2s,\\,-1+3s,\\,1+4s)$ and $(3+t,\\,k+2t,\\,t)$.",
+      "From $x$ and $z$: $1+2s = 3+t$ and $1+4s = t$ give $s = -\\tfrac32,\\ t = -5$.",
+      "From $y$: $-1-\\tfrac92 = k-10 \\Rightarrow k = \\dfrac92$.",
+      "<b>Answer:</b> $\\dfrac92$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The shortest distance between the lines $\\bar r=(\\hat i+\\hat j)+\\lambda(2\\hat i-\\hat j+\\hat k)$ and $\\bar r=(2\\hat i+\\hat j-\\hat k)+\\mu(3\\hat i-5\\hat j+2\\hat k)$ is",
+     "o": [
+      "$\\sqrt{59}$",
+      "$\\dfrac{5}{\\sqrt{59}}$",
+      "$\\dfrac{10}{\\sqrt{59}}$",
+      "$\\dfrac{10}{59}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\bar a_2-\\bar a_1=(1,0,-1)$.",
+      "$\\bar b_1\\times\\bar b_2=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\2&-1&1\\\\3&-5&2\\end{vmatrix}=(3,-1,-7)$, magnitude $\\sqrt{59}$.",
+      "$(1,0,-1)\\cdot(3,-1,-7)=3+7=10$.",
+      "<b>Answer:</b> $\\dfrac{10}{\\sqrt{59}}$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The distance of the point $(1,2,3)$ from the X-axis is",
+     "o": [
+      "$\\sqrt{14}$",
+      "1",
+      "$\\sqrt5$",
+      "$\\sqrt{13}$"
+     ],
+     "a": 3,
+     "exp": [
+      "The foot of the perpendicular on the X-axis is $(1,0,0)$.",
+      "Distance $=\\sqrt{0+4+9}=\\sqrt{13}$.",
+      "<b>Answer:</b> $\\sqrt{13}$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plane-equation",
+   "title": "Equation of a Plane",
+   "notes": "<ul><li>Through $A(\\bar a)$ with normal $\\bar n$: $\\ (\\bar r-\\bar a)\\cdot\\bar n=0$; Cartesian $a(x-x_1)+b(y-y_1)+c(z-z_1)=0$.</li>\n<li>Normal form: $\\bar r\\cdot\\hat n=p$ ($p$ = distance from the origin); $\\ lx+my+nz=p$.</li>\n<li>Through three points: $\\begin{vmatrix}x-x_1&y-y_1&z-z_1\\\\x_2-x_1&y_2-y_1&z_2-z_1\\\\x_3-x_1&y_3-y_1&z_3-z_1\\end{vmatrix}=0$.</li>\n<li>Intercept form: $\\dfrac xa+\\dfrac yb+\\dfrac zc=1$.</li>\n<li>Through the line of intersection of two planes: $(a_1x+b_1y+c_1z+d_1)+\\lambda(a_2x+b_2y+c_2z+d_2)=0$.</li>\n<li>Plane parallel to the XY-plane: $z=k$ (similarly $x=k$, $y=k$).</li></ul>",
+   "formulas": [
+    [
+     "Point–normal",
+     "a(x-x_1)+b(y-y_1)+c(z-z_1)=0"
+    ],
+    [
+     "Normal form",
+     "\\bar r\\cdot\\hat n=p"
+    ],
+    [
+     "Intercept form",
+     "\\dfrac xa+\\dfrac yb+\\dfrac zc=1"
+    ],
+    [
+     "Family of planes",
+     "P_1+\\lambda P_2=0"
+    ]
+   ],
+   "tip": "‘Through the line of intersection of two planes’ ⇒ always use P₁ + λP₂ = 0 and find λ from the extra condition.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (M)",
+     "q": "The equation of the plane containing the line $\\dfrac x1=\\dfrac y2=\\dfrac z3$ and perpendicular to the plane containing the lines $\\dfrac x2=\\dfrac y3=\\dfrac z1$ and $\\dfrac x3=\\dfrac y2=\\dfrac z1$ is",
+     "o": [
+      "$13x-8y+5z=0$",
+      "$x+8y-13z=0$",
+      "$x-13y+z=0$",
+      "$13x-8y+z=0$"
+     ],
+     "a": 3,
+     "exp": [
+      "Normal of the second plane: $(2,3,1)\\times(3,2,1) = (1,1,-5)$.",
+      "The required plane contains direction $(1,2,3)$ and is perpendicular to that plane, so its normal is $(1,2,3)\\times(1,1,-5) = (-13,8,-1)$.",
+      "It passes through the origin: $13x-8y+z = 0$.",
+      "<b>Answer:</b> $13x-8y+z=0$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "The Cartesian equation of plane through $A(7,8,6)$ and parallel to the XY plane is",
+     "o": [
+      "$z=7$",
+      "$z=4$",
+      "$z=6$",
+      "$z=8$"
+     ],
+     "a": 2,
+     "exp": [
+      "A plane parallel to the XY plane has the form $z = c$.",
+      "It passes through $(7,8,6)$, so $z = 6$.",
+      "<b>Answer:</b> $z=6$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The equation of the plane through $(2,-1,3)$ with normal $3\\hat i+2\\hat j-\\hat k$ is",
+     "o": [
+      "$3x+2y-z=7$",
+      "$3x+2y-z+1=0$",
+      "$3x+2y-z=1$",
+      "$2x-y+3z=1$"
+     ],
+     "a": 2,
+     "exp": [
+      "$3(x-2)+2(y+1)-(z-3)=0$.",
+      "$3x-6+2y+2-z+3=0\\Rightarrow3x+2y-z=1$.",
+      "<b>Answer:</b> $3x+2y-z=1$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A plane meets the axes at $A$, $B$, $C$ such that the centroid of $\\triangle ABC$ is $(1,2,3)$. The equation of the plane is",
+     "o": [
+      "$\\dfrac x3+\\dfrac y6+\\dfrac z9=3$",
+      "$\\dfrac x3+\\dfrac y6+\\dfrac z9=1$",
+      "$\\dfrac x1+\\dfrac y2+\\dfrac z3=1$",
+      "$x+2y+3z=3$"
+     ],
+     "a": 1,
+     "exp": [
+      "With intercepts $a,b,c$, the centroid is $\\left(\\dfrac a3,\\dfrac b3,\\dfrac c3\\right)=(1,2,3)$.",
+      "So $a=3,\\ b=6,\\ c=9$.",
+      "<b>Answer:</b> $\\dfrac x3+\\dfrac y6+\\dfrac z9=1$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The equation of the plane through $(1,1,1)$ and the line of intersection of $x+y+z=6$ and $2x+3y+4z+5=0$ is",
+     "o": [
+      "$20x+23y+26z+69=0$",
+      "$23x+20y+26z=69$",
+      "$20x+23y+26z=69$",
+      "$x+y+z=3$"
+     ],
+     "a": 2,
+     "exp": [
+      "Family: $(x+y+z-6)+\\lambda(2x+3y+4z+5)=0$.",
+      "At $(1,1,1)$: $-3+14\\lambda=0\\Rightarrow\\lambda=\\dfrac{3}{14}$.",
+      "Multiply by 14: $14(x+y+z-6)+3(2x+3y+4z+5)=0\\Rightarrow20x+23y+26z-69=0$.",
+      "<b>Answer:</b> $20x+23y+26z=69$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The distance of the plane $2x-y+2z+9=0$ from the origin is",
+     "o": [
+      "1",
+      "9",
+      "$\\dfrac{9}{\\sqrt5}$",
+      "3"
+     ],
+     "a": 3,
+     "exp": [
+      "$p=\\dfrac{|9|}{\\sqrt{4+1+4}}=\\dfrac93$.",
+      "<b>Answer:</b> 3."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plane-angles",
+   "title": "Angles: Plane–Plane & Line–Plane; Coplanar Lines",
+   "notes": "<ul><li>Between planes with normals $\\bar n_1,\\bar n_2$: $\\cos\\theta=\\dfrac{|\\bar n_1\\cdot\\bar n_2|}{|\\bar n_1||\\bar n_2|}$.</li>\n<li>Between line (direction $\\bar b$) and plane (normal $\\bar n$): $\\sin\\theta=\\dfrac{|\\bar b\\cdot\\bar n|}{|\\bar b||\\bar n|}$ — note <b>sin</b>.</li>\n<li>Line ∥ plane ⇔ $\\bar b\\cdot\\bar n=0$; line ⊥ plane ⇔ $\\bar b\\parallel\\bar n$.</li>\n<li>Two lines are coplanar ⇔ $(\\bar a_2-\\bar a_1)\\cdot(\\bar b_1\\times\\bar b_2)=0$.</li></ul>",
+   "formulas": [
+    [
+     "Plane–plane",
+     "\\cos\\theta=\\dfrac{|\\bar n_1\\cdot\\bar n_2|}{|\\bar n_1||\\bar n_2|}"
+    ],
+    [
+     "Line–plane",
+     "\\sin\\theta=\\dfrac{|\\bar b\\cdot\\bar n|}{|\\bar b||\\bar n|}"
+    ],
+    [
+     "Line ∥ plane",
+     "\\bar b\\cdot\\bar n=0"
+    ]
+   ],
+   "tip": "Line–plane angle uses SIN (the normal is at 90° to the plane). Plane–plane and line–line use COS.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (E)",
+     "q": "The angle between the line $x=\\dfrac{y-1}{2}=\\dfrac{z-3}{\\lambda}$ and the plane $x+2y+3z=6$ is $\\cos^{-1}\\sqrt{\\dfrac{5}{14}}$, then the value of $\\lambda$ is",
+     "o": [
+      "$\\dfrac13$",
+      "$\\dfrac23$",
+      "$\\dfrac43$",
+      "$\\dfrac53$"
+     ],
+     "a": 1,
+     "exp": [
+      "If $\\cos\\theta = \\sqrt{\\tfrac{5}{14}}$ then $\\sin\\theta = \\sqrt{\\tfrac{9}{14}} = \\dfrac{3}{\\sqrt{14}}$.",
+      "$\\sin\\theta = \\dfrac{|1+4+3\\lambda|}{\\sqrt{5+\\lambda^2}\\sqrt{14}} = \\dfrac{3}{\\sqrt{14}} \\Rightarrow (5+3\\lambda)^2 = 9(5+\\lambda^2)$.",
+      "$25+30\\lambda = 45 \\Rightarrow \\lambda = \\dfrac23$.",
+      "<b>Answer:</b> $\\dfrac23$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The angle between the planes $x+y+2z=3$ and $2x-y+z=5$ is",
+     "o": [
+      "$\\dfrac{\\pi}{3}$",
+      "$\\dfrac{\\pi}{4}$",
+      "$\\dfrac{\\pi}{2}$",
+      "$\\dfrac{\\pi}{6}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\cos\\theta=\\dfrac{|2-1+2|}{\\sqrt6\\sqrt6}=\\dfrac36=\\dfrac12$.",
+      "<b>Answer:</b> $\\dfrac{\\pi}{3}$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The line $\\dfrac{x-1}{2}=\\dfrac{y+1}{3}=\\dfrac{z}{k}$ is parallel to the plane $x+y+z=4$ if $k=$",
+     "o": [
+      "−5",
+      "5",
+      "1",
+      "−1"
+     ],
+     "a": 0,
+     "exp": [
+      "Parallel ⇒ $\\bar b\\cdot\\bar n=0$: $2+3+k=0$.",
+      "<b>Answer:</b> $k=-5$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The angle between the line $\\dfrac{x}{1}=\\dfrac{y}{0}=\\dfrac{z}{1}$ and the plane $z=0$ is",
+     "o": [
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$30^\\circ$",
+      "$90^\\circ$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\bar b=(1,0,1)$, $\\bar n=(0,0,1)$: $\\sin\\theta=\\dfrac{1}{\\sqrt2\\cdot1}$.",
+      "<b>Answer:</b> $45^\\circ$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plane-distance",
+   "title": "Distance of a Point from a Plane & between Parallel Planes",
+   "notes": "<ul><li>Point $(x_1,y_1,z_1)$ to plane $ax+by+cz+d=0$: $\\ d=\\dfrac{|ax_1+by_1+cz_1+d|}{\\sqrt{a^2+b^2+c^2}}$.</li>\n<li>Vector form: point $\\bar a$ to plane $\\bar r\\cdot\\bar n=p$: $\\ d=\\dfrac{|\\bar a\\cdot\\bar n-p|}{|\\bar n|}$.</li>\n<li>Parallel planes $ax+by+cz+d_1=0$ and $ax+by+cz+d_2=0$: $\\ d=\\dfrac{|d_1-d_2|}{\\sqrt{a^2+b^2+c^2}}$ (make the $x,y,z$ coefficients identical first).</li></ul>",
+   "formulas": [
+    [
+     "Point to plane",
+     "d=\\dfrac{|ax_1+by_1+cz_1+d|}{\\sqrt{a^2+b^2+c^2}}"
+    ],
+    [
+     "Parallel planes",
+     "d=\\dfrac{|d_1-d_2|}{\\sqrt{a^2+b^2+c^2}}"
+    ]
+   ],
+   "tip": "Before using the parallel-planes formula, make the x, y, z coefficients exactly the same.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "A plane passes through $(1,-2,1)$ and is perpendicular to the planes $2x-2y+z=0$ and $x-y+2z=4$. The distance of the point $(1,2,2)$ from this plane is ______ units.",
+     "o": [
+      "$\\sqrt3$",
+      "1",
+      "$\\sqrt2$",
+      "$2\\sqrt2$"
+     ],
+     "a": 3,
+     "exp": [
+      "Normal: $(2,-2,1)\\times(1,-1,2) = (-3,-3,0) \\parallel (1,1,0)$. Plane: $x+y+1 = 0$ (through $(1,-2,1)$).",
+      "Distance of $(1,2,2)$: $\\dfrac{|1+2+1|}{\\sqrt2} = \\dfrac{4}{\\sqrt2} = 2\\sqrt2$.",
+      "<b>Answer:</b> $2\\sqrt2$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The distance of the point $(2,1,-1)$ from the plane $x-2y+4z=9$ is",
+     "o": [
+      "$\\dfrac{13}{21}$",
+      "$\\sqrt{21}$",
+      "$\\dfrac{13}{\\sqrt{21}}$",
+      "$\\dfrac{5}{\\sqrt{21}}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$d=\\dfrac{|2-2-4-9|}{\\sqrt{1+4+16}}=\\dfrac{13}{\\sqrt{21}}$.",
+      "<b>Answer:</b> $\\dfrac{13}{\\sqrt{21}}$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The distance between the parallel planes $2x+y-2z=6$ and $4x+2y-4z=3$ is",
+     "o": [
+      "$\\dfrac12$",
+      "$1$",
+      "$3$",
+      "$\\dfrac32$"
+     ],
+     "a": 3,
+     "exp": [
+      "Write the second plane as $2x+y-2z=\\dfrac32$.",
+      "$d=\\dfrac{|6-\\frac32|}{\\sqrt{4+1+4}}=\\dfrac{9/2}{3}=\\dfrac32$.",
+      "<b>Answer:</b> $\\dfrac32$."
+     ]
+    }
+   ]
+  }
+ ]
+}

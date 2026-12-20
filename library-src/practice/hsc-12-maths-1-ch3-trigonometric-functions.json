@@ -1,0 +1,706 @@
+{
+ "chapter": "Trigonometric Functions",
+ "math": true,
+ "total": 35,
+ "topics": [
+  {
+   "id": "equations",
+   "title": "Trigonometric Equations & General Solutions",
+   "notes": "<p>The <b>principal solutions</b> lie in $[0,2\\pi)$; the <b>general solution</b> lists every solution using $n\\in\\mathbb Z$.</p>\n<table class=\"tt\"><tr><th>Equation</th><th>General solution</th></tr>\n<tr><td>$\\sin\\theta=0$</td><td>$\\theta=n\\pi$</td></tr>\n<tr><td>$\\cos\\theta=0$</td><td>$\\theta=(2n+1)\\dfrac{\\pi}{2}$</td></tr>\n<tr><td>$\\tan\\theta=0$</td><td>$\\theta=n\\pi$</td></tr>\n<tr><td>$\\sin\\theta=\\sin\\alpha$</td><td>$\\theta=n\\pi+(-1)^n\\alpha$</td></tr>\n<tr><td>$\\cos\\theta=\\cos\\alpha$</td><td>$\\theta=2n\\pi\\pm\\alpha$</td></tr>\n<tr><td>$\\tan\\theta=\\tan\\alpha$</td><td>$\\theta=n\\pi+\\alpha$</td></tr>\n<tr><td>$\\sin^2\\theta=\\sin^2\\alpha$ (also $\\cos^2$, $\\tan^2$)</td><td>$\\theta=n\\pi\\pm\\alpha$</td></tr></table>\n<p>For $a\\cos\\theta+b\\sin\\theta=c$: divide by $\\sqrt{a^2+b^2}$. A solution exists only if $|c|\\le\\sqrt{a^2+b^2}$.</p>",
+   "formulas": [
+    [
+     "sin θ = sin α",
+     "\\theta=n\\pi+(-1)^n\\alpha"
+    ],
+    [
+     "cos θ = cos α",
+     "\\theta=2n\\pi\\pm\\alpha"
+    ],
+    [
+     "tan θ = tan α",
+     "\\theta=n\\pi+\\alpha"
+    ],
+    [
+     "Squared forms",
+     "\\theta=n\\pi\\pm\\alpha"
+    ],
+    [
+     "Solvability",
+     "|c|\\le\\sqrt{a^2+b^2}"
+    ]
+   ],
+   "tip": "Count solutions carefully at the end-points of the interval — [0, 2π] includes both 0 and 2π.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (E)",
+     "q": "If $\\dfrac{1}{6}\\sin\\theta,\\ \\cos\\theta,\\ \\tan\\theta$ are in G.P., then the general solution of $\\theta$ is",
+     "o": [
+      "$n\\pi\\pm\\dfrac{\\pi}{3},\\ n\\in\\mathbb Z$",
+      "$2n\\pi\\pm\\dfrac{\\pi}{6},\\ n\\in\\mathbb Z$",
+      "$n\\pi+(-1)^n\\dfrac{\\pi}{3},\\ n\\in\\mathbb Z$",
+      "$2n\\pi\\pm\\dfrac{\\pi}{3},\\ n\\in\\mathbb Z$"
+     ],
+     "a": 3,
+     "exp": [
+      "G.P.: $\\cos^2\\theta = \\dfrac16\\sin\\theta\\tan\\theta = \\dfrac{\\sin^2\\theta}{6\\cos\\theta}$, so $6\\cos^3\\theta = 1-\\cos^2\\theta$.",
+      "$6c^3+c^2-1 = (2c-1)(3c^2+2c+1) = 0$ gives $\\cos\\theta = \\dfrac12$ (the quadratic has no real root).",
+      "Hence $\\theta = 2n\\pi\\pm\\dfrac{\\pi}{3}$.",
+      "<b>Answer:</b> $2n\\pi\\pm\\dfrac{\\pi}{3},\\ n\\in\\mathbb Z$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (M)",
+     "q": "The equation $e^{\\sin x}-e^{-\\sin x}=4$ has ______ solutions.",
+     "o": [
+      "3",
+      "no real",
+      "2",
+      "4"
+     ],
+     "a": 1,
+     "exp": [
+      "Put $t = e^{\\sin x}>0$: $t-\\dfrac1t = 4 \\Rightarrow t^2-4t-1 = 0 \\Rightarrow t = 2+\\sqrt5$.",
+      "Then $\\sin x = \\ln(2+\\sqrt5) \\approx 1.44 > 1$, which is impossible. So there is no real solution.",
+      "<b>Answer:</b> no real"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (M)",
+     "q": "The solution set of $8\\cos^2\\theta+14\\cos\\theta+5=0$, in the interval $[0,2\\pi]$, is",
+     "o": [
+      "$\\left\\{\\dfrac{5\\pi}{6},\\dfrac{7\\pi}{6}\\right\\}$",
+      "$\\left\\{\\dfrac{\\pi}{3},\\dfrac{5\\pi}{3}\\right\\}$",
+      "$\\left\\{\\dfrac{\\pi}{3},\\dfrac{2\\pi}{3}\\right\\}$",
+      "$\\left\\{\\dfrac{2\\pi}{3},\\dfrac{4\\pi}{3}\\right\\}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$(2\\cos\\theta+1)(4\\cos\\theta+5) = 0$; $\\cos\\theta = -\\tfrac54$ is impossible.",
+      "$\\cos\\theta = -\\tfrac12 \\Rightarrow \\theta = \\dfrac{2\\pi}{3}, \\dfrac{4\\pi}{3}$.",
+      "<b>Answer:</b> $\\left\\{\\dfrac{2\\pi}{3},\\dfrac{4\\pi}{3}\\right\\}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 21 Sep (E)",
+     "q": "The number of solutions of $\\cos2\\theta=\\sin\\theta$ in $(0,2\\pi)$ are",
+     "o": [
+      "4",
+      "2",
+      "1",
+      "3"
+     ],
+     "a": 3,
+     "exp": [
+      "$1-2\\sin^2\\theta = \\sin\\theta$, i.e. $(2\\sin\\theta-1)(\\sin\\theta+1) = 0$.",
+      "$\\sin\\theta = \\tfrac12$: $\\theta = \\tfrac{\\pi}{6}, \\tfrac{5\\pi}{6}$; $\\sin\\theta = -1$: $\\theta = \\tfrac{3\\pi}{2}$. So 3 solutions.",
+      "<b>Answer:</b> 3"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The general solution of $\\tan\\theta=-\\sqrt3$ is",
+     "o": [
+      "$\\theta=2n\\pi-\\dfrac{\\pi}{3}$",
+      "$\\theta=n\\pi-\\dfrac{\\pi}{3}$",
+      "$\\theta=n\\pi+\\dfrac{\\pi}{3}$",
+      "$\\theta=n\\pi-\\dfrac{\\pi}{6}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\tan\\left(-\\dfrac{\\pi}{3}\\right)=-\\sqrt3$, so $\\alpha=-\\dfrac\\pi3$.",
+      "$\\tan\\theta=\\tan\\alpha\\Rightarrow\\theta=n\\pi+\\alpha$.",
+      "<b>Answer:</b> $\\theta=n\\pi-\\dfrac{\\pi}{3}$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The principal solutions of $\\sin\\theta=-\\dfrac12$ are",
+     "o": [
+      "$\\dfrac{4\\pi}{3},\\ \\dfrac{5\\pi}{3}$",
+      "$\\dfrac{5\\pi}{6},\\ \\dfrac{7\\pi}{6}$",
+      "$\\dfrac{7\\pi}{6},\\ \\dfrac{11\\pi}{6}$",
+      "$\\dfrac{\\pi}{6},\\ \\dfrac{5\\pi}{6}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\sin$ is negative in the 3rd and 4th quadrants; reference angle $\\dfrac\\pi6$.",
+      "$\\pi+\\dfrac\\pi6=\\dfrac{7\\pi}{6}$ and $2\\pi-\\dfrac\\pi6=\\dfrac{11\\pi}{6}$.",
+      "<b>Answer:</b> $\\dfrac{7\\pi}{6},\\ \\dfrac{11\\pi}{6}$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The general solution of $\\sqrt3\\cos\\theta+\\sin\\theta=\\sqrt2$ is",
+     "o": [
+      "$\\theta=2n\\pi\\pm\\dfrac{\\pi}{4}$",
+      "$\\theta=2n\\pi+\\dfrac{\\pi}{6}\\pm\\dfrac{\\pi}{4}$",
+      "$\\theta=2n\\pi-\\dfrac{\\pi}{6}\\pm\\dfrac{\\pi}{4}$",
+      "$\\theta=n\\pi+\\dfrac{\\pi}{6}\\pm\\dfrac{\\pi}{4}$"
+     ],
+     "a": 1,
+     "exp": [
+      "Divide by $\\sqrt{3+1}=2$: $\\dfrac{\\sqrt3}{2}\\cos\\theta+\\dfrac12\\sin\\theta=\\dfrac{1}{\\sqrt2}$.",
+      "So $\\cos\\left(\\theta-\\dfrac\\pi6\\right)=\\cos\\dfrac\\pi4$.",
+      "$\\theta-\\dfrac\\pi6=2n\\pi\\pm\\dfrac\\pi4$.",
+      "<b>Answer:</b> $\\theta=2n\\pi+\\dfrac{\\pi}{6}\\pm\\dfrac{\\pi}{4}$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The number of solutions of $\\sin^2\\theta-\\sin\\theta=0$ in $[0,2\\pi]$ is",
+     "o": [
+      "4",
+      "2",
+      "3",
+      "5"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\sin\\theta(\\sin\\theta-1)=0$.",
+      "$\\sin\\theta=0$: $\\theta=0,\\ \\pi,\\ 2\\pi$ (three values). $\\sin\\theta=1$: $\\theta=\\dfrac\\pi2$.",
+      "<b>Answer:</b> 4."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "triangle",
+   "title": "Solutions of a Triangle – Sine, Cosine & Projection Rules",
+   "notes": "<p>In $\\triangle ABC$, $a,b,c$ are the sides opposite $A,B,C$ and $R$ is the circumradius.</p>\n<ul><li><b>Sine rule:</b> $\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}=\\dfrac{c}{\\sin C}=2R$.</li>\n<li><b>Cosine rule:</b> $\\cos A=\\dfrac{b^2+c^2-a^2}{2bc}$ (similarly for $B$, $C$).</li>\n<li><b>Projection rule:</b> $a=b\\cos C+c\\cos B$ (and cyclic).</li>\n<li>Angles in ratio ⇒ find the angles first, then sides are in the ratio of their <b>sines</b>.</li></ul>",
+   "formulas": [
+    [
+     "Sine rule",
+     "\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}=\\dfrac{c}{\\sin C}=2R"
+    ],
+    [
+     "Cosine rule",
+     "\\cos A=\\dfrac{b^2+c^2-a^2}{2bc}"
+    ],
+    [
+     "Projection rule",
+     "a=b\\cos C+c\\cos B"
+    ]
+   ],
+   "tip": "If the question mentions R (circumradius), think sine rule; if it gives all three sides, think cosine rule.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2024 · 15 May (E)",
+     "q": "In a triangle $ABC$, with usual notations, $\\dfrac{\\cos B+\\cos C}{b+c}+\\dfrac{\\cos A}{a}$ has the value",
+     "o": [
+      "$\\dfrac{1}{c}$",
+      "$\\dfrac{1}{b+c}$",
+      "$\\dfrac{1}{b}$",
+      "$\\dfrac{1}{a}$"
+     ],
+     "a": 3,
+     "exp": [
+      "Projection rule: $b = a\\cos C + c\\cos A$ and $c = a\\cos B + b\\cos A$.",
+      "Adding: $b+c = a(\\cos B+\\cos C) + (b+c)\\cos A$, so $\\dfrac{\\cos B+\\cos C}{b+c} = \\dfrac{1-\\cos A}{a}$.",
+      "Hence the expression $= \\dfrac{1-\\cos A}{a}+\\dfrac{\\cos A}{a} = \\dfrac{1}{a}$.",
+      "<b>Answer:</b> $\\dfrac{1}{a}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (E)",
+     "q": "The angles of a triangle are in the ratio $5:1:6$, then ratio of the smallest side to the greatest side is",
+     "o": [
+      "$\\sqrt3+1:2\\sqrt2$",
+      "$1:2$",
+      "$2\\sqrt2:\\sqrt3+1$",
+      "$\\sqrt3-1:2\\sqrt2$"
+     ],
+     "a": 3,
+     "exp": [
+      "Angles: $75^\\circ, 15^\\circ, 90^\\circ$. By the sine rule sides are in the ratio of the sines.",
+      "Smallest : greatest $= \\sin15^\\circ:\\sin90^\\circ = \\dfrac{\\sqrt3-1}{2\\sqrt2}:1 = \\sqrt3-1:2\\sqrt2$.",
+      "<b>Answer:</b> $\\sqrt3-1:2\\sqrt2$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "In $\\triangle ABC$, if $a=2$, $b=3$ and $\\sin A=\\dfrac23$, then $\\angle B=$",
+     "o": [
+      "$\\dfrac{\\pi}{2}$",
+      "$\\dfrac{\\pi}{4}$",
+      "$\\dfrac{\\pi}{3}$",
+      "$\\dfrac{\\pi}{6}$"
+     ],
+     "a": 0,
+     "exp": [
+      "Sine rule: $\\sin B=\\dfrac{b\\sin A}{a}=\\dfrac{3\\times\\frac23}{2}=1$.",
+      "<b>Answer:</b> $B=\\dfrac{\\pi}{2}$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "In $\\triangle ABC$, if $a=7$, $b=8$, $c=5$, then $\\angle A=$",
+     "o": [
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$120^\\circ$",
+      "$30^\\circ$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\cos A=\\dfrac{b^2+c^2-a^2}{2bc}=\\dfrac{64+25-49}{80}=\\dfrac{40}{80}=\\dfrac12$.",
+      "<b>Answer:</b> $A=60^\\circ$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "In $\\triangle ABC$, $(b+c)\\cos A+(c+a)\\cos B+(a+b)\\cos C=$",
+     "o": [
+      "$a+b+c$",
+      "$abc$",
+      "$2(a+b+c)$",
+      "$0$"
+     ],
+     "a": 0,
+     "exp": [
+      "Regroup: $(b\\cos C+c\\cos B)+(c\\cos A+a\\cos C)+(a\\cos B+b\\cos A)$.",
+      "By the projection rule these are $a$, $b$ and $c$.",
+      "<b>Answer:</b> $a+b+c$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "In $\\triangle ABC$, if $\\angle A=45^\\circ$, $\\angle B=60^\\circ$, then $a:b=$",
+     "o": [
+      "$\\sqrt2:\\sqrt3$",
+      "$1:2$",
+      "$\\sqrt3:\\sqrt2$",
+      "$1:\\sqrt3$"
+     ],
+     "a": 0,
+     "exp": [
+      "$a:b=\\sin45^\\circ:\\sin60^\\circ=\\dfrac{1}{\\sqrt2}:\\dfrac{\\sqrt3}{2}$.",
+      "Multiply by $2$: $\\sqrt2:\\sqrt3$.",
+      "<b>Answer:</b> $\\sqrt2:\\sqrt3$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "half-angle",
+   "title": "Half-angle Formulae & Area of a Triangle",
+   "notes": "<p>With $s=\\dfrac{a+b+c}{2}$:</p>\n<ul><li>$\\sin\\dfrac A2=\\sqrt{\\dfrac{(s-b)(s-c)}{bc}}$, $\\ \\cos\\dfrac A2=\\sqrt{\\dfrac{s(s-a)}{bc}}$, $\\ \\tan\\dfrac A2=\\sqrt{\\dfrac{(s-b)(s-c)}{s(s-a)}}$</li>\n<li>Area: $\\Delta=\\dfrac12bc\\sin A=\\sqrt{s(s-a)(s-b)(s-c)}$ (Heron) $=\\dfrac{abc}{4R}$.</li>\n<li><b>Napier’s analogy:</b> $\\tan\\dfrac{B-C}{2}=\\dfrac{b-c}{b+c}\\cot\\dfrac A2$.</li></ul>",
+   "formulas": [
+    [
+     "sin(A/2)",
+     "\\sin\\dfrac{A}{2}=\\sqrt{\\dfrac{(s-b)(s-c)}{bc}}"
+    ],
+    [
+     "cos(A/2)",
+     "\\cos\\dfrac{A}{2}=\\sqrt{\\dfrac{s(s-a)}{bc}}"
+    ],
+    [
+     "Area",
+     "\\Delta=\\dfrac12bc\\sin A=\\sqrt{s(s-a)(s-b)(s-c)}"
+    ],
+    [
+     "Circumradius",
+     "R=\\dfrac{abc}{4\\Delta}"
+    ],
+    [
+     "Napier's analogy",
+     "\\tan\\dfrac{B-C}{2}=\\dfrac{b-c}{b+c}\\cot\\dfrac{A}{2}"
+    ]
+   ],
+   "tip": "Remember the 13-14-15 triangle: s = 21, area = 84. It appears again and again.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (E)",
+     "q": "In a triangle with one of the angles $120^\\circ$, the lengths of the sides form an A.P. If length of the greatest side is 7 m, then the area of the triangle is",
+     "o": [
+      "$\\dfrac{15\\sqrt3}{2}\\ \\text{m}^2$",
+      "$\\dfrac{35\\sqrt3}{4}\\ \\text{m}^2$",
+      "$\\dfrac{21\\sqrt3}{4}\\ \\text{m}^2$",
+      "$\\dfrac{15\\sqrt3}{4}\\ \\text{m}^2$"
+     ],
+     "a": 3,
+     "exp": [
+      "Let the sides be $7-2d,\\,7-d,\\,7$; the $120^\\circ$ angle is opposite 7.",
+      "Cosine rule: $49 = (7-2d)^2+(7-d)^2+(7-2d)(7-d)$ gives $d=2$, so the sides are 3, 5, 7.",
+      "Area $= \\tfrac12(3)(5)\\sin120^\\circ = \\dfrac{15\\sqrt3}{4}$ m².",
+      "<b>Answer:</b> $\\dfrac{15\\sqrt3}{4}\\ \\text{m}^2$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (M)",
+     "q": "In $\\triangle ABC$, with usual notations, if $\\cos\\dfrac{B}{2}=\\sqrt{\\dfrac{c+a}{2a}}$, then $a^2=$",
+     "o": [
+      "$b+c$",
+      "$b-c$",
+      "$b^2-c^2$",
+      "$b^2+c^2$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\cos^2\\dfrac B2 = \\dfrac{s(s-b)}{ca} = \\dfrac{(a+c)^2-b^2}{4ac}$.",
+      "Equate with $\\dfrac{c+a}{2a}$: $(a+c)^2-b^2 = 2c(a+c)$, i.e. $a^2-c^2 = b^2$.",
+      "So $a^2 = b^2+c^2$ (the triangle is right-angled at $A$).",
+      "<b>Answer:</b> $b^2+c^2$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The area of a triangle with sides $13,\\ 14,\\ 15$ is",
+     "o": [
+      "84 sq. units",
+      "96 sq. units",
+      "42 sq. units",
+      "168 sq. units"
+     ],
+     "a": 0,
+     "exp": [
+      "$s=\\dfrac{13+14+15}{2}=21$.",
+      "$\\Delta=\\sqrt{21\\cdot8\\cdot7\\cdot6}=\\sqrt{7056}=84$.",
+      "<b>Answer:</b> 84 sq. units."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "In $\\triangle ABC$, if $a=3$, $b=4$, $c=5$, then $\\sin\\dfrac A2=$",
+     "o": [
+      "$\\dfrac{1}{\\sqrt5}$",
+      "$\\dfrac{2}{\\sqrt5}$",
+      "$\\dfrac{3}{\\sqrt{10}}$",
+      "$\\dfrac{1}{\\sqrt{10}}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$s=6$, so $\\sin\\dfrac A2=\\sqrt{\\dfrac{(s-b)(s-c)}{bc}}=\\sqrt{\\dfrac{2\\cdot1}{20}}$.",
+      "$=\\sqrt{\\dfrac{1}{10}}$.",
+      "<b>Answer:</b> $\\dfrac{1}{\\sqrt{10}}$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The circumradius of the triangle with sides $13,14,15$ is",
+     "o": [
+      "$\\dfrac{65}{8}$",
+      "$8$",
+      "$\\dfrac{13}{2}$",
+      "$\\dfrac{65}{4}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$R=\\dfrac{abc}{4\\Delta}=\\dfrac{13\\cdot14\\cdot15}{4\\times84}$.",
+      "$=\\dfrac{2730}{336}=\\dfrac{65}{8}$.",
+      "<b>Answer:</b> $\\dfrac{65}{8}$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inverse-values",
+   "title": "Inverse Trigonometric Functions – Principal Values",
+   "notes": "<table class=\"tt\"><tr><th>Function</th><th>Domain</th><th>Principal value range</th></tr>\n<tr><td>$\\sin^{-1}x$</td><td>$[-1,1]$</td><td>$\\left[-\\dfrac\\pi2,\\dfrac\\pi2\\right]$</td></tr>\n<tr><td>$\\cos^{-1}x$</td><td>$[-1,1]$</td><td>$[0,\\pi]$</td></tr>\n<tr><td>$\\tan^{-1}x$</td><td>$\\mathbb R$</td><td>$\\left(-\\dfrac\\pi2,\\dfrac\\pi2\\right)$</td></tr>\n<tr><td>$\\cot^{-1}x$</td><td>$\\mathbb R$</td><td>$(0,\\pi)$</td></tr>\n<tr><td>$\\sec^{-1}x$</td><td>$|x|\\ge1$</td><td>$[0,\\pi]-\\left\\{\\dfrac\\pi2\\right\\}$</td></tr>\n<tr><td>$\\operatorname{cosec}^{-1}x$</td><td>$|x|\\ge1$</td><td>$\\left[-\\dfrac\\pi2,\\dfrac\\pi2\\right]-\\{0\\}$</td></tr></table>\n<ul><li>Negative arguments: $\\sin^{-1}(-x)=-\\sin^{-1}x$, $\\tan^{-1}(-x)=-\\tan^{-1}x$, but $\\cos^{-1}(-x)=\\pi-\\cos^{-1}x$, $\\cot^{-1}(-x)=\\pi-\\cot^{-1}x$, $\\sec^{-1}(-x)=\\pi-\\sec^{-1}x$.</li>\n<li>$\\sin^{-1}(\\sin\\theta)=\\theta$ <b>only</b> when $\\theta$ is in the principal range — otherwise shift the angle into the range first.</li></ul>",
+   "formulas": [
+    [
+     "Odd-type",
+     "\\sin^{-1}(-x)=-\\sin^{-1}x,\\ \\ \\tan^{-1}(-x)=-\\tan^{-1}x"
+    ],
+    [
+     "π-minus type",
+     "\\cos^{-1}(-x)=\\pi-\\cos^{-1}x"
+    ],
+    [
+     "Range of sin⁻¹",
+     "\\left[-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right]"
+    ],
+    [
+     "Range of cos⁻¹",
+     "[0,\\pi]"
+    ]
+   ],
+   "tip": "sin⁻¹(sin θ) = θ only inside [−π/2, π/2]; cos⁻¹(cos θ) = θ only inside [0, π]. Outside, shift first.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (M)",
+     "q": "The value of $\\tan^{-1}(\\sqrt3)+\\sec^{-1}(-2)-\\sin^{-1}\\left(-\\dfrac12\\right)$ is",
+     "o": [
+      "$\\dfrac{3\\pi}{2}$",
+      "$\\dfrac{\\pi}{2}$",
+      "$\\dfrac{7\\pi}{6}$",
+      "$\\dfrac{5\\pi}{6}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\tan^{-1}\\sqrt3=\\dfrac\\pi3$.",
+      "$\\sec^{-1}(-2)=\\pi-\\sec^{-1}2=\\pi-\\dfrac\\pi3=\\dfrac{2\\pi}{3}$.",
+      "$\\sin^{-1}\\left(-\\dfrac12\\right)=-\\dfrac\\pi6$, so subtracting it adds $\\dfrac\\pi6$.",
+      "Total $=\\dfrac\\pi3+\\dfrac{2\\pi}3+\\dfrac\\pi6=\\dfrac{7\\pi}{6}$.",
+      "<b>Answer:</b> $\\dfrac{7\\pi}{6}$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (M)",
+     "q": "The minimum value of $(\\sin^{-1}x)^2+(\\cos^{-1}x)^2$ is",
+     "o": [
+      "$\\dfrac{5\\pi^2}{8}$",
+      "$\\dfrac{7\\pi^2}{8}$",
+      "$\\dfrac{\\pi^2}{8}$",
+      "$\\dfrac{3\\pi^2}{8}$"
+     ],
+     "a": 2,
+     "exp": [
+      "Let $u=\\sin^{-1}x$; then $\\cos^{-1}x=\\dfrac\\pi2-u$.",
+      "$u^2+\\left(\\dfrac\\pi2-u\\right)^2=2u^2-\\pi u+\\dfrac{\\pi^2}{4}$, smallest at $u=\\dfrac\\pi4$.",
+      "Minimum $=2\\cdot\\dfrac{\\pi^2}{16}-\\dfrac{\\pi^2}{4}+\\dfrac{\\pi^2}{4}=\\dfrac{\\pi^2}{8}$.",
+      "<b>Answer:</b> $\\dfrac{\\pi^2}{8}$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The principal value of $\\cos^{-1}\\left(-\\dfrac{\\sqrt3}{2}\\right)$ is",
+     "o": [
+      "$\\dfrac{7\\pi}{6}$",
+      "$\\dfrac{5\\pi}{6}$",
+      "$-\\dfrac{\\pi}{6}$",
+      "$\\dfrac{\\pi}{6}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\cos^{-1}(-x)=\\pi-\\cos^{-1}x=\\pi-\\dfrac\\pi6$.",
+      "<b>Answer:</b> $\\dfrac{5\\pi}{6}$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The value of $\\cos^{-1}\\left(\\cos\\dfrac{7\\pi}{6}\\right)$ is",
+     "o": [
+      "$-\\dfrac{\\pi}{6}$",
+      "$\\dfrac{7\\pi}{6}$",
+      "$\\dfrac{5\\pi}{6}$",
+      "$\\dfrac{\\pi}{6}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\dfrac{7\\pi}6$ is not in $[0,\\pi]$. Since $\\cos\\dfrac{7\\pi}{6}=\\cos\\left(2\\pi-\\dfrac{7\\pi}{6}\\right)=\\cos\\dfrac{5\\pi}{6}$,",
+      "and $\\dfrac{5\\pi}{6}\\in[0,\\pi]$.",
+      "<b>Answer:</b> $\\dfrac{5\\pi}{6}$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The domain of $\\sin^{-1}(2x-1)$ is",
+     "o": [
+      "$\\left[0,\\dfrac12\\right]$",
+      "$[-1,1]$",
+      "$[0,1]$",
+      "$[-1,0]$"
+     ],
+     "a": 2,
+     "exp": [
+      "Need $-1\\le2x-1\\le1$.",
+      "$0\\le2x\\le2\\Rightarrow0\\le x\\le1$.",
+      "<b>Answer:</b> $[0,1]$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inverse-properties",
+   "title": "Properties of Inverse Trigonometric Functions",
+   "notes": "<ul><li>$\\sin^{-1}x+\\cos^{-1}x=\\dfrac\\pi2$, $\\ \\tan^{-1}x+\\cot^{-1}x=\\dfrac\\pi2$, $\\ \\sec^{-1}x+\\operatorname{cosec}^{-1}x=\\dfrac\\pi2$.</li>\n<li>$\\tan^{-1}x+\\tan^{-1}y=\\tan^{-1}\\dfrac{x+y}{1-xy}$ if $xy<1$; add $\\pi$ if $x,y>0$ and $xy>1$.</li>\n<li>$\\tan^{-1}x-\\tan^{-1}y=\\tan^{-1}\\dfrac{x-y}{1+xy}$.</li>\n<li>$2\\tan^{-1}x=\\sin^{-1}\\dfrac{2x}{1+x^2}=\\cos^{-1}\\dfrac{1-x^2}{1+x^2}=\\tan^{-1}\\dfrac{2x}{1-x^2}$ (for $|x|<1$).</li>\n<li>$\\cot^{-1}x=\\tan^{-1}\\dfrac1x$ for $x>0$.</li></ul>",
+   "formulas": [
+    [
+     "Complementary",
+     "\\sin^{-1}x+\\cos^{-1}x=\\dfrac{\\pi}{2}"
+    ],
+    [
+     "Sum of tan⁻¹",
+     "\\tan^{-1}x+\\tan^{-1}y=\\tan^{-1}\\dfrac{x+y}{1-xy}\\ (xy<1)"
+    ],
+    [
+     "Difference",
+     "\\tan^{-1}x-\\tan^{-1}y=\\tan^{-1}\\dfrac{x-y}{1+xy}"
+    ],
+    [
+     "Double",
+     "2\\tan^{-1}x=\\tan^{-1}\\dfrac{2x}{1-x^2}\\ (|x|<1)"
+    ]
+   ],
+   "tip": "Most inverse-trig sums are solved by converting everything to tan⁻¹ and using the sum formula — watch for xy > 1 (add π).",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "If $\\cos^{-1}x+\\cos^{-1}y+\\cos^{-1}z=3\\pi$, then $xy+yz+zx$ is equal to",
+     "o": [
+      "$-3$",
+      "$2$",
+      "$-2$",
+      "$3$"
+     ],
+     "a": 3,
+     "exp": [
+      "Each $\\cos^{-1}$ is at most $\\pi$, so the sum can be $3\\pi$ only if every term equals $\\pi$.",
+      "$\\cos^{-1}x=\\pi\\Rightarrow x=-1$; similarly $y=z=-1$.",
+      "$xy+yz+zx=1+1+1=3$.",
+      "<b>Answer:</b> $3$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "$\\sin^{-1}\\left(\\dfrac{12}{13}\\right)+\\cos^{-1}\\left(\\dfrac45\\right)+\\tan^{-1}\\left(\\dfrac{63}{16}\\right)=$",
+     "o": [
+      "$\\pi$",
+      "$\\dfrac{\\pi}{2}$",
+      "$\\dfrac{3\\pi}{2}$",
+      "$0$"
+     ],
+     "a": 0,
+     "exp": [
+      "Convert to $\\tan^{-1}$: $\\sin^{-1}\\dfrac{12}{13}=\\tan^{-1}\\dfrac{12}{5}$, $\\cos^{-1}\\dfrac45=\\tan^{-1}\\dfrac34$.",
+      "$\\tan^{-1}\\dfrac{12}5+\\tan^{-1}\\dfrac34$: product $>1$, so it equals $\\pi+\\tan^{-1}\\dfrac{\\frac{12}5+\\frac34}{1-\\frac{9}{5}}=\\pi-\\tan^{-1}\\dfrac{63}{16}$.",
+      "Adding $\\tan^{-1}\\dfrac{63}{16}$ gives $\\pi$.",
+      "<b>Answer:</b> $\\pi$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "If $\\cot^{-1}2$ and $\\cot^{-1}3$ are two angles of a triangle, then the third angle is",
+     "o": [
+      "$\\dfrac{\\pi}{4}$",
+      "$\\dfrac{2\\pi}{3}$",
+      "$\\dfrac{\\pi}{2}$",
+      "$\\dfrac{3\\pi}{4}$"
+     ],
+     "a": 3,
+     "exp": [
+      "$\\cot^{-1}2+\\cot^{-1}3=\\tan^{-1}\\dfrac12+\\tan^{-1}\\dfrac13=\\tan^{-1}\\dfrac{\\frac12+\\frac13}{1-\\frac16}=\\tan^{-1}1=\\dfrac\\pi4$.",
+      "Third angle $=\\pi-\\dfrac\\pi4$.",
+      "<b>Answer:</b> $\\dfrac{3\\pi}{4}$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "If $4\\sin^{-1}x+\\cos^{-1}x=\\pi$, then $x=$",
+     "o": [
+      "$\\dfrac12$",
+      "$0$",
+      "$\\dfrac{1}{\\sqrt2}$",
+      "$\\dfrac{\\sqrt3}{2}$"
+     ],
+     "a": 0,
+     "exp": [
+      "Write $\\cos^{-1}x=\\dfrac\\pi2-\\sin^{-1}x$.",
+      "$3\\sin^{-1}x+\\dfrac\\pi2=\\pi\\Rightarrow\\sin^{-1}x=\\dfrac\\pi6$.",
+      "<b>Answer:</b> $x=\\dfrac12$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 9 May (E)",
+     "q": "$2\\pi-\\left(\\sin^{-1}\\dfrac45+\\sin^{-1}\\dfrac{5}{13}+\\sin^{-1}\\dfrac{16}{65}\\right)$ is equal to",
+     "o": [
+      "$\\dfrac{7\\pi}{4}$",
+      "$\\dfrac{\\pi}{2}$",
+      "$\\dfrac{3\\pi}{2}$",
+      "$\\pi$"
+     ],
+     "a": 2,
+     "exp": [
+      "$\\sin^{-1}\\tfrac45+\\sin^{-1}\\tfrac{5}{13} = \\sin^{-1}\\left(\\tfrac45\\cdot\\tfrac{12}{13}+\\tfrac35\\cdot\\tfrac{5}{13}\\right) = \\sin^{-1}\\tfrac{63}{65} = \\cos^{-1}\\tfrac{16}{65}$.",
+      "$\\cos^{-1}\\tfrac{16}{65}+\\sin^{-1}\\tfrac{16}{65} = \\tfrac{\\pi}{2}$, so the expression is $2\\pi-\\tfrac{\\pi}{2} = \\tfrac{3\\pi}{2}$.",
+      "<b>Answer:</b> $\\dfrac{3\\pi}{2}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (M)",
+     "q": "The value of $\\tan^{-1}\\left(\\tan\\dfrac{7\\pi}{6}\\right)$ is",
+     "o": [
+      "$\\dfrac{\\pi}{6}$",
+      "$-\\dfrac{\\pi}{6}$",
+      "$\\dfrac{5\\pi}{6}$",
+      "$\\dfrac{7\\pi}{6}$"
+     ],
+     "a": 0,
+     "exp": [
+      "$\\tan\\dfrac{7\\pi}{6} = \\tan\\left(\\pi+\\dfrac{\\pi}{6}\\right) = \\tan\\dfrac{\\pi}{6}$.",
+      "$\\tfrac{\\pi}{6}\\in\\left(-\\tfrac{\\pi}{2},\\tfrac{\\pi}{2}\\right)$, so the principal value is $\\dfrac{\\pi}{6}$.",
+      "<b>Answer:</b> $\\dfrac{\\pi}{6}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2022 · 11 Aug (E)",
+     "q": "The principal value of $\\sin^{-1}\\left(\\sin\\dfrac{2\\pi}{3}\\right)$ is",
+     "o": [
+      "$-\\dfrac{2\\pi}{3}$",
+      "$\\dfrac{\\pi}{3}$",
+      "$\\dfrac{2\\pi}{3}$",
+      "$\\dfrac{5\\pi}{3}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\sin\\dfrac{2\\pi}{3} = \\sin\\left(\\pi-\\dfrac{\\pi}{3}\\right) = \\sin\\dfrac{\\pi}{3}$.",
+      "$\\dfrac{\\pi}{3}$ lies in the principal range $\\left[-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right]$, so the value is $\\dfrac{\\pi}{3}$.",
+      "<b>Answer:</b> $\\dfrac{\\pi}{3}$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 24 Sep (E)",
+     "q": "The value of $\\tan^{-1}2+\\tan^{-1}3$ is",
+     "o": [
+      "$\\dfrac{\\pi}{2}$",
+      "$\\dfrac{3\\pi}{4}$",
+      "$\\dfrac{\\pi}{6}$",
+      "$\\dfrac{\\pi}{4}$"
+     ],
+     "a": 1,
+     "exp": [
+      "Since $2\\cdot3>1$: $\\tan^{-1}2+\\tan^{-1}3 = \\pi+\\tan^{-1}\\dfrac{2+3}{1-6} = \\pi+\\tan^{-1}(-1)$.",
+      "$= \\pi-\\dfrac{\\pi}{4} = \\dfrac{3\\pi}{4}$.",
+      "<b>Answer:</b> $\\dfrac{3\\pi}{4}$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "If $\\sin^{-1}x=\\dfrac{\\pi}{5}$, then $\\cos^{-1}x=$",
+     "o": [
+      "$\\dfrac{4\\pi}{5}$",
+      "$\\dfrac{3\\pi}{10}$",
+      "$\\dfrac{2\\pi}{5}$",
+      "$\\dfrac{\\pi}{10}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$\\cos^{-1}x=\\dfrac\\pi2-\\sin^{-1}x=\\dfrac\\pi2-\\dfrac\\pi5$.",
+      "<b>Answer:</b> $\\dfrac{3\\pi}{10}$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\tan^{-1}\\dfrac{1}{2}+\\tan^{-1}\\dfrac{1}{3}=$",
+     "o": [
+      "$\\dfrac{\\pi}{2}$",
+      "$\\dfrac{\\pi}{6}$",
+      "$\\dfrac{\\pi}{4}$",
+      "$\\dfrac{\\pi}{3}$"
+     ],
+     "a": 2,
+     "exp": [
+      "$xy=\\dfrac16<1$: $\\tan^{-1}\\dfrac{\\frac12+\\frac13}{1-\\frac16}=\\tan^{-1}1$.",
+      "<b>Answer:</b> $\\dfrac{\\pi}{4}$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The value of $\\sin\\left(\\cos^{-1}\\dfrac35\\right)$ is",
+     "o": [
+      "$\\dfrac34$",
+      "$\\dfrac45$",
+      "$\\dfrac54$",
+      "$\\dfrac35$"
+     ],
+     "a": 1,
+     "exp": [
+      "Let $\\theta=\\cos^{-1}\\dfrac35\\in[0,\\pi]$, so $\\sin\\theta\\ge0$.",
+      "$\\sin\\theta=\\sqrt{1-\\dfrac{9}{25}}=\\dfrac45$.",
+      "<b>Answer:</b> $\\dfrac45$."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,368 @@
+{
+ "chapter": "Linear Programming",
+ "math": true,
+ "total": 19,
+ "topics": [
+  {
+   "id": "formulation",
+   "title": "LPP – Terms & Formulation",
+   "notes": "<ul><li><b>Decision variables</b> $x,y$ — the quantities to be decided (always $x\\ge0,\\ y\\ge0$).</li>\n<li><b>Objective function</b> $Z=ax+by$ — to be maximised (profit) or minimised (cost).</li>\n<li><b>Constraints</b> — linear inequalities from the limits on resources.</li>\n<li><b>Feasible region</b> — the common region of all constraints. Every point in it is a <b>feasible solution</b>; the best one is the <b>optimal solution</b>.</li></ul>\n<p>Word problems: make a small table (items × resources), then write one constraint per resource.</p>",
+   "formulas": [
+    [
+     "Objective",
+     "Z=ax+by"
+    ],
+    [
+     "Non-negativity",
+     "x\\ge0,\\ y\\ge0"
+    ]
+   ],
+   "tip": "‘At most / not more than / available’ ⇒ ≤ ; ‘at least / minimum requirement’ ⇒ ≥.",
+   "qs": [
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A firm makes chairs ($x$) and tables ($y$). A chair needs 2 h of carpentry and a table 3 h; at most 60 h are available. The carpentry constraint is",
+     "o": [
+      "$2x+3y\\ge60$",
+      "$x+y\\le60$",
+      "$3x+2y\\le60$",
+      "$2x+3y\\le60$"
+     ],
+     "a": 3,
+     "exp": [
+      "Hours used $=2x+3y$; it cannot exceed 60.",
+      "<b>Answer:</b> $2x+3y\\le60$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A diet must contain at least 8 units of vitamin A. Food P has 2 units/kg and food Q has 1 unit/kg. With $x$ kg of P and $y$ kg of Q, the constraint is",
+     "o": [
+      "$x+2y\\ge8$",
+      "$x+y\\ge8$",
+      "$2x+y\\le8$",
+      "$2x+y\\ge8$"
+     ],
+     "a": 3,
+     "exp": [
+      "Vitamin A obtained $=2x+y$, and it must be <b>at least</b> 8.",
+      "<b>Answer:</b> $2x+y\\ge8$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "feasible-region",
+   "title": "Graphical Solution of Inequations & Feasible Region",
+   "notes": "<ul><li>Draw each boundary line, then test the origin $(0,0)$: if it satisfies the inequality, shade the origin side.</li>\n<li>For $\\ge$ constraints (like $x+y\\ge4$) the region is on the <b>non-origin side</b> and is often <b>unbounded</b>.</li>\n<li>A <b>bounded</b> region can be enclosed in a circle; then both max and min exist at corners.</li>\n<li>If no point satisfies all constraints, the LPP is <b>infeasible</b>.</li></ul>",
+   "formulas": [
+    [
+     "Origin test",
+     "(0,0)\\text{ satisfies } ax+by\\le c \\text{ if } c\\ge0"
+    ]
+   ],
+   "tip": "Origin test decides the side to shade. ≥ constraints push the region away from the origin.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2021 · 24 Sep (E)",
+     "q": "The region represented by the inequalities $x\\ge6,\\ y\\ge3,\\ 2x+y\\ge10,\\ x\\ge0,\\ y\\ge0$ is",
+     "o": [
+      "origin side of all the inequalities",
+      "polygon",
+      "bounded",
+      "unbounded"
+     ],
+     "a": 3,
+     "exp": [
+      "All the inequalities are of the \"$\\ge$\" type, so the common region extends without limit to the right and upward.",
+      "Hence the region is unbounded.",
+      "<b>Answer:</b> unbounded"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 24 Sep (M)",
+     "q": "The common region of the solutions of the inequations $x+2y\\ge4,\\ 2x-y\\le6$ and $x,y\\ge0$ is",
+     "o": [
+      "unbounded and non-origin side",
+      "bounded and non-origin side",
+      "bounded and origin side",
+      "unbounded and origin side"
+     ],
+     "a": 0,
+     "exp": [
+      "$x+2y\\ge4$ is the side away from the origin, so the common region does not contain the origin.",
+      "Nothing bounds $y$ from above (e.g. $(0,y)$ works for every $y\\ge2$), so the region is unbounded.",
+      "<b>Answer:</b> unbounded and non-origin side"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The feasible region of $x+y\\le4,\\ x\\ge0,\\ y\\ge0$ is",
+     "o": [
+      "a bounded triangle with vertices $(0,0)$, $(4,0)$, $(0,4)$",
+      "a single point",
+      "empty",
+      "unbounded"
+     ],
+     "a": 0,
+     "exp": [
+      "The line $x+y=4$ cuts the axes at $(4,0)$ and $(0,4)$; the origin satisfies $x+y\\le4$.",
+      "With $x,y\\ge0$ we get the triangle in the first quadrant.",
+      "<b>Answer:</b> the bounded triangle $(0,0),(4,0),(0,4)$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The constraints $x+y\\le2$, $x+y\\ge5$, $x,y\\ge0$ give",
+     "o": [
+      "a bounded region",
+      "an unbounded region",
+      "no feasible region (infeasible)",
+      "only the origin"
+     ],
+     "a": 2,
+     "exp": [
+      "$x+y$ cannot be at most 2 and at least 5 at the same time.",
+      "<b>Answer:</b> no feasible region."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which point lies in the feasible region of $2x+y\\le10$, $x+3y\\le15$, $x,y\\ge0$?",
+     "o": [
+      "$(3,3)$",
+      "$(4,4)$",
+      "$(5,2)$",
+      "$(0,6)$"
+     ],
+     "a": 0,
+     "exp": [
+      "$(3,3)$: $9\\le10$ ✓, $12\\le15$ ✓.",
+      "$(5,2)$: $12>10$ ✗; $(0,6)$: $18>15$ ✗; $(4,4)$: $12>10$ ✗.",
+      "<b>Answer:</b> $(3,3)$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "corner-point",
+   "title": "Corner-Point Method – Maximum & Minimum",
+   "notes": "<p><b>Fundamental theorem:</b> if an optimal value exists, it occurs at a corner (vertex) of the feasible region.</p>\n<ol><li>Draw the feasible region.</li><li>Find every corner point (solve pairs of boundary lines).</li><li>Evaluate $Z$ at each corner and pick the largest/smallest.</li></ol>\n<p>For an <b>unbounded</b> region, a minimum (for $\\ge$ constraints) usually exists but a maximum may not.</p>",
+   "formulas": [
+    [
+     "Fundamental theorem",
+     "Z_{\\max},\\ Z_{\\min}\\ \\text{occur at corner points}"
+    ]
+   ],
+   "tip": "Don’t miss a corner: list the intersections of every pair of boundary lines that lie in the region, then compare Z.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 14 May (M)",
+     "q": "The minimum value of $z=5x+8y$ subject to $0\\le x\\le4$, $0\\le y\\le2$ and $x+y\\ge5$ is",
+     "o": [
+      "25",
+      "28",
+      "31",
+      "36"
+     ],
+     "a": 1,
+     "exp": [
+      "Corners of the region: $(4,1)$, $(4,2)$ and $(3,2)$ (where $x+y=5$ meets $x=4$ and $y=2$).",
+      "$z(4,1)=20+8=28$, $z(4,2)=36$, $z(3,2)=15+16=31$.",
+      "<b>Answer:</b> 28."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E)",
+     "q": "The maximum value of $z=4x+y$ subject to $x+y\\le5$, $2x+y\\le7$, $3x+2y\\le11$, $x\\ge0$, $y\\ge0$ is",
+     "o": [
+      "8",
+      "14",
+      "13",
+      "20"
+     ],
+     "a": 1,
+     "exp": [
+      "Corners: $(0,0)$, $\\left(\\dfrac72,0\\right)$, $(3,1)$ [from $2x+y=7$, $3x+2y=11$], $(1,4)$ [from $3x+2y=11$, $x+y=5$], $(0,5)$.",
+      "$z$: $0,\\ 14,\\ 13,\\ 8,\\ 5$.",
+      "<b>Answer:</b> 14 (at $x=\\tfrac72,\\ y=0$)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (M)",
+     "q": "The minimum value of $Z=3x+y$ subject to $2x+3y\\le6$, $x+y\\ge1$, $x\\ge0$, $y\\ge0$ is",
+     "o": [
+      "0",
+      "2",
+      "3",
+      "1"
+     ],
+     "a": 3,
+     "exp": [
+      "Corners: $(1,0)$, $(3,0)$, $(0,2)$, $(0,1)$.",
+      "$Z$: $3,\\ 9,\\ 2,\\ 1$.",
+      "<b>Answer:</b> 1 (at $(0,1)$)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (M) | MHT-CET 2021 · 23 Sep (E)",
+     "q": "The minimum value of the objective function $z=4x+6y$ subject to $x+2y\\ge80,\\ 3x+y\\ge75,\\ x,y\\ge0$ is",
+     "o": [
+      "324",
+      "250",
+      "320",
+      "254"
+     ],
+     "a": 3,
+     "exp": [
+      "The region is unbounded; corner points are $(80,0)$, $(0,75)$ and $(14,33)$ (from $x+2y=80,\\ 3x+y=75$).",
+      "$z$ = 320, 450, 56+198 = 254. Minimum $z = 254$.",
+      "<b>Answer:</b> 254"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (E)",
+     "q": "In L.P.P., the maximum value of objective function $Z=6x+3y$ subject to constraints $x+y\\le5,\\ x+2y\\ge4,\\ 4x+y\\le12,\\ x,y\\ge0$ is",
+     "o": [
+      "22",
+      "18",
+      "15",
+      "30"
+     ],
+     "a": 0,
+     "exp": [
+      "Corner points: $(0,2),\\ (0,5),\\ \\left(\\tfrac73,\\tfrac83\\right)$ [from $x+y=5,\\ 4x+y=12$], $\\left(\\tfrac{20}{7},\\tfrac47\\right)$ [from $x+2y=4,\\ 4x+y=12$].",
+      "$Z$ = 6, 15, 22, $\\tfrac{132}{7}\\approx18.9$. Maximum $Z = 22$.",
+      "<b>Answer:</b> 22"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 4 May (E)",
+     "q": "The maximum value of the objective function $z=4x+6y$ subject to $3x+2y\\le12,\\ x+y\\ge4,\\ x,y\\ge0$ is",
+     "o": [
+      "46",
+      "56",
+      "24",
+      "36"
+     ],
+     "a": 3,
+     "exp": [
+      "Corner points of the feasible region: $(4,0),\\ (0,4),\\ (0,6)$.",
+      "$z$ = 16, 24, 36. Maximum $z = 36$ at $(0,6)$.",
+      "<b>Answer:</b> 36"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (E)",
+     "q": "The maximum value of $z=7x+8y$ subject to $x+y\\le20$, $y\\ge5$, $x\\le10$, $x\\ge0$, $y\\ge0$ is",
+     "o": [
+      "150",
+      "110",
+      "160",
+      "180"
+     ],
+     "a": 2,
+     "exp": [
+      "Corners: $(0,5)$, $(10,5)$, $(10,10)$, $(0,20)$.",
+      "$z$: $40,\\ 110,\\ 150,\\ 160$.",
+      "<b>Answer:</b> 160 (at $(0,20)$)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2023 · 11 May (E)",
+     "q": "The maximum value of $z=3x+5y$ subject to $3x+2y\\le18$, $x\\le4$, $y\\le6$, $x\\ge0$, $y\\ge0$ is",
+     "o": [
+      "27",
+      "30",
+      "42",
+      "36"
+     ],
+     "a": 3,
+     "exp": [
+      "Corners: $(0,0)$, $(4,0)$, $(4,3)$, $(2,6)$, $(0,6)$.",
+      "$z$: $0,\\ 12,\\ 27,\\ 36,\\ 30$.",
+      "<b>Answer:</b> 36 (at $(2,6)$)."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 23 Sep (M)",
+     "q": "The maximum value of the objective function $z=2x+3y$ subject to the constraints $x+y\\le5,\\ 2x+y\\ge4$ and $x\\ge0,\\ y\\ge0$ is",
+     "o": [
+      "10",
+      "13",
+      "12",
+      "15"
+     ],
+     "a": 3,
+     "exp": [
+      "Corner points of the feasible region: $(2,0),\\ (5,0),\\ (0,5),\\ (0,4)$.",
+      "$z$ = 4, 10, 15, 12 respectively, so the maximum is 15 at $(0,5)$.",
+      "<b>Answer:</b> 15"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The maximum value of $Z=3x+2y$ subject to $x+y\\le4$, $x\\le3$, $x,y\\ge0$ is",
+     "o": [
+      "12",
+      "8",
+      "11",
+      "9"
+     ],
+     "a": 2,
+     "exp": [
+      "Corners: $(0,0)$, $(3,0)$, $(3,1)$, $(0,4)$.",
+      "$Z$: $0,\\ 9,\\ 11,\\ 8$.",
+      "<b>Answer:</b> 11."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "special-cases",
+   "title": "Special Cases – Multiple Optima, Unbounded & Infeasible",
+   "notes": "<ul><li><b>Multiple (infinite) optimal solutions:</b> two adjacent corners give the same best value — every point on the edge joining them is optimal. Happens when $Z$ is parallel to a boundary line.</li>\n<li><b>Unbounded solution:</b> the region is unbounded in the direction that improves $Z$ — no maximum.</li>\n<li><b>Infeasible:</b> no common region.</li></ul>",
+   "formulas": [
+    [
+     "Multiple optima",
+     "Z \\parallel \\text{a binding constraint}"
+    ]
+   ],
+   "tip": "Same Z at two neighbouring corners ⇒ infinitely many solutions. Region open in the improving direction ⇒ unbounded.",
+   "qs": [
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For $\\max Z=x+2y$ subject to $x+2y\\le8$, $x\\le4$, $x,y\\ge0$, the LPP has",
+     "o": [
+      "no feasible solution",
+      "an unbounded solution",
+      "a unique optimal solution",
+      "infinitely many optimal solutions"
+     ],
+     "a": 3,
+     "exp": [
+      "Corners: $(0,0)$, $(4,0)$, $(4,2)$, $(0,4)$ with $Z=0,\\ 4,\\ 8,\\ 8$.",
+      "Two adjacent corners give $Z=8$ — every point on the segment joining $(4,2)$ and $(0,4)$ is optimal.",
+      "<b>Answer:</b> infinitely many optimal solutions."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For $\\max Z=x+y$ subject to $x-y\\ge1$, $x,y\\ge0$, the LPP has",
+     "o": [
+      "no feasible solution",
+      "infinitely many optimal solutions",
+      "an unbounded solution",
+      "a unique optimal solution"
+     ],
+     "a": 2,
+     "exp": [
+      "The region $x\\ge y+1$ extends without limit (e.g. $x$ can grow as large as we like with $y=0$).",
+      "So $Z$ has no maximum.",
+      "<b>Answer:</b> unbounded."
+     ]
+    }
+   ]
+  }
+ ]
+}

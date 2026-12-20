@@ -1,0 +1,477 @@
+{
+ "chapter": "Pair of Straight Lines",
+ "math": true,
+ "total": 23,
+ "topics": [
+  {
+   "id": "joint-equation",
+   "title": "Combined (Joint) Equation of Two Lines",
+   "notes": "<p>If $u_1=0$ and $u_2=0$ are two lines, their <b>joint (combined) equation</b> is $u_1\\cdot u_2=0$ — just multiply the two equations (with RHS 0).</p>\n<ul><li>Lines through the origin with slopes $m_1,m_2$: $(y-m_1x)(y-m_2x)=0$, i.e. $m_1m_2x^2-(m_1+m_2)xy+y^2=0$.</li>\n<li>A line through the origin making angle $\\alpha$ with a line of slope $m$ has slope $\\tan(\\theta\\pm\\alpha)$ where $\\tan\\theta=m$.</li></ul>",
+   "formulas": [
+    [
+     "Joint equation",
+     "u_1\\cdot u_2=0"
+    ],
+    [
+     "Through origin with slopes m₁, m₂",
+     "m_1m_2x^2-(m_1+m_2)xy+y^2=0"
+    ],
+    [
+     "Angle α with slope m",
+     "m'=\\dfrac{m\\pm\\tan\\alpha}{1\\mp m\\tan\\alpha}"
+    ]
+   ],
+   "tip": "Joint equation = product of the two line equations written with RHS = 0.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2024 · 9 May (E)",
+     "q": "The joint equation of pair of lines through the origin and making an angle of $\\dfrac{\\pi}{6}$ with the line $3x+y-6=0$ is",
+     "o": [
+      "$13x^2+12xy+3y^2=0$",
+      "$3x^2+12xy-13y^2=0$",
+      "$13x^2+12xy-3y^2=0$",
+      "$13x^2-12xy-3y^2=0$"
+     ],
+     "a": 2,
+     "exp": [
+      "Slope of the given line is $-3$. For a line $y=mx$: $\\tan\\dfrac{\\pi}{6} = \\left|\\dfrac{m+3}{1-3m}\\right|$.",
+      "$(1-3m)^2 = 3(m+3)^2 \\Rightarrow 3m^2-12m-13 = 0$.",
+      "Put $m = \\dfrac yx$: $3y^2-12xy-13x^2 = 0$, i.e. $13x^2+12xy-3y^2 = 0$.",
+      "<b>Answer:</b> $13x^2+12xy-3y^2=0$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 20 Sep (E)",
+     "q": "The joint equation of pair of lines through the origin and making an equilateral triangle with the line $y=3$ is",
+     "o": [
+      "$3x^2+y^2=0$",
+      "$x^2-3y^2=0$",
+      "$x^2+3y^2=0$",
+      "$3x^2-y^2=0$"
+     ],
+     "a": 3,
+     "exp": [
+      "The two lines must make $60^\\circ$ with the horizontal line $y=3$: slopes $\\pm\\sqrt3$.",
+      "$y = \\sqrt3x$ and $y = -\\sqrt3x$; joint equation $(y-\\sqrt3x)(y+\\sqrt3x) = 0$, i.e. $3x^2-y^2 = 0$.",
+      "<b>Answer:</b> $3x^2-y^2=0$"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The joint equation of the lines $x+y=0$ and $x-2y=0$ is",
+     "o": [
+      "$x^2+xy-2y^2=0$",
+      "$x^2-xy-2y^2=0$",
+      "$x^2-xy+2y^2=0$",
+      "$x^2-3xy-2y^2=0$"
+     ],
+     "a": 1,
+     "exp": [
+      "Multiply: $(x+y)(x-2y)=x^2-2xy+xy-2y^2$.",
+      "<b>Answer:</b> $x^2-xy-2y^2=0$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The joint equation of the lines through the origin and inclined at $45^\\circ$ and $135^\\circ$ to the X-axis is",
+     "o": [
+      "$x^2+y^2=0$",
+      "$x^2-2xy+y^2=0$",
+      "$xy=0$",
+      "$x^2-y^2=0$"
+     ],
+     "a": 3,
+     "exp": [
+      "Slopes are $\\tan45^\\circ=1$ and $\\tan135^\\circ=-1$: lines $y=x$ and $y=-x$.",
+      "$(y-x)(y+x)=y^2-x^2=0$.",
+      "<b>Answer:</b> $x^2-y^2=0$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The joint equation of the coordinate axes is",
+     "o": [
+      "$x+y=0$",
+      "$x^2+y^2=0$",
+      "$xy=0$",
+      "$x^2-y^2=0$"
+     ],
+     "a": 2,
+     "exp": [
+      "X-axis: $y=0$; Y-axis: $x=0$. Product: $xy=0$.",
+      "<b>Answer:</b> $xy=0$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "homogeneous",
+   "title": "Homogeneous Equation ax² + 2hxy + by² = 0",
+   "notes": "<p>It always represents two lines through the origin (real if $h^2\\ge ab$). If the slopes are $m_1, m_2$:</p>\n<ul><li>$m_1+m_2=-\\dfrac{2h}{b}$, $\\quad m_1m_2=\\dfrac{a}{b}$.</li>\n<li>Angle between them: $\\tan\\theta=\\left|\\dfrac{2\\sqrt{h^2-ab}}{a+b}\\right|$.</li>\n<li><b>Perpendicular</b> ⇔ $a+b=0$ (coefficient of $x^2$ + coefficient of $y^2$ = 0). <b>Coincident</b> ⇔ $h^2=ab$.</li>\n<li>Lines through the origin <b>perpendicular</b> to this pair: $bx^2-2hxy+ay^2=0$.</li>\n<li>If one slope is $k$ times the other: $4k\\,h^2=(1+k)^2ab$.</li></ul>",
+   "formulas": [
+    [
+     "Sum of slopes",
+     "m_1+m_2=-\\dfrac{2h}{b}"
+    ],
+    [
+     "Product of slopes",
+     "m_1m_2=\\dfrac{a}{b}"
+    ],
+    [
+     "Acute angle",
+     "\\tan\\theta=\\left|\\dfrac{2\\sqrt{h^2-ab}}{a+b}\\right|"
+    ],
+    [
+     "Perpendicular",
+     "a+b=0"
+    ],
+    [
+     "Coincident",
+     "h^2=ab"
+    ],
+    [
+     "Slopes in ratio k",
+     "4kh^2=(1+k)^2ab"
+    ]
+   ],
+   "tip": "Quick checks: perpendicular ⇔ a + b = 0, coincident ⇔ h² = ab. Read 2h carefully — the xy-coefficient is 2h, not h.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "If one of the lines given by $6x^2-xy+4ky^2=0$ is $3x+4y=0$, then $k$ lies in the interval",
+     "o": [
+      "$(-4,-2)$",
+      "$(0,2)$",
+      "$(-2,0)$",
+      "$(2,4)$"
+     ],
+     "a": 0,
+     "exp": [
+      "$3x+4y=0$ has slope $m=-\\dfrac34$. Put $y=mx$ in the equation: $6-m+4km^2=0$.",
+      "$6+\\dfrac34+4k\\cdot\\dfrac{9}{16}=0\\Rightarrow\\dfrac{27}{4}+\\dfrac{9k}{4}=0$.",
+      "$k=-3$, which lies in $(-4,-2)$.",
+      "<b>Answer:</b> $(-4,-2)$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (M)",
+     "q": "If $\\dfrac{x^2}{a}+\\dfrac{2xy}{h}+\\dfrac{y^2}{b}=0$ represents a pair of straight lines and slope of one of the lines is twice that of the other, then $ab:h^2$ is",
+     "o": [
+      "1 : 2",
+      "9 : 8",
+      "2 : 1",
+      "8 : 9"
+     ],
+     "a": 1,
+     "exp": [
+      "Coefficients: $A = \\tfrac1a,\\ H = \\tfrac1h,\\ B = \\tfrac1b$. With slopes $m$ and $2m$: $3m = -\\dfrac{2H}{B}$, $2m^2 = \\dfrac AB$.",
+      "Eliminating $m$: $2\\cdot\\dfrac{4H^2}{9B^2} = \\dfrac AB \\Rightarrow 8H^2 = 9AB$, i.e. $\\dfrac{8}{h^2} = \\dfrac{9}{ab}$.",
+      "So $ab:h^2 = 9:8$.",
+      "<b>Answer:</b> 9 : 8"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The acute angle between the lines $x^2-4xy+y^2=0$ is",
+     "o": [
+      "$90^\\circ$",
+      "$60^\\circ$",
+      "$45^\\circ$",
+      "$30^\\circ$"
+     ],
+     "a": 1,
+     "exp": [
+      "$a=1,\\ h=-2,\\ b=1$.",
+      "$\\tan\\theta=\\left|\\dfrac{2\\sqrt{4-1}}{2}\\right|=\\sqrt3$.",
+      "<b>Answer:</b> $60^\\circ$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The sum of the slopes of the lines $3x^2+5xy-2y^2=0$ is",
+     "o": [
+      "$-\\dfrac52$",
+      "$\\dfrac32$",
+      "$-\\dfrac32$",
+      "$\\dfrac52$"
+     ],
+     "a": 3,
+     "exp": [
+      "$a=3,\\ 2h=5,\\ b=-2$.",
+      "$m_1+m_2=-\\dfrac{2h}{b}=-\\dfrac{5}{-2}=\\dfrac52$.",
+      "<b>Answer:</b> $\\dfrac52$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The lines $kx^2+4xy-5y^2=0$ are perpendicular if $k=$",
+     "o": [
+      "4",
+      "−5",
+      "5",
+      "−4"
+     ],
+     "a": 2,
+     "exp": [
+      "Perpendicular ⇔ $a+b=0$: $k-5=0$.",
+      "<b>Answer:</b> 5."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The joint equation of the lines through the origin perpendicular to $x^2-5xy+6y^2=0$ is",
+     "o": [
+      "$x^2+5xy+6y^2=0$",
+      "$6x^2+5xy-y^2=0$",
+      "$6x^2-5xy+y^2=0$",
+      "$6x^2+5xy+y^2=0$"
+     ],
+     "a": 3,
+     "exp": [
+      "For $ax^2+2hxy+by^2=0$ the perpendicular pair is $bx^2-2hxy+ay^2=0$.",
+      "Here $a=1,\\ 2h=-5,\\ b=6$: $6x^2+5xy+y^2=0$.",
+      "<b>Answer:</b> $6x^2+5xy+y^2=0$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "If the lines $x^2+2hxy+9y^2=0$ are coincident, then $h=$",
+     "o": [
+      "$\\pm\\dfrac13$",
+      "$\\pm3$",
+      "$\\pm9$",
+      "$3$"
+     ],
+     "a": 1,
+     "exp": [
+      "Coincident ⇔ $h^2=ab=1\\times9$.",
+      "<b>Answer:</b> $h=\\pm3$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "general-equation",
+   "title": "General Second-degree Equation",
+   "notes": "<p>This represents a pair of lines if\n$\\begin{vmatrix}a&h&g\\\\h&b&f\\\\g&f&c\\end{vmatrix}=0$, i.e. $abc+2fgh-af^2-bg^2-ch^2=0$ (and $h^2\\ge ab$).</p>\n<ul><li>The two lines are parallel to the lines $ax^2+2hxy+by^2=0$, so the angle formula is the same.</li>\n<li><b>Point of intersection:</b> solve $ax+hy+g=0$ and $hx+by+f=0$ (partial derivatives $=0$).</li>\n<li><b>Parallel lines</b> ($h^2=ab$): distance between them $=2\\sqrt{\\dfrac{g^2-ac}{a(a+b)}}$.</li></ul>",
+   "formulas": [
+    [
+     "Condition for a pair",
+     "abc+2fgh-af^2-bg^2-ch^2=0"
+    ],
+    [
+     "Intersection point",
+     "ax+hy+g=0,\\quad hx+by+f=0"
+    ],
+    [
+     "Distance (parallel pair)",
+     "d=2\\sqrt{\\dfrac{g^2-ac}{a(a+b)}}"
+    ]
+   ],
+   "tip": "For the point of intersection, differentiate partially w.r.t. x and y and equate to zero — faster than factorising.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "If the equation $ax^2-y^2+2y+c=1$ represents a pair of perpendicular lines, then the values of $a$ and $c$ respectively are",
+     "o": [
+      "$1,\\ 1$",
+      "$-1,\\ 0$",
+      "$-1,\\ 2$",
+      "$1,\\ 0$"
+     ],
+     "a": 3,
+     "exp": [
+      "Rewrite: $ax^2-y^2+2y+(c-1)=0$. Perpendicular ⇒ $a+b=0$ with $b=-1$, so $a=1$.",
+      "Here $h=0,\\ g=0,\\ f=1$ and constant $C=c-1$.",
+      "Condition: $aBC+2fgh-af^2-Bg^2-Ch^2=(1)(-1)(c-1)-1=0\\Rightarrow c-1=-1$.",
+      "<b>Answer:</b> $a=1,\\ c=0$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M)",
+     "q": "$x^2-y^2-x+\\lambda y-2=0$, where $\\lambda>0$, represents a pair of lines. Then the coordinates of their point of intersection are",
+     "o": [
+      "$\\left(\\dfrac12,\\ \\dfrac32\\right)$",
+      "$\\left(1,\\ 3\\right)$",
+      "$\\left(\\dfrac12,\\ -\\dfrac32\\right)$",
+      "$\\left(-\\dfrac12,\\ \\dfrac32\\right)$"
+     ],
+     "a": 0,
+     "exp": [
+      "$a=1,\\ b=-1,\\ h=0,\\ g=-\\dfrac12,\\ f=\\dfrac\\lambda2,\\ c=-2$.",
+      "Condition: $(1)(-1)(-2)-\\dfrac{\\lambda^2}{4}+\\dfrac14=0\\Rightarrow\\lambda^2=9\\Rightarrow\\lambda=3$.",
+      "Intersection: $2x-1=0$ and $-2y+3=0$ (partial derivatives).",
+      "<b>Answer:</b> $\\left(\\dfrac12,\\ \\dfrac32\\right)$."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "The area of the triangle (in sq. units) formed by the pair of lines $x^2-4y^2-8x+16=0$ and the line $x=2$ is",
+     "o": [
+      "8",
+      "2",
+      "4",
+      "1"
+     ],
+     "a": 1,
+     "exp": [
+      "$x^2-8x+16=4y^2\\Rightarrow(x-4)^2=(2y)^2\\Rightarrow x-4=\\pm2y$.",
+      "Both lines pass through $(4,0)$. At $x=2$: $y=\\mp1$, giving $(2,1)$ and $(2,-1)$.",
+      "Base $=2$, height $=4-2=2$, area $=\\dfrac12\\times2\\times2$.",
+      "<b>Answer:</b> 2 sq. units."
+     ]
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M)",
+     "q": "Two lines are given by $x^2-4xy+4y^2+kx-2ky=0$. The value of $k$ so that the distance between them is $3$ is",
+     "o": [
+      "$\\pm\\sqrt5$",
+      "$\\pm15$",
+      "$\\pm\\dfrac{3}{\\sqrt5}$",
+      "$\\pm3\\sqrt5$"
+     ],
+     "a": 3,
+     "exp": [
+      "Factor: $(x-2y)^2+k(x-2y)=0\\Rightarrow(x-2y)(x-2y+k)=0$.",
+      "Parallel lines $x-2y=0$ and $x-2y+k=0$; distance $=\\dfrac{|k|}{\\sqrt{1+4}}=3$.",
+      "$|k|=3\\sqrt5$.",
+      "<b>Answer:</b> $k=\\pm3\\sqrt5$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "If $x^2+2xy+2x+my-3=0$ represents a pair of lines, then $m=$",
+     "o": [
+      "2 or −6",
+      "6 or −2",
+      "6 only",
+      "3 or −1"
+     ],
+     "a": 1,
+     "exp": [
+      "$a=1,\\ h=1,\\ b=0,\\ g=1,\\ f=\\dfrac m2,\\ c=-3$.",
+      "$abc+2fgh-af^2-bg^2-ch^2=0+m-\\dfrac{m^2}{4}-0+3=0$.",
+      "$m^2-4m-12=0\\Rightarrow(m-6)(m+2)=0$.",
+      "<b>Answer:</b> $m=6$ or $m=-2$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The lines $6x^2+5xy-4y^2+7x+13y-3=0$ meet at the point",
+     "o": [
+      "$(1,\\ 1)$",
+      "$(-1,\\ -1)$",
+      "$(-1,\\ 1)$",
+      "$(1,\\ -1)$"
+     ],
+     "a": 2,
+     "exp": [
+      "Solve $ax+hy+g=0$ and $hx+by+f=0$ with $a=6,\\ h=\\dfrac52,\\ b=-4,\\ g=\\dfrac72,\\ f=\\dfrac{13}2$.",
+      "$6x+\\dfrac52y+\\dfrac72=0$ and $\\dfrac52x-4y+\\dfrac{13}2=0$, i.e. $12x+5y=-7$ and $5x-8y=-13$.",
+      "Solving: $x=-1,\\ y=1$.",
+      "<b>Answer:</b> $(-1,\\ 1)$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bisectors",
+   "title": "Angle Bisectors & Parallel Lines",
+   "notes": "<ul><li>Joint equation of the bisectors of the angles between $ax^2+2hxy+by^2=0$:\n$\\ \\dfrac{x^2-y^2}{a-b}=\\dfrac{xy}{h}$, i.e. $h(x^2-y^2)=(a-b)xy$.</li>\n<li>The two bisectors are always perpendicular (coefficients of $x^2$ and $y^2$ add to zero).</li>\n<li>For a parallel pair from the general equation, the distance between them is $2\\sqrt{\\dfrac{g^2-ac}{a(a+b)}}$ (or factor and use $\\dfrac{|c_1-c_2|}{\\sqrt{A^2+B^2}}$).</li></ul>",
+   "formulas": [
+    [
+     "Bisectors",
+     "h(x^2-y^2)=(a-b)xy"
+    ],
+    [
+     "Distance between parallel lines",
+     "\\dfrac{|c_1-c_2|}{\\sqrt{A^2+B^2}}"
+    ]
+   ],
+   "tip": "Bisectors: h(x² − y²) = (a − b)xy. Write it once, then substitute — sign errors are the only danger.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M)",
+     "q": "The joint equation of the bisectors of the angle between the lines $2x^2+11xy+3y^2=0$ is",
+     "o": [
+      "$11x^2+2xy-11y^2=0$",
+      "$11x^2-2xy-11y^2=0$",
+      "$2x^2+11xy-2y^2=0$",
+      "$x^2+11xy-y^2=0$"
+     ],
+     "a": 0,
+     "exp": [
+      "Here $a=2,\\ h=\\tfrac{11}{2},\\ b=3$. Bisectors: $\\dfrac{x^2-y^2}{a-b} = \\dfrac{xy}{h}$.",
+      "$\\dfrac{x^2-y^2}{-1} = \\dfrac{2xy}{11} \\Rightarrow 11x^2+2xy-11y^2 = 0$.",
+      "<b>Answer:</b> $11x^2+2xy-11y^2=0$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (M)",
+     "q": "The distance between the lines represented by the equation $4x^2+4xy+y^2-6x-3y-4=0$ is",
+     "o": [
+      "$\\dfrac{1}{\\sqrt5}$",
+      "$\\sqrt5$",
+      "5",
+      "$\\dfrac{3}{\\sqrt5}$"
+     ],
+     "a": 1,
+     "exp": [
+      "$(2x+y)^2-3(2x+y)-4 = 0 \\Rightarrow (2x+y-4)(2x+y+1) = 0$.",
+      "Distance between $2x+y-4=0$ and $2x+y+1=0$: $\\dfrac{|-4-1|}{\\sqrt{4+1}} = \\dfrac{5}{\\sqrt5} = \\sqrt5$.",
+      "<b>Answer:</b> $\\sqrt5$"
+     ]
+    },
+    {
+     "tag": "MHT-CET 2021 · 20 Sep (E)",
+     "q": "If the equation $3x^2-kxy-3y^2=0$ represents the bisectors of angles between the lines $x^2-3xy-4y^2=0$, then value of $k$ is",
+     "o": [
+      "-6",
+      "-10",
+      "6",
+      "10"
+     ],
+     "a": 1,
+     "exp": [
+      "Bisectors of $ax^2+2hxy+by^2=0$: $\\dfrac{x^2-y^2}{a-b} = \\dfrac{xy}{h}$. Here $a=1,\\ b=-4,\\ h=-\\tfrac32$.",
+      "$\\dfrac{x^2-y^2}{5} = \\dfrac{xy}{-3/2} \\Rightarrow 3x^2+10xy-3y^2 = 0$.",
+      "Compare with $3x^2-kxy-3y^2=0$: $-k = 10$, so $k=-10$.",
+      "<b>Answer:</b> -10"
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The joint equation of the bisectors of the angles between $x^2-5xy+4y^2=0$ is",
+     "o": [
+      "$5x^2+6xy-5y^2=0$",
+      "$5x^2-6xy-5y^2=0$",
+      "$6x^2-5xy-6y^2=0$",
+      "$x^2-y^2=0$"
+     ],
+     "a": 1,
+     "exp": [
+      "$a=1,\\ h=-\\dfrac52,\\ b=4$. Bisectors: $h(x^2-y^2)=(a-b)xy$.",
+      "$-\\dfrac52(x^2-y^2)=-3xy$. Multiply by $-2$: $5x^2-5y^2=6xy$.",
+      "<b>Answer:</b> $5x^2-6xy-5y^2=0$."
+     ]
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The distance between the lines $9x^2-24xy+16y^2-12x+16y-12=0$ is",
+     "o": [
+      "$\\dfrac{12}{5}$",
+      "$\\dfrac85$",
+      "$\\dfrac{16}{5}$",
+      "$\\dfrac45$"
+     ],
+     "a": 1,
+     "exp": [
+      "$(3x-4y)^2-4(3x-4y)-12=0\\Rightarrow(3x-4y-6)(3x-4y+2)=0$.",
+      "Distance $=\\dfrac{|-6-2|}{\\sqrt{9+16}}=\\dfrac85$.",
+      "<b>Answer:</b> $\\dfrac85$."
+     ]
+    }
+   ]
+  }
+ ]
+}
