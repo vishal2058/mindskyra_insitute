@@ -178,7 +178,7 @@ async function signupUser(formData) {
                     rollNumber: '',
                     schoolName: formData.schoolName || '',
                     board: formData.board || 'CBSE', // CBSE, SSC, ICSE
-                    mode: null, // online, offline - to be selected after login
+                    mode: formData.mode || null, // online, offline - chosen on the signup form
                     batchId: null,
                     batchName: null,
                     
@@ -480,7 +480,7 @@ async function completeGoogleSignup(uid, additionalData) {
                 rollNumber: '',
                 schoolName: additionalData.schoolName || '',
                 board: additionalData.board || 'CBSE',
-                mode: null,
+                mode: additionalData.mode || null,
                 batchId: null,
                 admission: { status: 'pending', admissionDate: null, admissionNumber: '' },
                 fees: { totalAmount: 0, discountApplied: 0, finalAmount: 0, paidAmount: 0, pendingAmount: 0, installments: [] },
@@ -842,6 +842,10 @@ function validateSignupData(data) {
     // Role-specific validation
     if (data.role === 'student' && !data.studentClass) {
         errors.push('Please select your class');
+    }
+
+    if (data.role === 'student' && !['online', 'offline'].includes(data.mode)) {
+        errors.push('Please choose online or offline classes');
     }
 
     if (data.role === 'parent' && !data.childEmail) {

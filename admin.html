@@ -268,6 +268,55 @@
     </div>
 </div>
 
+<!-- ══════════════════ ADD ONLINE STUDENT ══════════════════ -->
+<div id="addOnlineModal" class="modal">
+    <div class="modal-content">
+        <h3 class="text-xl font-bold text-gray-800 mb-1">Add online student</h3>
+        <p class="text-xs text-gray-500 mb-4">Adds them to your list. For their own app login, the student still signs up on the login page.</p>
+        <form onsubmit="saveOnlineStudent(event)">
+            <div class="grid grid-cols-2 gap-3 mb-3">
+                <div><label class="lbl" for="aoFirst">First name *</label><input id="aoFirst" class="inp" required></div>
+                <div><label class="lbl" for="aoLast">Last name</label><input id="aoLast" class="inp"></div>
+                <div><label class="lbl" for="aoPhone">Student WhatsApp *</label><input id="aoPhone" type="tel" class="inp" placeholder="10-digit number" required></div>
+                <div><label class="lbl" for="aoClass">Class *</label><select id="aoClass" class="inp" required>
+                    <option value="11-sci">Class 11 Science</option><option value="11-com">Class 11 Commerce</option><option value="12-sci">Class 12 Science</option><option value="12-com">Class 12 Commerce</option>
+                    <option value="10">Class 10</option><option value="9">Class 9</option><option value="8">Class 8</option><option value="7">Class 7</option></select></div>
+                <div><label class="lbl" for="aoParent">Parent name</label><input id="aoParent" class="inp"></div>
+                <div><label class="lbl" for="aoParentPhone">Parent WhatsApp</label><input id="aoParentPhone" type="tel" class="inp"></div>
+                <div><label class="lbl" for="aoBoard">Board</label><select id="aoBoard" class="inp"><option value="regular">State board</option><option value="cbse">CBSE</option><option value="icse">ICSE</option></select></div>
+                <div><label class="lbl" for="aoEmail">Email</label><input id="aoEmail" type="email" class="inp"></div>
+            </div>
+            <div class="grid grid-cols-3 gap-2 pt-3 border-t">
+                <button type="button" onclick="closeModal('addOnlineModal')" class="py-2.5 rounded-xl btn-ghost text-sm">Close</button>
+                <button type="submit" value="more" class="py-2.5 rounded-xl btn-soft text-sm font-semibold">Save, add next</button>
+                <button type="submit" value="done" class="py-2.5 rounded-xl btn-primary text-sm font-semibold">Save</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<!-- ══════════════════ MESSAGE ONLINE STUDENTS ══════════════════ -->
+<div id="onlineMsgModal" class="modal">
+    <div class="modal-content">
+        <div class="flex items-center justify-between mb-3">
+            <div><h3 class="text-xl font-bold text-gray-800">Message online students</h3><p class="text-xs text-gray-500" id="omWho"></p></div>
+            <button onclick="closeModal('onlineMsgModal')" class="text-gray-400 hover:text-gray-600 text-2xl leading-none px-2" aria-label="Close">×</button>
+        </div>
+        <div class="flex gap-2 flex-wrap mb-3" id="omTypes"></div>
+        <label class="lbl" for="omText">Message</label>
+        <textarea id="omText" rows="8" class="inp" oninput="previewOnlineMsg()"></textarea>
+        <p class="text-[11px] text-gray-400 mt-1 mb-3">{first} = student's name, {class} = class, {groupLink} = your group link. Fill in anything in [brackets].</p>
+        <div class="wa-bg mb-3"><div class="wa-preview" id="omPreview"></div></div>
+        <label class="lbl" for="omTo">Send to</label>
+        <select id="omTo" class="inp mb-3" onchange="previewOnlineMsg()"><option value="student">Student's number</option><option value="parent">Parent's number</option></select>
+        <div class="space-y-2">
+            <button onclick="sendOnlineWhatsApp()" class="w-full py-2.5 rounded-xl btn-wa text-sm font-semibold">WhatsApp one by one (<span id="omCount">0</span>)</button>
+            <button onclick="shareOnlineToGroup()" id="omGroupBtn" class="w-full py-2.5 rounded-xl btn-soft text-sm font-semibold">Post once in the WhatsApp group</button>
+            <button onclick="sendOnlineInApp()" class="w-full py-2.5 rounded-xl btn-ghost text-sm font-semibold">Send to their MindSkyra app (<span id="omAppCount">0</span> with login)</button>
+        </div>
+    </div>
+</div>
+
 <!-- ══════════════════ STUDENT MODAL ══════════════════ -->
 <div id="studentModal" class="modal">
     <div class="modal-content">
@@ -284,7 +333,8 @@
             <div class="mb-4"><label class="block text-sm font-medium text-gray-700 mb-1">Email</label><input type="email" id="editEmail" class="w-full px-3 py-2 border border-gray-300 rounded-lg" required></div>
             <div class="grid grid-cols-2 gap-4 mb-4">
                 <div><label class="block text-sm font-medium text-gray-700 mb-1">Class</label>
-                <select id="editClass" class="w-full px-3 py-2 border border-gray-300 rounded-lg">
+                <select id="editClass" class="w-full px-3 py-2 border border-gray-300 rounded-lg" required>
+                    <option value="">Choose…</option><option value="11-sci">Class 11 Science</option><option value="11-com">Class 11 Commerce</option><option value="12-sci">Class 12 Science</option><option value="12-com">Class 12 Commerce</option>
                     <option value="3">Class 3</option><option value="4">Class 4</option><option value="5">Class 5</option><option value="6">Class 6</option><option value="7">Class 7</option><option value="8">Class 8</option><option value="9">Class 9</option><option value="10">Class 10</option><option value="11">Class 11</option><option value="12">Class 12</option>
                 </select></div>
                 <div><label class="block text-sm font-medium text-gray-700 mb-1">Board</label>
@@ -294,8 +344,8 @@
             </div>
             <div class="grid grid-cols-2 gap-4 mb-4">
                 <div><label class="block text-sm font-medium text-gray-700 mb-1">Mode</label>
-                <select id="editMode" class="w-full px-3 py-2 border border-gray-300 rounded-lg">
-                    <option value="online">Online</option><option value="offline">Offline</option><option value="hybrid">Hybrid</option>
+                <select id="editMode" class="w-full px-3 py-2 border border-gray-300 rounded-lg" required>
+                    <option value="">Choose…</option>                    <option value="online">Online</option><option value="offline">Offline</option><option value="hybrid">Hybrid</option>
                 </select></div>
                 <div><label class="block text-sm font-medium text-gray-700 mb-1">Stream</label>
                 <select id="editStream" class="w-full px-3 py-2 border border-gray-300 rounded-lg">
@@ -982,15 +1032,53 @@
             </div>
             <!-- ═══ STUDENTS ═══ -->
             <div id="page-students" class="page">
-                <div class="flex items-center justify-between mb-6">
-                    <div><h2 class="text-2xl font-bold text-gray-900">Students</h2><p class="text-sm text-gray-500">✏️ edit · 🎁 offer · 💳 collect · 💬 feedback · ⚠️ flag · 🔒 lock</p></div>
+                <div class="flex items-center justify-between mb-4 flex-wrap gap-3">
+                    <div><h2 class="text-2xl font-bold text-gray-900">Students</h2><p class="text-sm text-gray-500" id="stuHint">✏️ edit · 🎁 offer · 💳 collect · 💬 feedback · ⚠️ flag · 🔒 lock</p></div>
                     <div class="flex gap-2">
-                        <input type="text" id="studentSearch" placeholder="Search..." class="px-4 py-2 border border-gray-300 rounded-lg w-48 sm:w-64" onkeyup="searchStudents()">
-                        <button onclick="exportToCSV('students')" class="hidden sm:flex px-4 py-2 bg-white border border-gray-300 text-gray-700 rounded-lg hover:bg-gray-50 transition items-center gap-2 text-sm">
+                        <input type="text" id="studentSearch" placeholder="Search..." class="px-4 py-2 border border-gray-300 rounded-lg w-48 sm:w-64" oninput="searchStudents()">
+                        <button onclick="exportToCSV('students')" class="px-4 py-2 bg-white border border-gray-300 text-gray-700 rounded-lg hover:bg-gray-50 transition flex items-center gap-2 text-sm" title="Export the students in this tab">
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>Export
                         </button>
                     </div>
                 </div>
+                <div class="flex gap-2 mb-4 overflow-x-auto pb-1">
+                    <button class="sub-tab active" data-stab="offline" onclick="switchStudentTab('offline')">🏫 Offline students (<span id="stuCntOffline">0</span>)</button>
+                    <button class="sub-tab" data-stab="online" onclick="switchStudentTab('online')">💻 Online students (<span id="stuCntOnline">0</span>)</button>
+                    <button class="sub-tab hidden" data-stab="unset" onclick="switchStudentTab('unset')">❓ Not sorted (<span id="stuCntUnset">0</span>)</button>
+                </div>
+                <div id="stuUnsetNote" class="hidden mb-4 p-3 rounded-xl bg-amber-50 border border-amber-200 text-sm text-amber-900">These students signed up before the form asked “online or offline”. Tap one button for each and they move to the right list.</div>
+
+                <!-- Online students: kept fully apart from the classroom list -->
+                <div id="stu-sec-online" class="hidden">
+                    <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-4" id="onStats"></div>
+                    <details class="card p-4 mb-4" id="onGroupBox">
+                        <summary class="card-title cursor-pointer">📲 WhatsApp group for online students</summary>
+                        <p class="text-xs text-gray-500 mt-2 mb-3">In WhatsApp, open the group → Invite via link → Copy link, then paste it here. The invitation message uses it.</p>
+                        <div class="flex gap-2 flex-wrap">
+                            <input id="onGroupLink" class="inp" style="flex:1 1 220px;width:auto" placeholder="https://chat.whatsapp.com/...">
+                            <button onclick="saveGroupLink()" class="px-4 py-2 rounded-xl btn-primary text-sm font-semibold">Save link</button>
+                        </div>
+                        <div class="flex gap-2 flex-wrap mt-3">
+                            <button onclick="inviteNotInGroup()" class="px-4 py-2 rounded-xl btn-wa text-sm font-semibold">Invite students not in group (<span id="onNotIn">0</span>)</button>
+                            <button onclick="downloadOnlineContacts()" class="px-4 py-2 rounded-xl btn-ghost text-sm" title="Import the file on your phone, then add them in WhatsApp">Save numbers to phone</button>
+                        </div>
+                    </details>
+                    <div class="flex items-center justify-between gap-3 mb-3 flex-wrap">
+                        <div class="flex gap-2 flex-wrap" id="onClassChips"></div>
+                        <div class="flex gap-2 flex-wrap">
+                            <button onclick="openAddOnline()" class="px-4 py-2 rounded-xl btn-primary text-sm font-semibold">+ Add online student</button>
+                            <button onclick="openOnlineMessage()" class="px-4 py-2 rounded-xl btn-wa text-sm font-semibold">Send message</button>
+                        </div>
+                    </div>
+                    <div class="card p-3 mb-3 flex items-center gap-3 flex-wrap text-sm">
+                        <label class="flex items-center gap-2 font-medium"><input type="checkbox" id="onSelAll" class="w-4 h-4" onchange="toggleAllOnline(this.checked)"> Select all shown</label>
+                        <span class="text-gray-500" id="onSelCount">None selected</span>
+                        <button id="onMarkBtn" onclick="markSelectedJoined()" class="hidden px-3 py-1.5 rounded-lg btn-soft text-xs font-semibold">Mark as in group</button>
+                    </div>
+                    <div id="onlineList"></div>
+                </div>
+
+                <div id="stu-sec-table">
                 <div class="card overflow-hidden">
                     <div class="overflow-x-auto">
                         <table class="w-full resp-table">
@@ -998,6 +1086,7 @@
                             <tbody class="divide-y divide-gray-200" id="studentsTable"><tr><td colspan="5" class="px-6 py-8 text-center text-gray-500">Loading...</td></tr></tbody>
                         </table>
                     </div>
+                </div>
                 </div>
             </div>
 
@@ -1188,7 +1277,7 @@ We're launching weekend doubt-solving sessions for Class {class} starting this S
                 <!-- Templates -->
                 <div id="wa-sec-templates" class="hidden">
                     <div class="card p-4 mb-4 text-sm text-gray-600">
-                        Write the way you'd talk to a parent face to face. Placeholders are filled automatically: <code class="text-xs bg-gray-100 px-1 rounded">{parent} {student} {class} {board} {net} {paid} {due} {dueDate} {daysLeft} {overdueDays} {date} {absentDays} {issue} {action} {institute} {signature} {upi} {payPhone}</code>. Use *stars* for <b>bold</b> on WhatsApp.
+                        Write the way you'd talk to a parent face to face. Placeholders are filled automatically: <code class="text-xs bg-gray-100 px-1 rounded">{parent} {student} {class} {board} {net} {paid} {due} {dueDate} {daysLeft} {overdueDays} {date} {absentDays} {issue} {action} {institute} {signature} {upi} {payPhone} {first} {groupLink}</code>. Use *stars* for <b>bold</b> on WhatsApp.
                     </div>
                     <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
                         <div class="card p-3 h-fit" id="tplList"></div>
@@ -2339,9 +2428,12 @@ async function loadStudents(force = false) {
     try {
         const students = await getStudentsSnapshot(force);
         checkForMissingFeeConfig(students);
+        updateStudentTabs(students);
+        if (_stuTab === 'online') { renderOnlineStudents(); return; }
         const tbody = document.getElementById('studentsTable');
-        if(!students.length){ tbody.innerHTML='<tr><td colspan="5" class="px-6 py-8 text-center text-gray-500">No students found</td></tr>'; return; }
-        const rows = students.map(({id, data: d}) => {
+        const inTab = students.filter(s => studentTabOf(s.data) === _stuTab);
+        if(!inTab.length){ tbody.innerHTML='<tr><td colspan="5" class="px-6 py-8 text-center text-gray-500">No students here</td></tr>'; return; }
+        const rows = inTab.map(({id, data: d}) => {
             const fees=d.fees||{};
             const baseFee=getStudentBaseFee(d), offer=d.offer?.discount||0, net=Math.max(0,baseFee-offer);
             // `fees.paid` is the single source of truth for paid amount and is
@@ -2353,14 +2445,14 @@ async function loadStudents(force = false) {
             // rather than depending on the admin re-navigating.
             const paid=fees.paid||0, rem=Math.max(0,net-paid);
             const noFeeConfigured = baseFee===0; // flags students whose class/board has no fee set, distinct from a genuinely ₹0 fee
-            const name=d.fullName||`${d.firstName||''} ${d.lastName||''}`.trim(), cls=d.class||d.roleData?.class||'N/A', mode=d.mode||'N/A', board=d.board||'regular';
+            const name=d.fullName||`${d.firstName||''} ${d.lastName||''}`.trim(), cls=rawClass(d)||'N/A', mode=studentMode(d)||'not set', board=d.board||'regular';
             const isLocked = d.access?.locked === true;
             const initial = (d.firstName?.[0]||name?.[0]||'S').toUpperCase();
             return `<tr class="table-row ${isLocked?'row-locked':''}">
             <td class="px-4 py-4" data-label="Student"><div class="flex items-center gap-3">
                 <div class="w-10 h-10 rounded-full bg-gradient-to-br from-primary to-secondary flex items-center justify-center text-white font-bold">${initial}</div>
                 <div><div class="font-medium text-gray-900">${esc(name)}${isLocked?' 🔒':''}</div><div class="text-xs text-gray-500">${esc(d.email)}</div>${(d.parentPhone||d.phone)?`<div class="text-xs text-green-700">📱 ${esc(d.parentPhone||d.phone)}${d.parentPhone?' (parent)':''}</div>`:`<div class="text-xs text-amber-600">⚠ no WhatsApp no.</div>`}</div></div></td>
-            <td class="px-4 py-4" data-label="Class"><div class="font-medium">Class ${esc(cls)}</div><div class="flex gap-1 mt-1 flex-wrap">
+            <td class="px-4 py-4" data-label="Class"><div class="font-medium">${esc(classLabel(cls))}</div><div class="flex gap-1 mt-1 flex-wrap">
                 <span class="capitalize px-2 py-0.5 rounded-full text-xs font-medium ${mode==='online'?'bg-blue-100 text-blue-800':mode==='offline'?'bg-green-100 text-green-800':'bg-purple-100 text-purple-800'}">${esc(mode)}</span>
                 <span class="uppercase px-2 py-0.5 rounded-full text-xs font-medium ${board==='cbse'?'bg-orange-100 text-orange-800':'bg-gray-100 text-gray-600'}">${esc(board)}</span></div></td>
             <td class="px-4 py-4" data-label="Fees"><div class="flex flex-wrap gap-1 mb-1">
@@ -2373,20 +2465,26 @@ async function loadStudents(force = false) {
                 ${isLocked?`<span class="fee-pill fee-pill-locked">🔒 Locked</span>`:''}</div>
             ${d.offer?.reason?`<div class="text-xs text-orange-600 italic mt-1">🔒 ${esc(d.offer.reason)}</div>`:''}</td>
             <td class="px-4 py-4" data-label="Status"><span class="badge ${isLocked?'badge-locked':(d.isActive?'badge-active':'badge-rejected')}">${isLocked?'Locked':(d.isActive?'Active':'Inactive')}</span></td>
-            <td class="px-4 py-4" data-label="Actions"><div class="flex gap-1 flex-wrap">
-                <button onclick="editStudent('${id}')" class="p-2 text-blue-600 hover:bg-blue-50 rounded-lg" title="Edit">✏️</button>
+            <td class="px-4 py-4" data-label="Actions"><div>${_stuTab==='unset'?`<div class="flex gap-2 mb-2"><button onclick="setStudentMode('${id}','online')" class="px-3 py-1.5 rounded-lg bg-blue-100 text-blue-800 text-xs font-semibold">💻 Online</button><button onclick="setStudentMode('${id}','offline')" class="px-3 py-1.5 rounded-lg bg-green-100 text-green-800 text-xs font-semibold">🏫 Offline</button></div>`:''}<div class="flex gap-1 flex-wrap">
+                ${studentActionButtons(id, isLocked)}</div></div></td></tr>`;
+        });
+        tbody.innerHTML = rows.join('');
+        searchStudents();
+    } catch(err) { console.error(err); showToast('Error loading students','error'); }
+}
+function studentActionButtons(id, isLocked) {
+    return `<button onclick="editStudent('${id}')" class="p-2 text-blue-600 hover:bg-blue-50 rounded-lg" title="Edit">✏️</button>
                 <button onclick="openOfferModal('${id}')" class="p-2 text-orange-500 hover:bg-orange-50 rounded-lg" title="Offer">🎁</button>
                 <button onclick="openFeeCollection('${id}')" class="p-2 text-green-600 hover:bg-green-50 rounded-lg" title="Collect">💳</button>
                 <button onclick="openResetFees('${id}')" class="p-2 text-red-600 hover:bg-red-50 rounded-lg font-bold" title="Reset fees (paid → ₹0, offer removed)">↺</button>
                 <button onclick="${isLocked?`confirmUnlockStudent('${id}')`:`confirmLockStudent('${id}')`}" class="p-2 ${isLocked?'text-green-600 hover:bg-green-50':'text-gray-500 hover:bg-gray-100'} rounded-lg" title="${isLocked?'Unlock access':'Lock access'}">${isLocked?'🔓':'🔒'}</button>
                 <button onclick="openStudentFeedback('${id}')" class="p-2 hover:bg-purple-50 rounded-lg" title="Give feedback">💬</button>
                 <button onclick="openStudentAlert('${id}')" class="p-2 hover:bg-rose-50 rounded-lg" title="Flag: weak / not attentive">⚠️</button>
-                <button onclick="confirmDeleteStudent('${id}')" class="p-2 text-red-600 hover:bg-red-50 rounded-lg" title="Delete">🗑️</button></div></td></tr>`;
-        });
-        tbody.innerHTML = rows.join('');
-    } catch(err) { console.error(err); showToast('Error loading students','error'); }
+                <button onclick="confirmDeleteStudent('${id}')" class="p-2 text-red-600 hover:bg-red-50 rounded-lg" title="Delete">🗑️</button>`;
 }
-function searchStudents() { const s=document.getElementById('studentSearch').value.toLowerCase(); document.querySelectorAll('#studentsTable tr').forEach(r=>r.style.display=r.textContent.toLowerCase().includes(s)?'':'none'); }
+function searchStudents() {
+    if (_stuTab === 'online') { renderOnlineStudents(); return; }
+    const s=document.getElementById('studentSearch').value.toLowerCase(); document.querySelectorAll('#studentsTable tr').forEach(r=>r.style.display=r.textContent.toLowerCase().includes(s)?'':'none'); }
 async function editStudent(id) {
     try {
         const doc=await db.collection('students').doc(id).get(); if(!doc.exists) return;
@@ -2395,14 +2493,20 @@ async function editStudent(id) {
         document.getElementById('editFirstName').value=d.firstName||'';
         document.getElementById('editLastName').value=d.lastName||'';
         document.getElementById('editEmail').value=d.email||'';
-        document.getElementById('editClass').value=d.class||'10';
-        document.getElementById('editBoard').value=d.board||'regular';
-        document.getElementById('editMode').value=d.mode||'online';
-        document.getElementById('editStream').value=d.stream||'';
+        // Students added by hand may have no email; ones who signed up always do.
+        document.getElementById('editEmail').required=!!d.email;
+        // Signup saves class / board / mode inside roleData, so read both places.
+        const cls=rawClass(d), clsSel=document.getElementById('editClass');
+        if (cls && ![...clsSel.options].some(o=>o.value===cls)) clsSel.add(new Option(classLabel(cls), cls));
+        clsSel.value=cls;
+        const brd=String(d.board||d.roleData?.board||'regular').toLowerCase();
+        document.getElementById('editBoard').value=brd==='ssc'?'regular':brd;
+        document.getElementById('editMode').value=studentMode(d);
+        document.getElementById('editStream').value=d.stream||(/sci/.test(cls)?'science':/com/.test(cls)?'commerce':'');
         document.getElementById('editMedium').value=d.medium||'english';
         document.getElementById('editPhone').value=d.phone||'';
         document.getElementById('editParentName').value=d.parentName||'';
-        document.getElementById('editParentPhone').value=(d.parentPhone||'').replace(/^91(?=\d{10}$)/,'');
+        document.getElementById('editParentPhone').value=(d.parentPhone||d.roleData?.parentPhone||'').replace(/^91(?=\d{10}$)/,'');
         document.getElementById('editAddress').value=d.address||'';
         document.getElementById('studentModalTitle').textContent='Edit Student';
         openModal('studentModal');
@@ -3058,16 +3162,16 @@ async function rejectPayment() {
 // ═══════════════════════════════════════════════════════
 async function exportToCSV(type) {
     try {
-        const snap = type==='students' ? { docs: (await getStudentsSnapshot()).map(s=>({data:()=>s.data})) } : await db.collection(type).get();
+        const snap = type==='students' ? { docs: (await getStudentsSnapshot()).filter(s=>studentTabOf(s.data)===_stuTab).map(s=>({data:()=>s.data})) } : await db.collection(type).get();
         if(!snap.docs.length){ showToast('No data to export','warning'); return; }
         const rows = snap.docs.map(doc => {
             const d = doc.data();
-            if(type==='students') return [d.fullName||(d.firstName+' '+d.lastName), d.email, `Class ${d.class}`, d.board||'regular', d.mode||'online', d.phone||'', getStudentBaseFee(d, {silent:true}), d.fees?.paid||0, d.access?.locked?'Locked':'Active'];
+            if(type==='students') return [d.fullName||(d.firstName+' '+d.lastName), d.email, classLabel(rawClass(d)), d.board||d.roleData?.board||'regular', studentMode(d)||'not set', d.phone||'', d.parentPhone||d.roleData?.parentPhone||'', getStudentBaseFee(d, {silent:true}), d.fees?.paid||0, d.access?.locked?'Locked':'Active'];
             return [d.fullName||(d.firstName+' '+d.lastName), d.email, (d.subjects||[]).join(';'), d.isApproved?'Approved':'Pending'];
         });
-        const headers = type==='students' ? ['Name','Email','Class','Board','Mode','Phone','Base Fee','Paid','Access'] : ['Name','Email','Subjects','Status'];
+        const headers = type==='students' ? ['Name','Email','Class','Board','Mode','Phone','Parent Phone','Base Fee','Paid','Access'] : ['Name','Email','Subjects','Status'];
         const csv = [headers, ...rows].map(r => r.map(c => `"${(c??'').toString().replace(/"/g,'""')}"`).join(',')).join('\n');
-        const a = document.createElement('a'); a.href='data:text/csv;charset=utf-8,'+encodeURIComponent(csv); a.download=`${type}_${new Date().toISOString().slice(0,10)}.csv`; a.click();
+        const a = document.createElement('a'); a.href='data:text/csv;charset=utf-8,'+encodeURIComponent(csv); a.download=`${type==='students'?_stuTab+'_students':type}_${new Date().toISOString().slice(0,10)}.csv`; a.click();
         showToast(`${type} exported`);
     } catch(e) { console.error(e); showToast('Export failed','error'); }
 }
@@ -3483,9 +3587,56 @@ var TEMPLATE_META = {
     alert_warning: { title:'🟠 Parent alert — Warning',      when:'When you flag a student' },
     alert_meeting: { title:'🔴 Parent alert — Meeting',      when:'When you flag a student' },
     feedback:      { title:'🌟 Feedback to parent',          when:'When you give feedback' },
-    test_report:   { title:'🏆 Test report to parent',       when:'From Tests & Leaderboard' }
+    test_report:   { title:'🏆 Test report to parent',       when:'From Tests & Leaderboard' },
+    online_invite: { title:'📲 Invitation to group', when:'To online students' },
+    online_checkin:{ title:'👋 How are you?',         when:'To online students' },
+    online_info:   { title:'📢 Information',          when:'To online students' },
+    online_tips:   { title:'💡 Tips and tricks',      when:'To online students' },
+    online_offer:  { title:'🎯 Advertisement',        when:'To online students' }
 };
 var DEFAULT_TEMPLATES = {
+online_invite:
+`Hi {first} 👋
+
+This is {institute}. We have a WhatsApp group for our online students. Notes, test links and class updates are shared there.
+
+Join here: {groupLink}
+
+— {signature}`,
+online_checkin:
+`Hi {first} 👋
+
+How are you, and how is your Class {class} study going?
+
+Is any chapter giving you trouble? Reply with its name and we will help you.
+
+— {signature}`,
+online_info:
+`Hi {first},
+
+📢 *Update from {institute}*
+
+[Write your information here]
+
+Any question? Just reply to this message.
+— {signature}`,
+online_tips:
+`Hi {first} 💡
+
+*Study tip:* after you finish a chapter, close the book and write its formulas from memory. Then check what you missed and solve 10 questions on it.
+
+Free chapters and practice: https://www.mindskyra.com/free-library.html
+
+— {signature}`,
+online_offer:
+`Hi {first} 🎯
+
+*{institute}* online classes for Class {class}
+
+[Write your offer, fee and last date here]
+
+Want to join or know more? Reply YES.
+— {signature}`,
 fee_monthly:
 `Namaste {parent} 🙏
 
@@ -3690,7 +3841,7 @@ function baseVars(info){
         overdueDays: dueD ? Math.max(0, dayDiff(dueD,today)) : '',
         date: prettyDate(today),
         institute:s.institute||'Mind Skyra Institute', signature:s.signature||'Team Mind Skyra',
-        upi:s.upi||'(ask us for UPI details)', payPhone:s.payPhone||'this number'
+        upi:s.upi||'(ask us for UPI details)', payPhone:s.payPhone||'this number', groupLink:s.onlineGroupLink||''
     };
 }
 function makeItem(kind, key, info, extraVars={}, ctx={}){
@@ -3887,6 +4038,7 @@ function updateBadges(){
 }
 
 function kindChip(it){
+    if (it.kind==='online') return `<span class="stage-chip bg-blue-100 text-blue-800">${esc(TEMPLATE_META[it.key]?.title||'Online')}</span>`;
     if (it.kind==='fee')    return `<span class="stage-chip bg-amber-100 text-amber-800">${it.key==='fee_monthly'?'Monthly update':it.key==='fee_overdue'?'Overdue':'Nudge '+it.key.slice(-1)}</span>`;
     if (it.kind==='absent') return `<span class="stage-chip bg-sky-100 text-sky-800">${it.key==='absent_streak'?'Absent streak':'Absent'}</span>`;
     if (it.kind==='alert')  return `<span class="stage-chip bg-rose-100 text-rose-800">Alert · ${esc(it.key.replace('alert_',''))}</span>`;
@@ -3950,10 +4102,10 @@ function renderWaStep(){
     document.getElementById('waStepProgress').style.width = Math.round((st.i/st.items.length)*100)+'%';
     document.getElementById('waStepAvatar').textContent = (it.info.first[0]||'S').toUpperCase();
     document.getElementById('waStepName').textContent = it.info.name;
-    document.getElementById('waStepMeta').textContent = `Class ${it.info.cls||'—'} · ${BOARD_LABEL[it.info.board]||it.info.board}` + (it.info.due>0?` · Balance ₹${inr(it.info.due)}`:'');
+    document.getElementById('waStepMeta').textContent = `${classLabel(it.info.cls)} · ${BOARD_LABEL[it.info.board]||it.info.board}` + (it.info.due>0?` · Balance ₹${inr(it.info.due)}`:'');
     document.getElementById('waStepKind').innerHTML = kindChip(it).replace(/<\/?span[^>]*>/g,'');
     document.getElementById('waStepPhone').value = it.phone ? it.phone.replace(/^91(?=\d{10}$)/,'') : '';
-    document.getElementById('waStepPhoneHint').textContent = it.info.d.parentPhone ? 'Parent number' : (it.phone ? 'Student number (no parent number saved)' : 'Missing — it will be saved as parent number');
+    document.getElementById('waStepPhoneHint').textContent = it.phoneHint || (it.info.d.parentPhone ? 'Parent number' : (it.phone ? 'Student number (no parent number saved)' : 'Missing — it will be saved as parent number'));
     document.getElementById('waStepText').value = it.text;
     document.getElementById('waQuietWarn').classList.toggle('hidden', !inQuietHours());
 }
@@ -3966,7 +4118,11 @@ async function waStepSend(){
     it.text = text; const hadNoParentPhone = !it.info.d.parentPhone; it.phone = phone;
     it.done = true; _waStep.sent++;
     markSent(it,'click').catch(e=>console.error('log failed',e));
-    if (hadNoParentPhone && phone !== normPhone(it.info.d.phone)) {
+    if (it.kind==='online' && !it.hadPhone) {
+        // A number typed in for an online student is saved where it belongs.
+        const field = it.to==='parent' ? 'parentPhone' : 'phone';
+        db.collection('students').doc(it.info.id).update({[field]: phone}).then(()=>{ it.info.d[field]=phone; }).catch(()=>{});
+    } else if (it.kind!=='online' && hadNoParentPhone && phone !== normPhone(it.info.d.phone)) {
         db.collection('students').doc(it.info.id).update({parentPhone: phone}).then(()=>{ it.info.d.parentPhone=phone; }).catch(()=>{});
     }
     nextWaStep();
@@ -3984,7 +4140,7 @@ function finishWaStepper(){
     if (_waStep && _waStep.sent) showToast(`${_waStep.sent} message(s) logged as sent ✅`);
     _waStep = null;
     invalidateStudentsCache();
-    setTimeout(()=>{ quiet(refreshWaQueue(true)); if (!document.getElementById('fee-section-classwise')?.classList.contains('hidden')) renderClasswise(); if (document.getElementById('page-watch').classList.contains('active')) quiet(loadWatch()); }, 600);
+    setTimeout(()=>{ quiet(refreshWaQueue(true)); if (!document.getElementById('fee-section-classwise')?.classList.contains('hidden')) renderClasswise(); if (document.getElementById('page-watch').classList.contains('active')) quiet(loadWatch()); if (document.getElementById('page-students').classList.contains('active')) loadStudents(); }, 600);
 }
 
 async function markSent(it, channel){
@@ -3994,7 +4150,9 @@ async function markSent(it, channel){
         kind: it.kind, key: it.key, phone: it.phone||'', text: it.text||'', channel,
         sentDate: today, sentAt: ts, sentBy: currentAdmin?.uid||'system', sentByName: currentAdmin?.fullName||'Admin'
     });
-    if (it.kind==='fee') {
+    if (it.key==='online_invite') {
+        if (it.info.d.onlineGroup?.status !== 'joined') await db.collection('students').doc(it.info.id).update({'onlineGroup.status':'invited', 'onlineGroup.invitedAt':ts});
+    } else if (it.kind==='fee') {
         const f = it.info.d.fees || {};
         const u = { 'reminders.lastSentDate':today, 'reminders.lastSentAt':ts, 'reminders.lastKey':it.key, 'reminders.count':firebase.firestore.FieldValue.increment(1) };
         if (it.key==='fee_monthly') u['reminders.lastMonthlyDate'] = today;
@@ -5078,10 +5236,248 @@ function globalSearchGo(){
     if (_teachersCache.some(t=>`${t.fullName||''} ${t.email||''}`.toLowerCase().includes(lower)) && !_studentsCache.some(s=>sInfo(s).name.toLowerCase().includes(lower))) {
         navigateTo('teachers'); document.getElementById('teacherSearch').value=q; renderTeacherCards(); return;
     }
-    navigateTo('students'); document.getElementById('studentSearch').value=q; setTimeout(searchStudents, 300);
+    const hit = _studentsCache.find(x => studentTabOf(x.data)===_stuTab && studentMatches(x, q)) || _studentsCache.find(x => studentMatches(x, q));
+    document.getElementById('studentSearch').value=q;
+    if (hit) _stuTab = studentTabOf(hit.data);
+    navigateTo('students');
 }
 function openStudentFeedback(id){ openAlertModal('feedback', id); }
 function openStudentAlert(id){ openAlertModal('alert', id); }
+
+// ─────────────────────────── Online / offline students ───────────────────────────
+// Signup stores class and mode inside roleData; edits store them at the top level.
+var _stuTab     = 'offline';
+var _onClass    = 'all';
+var _onSelected = new Set();
+var _omType     = 'online_checkin';
+var _omIds      = [];
+var _onOpen     = new Set();
+
+function rawClass(d){ return String(d.class ?? d.roleData?.class ?? '').trim(); }
+function classNum(d){ const m = rawClass(d).match(/\d+/); return m ? m[0] : ''; }
+function classLabel(c){
+    const s = String(c||''), n = s.match(/\d+/);
+    if (!n) return s && s!=='N/A' ? s : 'No class';
+    return `Class ${n[0]}${/sci/i.test(s)?' Science':/com/i.test(s)?' Commerce':''}`;
+}
+function studentMode(d){ return String(d.mode || d.roleData?.mode || '').toLowerCase(); }
+// Hybrid students attend the classroom, so they stay with the offline list.
+function studentTabOf(d){ const m = studentMode(d); return m==='online' ? 'online' : (m==='offline'||m==='hybrid') ? 'offline' : 'unset'; }
+function studentMatches(s, q){
+    const d = s.data; q = String(q||'').trim().toLowerCase();
+    return !q || `${d.fullName||''} ${d.firstName||''} ${d.lastName||''} ${d.email||''} ${d.phone||''} ${d.parentPhone||d.roleData?.parentPhone||''} ${classLabel(rawClass(d))}`.toLowerCase().includes(q);
+}
+function updateStudentTabs(students){
+    const n = { offline:0, online:0, unset:0 };
+    students.forEach(s => n[studentTabOf(s.data)]++);
+    if (_stuTab==='unset' && !n.unset) _stuTab = 'offline';
+    document.getElementById('stuCntOffline').textContent = n.offline;
+    document.getElementById('stuCntOnline').textContent  = n.online;
+    document.getElementById('stuCntUnset').textContent   = n.unset;
+    document.querySelectorAll('[data-stab]').forEach(b => b.classList.toggle('active', b.dataset.stab===_stuTab));
+    document.querySelector('[data-stab="unset"]').classList.toggle('hidden', !n.unset);
+    document.getElementById('stuUnsetNote').classList.toggle('hidden', _stuTab!=='unset');
+    document.getElementById('stu-sec-online').classList.toggle('hidden', _stuTab!=='online');
+    document.getElementById('stu-sec-table').classList.toggle('hidden', _stuTab==='online');
+}
+function switchStudentTab(tab){ _stuTab = tab; loadStudents(); }
+async function setStudentMode(id, mode){
+    try {
+        await db.collection('students').doc(id).update({ mode, 'roleData.mode':mode, updatedAt:firebase.firestore.FieldValue.serverTimestamp() });
+        db.collection('users').doc(id).update({ 'roleData.mode':mode }).catch(()=>{});
+        const c = _studentsCache.find(s => s.id===id); if (c) c.data.mode = mode;
+        showToast(`Moved to ${mode} students`); loadStudents();
+    } catch(e){ console.error(e); showToast('Could not move the student: '+e.message,'error'); }
+}
+
+function studentPhones(d){ return { student:normPhone(d.phone||d.whatsapp||d.roleData?.phone||''), parent:normPhone(d.parentPhone||d.roleData?.parentPhone||'') }; }
+function onlineStudents(){ return _studentsCache.filter(s => studentTabOf(s.data)==='online'); }
+function onlineClassKey(d){ const n = classNum(d); return n==='11'||n==='12' ? n : 'other'; }
+function visibleOnline(){
+    const q = document.getElementById('studentSearch').value;
+    return onlineStudents().filter(s => (_onClass==='all' || onlineClassKey(s.data)===_onClass) && studentMatches(s, q));
+}
+function setOnlineClass(c){ _onClass = c; _onSelected.clear(); renderOnlineStudents(); }
+
+function renderOnlineStudents(){
+    const all = onlineStudents(), list = visibleOnline();
+    const count = k => all.filter(s => onlineClassKey(s.data)===k).length;
+    const joined = all.filter(s => s.data.onlineGroup?.status==='joined').length;
+    const ids = new Set(all.map(s=>s.id)); [..._onSelected].forEach(id => { if (!ids.has(id)) _onSelected.delete(id); });
+
+    document.getElementById('onStats').innerHTML = [['Class 11 online',count('11')],['Class 12 online',count('12')],['In WhatsApp group',`${joined} of ${all.length}`],['No phone number',all.filter(s=>{const p=studentPhones(s.data);return !p.student&&!p.parent;}).length]]
+        .map(([l,v]) => `<div class="card p-4"><div class="text-xs font-semibold text-gray-500">${l}</div><div class="text-2xl font-extrabold text-gray-900">${v}</div></div>`).join('');
+    const chips = [['all','All',all.length],['11','11th',count('11')],['12','12th',count('12')]];
+    if (count('other')) chips.push(['other','Other classes',count('other')]);
+    document.getElementById('onClassChips').innerHTML = chips.map(([k,l,n]) => `<button class="chip ${_onClass===k?'active':''}" onclick="setOnlineClass('${k}')">${l} (${n})</button>`).join('');
+    document.getElementById('onNotIn').textContent = all.length - joined;
+    const link = document.getElementById('onGroupLink');
+    if (document.activeElement!==link && !link.dataset.dirty) link.value = msgSettings?.onlineGroupLink || '';
+    link.oninput = () => { link.dataset.dirty = '1'; };
+
+    // Keep opened rows open when the list refreshes itself.
+    _onOpen = new Set([...document.querySelectorAll('#onlineList details[open]')].map(x => x.dataset.more));
+    const groups = [['11','Class 11'],['12','Class 12'],['other','Other classes']];
+    document.getElementById('onlineList').innerHTML = list.length ? groups.map(([k,title]) => {
+        const rows = list.filter(s => onlineClassKey(s.data)===k);
+        return rows.length ? `<h3 class="card-title mt-4 mb-2">${title} (${rows.length})</h3><div class="space-y-2">${rows.map(onlineRow).join('')}</div>` : '';
+    }).join('') : `<div class="card p-8 text-center text-gray-500">${all.length ? 'No match.' : 'No online students yet. Add one, or move them from “Not sorted”.'}</div>`;
+    updateOnlineSelection();
+}
+function onlineRow({id, data:d}){
+    const i = sInfo({id, data:d}), p = studentPhones(d), st = d.onlineGroup?.status||'';
+    const num = (label, n) => n ? `<a href="tel:+${n}" class="text-green-700">${label} ${prettyPhone(n)}</a>` : '';
+    return `<div class="q-item">
+        <input type="checkbox" class="w-4 h-4 mt-1 flex-shrink-0" data-onsel="${id}" ${_onSelected.has(id)?'checked':''} onchange="toggleOnline('${id}',this.checked)" aria-label="Select ${esc(i.name)}">
+        <div class="flex-1 min-w-0">
+            <div class="flex items-center gap-2 flex-wrap"><span class="font-semibold text-gray-900">${esc(i.name)}${i.locked?' 🔒':''}</span><span class="text-xs text-gray-500">${esc(classLabel(rawClass(d)))}</span>
+                ${st==='joined'?'<span class="stage-chip bg-green-100 text-green-800">In group</span>':st==='invited'?'<span class="stage-chip bg-amber-100 text-amber-800">Invited</span>':'<span class="stage-chip bg-gray-100 text-gray-600">Not in group</span>'}</div>
+            <div class="flex gap-x-4 gap-y-1 flex-wrap text-sm mt-1">${num('Student',p.student)}${num('Parent',p.parent)}${!p.student&&!p.parent?'<span class="text-amber-700">No number saved</span>':''}</div>
+            <div class="text-xs text-gray-500 mt-1">Paid ₹${inr(i.paid)} · ${i.base?`Due ₹${inr(i.due)}`:'No fee set'}</div>
+            <div class="flex gap-2 mt-2 flex-wrap">
+                <button onclick="openOnlineMessage(['${id}'])" class="px-3 py-1.5 rounded-lg btn-wa text-xs font-semibold">Message</button>
+                <button onclick="setGroupStatus(['${id}'],'${st==='joined'?'':'joined'}')" class="px-3 py-1.5 rounded-lg btn-soft text-xs font-semibold">${st==='joined'?'Remove group mark':'Mark in group'}</button>
+            </div>
+            <details class="mt-2" data-more="${id}" ${_onOpen.has(id)?'open':''}><summary class="text-xs text-primary cursor-pointer">Edit, fees and more</summary><div class="flex gap-1 flex-wrap mt-1">${studentActionButtons(id, i.locked)}</div></details>
+        </div></div>`;
+}
+function updateOnlineSelection(){
+    const list = visibleOnline(), n = _onSelected.size;
+    document.getElementById('onSelCount').textContent = n ? `${n} selected` : 'None selected';
+    document.getElementById('onSelAll').checked = list.length>0 && list.every(s => _onSelected.has(s.id));
+    document.getElementById('onMarkBtn').classList.toggle('hidden', !n);
+}
+function toggleOnline(id, on){ on ? _onSelected.add(id) : _onSelected.delete(id); updateOnlineSelection(); }
+function toggleAllOnline(on){ visibleOnline().forEach(s => on ? _onSelected.add(s.id) : _onSelected.delete(s.id)); renderOnlineStudents(); }
+
+// Add by hand
+function openAddOnline(){ document.querySelector('#addOnlineModal form').reset(); openModal('addOnlineModal'); }
+async function saveOnlineStudent(e){
+    e.preventDefault();
+    const form = e.target, more = e.submitter?.value==='more', v = id => document.getElementById(id).value.trim();
+    const phone = normPhone(v('aoPhone')), parentPhone = normPhone(v('aoParentPhone'));
+    if (!phone){ showToast('Enter a valid student WhatsApp number','warning'); return; }
+    if (v('aoParentPhone') && !parentPhone){ showToast('Check the parent number','warning'); return; }
+    const btns = [...form.querySelectorAll('button[type="submit"]')]; btns.forEach(b => b.disabled = true);
+    try {
+        const same = (await getStudentsSnapshot()).find(s => studentPhones(s.data).student===phone);
+        if (same && !confirm(`${sInfo(same).name} already has this number (${studentTabOf(same.data)==='unset'?'not sorted':studentTabOf(same.data)} list). Add another student with it?`)) return;
+        const cls = v('aoClass'), fullName = `${v('aoFirst')} ${v('aoLast')}`.trim(), ts = firebase.firestore.FieldValue.serverTimestamp();
+        await db.collection('students').add({
+            firstName:v('aoFirst'), lastName:v('aoLast'), fullName, displayName:fullName, email:v('aoEmail'), phone,
+            parentName:v('aoParent'), parentPhone, class:cls, stream:/sci/.test(cls)?'science':/com/.test(cls)?'commerce':'', board:v('aoBoard'), mode:'online',
+            roleData:{ class:cls, mode:'online', board:v('aoBoard'), parentPhone }, role:'student', isActive:true, status:'active',
+            addedBy:currentAdmin.uid, createdAt:ts, updatedAt:ts
+        });
+        showToast(`${fullName} added to online students`);
+        const keep = cls; form.reset(); document.getElementById('aoClass').value = keep;
+        if (more) document.getElementById('aoFirst').focus(); else closeModal('addOnlineModal');
+        invalidateStudentsCache(); _stuTab = 'online'; loadStudents();
+    } catch(err){ console.error(err); showToast('Could not add the student: '+err.message,'error'); }
+    finally { btns.forEach(b => b.disabled = false); }
+}
+
+// WhatsApp group
+async function saveGroupLink(){
+    const el = document.getElementById('onGroupLink'), link = el.value.trim();
+    if (link && !/^https:\/\/chat\.whatsapp\.com\/\S+$/.test(link)){ showToast('Paste a link that starts with https://chat.whatsapp.com/','warning'); return; }
+    try {
+        await db.collection('settings').doc('messaging').set({ onlineGroupLink:link }, { merge:true });
+        msgSettings.onlineGroupLink = link; delete el.dataset.dirty; showToast(link ? 'Group link saved' : 'Group link removed');
+    } catch(e){ showToast('Could not save the link: '+e.message,'error'); }
+}
+async function setGroupStatus(ids, status){
+    try {
+        for (let i=0; i<ids.length; i+=450){
+            const b = db.batch();
+            ids.slice(i,i+450).forEach(id => b.update(db.collection('students').doc(id), {'onlineGroup.status':status}));
+            await b.commit();
+        }
+        _studentsCache.forEach(s => { if (ids.includes(s.id)) s.data.onlineGroup = Object.assign({}, s.data.onlineGroup, {status}); });
+        renderOnlineStudents(); showToast('Group list updated');
+    } catch(e){ showToast('Could not update: '+e.message,'error'); }
+}
+async function markSelectedJoined(){ const ids = [..._onSelected]; _onSelected.clear(); await setGroupStatus(ids,'joined'); }
+function inviteNotInGroup(){
+    if (!msgSettings?.onlineGroupLink){ showToast('Save your WhatsApp group link first','warning'); document.getElementById('onGroupBox').open = true; document.getElementById('onGroupLink').focus(); return; }
+    const ids = onlineStudents().filter(s => s.data.onlineGroup?.status!=='joined').map(s => s.id);
+    if (!ids.length){ showToast('Every online student is already in the group','info'); return; }
+    openOnlineMessage(ids, 'online_invite');
+}
+function downloadOnlineContacts(){
+    const src = _onSelected.size ? onlineStudents().filter(s => _onSelected.has(s.id)) : visibleOnline();
+    const vc = t => String(t).replace(/[\\;,]/g, m => '\\'+m).replace(/[\r\n]+/g,' ');
+    const cards = src.map(s => ({ s, p:studentPhones(s.data).student || studentPhones(s.data).parent })).filter(x => x.p)
+        .map(({s,p}) => { const n = vc(`MS${classNum(s.data)} ${sInfo(s).name}`); return `BEGIN:VCARD\r\nVERSION:3.0\r\nFN:${n}\r\nN:;${n};;;\r\nTEL;TYPE=CELL:+${p}\r\nEND:VCARD`; });
+    if (!cards.length){ showToast('No numbers to save','warning'); return; }
+    const url = URL.createObjectURL(new Blob([cards.join('\r\n')+'\r\n'], {type:'text/vcard'}));
+    const a = document.createElement('a'); a.href = url; a.download = 'mindskyra-online-students.vcf'; a.click(); setTimeout(()=>URL.revokeObjectURL(url), 5000);
+    showToast(`${cards.length} contact(s) saved. Open the file to import, then search “MS” in WhatsApp`);
+}
+
+// Messages
+function openOnlineMessage(ids, type){
+    _omIds = ids || (_onSelected.size ? [..._onSelected] : visibleOnline().map(s => s.id));
+    if (!_omIds.length){ showToast('No online students to message','info'); return; }
+    pickOnlineType(type || _omType); openModal('onlineMsgModal');
+}
+function pickOnlineType(t){
+    _omType = t;
+    const types = Object.keys(TEMPLATE_META).filter(k => k.startsWith('online_')).map(k => [k, TEMPLATE_META[k].title]).concat([['online_custom','✍️ Write my own']]);
+    document.getElementById('omTypes').innerHTML = types.map(([k,l]) => `<button type="button" class="chip ${k===t?'active':''}" onclick="pickOnlineType('${k}')">${l}</button>`).join('');
+    document.getElementById('omText').value = t==='online_custom' ? 'Hi {first},\n\n' : tplText(t);
+    previewOnlineMsg();
+}
+function omStudents(){ return onlineStudents().filter(s => _omIds.includes(s.id)); }
+function omVars(s){ const info = sInfo(s), n = classNum(s.data); return Object.assign(baseVars(info), { class:n||'—' }); }
+function previewOnlineMsg(){
+    const list = omStudents();
+    document.getElementById('omWho').textContent = list.length===1 ? `To ${sInfo(list[0]).name}` : `To ${list.length} online students. Offline students are not included.`;
+    document.getElementById('omCount').textContent = list.length;
+    document.getElementById('omAppCount').textContent = list.filter(s => s.data.uid).length;
+    document.getElementById('omGroupBtn').classList.toggle('hidden', list.length<2 || _omType==='online_invite');
+    document.getElementById('omPreview').textContent = list.length ? fillTpl(document.getElementById('omText').value, omVars(list[0])) : '';
+}
+function checkedOnlineText(){
+    const t = document.getElementById('omText').value.trim();
+    if (!t){ showToast('Write a message first','warning'); return ''; }
+    if (/\[[^\]]+\]/.test(t)){ showToast('Fill in the part in [brackets] first','warning'); return ''; }
+    if (t.includes('{groupLink}') && !msgSettings?.onlineGroupLink){ showToast('Save your WhatsApp group link first','warning'); return ''; }
+    return t;
+}
+function sendOnlineWhatsApp(){
+    const tpl = checkedOnlineText(); if (!tpl) return;
+    const to = document.getElementById('omTo').value, other = to==='student' ? 'parent' : 'student';
+    const items = omStudents().map(s => {
+        const info = sInfo(s), vars = omVars(s), p = studentPhones(s.data), phone = p[to] || p[other];
+        return { uid:'on:'+s.id, kind:'online', key:_omType, info, vars, ctx:{}, to, phone, hadPhone:!!phone,
+                 phoneHint: p[to] ? (to==='student'?'Student number':'Parent number') : phone ? `No ${to} number, using ${other}'s` : `Missing. It will be saved as the ${to} number`, text:fillTpl(tpl, vars) };
+    });
+    closeModal('onlineMsgModal'); openWaStepper(items);
+}
+// One message for the whole group: WhatsApp opens its chat picker with the text ready.
+function shareOnlineToGroup(){
+    const tpl = checkedOnlineText(); if (!tpl) return;
+    const nums = [...new Set(omStudents().map(s => classNum(s.data)).filter(Boolean))].sort((a,b)=>a-b).join(' & ');
+    const text = fillTpl(tpl, Object.assign(omVars(omStudents()[0]), { first:'everyone', student:'everyone', parent:'everyone', class:nums||'—' }));
+    window.open('https://wa.me/?text='+encodeURIComponent(text), '_blank');
+    closeModal('onlineMsgModal'); showToast('Choose your group in WhatsApp and press Send','info');
+}
+async function sendOnlineInApp(){
+    const tpl = checkedOnlineText(); if (!tpl) return;
+    const list = omStudents().filter(s => s.data.uid);
+    if (!list.length){ showToast('None of these students has an app login yet','info'); return; }
+    if (!confirm(`Send this to ${list.length} student(s) in the MindSkyra app?`)) return;
+    const title = _omType==='online_custom' ? 'Message from MindSkyra' : TEMPLATE_META[_omType].title;
+    try {
+        for (let i=0; i<list.length; i+=450){
+            const b = db.batch();
+            list.slice(i,i+450).forEach(s => b.set(db.collection('notifications').doc(), { userId:s.data.uid, title, message:fillTpl(tpl, omVars(s)).replace(/\*/g,''), type:'announcement', read:false, createdAt:firebase.firestore.FieldValue.serverTimestamp() }));
+            await b.commit();
+        }
+        closeModal('onlineMsgModal'); showToast(`Sent to ${list.length} student(s) in the app`);
+    } catch(e){ console.error(e); showToast('Could not send: '+e.message,'error'); }
+}
 
 // ─────────────────────────── Permission doctor ───────────────────────────
 // Reads 1 doc from every collection the panel uses and shows a banner naming
