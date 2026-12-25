@@ -234,7 +234,7 @@
         .on-btn-wa { background:#0F7A3D; color:white; } .on-btn-wa:hover { background:#0B6331; }
         .on-btn-ink { background:#1E1B4B; color:white; } .on-btn-ink:hover { background:#2E2A6B; }
         .on-btn-line { background:white; color:#1E1B4B; border-color:#D5D3E3; } .on-btn-line:hover { background:#F5F3FF; }
-        .on-btn:focus-visible, .on-num:focus-visible, .on-icon:focus-visible, .on-seg button:focus-visible { outline:3px solid #8B5CF6; outline-offset:2px; }
+        .on-btn:focus-visible, .on-num:focus-visible, .on-wa:focus-visible, .on-icon:focus-visible, .on-seg button:focus-visible { outline:3px solid #8B5CF6; outline-offset:2px; }
         .on-group { font-size:1.05rem; font-weight:700; color:#1E1B4B; margin:1.4rem 0 0.6rem; }
         .on-list { background:white; border:1px solid #E4E2EF; border-radius:1.1rem; overflow:hidden; }
         .on-row { padding:1rem 1.1rem; display:grid; gap:0.85rem; }
@@ -247,13 +247,14 @@
         .on-contact { display:flex; align-items:center; gap:0.5rem; min-width:0; }
         .on-num { flex:1; min-width:0; min-height:44px; display:flex; align-items:center; gap:0.6rem; text-align:left; border-radius:0.7rem; padding:0.35rem 0.6rem; background:#F1FAF4; color:#0B5A2D; }
         .on-num:hover { background:#DFF4E6; }
-        .on-num svg { width:21px; height:21px; flex-shrink:0; }
+        .on-wa { min-height:44px; flex-shrink:0; display:flex; align-items:center; gap:0.35rem; padding:0 0.75rem; border-radius:0.7rem; background:#0F7A3D; color:white; font-size:0.85rem; font-weight:600; }
+        .on-wa:hover { background:#0B6331; } .on-wa svg { width:18px; height:18px; }
         .on-num span { display:block; font-size:0.74rem; color:#4B5F53; } .on-num b { display:block; font-size:0.93rem; font-weight:600; white-space:nowrap; font-variant-numeric:tabular-nums; }
         .on-none { flex:1; min-height:44px; display:flex; align-items:center; padding:0 0.6rem; font-size:0.84rem; color:#6B6880; background:#F7F7FA; border-radius:0.7rem; }
         .on-icon { width:44px; height:44px; flex-shrink:0; border-radius:0.7rem; display:flex; align-items:center; justify-content:center; color:#1E1B4B; border:1px solid #E4E2EF; background:white; }
         .on-icon:hover { background:#F5F3FF; } .on-icon svg { width:19px; height:19px; }
         .on-more summary { cursor:pointer; font-size:0.84rem; font-weight:600; color:#5B21B6; padding:0.3rem 0; }
-        @media(min-width:1180px){ .on-row { grid-template-columns:minmax(210px,1.2fr) minmax(230px,1fr) minmax(230px,1fr); align-items:center; } .on-more { grid-column:1 / -1; padding-left:56px; margin-top:-0.6rem; } }
+        @media(min-width:1240px){ .on-row { grid-template-columns:minmax(170px,1fr) minmax(320px,1fr) minmax(320px,1fr); align-items:center; } .on-more { grid-column:1 / -1; padding-left:56px; margin-top:-0.6rem; } }
         .on-seg { display:flex; background:#EFEDF7; border-radius:0.75rem; padding:4px; }
         .on-seg button { flex:1; min-height:40px; border-radius:0.55rem; font-size:0.9rem; font-weight:600; color:#4A4763; } .on-seg button.on { background:white; color:#1E1B4B; box-shadow:0 1px 3px rgba(30,27,75,0.18); }
         .on-seg button:disabled { opacity:0.45; }
@@ -5224,7 +5225,7 @@ function updateStudentTabs(students){
     document.querySelectorAll('[data-stab]').forEach(b => b.classList.toggle('active', b.dataset.stab===_stuTab));
     document.querySelector('[data-stab="unset"]').classList.toggle('hidden', !n.unset);
     document.getElementById('stuUnsetNote').classList.toggle('hidden', _stuTab!=='unset');
-    document.getElementById('stuHint').textContent = _stuTab==='online' ? 'Tap a number to send a WhatsApp message.' : '✏️ edit · 🎁 offer · 💳 collect · 💬 feedback · ⚠️ flag · 🔒 lock';
+    document.getElementById('stuHint').textContent = _stuTab==='online' ? 'Tap WhatsApp to open the chat. Tap the number for ready messages.' : '✏️ edit · 🎁 offer · 💳 collect · 💬 feedback · ⚠️ flag · 🔒 lock';
     document.getElementById('stu-sec-online').classList.toggle('hidden', _stuTab!=='online');
     document.getElementById('stu-sec-table').classList.toggle('hidden', _stuTab==='online');
 }
@@ -5266,7 +5267,7 @@ function onlineRow({id, data:d}){
     const i = sInfo({id, data:d}), p = studentPhones(d), done = omDone().some(x => x.split('|')[1]===id);
     const wa = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 20l1.2-3.8A8.4 8.4 0 1 1 8.300 19L4 20z"/><path stroke-linecap="round" d="M9 11h6M9 14h4"/></svg>';
     const call = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path stroke-linejoin="round" d="M5 4h4l1.500 4.500-2.200 1.600a12 12 0 0 0 5.600 5.600l1.600-2.200L20 15v4a1.500 1.500 0 0 1-1.600 1.500A15.500 15.500 0 0 1 3.500 5.600 1.500 1.500 0 0 1 5 4z"/></svg>';
-    const contact = (to, label, n) => n ? `<div class="on-contact"><button class="on-num" onclick="openOnlineMsg('${id}','${to}')" aria-label="WhatsApp ${label} of ${esc(i.name)}">${wa}<div class="min-w-0"><span>${label}</span><b>${prettyPhone(n)}</b></div></button><a class="on-icon" href="tel:+${n}" aria-label="Call ${label} of ${esc(i.name)}">${call}</a></div>`
+    const contact = (to, label, n) => n ? `<div class="on-contact"><button class="on-num" onclick="openOnlineMsg('${id}','${to}')" aria-label="Ready messages for ${label} of ${esc(i.name)}"><div class="min-w-0"><span class="truncate">${label}</span><b>${prettyPhone(n).replace(/^\+91 /,'')}</b></div></button><a class="on-wa" href="https://wa.me/${n}" target="_blank" rel="noopener" aria-label="Open WhatsApp chat with ${label} of ${esc(i.name)}">${wa}WhatsApp</a><a class="on-icon" href="tel:+${n}" aria-label="Call ${label} of ${esc(i.name)}">${call}</a></div>`
         : `<div class="on-contact"><div class="on-none">No ${to} number</div></div>`;
     const initials = i.name.split(/\s+/).slice(0,2).map(w => w[0]||'').join('').toUpperCase();
     return `<div class="on-row">
@@ -5297,7 +5298,7 @@ var MORNING_LINES = [
 ];
 var _lineStep = 0;
 var _om = null;   // { bulk, ids, i, to, type }
-var OM_TYPES = [['morning','Good morning'],['prep','How is preparation?'],['help','Need any help?'],['exam','Exam reminder'],['own','Write my own']];
+var OM_TYPES = [['morning','Good morning'],['prep','How is preparation?'],['help','Need any help?'],['doubt','Any doubts?'],['talk','Talk to us'],['exam','Exam reminder'],['own','Write my own']];
 
 function morningLine(){ const day = Math.floor((Date.now() - new Date().getTimezoneOffset()*60000)/86400000); return MORNING_LINES[(day+_lineStep) % MORNING_LINES.length]; }
 function nextMorningLine(){ _lineStep++; document.getElementById('onLine').textContent = morningLine(); }
@@ -5316,6 +5317,12 @@ function omTemplate(type, to){
     if (type==='help') return parent
         ? `Namaste {name} 🙏\n\nDo you or {student} need any help with studies, notes or tests? Just reply here and we will guide you.\n\n${sign}`
         : `Hi {name} 👋\n\nDo you need any help with a doubt, notes or tests? Just reply here and we will help you.\n\n${sign}`;
+    if (type==='doubt') return parent
+        ? `Namaste {name} 🙏\n\nDoes {student} have a doubt in any subject or chapter? Please ask {student} to send us the question or a photo of it here. We will explain it.\n\n${sign}`
+        : `Hi {name} 👋\n\nDo you have a doubt in any subject or chapter? Send the question or a photo of it here. No doubt is too small, and we will explain it to you.\n\n${sign}`;
+    if (type==='talk') return parent
+        ? `Namaste {name} 🙏\n\nIf there is anything you want to discuss about {student}, such as studies, exams, progress or anything else, you can talk to us. Reply here, or tell us a good time to call.\n\n${sign}`
+        : `Hi {name} 👋\n\nIf there is anything you want to discuss, such as studies, exams, your timetable or anything else, you can talk to us. Reply here, or tell us a good time to call.\n\n${sign}`;
     if (type==='exam') return parent
         ? `Namaste {name} 🙏\n\n📅 *Exam reminder*\n{student}'s *${exam}* is on *${date}*.\n\nPlease help {student} revise and sleep well the night before. We wish {student} all the best!\n\n${sign}`
         : `Hi {name} 👋\n\n📅 *Exam reminder*\nYour *${exam}* is on *${date}*.\n\nRevise your formulas, solve a few questions and sleep well the night before. All the best!\n\n${sign}`;
