@@ -113,7 +113,7 @@ footer{{text-align:center;color:var(--mut);font-size:13.5px;padding:24px}}
  <section class="card"><h2>Frequently asked questions</h2>{faq}</section>
 </main>
 <footer>© MindSkyra Institute · <a href="/">mindskyra.com</a> · <a href="/free-library.html">Free study library</a> · <a href="/jee.html">JEE Main guide</a></footer>
-</body></html>'''
+<script src="/visitors.js" async></script></body></html>'''
     open(os.path.join(ROOT, "jee-main", "index.html"), "w").write(page)
     print("hub /jee-main/ written;", dict(yrs))
 

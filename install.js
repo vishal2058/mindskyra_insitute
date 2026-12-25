@@ -1,5 +1,6 @@
 /* MindSkyra – "Install app" button + service worker registration (shared by all public pages) */
 (function () {
+  var v = document.createElement('script'); v.src = '/visitors.js'; v.async = true; document.head.appendChild(v);
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); });
   }

@@ -917,6 +917,13 @@
                         <div class="min-w-0"><div class="stat-val" id="pendingApprovals">0</div><div class="stat-lbl">Pending Admissions</div></div></div>
                 </div>
 
+                <div class="grid grid-cols-2 gap-4 mb-5">
+                    <button class="card stat text-left" onclick="openOnlineStudents()"><div class="stat-ico bg-blue-50 text-blue-600"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 5h16v11H4zM2 20h20"/></svg></div>
+                        <div class="min-w-0"><div class="stat-val" id="ovOnline">0</div><div class="stat-lbl">Online Students</div><div class="text-xs text-gray-500 mt-1" id="ovOnlineSplit"></div></div></button>
+                    <div class="card stat"><div class="stat-ico bg-green-50 text-green-600"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div>
+                        <div class="min-w-0"><div class="stat-val" id="ovVisitors">–</div><div class="stat-lbl">On Website Now</div><div class="text-xs text-gray-500 mt-1" style="overflow-wrap:anywhere" id="ovVisitorPages"></div></div></div>
+                </div>
+
                 <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 mb-5">
                     <div class="card p-5">
                         <div class="flex items-center justify-between mb-3"><h3 class="card-title">Student Overview</h3><button onclick="navigateTo('students')" class="text-xs font-semibold text-primary">View All →</button></div>
@@ -5045,6 +5052,9 @@ async function loadOverviewExtras(students){
     const a1 = active/t*100, a2 = a1 + inactive/t*100;
     document.getElementById('studentDonut').style.background = infos.length ? `conic-gradient(#10B981 0 ${a1}%, #FBBF24 ${a1}% ${a2}%, #EF4444 ${a2}% 100%)` : 'conic-gradient(#E5E7EB 0 100%)';
     document.getElementById('donutTotal').textContent = infos.length;
+    const online = students.filter(s => studentTabOf(s.data)==='online'), inCls = c => online.filter(s => classNum(s.data)===c).length;
+    document.getElementById('ovOnline').textContent = online.length;
+    document.getElementById('ovOnlineSplit').textContent = `11th: ${inCls('11')} · 12th: ${inCls('12')}`;
     document.getElementById('donutActive').textContent = active; document.getElementById('donutInactive').textContent = inactive; document.getElementById('donutLocked').textContent = locked;
     document.getElementById('studentsActiveChip').textContent = `${active} active`;
     const net = infos.reduce((s,i)=>s+i.net,0), paid = infos.reduce((s,i)=>s+Math.min(i.paid,i.net),0), due = infos.reduce((s,i)=>s+i.due,0);
@@ -5097,7 +5107,7 @@ function onPageEnter(page){
 }
 function quiet(p){ if (p && p.catch) p.catch(e => console.warn('['+(e.code||'error')+']', e.message)); }
 function onPageEnterInner(page){
-    if (page==='overview') renderGreeting();
+    if (page==='overview') { renderGreeting(); loadVisitors(); }
     if (page==='teachers') quiet(loadTeachers());
     if (page==='attendance') { quiet(getStudentsSnapshot().then(initAttendanceUi)); }
     if (page==='watch') quiet(loadWatch());
@@ -5199,6 +5209,24 @@ function onlineRow({id, data:d}){
             <details class="mt-2" data-more="${id}" ${_onOpen.has(id)?'open':''}><summary class="text-xs text-primary cursor-pointer">Edit, fees and more</summary><div class="flex gap-1 flex-wrap mt-1">${studentActionButtons(id, i.locked)}</div></details>
         </div></div>`;
 }
+// ─────────────────────────── People on the website now ───────────────────────────
+// visitors.js on every page saves "seen" each 2 minutes; seen in the last 3 minutes = here now.
+function openOnlineStudents(){ _stuTab = 'online'; navigateTo('students'); }
+async function loadVisitors(){
+    const n = document.getElementById('ovVisitors'), p = document.getElementById('ovVisitorPages');
+    try {
+        const snap = await db.collection('webVisitors').where('seen','>', new Date(Date.now()-180000)).limit(200).get({source:'server'});
+        const pages = {};
+        snap.docs.forEach(d => { const x = d.data().page||'/'; pages[x] = (pages[x]||0)+1; });
+        n.textContent = snap.size>=200 ? '200+' : snap.size;
+        p.textContent = Object.entries(pages).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([x,c]) => `${x==='/'||x==='/index.html'?'Home page':x.replace(/^\/|\.html$|\/$/g,'')} (${c})`).join(', ') || 'Nobody right now';
+    } catch(e){
+        n.textContent = '–';
+        p.textContent = e.code==='permission-denied' ? 'Needs one Firebase setting' : 'Could not load';
+    }
+}
+setInterval(() => { if (currentAdmin && !document.hidden && document.getElementById('page-overview').classList.contains('active')) loadVisitors(); }, 30000);
+
 // ─────────────────────────── Permission doctor ───────────────────────────
 // Reads 1 doc from every collection the panel uses and shows a banner naming
 // exactly which ones the Firestore rules block, instead of 20 console errors.
@@ -5224,6 +5252,7 @@ async function checkPermissions(){
 
 async function initExtras(){
     quiet(checkPermissions());
+    loadVisitors();
     renderGreeting();
     initAttendanceUi();
     await loadMsgSettings().catch(()=>{});
