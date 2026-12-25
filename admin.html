@@ -224,6 +224,41 @@
         .lock-toggle-btn:hover { background:rgba(0,0,0,0.08); }
         .skeleton-row td { padding:1rem 1.5rem; }
 
+        /* ONLINE STUDENTS */
+        .on-morning { background:#FFF3CF; color:#2B2250; border-radius:1.1rem; padding:1.15rem 1.25rem; margin-bottom:1.25rem; display:flex; gap:1rem; align-items:center; justify-content:space-between; flex-wrap:wrap; }
+        .on-morning-text { flex:1 1 300px; min-width:0; }
+        .on-morning h3 { font-size:0.85rem; font-weight:600; color:#6B5312; }
+        .on-morning p { font-size:1.2rem; line-height:1.4; font-weight:700; margin-top:0.25rem; max-width:34em; text-wrap:balance; }
+        .on-morning-act { display:flex; gap:0.5rem; flex-wrap:wrap; }
+        .on-btn { min-height:44px; padding:0.6rem 1.1rem; border-radius:0.7rem; font-size:0.9rem; font-weight:600; border:1px solid transparent; }
+        .on-btn-wa { background:#0F7A3D; color:white; } .on-btn-wa:hover { background:#0B6331; }
+        .on-btn-ink { background:#1E1B4B; color:white; } .on-btn-ink:hover { background:#2E2A6B; }
+        .on-btn-line { background:white; color:#1E1B4B; border-color:#D5D3E3; } .on-btn-line:hover { background:#F5F3FF; }
+        .on-btn:focus-visible, .on-num:focus-visible, .on-icon:focus-visible, .on-seg button:focus-visible { outline:3px solid #8B5CF6; outline-offset:2px; }
+        .on-group { font-size:1.05rem; font-weight:700; color:#1E1B4B; margin:1.4rem 0 0.6rem; }
+        .on-list { background:white; border:1px solid #E4E2EF; border-radius:1.1rem; overflow:hidden; }
+        .on-row { padding:1rem 1.1rem; display:grid; gap:0.85rem; }
+        .on-row + .on-row { border-top:1px solid #ECEAF4; }
+        .on-who { display:flex; gap:0.8rem; align-items:center; min-width:0; }
+        .on-av { width:44px; height:44px; border-radius:50%; flex-shrink:0; display:flex; align-items:center; justify-content:center; font-weight:700; background:#EDE9FE; color:#4C1D95; }
+        .on-av.c12 { background:#D8F0EE; color:#0B4F4A; }
+        .on-name { font-size:1.02rem; font-weight:700; color:#17143A; overflow-wrap:anywhere; }
+        .on-meta { font-size:0.82rem; color:#5B5873; }
+        .on-contact { display:flex; align-items:center; gap:0.5rem; min-width:0; }
+        .on-num { flex:1; min-width:0; min-height:44px; display:flex; align-items:center; gap:0.6rem; text-align:left; border-radius:0.7rem; padding:0.35rem 0.6rem; background:#F1FAF4; color:#0B5A2D; }
+        .on-num:hover { background:#DFF4E6; }
+        .on-num svg { width:21px; height:21px; flex-shrink:0; }
+        .on-num span { display:block; font-size:0.74rem; color:#4B5F53; } .on-num b { display:block; font-size:0.93rem; font-weight:600; white-space:nowrap; font-variant-numeric:tabular-nums; }
+        .on-none { flex:1; min-height:44px; display:flex; align-items:center; padding:0 0.6rem; font-size:0.84rem; color:#6B6880; background:#F7F7FA; border-radius:0.7rem; }
+        .on-icon { width:44px; height:44px; flex-shrink:0; border-radius:0.7rem; display:flex; align-items:center; justify-content:center; color:#1E1B4B; border:1px solid #E4E2EF; background:white; }
+        .on-icon:hover { background:#F5F3FF; } .on-icon svg { width:19px; height:19px; }
+        .on-more summary { cursor:pointer; font-size:0.84rem; font-weight:600; color:#5B21B6; padding:0.3rem 0; }
+        @media(min-width:1180px){ .on-row { grid-template-columns:minmax(210px,1.2fr) minmax(230px,1fr) minmax(230px,1fr); align-items:center; } .on-more { grid-column:1 / -1; padding-left:56px; margin-top:-0.6rem; } }
+        .on-seg { display:flex; background:#EFEDF7; border-radius:0.75rem; padding:4px; }
+        .on-seg button { flex:1; min-height:40px; border-radius:0.55rem; font-size:0.9rem; font-weight:600; color:#4A4763; } .on-seg button.on { background:white; color:#1E1B4B; box-shadow:0 1px 3px rgba(30,27,75,0.18); }
+        .on-seg button:disabled { opacity:0.45; }
+        .on-bubble { width:100%; background:#E7FFDB; border:1px solid #BFE5AE; border-radius:0.8rem; padding:0.85rem 1rem; font-size:0.95rem; line-height:1.5; color:#111B21; resize:vertical; }
+
         /* WHATSAPP / QUEUE */
         .q-item { display:flex; gap:0.85rem; align-items:flex-start; padding:0.85rem 1rem; border:1px solid #EEF0F6; border-radius:0.9rem; background:white; }
         .q-item.done { opacity:0.55; }
@@ -265,6 +300,28 @@
             <button onclick="approvePayment()" class="flex-1 py-3 bg-green-600 text-white rounded-lg hover:bg-green-700 font-semibold">✅ Approve</button>
             <button onclick="rejectPayment()" class="flex-1 py-3 bg-red-600 text-white rounded-lg hover:bg-red-700 font-semibold">❌ Reject</button>
         </div>
+    </div>
+</div>
+
+<!-- ══════════════════ MESSAGE ONLINE STUDENTS ══════════════════ -->
+<div id="onMsgModal" class="modal">
+    <div class="modal-content" style="max-width:520px">
+        <div class="flex items-start justify-between gap-3 mb-4">
+            <div class="min-w-0"><h3 class="text-lg font-bold text-gray-900" id="omTitle" style="overflow-wrap:anywhere"></h3><p class="text-sm text-gray-600" id="omSub"></p></div>
+            <button onclick="closeOnlineMsg()" class="on-icon" aria-label="Close"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg></button>
+        </div>
+        <div class="on-seg mb-3" role="group" aria-label="Send to"><button id="omToStudent" onclick="setOmTo('student')">Student</button><button id="omToParent" onclick="setOmTo('parent')">Parent</button></div>
+        <div class="flex gap-2 flex-wrap mb-3" id="omTypes"></div>
+        <div id="omExam" class="hidden grid grid-cols-2 gap-3 mb-3">
+            <div><label class="lbl" for="omExamName">Exam name</label><input id="omExamName" class="inp" placeholder="Physics unit test" oninput="fillOmText()"></div>
+            <div><label class="lbl" for="omExamDate">Exam date</label><input id="omExamDate" type="date" class="inp" onchange="fillOmText()"></div>
+        </div>
+        <label class="lbl" for="omText">Message</label>
+        <textarea id="omText" rows="9" class="on-bubble"></textarea>
+        <p class="text-xs text-gray-600 mt-1 hidden" id="omHint">{name} changes to each person's name by itself.</p>
+        <button id="omSend" onclick="sendOnlineMsg()" class="on-btn on-btn-wa w-full mt-4"></button>
+        <div class="flex gap-2 mt-2" id="omBulk"><button onclick="skipOnlineMsg()" class="on-btn on-btn-line flex-1">Skip this one</button><button onclick="postOnlineGroup()" class="on-btn on-btn-line flex-1">Post in a group</button></div>
+        <p class="text-xs text-gray-600 mt-3">WhatsApp opens with the message ready. Press Send there.</p>
     </div>
 </div>
 
@@ -1008,9 +1065,16 @@
 
                 <!-- Online students: kept fully apart from the classroom list -->
                 <div id="stu-sec-online" class="hidden">
-                    <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-4" id="onStats"></div>
+                    <section class="on-morning">
+                        <div class="on-morning-text"><h3>Good morning message for today</h3><p id="onLine"></p></div>
+                        <div class="on-morning-act">
+                            <button class="on-btn on-btn-wa" onclick="openOnlineMsg(null,'student','morning')">Send to all</button>
+                            <button class="on-btn on-btn-line" onclick="nextMorningLine()">Change line</button>
+                        </div>
+                    </section>
                     <div class="flex items-center justify-between gap-3 mb-3 flex-wrap">
                         <div class="flex gap-2 flex-wrap" id="onClassChips"></div>
+                        <button class="on-btn on-btn-ink" onclick="openOnlineMsg(null,'student','exam')">Send exam reminder</button>
                     </div>
                     <div id="onlineList"></div>
                 </div>
@@ -5160,6 +5224,7 @@ function updateStudentTabs(students){
     document.querySelectorAll('[data-stab]').forEach(b => b.classList.toggle('active', b.dataset.stab===_stuTab));
     document.querySelector('[data-stab="unset"]').classList.toggle('hidden', !n.unset);
     document.getElementById('stuUnsetNote').classList.toggle('hidden', _stuTab!=='unset');
+    document.getElementById('stuHint').textContent = _stuTab==='online' ? 'Tap a number to send a WhatsApp message.' : '✏️ edit · 🎁 offer · 💳 collect · 💬 feedback · ⚠️ flag · 🔒 lock';
     document.getElementById('stu-sec-online').classList.toggle('hidden', _stuTab!=='online');
     document.getElementById('stu-sec-table').classList.toggle('hidden', _stuTab==='online');
 }
@@ -5185,8 +5250,7 @@ function setOnlineClass(c){ _onClass = c; renderOnlineStudents(); }
 function renderOnlineStudents(){
     const all = onlineStudents(), list = visibleOnline();
     const count = k => all.filter(s => onlineClassKey(s.data)===k).length;
-    document.getElementById('onStats').innerHTML = [['Class 11 online',count('11')],['Class 12 online',count('12')],['All online',all.length],['No phone number',all.filter(s=>{const p=studentPhones(s.data);return !p.student&&!p.parent;}).length]]
-        .map(([l,v]) => `<div class="card p-4"><div class="text-xs font-semibold text-gray-500">${l}</div><div class="text-2xl font-extrabold text-gray-900">${v}</div></div>`).join('');
+    document.getElementById('onLine').textContent = morningLine();
     const chips = [['all','All',all.length],['11','11th',count('11')],['12','12th',count('12')]];
     if (count('other')) chips.push(['other','Other classes',count('other')]);
     document.getElementById('onClassChips').innerHTML = chips.map(([k,l,n]) => `<button class="chip ${_onClass===k?'active':''}" onclick="setOnlineClass('${k}')">${l} (${n})</button>`).join('');
@@ -5195,20 +5259,129 @@ function renderOnlineStudents(){
     const groups = [['11','Class 11'],['12','Class 12'],['other','Other classes']];
     document.getElementById('onlineList').innerHTML = list.length ? groups.map(([k,title]) => {
         const rows = list.filter(s => onlineClassKey(s.data)===k);
-        return rows.length ? `<h3 class="card-title mt-4 mb-2">${title} (${rows.length})</h3><div class="space-y-2">${rows.map(onlineRow).join('')}</div>` : '';
+        return rows.length ? `<h3 class="on-group">${title}, ${rows.length} student${rows.length===1?'':'s'}</h3><div class="on-list">${rows.map(onlineRow).join('')}</div>` : '';
     }).join('') : `<div class="card p-8 text-center text-gray-500">${all.length ? 'No match.' : 'No online students yet.'}</div>`;
 }
 function onlineRow({id, data:d}){
-    const i = sInfo({id, data:d}), p = studentPhones(d);
-    const num = (label, n) => n ? `<a href="tel:+${n}" class="text-green-700">${label} ${prettyPhone(n)}</a>` : '';
-    return `<div class="q-item">
-        <div class="flex-1 min-w-0">
-            <div class="flex items-center gap-2 flex-wrap"><span class="font-semibold text-gray-900">${esc(i.name)}${i.locked?' 🔒':''}</span><span class="text-xs text-gray-500">${esc(classLabel(rawClass(d)))}</span></div>
-            <div class="flex gap-x-4 gap-y-1 flex-wrap text-sm mt-1">${num('Student',p.student)}${num('Parent',p.parent)}${!p.student&&!p.parent?'<span class="text-amber-700">No number saved</span>':''}</div>
-            <div class="text-xs text-gray-500 mt-1">Paid ₹${inr(i.paid)} · ${i.base?`Due ₹${inr(i.due)}`:'No fee set'}</div>
-            <details class="mt-2" data-more="${id}" ${_onOpen.has(id)?'open':''}><summary class="text-xs text-primary cursor-pointer">Edit, fees and more</summary><div class="flex gap-1 flex-wrap mt-1">${studentActionButtons(id, i.locked)}</div></details>
-        </div></div>`;
+    const i = sInfo({id, data:d}), p = studentPhones(d), done = omDone().some(x => x.split('|')[1]===id);
+    const wa = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 20l1.2-3.8A8.4 8.4 0 1 1 8.300 19L4 20z"/><path stroke-linecap="round" d="M9 11h6M9 14h4"/></svg>';
+    const call = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path stroke-linejoin="round" d="M5 4h4l1.500 4.500-2.200 1.600a12 12 0 0 0 5.600 5.600l1.600-2.200L20 15v4a1.500 1.500 0 0 1-1.600 1.500A15.500 15.500 0 0 1 3.500 5.600 1.500 1.500 0 0 1 5 4z"/></svg>';
+    const contact = (to, label, n) => n ? `<div class="on-contact"><button class="on-num" onclick="openOnlineMsg('${id}','${to}')" aria-label="WhatsApp ${label} of ${esc(i.name)}">${wa}<div class="min-w-0"><span>${label}</span><b>${prettyPhone(n)}</b></div></button><a class="on-icon" href="tel:+${n}" aria-label="Call ${label} of ${esc(i.name)}">${call}</a></div>`
+        : `<div class="on-contact"><div class="on-none">No ${to} number</div></div>`;
+    const initials = i.name.split(/\s+/).slice(0,2).map(w => w[0]||'').join('').toUpperCase();
+    return `<div class="on-row">
+        <div class="on-who"><div class="on-av c${classNum(d)}">${esc(initials)}</div><div class="min-w-0"><div class="on-name">${esc(i.name)}${i.locked?' 🔒':''}</div><div class="on-meta">${esc(classLabel(rawClass(d)))}${done?', messaged today':''}</div></div></div>
+        ${contact('parent', d.parentName ? 'Parent, '+esc(d.parentName) : 'Parent', p.parent)}
+        ${contact('student','Student',p.student)}
+        <details class="on-more" data-more="${id}" ${_onOpen.has(id)?'open':''}><summary>Edit, fees and more</summary><div class="on-meta">Paid ₹${inr(i.paid)}, ${i.base?`due ₹${inr(i.due)}`:'no fee set'}</div><div class="flex gap-1 flex-wrap mt-1">${studentActionButtons(id, i.locked)}</div></details>
+    </div>`;
 }
+// ─────────────────────────── WhatsApp messages to online students ───────────────────────────
+// Only opens WhatsApp with the text ready. Nothing is written to the database;
+// "messaged today" is remembered on this device only.
+var MORNING_LINES = [
+    'Small steps every day become big results.',
+    'One chapter done well today is one less worry tomorrow.',
+    'You do not have to be perfect. You only have to begin.',
+    'Hard questions today make the exam feel easy.',
+    'Your effort today is preparing your result.',
+    'Trust your preparation and take it one question at a time.',
+    'Every mistake you correct today is a mark saved in the exam.',
+    'A calm mind and a clear plan can finish any syllabus.',
+    'Study a little more than yesterday. That is enough.',
+    'Do the difficult topic first. The day gets lighter after it.',
+    'Your dream is worth one more hour of focus.',
+    'Progress counts, even when it feels slow.',
+    'Revise once more. Confidence comes from practice.',
+    'Today is a new chance to understand what was hard yesterday.'
+];
+var _lineStep = 0;
+var _om = null;   // { bulk, ids, i, to, type }
+var OM_TYPES = [['morning','Good morning'],['prep','How is preparation?'],['help','Need any help?'],['exam','Exam reminder'],['own','Write my own']];
+
+function morningLine(){ const day = Math.floor((Date.now() - new Date().getTimezoneOffset()*60000)/86400000); return MORNING_LINES[(day+_lineStep) % MORNING_LINES.length]; }
+function nextMorningLine(){ _lineStep++; document.getElementById('onLine').textContent = morningLine(); }
+function omDone(){ try { const o = JSON.parse(localStorage.getItem('msk-online-sent')||'{}'); return o.day===ymd() && Array.isArray(o.list) ? o.list : []; } catch(e){ return []; } }
+function omMark(key){ try { localStorage.setItem('msk-online-sent', JSON.stringify({ day:ymd(), list:[...new Set([...omDone(), key])] })); } catch(e){} }
+function omStudent(id){ return _studentsCache.find(s => s.id===id); }
+function omTemplate(type, to){
+    const sign = `— ${(msgSettings||DEFAULT_MSG_SETTINGS).signature||'Team Mind Skyra'}`, parent = to==='parent';
+    const exam = document.getElementById('omExamName').value.trim() || '[exam name]', dv = document.getElementById('omExamDate').value, date = dv ? prettyDate(dv) : '[exam date]';
+    if (type==='morning') return parent
+        ? `Good morning {name} ☀️\n\n*${morningLine()}*\n\nHow is {student}'s preparation going? We hope it is going well. All the best to {student} for today!\n\n${sign}`
+        : `Good morning {name} ☀️\n\n*${morningLine()}*\n\nHow is your preparation going? Hope it is going well. All the best for today!\n\n${sign}`;
+    if (type==='prep') return parent
+        ? `Namaste {name} 🙏\n\nHow is {student}'s preparation going at home? If any subject feels difficult, please tell us and we will help.\n\n${sign}`
+        : `Hi {name} 👋\n\nHow is your preparation going? Which chapter are you studying now? Tell us if any topic feels difficult.\n\n${sign}`;
+    if (type==='help') return parent
+        ? `Namaste {name} 🙏\n\nDo you or {student} need any help with studies, notes or tests? Just reply here and we will guide you.\n\n${sign}`
+        : `Hi {name} 👋\n\nDo you need any help with a doubt, notes or tests? Just reply here and we will help you.\n\n${sign}`;
+    if (type==='exam') return parent
+        ? `Namaste {name} 🙏\n\n📅 *Exam reminder*\n{student}'s *${exam}* is on *${date}*.\n\nPlease help {student} revise and sleep well the night before. We wish {student} all the best!\n\n${sign}`
+        : `Hi {name} 👋\n\n📅 *Exam reminder*\nYour *${exam}* is on *${date}*.\n\nRevise your formulas, solve a few questions and sleep well the night before. All the best!\n\n${sign}`;
+    return `${parent?'Namaste {name} 🙏':'Hi {name} 👋'}\n\n\n\n${sign}`;
+}
+function omFill(text, s, to){ const i = sInfo(s); return text.replace(/\{name\}/g, () => to==='parent' ? i.parent : i.first).replace(/\{student\}/g, () => i.first); }
+
+// id = one student, or null = everyone in the list on screen
+function openOnlineMsg(id, to, type){
+    const ids = id ? [id] : visibleOnline().map(s => s.id);
+    if (!ids.length){ showToast('No online students in this list','info'); return; }
+    _om = { bulk:!id, all:ids, ids, i:0, to, type:type||'morning' };
+    document.getElementById('omTypes').innerHTML = OM_TYPES.map(([k,l]) => `<button type="button" class="chip" data-om="${k}" onclick="setOmType('${k}')">${l}</button>`).join('');
+    omReset(); openModal('onMsgModal');
+}
+function omReset(){
+    if (_om.bulk){
+        const has = _om.all.filter(id => { const s = omStudent(id); return s && studentPhones(s.data)[_om.to]; });
+        const left = has.filter(id => !omDone().includes(`${_om.type}|${id}|${_om.to}`));
+        _om.missing = _om.all.length - has.length;
+        _om.ids = left.length ? left : has; _om.i = 0;    // carry on where you stopped today
+    }
+    fillOmText(); renderOm();
+}
+function setOmTo(to){ _om.to = to; omReset(); }
+function setOmType(t){ _om.type = t; omReset(); }
+function fillOmText(){
+    const t = omTemplate(_om.type, _om.to), s = omStudent(_om.all[0]);
+    document.getElementById('omText').value = _om.bulk ? t : omFill(t, s, _om.to);
+}
+function renderOm(){
+    const s = omStudent(_om.ids[_om.i]), el = id => document.getElementById(id), n = _om.ids.length;
+    const phones = s ? studentPhones(s.data) : {};
+    el('omTitle').textContent = _om.bulk ? `Message ${n} ${_om.to}${n===1?'':'s'}` : sInfo(s).name;
+    el('omSub').textContent = _om.bulk ? (s ? `${_om.i+1} of ${n}: ${sInfo(s).name}` : `No ${_om.to} numbers saved in this list`) + (_om.missing && s ? `. ${_om.missing} without a number` : '') : `${_om.to==='parent'?'Parent':'Student'} ${prettyPhone(phones[_om.to])}`;
+    ['student','parent'].forEach(k => { const b = el(k==='student'?'omToStudent':'omToParent'); b.classList.toggle('on', _om.to===k); b.setAttribute('aria-pressed', _om.to===k); b.disabled = !_om.bulk && !phones[k]; });
+    document.querySelectorAll('[data-om]').forEach(b => b.classList.toggle('active', b.dataset.om===_om.type));
+    el('omExam').classList.toggle('hidden', _om.type!=='exam');
+    el('omHint').classList.toggle('hidden', !_om.bulk);
+    el('omBulk').classList.toggle('hidden', !_om.bulk);
+    el('omSend').textContent = _om.bulk && s ? `Open WhatsApp for ${sInfo(s).first}` : 'Open WhatsApp';
+    el('omSend').disabled = !s;
+}
+function omText(){
+    const t = document.getElementById('omText').value.trim();
+    if (!t){ showToast('Write a message first','warning'); return ''; }
+    if (t.includes('[exam name]') || t.includes('[exam date]')){ showToast('Add the exam name and date first','warning'); return ''; }
+    return t;
+}
+function sendOnlineMsg(){
+    const t = omText(), id = _om.ids[_om.i], s = omStudent(id); if (!t || !s) return;
+    window.open(`https://wa.me/${studentPhones(s.data)[_om.to]}?text=${encodeURIComponent(omFill(t, s, _om.to))}`, '_blank');
+    omMark(`${_om.type}|${id}|${_om.to}`);
+    if (_om.bulk) skipOnlineMsg(); else closeOnlineMsg();
+}
+function skipOnlineMsg(){
+    if (++_om.i < _om.ids.length) { renderOm(); return; }
+    closeOnlineMsg(); showToast('You have reached the end of the list');
+}
+function closeOnlineMsg(){ closeModal('onMsgModal'); renderOnlineStudents(); }
+function postOnlineGroup(){
+    const t = omText(); if (!t) return;
+    const text = t.replace(/\{name\}/g, _om.to==='parent'?'parents':'everyone').replace(/\{student\}/g, 'your child');
+    window.open('https://wa.me/?text='+encodeURIComponent(text), '_blank');
+}
+
 // ─────────────────────────── People on the website now ───────────────────────────
 // visitors.js on every page saves "seen" each 2 minutes; seen in the last 3 minutes = here now.
 function openOnlineStudents(){ _stuTab = 'online'; navigateTo('students'); }
