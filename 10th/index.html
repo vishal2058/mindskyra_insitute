@@ -25,6 +25,7 @@
 <style>
 /* 10th Board Hack — extra pieces on top of the Free Library styles */
 .bh-tabs em{font-style:normal}
+@media(max-width:560px){.top .lg small{white-space:nowrap;letter-spacing:.5px}.top .cta{white-space:nowrap}}
 .lx-ch{cursor:pointer;text-align:left;width:100%;font:inherit;color:inherit}
 .bh-cnt{font-size:13px;color:var(--muted);margin-top:2px}
 .bh-skel{height:64px;border-radius:14px;margin-top:10px;background:linear-gradient(90deg,var(--bg2),var(--line),var(--bg2));background-size:200% 100%;animation:bhsk 1.2s infinite}
@@ -98,7 +99,7 @@
 
 <footer><div class="wrap fgrid2">
 <div><b class="fh">MindSkyra Institute</b><p>Coaching classes for Class 7–12 (SSC, CBSE, HSC Science) with MHT-CET, JEE &amp; NEET preparation — Uttam Nagar, Pune, and online across India.</p></div>
-<div><b class="fh">Free Library</b><a href="/10th/">Class 10 – 10th Board Hack</a><a href="/free-library/hsc-class-12-pcm.html">Class 12 Science (PCM)</a><a href="/free-library/hsc-class-11-pcm.html">Class 11 Science (PCM)</a><a href="/free-library.html">All classes</a></div>
+<div><b class="fh">Free Library</b><a href="/10th/">Class 10 – 10th Board Hack</a><a href="/12th/">Class 12 – 12th Board Hack</a><a href="/free-library/hsc-class-12-pcm.html">Class 12 Science (PCM)</a><a href="/free-library/hsc-class-11-pcm.html">Class 11 Science (PCM)</a><a href="/free-library.html">All classes</a></div>
 <div><b class="fh">Free mock tests</b><a href="/mhtcet/">MHT-CET Mock Tests</a><a href="/jee-main/">JEE Main Mock Tests</a><a href="/neet/">NEET Mock Test</a><a href="/tests/">All free tests</a></div>
 <div><b class="fh">Exam guides</b><a href="/mhtcet.html">MHT-CET Guide</a><a href="/jee.html">JEE Main Guide</a><a href="/#contact">Book a free demo</a><a href="https://wa.me/917058623898">WhatsApp us</a></div>
 </div><div class="wrap fcopy">© 2026 MindSkyra Institute, Uttam Nagar, Pune · Free SSC Class 10 notes for Maharashtra Board students</div></footer>
@@ -237,7 +238,8 @@ function toggleTheme(){var d=document.documentElement,t=d.getAttribute('data-the
   window.addEventListener('popstate', function () { var m = location.hash.match(/^#read-(.+)$/); if (m) open(m[1], false); else close(true); });
 
   /* start: cached list first (instant), then fresh list */
-  function start(list) { pdfs = list; render(); var m = location.hash.match(/^#read-(.+)$/); if (m && rd.hidden) open(m[1], false); }
+  function start(list) { pdfs = list; render(); var m = location.hash.match(/^#read-(.+)$/); if (m) { if (rd.hidden) open(m[1], false); } else if (!jumped && location.hash.length > 1) { var el = $(location.hash.slice(1)); if (el) { jumped = true; el.scrollIntoView(); } } }
+  var jumped = false;
   var cached = null; try { var c = JSON.parse(localStorage.getItem(CACHE)); if (c && c.list) { cached = c; start(c.list); } } catch (e) {}
   if (!cached || Date.now() - cached.at > TTL) load().then(start).catch(function () { if (!cached) { pdfs = []; render(); $('stN').textContent = '0'; } });
 })();
