@@ -5,7 +5,7 @@
    To remove it fully, delete the three lines marked CHRISTMAS in index.html. */
 (function(){
   var ON = true;
-  var LAST_DAY = '2027-01-01';
+  var LAST_DAY = '2026-12-30';
 
   if (!ON || Date.now() > Date.parse(LAST_DAY + 'T23:59:59+05:30')) return;
   var root = document.documentElement, self = document.currentScript, hero = self && self.parentNode;
