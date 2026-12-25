@@ -392,7 +392,7 @@ document.querySelectorAll('[data-test]').forEach(el=>{{const h=H.filter(x=>x.tes
  el.innerHTML=`Your best: <b>${{best}} / ${{mx}}</b> · ${{h.length}} attempt${{h.length>1?'s':''}}<div class="bar"><i style="width:${{best/mx*100}}%"></i></div>`}});
 const done=new Set(H.map(x=>x.test)),tot=document.querySelectorAll('[data-test]').length,pe=document.getElementById('prog');
 if(pe&&tot){{const n=[...document.querySelectorAll('[data-test]')].filter(e=>done.has(e.dataset.test)).length;pe.innerHTML=`<b>Your progress:</b> ${{n}} of ${{tot}} MHT-CET mock tests attempted<div class="bar" style="margin-top:6px"><i style="width:${{n/tot*100}}%"></i></div>`}}}})();</script>
-</body></html>"""
+<script src="/visitors.js" async></script></body></html>"""
 
 def build_hubs(summary, avail):
     full = len(avail) == 3

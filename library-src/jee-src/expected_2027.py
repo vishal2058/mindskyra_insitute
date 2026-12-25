@@ -213,7 +213,7 @@ def build(exam, pools, plan, cfg):
   <div style="margin-top:16px">{ctas}</div></section>
 </main>
 <footer>© MindSkyra Institute, Uttam Nagar, Pune · <a href="/">mindskyra.com</a> · <a href="{cfg["hub"]}">{cfg["hubshort"]}</a> · <a href="/free-library.html">Free study library</a><br>{FREE}</footer>
-</body></html>'''
+<script src="/visitors.js" async></script></body></html>'''
     out = os.path.join(ROOT, cfg["path"].lstrip("/"))
     open(out, "w").write(page)
     print(f"{cfg['path']}: {total} questions, {len(page)//1024} KB")
