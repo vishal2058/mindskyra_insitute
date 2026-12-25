@@ -284,7 +284,8 @@
             <div class="mb-4"><label class="block text-sm font-medium text-gray-700 mb-1">Email</label><input type="email" id="editEmail" class="w-full px-3 py-2 border border-gray-300 rounded-lg" required></div>
             <div class="grid grid-cols-2 gap-4 mb-4">
                 <div><label class="block text-sm font-medium text-gray-700 mb-1">Class</label>
-                <select id="editClass" class="w-full px-3 py-2 border border-gray-300 rounded-lg">
+                <select id="editClass" class="w-full px-3 py-2 border border-gray-300 rounded-lg" required>
+                    <option value="">Choose…</option><option value="11-sci">Class 11 Science</option><option value="11-com">Class 11 Commerce</option><option value="12-sci">Class 12 Science</option><option value="12-com">Class 12 Commerce</option>
                     <option value="3">Class 3</option><option value="4">Class 4</option><option value="5">Class 5</option><option value="6">Class 6</option><option value="7">Class 7</option><option value="8">Class 8</option><option value="9">Class 9</option><option value="10">Class 10</option><option value="11">Class 11</option><option value="12">Class 12</option>
                 </select></div>
                 <div><label class="block text-sm font-medium text-gray-700 mb-1">Board</label>
@@ -294,8 +295,8 @@
             </div>
             <div class="grid grid-cols-2 gap-4 mb-4">
                 <div><label class="block text-sm font-medium text-gray-700 mb-1">Mode</label>
-                <select id="editMode" class="w-full px-3 py-2 border border-gray-300 rounded-lg">
-                    <option value="online">Online</option><option value="offline">Offline</option><option value="hybrid">Hybrid</option>
+                <select id="editMode" class="w-full px-3 py-2 border border-gray-300 rounded-lg" required>
+                    <option value="">Choose…</option>                    <option value="online">Online</option><option value="offline">Offline</option><option value="hybrid">Hybrid</option>
                 </select></div>
                 <div><label class="block text-sm font-medium text-gray-700 mb-1">Stream</label>
                 <select id="editStream" class="w-full px-3 py-2 border border-gray-300 rounded-lg">
@@ -982,15 +983,32 @@
             </div>
             <!-- ═══ STUDENTS ═══ -->
             <div id="page-students" class="page">
-                <div class="flex items-center justify-between mb-6">
-                    <div><h2 class="text-2xl font-bold text-gray-900">Students</h2><p class="text-sm text-gray-500">✏️ edit · 🎁 offer · 💳 collect · 💬 feedback · ⚠️ flag · 🔒 lock</p></div>
+                <div class="flex items-center justify-between mb-4 flex-wrap gap-3">
+                    <div><h2 class="text-2xl font-bold text-gray-900">Students</h2><p class="text-sm text-gray-500" id="stuHint">✏️ edit · 🎁 offer · 💳 collect · 💬 feedback · ⚠️ flag · 🔒 lock</p></div>
                     <div class="flex gap-2">
-                        <input type="text" id="studentSearch" placeholder="Search..." class="px-4 py-2 border border-gray-300 rounded-lg w-48 sm:w-64" onkeyup="searchStudents()">
-                        <button onclick="exportToCSV('students')" class="hidden sm:flex px-4 py-2 bg-white border border-gray-300 text-gray-700 rounded-lg hover:bg-gray-50 transition items-center gap-2 text-sm">
+                        <input type="text" id="studentSearch" placeholder="Search..." class="px-4 py-2 border border-gray-300 rounded-lg w-48 sm:w-64" oninput="searchStudents()">
+                        <button onclick="exportToCSV('students')" class="px-4 py-2 bg-white border border-gray-300 text-gray-700 rounded-lg hover:bg-gray-50 transition flex items-center gap-2 text-sm" title="Export the students in this tab">
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>Export
                         </button>
                     </div>
                 </div>
+                <div class="flex gap-2 mb-4 overflow-x-auto pb-1">
+                    <button class="sub-tab active" data-stab="offline" onclick="switchStudentTab('offline')">🏫 Offline students (<span id="stuCntOffline">0</span>)</button>
+                    <button class="sub-tab" data-stab="online" onclick="switchStudentTab('online')">💻 Online students (<span id="stuCntOnline">0</span>)</button>
+                    <button class="sub-tab hidden" data-stab="unset" onclick="switchStudentTab('unset')">❓ Not sorted (<span id="stuCntUnset">0</span>)</button>
+                </div>
+                <div id="stuUnsetNote" class="hidden mb-4 p-3 rounded-xl bg-amber-50 border border-amber-200 text-sm text-amber-900">These students signed up before the form asked “online or offline”. Tap one button for each and they move to the right list.</div>
+
+                <!-- Online students: kept fully apart from the classroom list -->
+                <div id="stu-sec-online" class="hidden">
+                    <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-4" id="onStats"></div>
+                    <div class="flex items-center justify-between gap-3 mb-3 flex-wrap">
+                        <div class="flex gap-2 flex-wrap" id="onClassChips"></div>
+                    </div>
+                    <div id="onlineList"></div>
+                </div>
+
+                <div id="stu-sec-table">
                 <div class="card overflow-hidden">
                     <div class="overflow-x-auto">
                         <table class="w-full resp-table">
@@ -998,6 +1016,7 @@
                             <tbody class="divide-y divide-gray-200" id="studentsTable"><tr><td colspan="5" class="px-6 py-8 text-center text-gray-500">Loading...</td></tr></tbody>
                         </table>
                     </div>
+                </div>
                 </div>
             </div>
 
@@ -2339,9 +2358,12 @@ async function loadStudents(force = false) {
     try {
         const students = await getStudentsSnapshot(force);
         checkForMissingFeeConfig(students);
+        updateStudentTabs(students);
+        if (_stuTab === 'online') { renderOnlineStudents(); return; }
         const tbody = document.getElementById('studentsTable');
-        if(!students.length){ tbody.innerHTML='<tr><td colspan="5" class="px-6 py-8 text-center text-gray-500">No students found</td></tr>'; return; }
-        const rows = students.map(({id, data: d}) => {
+        const inTab = students.filter(s => studentTabOf(s.data) === _stuTab);
+        if(!inTab.length){ tbody.innerHTML='<tr><td colspan="5" class="px-6 py-8 text-center text-gray-500">No students here</td></tr>'; return; }
+        const rows = inTab.map(({id, data: d}) => {
             const fees=d.fees||{};
             const baseFee=getStudentBaseFee(d), offer=d.offer?.discount||0, net=Math.max(0,baseFee-offer);
             // `fees.paid` is the single source of truth for paid amount and is
@@ -2353,14 +2375,14 @@ async function loadStudents(force = false) {
             // rather than depending on the admin re-navigating.
             const paid=fees.paid||0, rem=Math.max(0,net-paid);
             const noFeeConfigured = baseFee===0; // flags students whose class/board has no fee set, distinct from a genuinely ₹0 fee
-            const name=d.fullName||`${d.firstName||''} ${d.lastName||''}`.trim(), cls=d.class||d.roleData?.class||'N/A', mode=d.mode||'N/A', board=d.board||'regular';
+            const name=d.fullName||`${d.firstName||''} ${d.lastName||''}`.trim(), cls=rawClass(d)||'N/A', mode=studentMode(d)||'not set', board=d.board||'regular';
             const isLocked = d.access?.locked === true;
             const initial = (d.firstName?.[0]||name?.[0]||'S').toUpperCase();
             return `<tr class="table-row ${isLocked?'row-locked':''}">
             <td class="px-4 py-4" data-label="Student"><div class="flex items-center gap-3">
                 <div class="w-10 h-10 rounded-full bg-gradient-to-br from-primary to-secondary flex items-center justify-center text-white font-bold">${initial}</div>
                 <div><div class="font-medium text-gray-900">${esc(name)}${isLocked?' 🔒':''}</div><div class="text-xs text-gray-500">${esc(d.email)}</div>${(d.parentPhone||d.phone)?`<div class="text-xs text-green-700">📱 ${esc(d.parentPhone||d.phone)}${d.parentPhone?' (parent)':''}</div>`:`<div class="text-xs text-amber-600">⚠ no WhatsApp no.</div>`}</div></div></td>
-            <td class="px-4 py-4" data-label="Class"><div class="font-medium">Class ${esc(cls)}</div><div class="flex gap-1 mt-1 flex-wrap">
+            <td class="px-4 py-4" data-label="Class"><div class="font-medium">${esc(classLabel(cls))}</div><div class="flex gap-1 mt-1 flex-wrap">
                 <span class="capitalize px-2 py-0.5 rounded-full text-xs font-medium ${mode==='online'?'bg-blue-100 text-blue-800':mode==='offline'?'bg-green-100 text-green-800':'bg-purple-100 text-purple-800'}">${esc(mode)}</span>
                 <span class="uppercase px-2 py-0.5 rounded-full text-xs font-medium ${board==='cbse'?'bg-orange-100 text-orange-800':'bg-gray-100 text-gray-600'}">${esc(board)}</span></div></td>
             <td class="px-4 py-4" data-label="Fees"><div class="flex flex-wrap gap-1 mb-1">
@@ -2373,20 +2395,26 @@ async function loadStudents(force = false) {
                 ${isLocked?`<span class="fee-pill fee-pill-locked">🔒 Locked</span>`:''}</div>
             ${d.offer?.reason?`<div class="text-xs text-orange-600 italic mt-1">🔒 ${esc(d.offer.reason)}</div>`:''}</td>
             <td class="px-4 py-4" data-label="Status"><span class="badge ${isLocked?'badge-locked':(d.isActive?'badge-active':'badge-rejected')}">${isLocked?'Locked':(d.isActive?'Active':'Inactive')}</span></td>
-            <td class="px-4 py-4" data-label="Actions"><div class="flex gap-1 flex-wrap">
-                <button onclick="editStudent('${id}')" class="p-2 text-blue-600 hover:bg-blue-50 rounded-lg" title="Edit">✏️</button>
+            <td class="px-4 py-4" data-label="Actions"><div>${_stuTab==='unset'?`<div class="flex gap-2 mb-2"><button onclick="setStudentMode('${id}','online')" class="px-3 py-1.5 rounded-lg bg-blue-100 text-blue-800 text-xs font-semibold">💻 Online</button><button onclick="setStudentMode('${id}','offline')" class="px-3 py-1.5 rounded-lg bg-green-100 text-green-800 text-xs font-semibold">🏫 Offline</button></div>`:''}<div class="flex gap-1 flex-wrap">
+                ${studentActionButtons(id, isLocked)}</div></div></td></tr>`;
+        });
+        tbody.innerHTML = rows.join('');
+        searchStudents();
+    } catch(err) { console.error(err); showToast('Error loading students','error'); }
+}
+function studentActionButtons(id, isLocked) {
+    return `<button onclick="editStudent('${id}')" class="p-2 text-blue-600 hover:bg-blue-50 rounded-lg" title="Edit">✏️</button>
                 <button onclick="openOfferModal('${id}')" class="p-2 text-orange-500 hover:bg-orange-50 rounded-lg" title="Offer">🎁</button>
                 <button onclick="openFeeCollection('${id}')" class="p-2 text-green-600 hover:bg-green-50 rounded-lg" title="Collect">💳</button>
                 <button onclick="openResetFees('${id}')" class="p-2 text-red-600 hover:bg-red-50 rounded-lg font-bold" title="Reset fees (paid → ₹0, offer removed)">↺</button>
                 <button onclick="${isLocked?`confirmUnlockStudent('${id}')`:`confirmLockStudent('${id}')`}" class="p-2 ${isLocked?'text-green-600 hover:bg-green-50':'text-gray-500 hover:bg-gray-100'} rounded-lg" title="${isLocked?'Unlock access':'Lock access'}">${isLocked?'🔓':'🔒'}</button>
                 <button onclick="openStudentFeedback('${id}')" class="p-2 hover:bg-purple-50 rounded-lg" title="Give feedback">💬</button>
                 <button onclick="openStudentAlert('${id}')" class="p-2 hover:bg-rose-50 rounded-lg" title="Flag: weak / not attentive">⚠️</button>
-                <button onclick="confirmDeleteStudent('${id}')" class="p-2 text-red-600 hover:bg-red-50 rounded-lg" title="Delete">🗑️</button></div></td></tr>`;
-        });
-        tbody.innerHTML = rows.join('');
-    } catch(err) { console.error(err); showToast('Error loading students','error'); }
+                <button onclick="confirmDeleteStudent('${id}')" class="p-2 text-red-600 hover:bg-red-50 rounded-lg" title="Delete">🗑️</button>`;
 }
-function searchStudents() { const s=document.getElementById('studentSearch').value.toLowerCase(); document.querySelectorAll('#studentsTable tr').forEach(r=>r.style.display=r.textContent.toLowerCase().includes(s)?'':'none'); }
+function searchStudents() {
+    if (_stuTab === 'online') { renderOnlineStudents(); return; }
+    const s=document.getElementById('studentSearch').value.toLowerCase(); document.querySelectorAll('#studentsTable tr').forEach(r=>r.style.display=r.textContent.toLowerCase().includes(s)?'':'none'); }
 async function editStudent(id) {
     try {
         const doc=await db.collection('students').doc(id).get(); if(!doc.exists) return;
@@ -2395,14 +2423,20 @@ async function editStudent(id) {
         document.getElementById('editFirstName').value=d.firstName||'';
         document.getElementById('editLastName').value=d.lastName||'';
         document.getElementById('editEmail').value=d.email||'';
-        document.getElementById('editClass').value=d.class||'10';
-        document.getElementById('editBoard').value=d.board||'regular';
-        document.getElementById('editMode').value=d.mode||'online';
-        document.getElementById('editStream').value=d.stream||'';
+        // Students added by hand may have no email; ones who signed up always do.
+        document.getElementById('editEmail').required=!!d.email;
+        // Signup saves class / board / mode inside roleData, so read both places.
+        const cls=rawClass(d), clsSel=document.getElementById('editClass');
+        if (cls && ![...clsSel.options].some(o=>o.value===cls)) clsSel.add(new Option(classLabel(cls), cls));
+        clsSel.value=cls;
+        const brd=String(d.board||d.roleData?.board||'regular').toLowerCase();
+        document.getElementById('editBoard').value=brd==='ssc'?'regular':brd;
+        document.getElementById('editMode').value=studentMode(d);
+        document.getElementById('editStream').value=d.stream||(/sci/.test(cls)?'science':/com/.test(cls)?'commerce':'');
         document.getElementById('editMedium').value=d.medium||'english';
         document.getElementById('editPhone').value=d.phone||'';
         document.getElementById('editParentName').value=d.parentName||'';
-        document.getElementById('editParentPhone').value=(d.parentPhone||'').replace(/^91(?=\d{10}$)/,'');
+        document.getElementById('editParentPhone').value=(d.parentPhone||d.roleData?.parentPhone||'').replace(/^91(?=\d{10}$)/,'');
         document.getElementById('editAddress').value=d.address||'';
         document.getElementById('studentModalTitle').textContent='Edit Student';
         openModal('studentModal');
@@ -3058,16 +3092,16 @@ async function rejectPayment() {
 // ═══════════════════════════════════════════════════════
 async function exportToCSV(type) {
     try {
-        const snap = type==='students' ? { docs: (await getStudentsSnapshot()).map(s=>({data:()=>s.data})) } : await db.collection(type).get();
+        const snap = type==='students' ? { docs: (await getStudentsSnapshot()).filter(s=>studentTabOf(s.data)===_stuTab).map(s=>({data:()=>s.data})) } : await db.collection(type).get();
         if(!snap.docs.length){ showToast('No data to export','warning'); return; }
         const rows = snap.docs.map(doc => {
             const d = doc.data();
-            if(type==='students') return [d.fullName||(d.firstName+' '+d.lastName), d.email, `Class ${d.class}`, d.board||'regular', d.mode||'online', d.phone||'', getStudentBaseFee(d, {silent:true}), d.fees?.paid||0, d.access?.locked?'Locked':'Active'];
+            if(type==='students') return [d.fullName||(d.firstName+' '+d.lastName), d.email, classLabel(rawClass(d)), d.board||d.roleData?.board||'regular', studentMode(d)||'not set', d.phone||'', d.parentPhone||d.roleData?.parentPhone||'', getStudentBaseFee(d, {silent:true}), d.fees?.paid||0, d.access?.locked?'Locked':'Active'];
             return [d.fullName||(d.firstName+' '+d.lastName), d.email, (d.subjects||[]).join(';'), d.isApproved?'Approved':'Pending'];
         });
-        const headers = type==='students' ? ['Name','Email','Class','Board','Mode','Phone','Base Fee','Paid','Access'] : ['Name','Email','Subjects','Status'];
+        const headers = type==='students' ? ['Name','Email','Class','Board','Mode','Phone','Parent Phone','Base Fee','Paid','Access'] : ['Name','Email','Subjects','Status'];
         const csv = [headers, ...rows].map(r => r.map(c => `"${(c??'').toString().replace(/"/g,'""')}"`).join(',')).join('\n');
-        const a = document.createElement('a'); a.href='data:text/csv;charset=utf-8,'+encodeURIComponent(csv); a.download=`${type}_${new Date().toISOString().slice(0,10)}.csv`; a.click();
+        const a = document.createElement('a'); a.href='data:text/csv;charset=utf-8,'+encodeURIComponent(csv); a.download=`${type==='students'?_stuTab+'_students':type}_${new Date().toISOString().slice(0,10)}.csv`; a.click();
         showToast(`${type} exported`);
     } catch(e) { console.error(e); showToast('Export failed','error'); }
 }
@@ -5078,11 +5112,93 @@ function globalSearchGo(){
     if (_teachersCache.some(t=>`${t.fullName||''} ${t.email||''}`.toLowerCase().includes(lower)) && !_studentsCache.some(s=>sInfo(s).name.toLowerCase().includes(lower))) {
         navigateTo('teachers'); document.getElementById('teacherSearch').value=q; renderTeacherCards(); return;
     }
-    navigateTo('students'); document.getElementById('studentSearch').value=q; setTimeout(searchStudents, 300);
+    const hit = _studentsCache.find(x => studentTabOf(x.data)===_stuTab && studentMatches(x, q)) || _studentsCache.find(x => studentMatches(x, q));
+    document.getElementById('studentSearch').value=q;
+    if (hit) _stuTab = studentTabOf(hit.data);
+    navigateTo('students');
 }
 function openStudentFeedback(id){ openAlertModal('feedback', id); }
 function openStudentAlert(id){ openAlertModal('alert', id); }
 
+// ─────────────────────────── Online / offline students ───────────────────────────
+// Signup stores class and mode inside roleData; edits store them at the top level.
+var _stuTab     = 'offline';
+var _onClass    = 'all';
+var _onOpen     = new Set();
+
+function rawClass(d){ return String(d.class ?? d.roleData?.class ?? '').trim(); }
+function classNum(d){ const m = rawClass(d).match(/\d+/); return m ? m[0] : ''; }
+function classLabel(c){
+    const s = String(c||''), n = s.match(/\d+/);
+    if (!n) return s && s!=='N/A' ? s : 'No class';
+    return `Class ${n[0]}${/sci/i.test(s)?' Science':/com/i.test(s)?' Commerce':''}`;
+}
+function studentMode(d){ return String(d.mode || d.roleData?.mode || '').toLowerCase(); }
+// Hybrid students attend the classroom, so they stay with the offline list.
+function studentTabOf(d){ const m = studentMode(d); return m==='online' ? 'online' : (m==='offline'||m==='hybrid') ? 'offline' : 'unset'; }
+function studentMatches(s, q){
+    const d = s.data; q = String(q||'').trim().toLowerCase();
+    return !q || `${d.fullName||''} ${d.firstName||''} ${d.lastName||''} ${d.email||''} ${d.phone||''} ${d.parentPhone||d.roleData?.parentPhone||''} ${classLabel(rawClass(d))}`.toLowerCase().includes(q);
+}
+function updateStudentTabs(students){
+    const n = { offline:0, online:0, unset:0 };
+    students.forEach(s => n[studentTabOf(s.data)]++);
+    if (_stuTab==='unset' && !n.unset) _stuTab = 'offline';
+    document.getElementById('stuCntOffline').textContent = n.offline;
+    document.getElementById('stuCntOnline').textContent  = n.online;
+    document.getElementById('stuCntUnset').textContent   = n.unset;
+    document.querySelectorAll('[data-stab]').forEach(b => b.classList.toggle('active', b.dataset.stab===_stuTab));
+    document.querySelector('[data-stab="unset"]').classList.toggle('hidden', !n.unset);
+    document.getElementById('stuUnsetNote').classList.toggle('hidden', _stuTab!=='unset');
+    document.getElementById('stu-sec-online').classList.toggle('hidden', _stuTab!=='online');
+    document.getElementById('stu-sec-table').classList.toggle('hidden', _stuTab==='online');
+}
+function switchStudentTab(tab){ _stuTab = tab; loadStudents(); }
+async function setStudentMode(id, mode){
+    try {
+        await db.collection('students').doc(id).update({ mode, 'roleData.mode':mode, updatedAt:firebase.firestore.FieldValue.serverTimestamp() });
+        db.collection('users').doc(id).update({ 'roleData.mode':mode }).catch(()=>{});
+        const c = _studentsCache.find(s => s.id===id); if (c) c.data.mode = mode;
+        showToast(`Moved to ${mode} students`); loadStudents();
+    } catch(e){ console.error(e); showToast('Could not move the student: '+e.message,'error'); }
+}
+
+function studentPhones(d){ return { student:normPhone(d.phone||d.whatsapp||d.roleData?.phone||''), parent:normPhone(d.parentPhone||d.roleData?.parentPhone||'') }; }
+function onlineStudents(){ return _studentsCache.filter(s => studentTabOf(s.data)==='online'); }
+function onlineClassKey(d){ const n = classNum(d); return n==='11'||n==='12' ? n : 'other'; }
+function visibleOnline(){
+    const q = document.getElementById('studentSearch').value;
+    return onlineStudents().filter(s => (_onClass==='all' || onlineClassKey(s.data)===_onClass) && studentMatches(s, q));
+}
+function setOnlineClass(c){ _onClass = c; renderOnlineStudents(); }
+
+function renderOnlineStudents(){
+    const all = onlineStudents(), list = visibleOnline();
+    const count = k => all.filter(s => onlineClassKey(s.data)===k).length;
+    document.getElementById('onStats').innerHTML = [['Class 11 online',count('11')],['Class 12 online',count('12')],['All online',all.length],['No phone number',all.filter(s=>{const p=studentPhones(s.data);return !p.student&&!p.parent;}).length]]
+        .map(([l,v]) => `<div class="card p-4"><div class="text-xs font-semibold text-gray-500">${l}</div><div class="text-2xl font-extrabold text-gray-900">${v}</div></div>`).join('');
+    const chips = [['all','All',all.length],['11','11th',count('11')],['12','12th',count('12')]];
+    if (count('other')) chips.push(['other','Other classes',count('other')]);
+    document.getElementById('onClassChips').innerHTML = chips.map(([k,l,n]) => `<button class="chip ${_onClass===k?'active':''}" onclick="setOnlineClass('${k}')">${l} (${n})</button>`).join('');
+    // Keep opened rows open when the list refreshes itself.
+    _onOpen = new Set([...document.querySelectorAll('#onlineList details[open]')].map(x => x.dataset.more));
+    const groups = [['11','Class 11'],['12','Class 12'],['other','Other classes']];
+    document.getElementById('onlineList').innerHTML = list.length ? groups.map(([k,title]) => {
+        const rows = list.filter(s => onlineClassKey(s.data)===k);
+        return rows.length ? `<h3 class="card-title mt-4 mb-2">${title} (${rows.length})</h3><div class="space-y-2">${rows.map(onlineRow).join('')}</div>` : '';
+    }).join('') : `<div class="card p-8 text-center text-gray-500">${all.length ? 'No match.' : 'No online students yet.'}</div>`;
+}
+function onlineRow({id, data:d}){
+    const i = sInfo({id, data:d}), p = studentPhones(d);
+    const num = (label, n) => n ? `<a href="tel:+${n}" class="text-green-700">${label} ${prettyPhone(n)}</a>` : '';
+    return `<div class="q-item">
+        <div class="flex-1 min-w-0">
+            <div class="flex items-center gap-2 flex-wrap"><span class="font-semibold text-gray-900">${esc(i.name)}${i.locked?' 🔒':''}</span><span class="text-xs text-gray-500">${esc(classLabel(rawClass(d)))}</span></div>
+            <div class="flex gap-x-4 gap-y-1 flex-wrap text-sm mt-1">${num('Student',p.student)}${num('Parent',p.parent)}${!p.student&&!p.parent?'<span class="text-amber-700">No number saved</span>':''}</div>
+            <div class="text-xs text-gray-500 mt-1">Paid ₹${inr(i.paid)} · ${i.base?`Due ₹${inr(i.due)}`:'No fee set'}</div>
+            <details class="mt-2" data-more="${id}" ${_onOpen.has(id)?'open':''}><summary class="text-xs text-primary cursor-pointer">Edit, fees and more</summary><div class="flex gap-1 flex-wrap mt-1">${studentActionButtons(id, i.locked)}</div></details>
+        </div></div>`;
+}
 // ─────────────────────────── Permission doctor ───────────────────────────
 // Reads 1 doc from every collection the panel uses and shows a banner naming
 // exactly which ones the Firestore rules block, instead of 20 console errors.
