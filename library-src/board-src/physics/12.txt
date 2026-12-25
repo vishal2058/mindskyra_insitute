@@ -1,0 +1,89 @@
+@1 1|F23|A coil of 100 turns and area 1 m² has its plane perpendicular to a field of 1 T. Find the flux linkage.
+$N\phi=NBA=100\times1\times1=$ **100 Wb**
+@1 1|F24|The current in a coil of self-inductance 20 H changes from 50 A to 10 A in 0.1 s. Find the induced EMF.
+$e=-L\dfrac{dI}{dt}=-20\times\dfrac{10-50}{0.1}=$ **8000 V**
+@1 1|F26|Write the EMF induced across a rod of length l rotating about one end with angular velocity ω in a perpendicular field B.
+**$e=\dfrac12B\omega l^2$**
+@1 1|J24|The unit henry is equivalent to which unit: watt, ohm-second, dyne or Wb/m²?
+**Ohm-second**, because $L=\dfrac{e}{dI/dt}$ has the unit V s/A = Ω s.
+@1 1|J23|A conductor of length L/2 moves with velocity v perpendicular to a field 2B. Find the induced EMF.
+$e=(2B)\left(\dfrac L2\right)v=$ **$BLv$**
+@1 1|F25|A transformer raises 220 V to 880 V. The primary has 1000 turns. Find the number of turns in the secondary.
+$N_s=N_p\dfrac{e_s}{e_p}=1000\times\dfrac{880}{220}=$ **4000**
+@1 1|M22|Two inductors of 10 mH and 20 mH are connected in series. Find the resultant inductance.
+$L=10+20=$ **30 mH** (with no mutual inductance)
+@2 1|F25,F26|Define self-inductance.
+The self-inductance of a coil is the ratio of the EMF induced in it to the rate of change of its own current: $L=\dfrac{|e|}{dI/dt}$. It also equals the flux linked with the coil per unit current, $L=\dfrac{N\phi}{I}$. SI unit: henry.
+@2 1|J25,F26|Define mutual inductance.
+The mutual inductance of two coils is the ratio of the EMF induced in the secondary coil to the rate of change of current in the primary coil: $M=\dfrac{|e_s|}{dI_p/dt}$. SI unit: henry.
+@2 2|J23,J24,F26|What are eddy currents? State their applications.
+**Eddy currents** are circulating currents induced in a bulk conductor when the magnetic flux through it changes.
+**Applications:** electromagnetic braking in trains, induction heating (induction cooktops and furnaces), dead-beat galvanometers (electromagnetic damping), electric power meters.
+@2 2|J25|State Faraday's laws of electromagnetic induction.
+**First law:** whenever the magnetic flux linked with a circuit changes, an EMF is induced in it. The EMF lasts only as long as the change continues.
+**Second law:** the magnitude of the induced EMF is directly proportional to the rate of change of magnetic flux.
+$$e=-\frac{d\phi}{dt}$$
+The negative sign represents Lenz's law.
+@2 2|F23|Why is the inductance of two coils in parallel less than the inductance of either coil?
+For two inductors in parallel with no mutual coupling, the potential difference is the same and the currents add: $\dfrac{dI}{dt}=\dfrac{dI_1}{dt}+\dfrac{dI_2}{dt}$. Therefore
+$$\frac{e}{L}=\frac{e}{L_1}+\frac{e}{L_2}\quad\Rightarrow\quad\frac1L=\frac1{L_1}+\frac1{L_2}$$
+$\dfrac1L$ is greater than both $\dfrac1{L_1}$ and $\dfrac1{L_2}$, so $L$ is **less than either** of them.
+@2 2|J23|Distinguish between step-up and step-down transformers.
+<table><thead><tr><th>Step-up</th><th>Step-down</th></tr></thead><tbody><tr><td>Increases the voltage</td><td>Decreases the voltage</td></tr><tr><td>$N_s>N_p$</td><td>$N_s\lt N_p$</td></tr><tr><td>Reduces the current</td><td>Increases the current</td></tr><tr><td>Thick wire in the primary</td><td>Thick wire in the secondary</td></tr><tr><td>Used at power stations</td><td>Used at substations and in chargers</td></tr></tbody></table>
+@3 4|J23,F24,J24|What is a transformer? State its principle, describe its construction and working, and derive the transformer equation.
+**A transformer** changes the voltage of an alternating supply. **Principle:** mutual induction. A changing current in one coil induces an EMF in a nearby coil.
+[[transformer]]
+**Construction:** two insulated coils, the primary ($N_p$ turns) and the secondary ($N_s$ turns), are wound on a laminated soft iron core. The laminations reduce eddy current losses.
+**Working:** an alternating voltage across the primary sets up a changing flux $\phi$ in the core. The core links the same flux with every turn of both coils:
+$$e_p=-N_p\frac{d\phi}{dt},\qquad e_s=-N_s\frac{d\phi}{dt}$$
+Dividing gives the **transformer equation**:
+$$\frac{e_s}{e_p}=\frac{N_s}{N_p}$$
+For an ideal transformer, input power = output power, so $e_pI_p=e_sI_s$ and
+$$\frac{e_s}{e_p}=\frac{N_s}{N_p}=\frac{I_p}{I_s}$$
+@3 3|F25,J25|Derive the EMF induced in a conducting bar rotating about one end with constant angular velocity in a uniform magnetic field.
+A bar OP of length $l$ rotates about O with angular velocity $\omega$ in a plane perpendicular to $\vec B$.
+An element $dr$ at distance $r$ from O has linear speed $v=r\omega$, perpendicular to $B$. The EMF in it is
+$$de=Bv\,dr=B\omega r\,dr$$
+Adding over the whole bar,
+$$e=\int_0^lB\omega r\,dr=\frac12B\omega l^2$$
+@3 3|M22|Determine the motional EMF in a straight conductor moving in a uniform magnetic field, using the Lorentz force.
+A rod of length $l$ moves with constant velocity $v$ perpendicular to its length and to a uniform field $B$. A free charge $q$ in the rod moves with it and feels the Lorentz force
+$$F=qvB$$
+directed along the rod. The work done to move the charge from one end to the other is
+$$W=Fl=qvBl$$
+EMF is work done per unit charge:
+$$e=\frac Wq=Blv$$
+@3 2|F23|Derive the energy stored in the magnetic field of an inductor.
+When the current in a coil of self-inductance $L$ grows, the induced EMF $e=-L\dfrac{dI}{dt}$ opposes it. The source does work against this EMF. In time $dt$,
+$$dW=|e|\,I\,dt=LI\,dI$$
+Total work to raise the current from 0 to $I$:
+$$W=\int_0^ILI\,dI=\frac12LI^2$$
+This is stored as energy in the magnetic field: $U_B=\frac12LI^2$.
+@3 3||Derive the relation between mutual inductance, self-inductances and the coefficient of coupling.
+If a fraction $K$ of the flux of each coil links the other,
+$$M=K\sqrt{L_1L_2},\qquad K=\frac{M}{\sqrt{L_1L_2}}$$
+To see this, write $M=\dfrac{N_s\phi_s}{I_p}$ with $\phi_s=K\phi_p$, and also $M=\dfrac{N_p\phi_p'}{I_s}$ with $\phi_p'=K\phi_s'$. Multiplying the two,
+$$M^2=K^2\left(\frac{N_p\phi_p}{I_p}\right)\left(\frac{N_s\phi_s'}{I_s}\right)=K^2L_1L_2$$
+@4 2|F24|An aircraft of wingspan 60 m flies horizontally at 500 m/s through a vertical field of 6 × 10⁻⁵ T. Find the EMF between its wing tips.
+$$e=Blv=6\times10^{-5}\times60\times500$$
+**e = 1.8 V**
+@4 2|F25|Two coils, each of self-inductance 60 mH, have a coupling coefficient of 0.75. Find their mutual inductance.
+$$M=K\sqrt{L_1L_2}=0.75\times60$$
+**M = 45 mH**
+@4 2|J25|Two coils of self-inductances 5 H and 4 H have a mutual inductance of 1.5 H. Find the coefficient of coupling.
+$$K=\frac{M}{\sqrt{L_1L_2}}=\frac{1.5}{\sqrt{20}}$$
+**K ≈ 0.335**
+@4 2|F26|A loop of area 1 m² is normal to a field that falls from 3 Wb/m² to 1 Wb/m² in 0.5 s. Find the induced EMF.
+$$e=-A\frac{\Delta B}{\Delta t}=-1\times\frac{1-3}{0.5}$$
+**e = 4 V**
+@4 3|J24|A search coil of 2000 turns and area 1.5 cm² is in a field of 0.60 T. It is removed from the field in 0.2 s. Find the average induced EMF.
+$$e=\frac{NBA}{t}=\frac{2000\times0.60\times1.5\times10^{-4}}{0.2}$$
+**e = 0.9 V**
+@4 3|M22|An EMF of 91 mV is induced in a coil when the current in a nearby coil changes at 1.3 A/s. Find the mutual inductance in mH.
+$$M=\frac{e}{dI/dt}=\frac{91}{1.3}$$
+**M = 70 mH**
+@4 2|F23|A horizontal wire 5 m long, lying east–west, falls freely from a height of 15 m. Find the average EMF induced by the time it reaches the ground. g = 10 m/s².
+Final speed $v=\sqrt{2gh}=\sqrt{2\times10\times15}=17.32$ m/s. The average speed is $\dfrac v2=8.66$ m/s.
+$$e_{av}=B_H\,l\,v_{av}=B_H\times5\times8.66$$
+**$e_{av}\approx43.3\,B_H$ volt.** Put in the horizontal field $B_H$ given in your paper. For example, $B_H=3.6\times10^{-5}$ T gives about 1.56 × 10⁻³ V.
+Note: the online copy we checked does not show the value of $B_H$.

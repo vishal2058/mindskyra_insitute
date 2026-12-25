@@ -1,0 +1,95 @@
+@1 1|M22,F23|Which property of light does not change when it passes from one medium to another?
+**Frequency.** Speed and wavelength both change.
+@1 1|J23|Which phenomenon proves that light is a transverse wave?
+**Polarisation**
+@1 1|J25|By what factor does the intensity of unpolarised light fall after passing through one polariser?
+**It becomes half**: $I=\dfrac{I_0}{2}$.
+@1 1|M22|In a double slit experiment the ratio of maximum to minimum intensity is 16 : 1. Find the ratio of the amplitudes.
+$\dfrac{a_1+a_2}{a_1-a_2}=\sqrt{16}=4$, so $a_1:a_2=$ **5 : 3**
+@1 1|F26|Two slits have widths in the ratio 25 : 1. Find the ratio of the amplitudes.
+Intensity is proportional to slit width and to amplitude squared, so $\dfrac{a_1}{a_2}=\sqrt{25}=$ **5 : 1**
+@1 1|F24|In a biprism experiment the 20th bright fringe is 1.2 cm from the central band. Where is the 30th?
+$x\propto n$, so $x_{30}=1.2\times\dfrac{30}{20}=$ **1.8 cm**
+@1 1|J24|Name one method of polarising light.
+**Reflection at the Brewster angle.** Others are passing light through a Polaroid, scattering and double refraction.
+@2 2|J23,J25|State any four conditions for a well-defined, steady interference pattern.
+- The two sources must be **coherent** (constant phase difference).
+- The sources must be **monochromatic**.
+- The two waves should have **equal amplitude**, so that dark fringes are fully dark.
+- The sources should be **narrow**.
+- The sources should be **close together** and the screen **far away**, so that fringes are wide enough to see.
+- The two waves should be in the **same state of polarisation**.
+@2 2|J23|What are Fraunhofer diffraction and Fresnel diffraction?
+**Fraunhofer diffraction:** the source and the screen are effectively at infinite distance from the obstacle. The wavefronts are plane, and lenses are used.
+**Fresnel diffraction:** the source or the screen, or both, are at a finite distance from the obstacle. The wavefronts are spherical or cylindrical, and no lens is needed.
+@2 2|F25|Distinguish between interference and diffraction of light.
+<table><thead><tr><th>Interference</th><th>Diffraction</th></tr></thead><tbody><tr><td>Superposition of waves from two or more coherent sources</td><td>Superposition of secondary waves from different parts of the same wavefront</td></tr><tr><td>Fringes are equally wide</td><td>The central maximum is twice as wide as the others</td></tr><tr><td>All bright fringes have the same intensity</td><td>Intensity falls quickly away from the centre</td></tr><tr><td>Many fringes are seen</td><td>Few fringes are seen</td></tr></tbody></table>
+@2 2|F24|Explain the propagation of a spherical wavefront using Huygens' principle.
+[[spherical]]
+A point source S produces a spherical wavefront AB of radius $r$. By Huygens' principle, every point on AB acts as a secondary source and sends out secondary wavelets.
+To find the wavefront after time $t$, draw spheres of radius $ct$ with centres P, Q, R… on AB. Their common tangent surface A′B′ in the forward direction is the new wavefront. It is a sphere with centre S and radius $r+ct$. The wave does not travel backwards.
+@2 2|F26|Draw a ray diagram of Fresnel's biprism showing the virtual sources and the region of interference.
+[[biprism]]
+The biprism refracts light from the slit S into two parts, which appear to come from the two virtual coherent sources S₁ and S₂. Fringes form where the two beams overlap.
+@3 3|M22,F23|Derive the laws of reflection of light using Huygens' principle.
+[[reflection]]
+A plane wavefront AB falls on a plane mirror MN at angle of incidence $i$. When A touches the mirror, B still has to travel BC. If the time taken is $t$, then $BC=vt$.
+In the same time the secondary wavelet from A spreads to a hemisphere of radius $AD=vt$. The tangent CD from C to this hemisphere is the reflected wavefront.
+In triangles ABC and ADC:
+- $\angle ABC=\angle ADC=90°$
+- AC is common
+- $BC=AD=vt$
+The triangles are congruent, so $\angle BAC=\angle DCA$. The angle of incidence is $i=\angle BAC$ and the angle of reflection is $r=\angle DCA$. Therefore
+$$i=r$$
+The incident ray, reflected ray and normal all lie in the same plane, and the incident and reflected rays are on opposite sides of the normal. These are the laws of reflection.
+@3 3|J24,F25|State Brewster's law and derive the formula for the Brewster angle.
+**Statement:** the tangent of the polarising angle equals the refractive index of the reflecting medium with respect to the surrounding medium.
+**Derivation:** when light is incident at the polarising angle $\theta_B$, the reflected light is completely plane polarised, and the reflected and refracted rays are perpendicular. If $\theta_r$ is the angle of refraction,
+$$\theta_B+\theta_r=90°$$
+By Snell's law $n_1\sin\theta_B=n_2\sin\theta_r=n_2\sin(90°-\theta_B)=n_2\cos\theta_B$.
+$$\tan\theta_B=\frac{n_2}{n_1}\quad\Rightarrow\quad\theta_B=\tan^{-1}\left(\frac{n_2}{n_1}\right)$$
+@3 4|F24,F26|Derive the expression for fringe width in Young's double slit experiment (two-source interference).
+[[ydse]]
+Let S₁ and S₂ be coherent sources a distance $d$ apart, with the screen at distance $D$. P is a point at distance $y$ from the centre O′ of the screen.
+$$(S_2P)^2=D^2+\left(y+\tfrac d2\right)^2,\qquad(S_1P)^2=D^2+\left(y-\tfrac d2\right)^2$$
+Subtracting, $(S_2P)^2-(S_1P)^2=2yd$. As $D\gg d,y$, $S_2P+S_1P\approx2D$. So the path difference is
+$$\Delta l=S_2P-S_1P=\frac{yd}{D}$$
+**Bright fringes:** $\dfrac{yd}{D}=n\lambda$, so $y_n=\dfrac{n\lambda D}{d}$, with $n=0,1,2,\dots$
+**Dark fringes:** $\dfrac{yd}{D}=(2n-1)\dfrac\lambda2$, so $y_n'=(2n-1)\dfrac{\lambda D}{2d}$
+The distance between two successive bright (or dark) fringes is the fringe width:
+$$W=y_{n+1}-y_n=\frac{\lambda D}{d}$$
+All bright and dark fringes are equally wide.
+@3 3||Derive the law of refraction (Snell's law) using Huygens' principle.
+A plane wavefront AB meets the surface between medium 1 (speed $v_1$) and medium 2 (speed $v_2$) at angle $i$. While B travels $BC=v_1t$, the wavelet from A travels $AE=v_2t$ in medium 2. The tangent CE is the refracted wavefront, at angle $r$.
+$$\sin i=\frac{BC}{AC}=\frac{v_1t}{AC},\qquad\sin r=\frac{AE}{AC}=\frac{v_2t}{AC}$$
+$$\frac{\sin i}{\sin r}=\frac{v_1}{v_2}=\frac{n_2}{n_1}\quad\Rightarrow\quad n_1\sin i=n_2\sin r$$
+@4 2|M22|Light of wavelength 6000 Å falls on two slits. On a screen 2 m away, the total separation of 10 bright fringes is 2 cm. Find the distance between the slits.
+Fringe width $W=\dfrac{2\text{ cm}}{10}=2\times10^{-3}$ m
+$$d=\frac{\lambda D}{W}=\frac{6\times10^{-7}\times2}{2\times10^{-3}}$$
+**d = 6 × 10⁻⁴ m = 0.6 mm**
+@4 2|J24|Light of wavelength 5100 Å passes through a double slit. The screen is 2 m away and 10 fringes span 2 cm. Find the slit separation.
+$$d=\frac{\lambda D}{W}=\frac{5.1\times10^{-7}\times2}{2\times10^{-3}}$$
+**d = 5.1 × 10⁻⁴ m = 0.51 mm**
+@4 2|J23|A plane wavefront of wavelength 5500 Å falls on two slits. The total separation of 10 bright fringes on a screen 2 m away is 2 cm. Find the slit separation.
+$$d=\frac{\lambda D}{W}=\frac{5.5\times10^{-7}\times2}{2\times10^{-3}}$$
+**d = 5.5 × 10⁻⁴ m = 0.55 mm**
+@4 3|F23|In a biprism experiment the screen is 1.2 m from the slit and the 20th bright band is 0.4 cm from the central band. A convex lens 90 cm from the eyepiece gives images of the virtual sources 0.9 cm apart. Find the wavelength.
+Fringe width $W=\dfrac{0.4}{20}=0.02$ cm $=2\times10^{-4}$ m
+Lens: image distance $v=90$ cm, object distance $u=120-90=30$ cm.
+$$\frac{d_1}{d}=\frac vu=3\;\Rightarrow\;d=\frac{0.9}{3}=0.3\text{ cm}=3\times10^{-3}\text{ m}$$
+$$\lambda=\frac{Wd}{D}=\frac{2\times10^{-4}\times3\times10^{-3}}{1.2}$$
+**λ = 5 × 10⁻⁷ m = 5000 Å**
+@4 2|F25|A double slit arrangement gives fringes of sodium light (589 nm) with an angular separation of 0.20°. What is the separation if the whole arrangement is immersed in water (n = 1.33)?
+$\theta=\dfrac\lambda d$ and the wavelength in water is $\dfrac\lambda n$.
+$$\theta_w=\frac{\theta}{n}=\frac{0.20°}{1.33}$$
+**θ ≈ 0.15°**
+@4 2|J25|Light incident on water at 52.5° is completely polarised after reflection. Find the refractive index of water.
+$n=\tan\theta_B=\tan52.5°$
+**n ≈ 1.303**
+@4 2|J25|In single slit diffraction, find the ratio of slit width to wavelength for the first minimum at 45°.
+First minimum: $a\sin\theta=\lambda$
+$$\frac a\lambda=\frac{1}{\sin45°}$$
+**Ratio ≈ 1.414**
+@4 2|J24|A telescope has an objective of diameter 2.5 m. Find its angular resolution for light of wavelength 7500 Å.
+$$\Delta\theta=\frac{1.22\,\lambda}{D}=\frac{1.22\times7.5\times10^{-7}}{2.5}$$
+**Δθ ≈ 3.66 × 10⁻⁷ rad**

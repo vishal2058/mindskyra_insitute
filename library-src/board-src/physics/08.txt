@@ -1,0 +1,93 @@
+@1 1|M22|At what angle is the torque on an electric dipole in a uniform field maximum?
+**90°**, because $\tau=pE\sin\theta$.
+@1 1|F25|How does the potential of a point charge depend on distance r?
+**$V\propto\dfrac1r$**
+@1 1|F24|What is the work done to bring a unit positive charge from infinity to a point against the electric field called?
+**Electric potential** at that point
+@1 1|F23|State the relation between electric field intensity and potential gradient.
+**$E=-\dfrac{dV}{dx}$**. The negative sign shows that the field points towards decreasing potential.
+@1 1|F26|Write the formula for the electric field outside a uniformly charged spherical shell.
+$E=\dfrac{1}{4\pi\varepsilon_0}\dfrac{q}{r^2}=$ **$\dfrac{\sigma R^2}{\varepsilon_0r^2}$** for $r>R$. Inside the shell $E=0$.
+@1 1|J23|Classify H₂O and CO₂ as polar or non-polar dielectrics.
+**H₂O: polar. CO₂: non-polar.**
+@1 1|F25|A charged plane sheet has surface charge density 8.85 μC/m². Find the electric field just near it.
+$E=\dfrac{\sigma}{2\varepsilon_0}=\dfrac{8.85\times10^{-6}}{2\times8.85\times10^{-12}}=$ **5 × 10⁵ N/C**
+@1 1|J24|A charge of 5 μC is brought from infinity to a point where the potential is 400 kV. Find the work done.
+$W=qV=5\times10^{-6}\times4\times10^5=$ **2 J**
+@1 1|F24|Capacitors of 5 μF and 10 μF are connected in series. Find the resultant capacitance.
+$C=\dfrac{5\times10}{5+10}=$ **3.33 μF**
+@2 2|M22|Explain polar and non-polar dielectrics.
+**Polar dielectric:** the centres of positive and negative charge in each molecule do not coincide, so every molecule has a permanent dipole moment. Without a field the dipoles point in random directions. Examples: H₂O, HCl, NH₃.
+**Non-polar dielectric:** the two centres coincide, so there is no permanent dipole moment. A field induces one. Examples: H₂, N₂, CO₂.
+@2 2|F25|State any four uses of a Van de Graaff generator.
+- To produce very high potential differences, of the order of $10^6$ to $10^7$ V.
+- To accelerate charged particles such as protons and α-particles for nuclear physics experiments.
+- To produce high-energy X-rays for medicine and industry.
+- To test materials for radiation damage, and to demonstrate electrostatics.
+@2 2|J24|Draw a labelled diagram of a Van de Graaff generator.
+[[vandegraaff]]
+Charge sprayed on the moving belt at the lower comb is carried up and collected by the upper comb. It passes to the outer surface of the large metal dome, whose potential rises to a very high value.
+@3 3|J23|Derive the electric field due to an infinitely long straight charged wire using Gauss' law.
+A long wire has linear charge density $\lambda$. Take a coaxial cylinder of radius $r$ and length $l$ as the Gaussian surface.
+By symmetry $\vec E$ is radial and has the same magnitude everywhere on the curved surface. The flux through the flat ends is zero, because $\vec E$ is perpendicular to their area vectors.
+$$\oint\vec E\cdot d\vec S=E\,(2\pi rl)=\frac{q}{\varepsilon_0}=\frac{\lambda l}{\varepsilon_0}$$
+$$E=\frac{\lambda}{2\pi\varepsilon_0r}$$
+The field points away from the wire if $\lambda$ is positive.
+@3 3|J25|Derive the electric field at a point outside a uniformly charged spherical shell.
+A shell of radius $R$ carries charge $q$ with surface density $\sigma$. For an outside point at distance $r>R$, take a concentric sphere of radius $r$ as the Gaussian surface. $E$ is radial and constant over it.
+$$\oint\vec E\cdot d\vec S=E\,(4\pi r^2)=\frac{q}{\varepsilon_0}$$
+$$E=\frac{1}{4\pi\varepsilon_0}\frac{q}{r^2}$$
+As $q=4\pi R^2\sigma$, $E=\dfrac{\sigma R^2}{\varepsilon_0r^2}$. The shell behaves as if all its charge were at its centre.
+@3 3|F26|Derive the expression for the electric potential due to a point charge.
+A charge $+q$ is at O. Find the potential at A, a distance $r$ from O. At a distance $x$ the force on a unit positive charge is
+$$E=\frac{1}{4\pi\varepsilon_0}\frac{q}{x^2}$$
+The work done to move it through $dx$ towards O, against this force, is $dW=-E\,dx$. The total work from infinity to A is
+$$W=-\int_\infty^r\frac{1}{4\pi\varepsilon_0}\frac{q}{x^2}dx=\frac{q}{4\pi\varepsilon_0}\left[\frac1x\right]_\infty^r$$
+This work per unit charge is the potential:
+$$V=\frac{1}{4\pi\varepsilon_0}\frac qr$$
+@3 2|F23|Derive the equivalent capacitance of two capacitors in series.
+In series each capacitor has the same charge $Q$, and the potential differences add up:
+$$V=V_1+V_2=\frac{Q}{C_1}+\frac{Q}{C_2}$$
+If the equivalent capacitance is $C_s$, then $V=\dfrac{Q}{C_s}$. Therefore
+$$\frac{1}{C_s}=\frac{1}{C_1}+\frac{1}{C_2}\quad\Rightarrow\quad C_s=\frac{C_1C_2}{C_1+C_2}$$
+@3 2|F24|Derive the expression for the energy stored in a charged capacitor.
+At some instant the charge on the capacitor is $q$ and the potential difference is $V=\dfrac qC$. The work to add a further charge $dq$ is
+$$dW=V\,dq=\frac qC\,dq$$
+Total work to charge it from 0 to $Q$:
+$$W=\int_0^Q\frac qC\,dq=\frac{Q^2}{2C}$$
+This is stored as energy in the electric field:
+$$U=\frac{Q^2}{2C}=\frac12CV^2=\frac12QV$$
+@3 3||Derive the capacitance of a parallel plate capacitor with a dielectric slab between the plates.
+Plates of area $A$ are a distance $d$ apart. The field in air is $E_0=\dfrac{Q}{A\varepsilon_0}$, and in a slab of thickness $t$ and dielectric constant $k$ it is $\dfrac{E_0}{k}$.
+$$V=E_0(d-t)+\frac{E_0}{k}t=\frac{Q}{A\varepsilon_0}\left(d-t+\frac tk\right)$$
+$$C=\frac QV=\frac{A\varepsilon_0}{d-t+\frac tk}$$
+If the slab fills the gap ($t=d$), $C=\dfrac{kA\varepsilon_0}{d}$.
+@4 2|F26|An electric dipole has charges ±2 × 10⁻⁶ C separated by 4 cm in a field of 10⁵ N/C. Find the work done by an external agent to turn it through 180°.
+$p=q(2l)=2\times10^{-6}\times0.04=8\times10^{-8}$ C m
+$$W=pE(\cos0°-\cos180°)=2pE=2\times8\times10^{-8}\times10^5$$
+**W = 1.6 × 10⁻² J**
+@4 3|F23|A dipole of charges ±1 μC separated by 2 cm is in a field of 10⁵ N/C. Find (i) the maximum torque and (ii) the work done to turn it through 180°.
+$p=10^{-6}\times0.02=2\times10^{-8}$ C m
+**(i)** $\tau_{max}=pE=2\times10^{-8}\times10^5=$ **2 × 10⁻³ N m**
+**(ii)** $W=2pE=$ **4 × 10⁻³ J**
+@4 3|J24|When 2 × 10¹⁰ electrons are transferred from one conductor to another, a potential difference of 20 V appears between them. Find the capacitance.
+$$Q=ne=2\times10^{10}\times1.6\times10^{-19}=3.2\times10^{-9}\text{ C}$$
+$$C=\frac QV=\frac{3.2\times10^{-9}}{20}$$
+**C = 1.6 × 10⁻¹⁰ F = 160 pF**
+@4 2|F24|A metal sphere of radius 15 cm carries a charge of 2 μC. Find the electric field 20 cm from its centre.
+$$E=\frac{1}{4\pi\varepsilon_0}\frac{q}{r^2}=\frac{9\times10^9\times2\times10^{-6}}{(0.2)^2}$$
+**E = 4.5 × 10⁵ N/C**, directed away from the centre
+@4 3|M22|An air-filled parallel plate capacitor has plates of area 6 cm² separated by 3 mm. Find its capacitance.
+$$C=\frac{\varepsilon_0A}{d}=\frac{8.85\times10^{-12}\times6\times10^{-4}}{3\times10^{-3}}$$
+**C = 1.77 × 10⁻¹² F = 1.77 pF**
+@4 3|J23|C₁ and C₂ are in parallel, and the combination is in series with C₃. Find the equivalent capacitance.
+Parallel part: $C_p=C_1+C_2$. This is in series with $C_3$:
+$$C_{eq}=\frac{C_pC_3}{C_p+C_3}$$
+**$C_{eq}=\dfrac{(C_1+C_2)\,C_3}{C_1+C_2+C_3}$**
+@4 2|F25|In a parallel plate air capacitor the electric field changes at 2 × 10¹¹ V/m s. Each plate has area 20 cm². Find the displacement current.
+$$I_d=\varepsilon_0A\frac{dE}{dt}=8.85\times10^{-12}\times2\times10^{-3}\times2\times10^{11}$$
+**$I_d$ = 3.54 × 10⁻³ A**
+@4 3|J25|A parallel plate capacitor has plates of area 40 cm² separated by 40 mm. It is charged to 400 V in 1 μs. Find the displacement current.
+$$C=\frac{\varepsilon_0A}{d}=\frac{8.85\times10^{-12}\times4\times10^{-3}}{4\times10^{-2}}=8.85\times10^{-13}\text{ F}$$
+$$I_d=\frac{CV}{t}=\frac{8.85\times10^{-13}\times400}{10^{-6}}$$
+**$I_d$ = 3.54 × 10⁻⁴ A**

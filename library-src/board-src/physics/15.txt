@@ -1,0 +1,87 @@
+@1 1|J24|What are atoms with the same number of protons but different numbers of neutrons called?
+**Isotopes**
+@1 1|F23|How many times smaller is the radius of the 4th Bohr orbit than that of the 8th?
+$r\propto n^2$, so $\dfrac{r_8}{r_4}=\dfrac{64}{16}=$ **4 times**
+@1 1|J23|The radius of the third Bohr orbit is 0.477 nm. Find the radius of the second.
+$r_2=0.477\times\dfrac49=$ **0.212 nm**
+@1 1|F24|What is the binding energy of a hydrogen atom?
+**13.6 eV** (for the electron in the ground state)
+@1 1|M22|State the mathematical form of Bohr's third postulate.
+**$h\nu=E_m-E_n$**, where $E_m>E_n$
+@1 1|J24|What is ionisation energy?
+The minimum energy needed to remove an electron completely from an atom in its ground state. For hydrogen it is 13.6 eV.
+@1 1|J25|State the SI unit of activity of a radioactive substance.
+**Becquerel (Bq)**, equal to one decay per second
+@2 1|F26|Define β⁺ (beta-plus) decay.
+A nuclear decay in which a proton in the nucleus changes into a neutron, with the emission of a **positron** and a **neutrino**.
+$$p\to n+e^++\nu,\qquad{}^A_ZX\to{}^A_{Z-1}Y+e^++\nu$$
+@2 3|F23|State the postulates of Bohr's atomic model.
+- **First:** in a hydrogen atom the electron revolves around the nucleus in a circular orbit. The electrostatic attraction provides the centripetal force: $\dfrac{mv^2}{r}=\dfrac{1}{4\pi\varepsilon_0}\dfrac{Ze^2}{r^2}$.
+- **Second:** only those orbits are stable in which the angular momentum is an integral multiple of $\dfrac{h}{2\pi}$: $mvr=\dfrac{nh}{2\pi}$. The electron does not radiate in these orbits.
+- **Third:** when an electron jumps from a higher orbit to a lower orbit, it emits a photon of energy equal to the difference: $h\nu=E_m-E_n$.
+@3 2|M22,F26|Derive an expression for the radius of the nth Bohr orbit of the hydrogen atom.
+From Bohr's first postulate (with $Z=1$),
+$$\frac{mv^2}{r_n}=\frac{e^2}{4\pi\varepsilon_0r_n^2}\;\Rightarrow\;v^2=\frac{e^2}{4\pi\varepsilon_0mr_n}\quad(1)$$
+From the second postulate, $v=\dfrac{nh}{2\pi mr_n}$, so
+$$v^2=\frac{n^2h^2}{4\pi^2m^2r_n^2}\quad(2)$$
+Equating (1) and (2),
+$$r_n=\left(\frac{\varepsilon_0h^2}{\pi me^2}\right)n^2$$
+Everything in the bracket is constant, so $r_n\propto n^2$. For $n=1$, $r_1=0.53$ Å.
+@3 2|J24|Starting from the energy of the electron in the nth orbit, obtain the wavelength of the lines in the hydrogen spectrum.
+The energy of the electron in the $n$th orbit is
+$$E_n=-\frac{me^4}{8\varepsilon_0^2h^2}\cdot\frac{1}{n^2}$$
+When the electron jumps from orbit $m$ to a lower orbit $n$,
+$$h\nu=E_m-E_n=\frac{me^4}{8\varepsilon_0^2h^2}\left(\frac{1}{n^2}-\frac{1}{m^2}\right)$$
+(In the constant, $m$ is the mass of the electron.) As $\nu=\dfrac c\lambda$,
+$$\frac1\lambda=R\left(\frac{1}{n^2}-\frac{1}{m^2}\right),\qquad R=\frac{me^4}{8\varepsilon_0^2h^3c}$$
+$R=1.097\times10^7$ m⁻¹ is the Rydberg constant.
+@3 3|F25,J25|State and derive the law of radioactive decay. Define one becquerel.
+**Law:** the number of nuclei that decay per unit time is proportional to the number of undecayed nuclei present at that time.
+$$\frac{dN}{dt}=-\lambda N$$
+where $\lambda$ is the decay constant. Rearranging and integrating from $N_0$ at $t=0$ to $N$ at $t$,
+$$\int_{N_0}^{N}\frac{dN}{N}=-\lambda\int_0^tdt\;\Rightarrow\;\ln\frac{N}{N_0}=-\lambda t$$
+$$N=N_0e^{-\lambda t}$$
+**One becquerel** is the activity of a substance in which one nucleus decays per second.
+@3 2|J23|Derive an expression for the half-life of a radioactive material. State its relation with average life.
+Half-life $T_{1/2}$ is the time in which half of the nuclei decay. Put $N=\dfrac{N_0}{2}$ in $N=N_0e^{-\lambda t}$:
+$$\frac12=e^{-\lambda T_{1/2}}\;\Rightarrow\;\lambda T_{1/2}=\ln2$$
+$$T_{1/2}=\frac{0.693}{\lambda}$$
+The average life is $\tau=\dfrac1\lambda$, so $T_{1/2}=0.693\,\tau$.
+@3 3||Derive the energy of an electron in the nth Bohr orbit.
+From the first postulate $mv^2=\dfrac{e^2}{4\pi\varepsilon_0r}$, so
+$$K=\frac{e^2}{8\pi\varepsilon_0r},\qquad U=-\frac{e^2}{4\pi\varepsilon_0r},\qquad E=K+U=-\frac{e^2}{8\pi\varepsilon_0r}$$
+Putting $r=\dfrac{\varepsilon_0h^2n^2}{\pi me^2}$,
+$$E_n=-\frac{me^4}{8\varepsilon_0^2h^2n^2}=-\frac{13.6}{n^2}\text{ eV}$$
+The negative sign shows that the electron is bound to the nucleus.
+@4 2|M22|An electron moves in an orbit of radius 5.3 × 10⁻¹¹ m at 3 × 10⁶ m/s. Find its angular momentum.
+$$L=mvr=9.1\times10^{-31}\times3\times10^6\times5.3\times10^{-11}$$
+**L ≈ 1.447 × 10⁻³⁴ kg m²/s**
+@4 2|J24,F25|An electron stays in the second orbit of a hydrogen atom for 10⁻⁸ s. How many revolutions does it make? (r = 2.14 × 10⁻¹⁰ m, v = 1.07 × 10⁶ m/s)
+$$T=\frac{2\pi r}{v}=\frac{2\times3.142\times2.14\times10^{-10}}{1.07\times10^6}=1.257\times10^{-15}\text{ s}$$
+$$N=\frac{10^{-8}}{1.257\times10^{-15}}$$
+**N ≈ 7.96 × 10⁶ revolutions**
+If r and v are not given, find them from Bohr's theory: $r_2\approx2.12\times10^{-10}$ m and $v_2\approx1.09\times10^6$ m/s. This gives about 8.2 × 10⁶.
+@4 2|F24|Find the change in the angular momentum of an electron when it jumps from the 3rd orbit to the 1st orbit of hydrogen.
+$$\Delta L=(3-1)\frac{h}{2\pi}=\frac h\pi=\frac{6.63\times10^{-34}}{3.142}$$
+**ΔL ≈ 2.11 × 10⁻³⁴ kg m²/s** (a decrease)
+@4 3|F24|Find the wavelengths of the first two lines of the Balmer series of hydrogen. R = 1.097 × 10⁷ m⁻¹.
+**First line** ($m=3$): $\dfrac{1}{\lambda_1}=R\left(\dfrac14-\dfrac19\right)=\dfrac{5R}{36}$, so $\lambda_1=\dfrac{36}{5R}\approx$ **6563 Å**
+**Second line** ($m=4$): $\dfrac{1}{\lambda_2}=R\left(\dfrac14-\dfrac1{16}\right)=\dfrac{3R}{16}$, so $\lambda_2=\dfrac{16}{3R}\approx$ **4862 Å**
+@4 3|J25|Find the shortest and longest wavelengths in the Lyman series of hydrogen.
+**Shortest** ($m=\infty$): $\dfrac1\lambda=R$, so $\lambda\approx$ **911.6 Å**
+**Longest** ($m=2$): $\dfrac1\lambda=R\left(1-\dfrac14\right)=\dfrac{3R}{4}$, so $\lambda=\dfrac{4}{3R}\approx$ **1215 Å**
+@4 3|J23|Find (i) the shortest wavelength of the Paschen series and (ii) the longest wavelength of the Balmer series of hydrogen.
+**(i)** $\dfrac1\lambda=\dfrac R9$, so $\lambda=\dfrac9R\approx$ **8204 Å**
+**(ii)** $\dfrac1\lambda=\dfrac{5R}{36}$, so $\lambda=\dfrac{36}{5R}\approx$ **6563 Å**
+@4 3|M22|The short wavelength limit of the Lyman series is 912 Å. Find the short wavelength limits of the Balmer and Paschen series.
+Lyman limit: $\dfrac1\lambda=R$, so $\dfrac1R=912$ Å.
+Balmer limit: $\lambda=\dfrac4R=4\times912=$ **3648 Å**
+Paschen limit: $\lambda=\dfrac9R=9\times912=$ **8208 Å**
+@4 3|F26|The energy of the electron in the second Bohr orbit is −3.4 eV. Find its kinetic and potential energy in the third orbit.
+$E\propto\dfrac1{n^2}$, so $E_3=-3.4\times\dfrac49=-1.51$ eV.
+$K=-E_3$ and $U=2E_3$
+**Kinetic energy ≈ 1.51 eV, potential energy ≈ −3.02 eV**
+@4 2|F23|The activity of a radioactive sample is 10¹⁰ per hour at t = 20 h and 5 × 10⁹ per hour at t = 30 h. Find the decay constant.
+The activity halves in 10 h, so $T_{1/2}=10$ h.
+$$\lambda=\frac{0.693}{T_{1/2}}=\frac{0.693}{10}$$
+**λ = 0.0693 per hour** (about 1.93 × 10⁻⁵ per second)

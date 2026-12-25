@@ -1,0 +1,87 @@
+@1 1|J25|Kirchhoff's voltage law for a closed loop is based on the conservation of which quantity?
+**Energy.** (Kirchhoff's current law is based on the conservation of charge.)
+@1 1|F25|Write the formula for the internal resistance of a cell using a potentiometer.
+**$r=R\left(\dfrac{l_1}{l_2}-1\right)$**, with $l_1$ the balancing length on open circuit and $l_2$ with $R$ connected.
+@1 1|F26|Name the instrument used to measure the EMF of a cell.
+**Potentiometer**
+@1 1|F24|What is connected to a moving coil galvanometer to convert it into an ammeter?
+**A small resistance (shunt) in parallel**
+@1 1|F23,F24,J24|What is the resistance of an ideal voltmeter?
+**Infinite**
+@1 1|M22,J23|Define the potential gradient of a potentiometer wire.
+The fall of potential **per unit length** of the wire: $K=\dfrac{V}{L}$. Its unit is V/m.
+@2 2|F25|State the advantages of a potentiometer over a voltmeter.
+- It measures the true **EMF** of a cell, because it draws no current at balance.
+- It can measure the internal resistance of a cell.
+- It is more sensitive. The sensitivity rises with a longer wire.
+- It can measure very small potential differences accurately.
+@2 2|M22|Distinguish between a potentiometer and a voltmeter.
+<table><thead><tr><th>Potentiometer</th><th>Voltmeter</th></tr></thead><tbody><tr><td>Measures the EMF of a cell</td><td>Measures only the terminal potential difference</td></tr><tr><td>Draws no current at the null point</td><td>Draws a small current</td></tr><tr><td>Can measure internal resistance</td><td>Cannot measure internal resistance directly</td></tr><tr><td>More accurate, but not portable</td><td>Less accurate, but portable and direct reading</td></tr></tbody></table>
+@2 2|F24|Distinguish between an ammeter and a voltmeter.
+<table><thead><tr><th>Ammeter</th><th>Voltmeter</th></tr></thead><tbody><tr><td>Measures current</td><td>Measures potential difference</td></tr><tr><td>Connected in series</td><td>Connected in parallel</td></tr><tr><td>Galvanometer with a low resistance in parallel</td><td>Galvanometer with a high resistance in series</td></tr><tr><td>Ideal resistance is zero</td><td>Ideal resistance is infinite</td></tr></tbody></table>
+@2 2|F26|State two sources of error in a meter bridge experiment and how to reduce them.
+- **The wire may not be uniform.** Take readings near the middle of the wire (between about 34 cm and 66 cm).
+- **End resistance** due to the copper strips and contacts. Interchange the resistances in the two gaps, repeat, and take the mean.
+@3 3|J24|Obtain the balancing condition of a Wheatstone network.
+[[wheatstone]]
+Four resistances $P,Q,R,S$ form a quadrilateral ABCD. A cell is across AC and a galvanometer of resistance $G$ is across BD. Let the currents be $I_1$ in P, $I_2$ in S and $I_g$ in the galvanometer.
+Loop ABDA: $\;-I_1P-I_gG+I_2S=0$
+Loop BCDB: $\;-(I_1-I_g)Q+(I_2+I_g)R+I_gG=0$
+At balance $I_g=0$, so
+$$I_1P=I_2S,\qquad I_1Q=I_2R$$
+Dividing,
+$$\frac PQ=\frac SR$$
+@3 3|J25|With a neat circuit diagram, explain how an unknown resistance is found using a meter bridge.
+[[meterbridge]]
+A uniform wire AC, 1 m long, is stretched on a board. The unknown resistance $X$ is in the left gap and a known resistance $R$ in the right gap. A galvanometer joins B to a jockey, which slides on the wire.
+Close the key and find the point D where the galvanometer shows **no deflection**. Let $AD=l_X$ and $DC=l_R$. If $\sigma$ is the resistance per unit length of the wire, the Wheatstone condition gives
+$$\frac XR=\frac{\sigma l_X}{\sigma l_R}=\frac{l_X}{l_R}$$
+$$X=R\,\frac{l_X}{l_R}=R\,\frac{l_X}{100-l_X}\quad(l_X\text{ in cm})$$
+@3 3|F23|Describe how the internal resistance of a cell is found with a potentiometer. Derive the formula.
+[[potentiometer]]
+A steady current flows in wire AB, so the potential gradient $K$ is constant. The cell of EMF $E_1$ and internal resistance $r$ is joined at A, with a resistance box $R$ and key K₂ across it.
+**K₂ open:** the balancing length is $l_1$. No current is drawn, so $E_1=Kl_1$.
+**K₂ closed:** a current $I$ flows in $R$. The balancing length is $l_2$ and the terminal potential difference is $V=Kl_2$.
+$$\frac{E_1}{V}=\frac{l_1}{l_2}$$
+But $E_1=I(R+r)$ and $V=IR$, so $\dfrac{E_1}{V}=\dfrac{R+r}{R}=1+\dfrac rR$. Hence
+$$r=R\left(\frac{l_1}{l_2}-1\right)=R\,\frac{l_1-l_2}{l_2}$$
+@3 2|J23,F23|How is a moving coil galvanometer converted into an ammeter? Show that S = G/(n − 1).
+A low resistance $S$, called a **shunt**, is connected in **parallel** with the galvanometer. Most of the current then passes through the shunt.
+Let $G$ be the galvanometer resistance, $I_g$ its full-scale current and $I$ the range needed. The potential difference across $G$ and $S$ is the same:
+$$I_gG=(I-I_g)S\quad\Rightarrow\quad S=\left(\frac{I_g}{I-I_g}\right)G$$
+If the range is increased $n$ times, $I=nI_g$, so
+$$S=\frac{G}{n-1}$$
+Here $S$ is the shunt, $G$ the galvanometer resistance and $n=I/I_g$. A shunt also protects the galvanometer from large currents.
+@3 2||How is a galvanometer converted into a voltmeter? Derive the formula.
+A high resistance $X$ is connected in **series** with the galvanometer. For a range $V$, full-scale current $I_g$ must flow:
+$$V=I_g(G+X)\quad\Rightarrow\quad X=\frac{V}{I_g}-G$$
+@3 3||Explain how the EMFs of two cells are compared with a potentiometer (individual method).
+With a constant potential gradient $K$, cell $E_1$ balances at length $l_1$, so $E_1=Kl_1$. The second cell $E_2$ balances at $l_2$, so $E_2=Kl_2$.
+$$\frac{E_1}{E_2}=\frac{l_1}{l_2}$$
+In the sum and difference method, $\dfrac{E_1}{E_2}=\dfrac{L_1+L_2}{L_1-L_2}$.
+@4 2|J24|A galvanometer has a resistance of 100 Ω and a full-scale current of 0.2 mA. What resistance converts it into a 0–10 V voltmeter?
+$$X=\frac{V}{I_g}-G=\frac{10}{2\times10^{-4}}-100=50000-100$$
+**X = 49 900 Ω in series**
+@4 2|F24|A galvanometer has a resistance of 30 Ω and a full-scale current of 20 μA. What series resistance gives a range of 0–10 V?
+$$X=\frac{10}{20\times10^{-6}}-30=500000-30$$
+**X = 499 970 Ω in series**
+@4 3|F25|A galvanometer has a resistance of 50 Ω and a full-scale current of 2 mA. Find the resistance needed to convert it into (i) a 0.5 A ammeter and (ii) a 10 V voltmeter.
+**(i)** $S=\dfrac{I_gG}{I-I_g}=\dfrac{0.002\times50}{0.5-0.002}=\dfrac{0.1}{0.498}\approx$ **0.2008 Ω in parallel**
+**(ii)** $X=\dfrac{V}{I_g}-G=\dfrac{10}{0.002}-50=$ **4950 Ω in series**
+@4 3|F26|A galvanometer has a resistance of 40 Ω and a full-scale current of 4 mA. Find the resistance and its connection to convert it into (i) an ammeter of range 0.4 A and (ii) a voltmeter of range 5 V.
+**(i)** $S=\dfrac{0.004\times40}{0.4-0.004}=\dfrac{0.16}{0.396}\approx$ **0.404 Ω in parallel**
+**(ii)** $X=\dfrac{5}{0.004}-40=1250-40=$ **1210 Ω in series**
+@4 2|J25|The potential gradient of a potentiometer wire is 0.5 V/m. A cell balances at 216 cm. Find its EMF.
+$$E=Kl=0.5\times2.16$$
+**E = 1.08 V**
+@4 3|J23|In a meter bridge an unknown resistance X is in the left gap and 30 Ω in the right gap. The null point is 40 cm from the left end. Find X and the shift in the null point when each resistance is increased by 15 Ω.
+$$X=30\times\frac{40}{60}=20\ \Omega$$
+Now the gaps hold 35 Ω and 45 Ω:
+$$\frac{35}{45}=\frac{l}{100-l}\;\Rightarrow\;3500=80\,l\;\Rightarrow\;l=43.75\text{ cm}$$
+**X = 20 Ω, and the null point shifts 3.75 cm to the right**
+@4 3|M22|Two cells, 4 V with internal resistance 1 Ω and 2 V with internal resistance 2 Ω, are connected in parallel to send current in the same direction through a 5 Ω resistor. Find the current through it.
+Let the potential difference across the 5 Ω resistor be $V$. The currents from the cells add up to $\dfrac V5$:
+$$\frac{4-V}{1}+\frac{2-V}{2}=\frac V5$$
+$$5=V(1+0.5+0.2)=1.7V\;\Rightarrow\;V=2.941\text{ V}$$
+$$I=\frac{2.941}{5}$$
+**I ≈ 0.588 A** (that is, 10/17 A)

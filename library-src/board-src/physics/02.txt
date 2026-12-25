@@ -1,0 +1,111 @@
+@1 1|F26|What happens to the surface area when several small droplets merge into one drop?
+**It decreases.** The volume stays the same but the single drop has less surface. Surface energy also falls, and the difference is released as heat.
+@1 1|J24|How does the potential energy of molecules on a liquid surface compare with that of molecules inside?
+**It is greater.** Surface molecules have a net inward pull, and work must be done against it to bring a molecule to the surface.
+@1 1|F24|Write the dimensions of surface tension.
+$T=\dfrac{F}{l}=\dfrac{[LMT^{-2}]}{[L]}=$ **$[L^0M^1T^{-2}]$**
+@1 1|F23|What is the angle of contact for a liquid that completely wets its container?
+**0°** (for example, pure water on clean glass).
+@1 1|J23|What happens to the surface tension of water when common salt is dissolved in it?
+**It increases**, because salt is a highly soluble impurity.
+@1 1|M22|A liquid rises 2.5 cm in a capillary. How far does it rise in a tube of half the radius?
+$h\propto\dfrac1r$, so the rise doubles: **5 cm**.
+@1 1|J25|Two capillaries of radii 0.3 cm and 0.6 cm dip in the same liquid. Find the ratio of the heights of rise.
+$\dfrac{h_1}{h_2}=\dfrac{r_2}{r_1}=\dfrac{0.6}{0.3}=$ **2 : 1**
+@1 1|F25|Which quantity is conserved in Bernoulli's theorem?
+**Energy.** The sum of pressure energy, kinetic energy and potential energy per unit volume stays constant along a streamline.
+@1 1|F25|At what temperature does the surface tension of a liquid become zero?
+At its **critical temperature**.
+@1 1|M22|State the formula for critical velocity in terms of the Reynolds number.
+**$v_c=\dfrac{R_n\,\eta}{\rho\,d}$**, where $\eta$ is the viscosity, $\rho$ the density and $d$ the tube diameter.
+@1 1|J25|In a hydraulic lift, a force F₁ acts on the small piston of area A₁. Find the force on the large piston of area A₂.
+By Pascal's law the pressure is the same: $\dfrac{F_1}{A_1}=\dfrac{F_2}{A_2}$, so **$F_2=F_1\dfrac{A_2}{A_1}$**. As $A_2\gg A_1$, the force is multiplied.
+@2 1|F24|Why is detergent mixed with water to wash clothes?
+Detergent **lowers the surface tension** of water and the angle of contact. The water then wets the cloth better, enters its fine pores and carries away dirt and grease.
+@2 2|F23|Define the coefficient of viscosity. State its formula and SI unit.
+It is the viscous force per unit area per unit velocity gradient.
+$$\eta=\frac{F}{A\,(dv/dx)}$$
+SI unit: **N s/m²** (Pa s). Dimensions: $[L^{-1}M^1T^{-1}]$.
+@2 2|J25|Explain the effect of impurities on the surface tension of a liquid.
+- **Highly soluble** impurity, such as common salt in water: surface tension **increases**.
+- **Sparingly soluble** impurity, such as detergent or phenol in water: surface tension **decreases**.
+- **Insoluble** impurity floating on the surface, such as oil or dust: surface tension **decreases**.
+@2 3|J25|Define: (i) cohesive force, (ii) range of molecular force, (iii) sphere of influence.
+- **Cohesive force:** the force of attraction between molecules of the same substance.
+- **Range of molecular force:** the maximum distance between two molecules up to which their attraction is appreciable, about $10^{-9}$ m.
+- **Sphere of influence:** an imaginary sphere drawn with a molecule as centre and the range of molecular force as radius.
+@2 2|J23|Distinguish between streamline flow and turbulent flow.
+<table><thead><tr><th>Streamline flow</th><th>Turbulent flow</th></tr></thead><tbody><tr><td>Smooth and steady, in regular layers</td><td>Irregular and unsteady, with eddies</td></tr><tr><td>Velocity at a given point stays constant with time</td><td>Velocity at a given point keeps changing</td></tr><tr><td>Speed is below the critical velocity</td><td>Speed is above the critical velocity</td></tr><tr><td>Streamlines never cross</td><td>Paths mix and cross</td></tr></tbody></table>
+@3 4|F26|Derive Laplace's law for the pressure difference across a spherical membrane (drop and bubble).
+Let a drop of radius $r$ and surface tension $T$ have inside pressure $p_i$ and outside pressure $p_o$. Let its radius grow by a very small $dr$.
+Increase in surface area:
+$$dA=4\pi(r+dr)^2-4\pi r^2\approx8\pi r\,dr$$
+Work needed for the extra surface: $dW=T\,dA=8\pi rT\,dr$.
+The same work is done by the excess pressure force $(p_i-p_o)4\pi r^2$ moving through $dr$:
+$$dW=(p_i-p_o)\,4\pi r^2\,dr$$
+Equating the two,
+$$p_i-p_o=\frac{2T}{r}\qquad\text{(liquid drop)}$$
+A **soap bubble** has two free surfaces, so $dW=16\pi rT\,dr$ and
+$$p_i-p_o=\frac{4T}{r}\qquad\text{(soap bubble)}$$
+@3 3|F23,F24,J24|Define surface tension and surface energy. Derive the relation between surface tension and surface energy per unit area.
+**Surface tension:** the tangential force per unit length on either side of an imaginary line drawn on the free surface. $T=F/l$.
+**Surface energy:** the extra potential energy of the liquid surface due to its molecules having more energy than those inside.
+[[film]]
+**Derivation:** a soap film ABCD is held on a frame with a sliding wire BC of length $L$. The film has two surfaces, so the inward force on the wire is $F=2TL$.
+Pull the wire out slowly by $dx$. The work done is
+$$dW=F\,dx=2TL\,dx$$
+The increase in area of the two surfaces is $dA=2L\,dx$, so $dW=T\,dA$. This work is stored as surface energy.
+$$T=\frac{dW}{dA}$$
+**Surface tension equals the surface energy per unit area** at constant temperature. So it can be written in N/m or J/m².
+@3 3|M22|Derive the terminal velocity of a sphere falling through a viscous fluid.
+A sphere of radius $r$ and density $\rho$ falls through a fluid of density $\sigma$ and viscosity $\eta$. Three forces act:
+- weight downwards: $\frac43\pi r^3\rho g$
+- upthrust upwards: $\frac43\pi r^3\sigma g$
+- viscous force upwards (Stokes' law): $6\pi\eta rv$
+At terminal velocity the net force is zero:
+$$6\pi\eta rv=\tfrac43\pi r^3(\rho-\sigma)g$$
+$$v=\frac{2}{9}\,\frac{r^2(\rho-\sigma)g}{\eta}$$
+@3 2|F25|Obtain an expression for the coefficient of viscosity using Newton's law of viscosity for streamline flow.
+In streamline flow, layers at distance $x$ and $x+dx$ from a fixed surface move with velocities $v$ and $v+dv$. The velocity gradient is $\dfrac{dv}{dx}$.
+Newton's law: the viscous force $F$ is proportional to the area $A$ of the layer and to the velocity gradient.
+$$F\propto A\frac{dv}{dx}\quad\Rightarrow\quad F=\eta A\frac{dv}{dx}$$
+$$\eta=\frac{F}{A\,(dv/dx)}$$
+@3 3||Derive an expression for the capillary rise of a liquid.
+A capillary of radius $r$ dips in a liquid of density $\rho$, surface tension $T$ and angle of contact $\theta$. The pressure just below the concave meniscus is lower than atmospheric pressure by $\dfrac{2T}{R}$, where $R$ is the radius of the meniscus.
+The liquid rises to a height $h$ until its pressure makes up this difference: $h\rho g=\dfrac{2T}{R}$. From the geometry $R=\dfrac{r}{\cos\theta}$, so
+$$h=\frac{2T\cos\theta}{r\rho g}$$
+@3 4||State and prove Bernoulli's equation.
+**Statement:** for the streamline flow of an ideal fluid, $p+\frac12\rho v^2+\rho gh$ is constant.
+**Proof:** a volume $dV$ enters a tube at pressure $p_1$, speed $v_1$, height $h_1$ and leaves at $p_2,v_2,h_2$. The net work by pressure is $(p_1-p_2)dV$. It equals the gain in kinetic and potential energy:
+$$(p_1-p_2)dV=\tfrac12\rho\,dV(v_2^2-v_1^2)+\rho\,dV\,g(h_2-h_1)$$
+$$p_1+\tfrac12\rho v_1^2+\rho gh_1=p_2+\tfrac12\rho v_2^2+\rho gh_2$$
+@4 2|M22|Eight droplets of water, each of radius 0.2 mm, merge into one drop. Find the decrease in surface area.
+Volume is conserved: $R^3=8r^3$, so $R=2r=0.4$ mm.
+$$\Delta A=4\pi(8r^2-R^2)=4\pi(8\times0.04-0.16)=4\pi\times0.16\text{ mm}^2$$
+**Decrease ≈ 2.01 mm² = 2.01 × 10⁻⁶ m²**
+@4 2|J23|The excess pressure inside a water drop is 80 N/m² and the surface tension is 7.2 × 10⁻² N/m. Find its diameter.
+$$r=\frac{2T}{\Delta p}=\frac{2\times7.2\times10^{-2}}{80}=1.8\times10^{-3}\text{ m}$$
+**Diameter = 3.6 × 10⁻³ m = 3.6 mm**
+@4 3|F25|A water drop has diameter 0.6 mm. Surface tension is 72 dyne/cm and atmospheric pressure is 1.013 × 10⁵ N/m². Find the pressure inside the drop.
+$r=3\times10^{-4}$ m, $T=0.072$ N/m
+$$\Delta p=\frac{2T}{r}=\frac{2\times0.072}{3\times10^{-4}}=480\text{ N/m}^2$$
+$p_i=1.013\times10^5+480$
+**$p_i$ ≈ 1.018 × 10⁵ N/m²**
+@4 2|F23|Find the work done in blowing a soap bubble to a radius of 1 cm. Surface tension = 2.5 × 10⁻² N/m.
+A bubble has two surfaces:
+$$W=2\times4\pi r^2T=8\times3.142\times(10^{-2})^2\times2.5\times10^{-2}$$
+**W ≈ 6.28 × 10⁻⁵ J**
+@4 2|F26|A steel ball of radius 0.3 mm falls at 2 m/s in glycerine of viscosity 0.833 N s/m². Find the viscous force.
+$$F=6\pi\eta rv=6\times3.142\times0.833\times3\times10^{-4}\times2$$
+**F ≈ 9.42 × 10⁻³ N**
+@4 2|F24|A horizontal force of 0.5 N moves a plate of area 10⁻² m² at 3 × 10⁻² m/s over a glycerine layer 0.5 × 10⁻³ m thick. Find the viscosity.
+$$\eta=\frac{F\,dx}{A\,dv}=\frac{0.5\times0.5\times10^{-3}}{10^{-2}\times3\times10^{-2}}$$
+**η ≈ 0.833 N s/m²**
+@4 3|J24|An oil drop falls at a steady 9.8 cm/s in air. Density of oil 0.9013 g/cm³, density of air 0.0013 g/cm³, viscosity of air 1.8 × 10⁻⁴ poise. Find its radius.
+$v=0.098$ m/s, $\eta=1.8\times10^{-5}$ N s/m², $\rho-\sigma=900$ kg/m³
+$$r^2=\frac{9\eta v}{2(\rho-\sigma)g}=\frac{9\times1.8\times10^{-5}\times0.098}{2\times900\times9.8}=9\times10^{-10}$$
+**r = 3 × 10⁻⁵ m = 0.003 cm**
+@4 2|J23|An air bubble of diameter 0.4 mm is in a liquid of viscosity 0.1 N s/m² and specific gravity 0.9. Density of air is 1.29 kg/m³. Find its terminal velocity.
+$r=2\times10^{-4}$ m, density of liquid $=900$ kg/m³
+$$v=\frac29\,\frac{r^2(\rho-\sigma)g}{\eta}=\frac{2\times4\times10^{-8}\times(1.29-900)\times9.8}{9\times0.1}$$
+**v ≈ −7.83 × 10⁻⁴ m/s.** The negative sign means the bubble rises.

@@ -614,6 +614,10 @@ print('library  ', '/free-library.html')
 
 # ───────── sitemap ─────────
 base = [(SITE + '/', '1.0'), (SITE + '/jee.html', '0.7'), (SITE + '/mhtcet.html', '0.7'), (SITE + '/jee-main/', '0.9'), (SITE + '/neet/', '0.9'), (SITE + '/neet/pyq-mock-test-1.html', '0.8'), (SITE + '/jee-main/pyq-mock-test-2.html', '0.8'), (SITE + '/jee-main/mock-test-1.html', '0.8'), (SITE + '/jee-main/most-expected-questions-2027.html', '0.9'), (SITE + '/neet/most-expected-questions-2027.html', '0.9'), (SITE + '/12th/', '0.9'), (SITE + '/10th/', '0.9'), (SITE + '/tests/', '0.9'), (SITE + '/mhtcet/', '0.95')] + [(SITE + f'/mhtcet/{x}.html', '0.85') for x in ('pyq-mock-test-1', 'pyq-mock-test-2', 'pyq-mock-test-3', 'expected-2027-mock-test-1', 'expected-2027-mock-test-2')]
+# board question pages (made by board-src/build_board.py)
+for f in sorted(__import__('glob').glob(os.path.join(ROOT, '12th', '*', '*.html'))):
+    u = f[len(ROOT):].replace(os.sep, '/')
+    base.append((SITE + (u[:-10] if u.endswith('/index.html') else u), '0.9' if u.endswith('/index.html') else '0.85'))
 xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
 xml += ''.join(f'  <url><loc>{u}</loc><lastmod>{TODAY}</lastmod><priority>{p}</priority></url>\n' for u, p in base + urls)
 xml += '</urlset>\n'

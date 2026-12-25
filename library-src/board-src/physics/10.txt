@@ -1,0 +1,79 @@
+@1 1|J25|How does the final kinetic energy of a particle leaving a cyclotron depend on the exit radius R?
+$E_k=\dfrac{q^2B^2R^2}{2m}$, so **$E_k\propto R^2$**.
+@1 1|J24|What kind of particles does a cyclotron accelerate?
+**Charged particles**, usually heavy positive ions such as protons, deuterons and α-particles. It cannot accelerate neutrons, and it does not suit electrons.
+@1 1|M22|The unit Wb/m² is equal to which unit?
+**Tesla (T)**
+@1 1|F26|What force acts on a charge at rest in a uniform magnetic field?
+**Zero**, because $\vec F=q(\vec v\times\vec B)$ and $v=0$.
+@1 1|F25|How much work does a uniform magnetic field do on a charge moving perpendicular to it?
+**Zero.** The force is always perpendicular to the velocity, so it changes only the direction of motion.
+@1 1|F23|What is the net force on a closed current loop in a uniform magnetic field?
+**Zero**
+@1 1|F24|Write the vector formula for the torque on a current-carrying coil in terms of its magnetic dipole moment.
+**$\vec\tau=\vec\mu\times\vec B$**, where $\mu=NIA$
+@1 1|J23|A solenoid 25 cm long has 250 turns and carries 1 A. Find the magnetic induction inside it.
+$B=\mu_0nI=4\pi\times10^{-7}\times1000\times1\approx$ **1.257 × 10⁻³ T**
+@2 2|F24,J24|State and explain the Biot–Savart law.
+The magnetic field $dB$ at a point P due to a small current element $I\,dl$ is
+- proportional to the current $I$ and the length $dl$,
+- proportional to $\sin\theta$, where $\theta$ is the angle between $d\vec l$ and $\vec r$,
+- inversely proportional to the square of the distance $r$.
+$$dB=\frac{\mu_0}{4\pi}\,\frac{I\,dl\sin\theta}{r^2},\qquad d\vec B=\frac{\mu_0}{4\pi}\,\frac{I\,d\vec l\times\vec r}{r^3}$$
+$d\vec B$ is perpendicular to both $d\vec l$ and $\vec r$, given by the right-hand rule. $\mu_0=4\pi\times10^{-7}$ T m/A.
+@2 2|M22|Draw a neat labelled diagram of a suspended coil moving coil galvanometer.
+[[mcg]]
+@3 3|J23|Show that the deflection of a moving coil galvanometer is proportional to the current.
+A coil of $N$ turns, each of area $A$, carries current $I$ in a **radial** magnetic field $B$. The plane of the coil is always parallel to the field, so the deflecting torque is the same at every position:
+$$\tau_d=NIAB$$
+The coil turns and twists the suspension, whose restoring torque is $\tau_r=K\phi$, where $K$ is the torque per unit twist. In equilibrium
+$$K\phi=NIAB\quad\Rightarrow\quad\phi=\left(\frac{NAB}{K}\right)I$$
+$N,A,B,K$ are constant, so $\phi\propto I$.
+@3 3|J25,F25,F26|Derive the magnetic field due to a current in a circular arc of wire. Hence find the field at the centre of a circular loop.
+A wire is bent into an arc of radius $r$ which subtends an angle $\theta$ at the centre O. By the Biot–Savart law, for an element $dl$ (always perpendicular to $r$),
+$$dB=\frac{\mu_0}{4\pi}\frac{I\,dl\sin90°}{r^2}$$
+As $dl=r\,d\theta$, and all the $dB$ point in the same direction, perpendicular to the plane of the arc,
+$$B=\frac{\mu_0I}{4\pi r}\int_0^\theta d\theta=\frac{\mu_0I\theta}{4\pi r}\qquad(\theta\text{ in radian})$$
+**Full loop:** $\theta=2\pi$, so
+$$B=\frac{\mu_0I}{2r}$$
+@3 2|F23|Derive the magnetic induction of a toroid of N turns using Ampere's law.
+A toroid is a solenoid bent into a ring. Take a circular Amperian loop of radius $r$ inside the windings. By symmetry $B$ is tangential and constant along the loop.
+$$\oint\vec B\cdot d\vec l=B(2\pi r)=\mu_0NI$$
+$$B=\frac{\mu_0NI}{2\pi r}$$
+With $n=\dfrac{N}{2\pi r}$ turns per unit length, $B=\mu_0nI$. The field outside the windings is zero.
+@3 2|J25|Starting from the force on an arbitrarily shaped current-carrying wire, find the force on a closed circuit in a uniform magnetic field.
+The force on a small element is $d\vec F=I\,d\vec l\times\vec B$. For the whole wire,
+$$\vec F=I\int d\vec l\times\vec B$$
+$\vec B$ is uniform, so it comes out of the integral: $\vec F=I\left(\int d\vec l\right)\times\vec B$. For a **closed** circuit, the vector sum $\oint d\vec l=0$. Therefore
+$$\vec F=I\left(\oint d\vec l\right)\times\vec B=0$$
+The net force on a closed circuit in a uniform magnetic field is zero.
+@3 3|F26|A coaxial cable has a core of radius a and an outer conductor of radius b carrying equal and opposite currents I. Find B for (i) a < r < b and (ii) r > b.
+Use Ampere's law with a circular loop of radius $r$ coaxial with the cable.
+**(i) $a\lt r\lt b$:** the loop encloses only the core current $I$.
+$$B(2\pi r)=\mu_0I\quad\Rightarrow\quad B=\frac{\mu_0I}{2\pi r}$$
+The field is tangential, in circles around the core, with direction given by the right-hand rule for the core current.
+**(ii) $r>b$:** the net enclosed current is $I-I=0$, so
+$$B=0$$
+@3 3||Derive the force per unit length between two long parallel current-carrying wires.
+Wires carrying $I_1$ and $I_2$ are a distance $d$ apart. The field of wire 1 at wire 2 is $B_1=\dfrac{\mu_0I_1}{2\pi d}$. The force on a length $L$ of wire 2 is $F=I_2LB_1$, so
+$$\frac FL=\frac{\mu_0}{2\pi}\,\frac{I_1I_2}{d}$$
+The force is attractive for currents in the same direction and repulsive for opposite directions.
+@4 3|F24|A circular coil of 200 turns and radius 10 cm carries 0.5 A. Find the magnetic field at its centre.
+$$B=\frac{\mu_0NI}{2r}=\frac{4\pi\times10^{-7}\times200\times0.5}{2\times0.1}$$
+**B ≈ 6.28 × 10⁻⁴ T**
+@4 3|F25|A solenoid of length π m and diameter 5 cm has 1000 turns and carries 5 A. Find the magnetic field at its centre along the axis.
+$$B=\mu_0\frac NLI=4\pi\times10^{-7}\times\frac{1000}{\pi}\times5$$
+**B = 2 × 10⁻³ T**
+@4 3|M22|Find the magnetic field 3 cm from a very long straight wire carrying 6 A.
+$$B=\frac{\mu_0I}{2\pi r}=\frac{2\times10^{-7}\times6}{0.03}$$
+**B = 4 × 10⁻⁵ T**
+@4 2|J23|The magnetic field 2.4 cm from a long straight wire is 16 μT. Find the current.
+$$I=\frac{2\pi rB}{\mu_0}=\frac{0.024\times16\times10^{-6}}{2\times10^{-7}}$$
+**I = 1.92 A**
+@4 3|F23|Two long parallel wires 1.35 cm apart carry equal currents. The force per unit length is 4.76 × 10⁻² N/m. Find the current.
+$$\frac FL=\frac{\mu_0I^2}{2\pi d}\;\Rightarrow\;I^2=\frac{4.76\times10^{-2}\times1.35\times10^{-2}}{2\times10^{-7}}=3213$$
+**I ≈ 56.7 A**
+@4 3|J24|A circular loop of radius 12 cm has a magnetic field of 6 × 10⁻⁶ T at its centre. Find its magnetic moment.
+$I=\dfrac{2rB}{\mu_0}$ and $\mu=I\pi r^2$, so
+$$\mu=\frac{2\pi r^3B}{\mu_0}=\frac{r^3B}{2\times10^{-7}}=\frac{(0.12)^3\times6\times10^{-6}}{2\times10^{-7}}$$
+**μ ≈ 5.18 × 10⁻² A m²**

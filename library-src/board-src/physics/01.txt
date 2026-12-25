@@ -1,0 +1,128 @@
+@1 1|J25|To which type of body does the theorem of perpendicular axes apply?
+**A laminar (thin, plane) body.** The theorem $I_z=I_x+I_y$ needs all the mass to lie in one plane containing the X and Y axes.
+@1 1|F24|What is the moment of inertia of a uniform disc of mass M and radius R about its central axis?
+**$\dfrac{MR^2}{2}$**, for the axis through the centre and perpendicular to the plane of the disc.
+@1 1|J23|Which quantity stays constant in uniform circular motion: velocity, kinetic energy, displacement or acceleration?
+**Kinetic energy.** Speed is constant, so $\frac12mv^2$ is constant. Velocity and acceleration keep changing direction.
+@1 1|M22|In vertical circular motion, what is the difference in string tension between the horizontal position and the top?
+**$3mg$.** When the body just completes the circle, tension is 0 at the top and $3mg$ at the horizontal position. The difference is $3mg$ for any speed.
+@1 1|F26|Write the time period of a conical pendulum of length $l$ and semi-vertical angle $\theta$.
+**$T=2\pi\sqrt{\dfrac{l\cos\theta}{g}}$**
+@1 1|F25|A fan runs at $2\pi$ rad/s under a constant torque of 2 N m. Find its power.
+$P=\tau\omega=2\times2\pi=$ **$4\pi$ W** (about 12.57 W).
+@1 1|J24|State the radius of gyration of a solid sphere about its diameter.
+$MK^2=\frac25MR^2$, so **$K=\sqrt{\frac25}\,R\approx0.632R$**.
+@1 1|J25|A metal ring of radius 20 cm rotates about a transverse axis through its centre. Find its radius of gyration.
+For a ring $I=MR^2=MK^2$, so **$K=R=20$ cm** (0.2 m).
+@1 1|F25|Write the formula for the angle of banking.
+**$\theta=\tan^{-1}\left(\dfrac{v^2}{rg}\right)$**, where $v$ is the safe speed and $r$ the radius of the curve.
+@1 1|M22|Find the moment of inertia of a uniform disc of mass 10 kg and radius 60 cm about the central axis perpendicular to its plane.
+$I=\frac12MR^2=\frac12\times10\times(0.6)^2=$ **1.8 kg m²**
+@2 1|F24|Define centripetal force.
+The force that acts on a body in circular motion, **directed along the radius towards the centre**, and keeps it on the circular path. Its magnitude is $F=\dfrac{mv^2}{r}=mr\omega^2$.
+@2 1|F23|Can a vehicle move safely on a road with zero friction?
+On a **flat curved road, no**, because friction is the only source of centripetal force. On a **banked road, yes**, but only at the speed $v=\sqrt{rg\tan\theta}$, where the horizontal component of the normal reaction supplies the centripetal force.
+@2 2|M22|Define moment of inertia. State its SI unit and dimensions.
+The moment of inertia of a body about an axis is the sum of the products of the mass of each particle and the square of its perpendicular distance from the axis.
+$$I=\sum_i m_ir_i^2=\int r^2\,dm$$
+SI unit: **kg m²**. Dimensions: **$[L^2M^1T^0]$**.
+@3 2|F24,F26|Derive the maximum safe speed of a vehicle on a horizontal (unbanked) circular road. State its significance.
+Let a vehicle of mass $m$ move with speed $v$ on a horizontal curve of radius $r$. Three forces act on it: weight $mg$ downwards, normal reaction $N$ upwards and static friction $f_s$ towards the centre.
+Vertical balance: $N=mg$. Friction supplies the centripetal force:
+$$f_s=\frac{mv^2}{r}$$
+Static friction has a maximum value $\mu_sN=\mu_smg$, so
+$$\frac{mv^2}{r}\le\mu_smg\quad\Rightarrow\quad v_{max}=\sqrt{\mu_s\,r\,g}$$
+**Significance:** above this speed the vehicle skids outwards. The limit does not depend on the mass of the vehicle, and it falls on a wet or oily road because $\mu_s$ is smaller.
+@3 2|J24|Derive the minimum speed needed to perform stunts in a well of death (vertical cylindrical wall).
+Let the rider of total mass $m$ move in a horizontal circle of radius $r$ on the vertical wall.
+- The normal reaction $N$ is horizontal and gives the centripetal force: $N=\dfrac{mv^2}{r}$.
+- Friction acts upwards and balances the weight: $f_s=mg$.
+As $f_s\le\mu_sN$,
+$$mg\le\mu_s\frac{mv^2}{r}\quad\Rightarrow\quad v_{min}=\sqrt{\frac{rg}{\mu_s}}$$
+The minimum speed does not depend on the mass of the rider and vehicle.
+@3 2|F23,F25|State and prove the law of conservation of angular momentum.
+**Statement:** the angular momentum of a body is conserved if the resultant external torque on it is zero.
+**Proof:** angular momentum is $\vec L=\vec r\times\vec p$. Differentiating with respect to time,
+$$\frac{d\vec L}{dt}=\vec r\times\frac{d\vec p}{dt}+\frac{d\vec r}{dt}\times\vec p$$
+But $\dfrac{d\vec r}{dt}\times\vec p=\vec v\times m\vec v=0$ and $\dfrac{d\vec p}{dt}=\vec F$. Therefore
+$$\frac{d\vec L}{dt}=\vec r\times\vec F=\vec\tau$$
+If $\vec\tau=0$, then $\dfrac{d\vec L}{dt}=0$, so $\vec L$ is constant. For a rigid body this gives $I_1\omega_1=I_2\omega_2$.
+**Example:** a dancer spins faster on folding the arms, because $I$ falls and $\omega$ rises.
+@3 4|F23|A body on a string just completes a vertical circle. Derive its speed at the lowest point, the midway point and the top.
+Let mass $m$ move in a vertical circle of radius $r$.
+**Top (A):** weight and tension both act towards the centre: $mg+T_A=\dfrac{mv_A^2}{r}$. The body just completes the circle when $T_A=0$, so
+$$v_A=\sqrt{rg}$$
+**Bottom (B):** it is $2r$ below A. By conservation of energy,
+$$\tfrac12mv_B^2=\tfrac12mv_A^2+mg(2r)\;\Rightarrow\;v_B^2=rg+4rg\;\Rightarrow\;v_B=\sqrt{5rg}$$
+**Midway (C):** it is $r$ below A, so
+$$\tfrac12mv_C^2=\tfrac12mv_A^2+mgr\;\Rightarrow\;v_C^2=rg+2rg\;\Rightarrow\;v_C=\sqrt{3rg}$$
+Hence $v_A:v_C:v_B=1:\sqrt3:\sqrt5$.
+@3 2|J25|Derive the moment of inertia of a uniform disc about an axis through its centre, perpendicular to its plane.
+Let the disc have mass $M$, radius $R$ and surface density $\sigma=\dfrac{M}{\pi R^2}$. Divide it into thin concentric rings. A ring of radius $r$ and width $dr$ has mass $dm=\sigma\,2\pi r\,dr$ and moment of inertia $r^2\,dm$.
+$$I=\int_0^R r^2\,\sigma\,2\pi r\,dr=2\pi\sigma\left[\frac{r^4}{4}\right]_0^R=\frac{\pi\sigma R^4}{2}$$
+Putting $\sigma=\dfrac{M}{\pi R^2}$,
+$$I=\frac{MR^2}{2}$$
+@3 3|J25|Derive an expression for the torque on a body rotating with constant angular acceleration.
+Consider a rigid body rotating about an axis with constant angular acceleration $\alpha$. Its particles have masses $m_1,m_2,\dots$ at perpendicular distances $r_1,r_2,\dots$ from the axis.
+Every particle has the same $\alpha$, but its linear acceleration is $a_i=r_i\alpha$. The force on it is $f_i=m_ir_i\alpha$, and the torque of this force about the axis is
+$$\tau_i=f_ir_i=m_ir_i^2\alpha$$
+All these torques act along the axis in the same sense, so
+$$\tau=(m_1r_1^2+m_2r_2^2+\dots)\alpha=\left(\sum m_ir_i^2\right)\alpha$$
+$$\tau=I\alpha$$
+@3 3|M22|Derive the kinetic energy of a body rotating with uniform angular velocity.
+A rigid body rotates with angular velocity $\omega$. A particle of mass $m_i$ at distance $r_i$ from the axis has linear speed $v_i=r_i\omega$ and kinetic energy
+$$E_i=\tfrac12m_iv_i^2=\tfrac12m_ir_i^2\omega^2$$
+Adding over all particles, with $\omega$ common to all,
+$$E=\tfrac12\left(\sum m_ir_i^2\right)\omega^2=\tfrac12I\omega^2$$
+As $L=I\omega$, this can also be written $E=\dfrac{L^2}{2I}$.
+@3 4|J23|State and prove the theorem of parallel axes.
+**Statement:** the moment of inertia of a body about any axis equals its moment of inertia about a parallel axis through its centre of mass plus the product of its mass and the square of the distance between the two axes: $I_O=I_C+Mh^2$.
+[[parallel]]
+**Proof:** let an axis through O be parallel to the axis through the centre of mass C, with $OC=h$. Take a mass element $dm$ at D. Draw DN perpendicular to OC produced.
+$$I_C=\int(DC)^2dm,\qquad I_O=\int(DO)^2dm$$
+From the right-angled triangle DNO,
+$$DO^2=DN^2+(NC+CO)^2=(DN^2+NC^2)+2\,NC\cdot h+h^2=DC^2+2h\,NC+h^2$$
+$$I_O=\int(DC)^2dm+2h\int NC\,dm+h^2\int dm$$
+$\int NC\,dm=0$, because C is the centre of mass. Hence
+$$I_O=I_C+Mh^2$$
+@3 3||State and prove the theorem of perpendicular axes.
+**Statement:** the moment of inertia of a laminar body about an axis perpendicular to its plane equals the sum of its moments of inertia about two mutually perpendicular axes in its plane, all three axes being concurrent.
+**Proof:** let the lamina lie in the XY plane. An element $dm$ at P$(x,y)$ is at distance $y$ from the X axis, $x$ from the Y axis and $\sqrt{x^2+y^2}$ from the Z axis.
+$$I_x=\int y^2dm,\quad I_y=\int x^2dm,\quad I_z=\int(x^2+y^2)\,dm$$
+$$\therefore\; I_z=I_x+I_y$$
+@3 3||Derive the angle of banking and the most safe speed on a banked road (neglect friction).
+On a road banked at $\theta$, resolve the normal reaction $N$:
+$$N\cos\theta=mg,\qquad N\sin\theta=\frac{mv^2}{r}$$
+Dividing,
+$$\tan\theta=\frac{v^2}{rg}\quad\Rightarrow\quad\theta=\tan^{-1}\!\left(\frac{v^2}{rg}\right),\qquad v=\sqrt{rg\tan\theta}$$
+@3 3||Derive the kinetic energy of a body rolling without slipping.
+Rolling is translation of the centre of mass plus rotation about it. With $v=R\omega$ and $I=MK^2$,
+$$E=\tfrac12Mv^2+\tfrac12I\omega^2=\tfrac12Mv^2+\tfrac12MK^2\frac{v^2}{R^2}$$
+$$E=\tfrac12Mv^2\left(1+\frac{K^2}{R^2}\right)$$
+@4 2|J23|A motorcyclist rides in a well of death of inner radius 4 m. The coefficient of static friction is 0.4 and g = 10 m/s². Find the maximum period of revolution.
+The period is maximum when the speed is minimum.
+$$v_{min}=\sqrt{\frac{rg}{\mu_s}}=\sqrt{\frac{4\times10}{0.4}}=10\text{ m/s}$$
+$$T_{max}=\frac{2\pi r}{v_{min}}=\frac{2\times3.142\times4}{10}$$
+**$T_{max}\approx2.51$ s**
+@4 2|J24|A curved track has radius 288 m and a maximum safe speed of 216 km/h. Find the angle of banking.
+$v=216\times\frac5{18}=60$ m/s
+$$\tan\theta=\frac{v^2}{rg}=\frac{3600}{288\times9.8}=1.2755$$
+**$\theta\approx51.9°$** (51.3° if g is taken as 10 m/s²)
+@4 3|F24|A circular track has radius 200 m and a maximum safe speed of 25 m/s. Find the angle of banking.
+$$\tan\theta=\frac{v^2}{rg}=\frac{625}{200\times9.8}=0.3189$$
+**$\theta\approx17.7°$** (17° 42′)
+@4 2|F26|A ceiling fan of moment of inertia 2 kg m² reaches 60 rpm in $2\pi$ seconds. Find its power.
+$\omega=2\pi n=2\pi\times1=2\pi$ rad/s
+$$P=\frac{\text{work}}{\text{time}}=\frac{\frac12I\omega^2}{t}=\frac{\frac12\times2\times4\pi^2}{2\pi}=2\pi$$
+**P ≈ 6.28 W**
+@4 2|J24|A torque of 400 N m acting on a body of mass 40 kg produces an angular acceleration of 20 rad/s². Find its moment of inertia.
+$$I=\frac{\tau}{\alpha}=\frac{400}{20}$$
+**I = 20 kg m²** (the mass is not needed here)
+@4 3|F25|A flywheel of mass 100 kg and radius 1.5 m starts from rest under a constant torque of 2000 N m. Find the work done in the first 4 revolutions.
+$\theta=4\times2\pi=8\pi=25.14$ rad
+$$W=\tau\theta=2000\times25.14$$
+**W ≈ 5.03 × 10⁴ J**
+@4 2|F26|The moment of inertia of a solid sphere about its diameter is 25 kg m². Find it about a tangent.
+$I_C=\frac25MR^2=25$, so $MR^2=62.5$ kg m².
+By the parallel axes theorem, $I_{tangent}=I_C+MR^2=25+62.5$
+**I = 87.5 kg m²**

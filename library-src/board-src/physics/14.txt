@@ -1,0 +1,60 @@
+@1 1|F24|The frequency of light falling on a photosensitive surface is doubled. How does the maximum kinetic energy of the photoelectrons change?
+It becomes **more than twice** the first value. $K_2=2h\nu-\phi_0=2K_1+\phi_0$.
+@1 1|F23|The maximum kinetic energy of photoelectrons is 2 eV. What is the stopping potential?
+**2 V**, because $eV_0=K_{max}$.
+@1 1|F24|The stopping potential is 1.5 V. Find the maximum kinetic energy of the photoelectrons.
+**1.5 eV** = $1.5\times1.6\times10^{-19}=2.4\times10^{-19}$ J
+@1 1|F26|Above the threshold frequency, the frequency of light is increased with intensity and potential fixed. What happens to the photoelectric current?
+**It stays the same.** The saturation current depends on intensity, not on frequency.
+@1 1|J25|Which of zinc, cadmium, magnesium and sodium shows the photoelectric effect with visible light?
+**Sodium.** Its work function is low (about 2.3 eV). The others need ultraviolet light.
+@1 1|F26|Find the ratio of the wavelengths of photons of energy 5 eV and 2.5 eV.
+$\lambda\propto\dfrac1E$, so **1 : 2**
+@1 1|J24,F25|An electron, a proton, an α-particle and a hydrogen atom have the same kinetic energy. Which has the longest de Broglie wavelength?
+**The electron.** $\lambda=\dfrac{h}{\sqrt{2mE}}$, so the lightest particle has the longest wavelength.
+@1 1|J25|Light of wavelength 4000 Å has a power of 0.1 W. Find the number of photons per second.
+$n=\dfrac{P\lambda}{hc}=\dfrac{0.1\times4\times10^{-7}}{6.63\times10^{-34}\times3\times10^8}\approx$ **2.01 × 10¹⁷ per second**
+@1 1|F23|Find the de Broglie wavelength of an electron accelerated through 100 V, in nm.
+$\lambda=\dfrac{1.228}{\sqrt V}$ nm $=\dfrac{1.228}{10}=$ **0.1228 nm**
+@1 1|M22|Is red light always necessary for the photoelectric effect? Give a reason.
+**No.** Emission needs light of frequency above the threshold frequency of the metal. Red light has the lowest frequency in the visible range and does not eject electrons from most metals.
+@2 2|F24,J24|What is the photoelectric effect?
+The emission of electrons from a metal surface when electromagnetic radiation of **suitable (high enough) frequency** falls on it. The emitted electrons are called photoelectrons.
+@3 3|F23,F24,J24|With a circuit diagram, describe an experiment to study the photoelectric effect. State its characteristics.
+[[photo]]
+**Apparatus:** an evacuated glass tube with a quartz window has a photosensitive emitter E and a collector C. A variable battery with a commutator applies a potential to C, positive or negative with respect to E. A microammeter measures the current and a voltmeter the potential difference.
+**Procedure:** light of known frequency and intensity falls on E. The photocurrent is noted for different potentials, intensities and frequencies.
+**Characteristics:**
+- There is a **threshold frequency** $\nu_0$ for each metal. Below it there is no emission, however bright the light.
+- The photocurrent is proportional to the **intensity** of light, for a given frequency above $\nu_0$.
+- The maximum kinetic energy (stopping potential) rises with **frequency** and does not depend on intensity.
+- Emission is **instantaneous**.
+@3 3|J23,F25|State Einstein's photoelectric equation, explain each term, and use it to explain the characteristics of the photoelectric effect.
+$$K_{max}=\tfrac12mv_{max}^2=h\nu-\phi_0=h(\nu-\nu_0)$$
+- $h\nu$: energy of the incident photon
+- $\phi_0=h\nu_0$: work function, the minimum energy needed to free an electron
+- $K_{max}$: maximum kinetic energy of the photoelectron, equal to $eV_0$
+**Explanation:**
+- **Threshold frequency:** if $\nu\lt\nu_0$, $K_{max}$ would be negative, which is impossible. So there is no emission.
+- **Kinetic energy** depends linearly on $\nu$ and not on intensity.
+- **Photocurrent:** higher intensity means more photons per second. Each ejects at most one electron, so the current is proportional to intensity.
+- **No time lag:** one photon gives all its energy to one electron in a single collision.
+@3 3|M22,F26|Explain the de Broglie wavelength. Obtain its expression for matter waves and for an electron accelerated through V volts.
+De Broglie proposed that every moving particle has a wave associated with it, called a **matter wave**.
+For a photon, $E=h\nu=\dfrac{hc}{\lambda}$ and $E=pc$, so $p=\dfrac h\lambda$. The same relation holds for a particle of mass $m$ and speed $v$:
+$$\lambda=\frac hp=\frac{h}{mv}$$
+**Electron:** accelerated from rest through $V$ volts, it gains $\frac12mv^2=eV$, so $p=\sqrt{2meV}$.
+$$\lambda=\frac{h}{\sqrt{2meV}}$$
+Putting in the values of $h,m$ and $e$,
+$$\lambda=\frac{1.228}{\sqrt V}\text{ nm}$$
+@4 2|F25|Find the energy of a photon of wavelength 4000 Å.
+$$E=\frac{hc}{\lambda}=\frac{6.63\times10^{-34}\times3\times10^8}{4\times10^{-7}}=4.97\times10^{-19}\text{ J}$$
+**E ≈ 4.97 × 10⁻¹⁹ J ≈ 3.11 eV**
+@4 2|M22|The work function of a metal is 4.2 eV. Find its threshold wavelength.
+$$\lambda_0=\frac{hc}{\phi_0}=\frac{6.63\times10^{-34}\times3\times10^8}{4.2\times1.6\times10^{-19}}$$
+**λ₀ ≈ 2.96 × 10⁻⁷ m = 2960 Å**
+@4 3|J23,J25|An electron and a proton have the same de Broglie wavelength. Find the ratio of (i) their momenta and (ii) their kinetic energies.
+**(i)** $p=\dfrac h\lambda$ is the same for both, so $p_e:p_p=$ **1 : 1**
+**(ii)** $E=\dfrac{p^2}{2m}$, so
+$$\frac{E_e}{E_p}=\frac{m_p}{m_e}=\frac{1.673\times10^{-27}}{9.1\times10^{-31}}$$
+**Ratio ≈ 1838 : 1**

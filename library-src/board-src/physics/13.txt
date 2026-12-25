@@ -1,0 +1,74 @@
+@1 1|M22,F23|What is the average value of an alternating current over a full cycle?
+**Zero**
+@1 1|F26|In a series LCR circuit $X_L>X_C$. What is the sign of tan φ?
+$\tan\phi=\dfrac{X_L-X_C}{R}$ is **positive**. The circuit is inductive, and the voltage leads the current.
+@1 1|J24|Find the power factor of a series LCR circuit with a phase difference of 45°.
+$\cos45°=\dfrac{1}{\sqrt2}=$ **0.707**
+@1 1|J25|Define admittance.
+The reciprocal of impedance: **$Y=\dfrac1Z$**. SI unit: siemens (Ω⁻¹).
+@1 1|J23|What are the conditions for current and impedance in a parallel resonance circuit?
+At resonance the **impedance is maximum** and the **current is minimum**. It is therefore called a rejector circuit.
+@2 3|M22,J23|Define inductive reactance, capacitive reactance and impedance. Give the formulas.
+- **Inductive reactance:** the opposition offered by an inductor to alternating current. $X_L=\omega L=2\pi fL$
+- **Capacitive reactance:** the opposition offered by a capacitor to alternating current. $X_C=\dfrac{1}{\omega C}=\dfrac{1}{2\pi fC}$
+- **Impedance:** the total effective opposition of a circuit to alternating current. $Z=\sqrt{R^2+(X_L-X_C)^2}$
+All three are measured in ohm.
+@2 2|J24|State the formulas for (i) average power in an LCR circuit and (ii) the Q-factor.
+**(i)** $P_{av}=e_{rms}\,i_{rms}\cos\phi$
+**(ii)** $Q=\dfrac{\omega_r}{2\Delta\omega}=\dfrac{\omega_rL}{R}=\dfrac1R\sqrt{\dfrac LC}$
+@3 3|F24,J24,J25|Derive the impedance of a series LCR circuit using a phasor diagram.
+[[phasor]]
+An alternating EMF $e=e_0\sin\omega t$ is applied to $L$, $C$ and $R$ in series. The same current $i$ flows through all three, with peak voltages
+- $e_R=i_0R$, in phase with the current
+- $e_L=i_0X_L$, leading the current by $90°$
+- $e_C=i_0X_C$, lagging the current by $90°$
+$e_L$ and $e_C$ are opposite in phase, so their resultant is $(e_L-e_C)$, at right angles to $e_R$. From the phasor diagram,
+$$e_0^2=e_R^2+(e_L-e_C)^2=i_0^2\left[R^2+(X_L-X_C)^2\right]$$
+$$Z=\frac{e_0}{i_0}=\sqrt{R^2+(X_L-X_C)^2}=\sqrt{R^2+\left(\omega L-\frac{1}{\omega C}\right)^2}$$
+The phase difference is given by $\tan\phi=\dfrac{X_L-X_C}{R}$.
+@3 3|F26|Obtain the expression for the resonant frequency of a series LCR circuit.
+The current in the circuit is
+$$i_{rms}=\frac{e_{rms}}{\sqrt{R^2+(X_L-X_C)^2}}$$
+It is maximum when the impedance is minimum, that is, when $X_L=X_C$. This is **resonance**, with $Z=R$. If the frequency then is $f_r$,
+$$2\pi f_rL=\frac{1}{2\pi f_rC}\;\Rightarrow\;f_r^2=\frac{1}{4\pi^2LC}$$
+$$f_r=\frac{1}{2\pi\sqrt{LC}}$$
+@3 4|F25|Obtain an expression for the average power dissipated in a series LCR circuit.
+Let $e=e_0\sin\omega t$ and $i=i_0\sin(\omega t-\phi)$. The instantaneous power is
+$$P=ei=e_0i_0\sin\omega t\,\sin(\omega t-\phi)$$
+$$=e_0i_0\left[\sin^2\omega t\cos\phi-\sin\omega t\cos\omega t\sin\phi\right]$$
+Averaged over one cycle, $\overline{\sin^2\omega t}=\frac12$ and $\overline{\sin\omega t\cos\omega t}=0$. So
+$$P_{av}=\frac{e_0i_0}{2}\cos\phi=\frac{e_0}{\sqrt2}\frac{i_0}{\sqrt2}\cos\phi$$
+$$P_{av}=e_{rms}\,i_{rms}\cos\phi$$
+$\cos\phi=\dfrac RZ$ is the **power factor**. For a pure resistor $\cos\phi=1$. For a pure inductor or capacitor $\cos\phi=0$, so no power is dissipated.
+@3 3||Show that the current in a pure inductor lags the EMF by 90°.
+$e=e_0\sin\omega t$ is applied to an inductor $L$. As $e=L\dfrac{di}{dt}$,
+$$i=\frac{e_0}{L}\int\sin\omega t\,dt=-\frac{e_0}{\omega L}\cos\omega t=i_0\sin\left(\omega t-\frac\pi2\right)$$
+with $i_0=\dfrac{e_0}{\omega L}$. The current lags behind the EMF by $\dfrac\pi2$.
+@4 2|F23|A 100 Ω resistor is connected to a 220 V, 50 Hz AC supply. Find (i) the rms current and (ii) the net power consumed over a full cycle.
+**(i)** $i_{rms}=\dfrac{220}{100}=$ **2.2 A**
+**(ii)** $P=e_{rms}i_{rms}=220\times2.2=$ **484 W**
+@4 2|F26|A 200 mH inductor is connected to an AC source of peak EMF 220 V and frequency 50 Hz. Find the peak current.
+$$X_L=2\pi fL=2\times3.142\times50\times0.2=62.84\ \Omega$$
+$$i_0=\frac{220}{62.84}$$
+**$i_0$ ≈ 3.5 A**
+@4 3|J23|A 200 mH inductor is connected to an AC source of peak EMF 210 V and frequency 50 Hz. Find the peak current. What is the instantaneous voltage of the source when the current is at its peak?
+$X_L=62.84\ \Omega$
+$$i_0=\frac{210}{62.84}\approx3.34\text{ A}$$
+In a pure inductor the current lags the voltage by 90°, so the voltage is zero when the current is at its peak.
+**$i_0$ ≈ 3.34 A, instantaneous voltage = 0**
+@4 3|F24|An alternating EMF is e = 8 sin(628.4 t). Find (i) the peak EMF, (ii) the frequency and (iii) the instantaneous EMF at t = 10 ms.
+**(i)** $e_0=$ **8 V**
+**(ii)** $f=\dfrac{628.4}{2\times3.142}=$ **100 Hz**
+**(iii)** $e=8\sin(628.4\times0.01)=8\sin(6.284)=8\sin2\pi=$ **0 V**
+@4 2|F25|A series LCR circuit has R = 3 Ω, $X_L$ = 8 Ω and $X_C$ = 4 Ω. Find the phase difference between voltage and current.
+$$\tan\phi=\frac{X_L-X_C}{R}=\frac{8-4}{3}=1.333$$
+**φ ≈ 53.1°**, with the voltage leading the current
+@4 3|F23|An alternating voltage e = 140 sin(314 t) is applied across a 50 Ω resistor. Find (i) the frequency of the source and (ii) the rms current.
+**(i)** $f=\dfrac{314}{2\pi}\approx$ **50 Hz**
+**(ii)** $e_{rms}=\dfrac{140}{\sqrt2}=98.99$ V, so $i_{rms}=\dfrac{98.99}{50}\approx$ **1.98 A**
+@4 2|J25|An EMF e = 140 sin(3142 t) is applied to a pure resistor and the rms current is 1.98 A. Find the resistance.
+$$R=\frac{e_0/\sqrt2}{i_{rms}}=\frac{98.99}{1.98}$$
+**R ≈ 50 Ω**
+@4 2|M22|A 0.1 H inductor, a 25 × 10⁻⁶ F capacitor and a 15 Ω resistor are in series with a 120 V, 50 Hz supply. Find the resonant frequency.
+$$f_r=\frac{1}{2\pi\sqrt{LC}}=\frac{1}{2\times3.142\sqrt{0.1\times25\times10^{-6}}}$$
+**$f_r$ ≈ 100.65 Hz**

@@ -1,0 +1,84 @@
+@1 1|M22,F23|The first law of thermodynamics is based on the conservation of which quantity?
+**Energy**
+@1 1|F26|What is a process with no exchange of heat called?
+**Adiabatic process** ($Q=0$)
+@1 1|F24|In a cyclic process, how are ΔU, W and Q related?
+The system returns to its initial state, so $\Delta U=0$ and **$W=Q$**.
+@1 1|J23|The second law of thermodynamics deals with the transfer of which quantity?
+**Heat.** It fixes the direction in which heat flows naturally, from a hot body to a cold one.
+@1 1|F25|Two systems are each in thermal equilibrium with a third, so they are in equilibrium with each other. Which law is this?
+**The zeroth law of thermodynamics**
+@2 1|F25|What is a thermodynamic system?
+A collection of a large number of objects or particles, separated from everything else by a **boundary**, whose state is described by variables such as pressure, volume and temperature.
+@2 1|F24|What is meant by the surroundings of a system?
+Everything **outside the boundary** of the system that can exchange energy or matter with it.
+@2 2|M22|Define a thermodynamic process. Name any two types.
+A process in which the state of a system changes from one equilibrium state to another, by a change in its pressure, volume or temperature.
+Types: **isothermal, adiabatic**, isobaric, isochoric, cyclic (any two).
+@2 2|J24|Explain a cyclic process.
+A process in which the system returns to its **initial state** after a series of changes. It is a closed loop on the p–V diagram.
+- Initial and final states are the same, so $\Delta U=0$.
+- By the first law, $Q=W$: the net heat absorbed equals the net work done.
+- The net work equals the **area enclosed** by the loop. It is positive for a clockwise loop and negative for an anticlockwise loop.
+Heat engines and refrigerators work in cycles.
+@2 3|M22,F25,F26|Define mechanical, chemical and thermal equilibrium of a thermodynamic system.
+- **Mechanical equilibrium:** there are no unbalanced forces within the system, or between the system and its surroundings.
+- **Chemical equilibrium:** there is no chemical reaction in the system, and no transfer of matter from one part to another.
+- **Thermal equilibrium:** the temperature is uniform throughout the system and does not change with time.
+@2 2|F24|Explain how the internal energy of a gas changes when it is heated.
+Heat a gas in a cylinder with a movable piston. The heat $Q$ increases the random motion of the molecules, so the temperature and internal energy rise by $\Delta U$. The gas may also expand and do work $W$ on the piston.
+$$Q=\Delta U+W\quad\Rightarrow\quad\Delta U=Q-W$$
+If the volume is fixed, $W=0$ and all the heat goes into internal energy.
+@2 2|J23,J25|Define an isothermal process and an adiabatic process.
+**Isothermal:** a change at **constant temperature**. For an ideal gas $\Delta U=0$ and $pV=$ constant. It must be slow, with conducting walls.
+**Adiabatic:** a change with **no heat exchange** with the surroundings. $Q=0$ and $pV^\gamma=$ constant. It must be sudden, or have insulating walls.
+@3 3|F23,F24,J25|Derive the work done in an isothermal process and draw its p–V diagram.
+[[isotherm]]
+Let $n$ moles of an ideal gas expand from $V_i$ to $V_f$ at constant temperature $T$.
+$$W=\int_{V_i}^{V_f}p\,dV$$
+From $pV=nRT$, $p=\dfrac{nRT}{V}$, so
+$$W=nRT\int_{V_i}^{V_f}\frac{dV}{V}=nRT\ln\frac{V_f}{V_i}$$
+At constant temperature $p_iV_i=p_fV_f$, hence
+$$W=2.303\,nRT\log_{10}\frac{V_f}{V_i}=2.303\,nRT\log_{10}\frac{p_i}{p_f}$$
+As $\Delta U=0$, $Q=W$: all the heat supplied is turned into work.
+@3 4|J23,J24|Draw p–V diagrams and explain positive and negative work, with one example of each.
+[[pvwork]]
+Work done by a gas is $W=\int p\,dV$, the area under the p–V curve.
+- **Positive work:** the gas **expands**, $V_f>V_i$, and the system does work on its surroundings. Example: hot gas pushing the piston in an engine.
+- **Negative work:** the gas is **compressed**, $V_f\lt V_i$, and the surroundings do work on the system. Example: pumping air into a bicycle tyre.
+@3 3||Derive the work done in an adiabatic process.
+For an adiabatic change $pV^\gamma=C$, so $p=CV^{-\gamma}$.
+$$W=\int_{V_i}^{V_f}CV^{-\gamma}dV=\frac{C}{1-\gamma}\left(V_f^{1-\gamma}-V_i^{1-\gamma}\right)$$
+Using $C=p_iV_i^\gamma=p_fV_f^\gamma$,
+$$W=\frac{p_iV_i-p_fV_f}{\gamma-1}=\frac{nR(T_i-T_f)}{\gamma-1}$$
+@3 3||State the two statements of the second law. Write the efficiency of a Carnot engine and the coefficient of performance of a refrigerator.
+**Kelvin–Planck:** no engine can take heat from a source and turn all of it into work in a cycle.
+**Clausius:** heat cannot flow from a colder body to a hotter body without external work.
+$$\eta=\frac{W}{Q_H}=1-\frac{T_C}{T_H},\qquad K=\frac{Q_C}{W}=\frac{T_C}{T_H-T_C}$$
+@4 3|F25,F26|0.5 mole of an ideal gas at 300 K expands isothermally from 2 L to 6 L. Find (i) the work done by the gas and (ii) the heat supplied. R = 8.31 J/mol K.
+$$W=nRT\ln\frac{V_f}{V_i}=0.5\times8.31\times300\times\ln3=1246.5\times1.0986$$
+**(i) W ≈ 1369 J** (about 1.37 kJ)
+Temperature is constant, so $\Delta U=0$ and $Q=W$.
+**(ii) Q ≈ 1369 J**
+@4 2|F23|104 kJ of work is done on a gas and it releases 125 kJ of heat. Find the change in internal energy.
+Work is done **on** the gas, so $W=-104$ kJ. Heat is **released**, so $Q=-125$ kJ.
+$$\Delta U=Q-W=-125-(-104)$$
+**ΔU = −21 kJ.** The internal energy decreases.
+Note: some online copies of this paper show "104 J". With that value the same method gives ΔU ≈ −124.9 kJ.
+@4 2|J23|One mole of an ideal gas at 1.0 MPa and 27 °C expands at constant pressure until its volume doubles. Find the work done.
+$W=p(V_f-V_i)=p(2V_i-V_i)=pV_i=nRT$
+$$W=1\times8.31\times300$$
+**W ≈ 2.49 × 10³ J**
+@4 2|M22|A gas at 2 × 10⁵ N/m² has volume 6 × 10⁻³ m³. 150 J of work is done on it in an isobaric compression. Find the final volume.
+Work done by the gas is $-150$ J.
+$$V_f=V_i+\frac Wp=6\times10^{-3}-\frac{150}{2\times10^5}=6\times10^{-3}-0.75\times10^{-3}$$
+**$V_f$ = 5.25 × 10⁻³ m³**
+@4 2|F23|An ideal monatomic gas is compressed adiabatically until its temperature doubles. Find the ratio of final to initial pressure.
+In an adiabatic change $T^\gamma p^{1-\gamma}$ is constant, so
+$$\frac{p_f}{p_i}=\left(\frac{T_f}{T_i}\right)^{\frac{\gamma}{\gamma-1}},\qquad\gamma=\tfrac53\Rightarrow\frac{\gamma}{\gamma-1}=\frac52$$
+$$\frac{p_f}{p_i}=2^{5/2}$$
+**Ratio ≈ 5.66**
+@4 3|J25|An engine takes 4000 J from a reservoir at 500 K and rejects 2000 J to a reservoir at 200 K. Find (i) the work done and (ii) the efficiency.
+**(i)** $W=Q_H-Q_C=4000-2000=$ **2000 J**
+**(ii)** $\eta=\dfrac{W}{Q_H}=\dfrac{2000}{4000}=0.5=$ **50%**
+Note: the paper calls it a Carnot engine. An ideal Carnot engine between 500 K and 200 K would have $\eta=1-\frac{200}{500}=60\%$, so the heat values given are those of a less efficient engine. In the exam, show the heat calculation and mention this limit.

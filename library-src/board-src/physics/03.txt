@@ -1,0 +1,102 @@
+@1 1|F23|Write the formula for the mean free path of gas molecules of diameter d and number density n.
+**$\lambda=\dfrac{1}{\sqrt2\,\pi n d^2}$**
+@1 1|M22|How does the rms speed of gas molecules depend on absolute temperature?
+$v_{rms}=\sqrt{\dfrac{3RT}{M_0}}$, so **$v_{rms}\propto\sqrt T$**.
+@1 1|F25|Which of these is diathermanous: wood, iron, glass or copper?
+**Glass.** A diathermanous substance lets heat radiation pass through it.
+@1 1|J24|State the emissivity and the transmittance of a perfect black body.
+**Emissivity = 1, transmittance = 0.** It absorbs all the radiation falling on it.
+@1 1|J25|What is the coefficient of transmission of an athermanous substance?
+**Zero**, because it does not transmit any heat radiation.
+@1 1|J23|Which law states that the coefficient of absorption equals the coefficient of emission?
+**Kirchhoff's law of heat radiation**
+@1 1|F26|What kind of energy do the molecules of an ideal gas have?
+**Only kinetic energy.** There are no intermolecular forces, so the potential energy is zero.
+@1 1|J24|Find the ratio of emissive powers of a black body at 927 °C and 327 °C.
+$\left(\dfrac{1200}{600}\right)^4=$ **16 : 1**
+@1 1|J25|The pressure of a gas in a closed vessel rises by 0.4% when it is heated by 1 °C. Find its initial temperature.
+At constant volume $\dfrac{\Delta p}{p}=\dfrac{\Delta T}{T}$, so $T=\dfrac{1}{0.004}=$ **250 K**
+@1 1|F25|Find the kinetic energy of 1 litre of an ideal gas at STP.
+$E=\frac32pV=\frac32\times1.013\times10^5\times10^{-3}\approx$ **152 J**
+@3 4|M22,F23|Derive the expression for the pressure exerted by a gas using kinetic theory.
+Let $N$ molecules, each of mass $m$, be in a cube of side $L$ and volume $V=L^3$.
+A molecule with velocity component $v_x$ hits the wall perpendicular to the X axis and rebounds elastically. Its momentum changes by $2mv_x$. The time between two hits on the same wall is $\dfrac{2L}{v_x}$.
+Average force on the wall by one molecule:
+$$f=\frac{2mv_x}{2L/v_x}=\frac{mv_x^2}{L}$$
+Pressure due to all the molecules on area $L^2$:
+$$p=\frac{m}{L^3}\left(v_{x1}^2+v_{x2}^2+\dots+v_{xN}^2\right)=\frac{mN}{V}\overline{v_x^2}$$
+Motion is random, so $\overline{v_x^2}=\overline{v_y^2}=\overline{v_z^2}=\frac13\overline{v^2}$. Therefore
+$$p=\frac13\,\frac NV\,m\,\overline{v^2}=\frac13\rho\,\overline{v^2}$$
+@3 2|J24|Show that the average energy per molecule is proportional to the absolute temperature.
+From kinetic theory $pV=\frac13Nm\overline{v^2}=\frac23N\left(\frac12m\overline{v^2}\right)$.
+For an ideal gas $pV=Nk_BT$. Equating,
+$$\tfrac23N\left(\tfrac12m\overline{v^2}\right)=Nk_BT$$
+$$\tfrac12m\overline{v^2}=\tfrac32k_BT$$
+So the average kinetic energy per molecule is **proportional to T** and does not depend on the gas.
+@3 3|F24|Prove Mayer's relation $C_p-C_v=R/J$.
+Heat one mole of an ideal gas through $dT$.
+**At constant volume** no work is done: $dQ_v=dE=C_v\,dT$.
+**At constant pressure** the gas also does work $p\,dV$: $dQ_p=C_p\,dT=dE+p\,dV$.
+Internal energy depends only on temperature, so $dE$ is the same in both cases:
+$$C_p\,dT=C_v\,dT+p\,dV$$
+From $pV=RT$ at constant pressure, $p\,dV=R\,dT$.
+$$C_p-C_v=R$$
+If heat is measured in calories and work in joules, $C_p-C_v=\dfrac RJ$, where $J$ is the mechanical equivalent of heat.
+@3 2|J24|Derive the ratio of specific heats for monatomic, diatomic and triatomic gases.
+By equipartition, each degree of freedom has energy $\frac12RT$ per mole. For $f$ degrees of freedom,
+$$E=\tfrac f2RT,\quad C_v=\tfrac f2R,\quad C_p=C_v+R,\quad\gamma=\frac{C_p}{C_v}=1+\frac2f$$
+- **Monatomic**, $f=3$: $C_v=\frac32R$, $C_p=\frac52R$, $\gamma=\frac53\approx1.67$
+- **Diatomic (rigid)**, $f=5$: $C_v=\frac52R$, $C_p=\frac72R$, $\gamma=\frac75=1.4$
+- **Triatomic (rigid, non-linear)**, $f=6$: $C_v=3R$, $C_p=4R$, $\gamma=\frac43\approx1.33$
+@3 2|J25|Obtain the adiabatic constant for a rigid diatomic gas.
+A rigid diatomic molecule has 3 translational and 2 rotational degrees of freedom, so $f=5$.
+$$C_v=\tfrac52R,\qquad C_p=C_v+R=\tfrac72R$$
+In an adiabatic process $dQ=0$, so $C_v\,dT=-p\,dV$, which leads to $pV^\gamma=$ constant with
+$$\gamma=\frac{C_p}{C_v}=\frac75=1.4$$
+@3 3|F25|State and prove Kirchhoff's law of heat radiation.
+**Statement:** at a given temperature, the coefficient of absorption of a body equals its coefficient of emission (emissivity): $a=e$.
+**Proof:** place an ordinary body A and a perfect black body B, of the same size and shape, in an enclosure at constant temperature. Let $Q$ be the radiant heat falling per unit area per unit time on each. Let $R$ and $R_b$ be their emissive powers.
+- A absorbs $aQ$ and emits $R$. Its temperature stays constant, so $aQ=R$.
+- B absorbs all of $Q$ and emits $R_b$, so $Q=R_b$.
+Dividing, $a=\dfrac{R}{R_b}$. But by definition $e=\dfrac{R}{R_b}$. Hence
+$$a=e$$
+@3 2|F26|Derive the relation between the coefficients of absorption, reflection and transmission.
+Let $Q$ be the total radiant energy falling on a body, of which $Q_a$ is absorbed, $Q_r$ is reflected and $Q_t$ is transmitted.
+$$Q=Q_a+Q_r+Q_t\quad\Rightarrow\quad1=\frac{Q_a}{Q}+\frac{Q_r}{Q}+\frac{Q_t}{Q}$$
+$$a+r+t=1$$
+@3 3|J23,F24|Draw a neat labelled diagram of Ferry's black body and explain its construction and working.
+[[ferry]]
+**Construction:** a hollow double-walled metal sphere has a small aperture O. Its inner surface is coated with lampblack. The space between the walls is evacuated to stop heat loss by conduction and convection. A conical projection P faces the aperture.
+**Working:** radiation entering O is reflected many times inside. Lampblack absorbs about 98% at each reflection, so after a few reflections all of it is absorbed. The projection stops direct reflection back out. The **aperture** therefore acts as a perfect black body.
+@3 2||State Stefan–Boltzmann law and Wien's displacement law.
+**Stefan–Boltzmann law:** the energy radiated per unit area per unit time by a black body is proportional to the fourth power of its absolute temperature: $R=\sigma T^4$.
+**Wien's displacement law:** the wavelength at which emissive power is maximum is inversely proportional to the absolute temperature: $\lambda_{max}T=b$, where $b=2.897\times10^{-3}$ m K.
+@4 2|F25|Find the energy radiated in one minute by a black body of area 200 cm² at 127 °C. σ = 5.67 × 10⁻⁸ W/m²K⁴.
+$A=2\times10^{-2}$ m², $T=400$ K, $t=60$ s
+$$Q=\sigma AT^4t=5.67\times10^{-8}\times2\times10^{-2}\times(400)^4\times60$$
+**Q ≈ 1742 J**
+@4 2|F23|Compare the rate of loss of heat of a metal sphere at 827 °C with its rate at 427 °C. The surroundings are at 27 °C.
+$T_1=1100$ K, $T_2=700$ K, $T_0=300$ K
+$$\frac{R_1}{R_2}=\frac{T_1^4-T_0^4}{T_2^4-T_0^4}=\frac{11^4-3^4}{7^4-3^4}=\frac{14560}{2320}$$
+**Ratio ≈ 6.28 : 1**
+@4 2|F26|Compare the rms speed of hydrogen at 127 °C with that of oxygen at 27 °C. Molar masses are 2 and 32.
+$$\frac{v_H}{v_O}=\sqrt{\frac{T_H}{T_O}\cdot\frac{M_O}{M_H}}=\sqrt{\frac{400}{300}\times\frac{32}{2}}=\sqrt{21.33}$$
+**Ratio ≈ 4.62 : 1**
+@4 2|F24|Compare the rms speed of hydrogen at 227 °C with that of oxygen at 127 °C. Molecular masses are 2 and 32.
+$$\frac{v_H}{v_O}=\sqrt{\frac{500}{400}\times\frac{32}{2}}=\sqrt{20}$$
+**Ratio ≈ 4.47 : 1**
+@4 3|J23|A 60 W filament lamp loses all its energy by radiation. Emissivity 0.5, surface area 5 × 10⁻⁵ m². Find the temperature of the filament.
+$$T^4=\frac{P}{e\sigma A}=\frac{60}{0.5\times5.67\times10^{-8}\times5\times10^{-5}}=4.233\times10^{13}$$
+**T ≈ 2551 K**
+@4 3|J25|A 120 W filament lamp radiates all its power. Emissivity 0.6, surface area 3.53 × 10⁻³ m². Find the temperature of the filament.
+$$T^4=\frac{120}{0.6\times5.67\times10^{-8}\times3.53\times10^{-3}}\approx9.99\times10^{11}$$
+**T ≈ 1000 K**
+@4 2|J24|Find the kinetic energy of 4000 cc of a gas at STP. Standard pressure = 1.013 × 10⁵ N/m².
+$$E=\tfrac32pV=\tfrac32\times1.013\times10^5\times4\times10^{-3}$$
+**E ≈ 607.8 J**
+@4 2|F26|At what temperature is the average kinetic energy of a gas molecule equal to that of an electron accelerated through 1 V? $k_B=1.4\times10^{-23}$ J/K, $e=1.6\times10^{-19}$ C.
+$$\tfrac32k_BT=eV\;\Rightarrow\;T=\frac{2eV}{3k_B}=\frac{2\times1.6\times10^{-19}\times1}{3\times1.4\times10^{-23}}$$
+**T ≈ 7619 K**
+@4 2|M22|The difference between the two molar specific heats of a gas is 9000 J/kg K and their ratio is 1.5. Find both.
+$C_p-C_v=9000$ and $C_p=1.5\,C_v$, so $0.5\,C_v=9000$.
+**$C_v$ = 18000 J/kg K, $C_p$ = 27000 J/kg K**

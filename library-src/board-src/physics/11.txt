@@ -1,0 +1,58 @@
+@1 1|J23,J25|Define the gyromagnetic ratio of an electron and state its value in terms of e and m.
+The ratio of the orbital magnetic moment of the electron to its orbital angular momentum: **$\dfrac{m_{orb}}{L}=\dfrac{e}{2m_e}$** (about $8.8\times10^{10}$ C/kg).
+@1 1|F23|Why is soft iron used for the core of a transformer?
+It has **low coercivity and low retentivity**, so its hysteresis loop is narrow and little energy is lost. It also has high permeability.
+@1 1|F25|What is the value of B on a hysteresis loop when H = 0 called?
+**Retentivity** (residual or remanent magnetism)
+@1 1|F26|Which magnetic property is used in navigation?
+The **directive property**: a freely suspended magnet always comes to rest in the north–south direction.
+@1 1|J25|What happens to a ferromagnetic substance heated above its Curie temperature?
+It becomes **paramagnetic**, because its domain structure breaks down.
+@1 1|J24|What is the Curie temperature?
+The temperature at which a ferromagnetic material changes into a paramagnetic material. For iron it is about 1043 K.
+@1 1|F23|State the formula for the magnetic moment of an electron in the nth orbit in terms of the Bohr magneton.
+$m_{orb}=n\left(\dfrac{eh}{4\pi m_e}\right)=n\mu_B$, where the **Bohr magneton** is $\mu_B=\dfrac{eh}{4\pi m_e}=9.274\times10^{-24}$ A m²
+@1 1|F26|A bar magnet has magnetic moment 10 A m², cross-section 2.5 × 10⁻⁴ m² and magnetisation 10⁶ A/m. Find its length.
+$V=\dfrac{m_{net}}{M}=\dfrac{10}{10^6}=10^{-5}$ m³, so $l=\dfrac{10^{-5}}{2.5\times10^{-4}}=$ **0.04 m (4 cm)**
+@2 3|M22,F23,F24,J25,F26|Define magnetisation. State its formula, SI unit and dimensions.
+Magnetisation is the **net magnetic moment per unit volume** of a material.
+$$\vec M=\frac{\vec m_{net}}{V}$$
+SI unit: **A/m**. Dimensions: **$[L^{-1}M^0T^0I^1]$**.
+@2 3|M22,F23|Define magnetic intensity and magnetic susceptibility, with units.
+**Magnetic intensity H:** the strength of the external field that magnetises the material: $H=\dfrac{B_0}{\mu_0}$. SI unit: A/m.
+**Magnetic susceptibility χ:** the ratio of magnetisation to magnetic intensity: $\chi=\dfrac MH$. It tells how easily a material is magnetised. It is a ratio of like quantities, so it has **no unit and no dimensions**.
+@2 2|J24,J25|Distinguish between diamagnetic and paramagnetic substances.
+<table><thead><tr><th>Diamagnetic</th><th>Paramagnetic</th></tr></thead><tbody><tr><td>Weakly repelled by a magnet</td><td>Weakly attracted by a magnet</td></tr><tr><td>Atoms have no net magnetic moment</td><td>Atoms have a permanent magnetic moment</td></tr><tr><td>Susceptibility is small and negative</td><td>Susceptibility is small and positive</td></tr><tr><td>Relative permeability is slightly less than 1</td><td>Relative permeability is slightly more than 1</td></tr><tr><td>Does not depend on temperature</td><td>Susceptibility falls as temperature rises</td></tr><tr><td>Bismuth, copper, gold, water</td><td>Aluminium, platinum, magnesium, oxygen</td></tr></tbody></table>
+@3 2|F26|Derive the relation between magnetic permeability and magnetic susceptibility.
+The field inside a magnetised material is due to the external field and the magnetisation:
+$$B=\mu_0(H+M)$$
+As $M=\chi H$, $B=\mu_0(1+\chi)H$. But $B=\mu H$, so
+$$\mu=\mu_0(1+\chi)\quad\Rightarrow\quad\mu_r=\frac{\mu}{\mu_0}=1+\chi$$
+@3 3|J23|Derive the expression for the orbital magnetic moment of an electron revolving around the nucleus.
+An electron of charge $e$ and mass $m_e$ moves with speed $v$ in an orbit of radius $r$. Its period is $T=\dfrac{2\pi r}{v}$, so it is equivalent to a current
+$$I=\frac eT=\frac{ev}{2\pi r}$$
+The magnetic moment of this current loop is
+$$m_{orb}=IA=\frac{ev}{2\pi r}\times\pi r^2=\frac12evr$$
+Multiplying and dividing by $m_e$, with the angular momentum $L=m_evr$,
+$$m_{orb}=\frac{e}{2m_e}L,\qquad\vec m_{orb}=-\frac{e}{2m_e}\vec L$$
+The negative sign shows that the two are opposite in direction, because the electron is negatively charged.
+@3 4|F25|What is ferromagnetism? Explain it on the basis of domain theory.
+**Ferromagnetism** is the property by which a substance is strongly attracted by a magnet and can be magnetised permanently. Examples: iron, cobalt, nickel.
+[[domains]]
+**Domain theory:**
+- Each atom has a permanent magnetic moment. A strong **exchange interaction** aligns neighbouring moments parallel to one another in small regions called **domains**, each with about $10^{17}$ to $10^{21}$ atoms.
+- **No external field:** the domains point in different directions, so the net magnetisation is zero.
+- **Weak field:** domains aligned with the field grow at the expense of others (domain wall movement). This change is reversible.
+- **Strong field:** the remaining domains rotate into the direction of the field until all are aligned. This is **saturation**.
+- **Field removed:** the domains do not fully return to their first arrangement, so some magnetism remains.
+Above the Curie temperature thermal agitation destroys the domains, and the substance becomes paramagnetic.
+@3 3||Explain the hysteresis loop. Define retentivity and coercivity.
+[[hysteresis]]
+When $H$ is increased, $B$ rises along Oa until saturation. When $H$ is reduced to zero, $B$ does not return to zero, but lags behind. This lag of $B$ behind $H$ is **hysteresis**.
+- **Retentivity (Ob):** the value of $B$ left when $H=0$.
+- **Coercivity (Oc):** the reverse $H$ needed to make $B=0$.
+The area of the loop is the energy lost per unit volume in each cycle.
+@4 3|F24|The space inside a toroid is filled with lithium of susceptibility 2.1 × 10⁻⁵. Find the percentage increase in the magnetic field.
+Empty: $B_0=\mu_0H$. Filled: $B=\mu_0(1+\chi)H$.
+$$\frac{B-B_0}{B_0}\times100=\chi\times100=2.1\times10^{-5}\times100$$
+**Increase = 2.1 × 10⁻³ %**

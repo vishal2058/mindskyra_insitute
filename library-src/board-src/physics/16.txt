@@ -1,0 +1,75 @@
+@1 1|F23|Which logic gate has an output equal to the complement of (A + B)?
+**NOR gate**: $Y=\overline{A+B}$
+@1 1|F25|Which logic gate gives a high output only when both inputs are high?
+**AND gate**
+@1 1|J23|Name the logic gate with one input and one output.
+**NOT gate**
+@1 1|M22|Write the Boolean expression for an XOR gate.
+**$Y=A\oplus B=\overline A\,B+A\,\overline B$**
+@1 1|J23|On which principle does a solar cell work?
+**The photovoltaic effect**
+@1 1|F23,J24|When does an LED emit visible light?
+When **electrons and holes recombine** at the forward-biased junction. The energy is released as photons.
+@1 1|J25|On what does the dark current of a photodiode depend?
+It is the reverse current with no light, due to thermally generated minority carriers. It depends mainly on the **temperature** (and the band gap of the material).
+@2 1|J24,J25|What is a logic gate?
+A digital circuit with one or more inputs and one output, in which the output follows a definite **logical relation** with the inputs.
+@2 2|J25|Why is a NOT gate called an inverter?
+It has one input, and its output is always the opposite (complement) of the input: $Y=\overline A$.
+<table><thead><tr><th>Input A</th><th>Output Y</th></tr></thead><tbody><tr><td>0</td><td>1</td></tr><tr><td>1</td><td>0</td></tr></tbody></table>
+As it inverts the input level, it is called an inverter.
+@2 2|F24|What is a light emitting diode (LED)? Draw its circuit symbol.
+A **forward-biased p-n junction diode** that emits light when electrons and holes recombine at the junction. It is made of compound semiconductors such as GaAsP and GaP.
+[[ledsym]]
+@2 2|F25|State any four advantages of LEDs.
+- They need low voltage and use little power.
+- They have a long life and are rugged.
+- They switch on and off very fast, with no warm-up time.
+- They are small, light and cheap, and available in many colours.
+@2 2|F26|State the advantages and disadvantages of a photodiode.
+**Advantages:** quick response to light, linear response over a wide range, small size, low cost and low noise.
+**Disadvantages:** its properties change with temperature, the current is small and needs amplification, and it needs a reverse bias to work well.
+@3 3|F24|Define α and β of a transistor and derive the relation between them.
+**α (common base current gain)** is the ratio of collector current to emitter current: $\alpha=\dfrac{I_C}{I_E}$.
+**β (common emitter current gain)** is the ratio of collector current to base current: $\beta=\dfrac{I_C}{I_B}$.
+**Relation:** for a transistor, $I_E=I_B+I_C$. Dividing by $I_C$,
+$$\frac{I_E}{I_C}=\frac{I_B}{I_C}+1\;\Rightarrow\;\frac1\alpha=\frac1\beta+1$$
+$$\alpha=\frac{\beta}{1+\beta},\qquad\beta=\frac{\alpha}{1-\alpha}$$
+@3 4|M22,J23|What is a rectifier? With a circuit diagram and waveforms, explain the working of a half-wave rectifier.
+A **rectifier** converts alternating voltage into direct (pulsating) voltage. It uses the fact that a diode conducts only when forward biased.
+[[halfwave]]
+**Working:** the secondary AB of a transformer supplies AC to diode D in series with load $R_L$.
+- **Positive half cycle:** A is positive with respect to B. D is forward biased and conducts, so current flows through $R_L$.
+- **Negative half cycle:** D is reverse biased and does not conduct, so there is no output.
+The output is pulsating DC, present only in alternate half cycles. Its ripple frequency equals the input frequency.
+@3 3|F25,F26|With a neat diagram, explain the working of a full-wave rectifier.
+[[fullwave]]
+A centre-tapped transformer feeds two diodes D₁ and D₂ with a common load $R_L$. The ends A and B are always opposite in polarity with respect to the centre tap C.
+- **Positive half cycle:** A is positive. D₁ conducts and D₂ is off. Current flows through $R_L$.
+- **Negative half cycle:** B is positive. D₂ conducts and D₁ is off. Current flows through $R_L$ in the **same direction**.
+There is an output in both half cycles, so it is more efficient than a half-wave rectifier. The ripple frequency is twice the input frequency.
+@3 3|J24|What is voltage regulation? Explain, with a circuit diagram, how a Zener diode works as a voltage regulator.
+**Voltage regulation** is keeping the output voltage constant when the input voltage or the load current changes.
+[[zener]]
+The Zener diode is **reverse biased**, in parallel with the load $R_L$, with a series resistance $R_S$ to limit the current. The input is greater than the Zener voltage $V_Z$, so the diode works in its breakdown region.
+$$I=I_Z+I_L,\qquad V_{in}=IR_S+V_Z$$
+- If the input **rises**, the extra current passes through the Zener diode. The voltage drop across $R_S$ rises, but the output stays at $V_Z$.
+- If the load current **rises**, $I_Z$ falls by the same amount, and the output again stays at $V_Z$.
+@3 3|F23|Explain the working of an n-p-n transistor in the common base configuration.
+[[cb]]
+The base is common to the input and output. The emitter–base junction is **forward biased** by $V_{EB}$, and the collector–base junction is **reverse biased** by $V_{CB}$.
+- Electrons, the majority carriers in the n-type emitter, are pushed into the base. This is the emitter current $I_E$.
+- The base is thin and lightly doped, so only about 5% of the electrons or fewer recombine with holes there. This gives the small base current $I_B$.
+- The remaining electrons cross into the collector, attracted by its positive potential. This is the collector current $I_C$.
+$$I_E=I_B+I_C$$
+As $I_B$ is very small, $I_C\approx I_E$ and $\alpha=\dfrac{I_C}{I_E}$ is slightly less than 1.
+@3 2||Which gates are called universal gates, and why? Write the truth table of NAND and NOR.
+**NAND and NOR**, because any other gate can be made using only NAND gates or only NOR gates.
+<table><thead><tr><th>A</th><th>B</th><th>NAND</th><th>NOR</th></tr></thead><tbody><tr><td>0</td><td>0</td><td>1</td><td>1</td></tr><tr><td>0</td><td>1</td><td>1</td><td>0</td></tr><tr><td>1</td><td>0</td><td>1</td><td>0</td></tr><tr><td>1</td><td>1</td><td>0</td><td>0</td></tr></tbody></table>
+@4 1|J25|A transistor in common emitter mode has a DC current gain of 50 and a collector current of 3 mA. Find the base current.
+$$I_B=\frac{I_C}{\beta}=\frac{3\times10^{-3}}{50}$$
+**$I_B$ = 60 μA**
+@4 2||For a transistor β = 49 and the emitter current is 5 mA. Find α, the base current and the collector current.
+$$\alpha=\frac{\beta}{1+\beta}=\frac{49}{50}=0.98$$
+$I_C=\alpha I_E=0.98\times5=4.9$ mA and $I_B=I_E-I_C=0.1$ mA
+**α = 0.98, $I_C$ = 4.9 mA, $I_B$ = 0.1 mA**

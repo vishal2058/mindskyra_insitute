@@ -1,0 +1,88 @@
+@1 1|J23|On what does the period of angular oscillation of a bar magnet in a magnetic field depend?
+$T=2\pi\sqrt{\dfrac{I}{\mu B}}$, so it is **proportional to the square root of the ratio of moment of inertia to magnetic field**.
+@1 1|F26|Two parallel SHMs are $x=2\sin\omega t$ and $y=2\sin(\omega t+\pi/3)$. Find the resultant amplitude.
+$R=\sqrt{A_1^2+A_2^2+2A_1A_2\cos\phi}=\sqrt{4+4+8\times\frac12}=\sqrt{12}=$ **$2\sqrt3$ ≈ 3.46**
+@1 1|F24|A seconds pendulum has amplitude 10 cm. Find the speed of the bob 6 cm from the mean position.
+$\omega=\dfrac{2\pi}{2}=\pi$, so $v=\omega\sqrt{A^2-x^2}=\pi\sqrt{100-36}=$ **$8\pi$ cm/s**
+@1 1|J23|A force of 0.2 N acts at a displacement of 4 cm in linear SHM. Find the force constant.
+$k=\dfrac Fx=\dfrac{0.2}{0.04}=$ **5 N/m**
+@1 1|J24|A mass of 0.2 kg in SHM has a restoring force of 0.4 N at 8 cm. Find the force constant.
+$k=\dfrac{0.4}{0.08}=$ **5 N/m**
+@1 1|J25|What is the velocity of a particle in linear SHM at its extreme position?
+**Zero.** At $x=\pm A$, $v=\omega\sqrt{A^2-x^2}=0$.
+@1 1|J24|Write the differential equation of linear SHM.
+**$\dfrac{d^2x}{dt^2}+\omega^2x=0$**, with $\omega^2=k/m$
+@1 1|M22|Write the differential equation of angular SHM.
+**$I\dfrac{d^2\theta}{dt^2}+c\,\theta=0$**, where $c$ is the restoring torque per unit angular displacement.
+@1 1|J23|In linear SHM the maximum speed is 0.08 m/s and the maximum acceleration is 0.32 m/s². Find the period.
+$\omega=\dfrac{a_{max}}{v_{max}}=\dfrac{0.32}{0.08}=4$ rad/s, so $T=\dfrac{2\pi}{4}=$ **1.57 s**
+@1 1|F23|A particle in SHM has $x=5\sin(\pi t/3)$ m. Find its velocity after 1 s.
+$v=\dfrac{5\pi}{3}\cos\dfrac{\pi}{3}=\dfrac{5\pi}{6}\approx$ **2.62 m/s**
+@2 1|F26|Define a seconds pendulum.
+A simple pendulum whose period is **2 seconds**.
+@2 2|F23|Distinguish between free vibrations and forced vibrations.
+<table><thead><tr><th>Free vibrations</th><th>Forced vibrations</th></tr></thead><tbody><tr><td>Body is disturbed once and left to itself</td><td>Body is driven by an external periodic force</td></tr><tr><td>Frequency is the natural frequency</td><td>Frequency is that of the external force</td></tr><tr><td>Energy comes only from the first disturbance</td><td>Energy is supplied continuously</td></tr><tr><td>Amplitude falls with time due to damping</td><td>Amplitude stays constant while the force acts</td></tr></tbody></table>
+@3 2|F24|Obtain the differential equation of linear simple harmonic motion.
+In linear SHM the restoring force is proportional to the displacement and directed towards the mean position:
+$$F=-kx$$
+By Newton's second law $F=m\dfrac{d^2x}{dt^2}$, so
+$$m\frac{d^2x}{dt^2}=-kx\;\Rightarrow\;\frac{d^2x}{dt^2}+\frac kmx=0$$
+Putting $\dfrac km=\omega^2$,
+$$\frac{d^2x}{dt^2}+\omega^2x=0$$
+@3 3|F23|Using the differential equation of linear SHM, derive expressions for acceleration and velocity.
+**Acceleration:** from $\dfrac{d^2x}{dt^2}+\omega^2x=0$,
+$$a=\frac{d^2x}{dt^2}=-\omega^2x$$
+**Velocity:** write $\dfrac{d^2x}{dt^2}=\dfrac{dv}{dt}=v\dfrac{dv}{dx}$. Then $v\,dv=-\omega^2x\,dx$. Integrating,
+$$\frac{v^2}{2}=-\frac{\omega^2x^2}{2}+C$$
+At the extreme position $x=A$, $v=0$, so $C=\dfrac{\omega^2A^2}{2}$.
+$$v=\pm\,\omega\sqrt{A^2-x^2}$$
+@3 3|J23|Derive the period of a simple pendulum.
+A bob of mass $m$ hangs from a string of length $L$. For a small displacement $\theta$, the component $mg\cos\theta$ balances the tension, and $mg\sin\theta$ is the restoring force:
+$$F=-mg\sin\theta\approx-mg\theta=-mg\frac xL$$
+So $a=\dfrac Fm=-\dfrac gLx$. This is SHM, because $a\propto-x$. Comparing with $a=-\omega^2x$, $\omega^2=\dfrac gL$.
+$$T=\frac{2\pi}{\omega}=2\pi\sqrt{\frac Lg}$$
+The assumptions are a small amplitude, a light inextensible string, a point-like bob and a rigid support.
+@3 3|F25,F26|Show that a magnet vibrating in a uniform magnetic field performs angular SHM and obtain its period.
+A magnet of magnetic moment $\mu$ and moment of inertia $I$ is turned through a small angle $\theta$ from the direction of a uniform field $B$. The restoring torque is
+$$\tau=-\mu B\sin\theta\approx-\mu B\,\theta$$
+But $\tau=I\alpha=I\dfrac{d^2\theta}{dt^2}$, so
+$$\frac{d^2\theta}{dt^2}=-\frac{\mu B}{I}\theta$$
+$\alpha\propto-\theta$, so the motion is angular SHM with $\omega^2=\dfrac{\mu B}{I}$.
+$$T=2\pi\sqrt{\frac{I}{\mu B}}$$
+@3 2|J25|Draw a labelled graph of kinetic, potential and total energy against displacement in SHM.
+[[shmenergy]]
+$$E_k=\tfrac12k(A^2-x^2),\qquad E_p=\tfrac12kx^2,\qquad E=\tfrac12kA^2$$
+Kinetic energy is maximum at the mean position and zero at the extremes. Potential energy is the reverse. The total stays constant.
+@3 2|M22|Define a seconds pendulum and derive a formula for its length.
+A seconds pendulum has a period of 2 s. From $T=2\pi\sqrt{\dfrac Lg}$,
+$$2=2\pi\sqrt{\frac{L}{g}}\quad\Rightarrow\quad L=\frac{g}{\pi^2}$$
+With $g=9.8$ m/s², $L\approx0.993$ m.
+@3 3||Show that the total energy of a particle in linear SHM is constant.
+$$E_k=\tfrac12mv^2=\tfrac12m\omega^2(A^2-x^2),\qquad E_p=\int_0^xkx\,dx=\tfrac12m\omega^2x^2$$
+$$E=E_k+E_p=\tfrac12m\omega^2A^2=2\pi^2mn^2A^2$$
+There is no $x$ in the result, so the total energy is constant. It is proportional to the square of the amplitude and the square of the frequency.
+@4 2|F25|A body of mass 0.8 kg performs linear SHM. The restoring force is 0.4 N at a displacement of 4 cm. Find the force constant and the period.
+$$k=\frac Fx=\frac{0.4}{0.04}=10\text{ N/m}$$
+$$T=2\pi\sqrt{\frac mk}=2\times3.142\sqrt{\frac{0.8}{10}}$$
+**k = 10 N/m, T ≈ 1.78 s**
+@4 3|J24|A particle performs SHM of amplitude 10 cm. At what distance from the mean position is its kinetic energy three times its potential energy?
+$$\tfrac12k(A^2-x^2)=3\times\tfrac12kx^2\;\Rightarrow\;A^2=4x^2\;\Rightarrow\;x=\frac A2$$
+**x = 5 cm**
+@4 2|F24|In SHM the displacement is one-third of the amplitude. What fraction of the total energy is kinetic?
+$$\frac{E_k}{E}=\frac{A^2-x^2}{A^2}=1-\frac19$$
+**8/9 of the total energy**
+@4 2|J25|An SHM follows $\dfrac{d^2x}{dt^2}=-36x$ in SI units. Find its frequency and period.
+$\omega^2=36$, so $\omega=6$ rad/s.
+$$f=\frac{\omega}{2\pi}=\frac{6}{6.284},\qquad T=\frac1f$$
+**f ≈ 0.955 Hz, T ≈ 1.05 s**
+@4 2|M22|A particle in linear SHM has maximum velocity 25 cm/s and maximum acceleration 100 cm/s². Find its period.
+$$\omega=\frac{a_{max}}{v_{max}}=\frac{100}{25}=4\text{ rad/s},\qquad T=\frac{2\pi}{4}$$
+**T ≈ 1.57 s**
+@4 2|J24|A bar magnet of moment of inertia 500 g cm² oscillates in a horizontal plane with period 3.142 s. The horizontal component of the Earth's field is 4 × 10⁻⁵ T. Find its magnetic moment.
+$I=500$ g cm² $=5\times10^{-5}$ kg m²
+$$\mu=\frac{4\pi^2I}{T^2B}=\frac{4\times(3.142)^2\times5\times10^{-5}}{(3.142)^2\times4\times10^{-5}}$$
+**μ = 5 A m²**
+@4 2|F23|A bar magnet of mass 120 g, with l = 40 mm, b = 10 mm and h = 80 mm, oscillates with h vertical and period π s. Its magnetic moment is 3.4 A m². Find the magnetic field.
+$$I=\frac{m(l^2+b^2)}{12}=\frac{0.12\,(1600+100)\times10^{-6}}{12}=1.7\times10^{-5}\text{ kg m}^2$$
+$$B=\frac{4\pi^2I}{\mu T^2}=\frac{4\times1.7\times10^{-5}}{3.4}$$
+**B = 2 × 10⁻⁵ T**

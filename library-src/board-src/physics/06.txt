@@ -1,0 +1,74 @@
+@1 1|J25|Write the equation of a simple harmonic progressive wave moving along the negative X direction.
+**$y=A\sin(\omega t+kx)$**, or $y=A\sin2\pi\left(nt+\dfrac x\lambda\right)$
+@1 1|F24|What is the phase difference between a node and the adjacent antinode of a stationary wave?
+**$\dfrac{\pi}{2}$**, because the distance between them is $\dfrac\lambda4$ and $\dfrac{2\pi}{\lambda}\times\dfrac\lambda4=\dfrac\pi2$.
+@1 1|F25|A string 2 m long vibrates in two loops. Find the distance between a node and the next antinode.
+Each loop is 1 m long, so the distance is **0.5 m**.
+@1 1|M22|For the wave $y=8\sin(0.02x-4t)$ cm, find the wave speed.
+$v=\dfrac\omega k=\dfrac{4}{0.02}=$ **200 cm/s**
+@1 1|J24|An air column closed at one end vibrates with two nodes. How does its frequency compare with the fundamental?
+Two nodes mean the first overtone (third harmonic), so it is **three times** the fundamental.
+@1 1|J23|State the formula for the end correction in a resonance tube.
+**$e=0.3d$**, where $d$ is the inner diameter. From two resonating lengths, $e=\dfrac{l_2-3l_1}{2}$.
+@1 1|F26|The tension in a sonometer wire increases by 21%. Compare the initial and new frequencies.
+$n\propto\sqrt T$, so $\dfrac{n_2}{n_1}=\sqrt{1.21}=1.1$. **$n_1:n_2=10:11$**, an increase of 10%.
+@2 2|J23|State the law of length and the law of linear density for a vibrating string.
+- **Law of length:** for a given tension and linear density, the fundamental frequency is inversely proportional to the vibrating length: $n\propto\dfrac1L$.
+- **Law of linear density:** for a given tension and length, it is inversely proportional to the square root of the mass per unit length: $n\propto\dfrac{1}{\sqrt m}$.
+@2 2|M22,F25,F26|Define harmonics and overtones. Distinguish between them.
+<table><thead><tr><th>Harmonic</th><th>Overtone</th></tr></thead><tbody><tr><td>Any integral multiple of the fundamental frequency, including the fundamental itself</td><td>Any frequency higher than the fundamental that is actually present in the sound</td></tr><tr><td>The first harmonic is the fundamental</td><td>The first overtone is the next frequency above the fundamental</td></tr><tr><td>All harmonics may not be present</td><td>Overtones are, by definition, present</td></tr><tr><td>Closed pipe: 1st, 3rd, 5th harmonics</td><td>Closed pipe: 3rd harmonic is the 1st overtone</td></tr></tbody></table>
+@2 2|J24|Distinguish between progressive waves and stationary waves.
+<table><thead><tr><th>Progressive wave</th><th>Stationary wave</th></tr></thead><tbody><tr><td>Travels through the medium</td><td>Stays between two boundaries</td></tr><tr><td>Transfers energy</td><td>Does not transfer energy</td></tr><tr><td>Every particle has the same amplitude</td><td>Amplitude varies from zero at nodes to maximum at antinodes</td></tr><tr><td>Phase changes from particle to particle</td><td>All particles in one loop are in the same phase</td></tr></tbody></table>
+@3 3|F24|Derive the equation of a stationary wave on a stretched string. Show that the distance between successive nodes or antinodes is λ/2.
+Two identical waves travel in opposite directions:
+$$y_1=A\sin2\pi\left(nt-\frac x\lambda\right),\qquad y_2=A\sin2\pi\left(nt+\frac x\lambda\right)$$
+By superposition, using $\sin C+\sin D=2\sin\frac{C+D}2\cos\frac{C-D}2$,
+$$y=y_1+y_2=2A\cos\frac{2\pi x}{\lambda}\sin2\pi nt=R\sin2\pi nt$$
+There is no term $\left(nt\pm\frac x\lambda\right)$, so the wave does not travel. The amplitude is $R=2A\cos\dfrac{2\pi x}{\lambda}$.
+**Antinodes** ($R=\pm2A$): $x=0,\dfrac\lambda2,\lambda,\dfrac{3\lambda}2,\dots$
+**Nodes** ($R=0$): $x=\dfrac\lambda4,\dfrac{3\lambda}4,\dfrac{5\lambda}4,\dots$
+In both cases, successive positions differ by $\dfrac\lambda2$.
+@3 3|J25|Show that only odd harmonics are present in an air column closed at one end.
+The closed end is always a node and the open end an antinode. Let the corrected length be $L$ and the speed of sound $v$.
+- **Fundamental:** $L=\dfrac{\lambda}{4}$, so $n=\dfrac{v}{4L}$
+- **First overtone:** $L=\dfrac{3\lambda_1}{4}$, so $n_1=\dfrac{3v}{4L}=3n$
+- **Second overtone:** $L=\dfrac{5\lambda_2}{4}$, so $n_2=\dfrac{5v}{4L}=5n$
+In general the $p$th overtone is $n_p=(2p+1)\,n$. The frequencies are $n,3n,5n,\dots$, so **only odd harmonics** are present.
+@3 3|J24|Show that all harmonics are present on a string stretched between two rigid supports.
+Both ends are nodes. The wave speed is $v=\sqrt{T/m}$, where $m$ is the mass per unit length.
+- **One loop:** $L=\dfrac\lambda2$, so $n=\dfrac{1}{2L}\sqrt{\dfrac Tm}$ (fundamental)
+- **Two loops:** $L=\lambda_1$, so $n_1=\dfrac{1}{L}\sqrt{\dfrac Tm}=2n$
+- **Three loops:** $L=\dfrac{3\lambda_2}2$, so $n_2=\dfrac{3}{2L}\sqrt{\dfrac Tm}=3n$
+In general, for $p$ loops $n=\dfrac{p}{2L}\sqrt{\dfrac Tm}$. The frequencies are $n,2n,3n,\dots$, so **all harmonics** are present.
+@3 3|M22,J23|Prove that the beat frequency equals the difference between the two frequencies.
+Two sound waves of the same amplitude and slightly different frequencies $n_1>n_2$ reach the listener at $x=0$:
+$$y_1=A\sin2\pi n_1t,\qquad y_2=A\sin2\pi n_2t$$
+$$y=y_1+y_2=2A\cos\left[2\pi\frac{n_1-n_2}{2}t\right]\sin\left[2\pi\frac{n_1+n_2}{2}t\right]$$
+The amplitude is $R=2A\cos\left[\pi(n_1-n_2)t\right]$.
+**Waxing** (maximum) when $R=\pm2A$: $\pi(n_1-n_2)t=0,\pi,2\pi,\dots$ so $t=0,\dfrac{1}{n_1-n_2},\dfrac{2}{n_1-n_2},\dots$
+**Waning** (minimum) comes midway between these times.
+The period of beats is $\dfrac{1}{n_1-n_2}$, so
+$$\text{beat frequency}=n_1-n_2$$
+@3 3|F25|Explain how the end correction is found in practice for (i) a pipe open at both ends and (ii) a pipe closed at one end.
+Use two pipes of the same inner diameter, so both have the same end correction $e$. Measure the length and the fundamental frequency of each.
+**(i) Open at both ends** (two end corrections). Lengths $l_1,l_2$ resonate at $n_1,n_2$: $v=2n_1(l_1+2e)=2n_2(l_2+2e)$.
+$$e=\frac{n_1l_1-n_2l_2}{2(n_2-n_1)}$$
+**(ii) Closed at one end** (one end correction): $v=4n_1(l_1+e)=4n_2(l_2+e)$.
+$$e=\frac{n_1l_1-n_2l_2}{n_2-n_1}$$
+@3 3||Show that all harmonics are present in an air column open at both ends.
+Both ends are antinodes. For $p$ nodes, $L=\dfrac{p\lambda}{2}$, so
+$$n_p=\frac{p\,v}{2L}=n,\,2n,\,3n,\dots\qquad\text{where }n=\frac{v}{2L}$$
+Both odd and even harmonics are present.
+@4 2|F24|Two tuning forks have frequencies 320 Hz and 340 Hz. The speed of sound is 340 m/s. Find the difference in wavelengths.
+$$\lambda_1-\lambda_2=\frac{340}{320}-\frac{340}{340}=1.0625-1$$
+**Difference = 0.0625 m**
+@4 3|F23|Two tuning forks have frequencies 320 Hz and 340 Hz. The speed of sound is 326.4 m/s. Find the difference in wavelengths.
+$$\lambda_1-\lambda_2=\frac{326.4}{320}-\frac{326.4}{340}=1.02-0.96$$
+**Difference = 0.06 m**
+@4 2|J25|Two tuning forks have frequencies 160 Hz and 170 Hz. The speed of sound is 326.4 m/s. Find the difference in wavelengths.
+$$\lambda_1-\lambda_2=\frac{326.4}{160}-\frac{326.4}{170}=2.04-1.92$$
+**Difference = 0.12 m**
+@4 3|F26|A guitar string 80 cm long has a fundamental frequency of 112 Hz. Where should it be pressed to get 160 Hz?
+Tension and linear density are constant, so $n_1L_1=n_2L_2$.
+$$L_2=\frac{112\times80}{160}=56\text{ cm}$$
+**Press it so that 56 cm of the string vibrates**, that is, 24 cm from the other end.
