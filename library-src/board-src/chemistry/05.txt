@@ -1,0 +1,94 @@
+@1 1|F26|Which electrolyte is used in the $\ce{H2-O2}$ fuel cell?
+**Hot aqueous KOH**
+@1 1|F25|State the relation between molar conductivity, conductivity κ and concentration c.
+**$\Lambda=\dfrac{1000\,\kappa}{c}$** (κ in Ω⁻¹ cm⁻¹, c in mol/L)
+@1 1|J23,F26|State the SI unit of the cell constant.
+**m⁻¹** (cm⁻¹ is also common)
+@1 1|F24|State the SI unit of molar conductivity.
+**S m² mol⁻¹** (Ω⁻¹ m² mol⁻¹)
+@1 1|F23|The conductivity of 0.5 M $\ce{BaCl2}$ is 0.01 Ω⁻¹ cm⁻¹ at 298 K. Find its molar conductivity.
+$\Lambda=\dfrac{1000\times0.01}{0.5}=$ **20 Ω⁻¹ cm² mol⁻¹**
+@1 1|M22|Find the standard potential of the cell $\ce{Cd(s) + Cu^2+(1M) -> Cd^2+(1M) + Cu(s)}$. E° (Cd) = −0.403 V, E° (Cu) = 0.334 V.
+$E°=0.334-(-0.403)=$ **0.737 V**
+@1 1|J24|Find the standard potential of $\ce{Zn(s) | Zn^2+(0.08M) || Cr^3+(0.1M) | Cr(s)}$. E° (Zn) = −0.76 V, E° (Cr) = −0.74 V.
+$E°=E°_{cathode}-E°_{anode}=-0.74-(-0.76)=$ **0.02 V**
+@2 1|J24,J25|What are the electrode reactions in the electrolysis of aqueous NaCl?
+- **Cathode:** $\ce{2H2O(l) + 2e- -> H2(g) + 2OH-(aq)}$. Hydrogen is liberated.
+- **Anode:** $\ce{2Cl-(aq) -> Cl2(g) + 2e-}$. Chlorine is liberated.
+The solution becomes basic, because NaOH is formed.
+@2 1|M22,F23|Define a reference electrode.
+An electrode whose potential is **known, or arbitrarily taken as zero**. The potential of another electrode is measured against it. Example: standard hydrogen electrode.
+@2 2|M22,J25|What is a salt bridge? State its functions.
+A **salt bridge** is a U-tube containing a saturated solution of an inert electrolyte, such as KCl or $\ce{NH4NO3}$, in agar-agar gel. It joins the two half cells.
+**Functions:**
+- It provides electrical contact between the two solutions and completes the circuit.
+- It prevents the two solutions from mixing.
+- It keeps both solutions electrically neutral by the movement of ions.
+@2 3|F24|Define the electrochemical series and state its applications.
+The **electrochemical series** is the arrangement of electrodes (half reactions) in order of **decreasing standard reduction potentials**.
+**Applications:**
+- **Relative strength of oxidising agents:** species with a higher $E°$ are stronger oxidising agents. $\ce{F2}$ is the strongest.
+- **Relative strength of reducing agents:** species with a lower $E°$ are stronger reducing agents. Li is the strongest.
+- **Spontaneity:** a redox reaction is spontaneous if $E°_{cell}$ is positive.
+- **Standard cell potential:** $E°_{cell}=E°_{cathode}-E°_{anode}$.
+@2 1|F26|State two advantages of the $\ce{H2-O2}$ fuel cell.
+- It does not cause pollution. The only product is water.
+- It is more efficient (about 70%) than a thermal power plant (about 40%).
+- It works as long as the gases are supplied, without recharging.
+@3 4|M22,J23,J25|Describe the construction and working of the standard hydrogen electrode (SHE). State its difficulties.
+[[she]]
+**Construction:** a platinum plate coated with platinum black is sealed in a glass jacket and dipped in 1 M $\ce{H+}$ solution. Pure hydrogen gas at 1 atm is bubbled over the plate at 298 K. Platinum does not react. It only provides the surface and the electrical contact.
+**Representation:** $\ce{H+(1M) | H2(g, 1atm) | Pt}$
+**Electrode reaction:** $\ce{2H+(1M) + 2e- <=> H2(g, 1atm)}$, with $E°=0.00$ V
+**Working:** it is joined to another electrode. The measured cell potential gives the potential of that electrode.
+**Difficulties:**
+- It is hard to get pure, dry hydrogen gas.
+- It is hard to keep the pressure of hydrogen at exactly 1 atm.
+- It is hard to keep the concentration of $\ce{H+}$ at exactly 1 M.
+@3 4|F24,F25,F26|Draw a labelled diagram of the lead accumulator. Write the cathode, anode and net cell reactions during discharge.
+[[lead]]
+**Anode (oxidation):** $\ce{Pb(s) + SO4^2-(aq) -> PbSO4(s) + 2e-}$
+**Cathode (reduction):** $\ce{PbO2(s) + 4H+(aq) + SO4^2-(aq) + 2e- -> PbSO4(s) + 2H2O(l)}$
+**Net cell reaction:**
+$$\ce{Pb(s) + PbO2(s) + 2H2SO4(aq) -> 2PbSO4(s) + 2H2O(l)}$$
+The cell potential is about 2 V. It is a secondary cell, because it can be recharged.
+@3 3|F23|Draw a labelled diagram of the $\ce{H2-O2}$ fuel cell. Write its reactions and two applications.
+[[fuel]]
+**Anode:** $\ce{2H2(g) + 4OH-(aq) -> 4H2O(l) + 4e-}$
+**Cathode:** $\ce{O2(g) + 2H2O(l) + 4e- -> 4OH-(aq)}$
+**Net reaction:** $\ce{2H2(g) + O2(g) -> 2H2O(l)}$
+**Applications:** electric power and drinking water in spacecraft, power for cars and buses on a trial basis, and backup power for homes, hospitals and mobile phones.
+@3 2||Write the Nernst equation for a cell reaction and explain its terms.
+For $\ce{aA + bB -> cC + dD}$ at 298 K,
+$$E_{cell}=E°_{cell}-\frac{0.0592}{n}\log_{10}\frac{[C]^c[D]^d}{[A]^a[B]^b}$$
+$E°_{cell}$ is the standard cell potential and $n$ is the number of moles of electrons transferred. The first term is the standard potential and the second is the correction for non-standard conditions.
+@4 2|F26|Find the potential of the electrode $\ce{Cu^2+(0.02M) | Cu(s)}$. E° = 0.337 V.
+$\ce{Cu^2+ + 2e- -> Cu}$, so $n=2$.
+$$E=E°-\frac{0.0592}{2}\log\frac{1}{[\ce{Cu^2+}]}=0.337-0.0296\times\log50=0.337-0.0503$$
+**E ≈ 0.287 V**
+@4 3|J24|A cell is made from a standard hydrogen electrode and a zinc electrode. Write the cell notation and cell reaction. Find the cell potential when $[\ce{Zn^2+}]$ = 0.01 M. E° cell = 0.76 V.
+**Notation:** $\ce{Zn(s) | Zn^2+(0.01M) || H+(1M) | H2(g, 1atm) | Pt}$
+**Reaction:** $\ce{Zn(s) + 2H+(1M) -> Zn^2+(0.01M) + H2(g, 1atm)}$
+$$E=0.76-\frac{0.0592}{2}\log\frac{0.01}{1^2}=0.76+0.0592$$
+**E ≈ 0.819 V**
+@4 2|J25|Find the EMF of the cell $\ce{Mg | Mg^2+ || Ag+ | Ag}$. E° (Mg) = −2.37 V, E° (Ag) = +0.8 V.
+$$E°_{cell}=E°_{cathode}-E°_{anode}=0.8-(-2.37)$$
+**E° = 3.17 V**
+@4 2|F23|Find the standard Gibbs energy change at 25 °C for $\ce{Cd(s) + Sn^2+(aq) -> Cd^2+(aq) + Sn(s)}$. E° (Cd) = −0.403 V, E° (Sn) = −0.136 V.
+$E°_{cell}=-0.136-(-0.403)=0.267$ V and $n=2$
+$$\Delta G°=-nFE°=-2\times96500\times0.267$$
+**ΔG° ≈ −51 530 J = −51.5 kJ**
+@4 2|F25|How many coulombs are needed to produce 1 g of sodium from $\ce{Na+}$? (Na = 23, 1 F = 96500 C)
+$\ce{Na+ + e- -> Na}$: 1 F gives 23 g.
+$$Q=\frac{96500}{23}\times1$$
+**Q ≈ 4196 C**
+@4 2|M22|How many moles of electrons and how many faradays are needed to reduce 2 mol of $\ce{Zn^2+}$ to Zn?
+$\ce{Zn^2+ + 2e- -> Zn}$: 1 mol needs 2 mol of electrons.
+**4 moles of electrons, 4 F**
+@4 2|J23,J24|A current of 5 A is passed through $\ce{CuSO4}$ solution for 6000 s (100 min). Find the mass of Cu deposited at the cathode. Molar mass = 63.5 g/mol.
+$Q=It=5\times6000=30000$ C, and $\ce{Cu^2+ + 2e- -> Cu}$.
+$$W=\frac{Q}{96500}\times\frac12\times63.5=\frac{30000\times63.5}{2\times96500}$$
+**W ≈ 9.87 g**
+@4 2|F24|How long must a current of 2.03 A flow through $\ce{CuSO4}$ solution to deposit 2.4 g of Cu? (Cu = 63.5 g/mol, F = 96500 C)
+$$t=\frac{W\times2\times F}{M\times I}=\frac{2.4\times2\times96500}{63.5\times2.03}$$
+**t ≈ 3593 s ≈ 1 hour**

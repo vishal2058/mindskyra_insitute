@@ -1,0 +1,75 @@
+@1 1|F26|What is the order of a reaction whose rate constant has the unit s⁻¹?
+**First order**
+@1 1|F24,J25|What is the order of a reaction whose rate constant has the unit mol dm⁻³ s⁻¹?
+**Zero order**
+@1 1|J23|The half-life of a first-order reaction is 30 min at 300 K. Find its rate constant.
+$k=\dfrac{0.693}{30}=$ **0.0231 min⁻¹**
+@1 1|F23|Write the integrated rate equation for a first-order gas-phase reaction A(g) → B(g) + C(g).
+**$k=\dfrac{2.303}{t}\log_{10}\dfrac{P_i}{2P_i-P}$**, where $P_i$ is the initial pressure and $P$ the total pressure at time $t$.
+@1 1|J24|Write the integrated rate law for a zero-order reaction.
+**$k=\dfrac{[A]_0-[A]_t}{t}$**
+@1 1|F25|For rate = $k[A]^x$ with x < 0, how does increasing [A] affect the rate?
+The rate **decreases**.
+@1 1|M22|What is the molecularity of $\ce{NO(g) + O3(g) -> NO3(g) + O(g)}$?
+**2** (bimolecular)
+@2 1|F26|Define molecularity of a reaction.
+The **number of reactant molecules (or atoms or ions) taking part in an elementary reaction**. It is always a whole number: 1, 2 or, rarely, 3.
+@2 2|J24,J25|Distinguish between order and molecularity of a reaction.
+<table><thead><tr><th>Order</th><th>Molecularity</th></tr></thead><tbody><tr><td>Sum of the powers of concentration terms in the rate law</td><td>Number of reactant molecules in an elementary reaction</td></tr><tr><td>Found by experiment</td><td>A theoretical quantity</td></tr><tr><td>Can be zero, a fraction or an integer</td><td>Always an integer, never zero</td></tr><tr><td>Applies to elementary and complex reactions</td><td>Applies only to elementary reactions</td></tr></tbody></table>
+@2 3|M22,F23|What is a pseudo first-order reaction? Explain with an example.
+A reaction that is expected to be of higher order but **follows first-order kinetics** under certain conditions.
+**Example:** acid hydrolysis of methyl acetate:
+$$\ce{CH3COOCH3(aq) + H2O(l) ->[H+] CH3COOH(aq) + CH3OH(aq)}$$
+The true rate law is rate $=k'[\ce{CH3COOCH3}][\ce{H2O}]$. Water is the solvent and is in large excess, so its concentration stays almost constant. Therefore
+$$\text{rate}=k[\ce{CH3COOCH3}],\qquad k=k'[\ce{H2O}]$$
+@3 3|F23,J23,F25,J25|Define a zero-order reaction. Derive its integrated rate law.
+A **zero-order reaction** is one whose rate does not depend on the concentration of the reactant.
+For $\ce{A -> product}$,
+$$\text{rate}=-\frac{d[A]}{dt}=k[A]^0=k\quad\Rightarrow\quad d[A]=-k\,dt$$
+Integrate from $[A]_0$ at $t=0$ to $[A]_t$ at $t$:
+$$\int_{[A]_0}^{[A]_t}d[A]=-k\int_0^tdt\quad\Rightarrow\quad[A]_t-[A]_0=-kt$$
+$$k=\frac{[A]_0-[A]_t}{t}$$
+Half-life: $t_{1/2}=\dfrac{[A]_0}{2k}$. Example: decomposition of $\ce{NH3}$ on a hot platinum surface.
+@3 3|M22,F24,F25|Define half-life. Derive the relation between half-life and rate constant for a first-order reaction.
+**Half-life** is the time needed for the concentration of a reactant to fall to half of its initial value.
+For a first-order reaction,
+$$k=\frac{2.303}{t}\log_{10}\frac{[A]_0}{[A]_t}$$
+At $t=t_{1/2}$, $[A]_t=\dfrac{[A]_0}{2}$. So
+$$k=\frac{2.303}{t_{1/2}}\log_{10}2=\frac{2.303\times0.3010}{t_{1/2}}$$
+$$t_{1/2}=\frac{0.693}{k}$$
+The half-life of a first-order reaction does not depend on the initial concentration.
+@3 2|F23|Show that the time for 99.9% completion of a first-order reaction is three times the time for 90% completion.
+$$t=\frac{2.303}{k}\log_{10}\frac{[A]_0}{[A]_t}$$
+**99.9% complete:** $[A]_t=0.1$ when $[A]_0=100$, so $t_{99.9}=\dfrac{2.303}{k}\log1000=\dfrac{2.303}{k}\times3$
+**90% complete:** $[A]_t=10$, so $t_{90}=\dfrac{2.303}{k}\log10=\dfrac{2.303}{k}\times1$
+$$\frac{t_{99.9}}{t_{90}}=3\quad\Rightarrow\quad t_{99.9}=3\,t_{90}$$
+@3 3|J23|Write the Arrhenius equation and explain its terms. How is activation energy found from rate constants at two temperatures?
+$$k=A\,e^{-E_a/RT}$$
+$k$ is the rate constant, $A$ the pre-exponential (frequency) factor, $E_a$ the activation energy, $R$ the gas constant and $T$ the absolute temperature.
+Taking logarithms at two temperatures:
+$$\log_{10}k_1=\log_{10}A-\frac{E_a}{2.303RT_1},\qquad\log_{10}k_2=\log_{10}A-\frac{E_a}{2.303RT_2}$$
+Subtracting,
+$$\log_{10}\frac{k_2}{k_1}=\frac{E_a}{2.303R}\left(\frac{T_2-T_1}{T_1T_2}\right)$$
+Knowing $k_1$ and $k_2$ at $T_1$ and $T_2$, $E_a$ is calculated.
+@3 3||Derive the integrated rate law for a first-order reaction.
+For $\ce{A -> product}$, $-\dfrac{d[A]}{dt}=k[A]$, so $\dfrac{d[A]}{[A]}=-k\,dt$. Integrating from $[A]_0$ to $[A]_t$,
+$$\ln\frac{[A]_t}{[A]_0}=-kt\quad\Rightarrow\quad k=\frac{2.303}{t}\log_{10}\frac{[A]_0}{[A]_t}$$
+@4 2|F26|A reaction occurs in two steps: $\ce{NO2Cl(g) -> NO2(g) + Cl(g)}$ (slow) and $\ce{NO2Cl(g) + Cl(g) -> NO2(g) + Cl2(g)}$ (fast). Write the rate law and identify the intermediate.
+The slow step decides the rate: **rate = $k[\ce{NO2Cl}]$**.
+Cl is formed in the first step and used up in the second: **Cl is the reaction intermediate**.
+@4 2|F25|A reaction occurs in two steps: $\ce{NO(g) + Cl2(g) -> NOCl2(g)}$ and $\ce{NOCl2(g) + NO(g) -> 2NOCl(g)}$. Write the overall reaction, identify the intermediate and give the molecularity of each step.
+**Overall:** $\ce{2NO(g) + Cl2(g) -> 2NOCl(g)}$
+**Intermediate:** $\ce{NOCl2}$
+**Molecularity:** each step has two reactant molecules, so both are **bimolecular** (2).
+@4 3|F24|For A + B → P, doubling [B] at constant [A] doubles the rate. Tripling [A] and doubling [B] increases the rate 6 times. Find the rate law.
+Let rate $=k[A]^x[B]^y$.
+Doubling [B]: $2^y=2$, so $y=1$.
+Tripling [A] and doubling [B]: $3^x\times2^1=6$, so $3^x=3$ and $x=1$.
+**rate = k[A][B]**. The reaction is second order overall.
+@4 2|F26|A + B → P is second order in A and first order in B. The rate is 3.6 × 10⁻² mol dm⁻³ s⁻¹ when [A] = 0.2 M and [B] = 0.1 M. Find the rate constant.
+$$k=\frac{\text{rate}}{[A]^2[B]}=\frac{3.6\times10^{-2}}{(0.2)^2\times0.1}$$
+**k = 9 mol⁻² dm⁶ s⁻¹**
+@4 3|J24|In a first-order reaction A → B, 60% of a sample decomposes in 45 min. Find the half-life and write the rate law.
+$$k=\frac{2.303}{45}\log\frac{100}{40}=\frac{2.303\times0.3979}{45}=0.02036\text{ min}^{-1}$$
+$$t_{1/2}=\frac{0.693}{0.02036}$$
+**$t_{1/2}$ ≈ 34 min; rate = k[A]**

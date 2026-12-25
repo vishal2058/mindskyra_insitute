@@ -1,0 +1,120 @@
+@1 1|M22|Name the enthalpy change for $\ce{H2O(s) -> H2O(l)}$.
+**Enthalpy of fusion**
+@1 1|F26|A system releases 10 kJ of heat and does 15 kJ of work on the surroundings. Find ΔU.
+$\Delta U=Q+W=-10+(-15)=$ **−25 kJ**
+@1 1|F25|Find $\Delta n_g$ for the oxidation of 4 mol of $\ce{SO2}$ to $\ce{SO3}$.
+$\ce{4SO2(g) + 2O2(g) -> 4SO3(g)}$, so $\Delta n_g=4-6=$ **−2**
+@1 1|J25|A gas expands from 20 dm³ to 25 dm³ at a constant 1.5 bar. Find the work done.
+$W=-P\Delta V=-1.5\times5=$ **−7.5 dm³ bar**
+@1 1|F24|What is the sign of work when a gas expands?
+**Negative**, because the system does work on the surroundings.
+@1 1|F23|State the condition for spontaneity in terms of Gibbs energy.
+**ΔG < 0** at constant temperature and pressure
+@1 1|J24|State the condition for spontaneity in terms of entropy.
+$\Delta S_{total}=\Delta S_{sys}+\Delta S_{surr}$ must be **greater than zero**.
+@1 1|F25|State whether ΔS is positive or negative for (a) melting of ice and (b) vaporisation of a liquid.
+**Positive in both.** Disorder increases from solid to liquid and from liquid to gas.
+@2 1|F23,F24|Define extensive and intensive properties.
+**Extensive:** a property that depends on the **amount of matter** in the system. Examples: mass, volume, internal energy, heat capacity.
+**Intensive:** a property that does **not depend on the amount of matter**. Examples: pressure, temperature, density, boiling point.
+@2 1|F24|Define an isobaric process and an adiabatic process.
+**Isobaric:** a process at **constant pressure**, $\Delta P=0$.
+**Adiabatic:** a process with **no exchange of heat** between the system and the surroundings, $Q=0$.
+@2 2|M22,J24,F26|Write the equation of the first law of thermodynamics for isothermal, adiabatic and isochoric processes.
+The first law is $\Delta U=Q+W$.
+- **Isothermal** (constant temperature): $\Delta U=0$, so $Q=-W$. The heat absorbed is fully used to do work.
+- **Adiabatic** ($Q=0$): $\Delta U=W_{ad}$, so $-\Delta U=-W_{ad}$. Work is done at the cost of internal energy.
+- **Isochoric** (constant volume): $\Delta V=0$, so $W=0$ and $\Delta U=Q_v$.
+@2 1|F26|State the second law of thermodynamics.
+The **total entropy** of a system and its surroundings **increases** in a spontaneous process: $\Delta S_{total}>0$.
+@2 2|J23|Give any two statements of the first law of thermodynamics.
+- Energy can neither be created nor destroyed, but it can be changed from one form to another.
+- The total energy of the universe (an isolated system) is constant.
+- Whenever a quantity of one kind of energy disappears, an exactly equal quantity of another kind appears.
+@2 2|F26|State and explain Hess's law of constant heat summation.
+**Statement:** the overall enthalpy change of a reaction equals the sum of the enthalpy changes of the individual steps. It does not depend on the path.
+**Example:** carbon can burn to $\ce{CO2}$ in one step or in two.
+$\ce{C(s) + O2(g) -> CO2(g)}$, $\Delta H=-393.5$ kJ
+In two steps: $\ce{C(s) + 1/2O2(g) -> CO(g)}$, $\Delta H_1=-110.5$ kJ, and $\ce{CO(g) + 1/2O2(g) -> CO2(g)}$, $\Delta H_2=-283.0$ kJ
+$\Delta H_1+\Delta H_2=-393.5$ kJ $=\Delta H$. This holds because enthalpy is a state function.
+@2 2|J24|Define (i) standard enthalpy of combustion and (ii) enthalpy of atomisation.
+**(i)** The enthalpy change when **one mole of a substance in its standard state is completely burnt** in oxygen.
+**(ii)** The enthalpy change when **one mole of gaseous substance is completely dissociated into atoms**. Example: $\ce{CH4(g) -> C(g) + 4H(g)}$, $\Delta_aH=1660$ kJ/mol.
+@3 2|F24|Derive the expression for the maximum work done in the isothermal reversible expansion of an ideal gas.
+In a reversible expansion the external pressure is always less than the gas pressure by only an infinitesimal amount, so $P_{ext}\approx P$. For a small expansion $dV$,
+$$dW=-P\,dV$$
+$$W_{max}=-\int_{V_1}^{V_2}P\,dV=-nRT\int_{V_1}^{V_2}\frac{dV}{V}$$
+$$W_{max}=-nRT\ln\frac{V_2}{V_1}=-2.303\,nRT\log_{10}\frac{V_2}{V_1}$$
+At constant temperature $P_1V_1=P_2V_2$, so also
+$$W_{max}=-2.303\,nRT\log_{10}\frac{P_1}{P_2}$$
+For 2 moles of gas, put $n=2$: $W_{max}=-4.606\,RT\log_{10}\dfrac{V_2}{V_1}$.
+@3 2|F23,J25|Derive the relation between ΔH and ΔU for gas-phase reactions.
+Enthalpy is $H=U+PV$. At constant pressure,
+$$\Delta H=\Delta U+P\Delta V=\Delta U+PV_2-PV_1$$
+For ideal gases $PV_1=n_1RT$ (reactants) and $PV_2=n_2RT$ (products). So
+$$\Delta H=\Delta U+(n_2-n_1)RT$$
+$$\Delta H=\Delta U+\Delta n_gRT$$
+$\Delta n_g$ = moles of gaseous products − moles of gaseous reactants. If $\Delta n_g=0$, $\Delta H=\Delta U$.
+@3 3||Derive the relation between ΔG and the equilibrium condition ΔG = ΔH − TΔS.
+Gibbs energy is $G=H-TS$. At constant temperature and pressure $\Delta G=\Delta H-T\Delta S$.
+The total entropy change is $\Delta S_{total}=\Delta S+\Delta S_{surr}$ and $\Delta S_{surr}=-\dfrac{\Delta H}{T}$. So
+$$T\Delta S_{total}=T\Delta S-\Delta H=-\Delta G$$
+- $\Delta G<0$: spontaneous
+- $\Delta G>0$: non-spontaneous
+- $\Delta G=0$: at equilibrium
+@4 1|F23|2 mol of an ideal gas expands from 10 dm³ to 20 dm³ at 298 K into a vacuum. Find the work done.
+In a free expansion $P_{ext}=0$, so $W=-P_{ext}\Delta V$
+**W = 0**
+@4 1|J23|3 mol of an ideal gas expands isothermally from 15 dm³ to 20 dm³ against a constant external pressure of 1.2 bar. Find the work in joules.
+$W=-P_{ext}\Delta V=-1.2\times(20-15)=-6$ dm³ bar, and 1 dm³ bar = 100 J.
+**W = −600 J**
+@4 2|F25|In a reaction the volume falls from 8 dm³ to 4 dm³ against a pressure of 43 bar. Find the work in kJ. (1 dm³ bar = 100 J)
+$$W=-P_{ext}(V_2-V_1)=-43\times(4-8)=+172\text{ dm}^3\text{ bar}=17200\text{ J}$$
+**W = +17.2 kJ** (work is done on the system)
+@4 2|M22|One mole of an ideal gas expands isothermally and reversibly from 10 L to 15 L at 300 K. Find the work done.
+$$W=-2.303\,nRT\log\frac{V_2}{V_1}=-2.303\times1\times8.314\times300\times\log1.5$$
+**W ≈ −1011 J**
+@4 3|F23|2000 mmol of an ideal gas expands isothermally and reversibly from 20 L to 30 L at 300 K. Find the work done. R = 8.314 J/K mol.
+$n=2$ mol
+$$W=-2.303\times2\times8.314\times300\times\log\frac{30}{20}$$
+**W ≈ −2023 J** (−2.02 kJ)
+@4 3|J25|32 g of $\ce{O2}$ expands isothermally and reversibly from 2 bar to 1 bar at 298 K. Find the maximum work. R = 8.314 J/K mol.
+$n=\dfrac{32}{32}=1$ mol
+$$W=-2.303\,nRT\log\frac{P_1}{P_2}=-2.303\times8.314\times298\times\log2$$
+**W ≈ −1717 J**
+@4 2|F26|Find the work done when 2 mol of $\ce{SO2}$ is oxidised at 298 K: $\ce{SO2(g) + 1/2O2(g) -> SO3(g)}$. R = 8.314 J/K mol.
+For 2 mol: $\ce{2SO2(g) + O2(g) -> 2SO3(g)}$, so $\Delta n_g=2-3=-1$.
+$$W=-\Delta n_gRT=-(-1)\times8.314\times298$$
+**W ≈ +2478 J** (work is done on the system)
+@4 3|F25|ΔH for the formation of ethane is −84.4 kJ at 300 K. Find ΔU.
+$\ce{2C(s) + 3H2(g) -> C2H6(g)}$, so $\Delta n_g=1-3=-2$.
+$$\Delta U=\Delta H-\Delta n_gRT=-84.4-(-2)(8.314\times10^{-3})(300)=-84.4+4.99$$
+**ΔU ≈ −79.4 kJ**
+@4 3|M22|Find the standard enthalpy of formation of $\ce{CH3OH(l)}$. Enthalpies of combustion: $\ce{CH3OH(l)}$ −726, C(s) −393 kJ/mol. Enthalpy of formation of $\ce{H2O(l)}$ is −286 kJ/mol.
+Required: $\ce{C(s) + 2H2(g) + 1/2O2(g) -> CH3OH(l)}$
+Combustion: $\ce{CH3OH(l) + 3/2O2(g) -> CO2(g) + 2H2O(l)}$, $\Delta H=-726$ kJ
+Required = (combustion of C) + 2 × (formation of $\ce{H2O}$) − (combustion of $\ce{CH3OH}$)
+$$\Delta_fH°=-393+2(-286)-(-726)$$
+**$\Delta_fH°$ = −239 kJ/mol**
+@4 3|J23,J24|Find the standard enthalpy of $\ce{SiO2(s) + 3C(graphite) -> SiC(s) + 2CO(g)}$. Given: (1) $\ce{Si + O2 -> SiO2}$, −911 kJ; (2) $\ce{2C + O2 -> 2CO}$, −221 kJ; (3) $\ce{Si + C -> SiC}$, −65.3 kJ.
+Reverse (1) and add (2) and (3):
+$\ce{SiO2 -> Si + O2}$, $+911$ kJ
+$\ce{2C + O2 -> 2CO}$, $-221$ kJ
+$\ce{Si + C -> SiC}$, $-65.3$ kJ
+$$\Delta_rH°=911-221-65.3$$
+**$\Delta_rH°$ = +624.7 kJ**
+@4 1|J25|For $\ce{2ClF(g) + O2(g) -> Cl2O(g) + OF2(g)}$ the enthalpy change is 38.55 kJ when 6.0 g of $\ce{O2}$ reacts. Find the standard enthalpy of the reaction.
+Moles of $\ce{O2}=\dfrac{6.0}{32}=0.1875$. The equation needs 1 mol of $\ce{O2}$.
+$$\Delta_rH°=\frac{38.55}{0.1875}$$
+**$\Delta_rH°$ = +205.6 kJ**
+@4 3|F24|Find the standard enthalpy of combustion of methane. $\Delta_fH°$: $\ce{CH4}$ −74.8, $\ce{CO2}$ −393.5, $\ce{H2O}$ −285.8 kJ/mol.
+$\ce{CH4(g) + 2O2(g) -> CO2(g) + 2H2O(l)}$
+$$\Delta_cH°=[-393.5+2(-285.8)]-[-74.8+0]$$
+**$\Delta_cH°$ = −890.3 kJ/mol**
+@4 2|J23|For a reaction ΔH° = −224 kJ and ΔS° = −153 J/K. At what temperature does it change from spontaneous to non-spontaneous?
+At this temperature $\Delta G=0$, so
+$$T=\frac{\Delta H}{\Delta S}=\frac{-224000}{-153}$$
+**T ≈ 1464 K.** The reaction is spontaneous below this temperature.
+@4 2|J25|For a reaction ΔH = 50 kJ, ΔS = −130 J/K and T = 250 K. Is it spontaneous?
+$$\Delta G=\Delta H-T\Delta S=50-250\times(-0.130)=50+32.5=+82.5\text{ kJ}$$
+**ΔG is positive, so the reaction is non-spontaneous.**

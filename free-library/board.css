@@ -50,3 +50,8 @@
 @media(max-width:640px){.bq-a{padding:14px 16px 18px}.bq-q>summary{grid-template-columns:26px minmax(0,1fr) 20px;padding:14px 14px;gap:8px}.bq-q h3{font-size:16px}.bq-a{font-size:16px}.bq-top{padding:16px}.bq-chs em{display:none}
 .top .lg small{white-space:nowrap;letter-spacing:.5px}.top .cta{white-space:nowrap;padding-left:10px;padding-right:10px;font-size:13.5px}}
 @media print{.top,.bq-bar,.bq-next,footer,.bq-more{display:none!important}.bq-q{break-inside:avoid-page;border-color:#bbb}.bq-hero{background:none}}
+.bq-rx{overflow-x:auto;margin:2px 0 12px;-webkit-overflow-scrolling:touch}.bq-rx svg{display:block;color:inherit}
+.bq-rx .s{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linejoin:round}.bq-rx .t{fill:color-mix(in srgb,var(--c) 14%,var(--bg))}
+.bq-rx text{fill:currentColor;font:14px 'Plus Jakarta Sans',sans-serif}.bq-rx tspan[font-size]{font-size:10px}.bq-rx .kc{fill:var(--c)}.bq-rx .sm,.bq-fig .sm{font-size:12px}
+.bq-top .katex,.bq-q h3 .katex{white-space:normal}
+@media(max-width:640px){.eq{display:block;overflow-x:auto;overflow-y:hidden;padding:3px 0}.eq .katex{white-space:nowrap}.bq-top li{overflow-wrap:anywhere}.bq-top small{white-space:normal}}

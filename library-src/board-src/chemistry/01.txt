@@ -1,0 +1,66 @@
+@1 1|M22,J25|What is the coordination number of an atom in a body-centred cubic (bcc) lattice?
+**8**
+@1 1|J23,F24|How many particles are present in one face-centred cubic (fcc) unit cell?
+**4**: 8 corners × 1/8 + 6 faces × 1/2 = 1 + 3.
+@1 1|F23|State the relation between radius r and edge length a in a bcc lattice.
+**$r=\dfrac{\sqrt3}{4}a$**, because the body diagonal is $\sqrt3\,a=4r$.
+@1 1|J24|State the relation between radius r and edge length a in a simple cubic lattice.
+**$r=\dfrac a2$**, because atoms touch along the edge.
+@1 1|F25|Which of NaCl, KCl, AgBr and NiO does not show Schottky defects?
+**NiO.** It shows a metal deficiency (non-stoichiometric) defect.
+@1 1|F25|What colour does NaCl show due to F-centres?
+**Yellow**
+@1 1|F26|Copper forms fcc unit cells of edge length 495 pm. Find the radius of a Cu atom.
+$r=\dfrac{a}{2\sqrt2}=\dfrac{495}{2.828}=$ **175 pm**
+@1 1|F26|Define ferromagnetism.
+The strong attraction of a substance by a magnetic field, which can leave it **permanently magnetised**. Unpaired electrons in its domains line up in the same direction. Examples: Fe, Co, Ni, $\ce{CrO2}$.
+@2 1|J23,F26|Define isomorphism.
+Two or more substances that have the **same crystal structure** are said to be isomorphous, and the property is isomorphism. Their atomic ratio is the same. Examples: NaF and MgO; $\ce{NaNO3}$ and $\ce{CaCO3}$.
+@2 1|F25,F26|Define unit cell.
+The **smallest repeating structural unit** of a crystalline solid. When it is repeated in all directions, it builds the whole crystal.
+@2 2|F23|Explain (i) substitutional impurity defect and (ii) interstitial impurity defect.
+**(i) Substitutional:** impurity atoms take the place of some host atoms at the lattice points. Example: brass, in which Zn atoms replace some Cu atoms.
+**(ii) Interstitial:** small impurity atoms occupy the empty spaces between the host atoms. Example: stainless steel, in which carbon atoms sit in the interstitial spaces of the iron lattice.
+@2 2|M22,F26|Define Schottky defect. State its consequences, with reasons.
+A **Schottky defect** is a pair of vacancies caused by equal numbers of cations and anions missing from their lattice points. It is found in ionic solids with ions of nearly equal size and high coordination number, such as NaCl, KCl and AgBr.
+**Consequences:**
+- **Density decreases**, because mass falls while volume stays the same.
+- The crystal stays **electrically neutral**, because equal numbers of cations and anions are missing.
+@2 2|M22|Explain metal deficiency defects with an example.
+In a metal deficiency defect the solid has **fewer metal ions** than its ideal formula requires. It is possible only when the metal has more than one oxidation state.
+- **Cation vacancy:** in NiO, one $\ce{Ni^2+}$ is missing and two other $\ce{Ni^2+}$ ions become $\ce{Ni^3+}$ to keep the crystal neutral. The formula becomes about $\ce{Ni_{0.97}O_{1.0}}$.
+- FeO, with a composition of about $\ce{Fe_{0.95}O}$, is another example.
+@2 2|J24|Distinguish between ionic crystals and covalent (network) crystals.
+<table><thead><tr><th>Ionic crystals</th><th>Covalent network crystals</th></tr></thead><tbody><tr><td>Particles are cations and anions</td><td>Particles are atoms</td></tr><tr><td>Held by electrostatic attraction</td><td>Held by covalent bonds</td></tr><tr><td>Hard and brittle, with high melting points</td><td>Very hard, with very high melting points</td></tr><tr><td>Conduct electricity when molten or in solution</td><td>Poor conductors (graphite is an exception)</td></tr><tr><td>NaCl, $\ce{K2SO4}$, $\ce{CaF2}$</td><td>Diamond, quartz ($\ce{SiO2}$), boron nitride</td></tr></tbody></table>
+@2 2|J25|Distinguish between crystalline solids and amorphous solids.
+<table><thead><tr><th>Crystalline solids</th><th>Amorphous solids</th></tr></thead><tbody><tr><td>Regular, long-range arrangement of particles</td><td>Irregular arrangement, only short-range order</td></tr><tr><td>Sharp melting point</td><td>Soften over a range of temperature</td></tr><tr><td>Anisotropic</td><td>Isotropic</td></tr><tr><td>True solids</td><td>Supercooled liquids (pseudo solids)</td></tr><tr><td>NaCl, diamond, ice</td><td>Glass, plastic, rubber</td></tr></tbody></table>
+@3 2|F24|Derive the relation between the density of a substance and the edge length of its unit cell.
+Let the edge length of a cubic unit cell be $a$, the number of particles in it $n$ and the molar mass $M$.
+Mass of one particle $=\dfrac{M}{N_A}$, so mass of the unit cell $=\dfrac{nM}{N_A}$.
+Volume of the unit cell $=a^3$.
+Density is mass divided by volume:
+$$\rho=\frac{n\,M}{a^3N_A}$$
+$n$ is 1 for simple cubic, 2 for bcc and 4 for fcc.
+@3 3||Calculate the packing efficiency of (i) bcc and (ii) fcc lattices.
+Packing efficiency $=\dfrac{\text{volume of particles in the unit cell}}{a^3}\times100$
+**(i) bcc:** $n=2$ and $r=\dfrac{\sqrt3}{4}a$, so $a=\dfrac{4r}{\sqrt3}$.
+$$\frac{2\times\frac43\pi r^3}{\left(\frac{4r}{\sqrt3}\right)^3}\times100=68\%$$
+**(ii) fcc:** $n=4$ and $a=2\sqrt2\,r$.
+$$\frac{4\times\frac43\pi r^3}{(2\sqrt2\,r)^3}\times100=74\%$$
+@4 2|M22,J24|Gold forms fcc unit cells of edge length 4.08 × 10⁻⁸ cm. Molar mass = 197 g/mol. Find its density.
+For fcc, $n=4$.
+$$\rho=\frac{nM}{a^3N_A}=\frac{4\times197}{(4.08\times10^{-8})^3\times6.022\times10^{23}}$$
+**ρ ≈ 19.27 g/cm³**
+@4 2|J25|Gold forms fcc unit cells of edge length 4 × 10⁻⁸ cm. Molar mass = 197 g/mol. Find its density.
+$$\rho=\frac{4\times197}{(4\times10^{-8})^3\times6.022\times10^{23}}=\frac{788}{38.54}$$
+**ρ ≈ 20.45 g/cm³**
+@4 2|F23|Silver crystallises in an fcc structure of edge length 400 pm. Atomic mass = 108. Find its density.
+$a=400$ pm $=4\times10^{-8}$ cm
+$$\rho=\frac{4\times108}{(4\times10^{-8})^3\times6.022\times10^{23}}=\frac{432}{38.54}$$
+**ρ ≈ 11.21 g/cm³**
+@4 3|J23,F25|An element of molar mass 27 g/mol forms a cubic unit cell of edge length 405 pm. Its density is 2.7 g/cm³. Find the type of unit cell.
+$$n=\frac{\rho a^3N_A}{M}=\frac{2.7\times(4.05\times10^{-8})^3\times6.022\times10^{23}}{27}\approx4$$
+**Face-centred cubic (fcc)**
+@4 2|F24|A solid element has edge length 400 pm, density 6.25 g/mL and atomic mass 60. Find its cubic lattice type.
+$$n=\frac{\rho a^3N_A}{M}=\frac{6.25\times(4\times10^{-8})^3\times6.022\times10^{23}}{60}\approx4$$
+**Face-centred cubic (fcc)**

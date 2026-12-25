@@ -1,0 +1,90 @@
+@1 1|J25|What is the pH of human blood?
+**About 7.4**
+@1 1|F26|Find the pOH of 0.01 M HCl.
+pH = 2, so pOH = 14 − 2 = **12**
+@1 1|F24|Find the pH of 0.001 M HCl.
+$-\log10^{-3}=$ **3**
+@1 1|J24|Find the pH of 0.01 M HCl.
+$-\log10^{-2}=$ **2**
+@1 1|F23|The pH of a weak monoacidic base is 11.2. Find its $\ce{OH-}$ concentration.
+pOH = 14 − 11.2 = 2.8, so $[\ce{OH-}]=10^{-2.8}=$ **1.585 × 10⁻³ mol dm⁻³**
+@1 1|F25|State the relation between the degree of dissociation α, concentration c and $K_a$ of a weak acid.
+**$\alpha=\sqrt{\dfrac{K_a}{c}}$**
+@1 1|J23|Find the degree of dissociation of 0.01 M $\ce{NH4OH}$. $K_b$ = 1.8 × 10⁻⁵.
+$\alpha=\sqrt{\dfrac{1.8\times10^{-5}}{0.01}}=$ **0.04242**
+@1 1|M22|Find $[\ce{H3O+}]$ in 0.001 M acetic acid. $K_a$ = 1.8 × 10⁻⁵.
+$[\ce{H3O+}]=\sqrt{K_ac}=\sqrt{1.8\times10^{-8}}=$ **1.34 × 10⁻⁴ mol/L**
+@2 1|J23,J24,J25|Define a buffer solution.
+A solution that **resists a change in pH** when a small amount of a strong acid or strong base, or water, is added to it.
+@2 2|F23|Define an acidic buffer solution. Write the relation between solubility and solubility product of $\ce{PbI2}$.
+**Acidic buffer:** a solution containing a weak acid and its salt with a strong base, for example $\ce{CH3COOH}$ and $\ce{CH3COONa}$.
+$\ce{PbI2(s) <=> Pb^2+(aq) + 2I-(aq)}$
+If the solubility is $S$ mol dm⁻³, $[\ce{Pb^2+}]=S$ and $[\ce{I-}]=2S$.
+$$K_{sp}=(S)(2S)^2=4S^3$$
+@2 1|J24|Relate the solubility product and solubility of $\ce{Al(OH)3}$.
+$\ce{Al(OH)3(s) <=> Al^3+(aq) + 3OH-(aq)}$
+$$K_{sp}=(S)(3S)^3=27S^4$$
+@2 1|J24|Write the Henderson–Hasselbalch equation for an acidic buffer.
+$$pH=pK_a+\log_{10}\frac{[\text{salt}]}{[\text{acid}]}$$
+@2 1|J25|Define solubility product.
+The product of the equilibrium concentrations of the ions of a sparingly soluble salt in its **saturated solution**, each raised to the power of its coefficient in the balanced equation, at a given temperature. For $\ce{AgCl}$, $K_{sp}=[\ce{Ag+}][\ce{Cl-}]$.
+@2 2|F25,J25,F26|Define the common ion effect. Explain it with an example.
+The ionisation of a **weak electrolyte is suppressed** when a strong electrolyte with an ion common to it is added.
+**Example:** acetic acid is weakly ionised: $\ce{CH3COOH(aq) <=> CH3COO-(aq) + H+(aq)}$.
+Sodium acetate is fully ionised: $\ce{CH3COONa(aq) -> CH3COO-(aq) + Na+(aq)}$.
+Adding it raises the concentration of the common ion $\ce{CH3COO-}$. By Le Chatelier's principle the equilibrium shifts to the left, so the ionisation of acetic acid falls.
+@2 2|F24|Define an acid and a base by the Brønsted–Lowry theory.
+**Acid:** a substance that **donates a proton** ($\ce{H+}$) to another substance.
+**Base:** a substance that **accepts a proton** from another substance.
+$\ce{HCl + NH3 <=> NH4+ + Cl-}$: HCl is the acid and $\ce{NH3}$ is the base.
+@2 1|F25|Define a conjugate acid–base pair.
+A pair of an acid and a base that **differ by one proton**. Example: HCl and $\ce{Cl-}$, or $\ce{NH4+}$ and $\ce{NH3}$.
+@2 2|F26|Explain the amphoteric nature of water.
+Water can act as an acid and as a base.
+- **As an acid**, with a stronger base: $\ce{H2O + NH3 <=> OH- + NH4+}$
+- **As a base**, with a stronger acid: $\ce{H2O + HCl -> H3O+ + Cl-}$
+So water is amphoteric.
+@2 2|J23|State four applications of buffer solutions.
+- **In blood:** the pH is kept near 7.4 by the carbonate buffer $\ce{HCO3-}$ and $\ce{H2CO3}$.
+- **In agriculture:** soils are naturally buffered. Buffers help to choose the right fertiliser.
+- **In industry:** paper, dye, ink, paint and drug production need a controlled pH.
+- **In medicine and analysis:** penicillin preparations are stabilised with sodium citrate, and $\ce{NH4OH + NH4Cl}$ buffer is used in qualitative analysis.
+@3 2|F24|Explain the buffer action of a sodium acetate–acetic acid buffer.
+The solution has large amounts of $\ce{CH3COOH}$ and $\ce{CH3COO-}$ (from the salt).
+- **On adding a strong acid:** the added $\ce{H+}$ is used up by acetate ions. $\ce{CH3COO- + H+ -> CH3COOH}$
+- **On adding a strong base:** the added $\ce{OH-}$ is neutralised by acetic acid. $\ce{CH3COOH + OH- -> CH3COO- + H2O}$
+In both cases the ratio of salt to acid changes very little, so the pH stays almost constant.
+@3 2|M22,F24|Derive the relation between pH and pOH.
+The ionic product of water at 298 K is
+$$K_w=[\ce{H3O+}][\ce{OH-}]=1.0\times10^{-14}$$
+Taking logarithms and multiplying by −1,
+$$-\log_{10}[\ce{H3O+}]-\log_{10}[\ce{OH-}]=14$$
+$$pH+pOH=14$$
+@3 2|J23,J24|Derive Ostwald's dilution law for a weak acid, $\ce{CH3COOH}$.
+Let 1 mole of $\ce{CH3COOH}$ be in $V$ dm³, with degree of dissociation $\alpha$ and concentration $c=\dfrac1V$.
+$\ce{CH3COOH(aq) <=> H+(aq) + CH3COO-(aq)}$
+At equilibrium the concentrations are $(1-\alpha)c$, $\alpha c$ and $\alpha c$.
+$$K_a=\frac{[\ce{H+}][\ce{CH3COO-}]}{[\ce{CH3COOH}]}=\frac{\alpha c\cdot\alpha c}{(1-\alpha)c}=\frac{\alpha^2c}{1-\alpha}$$
+For a weak acid $\alpha$ is very small, so $1-\alpha\approx1$:
+$$K_a=\alpha^2c\quad\Rightarrow\quad\alpha=\sqrt{\frac{K_a}{c}}=\sqrt{K_aV}$$
+The degree of dissociation of a weak acid is inversely proportional to the square root of its concentration.
+@4 2|J25|A solution has $[\ce{H+}]$ = 0.01 M. Find its pOH.
+pH $=-\log0.01=2$, and pOH $=14-2$
+**pOH = 12**
+@4 2|F25|The $\ce{OH-}$ concentration of an NaOH solution is 2 × 10⁻⁴ mol dm⁻³. Find its pH.
+$pOH=-\log(2\times10^{-4})=4-0.3010=3.699$
+$pH=14-3.699$
+**pH ≈ 10.30**
+@4 3|M22|Find the pH of a buffer containing 0.01 M weak base BOH and 0.02 M salt BA. $K_b$ = 1.8 × 10⁻⁵.
+$pK_b=-\log(1.8\times10^{-5})=4.745$
+$$pOH=pK_b+\log\frac{[\text{salt}]}{[\text{base}]}=4.745+\log\frac{0.02}{0.01}=5.046$$
+$pH=14-5.046$
+**pH ≈ 8.95**
+@4 3|F23|A weak monobasic acid is 10% dissociated in 0.05 M solution. Find its percentage dissociation in 0.15 M solution.
+$K_a=\alpha^2c=(0.1)^2\times0.05=5\times10^{-4}$
+$$\alpha=\sqrt{\frac{K_a}{c}}=\sqrt{\frac{5\times10^{-4}}{0.15}}=0.0577$$
+**Percentage dissociation ≈ 5.77%**
+@4 2|F26|Acetic acid is 5% ionised in its decimolar solution. Find its dissociation constant.
+$\alpha=0.05$ and $c=0.1$ M
+$$K_a=\alpha^2c=(0.05)^2\times0.1$$
+**$K_a$ = 2.5 × 10⁻⁴** (2.63 × 10⁻⁴ if $1-\alpha$ is not neglected)

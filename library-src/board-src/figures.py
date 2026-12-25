@@ -109,3 +109,125 @@ F['zener']=svg(420,210,'Zener diode as a voltage regulator',
 F['cb']=svg(420,230,'n-p-n transistor in common base configuration',
   R(110,50,80,60,'f')+R(190,50,30,60)+R(220,50,80,60,'f')+T(150,86,'n',c='h')+T(205,86,'p',c='h')+T(260,86,'n',c='h')+T(150,40,'E')+T(205,40,'B')+T(260,40,'C')+P('M110 80H50V180H112')+cell(120,180).replace('M120 166L120 194','M128 166L128 194').replace('M128 173V187','M120 173V187')+P('M128 180H280')+cell(288,180).replace('M288 166L288 194','M296 166L296 194').replace('M296 173V187','M288 173V187')+P('M296 180H360V80H300')+L(280,180,288,180)+L(205,110,205,180)+dot(205,180)
   +T(124,214,'V<tspan dy="4" font-size="10">EB</tspan>')+T(292,214,'V<tspan dy="4" font-size="10">CB</tspan>')+T(110,162,'−')+T(140,162,'+')+T(278,162,'−')+T(308,162,'+')+L(104,72,66,72,'',1)+T(84,62,'I<tspan dy="4" font-size="10">E</tspan>')+L(352,72,312,72,'',1)+T(334,62,'I<tspan dy="4" font-size="10">C</tspan>')+L(215,160,215,126,'',1)+T(230,146,'I<tspan dy="4" font-size="10">B</tspan>','start'))
+
+# ───────── Chemistry ─────────
+import re as _re
+from math import cos, sin, pi
+_SUP = {'⁺': '+', '⁻': '−'}
+def sub(t):
+    """H2SO4 -> H<sub>2</sub>SO<sub>4</sub> as SVG tspans; digits after a letter or ')' go down."""
+    out = ''; 
+    for m in _re.finditer(r'(?<=[A-Za-z\)])(\d+)|(.)', t):
+        if m[1]: out += f'<tspan dy="4" font-size="10">{m[1]}</tspan><tspan dy="-4">\u200b</tspan>'
+        else: out += m[2].replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
+    return out
+def tw(t): return sum(4 if c in 'il.,()=–' else 6.2 if c.isdigit() else 9.2 if c.isupper() else 7.2 for c in t)
+def ringpts(cx, cy, r=26): return [(cx + r*sin(k*pi/3), cy - r*cos(k*pi/3)) for k in range(6)]
+def ring(cx, cy, spec):
+    kind, subs = spec[0], dict(s.split('=', 1) for s in spec[1:].split(',') if s); p = ringpts(cx, cy)
+    b = 'M' + 'L'.join(f'{x:.1f} {y:.1f}' for x, y in p) + 'z'; s = P(b)
+    def dbl(i, j): 
+        (x1, y1), (x2, y2) = p[i], p[j]; f = lambda x, y: (cx + (x-cx)*.78, cy + (y-cy)*.78); a, c = f(x1, y1), f(x2, y2); m = .1
+        return L(round(a[0]+(c[0]-a[0])*m, 1), round(a[1]+(c[1]-a[1])*m, 1), round(c[0]-(c[0]-a[0])*m, 1), round(c[1]-(c[1]-a[1])*m, 1))
+    if kind == 'r': s += dbl(0, 1) + dbl(2, 3) + dbl(4, 5)
+    if kind == 'e': s += dbl(1, 2)
+    if kind == 'q':
+        s += dbl(1, 2) + dbl(4, 5)
+        for k, d in ((0, -1), (3, 1)): s += L(cx-2.5, p[k][1], cx-2.5, p[k][1]+d*14) + L(cx+2.5, p[k][1], cx+2.5, p[k][1]+d*14) + T(cx, p[k][1]+d*20+(5 if d > 0 else 0)+(4 if d > 0 else 0), 'O')
+    for k, lab in subs.items():
+        k = int(k)-1; x, y = p[k]; ux, uy = (x-cx)/26, (y-cy)/26; s += L(round(x, 1), round(y, 1), round(x+ux*13, 1), round(y+uy*13, 1)); X, Y = x+ux*17, y+uy*17
+        an = 'middle' if k in (0, 3) else 'start' if k in (1, 2) else 'end'
+        if k in (4, 5):   # written back to front on the left side
+            lab = {'NO2': 'O2N', 'OH': 'HO', 'Br': 'Br'}.get(lab, lab)
+        off = -len(_re.split(r'(?=[A-Z–])', lab)) * 0
+        if k == 0 and len(lab) > 3: s += T(cx-5, Y-1, sub(lab), 'start')
+        elif k == 3 and len(lab) > 3: s += T(cx-5, Y+11, sub(lab), 'start')
+        else: s += T(round(X, 1), round(Y + (11 if k == 3 else -1 if k == 0 else 5), 1), sub(lab), an)
+    return s
+def ringw(spec):
+    subs = dict(s.split('=', 1) for s in spec[1:].split(',') if s); l = r = 26
+    for k, lab in subs.items():
+        w = tw(lab)
+        if k in '23': r = max(r, 40 + w)
+        elif k in '56': l = max(l, 40 + w)
+        else: 
+            if len(lab) > 3: r = max(r, w + (22 if len(lab) > 9 else 0))
+            else: l = max(l, w/2); r = max(r, w/2)
+    return l, r
+def rx(a):
+    x, s, cy = 6, '', 66
+    for it in [i.strip() for i in a.split(';')]:
+        if it.startswith('>'):
+            t, b = (it[1:].split('|') + [''])[:2]; w = max(tw(t.strip()), tw(b.strip()), 34) + 16
+            s += L(x+4, cy, x+w-4, cy, '', 1) + T(x+w/2, cy-8, sub(t.strip()), c='sm') + T(x+w/2, cy+18, sub(b.strip()), c='sm'); x += w + 8
+        elif _re.match(r'^[rceq](\d=|$)', it): l, r = ringw(it); s += ring(x+l, cy, it); x += l + r + 10
+        elif it == '+': s += T(x+6, cy+5, '+'); x += 20
+        else: w = tw(it) + 14; s += T(x+4, cy+5, sub(it), 'start'); x += w + 6
+    w = round(x + 4); h = 134 if '4=' in a or 'q' in a.split(';') else 106
+    return f'<div class="bq-rx"><svg viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="Structural equation"><defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="currentColor"/></marker></defs>{s}</svg></div>'
+def small(w, h, s, name): return f'<div class="bq-rx"><svg viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{name}">{s}</svg></div>'
+def _bond(x1, y1, x2, y2, d):
+    if not d: return L(x1, y1, x2, y2)
+    dx, dy = (0, 2.5) if y1 == y2 else (2.5, 0); return L(x1-dx, y1-dy, x2-dx, y2-dy) + L(x1+dx, y1+dy, x2+dx, y2+dy)
+def _centre(cx, cy, X, le, ri, to, bo):
+    s = T(cx, cy+5, X)
+    if le: s += _bond(cx-12, cy, cx-34, cy, 0) + T(cx-38, cy+5, le, 'end')
+    if ri: d = ri.startswith('='); s += _bond(cx+12, cy, cx+34, cy, d) + T(cx+38, cy+5, ri.lstrip('='), 'start')
+    if to: s += _bond(cx, cy-12, cx, cy-32, to.endswith('=')) + T(cx, cy-37, to.rstrip('='))
+    if bo: s += _bond(cx, cy+12, cx, cy+32, bo.endswith('=')) + T(cx, cy+47, bo.rstrip('='))
+    return s
+def acid(a):
+    X, le, ri, to, bo = a.split('|'); return small(210, 124, _centre(95, 60, X, le, ri, to, bo), 'Structure of the acid')
+def acid2(a):
+    X, le, mid, ri = a.split('|')
+    return small(300, 124, _centre(80, 60, X, le, '', 'O=', 'O=') + _centre(210, 60, X, '', ri, 'O=', 'O=') + L(92, 60, 122, 60) + T(145, 65, mid) + L(168, 60, 198, 60), 'Structure of peroxydisulphuric acid')
+def orb(a):
+    x, s = 8, ''; note = ''
+    for part in a.split(';'):
+        if part.startswith('#'): note = part[1:]; continue
+        name, bx = part.split('='); bx = bx.split(','); w = 26*len(bx)
+        for i, b in enumerate(bx):
+            s += f'<rect class="s{" t" if b == "x" else ""}" x="{x+26*i}" y="26" width="26" height="30"/>' + T(x+26*i+13, 47, {'ud': '↑↓', 'u': '↑', 'x': '↑↓', 'o': ''}[b], c='kc' if b == 'x' else '')
+        s += T(x+w/2, 18, name); x += w + 14
+    W = max(x, round(tw(note)*.92) + 16); return small(W, 82, s + T(8, 75, note, 'start', 'kc sm'), 'Orbital diagram')
+def fis(a):
+    p = a.split('|'); rg = p[0] == 'ring'; rows = p[1:-1]; h = 34; x = 90; n = len(rows); y0 = 34 if not rg else 24
+    s = ('' if rg else T(x, 18, sub(p[0]))) + T(x+(0), y0 + h*n + 14, sub(p[-1]))
+    ys = [y0 + h*i + 10 for i in range(n)]
+    s += L(x, ys[0] - (22 if not rg else 0), x, y0 + h*n)
+    for y, r in zip(ys, rows):
+        l, q = r.split(','); s += L(x-26, y, x+26, y) + T(x-30, y+5, l, 'end') + (T(x+30, y+5, q, 'start') if q else '')
+    if rg: s += P(f'M{x} {ys[0]}V{ys[0]-14}H{x+84}V{(ys[0]+ys[-1])/2-10}M{x+84} {(ys[0]+ys[-1])/2+10}V{ys[-1]}H{x+26}') + T(x+84, (ys[0]+ys[-1])/2+5, 'O')
+    return small(210, y0 + h*n + 26, s, 'Fischer projection')
+CALL = {'rx': rx, 'acid': acid, 'acid2': acid2, 'orb': orb, 'fis': fis}
+
+F['she'] = svg(400, 300, 'Standard hydrogen electrode',
+  '<path class="t" d="M90 180H270V270H90z"/>' + P('M90 130V270H270V130') + P('M160 40V232H200V40M160 90H110') + L(180, 30, 180, 205) + R(168, 205, 24, 20, 'f b') + L(180, 30, 230, 30) + P('M70 90H108', '', 1)
+  + ''.join(C(x, y, 3) for x, y in ((150, 222), (143, 206), (152, 192), (210, 224), (217, 208), (209, 194)))
+  + T(66, 86, 'H₂ gas', 'end') + T(66, 102, '1 atm', 'end') + T(236, 34, 'Copper wire', 'start') + L(200, 70, 286, 70) + T(290, 74, 'Glass jacket', 'start') + L(192, 215, 286, 200) + T(290, 196, 'Platinum plate', 'start') + T(290, 211, 'coated with', 'start') + T(290, 226, 'platinum black', 'start') + L(250, 250, 286, 255) + T(290, 259, '1 M H⁺ solution', 'start')).replace('x="66"', 'x="68"')
+F['lead'] = svg(460, 256, 'Lead accumulator (lead storage cell)',
+  '<path class="t" d="M70 110H290V230H70z"/>' + P('M70 70V230H290V70') + ''.join(R(x, 90, 14, 120, 'f') for x in (100, 180, 246)) + ''.join(f'<rect x="{x}" y="90" width="14" height="120" fill="currentColor" opacity=".75"/>' for x in (136, 214)) + P('M107 90V56H253V90M187 90V56') + P('M143 90V36H221V90')
+  + L(143, 36, 100, 36) + L(253, 56, 300, 56) + T(94, 41, 'Anode (−)', 'end') + T(304, 60, 'Cathode (+)', 'start') + L(260, 130, 306, 120) + T(310, 124, 'Lead plates packed', 'start') + T(310, 139, 'with PbO₂', 'start') + L(221, 195, 306, 175) + T(310, 179, 'Lead plates packed', 'start') + T(310, 194, 'with spongy lead', 'start') + L(275, 222, 306, 224) + T(310, 228, '38% H₂SO₄', 'start'))
+F['fuel'] = svg(420, 280, 'H₂–O₂ fuel cell',
+  '<path class="t" d="M150 80H270V230H150z"/>' + P('M110 60H310V230H110z') + ''.join(f'<rect x="{x}" y="70" width="16" height="160" class="s f"/>' for x in (140, 264)) + L(148, 70, 148, 30) + L(272, 70, 272, 30) + L(148, 30, 190, 30) + L(230, 30, 272, 30) + R(190, 20, 40, 20, 'w') + T(210, 34, 'Load', c='sm') + L(154, 22, 182, 22, '', 1)
+  + L(50, 100, 134, 100, '', 1) + T(46, 104, 'H₂', 'end') + L(370, 100, 286, 100, '', 1) + T(374, 104, 'O₂', 'start') + L(134, 210, 60, 210, '', 1) + T(56, 206, 'H₂O', 'end') + T(56, 221, '(steam)', 'end', 'sm') + T(210, 140, 'Hot aqueous') + T(210, 156, 'KOH') + L(240, 185, 180, 185, '', 1) + T(210, 202, 'OH⁻')
+  + T(120, 256, 'Anode: porous carbon', c='sm') + T(300, 256, 'Cathode: porous carbon', c='sm') + T(120, 270, 'with Pt', c='sm') + T(300, 270, 'with Pt', c='sm') + T(133, 54, '−') + T(288, 54, '+'))
+def _oct(cx, labs, t):
+    pos = {'t': (0, -62), 'b': (0, 62), 'ul': (-52, -22), 'ur': (52, -22), 'dl': (-52, 26), 'dr': (52, 26)}; s = P(f'M{cx-52} -22L{cx+52} -22 {cx+52} 26 {cx-52} 26z', 'd').replace('M', 'M')
+    for k, (dx, dy) in pos.items():
+        cl = labs[k] == 'Cl'; s += L(cx + dx*.2, dy*.2, cx + dx*.86, dy*.86, 'c2' if cl else '') + T(cx + dx*1.05, dy + (-4 if dy < 0 else 14), labs[k], 'middle' if dx == 0 else ('end' if dx < 0 else 'start'), 'kc2 h' if cl else '')
+    return s + '<circle cx="%d" cy="0" r="13" class="s bg"/>' % cx + T(cx, 5, 'Co') + T(cx, 100, t, c='h')
+F['cistrans'] = svg(420, 200, 'cis and trans isomers of [Co(NH₃)₄Cl₂]⁺', '<g transform="translate(0,84)">' + _oct(105, dict(t='Cl', b='NH₃', ul='NH₃', ur='Cl', dl='NH₃', dr='NH₃'), 'cis') + _oct(315, dict(t='Cl', b='Cl', ul='NH₃', ur='NH₃', dl='NH₃', dr='NH₃'), 'trans') + '</g>')
+def _tet(cx, m):
+    s = T(cx, 85, 'C*') + L(cx, 70, cx, 44) + T(cx, 38, 'H')
+    s += f'<path fill="currentColor" d="M{cx-m*8} 90L{cx-m*36} 108 {cx-m*30} 115z"/>' + ''.join(L(cx + m*(9+4.5*i), 90 + 3*i - (1+i*.7), cx + m*(7+4.5*i), 90 + 3*i + (1+i*.7)) for i in range(7)) + L(cx, 92, cx, 122)
+    return s + T(cx - m*40, 124, 'CH₃', 'end' if m > 0 else 'start') + T(cx + m*44, 120, 'Cl', 'start' if m > 0 else 'end') + T(cx, 138, 'C₂H₅')
+F['chiral'] = svg(400, 160, 'Enantiomers of 2-chlorobutane (C* is the chiral carbon)', _tet(100, 1) + _tet(300, -1) + L(200, 20, 200, 145, 'd') + T(200, 14, 'mirror', c='sm'))
+F['sn2'] = svg(460, 130, 'SN2 mechanism: back-side attack and inversion',
+  T(18, 65, 'HO⁻') + L(38, 60, 62, 60, 'c', 1) + T(92, 65, 'C') + L(100, 60, 122, 60) + T(134, 65, 'Br') + L(90, 50, 84, 28) + L(86, 66, 68, 84) + L(92, 70, 92, 92) + T(82, 22, 'H') + T(60, 96, 'H') + T(94, 108, 'H') + L(150, 60, 178, 60, '', 1)
+  + T(202, 65, 'HO') + L(214, 60, 232, 60, 'd') + T(242, 65, 'C') + L(252, 60, 270, 60, 'd') + T(282, 65, 'Br') + L(242, 50, 242, 28) + L(238, 68, 228, 86) + L(247, 68, 257, 86) + T(242, 22, 'H') + T(224, 100, 'H') + T(262, 100, 'H') + T(194, 24, 'δ−', c='sm') + T(292, 24, 'δ−', c='sm') + T(242, 124, 'transition state', c='sm') + L(300, 60, 328, 60, '', 1)
+  + T(348, 65, 'HO') + L(360, 60, 380, 60) + T(388, 65, 'C') + L(391, 50, 397, 28) + L(394, 66, 412, 84) + L(388, 70, 388, 92) + T(399, 22, 'H') + T(420, 96, 'H') + T(386, 108, 'H') + T(424, 65, '+ Br⁻', 'start'))
+F['isoprene'] = svg(300, 130, 'cis-Isoprene unit in natural rubber',
+  T(120, 80, 'C') + T(180, 80, 'C') + L(130, 73, 170, 73) + L(130, 78, 170, 78) + L(114, 68, 92, 48) + T(80, 44, 'CH₃') + L(186, 68, 208, 48) + T(216, 44, 'H') + L(114, 84, 92, 104) + T(76, 116, 'CH₂') + L(186, 84, 208, 104) + T(222, 116, 'CH₂') + L(60, 112, 34, 112) + L(238, 112, 264, 112) + T(24, 116, '–') + T(280, 122, 'n') + P('M44 30H36V124H44M258 30H266V124H258'))
+_c = [(150 + 44*sin(2*pi*k/7), 70 - 44*cos(2*pi*k/7)) for k in range(7)]
+F['capro'] = svg(300, 150, 'ε-Caprolactam', P('M' + 'L'.join(f'{x:.1f} {y:.1f}' for x, y in _c) + 'z') + f'<circle cx="{_c[0][0]:.1f}" cy="{_c[0][1]:.1f}" r="13" class="bg"/>' + T(150, 31, 'NH') + L(round(_c[1][0], 1)-1, round(_c[1][1], 1)-2, round(_c[1][0], 1)+17, round(_c[1][1], 1)-16) + L(round(_c[1][0], 1)+2, round(_c[1][1], 1)+2, round(_c[1][0], 1)+20, round(_c[1][1], 1)-12) + T(212, 32, 'O') + T(150, 140, 'C₆H₁₁NO', c='sm'))
