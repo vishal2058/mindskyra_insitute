@@ -1,0 +1,130 @@
+@1 3|J23|State the domain of the inverse secant function.
+**$(-\infty,-1]\cup[1,\infty)$**, that is, $R-(-1,1)$
+@1 4|F23|Write the combined equation of the coordinate axes.
+**$xy=0$**
+@1 5|F23|If $\bar u=\hat i+2\hat j+3\hat k$, find $c$ such that $|c\bar u|=3$.
+$|c|\sqrt{14}=3$, so **$c=\pm\dfrac3{\sqrt{14}}$**
+@1 10|F24|Evaluate $\displaystyle\int\frac1{x^2+25}\,dx$.
+**$\dfrac15\tan^{-1}\left(\dfrac x5\right)+c$**
+@2 1||Write (i) the negation and (ii) the dual of $(p\vee\sim q)\wedge r$.
+**(i)** $\sim[(p\vee\sim q)\wedge r]\equiv\;$**$(\sim p\wedge q)\vee\sim r$**
+**(ii)** **$(p\wedge\sim q)\vee r$**
+@2 2|F23|Find the inverse of $\begin{bmatrix}2&0&0\\0&1&0\\0&0&-1\end{bmatrix}$ by elementary row operations.
+$AA^{-1}=I$. Apply $R_1\to\dfrac12R_1$ and $R_3\to-R_3$:
+**$A^{-1}=\begin{bmatrix}\frac12&0&0\\0&1&0\\0&0&-1\end{bmatrix}$**
+@2 3|F25|Find the general solution of $\tan2\theta=1$.
+$\tan2\theta=\tan\dfrac\pi4\Rightarrow2\theta=n\pi+\dfrac\pi4$
+**$\theta=\dfrac{n\pi}2+\dfrac\pi8,\;n\in Z$**
+@2 4|F23|If $ax^2+2hxy+by^2=0$ represents a pair of lines and $h^2=ab\ne0$, find the ratio of their slopes.
+$(m_1-m_2)^2=\dfrac{4(h^2-ab)}{b^2}=0\Rightarrow m_1=m_2$
+**1 : 1**
+@2 5|F23|If $\bar a,\bar b,\bar c$ are the position vectors of A, B, C and $5\bar a+3\bar b-8\bar c=\bar0$, find the ratio in which C divides AB.
+$\bar c=\dfrac{3\bar b+5\bar a}8=\dfrac{3\bar b+5\bar a}{3+5}$
+**C divides AB internally in the ratio 3 : 5**
+@2 6|F25|Find the vector equation of the plane through the point with position vector $2\hat i+3\hat j+4\hat k$ and perpendicular to $2\hat i+\hat j-2\hat k$.
+$\bar r\cdot\bar n=\bar a\cdot\bar n=4+3-8=-1$
+**$\bar r\cdot(2\hat i+\hat j-2\hat k)=-1$**
+@2 8||If $y=x^x$, find $\dfrac{dy}{dx}$.
+$\log y=x\log x\Rightarrow\dfrac1y\dfrac{dy}{dx}=x\cdot\dfrac1x+\log x$
+**$\dfrac{dy}{dx}=x^x(1+\log x)$**
+@2 9|J25|Check whether Rolle's theorem is applicable to $f(x)=x^2-4x+3$ on $[1,3]$. If so, find $c$.
+$f$ is a polynomial, so it is continuous on $[1,3]$ and differentiable on $(1,3)$. $f(1)=0=f(3)$. So the theorem **is applicable**.
+$f'(c)=2c-4=0$, so **$c=2\in(1,3)$**
+@2 10|F26|Evaluate $\displaystyle\int\sqrt{1+\sin2x}\,dx$, where $\sin x+\cos x>0$.
+$=\displaystyle\int\sqrt{(\sin x+\cos x)^2}\,dx=\int(\sin x+\cos x)\,dx$
+**$\sin x-\cos x+c$**
+@2 11|J23|Evaluate $\displaystyle\int_{\pi/6}^{\pi/3}\cos x\,dx$.
+$=\big[\sin x\big]_{\pi/6}^{\pi/3}=\dfrac{\sqrt3}2-\dfrac12$
+**$\dfrac{\sqrt3-1}2$**
+@2 12|F23|Find the area of the region bounded by the curve $y=x^2$ and the line $y=4$.
+They meet at $x=\pm2$. $A=2\displaystyle\int_0^2(4-x^2)dx=2\left[4x-\frac{x^3}3\right]_0^2=2\left(8-\frac83\right)$
+**$\dfrac{32}3$ sq. units**
+@2 15|J23|Let $X\sim B(n,p)$. If $p=0.6$ and $E(X)=6$, find $n$ and Var(X).
+$n=\dfrac6{0.6}=10$ and Var(X) $=npq=6\times0.4$
+**$n=10$, Var(X) $=2.4$**
+@3 1|J23|Prepare the truth table of $(p\to q)\wedge[(q\to r)\to(p\to r)]$ and interpret the result.
+[[tt:pqr;p>>q;q>>r;p>>r;(q>>r)>>(p>>r);(p>>q)&((q>>r)>>(p>>r))]]
+The last column has both T and F, so the statement pattern is a **contingency**. It is identical to the column of $p\to q$, so the pattern is equivalent to $p\to q$.
+@3 3|F25|Prove that $2\tan^{-1}\left(\frac13\right)+\cos^{-1}\left(\frac35\right)=\dfrac\pi2$.
+$2\tan^{-1}x=\cos^{-1}\left(\dfrac{1-x^2}{1+x^2}\right)$ can be used, or $2\tan^{-1}\dfrac13=\sin^{-1}\left(\dfrac{2\cdot\frac13}{1+\frac19}\right)=\sin^{-1}\left(\dfrac{2/3}{10/9}\right)=\sin^{-1}\dfrac35$
+L.H.S. $=\sin^{-1}\dfrac35+\cos^{-1}\dfrac35=\dfrac\pi2=$ R.H.S., because $\sin^{-1}x+\cos^{-1}x=\dfrac\pi2$.
+@3 3|F25|In $\triangle ABC$, if $a=13,\;b=14,\;c=15$, find (i) $\sec A$ and (ii) $\text{cosec}\dfrac A2$.
+**(i)** $\cos A=\dfrac{b^2+c^2-a^2}{2bc}=\dfrac{196+225-169}{420}=\dfrac35$, so **$\sec A=\dfrac53$**
+**(ii)** $\sin\dfrac A2=\sqrt{\dfrac{1-\cos A}2}=\sqrt{\dfrac15}$, so **$\text{cosec}\dfrac A2=\sqrt5$**
+@3 5|J24|Are the points A(1, −1, 1), B(−1, 1, 1), C(1, 1, 1) and D(2, −3, 4) coplanar? Justify your answer.
+$\overline{AB}=-2\hat i+2\hat j,\;\overline{AC}=2\hat j,\;\overline{AD}=\hat i-2\hat j+3\hat k$
+$[\overline{AB}\;\overline{AC}\;\overline{AD}]=\begin{vmatrix}-2&2&0\\0&2&0\\1&-2&3\end{vmatrix}=-2(6)-2(0)+0=-12\ne0$
+**The points are not coplanar.**
+@3 6|J24|Find the equation of the plane through the line of intersection of $x+2y+3z+4=0$ and $4x+3y+2z+1=0$, and through the origin.
+Let the plane be $(x+2y+3z+4)+\lambda(4x+3y+2z+1)=0$. It passes through (0, 0, 0): $4+\lambda=0\Rightarrow\lambda=-4$
+$x+2y+3z+4-16x-12y-8z-4=0\Rightarrow-15x-10y-5z=0$
+**$3x+2y+z=0$**
+@3 6|F23|The lines $\bar r=(\hat i+\hat j-\hat k)+\lambda(2\hat i-2\hat j+\hat k)$ and $\bar r=(4\hat i-3\hat j+2\hat k)+\mu(\hat i-2\hat j+2\hat k)$ are coplanar. Find the equation of the plane containing them.
+$\bar n=\begin{vmatrix}\hat i&\hat j&\hat k\\2&-2&1\\1&-2&2\end{vmatrix}=-2\hat i-3\hat j-2\hat k$
+$\bar a_1\cdot\bar n=-2-3+2=-3$, so $\bar r\cdot(-2\hat i-3\hat j-2\hat k)=-3$
+**$\bar r\cdot(2\hat i+3\hat j+2\hat k)=3$**, that is, $2x+3y+2z=3$
+@3 8|J24|If $y=\tan^{-1}\sqrt{\dfrac{3-x}{3+x}}$, find $\dfrac{dy}{dx}$.
+Put $x=3\cos\theta$. $\dfrac{3-x}{3+x}=\dfrac{1-\cos\theta}{1+\cos\theta}=\tan^2\dfrac\theta2$
+$y=\tan^{-1}\left(\tan\dfrac\theta2\right)=\dfrac\theta2=\dfrac12\cos^{-1}\dfrac x3$
+**$\dfrac{dy}{dx}=-\dfrac1{2\sqrt{9-x^2}}$**
+@3 9|F24|Find the approximate value of $\tan^{-1}(1.002)$. (Given $\pi=3.1416$)
+$f(x)=\tan^{-1}x,\;a=1,\;h=0.002$. $f(1)=\dfrac\pi4=0.7854$ and $f'(1)=\dfrac1{1+1}=0.5$
+$f(a+h)\approx0.7854+0.002\times0.5$
+**0.7864**
+@3 10|J23|Evaluate $\displaystyle\int\frac{e^x}{1+e^{-x}}\,dx$.
+$=\displaystyle\int\frac{e^x\cdot e^x}{e^x+1}dx$. Put $e^x=t$: $\displaystyle\int\frac t{t+1}dt=\int\left(1-\frac1{t+1}\right)dt=t-\log|t+1|+c$
+**$e^x-\log(e^x+1)+c$**
+@3 13|J25|Solve $\dfrac{dy}{dx}+\dfrac yx=x^3-3$.
+I.F. $=e^{\int\frac1xdx}=x$
+$xy=\displaystyle\int x(x^3-3)dx=\int(x^4-3x)dx$
+**$xy=\dfrac{x^5}5-\dfrac{3x^2}2+c$**
+@3 14|F23,F26|The p.d.f. of X is $f(x)=\dfrac{x+2}{18}$ for $-2<x<4$, and 0 otherwise. Find P(X < 1) and P(|X| < 1).
+$\displaystyle\int\frac{x+2}{18}dx=\frac{(x+2)^2}{36}$
+$P(X<1)=\left[\dfrac{(x+2)^2}{36}\right]_{-2}^1=\dfrac9{36}=$ **$\dfrac14$**
+$P(|X|<1)=\left[\dfrac{(x+2)^2}{36}\right]_{-1}^1=\dfrac{9-1}{36}=$ **$\dfrac29$**
+@3 15|J24|If $X\sim B(10,\,0.2)$, find (i) P(X = 1) and (ii) P(X ≥ 1).
+**(i)** ${}^{10}C_1(0.2)(0.8)^9=2(0.8)^9\approx$ **0.2684**
+**(ii)** $1-P(X=0)=1-(0.8)^{10}\approx$ **0.8926**
+@4 2|J23|Solve by the inversion method: $x-y+z=4,\;2x+y-3z=0,\;x+y+z=2$.
+$A=\begin{bmatrix}1&-1&1\\2&1&-3\\1&1&1\end{bmatrix}$, $|A|=1(1+3)+1(2+3)+1(2-1)=10\ne0$
+adj A $=\begin{bmatrix}4&2&2\\-5&0&5\\1&-2&3\end{bmatrix}$
+$X=A^{-1}B=\dfrac1{10}\begin{bmatrix}4&2&2\\-5&0&5\\1&-2&3\end{bmatrix}\begin{bmatrix}4\\0\\2\end{bmatrix}=\dfrac1{10}\begin{bmatrix}20\\-10\\10\end{bmatrix}$
+**$x=2,\;y=-1,\;z=1$**
+@4 5|J24|In $\triangle ABC$, D lies on BC with BD = 2DC and E lies on AC with AE = 3EC. P is the point of intersection of AD and BE. Using vectors, find BP : PE.
+D divides BC in 2 : 1, so $3\bar d=2\bar c+\bar b$. E divides AC in 3 : 1, so $4\bar e=3\bar c+\bar a$.
+Eliminating $\bar c$: $6\bar c=9\bar d-3\bar b=8\bar e-2\bar a$
+$\therefore\;9\bar d+2\bar a=8\bar e+3\bar b\Rightarrow\dfrac{9\bar d+2\bar a}{11}=\dfrac{8\bar e+3\bar b}{11}$
+The left side is a point on AD and the right side is a point on BE. So both represent P.
+P divides BE in the ratio 8 : 3. **BP : PE = 8 : 3**
+@4 7|J25|Solve graphically: maximise $z=9x+13y$ subject to $2x+3y\le18,\;2x+y\le10,\;x\ge0,\;y\ge0$.
+[[lpp:2,3,18,l;2,1,10,l#0,0;5,0;3,4;0,6#11]]
+<table><thead><tr><th>Corner point</th><th>z = 9x + 13y</th></tr></thead><tbody><tr><td>(0, 0)</td><td>0</td></tr><tr><td>(5, 0)</td><td>45</td></tr><tr><td>(3, 4)</td><td>79 (greatest)</td></tr><tr><td>(0, 6)</td><td>78</td></tr></tbody></table>
+**z is maximum at (3, 4) and the maximum value is 79.**
+@4 8|J23|If $y=f(x)$ is a differentiable function with inverse $x=f^{-1}(y)$ and $\dfrac{dy}{dx}\ne0$, prove that $\dfrac{dx}{dy}=\dfrac1{dy/dx}$. Hence show that $\dfrac d{dx}(\cot^{-1}x)=-\dfrac1{1+x^2}$.
+**Proof:** let $\delta y$ be the change in $y$ for a small change $\delta x$ in $x$. $\dfrac{\delta x}{\delta y}\times\dfrac{\delta y}{\delta x}=1$, so $\dfrac{\delta x}{\delta y}=\dfrac1{\delta y/\delta x}$.
+As $\delta x\to0$, $\delta y\to0$. Taking limits,
+$$\frac{dx}{dy}=\lim_{\delta y\to0}\frac{\delta x}{\delta y}=\frac1{\lim_{\delta x\to0}\frac{\delta y}{\delta x}}=\frac1{dy/dx}$$
+**Second part:** let $y=\cot^{-1}x$, so $x=\cot y$ and $\dfrac{dx}{dy}=-\text{cosec}^2y=-(1+\cot^2y)=-(1+x^2)$.
+$\therefore\;\dfrac{dy}{dx}=\dfrac1{dx/dy}=-\dfrac1{1+x^2}$
+@4 9|F23|Verify Lagrange's mean value theorem for $f(x)=\sqrt{x+4}$ on $[0,5]$.
+$f$ is continuous on $[0,5]$ and differentiable on $(0,5)$, with $f'(x)=\dfrac1{2\sqrt{x+4}}$. So the theorem applies.
+$f(0)=2,\;f(5)=3$. $\quad f'(c)=\dfrac{f(5)-f(0)}{5-0}=\dfrac15$
+$\dfrac1{2\sqrt{c+4}}=\dfrac15\Rightarrow\sqrt{c+4}=\dfrac52\Rightarrow c=\dfrac{25}4-4=\dfrac94$
+**$c=\dfrac94\in(0,5)$. The theorem is verified.**
+@4 10|J25|Prove that $\displaystyle\int\sqrt{a^2-x^2}\,dx=\frac x2\sqrt{a^2-x^2}+\frac{a^2}2\sin^{-1}\left(\frac xa\right)+c$.
+Let $I=\displaystyle\int\sqrt{a^2-x^2}\cdot1\,dx$. Integrating by parts,
+$I=x\sqrt{a^2-x^2}-\displaystyle\int x\cdot\frac{-x}{\sqrt{a^2-x^2}}dx=x\sqrt{a^2-x^2}+\int\frac{x^2}{\sqrt{a^2-x^2}}dx$
+$=x\sqrt{a^2-x^2}+\displaystyle\int\frac{a^2-(a^2-x^2)}{\sqrt{a^2-x^2}}dx$
+$=x\sqrt{a^2-x^2}+a^2\sin^{-1}\dfrac xa-I$
+$2I=x\sqrt{a^2-x^2}+a^2\sin^{-1}\dfrac xa+c_1$
+$$\therefore\;I=\frac x2\sqrt{a^2-x^2}+\frac{a^2}2\sin^{-1}\left(\frac xa\right)+c$$
+@4 11|J25|Evaluate $\displaystyle\int_0^{1/2}\frac{dx}{(1-2x^2)\sqrt{1-x^2}}$.
+Put $x=\sin\theta,\;dx=\cos\theta\,d\theta$. When $x=0$, $\theta=0$; when $x=\dfrac12$, $\theta=\dfrac\pi6$.
+$I=\displaystyle\int_0^{\pi/6}\frac{\cos\theta\,d\theta}{(1-2\sin^2\theta)\cos\theta}=\int_0^{\pi/6}\sec2\theta\,d\theta$
+$=\dfrac12\big[\log|\sec2\theta+\tan2\theta|\big]_0^{\pi/6}=\dfrac12\left[\log(2+\sqrt3)-\log1\right]$
+**$\dfrac12\log(2+\sqrt3)$**
+@4 12|J24|Find the area of the ellipse $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$. Hence write the area of $\dfrac{x^2}{25}+\dfrac{y^2}{16}=1$.
+By symmetry the area is 4 times the area in the first quadrant, where $y=\dfrac ba\sqrt{a^2-x^2}$.
+$$A=\frac{4b}a\int_0^a\sqrt{a^2-x^2}\,dx=\frac{4b}a\left[\frac x2\sqrt{a^2-x^2}+\frac{a^2}2\sin^{-1}\frac xa\right]_0^a=\frac{4b}a\cdot\frac{a^2}2\cdot\frac\pi2$$
+**$A=\pi ab$ sq. units**
+For $a=5,\;b=4$: **area $=20\pi$ sq. units**

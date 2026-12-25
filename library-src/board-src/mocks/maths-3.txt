@@ -1,0 +1,141 @@
+@1 1|F25|Write the negation of the statement: $\exists\,n\in N$ such that $n+8>11$.
+**$\forall\,n\in N,\;n+8\le11$**
+@1 4|J24|Find the combined equation of the lines $2x+y=0$ and $3x-y=0$.
+$(2x+y)(3x-y)=0$, so **$6x^2+xy-y^2=0$**
+@1 10|F23|Evaluate $\displaystyle\int\cot x\,dx$.
+**$\log|\sin x|+c$**
+@1 13|F25|State the order of the differential equation $\sqrt{1+\left(\dfrac{dy}{dx}\right)^2}=\left(\dfrac{d^2y}{dx^2}\right)^{3/2}$.
+**2**
+@2 1|F23|Write the converse, inverse and contrapositive of: "If $x<y$ then $x^2<y^2$" ($x,y$ are real numbers).
+**Converse:** if $x^2<y^2$ then $x<y$.
+**Inverse:** if $x\ge y$ then $x^2\ge y^2$.
+**Contrapositive:** if $x^2\ge y^2$ then $x\ge y$.
+@2 2|F24|Check whether the matrix $\begin{bmatrix}\cos\theta&\sin\theta\\-\sin\theta&\cos\theta\end{bmatrix}$ is invertible.
+$|A|=\cos^2\theta+\sin^2\theta=1\ne0$
+A is non-singular, so it **is invertible**.
+@2 3|F26|In $\triangle ABC$, prove that $a(b\cos C-c\cos B)=b^2-c^2$.
+L.H.S. $=ab\cos C-ac\cos B=\dfrac{a^2+b^2-c^2}2-\dfrac{a^2+c^2-b^2}2$
+$=\dfrac{2b^2-2c^2}2=b^2-c^2=$ R.H.S.
+@2 4|F25|Find the point of intersection of the pair of lines $x^2-y^2-2x+1=0$.
+$(x-1)^2-y^2=0\Rightarrow(x-1-y)(x-1+y)=0$
+Solving $x-y=1$ and $x+y=1$: **(1, 0)**
+@2 5|F24|If $\bar a,\bar b,\bar c$ are the position vectors of A, B, C and $5\bar a-3\bar b-2\bar c=\bar0$, find the ratio in which C divides BA.
+$\bar c=\dfrac{5\bar a-3\bar b}2=\dfrac{5\bar a-3\bar b}{5-3}$
+**C divides BA externally in the ratio 5 : 3**
+@2 6|F24|Find the vector equation of the line through the point with position vector $4\hat i-\hat j+2\hat k$ and parallel to $-2\hat i-\hat j+\hat k$.
+Using $\bar r=\bar a+\lambda\bar b$,
+**$\bar r=(4\hat i-\hat j+2\hat k)+\lambda(-2\hat i-\hat j+\hat k)$**
+@2 8|J25|If $x\sqrt x+y\sqrt y=a\sqrt a$, find $\dfrac{dy}{dx}$.
+$x^{3/2}+y^{3/2}=a^{3/2}\Rightarrow\dfrac32x^{1/2}+\dfrac32y^{1/2}\dfrac{dy}{dx}=0$
+**$\dfrac{dy}{dx}=-\sqrt{\dfrac xy}$**
+@2 9|J24|Find the points on the curve $y=x^3-6x^2+x+3$ where the tangents are parallel to the line $y=x+5$.
+$\dfrac{dy}{dx}=3x^2-12x+1=1\Rightarrow3x(x-4)=0$, so $x=0$ or $4$.
+$x=0$: $y=3$. $x=4$: $y=64-96+4+3=-25$
+**(0, 3) and (4, −25)**
+@2 10|F25|Evaluate $\displaystyle\int\frac1{25-9x^2}\,dx$.
+$=\dfrac19\displaystyle\int\frac{dx}{\left(\frac53\right)^2-x^2}=\frac19\cdot\frac1{2\cdot\frac53}\log\left|\frac{\frac53+x}{\frac53-x}\right|+c$
+**$\dfrac1{30}\log\left|\dfrac{5+3x}{5-3x}\right|+c$**
+@2 11|J24|Evaluate $\displaystyle\int_0^{\pi/4}\sqrt{1+\sin2x}\,dx$.
+$1+\sin2x=(\sin x+\cos x)^2$
+$I=\displaystyle\int_0^{\pi/4}(\sin x+\cos x)dx=\big[-\cos x+\sin x\big]_0^{\pi/4}=0-(-1)$
+**1**
+@2 13|J23|Form the differential equation of $y^2=4ax$ by eliminating the arbitrary constant $a$.
+Differentiating, $2y\dfrac{dy}{dx}=4a$. Substituting in $y^2=(4a)x$, $y^2=2xy\dfrac{dy}{dx}$
+**$2x\dfrac{dy}{dx}=y$**
+@2 14|F24|Find the probability distribution of the number of heads in two tosses of a coin.
+S = {HH, HT, TH, TT}
+<table><thead><tr><th>X = x</th><th>0</th><th>1</th><th>2</th></tr></thead><tbody><tr><td>P(X = x)</td><td>1/4</td><td>1/2</td><td>1/4</td></tr></tbody></table>
+@3 1||Using a truth table, prove that $p\to q\equiv\;\sim q\to\;\sim p$, and state the name of the statement on the right-hand side.
+[[tt:pq;~p;~q;p>>q;~q>>~p]]
+The last two columns are identical, so the statements are logically equivalent. $\sim q\to\sim p$ is the **contrapositive** of $p\to q$.
+@3 3|F23|Find the general solution of $\sin\theta+\sin3\theta+\sin5\theta=0$.
+$(\sin5\theta+\sin\theta)+\sin3\theta=0\Rightarrow2\sin3\theta\cos2\theta+\sin3\theta=0$
+$\sin3\theta(2\cos2\theta+1)=0$
+$\sin3\theta=0\Rightarrow\theta=\dfrac{n\pi}3$
+$\cos2\theta=-\dfrac12=\cos\dfrac{2\pi}3\Rightarrow2\theta=2m\pi\pm\dfrac{2\pi}3\Rightarrow\theta=m\pi\pm\dfrac\pi3$
+**$\theta=\dfrac{n\pi}3$ or $\theta=m\pi\pm\dfrac\pi3$, where $n,m\in Z$**
+@3 4|J23|If one of the lines $ax^2+2hxy+by^2=0$ bisects an angle between the coordinate axes, show that $(a+b)^2=4h^2$.
+The bisectors of the angles between the axes are $y=x$ and $y=-x$. So one line has slope $m=1$ or $m=-1$.
+The auxiliary equation is $bm^2+2hm+a=0$.
+$m=1$: $a+b=-2h$. $\quad m=-1$: $a+b=2h$
+In both cases, squaring gives $(a+b)^2=4h^2$. Hence proved.
+@3 5|J23|Find the position vector of the point P such that OP = 12 and $\overline{OP}$ is inclined at 45° to the X axis and 60° to the Y axis.
+$\cos^2\alpha+\cos^2\beta+\cos^2\gamma=1\Rightarrow\dfrac12+\dfrac14+\cos^2\gamma=1$, so $\cos\gamma=\pm\dfrac12$
+$\overline{OP}=12\left(\dfrac1{\sqrt2}\hat i+\dfrac12\hat j\pm\dfrac12\hat k\right)$
+**$6\sqrt2\,\hat i+6\hat j\pm6\hat k$**
+@3 6|J23|Find the vector equation of the line through the point with position vector $2\hat i+\hat j-3\hat k$ and perpendicular to the vectors $\hat i+\hat j+\hat k$ and $\hat i+2\hat j-\hat k$.
+The line is parallel to $\begin{vmatrix}\hat i&\hat j&\hat k\\1&1&1\\1&2&-1\end{vmatrix}=-3\hat i+2\hat j+\hat k$
+**$\bar r=(2\hat i+\hat j-3\hat k)+\lambda(-3\hat i+2\hat j+\hat k)$**
+@3 6|F23|Find the shortest distance between the lines $\dfrac{x-1}2=\dfrac{y-2}3=\dfrac{z-3}4$ and $\dfrac{x-2}3=\dfrac{y-4}4=\dfrac{z-5}5$.
+$\bar a_2-\bar a_1=\hat i+2\hat j+2\hat k$
+$\bar b_1\times\bar b_2=\begin{vmatrix}\hat i&\hat j&\hat k\\2&3&4\\3&4&5\end{vmatrix}=-\hat i+2\hat j-\hat k$, with magnitude $\sqrt6$
+$d=\left|\dfrac{-1+4-2}{\sqrt6}\right|$
+**$\dfrac1{\sqrt6}$ units**
+@3 8|F23|If $y=\sqrt{\tan x+\sqrt{\tan x+\sqrt{\tan x+\dots}}}$, show that $\dfrac{dy}{dx}=\dfrac{\sec^2x}{2y-1}$. Find $\dfrac{dy}{dx}$ at $x=0$, taking $y=1$.
+$y=\sqrt{\tan x+y}\Rightarrow y^2=\tan x+y$
+Differentiating, $2y\dfrac{dy}{dx}=\sec^2x+\dfrac{dy}{dx}\Rightarrow(2y-1)\dfrac{dy}{dx}=\sec^2x$
+$\therefore\dfrac{dy}{dx}=\dfrac{\sec^2x}{2y-1}$
+At $x=0$, $y^2=y$. With $y=1$, **$\dfrac{dy}{dx}=\dfrac1{2-1}=1$**
+@3 9|F25|Find the equations of the tangent and the normal to the curve $y=2x^3-x^2+2$ at $\left(\dfrac12,2\right)$.
+$\dfrac{dy}{dx}=6x^2-2x$. At $x=\dfrac12$: $\dfrac32-1=\dfrac12$
+**Tangent:** $y-2=\dfrac12\left(x-\dfrac12\right)$, that is, **$2x-4y+7=0$**
+**Normal:** slope $=-2$, $y-2=-2\left(x-\dfrac12\right)$, that is, **$2x+y-3=0$**
+@3 10|F23|Evaluate $\displaystyle\int x\tan^{-1}x\,dx$.
+By parts with $u=\tan^{-1}x$: $I=\dfrac{x^2}2\tan^{-1}x-\dfrac12\displaystyle\int\frac{x^2}{1+x^2}dx$
+$=\dfrac{x^2}2\tan^{-1}x-\dfrac12\displaystyle\int\left(1-\frac1{1+x^2}\right)dx$
+**$\dfrac{x^2}2\tan^{-1}x-\dfrac x2+\dfrac12\tan^{-1}x+c$**
+@3 13|J23|Solve $\dfrac{dy}{dx}=(4x+y+1)^2$.
+Put $4x+y+1=u$, so $4+\dfrac{dy}{dx}=\dfrac{du}{dx}$ and $\dfrac{du}{dx}=u^2+4$.
+$\displaystyle\int\frac{du}{u^2+2^2}=\int dx\Rightarrow\frac12\tan^{-1}\frac u2=x+c$
+**$\tan^{-1}\left(\dfrac{4x+y+1}2\right)=2x+c_1$**
+@3 14|J23,J24,J25|The probability distribution of X is: P(0) = 0.1, P(1) = k, P(2) = 2k, P(3) = 2k, P(4) = k. Find (i) k, (ii) P(X < 2), (iii) P(1 ≤ X < 4).
+**(i)** $0.1+6k=1\Rightarrow$ **k = 0.15**
+**(ii)** $P(X<2)=0.1+0.15=$ **0.25**
+**(iii)** $P(1\le X<4)=k+2k+2k=5k=$ **0.75**
+@3 15|J23|10% of the eggs in a large lot are defective. Ten eggs are drawn at random with replacement. Find the probability of getting at least one defective egg.
+$n=10,\;p=\dfrac1{10},\;q=\dfrac9{10}$
+$P(X\ge1)=1-P(X=0)=1-{}^{10}C_0\left(\dfrac9{10}\right)^{10}$
+**$1-\left(\dfrac9{10}\right)^{10}$** (about 0.651)
+@4 2|J24|Find the inverse of $A=\begin{bmatrix}2&-1&1\\-1&2&-1\\1&-1&2\end{bmatrix}$ by the adjoint method.
+$|A|=2(4-1)+1(-2+1)+1(1-2)=6-1-1=4\ne0$
+Cofactors: $A_{11}=3,A_{12}=1,A_{13}=-1;\;A_{21}=1,A_{22}=3,A_{23}=1;\;A_{31}=-1,A_{32}=1,A_{33}=3$
+adj A $=\begin{bmatrix}3&1&-1\\1&3&1\\-1&1&3\end{bmatrix}$
+**$A^{-1}=\dfrac14\begin{bmatrix}3&1&-1\\1&3&1\\-1&1&3\end{bmatrix}$**
+@4 4|F24|If $\theta$ is the acute angle between the lines $ax^2+2hxy+by^2=0$, prove that $\tan\theta=\left|\dfrac{2\sqrt{h^2-ab}}{a+b}\right|$. Hence find the condition for the lines to be coincident.
+Let the slopes be $m_1,m_2$: $m_1+m_2=-\dfrac{2h}b,\;m_1m_2=\dfrac ab$
+$(m_1-m_2)^2=\dfrac{4h^2}{b^2}-\dfrac{4a}b=\dfrac{4(h^2-ab)}{b^2}$
+$$\tan\theta=\left|\frac{m_1-m_2}{1+m_1m_2}\right|=\left|\frac{\frac{2\sqrt{h^2-ab}}b}{\frac{a+b}b}\right|=\left|\frac{2\sqrt{h^2-ab}}{a+b}\right|$$
+The lines are coincident when $m_1=m_2$, that is, $m_1-m_2=0$. So the condition is **$h^2=ab$**.
+@4 5|F25,J24|If $\bar a$ and $\bar b$ are two non-collinear vectors, prove that any vector $\bar r$ coplanar with them can be written uniquely as $\bar r=t_1\bar a+t_2\bar b$. For $\bar r=2\hat i+7\hat j+9\hat k,\;\bar a=\hat i+2\hat j,\;\bar b=\hat j+3\hat k$, find $t_1$ and $t_2$.
+**Existence:** let $\overline{OA}=\bar a,\overline{OB}=\bar b,\overline{OP}=\bar r$. Through P draw lines parallel to $\bar b$ and $\bar a$ to meet OA and OB (produced if needed) at M and N. Then OMPN is a parallelogram.
+$\overline{OM}$ is collinear with $\bar a$, so $\overline{OM}=t_1\bar a$. Similarly $\overline{ON}=t_2\bar b$. By the parallelogram law $\bar r=\overline{OM}+\overline{ON}=t_1\bar a+t_2\bar b$.
+**Uniqueness:** let also $\bar r=s_1\bar a+s_2\bar b$. Then $(t_1-s_1)\bar a=(s_2-t_2)\bar b$. If $t_1\ne s_1$, $\bar a$ would be a scalar multiple of $\bar b$, a contradiction. So $t_1=s_1$ and $t_2=s_2$.
+**Example:** $2\hat i+7\hat j+9\hat k=t_1\hat i+(2t_1+t_2)\hat j+3t_2\hat k$. So $t_1=2,\;t_2=3$, and $2t_1+t_2=7$ holds.
+**$t_1=2,\;t_2=3$**
+@4 7|J24|A firm makes products A and B with profits of ₹3 and ₹4 per unit. A needs 1 minute on machine M₁ and 2 minutes on M₂. B needs 1 minute on each. M₁ is available for 450 minutes and M₂ for 600 minutes. Formulate the LPP and find the quantities for maximum profit.
+Let $x$ units of A and $y$ units of B be made. Maximise $z=3x+4y$ subject to $x+y\le450,\;2x+y\le600,\;x\ge0,\;y\ge0$.
+[[lpp:1,1,450,l;2,1,600,l#0,0;300,0;150,300;0,450#600]]
+<table><thead><tr><th>Corner point</th><th>z = 3x + 4y</th></tr></thead><tbody><tr><td>(0, 0)</td><td>0</td></tr><tr><td>(300, 0)</td><td>900</td></tr><tr><td>(150, 300)</td><td>1650</td></tr><tr><td>(0, 450)</td><td>1800 (greatest)</td></tr></tbody></table>
+**Make 0 units of A and 450 units of B. Maximum profit = ₹1800.**
+@4 8|F23|If $y=\cos(m\cos^{-1}x)$, show that $(1-x^2)\dfrac{d^2y}{dx^2}-x\dfrac{dy}{dx}+m^2y=0$.
+$\cos^{-1}y=m\cos^{-1}x$. Differentiating, $-\dfrac1{\sqrt{1-y^2}}\dfrac{dy}{dx}=-\dfrac m{\sqrt{1-x^2}}$
+Squaring, $(1-x^2)\left(\dfrac{dy}{dx}\right)^2=m^2(1-y^2)$
+Differentiating again, $(1-x^2)\,2\dfrac{dy}{dx}\dfrac{d^2y}{dx^2}-2x\left(\dfrac{dy}{dx}\right)^2=-2m^2y\dfrac{dy}{dx}$
+Dividing by $2\dfrac{dy}{dx}$, $(1-x^2)\dfrac{d^2y}{dx^2}-x\dfrac{dy}{dx}=-m^2y$. Hence proved.
+@4 9|F24|An open box with a square base is to be made from a sheet of area 147 sq. cm. Find its dimensions for maximum volume.
+Let the side of the base be $x$ and the height $h$. $x^2+4xh=147\Rightarrow h=\dfrac{147-x^2}{4x}$
+$V=x^2h=\dfrac{147x-x^3}4,\quad\dfrac{dV}{dx}=\dfrac{147-3x^2}4$
+$\dfrac{dV}{dx}=0\Rightarrow x^2=49,\;x=7$. $\quad\dfrac{d^2V}{dx^2}=-\dfrac{6x}4<0$ at $x=7$, so $V$ is maximum.
+$h=\dfrac{147-49}{28}=3.5$
+**Side of base = 7 cm, height = 3.5 cm**
+@4 11|J24|Prove that $\displaystyle\int_{-a}^af(x)\,dx=2\int_0^af(x)\,dx$ if $f$ is even, and $=0$ if $f$ is odd. Hence find $\displaystyle\int_{-1}^1\tan^{-1}x\,dx$.
+$\displaystyle\int_{-a}^af(x)dx=\int_{-a}^0f(x)dx+\int_0^af(x)dx$
+In the first integral put $x=-t$: $\displaystyle\int_{-a}^0f(x)dx=-\int_a^0f(-t)dt=\int_0^af(-x)dx$
+$\therefore\displaystyle\int_{-a}^af(x)dx=\int_0^a[f(-x)+f(x)]dx$
+**Even:** $f(-x)=f(x)$, so the integral is $2\displaystyle\int_0^af(x)dx$. **Odd:** $f(-x)=-f(x)$, so it is 0.
+$\tan^{-1}(-x)=-\tan^{-1}x$ is odd, so **$\displaystyle\int_{-1}^1\tan^{-1}x\,dx=0$**
+@4 13|F25|A body cools from 80°C to 50°C in 30 minutes in a room at 25°C. Find its temperature after 1 hour from the start.
+By Newton's law of cooling, $\dfrac{d\theta}{dt}=-k(\theta-25)\Rightarrow\theta-25=Ce^{-kt}$
+$t=0,\;\theta=80$: $C=55$. $\quad t=30,\;\theta=50$: $25=55e^{-30k}\Rightarrow e^{-30k}=\dfrac5{11}$
+At $t=60$: $\theta-25=55\left(\dfrac5{11}\right)^2=\dfrac{1375}{121}=11.36$
+**θ ≈ 36.36 °C**

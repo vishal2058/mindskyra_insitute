@@ -101,12 +101,12 @@ def page(title, desc, url, main, schemas, js=''):
 <body class="lx bq">
 <header class="top"><div class="wrap">
   <a class="lg" href="/"><img src="/assets/logo-mark-160.png" alt="MindSkyra Institute logo" width="44" height="44"><span><b>MindSkyra</b><small>12TH BOARD HACK</small></span></a>
-  <nav class="tn"><a href="/">Home</a><a class="tn-c" href="/12th/">Class 12</a><a class="tn-c" href="/12th/physics/">Physics</a><a class="tn-c" href="/12th/chemistry/">Chemistry</a><a class="tn-c" href="/10th/">Class 10</a>{THEME_BTN}<a class="cta" href="/login.html?role=student">Student Login</a></nav>
+  <nav class="tn"><a href="/">Home</a><a class="tn-c" href="/12th/">Class 12</a><a class="tn-c" href="/12th/physics/">Physics</a><a class="tn-c" href="/12th/chemistry/">Chemistry</a><a class="tn-c" href="/12th/mock-tests/">Mock papers</a><a class="tn-c" href="/10th/">Class 10</a>{THEME_BTN}<a class="cta" href="/login.html?role=student">Student Login</a></nav>
 </div></header>
 {main}
 <footer><div class="wrap fgrid2">
 <div><b class="fh">MindSkyra Institute</b><p>Coaching classes for Class 7–12 (SSC, CBSE, HSC Science) with MHT-CET, JEE &amp; NEET preparation — Uttam Nagar, Pune, and online across India.</p></div>
-<div><b class="fh">Board Hacks</b><a href="/12th/">Class 12 Board Hacks</a><a href="/12th/physics/">Class 12 Physics board questions</a><a href="/12th/chemistry/">Class 12 Chemistry board questions</a><a href="/10th/">Class 10 Board Hacks</a></div>
+<div><b class="fh">Board Hacks</b><a href="/12th/">Class 12 Board Hacks</a><a href="/12th/physics/">Class 12 Physics board questions</a><a href="/12th/chemistry/">Class 12 Chemistry board questions</a><a href="/12th/mock-tests/">Expected papers 2027 (PDF)</a><a href="/10th/">Class 10 Board Hacks</a></div>
 <div><b class="fh">Free mock tests</b><a href="/mhtcet/">MHT-CET Mock Tests</a><a href="/jee-main/">JEE Main Mock Tests</a><a href="/neet/">NEET Mock Test</a></div>
 <div><b class="fh">Contact</b><a href="/#contact">Book a free demo</a><a href="https://wa.me/917058623898">WhatsApp us</a></div>
 </div><div class="wrap fcopy">© 2026 MindSkyra Institute, Uttam Nagar, Pune</div></footer>
@@ -191,6 +191,7 @@ for sid, S in SUBJECTS.items():
 <ul class="bq-facts"><li><b>{N}</b>questions with answers</li><li><b>{A}</b>from board papers</li><li><b>{D}</b>{S["long"]}</li><li><b>{M}</b>numericals</li></ul></div></section>
 <div class="wrap"><section class="bq-sec"><h2>Choose a chapter</h2><p>Chapters are in textbook order. {S["src"]}</p><ol class="bq-chs">{lst}</ol></section>
 <section class="bq-top" style="margin-top:34px"><h2>Most repeated questions in {S["name"]}</h2><p>Short and long answers asked in more than one of the 8 papers.</p><ol>{"".join(f'<li><a href="/12th/{sid}/{c[1]}.html#{q["id"]}">{q["qh"]}</a> <small>{len(q["y"])}× · {c[0]}</small></li>' for q, c in best)}</ol></section>
+<section class="bq-sec"><h2>Expected papers for 2027</h2><p>When the chapters are done, sit for a full paper. There are <a href="/12th/mock-tests/#{sid}">5 expected {S["name"]} papers with solutions</a> to download in PDF.</p></section>
 <section class="bq-sec"><h2>Paper pattern</h2><p>The theory paper is 70 marks in 3 hours.</p><div class="bq-tw"><table class="bq-pat"><thead><tr><th>Section</th><th>Questions</th><th>Marks</th></tr></thead><tbody>
 <tr><td>A</td><td>10 MCQs and 8 very short answers, 1 mark each</td><td>18</td></tr><tr><td>B</td><td>Any 8 of 12, 2 marks each</td><td>16</td></tr><tr><td>C</td><td>Any 8 of 12, 3 marks each</td><td>24</td></tr><tr><td>D</td><td>Any 3 of 5, 4 marks each</td><td>12</td></tr></tbody></table></div></section>{NOTE}</div></main>'''
     t = f'Class 12 {S["name"]} Board PYQs with Answers, Chapter-wise | Maharashtra HSC 2027'

@@ -55,7 +55,7 @@ F['biprism']=svg(440,240,"Fresnel's biprism: virtual sources and interference re
 F['reflection']=svg(400,220,'Reflection of a plane wavefront at a mirror',
   L(30,170,370,170,'b')+''.join(L(x,170,x-8,180) for x in range(40,371,16))+L(100,170,148,87,'c')+L(290,170,242,87,'c2')+L(148,87,290,170,'',1)+L(242,87,100,170)+L(14,120,96,167,'',1)+L(290,170,372,122,'',1)+L(242,87,290,40,'',1).replace('M242 87L290 40','M242 87L295 56')
   +L(105,48,148,87,'d')+T(97,200,'A')+T(292,200,'C')+T(148,78,'B')+T(236,78,'D')+T(35,196,'M')+T(368,196,'N')+T(128,162,'i')+T(262,162,'r')+P('M112 150A24 24 0 0 1 124 170')+P('M266 170A24 24 0 0 1 278 150')).replace('M105 48L148 87','M90 53L148 87')
-F['ydse']=svg(420,240,"Geometry of Young's double slit experiment",
+F['ydse']=svg(430,240,"Geometry of Young's double slit experiment",
   L(90,20,90,85,'b')+L(90,95,90,145,'b')+L(90,155,90,220,'b')+L(360,15,360,225,'b')+L(90,120,360,120,'d')+L(90,90,360,60,'c')+L(90,150,360,60,'c')+dot(360,60)+dot(360,120)
   +T(76,94,'S₁')+T(76,155,'S₂')+T(374,65,'P')+T(374,125,'O′')+T(80,125,'O','end')+L(56,92,56,148,'d')+T(44,124,'d')+T(225,214,'D')+L(210,210,96,210,'',1)+L(240,210,354,210,'',1)+T(392,96,'y')+T(400,20,'Screen'))
 def comb(x,y,d): return P(f'M{x} {y-12}V{y+12}')+''.join(L(x,y+k,x+d*10,y+k) for k in(-10,-4,2,8))
@@ -162,7 +162,7 @@ def rx(a):
             s += L(x+4, cy, x+w-4, cy, '', 1) + T(x+w/2, cy-8, sub(t.strip()), c='sm') + T(x+w/2, cy+18, sub(b.strip()), c='sm'); x += w + 8
         elif _re.match(r'^[rceq](\d=|$)', it): l, r = ringw(it); s += ring(x+l, cy, it); x += l + r + 10
         elif it == '+': s += T(x+6, cy+5, '+'); x += 20
-        else: w = tw(it) + 14; s += T(x+4, cy+5, sub(it), 'start'); x += w + 6
+        else: w = tw(it)*(1.14 if len(it) > 14 else 1) + 14; s += T(x+4, cy+5, sub(it), 'start'); x += w + 6
     w = round(x + 4); h = 134 if '4=' in a or 'q' in a.split(';') else 106
     return f'<div class="bq-rx"><svg viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="Structural equation"><defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="currentColor"/></marker></defs>{s}</svg></div>'
 def small(w, h, s, name): return f'<div class="bq-rx"><svg viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{name}">{s}</svg></div>'
@@ -231,3 +231,46 @@ F['isoprene'] = svg(300, 130, 'cis-Isoprene unit in natural rubber',
   T(120, 80, 'C') + T(180, 80, 'C') + L(130, 73, 170, 73) + L(130, 78, 170, 78) + L(114, 68, 92, 48) + T(80, 44, 'CH₃') + L(186, 68, 208, 48) + T(216, 44, 'H') + L(114, 84, 92, 104) + T(76, 116, 'CH₂') + L(186, 84, 208, 104) + T(222, 116, 'CH₂') + L(60, 112, 34, 112) + L(238, 112, 264, 112) + T(24, 116, '–') + T(280, 122, 'n') + P('M44 30H36V124H44M258 30H266V124H258'))
 _c = [(150 + 44*sin(2*pi*k/7), 70 - 44*cos(2*pi*k/7)) for k in range(7)]
 F['capro'] = svg(300, 150, 'ε-Caprolactam', P('M' + 'L'.join(f'{x:.1f} {y:.1f}' for x, y in _c) + 'z') + f'<circle cx="{_c[0][0]:.1f}" cy="{_c[0][1]:.1f}" r="13" class="bg"/>' + T(150, 31, 'NH') + L(round(_c[1][0], 1)-1, round(_c[1][1], 1)-2, round(_c[1][0], 1)+17, round(_c[1][1], 1)-16) + L(round(_c[1][0], 1)+2, round(_c[1][1], 1)+2, round(_c[1][0], 1)+20, round(_c[1][1], 1)-12) + T(212, 32, 'O') + T(150, 140, 'C₆H₁₁NO', c='sm'))
+
+
+# ───────── Mathematics ─────────
+class _B:
+    def __init__(s, v): s.v = bool(v)
+    def __invert__(s): return _B(not s.v)
+    def __and__(s, o): return _B(s.v and o.v)
+    def __or__(s, o): return _B(s.v or o.v)
+    def __rshift__(s, o): return _B((not s.v) or o.v)
+    def __xor__(s, o): return _B(s.v == o.v)
+def tt(a):
+    """truth table:  tt:pq;~p;p>>q   (>> implies, ^ iff)"""
+    from itertools import product
+    vs, *ex = a.split(';'); show = lambda e: e.replace('>>', ' → ').replace('^', ' ↔ ').replace('&', ' ∧ ').replace('|', ' ∨ ').replace('~', '∼')
+    rows = ''
+    for c in product([True, False], repeat=len(vs)):
+        env = {v: _B(x) for v, x in zip(vs, c)}; vals = list(c) + [eval(e, {}, env).v for e in ex]
+        rows += '<tr>' + ''.join('<td>' + ('T' if x else 'F') + '</td>' for x in vals) + '</tr>'
+    return '<div class="bq-tw"><table class="tt"><thead><tr>' + ''.join(f'<th>{show(e)}</th>' for e in list(vs) + ex) + f'</tr></thead><tbody>{rows}</tbody></table></div>'
+def lpp(a):
+    """graph of a linear programming problem:  a,b,c,l|g ; ... # corner points # axis length"""
+    cons, corners, M = a.split('#'); M = float(M); cons = [(float(p), float(q), float(r), k) for p, q, r, k in (c.split(',') for c in cons.split(';'))]
+    W = 230; X = lambda x: 40 + x/M*W; Y = lambda y: 20 + W - y/M*W
+    poly = [(0, 0), (M, 0), (M, M), (0, M)]
+    for p, q, r, k in cons:
+        f = lambda P_: (r - p*P_[0] - q*P_[1]) * (1 if k == 'l' else -1); out = []
+        for i, A in enumerate(poly):
+            B_ = poly[i-1]; fa, fb = f(A), f(B_)
+            if (fa >= 0) != (fb >= 0): s = fb/(fb-fa); out.append((B_[0]+s*(A[0]-B_[0]), B_[1]+s*(A[1]-B_[1])))
+            if fa >= 0: out.append(A)
+        poly = out
+    s = '<path class="t" d="M' + 'L'.join(f'{X(x):.1f} {Y(y):.1f}' for x, y in poly) + 'z"/>' + L(40, 20+W, 40+W+14, 20+W, '', 1) + L(40, 20+W, 40, 8, '', 1)
+    for p, q, r, k in cons:
+        pts = []
+        if q: pts += [(x, (r-p*x)/q) for x in (0, M) if 0 <= (r-p*x)/q <= M]
+        if p: pts += [((r-q*y)/p, y) for y in (0, M) if 0 <= (r-q*y)/p <= M]
+        pts = sorted(set((round(x, 6), round(y, 6)) for x, y in pts))
+        if len(pts) > 1: s += L(round(X(pts[0][0]), 1), round(Y(pts[0][1]), 1), round(X(pts[-1][0]), 1), round(Y(pts[-1][1]), 1), 'c')
+    for c in corners.split(';'):
+        x, y = map(float, c.split(',')); g = lambda v: f'{v:g}'
+        lab = f'({g(x)}, {g(y)})'; s += dot(round(X(x), 1), round(Y(y), 1)) + (T(round(X(x), 1), 20+W+17, lab, c='sm') if y == 0 else T(round(X(x)+8, 1), round(Y(y)-6, 1), lab, 'start', 'sm'))
+    return small(330, 20+W+26, s + T(40+W+22, 24+W, 'X') + T(28, 14, 'Y'), 'Graph of the feasible region')
+CALL.update(tt=tt, lpp=lpp)

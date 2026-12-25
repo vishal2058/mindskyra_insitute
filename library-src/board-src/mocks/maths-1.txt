@@ -1,0 +1,143 @@
+@1 3|F26|Find the principal value of $\cos^{-1}\left(\frac12\right)+2\sin^{-1}\left(\frac12\right)$.
+$=\dfrac\pi3+2\cdot\dfrac\pi6=$ **$\dfrac{2\pi}3$**
+@1 5|F25|Find a unit vector in the direction opposite to $\bar u=8\hat i+3\hat j-\hat k$.
+$|\bar u|=\sqrt{64+9+1}=\sqrt{74}$. Required vector $=$ **$-\dfrac{1}{\sqrt{74}}(8\hat i+3\hat j-\hat k)$**
+@1 10|F26|Evaluate $\displaystyle\int\frac{2x}{1+x^2}\,dx$.
+**$\log(1+x^2)+c$**
+@1 13|F26|Write the degree of $\left(\dfrac{d^2y}{dx^2}\right)^2+3\dfrac{d^2y}{dx^2}+3x\dfrac{dy}{dx}+5y=0$.
+**2** (the highest derivative is $\frac{d^2y}{dx^2}$ and its highest power is 2)
+@2 1|F25|Using a truth table, show that $p\leftrightarrow q\equiv(p\wedge q)\vee(\sim p\wedge\sim q)$.
+[[tt:pq;p^q;p&q;~p&~q;(p&q)|(~p&~q)]]
+The entries in columns 3 and 6 are identical, so the statements are logically equivalent.
+@2 2|F25|Find the adjoint of the matrix $\begin{bmatrix}2&-2\\4&3\end{bmatrix}$.
+Cofactors: $A_{11}=3,\;A_{12}=-4,\;A_{21}=2,\;A_{22}=2$.
+adj A is the transpose of the cofactor matrix: **$\begin{bmatrix}3&2\\-4&2\end{bmatrix}$**
+@2 3|F26|Find the general solution of $4\cos^2\theta=3$.
+$\cos^2\theta=\dfrac34=\cos^2\dfrac\pi6$
+**$\theta=n\pi\pm\dfrac\pi6,\;n\in Z$**
+@2 4|F26,F24|Find $k$ if the sum of the slopes of the lines $x^2+kxy-3y^2=0$ is twice their product.
+$a=1,\;2h=k,\;b=-3$. Sum $=-\dfrac{2h}{b}=\dfrac k3$ and product $=\dfrac ab=-\dfrac13$.
+$\dfrac k3=2\left(-\dfrac13\right)$, so **$k=-2$**
+@2 5|F26|Find $p$ if $\bar a=3\hat i+2\hat j+9\hat k$ and $\bar b=\hat i+p\hat j+3\hat k$ are perpendicular.
+$\bar a\cdot\bar b=0\Rightarrow3+2p+27=0$
+**$p=-15$**
+@2 6|F26|Find the vector equation of the line passing through A(1, 2, 3) and B(2, 3, 4).
+$\bar b-\bar a=\hat i+\hat j+\hat k$
+**$\bar r=(\hat i+2\hat j+3\hat k)+\lambda(\hat i+\hat j+\hat k)$**
+@2 8|F26|If $\sqrt x+\sqrt y=\sqrt a$, find $\dfrac{dy}{dx}$.
+Differentiating, $\dfrac1{2\sqrt x}+\dfrac1{2\sqrt y}\dfrac{dy}{dx}=0$
+**$\dfrac{dy}{dx}=-\sqrt{\dfrac yx}$**
+@2 9|F26|A stone is dropped into a quiet lake and circular waves form. The radius increases at 3 cm/s. How fast is the area increasing when the radius is 8 cm?
+$A=\pi r^2\Rightarrow\dfrac{dA}{dt}=2\pi r\dfrac{dr}{dt}=2\pi\times8\times3$
+**$48\pi$ cm²/s**
+@2 10|F25|Evaluate $\displaystyle\int x^9\sec^2(x^{10})\,dx$.
+Put $x^{10}=t$, so $x^9dx=\dfrac{dt}{10}$. $\;I=\dfrac1{10}\displaystyle\int\sec^2t\,dt$
+**$\dfrac{1}{10}\tan(x^{10})+c$**
+@2 11|F25|Evaluate $\displaystyle\int_{-\pi/4}^{\pi/4}\frac{1}{1-\sin x}\,dx$.
+$=\displaystyle\int_{-\pi/4}^{\pi/4}\frac{1+\sin x}{\cos^2x}dx=\int_{-\pi/4}^{\pi/4}(\sec^2x+\sec x\tan x)\,dx$
+$=\big[\tan x+\sec x\big]_{-\pi/4}^{\pi/4}=(1+\sqrt2)-(-1+\sqrt2)$
+**2**
+@2 12|F25|Find the area bounded by the parabola $y^2=16x$ and its latus rectum.
+$a=4$; the latus rectum is $x=4$.
+$A=2\displaystyle\int_0^44\sqrt x\,dx=8\cdot\frac23\left[x^{3/2}\right]_0^4=\frac{16}3\times8$
+**$\dfrac{128}{3}$ sq. units**
+@2 15|F26|Given $X\sim B(n,p)$ with $n=10$ and $E(X)=8$, find Var(X).
+$np=8\Rightarrow p=0.8,\;q=0.2$. Var(X) $=npq=8\times0.2$
+**1.6**
+@3 1|F26|Using a truth table, examine whether $(p\wedge q)\wedge(\sim p\vee\sim q)$ is a tautology, a contradiction or a contingency.
+[[tt:pq;p&q;~p|~q;(p&q)&(~p|~q)]]
+All the entries in the last column are F. The statement pattern is a **contradiction**.
+@3 3|F26|In $\triangle ABC$, if $\angle A=45°$ and $\angle B=60°$, find the ratio of its sides.
+$\angle C=180°-105°=75°$. By the sine rule, $a:b:c=\sin45°:\sin60°:\sin75°$
+$=\dfrac1{\sqrt2}:\dfrac{\sqrt3}2:\dfrac{\sqrt3+1}{2\sqrt2}$
+Multiplying by $2\sqrt2$, **$a:b:c=2:\sqrt6:(\sqrt3+1)$**
+@3 4|F23,J25|If $\theta$ is the acute angle between the lines $ax^2+2hxy+by^2=0$, prove that $\tan\theta=\left|\dfrac{2\sqrt{h^2-ab}}{a+b}\right|$.
+Let the slopes be $m_1,m_2$. Then $m_1+m_2=-\dfrac{2h}b$ and $m_1m_2=\dfrac ab$.
+$(m_1-m_2)^2=(m_1+m_2)^2-4m_1m_2=\dfrac{4h^2}{b^2}-\dfrac{4a}b=\dfrac{4(h^2-ab)}{b^2}$
+$\therefore\;m_1-m_2=\pm\dfrac{2\sqrt{h^2-ab}}b$
+$$\tan\theta=\left|\frac{m_1-m_2}{1+m_1m_2}\right|=\left|\frac{\frac{2\sqrt{h^2-ab}}{b}}{1+\frac ab}\right|=\left|\frac{2\sqrt{h^2-ab}}{a+b}\right|,\quad a+b\ne0$$
+@3 5|F26|D, E and F are the midpoints of sides BC, CA and AB of $\triangle ABC$. Prove that $\overline{AD}+\overline{BE}+\overline{CF}=\bar0$.
+Let $\bar a,\bar b,\bar c$ be the position vectors of A, B, C. Then $\bar d=\dfrac{\bar b+\bar c}2,\;\bar e=\dfrac{\bar c+\bar a}2,\;\bar f=\dfrac{\bar a+\bar b}2$.
+$\overline{AD}+\overline{BE}+\overline{CF}=(\bar d-\bar a)+(\bar e-\bar b)+(\bar f-\bar c)$
+$=\dfrac{\bar b+\bar c+\bar c+\bar a+\bar a+\bar b}2-(\bar a+\bar b+\bar c)=(\bar a+\bar b+\bar c)-(\bar a+\bar b+\bar c)=\bar0$
+@3 6|F26|Show that the lines $\bar r=(\hat i+\hat j-\hat k)+\lambda(2\hat i-2\hat j+\hat k)$ and $\bar r=(4\hat i-3\hat j+2\hat k)+\mu(\hat i-2\hat j+2\hat k)$ intersect. Find their point of intersection.
+General points: $(1+2\lambda,\,1-2\lambda,\,-1+\lambda)$ and $(4+\mu,\,-3-2\mu,\,2+2\mu)$.
+Equating the first two coordinates: $2\lambda-\mu=3$ and $-2\lambda+2\mu=-4$. Adding, $\mu=-1$, so $\lambda=1$.
+Third coordinates: $-1+1=0$ and $2-2=0$. They agree, so the lines intersect.
+**Point of intersection: (3, −1, 0)**
+@3 6|F26|Find the Cartesian equation of the plane $\bar r=(\hat i-\hat j)+\lambda(\hat i+\hat j+\hat k)+\mu(\hat i-2\hat j+3\hat k)$.
+Normal $\bar n=\begin{vmatrix}\hat i&\hat j&\hat k\\1&1&1\\1&-2&3\end{vmatrix}=5\hat i-2\hat j-3\hat k$
+The plane passes through $\bar a=\hat i-\hat j$, and $\bar a\cdot\bar n=5+2=7$. So $\bar r\cdot\bar n=7$.
+**$5x-2y-3z=7$**
+@3 8|F24|If $y=\sin^{-1}x$, show that $(1-x^2)\dfrac{d^2y}{dx^2}-x\dfrac{dy}{dx}=0$.
+$\dfrac{dy}{dx}=\dfrac1{\sqrt{1-x^2}}\Rightarrow\sqrt{1-x^2}\,\dfrac{dy}{dx}=1$
+Differentiating again, $\sqrt{1-x^2}\,\dfrac{d^2y}{dx^2}-\dfrac{x}{\sqrt{1-x^2}}\dfrac{dy}{dx}=0$
+Multiplying by $\sqrt{1-x^2}$, $(1-x^2)\dfrac{d^2y}{dx^2}-x\dfrac{dy}{dx}=0$. Hence proved.
+@3 9|F26|Verify Lagrange's mean value theorem for $f(x)=\log x$ on $[1,e]$.
+$f$ is continuous on $[1,e]$ and differentiable on $(1,e)$, so the theorem applies.
+$f'(c)=\dfrac{f(e)-f(1)}{e-1}\Rightarrow\dfrac1c=\dfrac{1-0}{e-1}$, so $c=e-1$.
+As $2<e<3$, $1<e-1<e$. So $c\in(1,e)$ and the theorem is **verified**.
+@3 10|F26|Evaluate $\displaystyle\int\frac{\sin x}{\sin3x}\,dx$.
+$=\displaystyle\int\frac{\sin x}{3\sin x-4\sin^3x}dx=\int\frac{dx}{3-4\sin^2x}$
+Dividing by $\cos^2x$ and putting $\tan x=t$: $\displaystyle\int\frac{\sec^2x\,dx}{3(1+\tan^2x)-4\tan^2x}=\int\frac{dt}{(\sqrt3)^2-t^2}$
+**$\dfrac1{2\sqrt3}\log\left|\dfrac{\sqrt3+\tan x}{\sqrt3-\tan x}\right|+c$**
+@3 13|F26|Solve $3e^x\tan y\,dx+(1+e^x)\sec^2y\,dy=0$.
+Separating the variables, $\dfrac{3e^x}{1+e^x}dx+\dfrac{\sec^2y}{\tan y}dy=0$
+Integrating, $3\log|1+e^x|+\log|\tan y|=\log c$
+**$(1+e^x)^3\tan y=c$**
+@3 14|F26|Find E(X) and Var(X), where X is the number on the uppermost face when a fair die is thrown.
+$E(X)=\dfrac{1+2+3+4+5+6}6=\dfrac{21}6=\dfrac72$
+$E(X^2)=\dfrac{1+4+9+16+25+36}6=\dfrac{91}6$
+Var(X) $=\dfrac{91}6-\dfrac{49}4=\dfrac{35}{12}$
+**E(X) = 7/2, Var(X) = 35/12**
+@3 15|F26|A pair of dice is thrown 4 times. If getting a doublet is a success, find the probability of two successes.
+$p=\dfrac6{36}=\dfrac16,\;q=\dfrac56,\;n=4$
+$P(X=2)={}^4C_2\left(\dfrac16\right)^2\left(\dfrac56\right)^2=6\times\dfrac{25}{1296}$
+**$\dfrac{25}{216}$**
+@4 2|F23,F26|For $A=\begin{bmatrix}1&2\\3&4\end{bmatrix}$, verify that $A(\text{adj}\,A)=(\text{adj}\,A)A=|A|I$.
+$|A|=4-6=-2$ and adj A $=\begin{bmatrix}4&-2\\-3&1\end{bmatrix}$
+$A(\text{adj}\,A)=\begin{bmatrix}1&2\\3&4\end{bmatrix}\begin{bmatrix}4&-2\\-3&1\end{bmatrix}=\begin{bmatrix}-2&0\\0&-2\end{bmatrix}$
+$(\text{adj}\,A)A=\begin{bmatrix}4&-2\\-3&1\end{bmatrix}\begin{bmatrix}1&2\\3&4\end{bmatrix}=\begin{bmatrix}-2&0\\0&-2\end{bmatrix}$
+$|A|I=-2\begin{bmatrix}1&0\\0&1\end{bmatrix}=\begin{bmatrix}-2&0\\0&-2\end{bmatrix}$. All three are equal. Hence verified.
+@4 4|F25,F26|Prove that the homogeneous equation of degree two in $x$ and $y$, $ax^2+2hxy+by^2=0$, represents a pair of lines passing through the origin if $h^2-ab\ge0$.
+**Case 1, $b=0$, $a\ne0$ or $h\ne0$:** the equation is $x(ax+2hy)=0$, which gives the lines $x=0$ and $ax+2hy=0$. Both pass through the origin.
+**Case 2, $b\ne0$:** multiply by $b$: $b^2y^2+2hbxy=-abx^2$. Add $h^2x^2$ to both sides:
+$$(by+hx)^2=(h^2-ab)x^2$$
+As $h^2-ab\ge0$, $(by+hx)^2-\left(\sqrt{h^2-ab}\;x\right)^2=0$. So
+$$\left[(h+\sqrt{h^2-ab})x+by\right]\left[(h-\sqrt{h^2-ab})x+by\right]=0$$
+Each factor is a line through the origin. So the equation represents a pair of lines through the origin.
+@4 5|F26|Let A($\bar a$) and B($\bar b$) be any two points and let R($\bar r$) divide segment AB internally in the ratio $m:n$. Prove that $\bar r=\dfrac{m\bar b+n\bar a}{m+n}$.
+R lies between A and B, with $\dfrac{AR}{RB}=\dfrac mn$. So $n(AR)=m(RB)$.
+$\overline{AR}$ and $\overline{RB}$ have the same direction, so $n\,\overline{AR}=m\,\overline{RB}$
+$n(\bar r-\bar a)=m(\bar b-\bar r)$
+$n\bar r-n\bar a=m\bar b-m\bar r$
+$(m+n)\bar r=m\bar b+n\bar a$
+$$\bar r=\frac{m\bar b+n\bar a}{m+n}$$
+@4 7|F26|Solve graphically: minimise $z=5x+2y$ subject to $5x+y\ge10,\;x+y\ge6,\;x\ge0,\;y\ge0$.
+[[lpp:5,1,10,g;1,1,6,g#0,10;1,5;6,0#14]]
+The feasible region is unbounded, with corner points A(0, 10), B(1, 5) and C(6, 0).
+<table><thead><tr><th>Corner point</th><th>z = 5x + 2y</th></tr></thead><tbody><tr><td>(0, 10)</td><td>20</td></tr><tr><td>(1, 5)</td><td>15 (least)</td></tr><tr><td>(6, 0)</td><td>30</td></tr></tbody></table>
+The half plane $5x+2y<15$ has no point in common with the feasible region.
+**z is minimum at (1, 5) and the minimum value is 15.**
+@4 10|F26|Evaluate $\displaystyle\int\frac{3x^2+4x-5}{(x^2-1)(x+2)}\,dx$.
+Let $\dfrac{3x^2+4x-5}{(x-1)(x+1)(x+2)}=\dfrac A{x-1}+\dfrac B{x+1}+\dfrac C{x+2}$
+$x=1$: $2=A(2)(3)\Rightarrow A=\dfrac13$
+$x=-1$: $-6=B(-2)(1)\Rightarrow B=3$
+$x=-2$: $-1=C(-3)(-1)\Rightarrow C=-\dfrac13$
+**$\dfrac13\log|x-1|+3\log|x+1|-\dfrac13\log|x+2|+c$**
+@4 11|F26|Prove that $\displaystyle\int_a^bf(x)\,dx=\int_a^bf(a+b-x)\,dx$. Hence evaluate $\displaystyle\int_{\pi/6}^{\pi/3}\sin^2x\,dx$.
+**Proof:** put $x=a+b-t$, so $dx=-dt$. When $x=a$, $t=b$, and when $x=b$, $t=a$.
+$\displaystyle\int_a^bf(x)dx=-\int_b^af(a+b-t)dt=\int_a^bf(a+b-t)dt=\int_a^bf(a+b-x)dx$
+**Evaluation:** let $I=\displaystyle\int_{\pi/6}^{\pi/3}\sin^2x\,dx$. Here $a+b=\dfrac\pi2$, so $I=\displaystyle\int_{\pi/6}^{\pi/3}\cos^2x\,dx$.
+Adding, $2I=\displaystyle\int_{\pi/6}^{\pi/3}1\,dx=\dfrac\pi3-\dfrac\pi6=\dfrac\pi6$
+**$I=\dfrac\pi{12}$**
+@4 12|F26|Find the area enclosed between the circle $x^2+y^2=1$ and the line $x+y=1$, lying in the first quadrant.
+They meet at (1, 0) and (0, 1).
+$$A=\int_0^1\sqrt{1-x^2}\,dx-\int_0^1(1-x)\,dx$$
+$=\left[\dfrac x2\sqrt{1-x^2}+\dfrac12\sin^{-1}x\right]_0^1-\left[x-\dfrac{x^2}2\right]_0^1=\dfrac12\cdot\dfrac\pi2-\dfrac12$
+**$\left(\dfrac\pi4-\dfrac12\right)$ sq. units**
+@4 13|F26|Solve the differential equation $x^2\dfrac{dy}{dx}=x^2+xy+y^2$.
+$\dfrac{dy}{dx}=1+\dfrac yx+\dfrac{y^2}{x^2}$. This is homogeneous. Put $y=vx$, so $\dfrac{dy}{dx}=v+x\dfrac{dv}{dx}$.
+$v+x\dfrac{dv}{dx}=1+v+v^2\Rightarrow\dfrac{dv}{1+v^2}=\dfrac{dx}x$
+Integrating, $\tan^{-1}v=\log|x|+c$
+**$\tan^{-1}\left(\dfrac yx\right)=\log|x|+c$**

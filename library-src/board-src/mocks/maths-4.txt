@@ -1,0 +1,141 @@
+@1 3|J24|Find the principal value of $\sin^{-1}\left(\sin\dfrac{5\pi}3\right)$.
+$\sin\dfrac{5\pi}3=\sin\left(-\dfrac\pi3\right)$, so the value is **$-\dfrac\pi3$**
+@1 5|J25|Find the magnitude of the vector $3\hat i+\hat j+7\hat k$.
+$\sqrt{9+1+49}=$ **$\sqrt{59}$**
+@1 8|J25|If $y=\sin(\log x)$, find $\dfrac{dy}{dx}$.
+**$\dfrac{\cos(\log x)}x$**
+@1 13|F23|State the degree of the differential equation $e^{\frac{dy}{dx}}+\dfrac{dy}{dx}=x$.
+**Not defined**, because the equation is not a polynomial in $\dfrac{dy}{dx}$.
+@2 1|J24|If $p$ and $q$ are true and $r$ and $s$ are false, find the truth value of $(q\wedge r)\vee(\sim p\wedge s)$.
+$(T\wedge F)\vee(\sim T\wedge F)=F\vee(F\wedge F)=F\vee F$
+**F (false)**
+@2 2|J23|If $A=\begin{bmatrix}1&2\\3&4\end{bmatrix}$, find the cofactors of $a_{11}$ and $a_{21}$.
+$A_{11}=(-1)^{1+1}M_{11}=$ **4**
+$A_{21}=(-1)^{2+1}M_{21}=$ **−2**
+@2 3|F24|In $\triangle ABC$, if $a=18,\;b=24,\;c=30$, find $\sin\dfrac A2$.
+$s=36$. $\sin\dfrac A2=\sqrt{\dfrac{(s-b)(s-c)}{bc}}=\sqrt{\dfrac{12\times6}{24\times30}}=\sqrt{\dfrac1{10}}$
+**$\dfrac1{\sqrt{10}}$**
+@2 4|J24|Find the measure of the acute angle between the lines represented by $xy+y^2=0$.
+$a=0,\;h=\dfrac12,\;b=1$. $\tan\theta=\left|\dfrac{2\sqrt{\frac14-0}}{0+1}\right|=1$
+**$\theta=45°$**
+@2 5|F25|A line makes angles of 45° and 60° with the positive directions of the Y axis and Z axis. Find the angle it makes with the positive X axis.
+$\cos^2\alpha+\dfrac12+\dfrac14=1\Rightarrow\cos\alpha=\pm\dfrac12$
+**60° or 120°**
+@2 6|J23|Find the vector equation of the plane if the foot of the perpendicular from the origin to it is M(1, 2, 0).
+$\bar n=\overline{OM}=\hat i+2\hat j$ and the plane passes through M. $\bar m\cdot\bar n=1+4=5$
+**$\bar r\cdot(\hat i+2\hat j)=5$**
+@2 8|F26|If $y=x^3+7x^2-2x-9$, find $\dfrac{d^2y}{dx^2}$.
+$\dfrac{dy}{dx}=3x^2+14x-2$
+**$\dfrac{d^2y}{dx^2}=6x+14$**
+@2 9|F25|Divide 20 into two parts such that the sum of their squares is minimum.
+Let the parts be $x$ and $20-x$. $f(x)=x^2+(20-x)^2$, $f'(x)=4x-40=0\Rightarrow x=10$
+$f''(x)=4>0$, so the sum is minimum. **The parts are 10 and 10.**
+@2 10|J24|Evaluate $\displaystyle\int\frac{e^x(1+x)}{\sin^2(xe^x)}\,dx$.
+Put $xe^x=t$, so $e^x(1+x)dx=dt$. $I=\displaystyle\int\text{cosec}^2t\,dt$
+**$-\cot(xe^x)+c$**
+@2 11|F24|Evaluate $\displaystyle\int_0^{\pi/2}\cos^2x\,dx$.
+$=\dfrac12\displaystyle\int_0^{\pi/2}(1+\cos2x)dx=\frac12\left[x+\frac{\sin2x}2\right]_0^{\pi/2}$
+**$\dfrac\pi4$**
+@2 12|F23|Find the area of the region bounded by $y^2=4x$, the X axis and the lines $x=1,\;x=4$, for $y\ge0$.
+$A=\displaystyle\int_1^42\sqrt x\,dx=\frac43\left[x^{3/2}\right]_1^4=\frac43(8-1)$
+**$\dfrac{28}3$ sq. units**
+@2 14|F25|The waiting time X for a bus has p.d.f. $f(x)=\dfrac15$ for $0\le x\le5$ and 0 otherwise. Find (i) P(1 ≤ X ≤ 3) and (ii) P(X > 4).
+**(i)** $\displaystyle\int_1^3\frac15dx=$ **$\dfrac25$**
+**(ii)** $\displaystyle\int_4^5\frac15dx=$ **$\dfrac15$**
+@3 1||Without using a truth table, prove that $(p\wedge q)\vee(\sim p\wedge q)\vee(p\wedge\sim q)\equiv p\vee q$.
+L.H.S. $\equiv[(p\vee\sim p)\wedge q]\vee(p\wedge\sim q)\quad$ (distributive law)
+$\equiv(T\wedge q)\vee(p\wedge\sim q)\quad$ (complement law)
+$\equiv q\vee(p\wedge\sim q)\quad$ (identity law)
+$\equiv(q\vee p)\wedge(q\vee\sim q)\quad$ (distributive law)
+$\equiv(q\vee p)\wedge T\equiv p\vee q=$ R.H.S.
+@3 3|F23|Prove that $\sin^{-1}x+\cos^{-1}x=\dfrac\pi2$ for $-1\le x\le1$.
+Let $\sin^{-1}x=\theta$, where $-\dfrac\pi2\le\theta\le\dfrac\pi2$. Then $x=\sin\theta=\cos\left(\dfrac\pi2-\theta\right)$.
+As $0\le\dfrac\pi2-\theta\le\pi$, which is the principal range of $\cos^{-1}$, $\cos^{-1}x=\dfrac\pi2-\theta$.
+$\therefore\;\sin^{-1}x+\cos^{-1}x=\theta+\dfrac\pi2-\theta=\dfrac\pi2$
+@3 3|J24|In $\triangle ABC$, if $a\cos A=b\cos B$, prove that the triangle is right-angled or isosceles.
+By the sine rule, $k\sin A\cos A=k\sin B\cos B\Rightarrow\sin2A=\sin2B$
+$\sin2A-\sin2B=0\Rightarrow2\cos(A+B)\sin(A-B)=0$
+$\cos(A+B)=0\Rightarrow A+B=90°$, so $C=90°$ (right-angled)
+or $\sin(A-B)=0\Rightarrow A=B$ (isosceles). Hence proved.
+@3 4|J25|Find the combined equation of the lines passing through (2, 3) and perpendicular to $3x+2y-1=0$ and $x-3y+2=0$.
+Slopes of the given lines are $-\dfrac32$ and $\dfrac13$. The required slopes are $\dfrac23$ and $-3$.
+Lines: $y-3=\dfrac23(x-2)\Rightarrow2x-3y+5=0$, and $y-3=-3(x-2)\Rightarrow3x+y-9=0$
+$(2x-3y+5)(3x+y-9)=0$
+**$6x^2-7xy-3y^2-3x+32y-45=0$**
+@3 5|F26|Two vertices of a triangle are A(3, 1, 4) and B(−4, 5, −3), and its centroid is G(−1, 2, 1). Find the third vertex C.
+$\bar g=\dfrac{\bar a+\bar b+\bar c}3\Rightarrow\bar c=3\bar g-\bar a-\bar b$
+$=(-3-3+4,\;6-1-5,\;3-4+3)$
+**C(−2, 0, 2)**
+@3 6|F24|Find the angle between the line $\bar r=(\hat i+2\hat j+\hat k)+\lambda(\hat i+\hat j+\hat k)$ and the plane $\bar r\cdot(2\hat i+\hat j+\hat k)=8$.
+$\sin\theta=\left|\dfrac{\bar b\cdot\bar n}{|\bar b||\bar n|}\right|=\dfrac{2+1+1}{\sqrt3\sqrt6}=\dfrac4{3\sqrt2}=\dfrac{2\sqrt2}3$
+**$\theta=\sin^{-1}\left(\dfrac{2\sqrt2}3\right)$**
+@3 8|J23|If $\log_{10}\left(\dfrac{x^3-y^3}{x^3+y^3}\right)=2$, show that $\dfrac{dy}{dx}=-\dfrac{99x^2}{101y^2}$.
+$\dfrac{x^3-y^3}{x^3+y^3}=10^2=100\Rightarrow x^3-y^3=100x^3+100y^3$
+$\therefore\;101y^3=-99x^3$
+Differentiating, $303y^2\dfrac{dy}{dx}=-297x^2$
+$\dfrac{dy}{dx}=-\dfrac{99x^2}{101y^2}$. Hence proved.
+@3 9|J25|Water is poured at 27 m³/s into a cylindrical vessel of base radius 3 m. Find the rate at which the water level rises.
+$V=\pi r^2h=9\pi h\Rightarrow\dfrac{dV}{dt}=9\pi\dfrac{dh}{dt}$
+$27=9\pi\dfrac{dh}{dt}$
+**$\dfrac{dh}{dt}=\dfrac3\pi$ m/s**
+@3 10|F24|Prove that $\displaystyle\int\frac{dx}{a^2-x^2}=\frac1{2a}\log\left|\frac{a+x}{a-x}\right|+c$.
+$\dfrac1{a^2-x^2}=\dfrac1{(a-x)(a+x)}=\dfrac1{2a}\left[\dfrac1{a+x}+\dfrac1{a-x}\right]$
+$\displaystyle\int\frac{dx}{a^2-x^2}=\frac1{2a}\Big[\log|a+x|-\log|a-x|\Big]+c$
+$=\dfrac1{2a}\log\left|\dfrac{a+x}{a-x}\right|+c$. Hence proved.
+@3 13|J24|Solve $dr+(2r\cot\theta+\sin2\theta)\,d\theta=0$.
+$\dfrac{dr}{d\theta}+(2\cot\theta)r=-\sin2\theta$. I.F. $=e^{\int2\cot\theta\,d\theta}=e^{2\log\sin\theta}=\sin^2\theta$
+$r\sin^2\theta=-\displaystyle\int\sin2\theta\sin^2\theta\,d\theta=-2\int\sin^3\theta\cos\theta\,d\theta$
+**$r\sin^2\theta+\dfrac{\sin^4\theta}2=c$**
+@3 14|F25|Three coins are tossed simultaneously. X is the number of heads. Find E(X) and Var(X).
+P(0) = 1/8, P(1) = 3/8, P(2) = 3/8, P(3) = 1/8
+$E(X)=\dfrac{0+3+6+3}8=\dfrac32$ and $E(X^2)=\dfrac{0+3+12+9}8=3$
+Var(X) $=3-\dfrac94=\dfrac34$
+**E(X) = 3/2, Var(X) = 3/4**
+@3 15|F25|Five cards are drawn successively with replacement from a pack of 52 cards. Find the probability that (i) all five are spades and (ii) none is a spade.
+$n=5,\;p=\dfrac14,\;q=\dfrac34$
+**(i)** $P(X=5)=\left(\dfrac14\right)^5=$ **$\dfrac1{1024}$**
+**(ii)** $P(X=0)=\left(\dfrac34\right)^5=$ **$\dfrac{243}{1024}$**
+@4 2|F25|Find the inverse of $\begin{bmatrix}\cos\theta&-\sin\theta&0\\\sin\theta&\cos\theta&0\\0&0&1\end{bmatrix}$ by elementary row transformations.
+$|A|=1\ne0$, so $A^{-1}$ exists. Start from $AA^{-1}=I$.
+$R_1\to\cos\theta R_1+\sin\theta R_2$: $\begin{bmatrix}1&0&0\\\sin\theta&\cos\theta&0\\0&0&1\end{bmatrix}A^{-1}=\begin{bmatrix}\cos\theta&\sin\theta&0\\0&1&0\\0&0&1\end{bmatrix}$
+$R_2\to R_2-\sin\theta R_1$: $\begin{bmatrix}1&0&0\\0&\cos\theta&0\\0&0&1\end{bmatrix}A^{-1}=\begin{bmatrix}\cos\theta&\sin\theta&0\\-\sin\theta\cos\theta&\cos^2\theta&0\\0&0&1\end{bmatrix}$
+$R_2\to\dfrac1{\cos\theta}R_2$ ($\cos\theta\ne0$):
+**$A^{-1}=\begin{bmatrix}\cos\theta&\sin\theta&0\\-\sin\theta&\cos\theta&0\\0&0&1\end{bmatrix}$**
+@4 5|F23|Prove that the volume of a tetrahedron with coterminous edges $\bar a,\bar b,\bar c$ is $\dfrac16[\bar a\,\bar b\,\bar c]$. Hence find the volume when $\bar a=\hat i+2\hat j+3\hat k,\;\bar b=-\hat i+\hat j+2\hat k,\;\bar c=2\hat i+\hat j+4\hat k$.
+**Proof:** let $\overline{OA}=\bar a,\overline{OB}=\bar b,\overline{OC}=\bar c$. Take triangle OBC as the base, with area $\dfrac12|\bar b\times\bar c|$.
+The height is the projection of $\bar a$ on the normal $\bar b\times\bar c$: $h=\dfrac{|\bar a\cdot(\bar b\times\bar c)|}{|\bar b\times\bar c|}$
+Volume $=\dfrac13\times\dfrac12|\bar b\times\bar c|\times\dfrac{|\bar a\cdot(\bar b\times\bar c)|}{|\bar b\times\bar c|}=\dfrac16\big|[\bar a\,\bar b\,\bar c]\big|$
+**Example:** $\begin{vmatrix}1&2&3\\-1&1&2\\2&1&4\end{vmatrix}=1(4-2)-2(-4-4)+3(-1-2)=2+16-9=9$
+**Volume $=\dfrac96=\dfrac32$ cubic units**
+@4 6|F23|Find the length of the perpendicular from P(3, 2, 1) to the line $\bar r=(7\hat i+7\hat j+6\hat k)+\lambda(-2\hat i+2\hat j+3\hat k)$.
+Let the foot be $M(7-2\lambda,\,7+2\lambda,\,6+3\lambda)$.
+$\overline{PM}=(4-2\lambda)\hat i+(5+2\lambda)\hat j+(5+3\lambda)\hat k$, perpendicular to $-2\hat i+2\hat j+3\hat k$:
+$-2(4-2\lambda)+2(5+2\lambda)+3(5+3\lambda)=0\Rightarrow17+17\lambda=0\Rightarrow\lambda=-1$
+$M=(9,5,3)$ and $PM=\sqrt{6^2+3^2+2^2}=\sqrt{49}$
+**7 units**
+@4 7|F24|Solve graphically: maximise $z=10x+25y$ subject to $0\le x\le3,\;0\le y\le3,\;x+y\le5$. Find the maximum value of $z$.
+[[lpp:1,0,3,l;0,1,3,l;1,1,5,l#0,0;3,0;3,2;2,3;0,3#6]]
+<table><thead><tr><th>Corner point</th><th>z = 10x + 25y</th></tr></thead><tbody><tr><td>(0, 0)</td><td>0</td></tr><tr><td>(3, 0)</td><td>30</td></tr><tr><td>(3, 2)</td><td>80</td></tr><tr><td>(2, 3)</td><td>95 (greatest)</td></tr><tr><td>(0, 3)</td><td>75</td></tr></tbody></table>
+**z is maximum at (2, 3) and the maximum value is 95.**
+@4 8|J24,F26|If $y=f(u)$ is a differentiable function of $u$ and $u=g(x)$ is a differentiable function of $x$, prove that $\dfrac{dy}{dx}=\dfrac{dy}{du}\times\dfrac{du}{dx}$. Hence find $\dfrac d{dx}\left(\dfrac1{\sqrt{\sin x}}\right)$.
+**Proof:** let $\delta u$ and $\delta y$ be the changes in $u$ and $y$ for a small change $\delta x$ in $x$. As $\delta x\to0$, $\delta u\to0$.
+$\dfrac{\delta y}{\delta x}=\dfrac{\delta y}{\delta u}\times\dfrac{\delta u}{\delta x},\;\delta u\ne0$. Taking limits as $\delta x\to0$,
+$$\lim_{\delta x\to0}\frac{\delta y}{\delta x}=\lim_{\delta u\to0}\frac{\delta y}{\delta u}\times\lim_{\delta x\to0}\frac{\delta u}{\delta x}=\frac{dy}{du}\times\frac{du}{dx}$$
+Both limits on the right exist and are finite, so $\dfrac{dy}{dx}=\dfrac{dy}{du}\times\dfrac{du}{dx}$.
+**Example:** $\dfrac d{dx}(\sin x)^{-1/2}=-\dfrac12(\sin x)^{-3/2}\cos x=$ **$-\dfrac{\cos x}{2(\sin x)^{3/2}}$**
+@4 9|J23|The volume of a spherical ball increases at $4\pi$ cc/s. Find the rate of increase of its radius and surface area when its volume is $288\pi$ cc.
+$\dfrac43\pi r^3=288\pi\Rightarrow r^3=216\Rightarrow r=6$ cm
+$\dfrac{dV}{dt}=4\pi r^2\dfrac{dr}{dt}\Rightarrow4\pi=4\pi(36)\dfrac{dr}{dt}\Rightarrow$ **$\dfrac{dr}{dt}=\dfrac1{36}$ cm/s**
+$S=4\pi r^2,\;\dfrac{dS}{dt}=8\pi r\dfrac{dr}{dt}=8\pi(6)\left(\dfrac1{36}\right)$
+**$\dfrac{dS}{dt}=\dfrac{4\pi}3$ cm²/s**
+@4 10|F23|Evaluate $\displaystyle\int\frac{2x^2-3}{(x^2-5)(x^2+4)}\,dx$.
+Put $x^2=t$ only for partial fractions: $\dfrac{2t-3}{(t-5)(t+4)}=\dfrac A{t-5}+\dfrac B{t+4}$
+$t=5$: $7=9A\Rightarrow A=\dfrac79$. $\quad t=-4$: $-11=-9B\Rightarrow B=\dfrac{11}9$
+$I=\dfrac79\displaystyle\int\frac{dx}{x^2-(\sqrt5)^2}+\frac{11}9\int\frac{dx}{x^2+2^2}$
+**$\dfrac7{18\sqrt5}\log\left|\dfrac{x-\sqrt5}{x+\sqrt5}\right|+\dfrac{11}{18}\tan^{-1}\left(\dfrac x2\right)+c$**
+@4 11|F25|Prove that $\displaystyle\int_a^bf(x)\,dx=\int_a^bf(a+b-x)\,dx$. Hence evaluate $\displaystyle\int_0^3\frac{\sqrt x}{\sqrt x+\sqrt{3-x}}\,dx$.
+**Proof:** put $x=a+b-t$, so $dx=-dt$. When $x=a$, $t=b$; when $x=b$, $t=a$.
+$\displaystyle\int_a^bf(x)dx=-\int_b^af(a+b-t)dt=\int_a^bf(a+b-t)dt=\int_a^bf(a+b-x)dx$
+**Evaluation:** $I=\displaystyle\int_0^3\frac{\sqrt x}{\sqrt x+\sqrt{3-x}}dx$. By the property, $I=\displaystyle\int_0^3\frac{\sqrt{3-x}}{\sqrt{3-x}+\sqrt x}dx$
+Adding, $2I=\displaystyle\int_0^31\,dx=3$
+**$I=\dfrac32$**

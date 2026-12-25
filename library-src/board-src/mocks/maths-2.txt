@@ -1,0 +1,141 @@
+@1 3|J25|Write the general solution of $\tan\theta=0$.
+**$\theta=n\pi,\;n\in Z$**
+@1 5|F24|Find $p$ if the vectors $2\hat i-3\hat j+4\hat k$ and $p\hat i+6\hat j-8\hat k$ are collinear.
+$\dfrac p2=\dfrac6{-3}=\dfrac{-8}4=-2$, so **$p=-4$**
+@1 10|J25|Evaluate $\displaystyle\int\frac1{\sqrt x}\,dx$.
+**$2\sqrt x+c$**
+@1 13|J23,J24|Write the integrating factor of $\dfrac{dy}{dx}+y=e^{-x}$.
+$P=1$, so I.F. $=e^{\int1\,dx}=$ **$e^x$**
+@2 1|J25|Using a truth table, show that $\sim p\wedge q\equiv(p\vee q)\wedge\sim p$.
+[[tt:pq;~p;~p&q;p|q;(p|q)&~p]]
+Columns 4 and 6 are identical. Hence proved.
+@2 2|J24|Find the inverse of $A=\begin{bmatrix}2&-3\\-1&2\end{bmatrix}$.
+$|A|=4-3=1\ne0$ and adj A $=\begin{bmatrix}2&3\\1&2\end{bmatrix}$
+**$A^{-1}=\begin{bmatrix}2&3\\1&2\end{bmatrix}$**
+@2 3|J25|Find the polar coordinates of the point whose Cartesian coordinates are $(-\sqrt2,-\sqrt2)$.
+$r=\sqrt{2+2}=2$. $\cos\theta=-\dfrac1{\sqrt2}$ and $\sin\theta=-\dfrac1{\sqrt2}$, so $\theta$ is in the third quadrant.
+**$\left(2,\dfrac{5\pi}4\right)$**
+@2 4|J23|Find the joint equation of the pair of lines through the origin with slopes 2 and 3.
+The lines are $y=2x$ and $y=3x$. $(2x-y)(3x-y)=0$
+**$6x^2-5xy+y^2=0$**
+@2 5|J23|Find $p$ if the vectors $-3\hat i+4\hat j-2\hat k$, $\hat i+2\hat k$ and $\hat i-p\hat j$ are coplanar.
+$\begin{vmatrix}-3&4&-2\\1&0&2\\1&-p&0\end{vmatrix}=0$
+$-3(2p)-4(0-2)-2(-p)=0\Rightarrow-4p+8=0$
+**$p=2$**
+@2 6|J25|Find the Cartesian equation of the plane through $(-1,2,3)$ whose normal has direction ratios 0, 2, 5.
+$0(x+1)+2(y-2)+5(z-3)=0$
+**$2y+5z=19$**
+@2 8|F24|If $y=(\log x)^x$, find $\dfrac{dy}{dx}$.
+$\log y=x\log(\log x)$. Differentiating, $\dfrac1y\dfrac{dy}{dx}=\log(\log x)+x\cdot\dfrac1{\log x}\cdot\dfrac1x$
+**$\dfrac{dy}{dx}=(\log x)^x\left[\log(\log x)+\dfrac1{\log x}\right]$**
+@2 9|F23|Show that $f(x)=x^3+10x+7,\;x\in R$, is strictly increasing.
+$f'(x)=3x^2+10$. As $x^2\ge0$, $f'(x)\ge10>0$ for all $x\in R$.
+So $f$ is **strictly increasing** on $R$.
+@2 10|F24|Evaluate $\displaystyle\int\log x\,dx$.
+Integrating by parts with $u=\log x$, $v=1$: $=x\log x-\displaystyle\int x\cdot\frac1x\,dx$
+**$x\log x-x+c$**
+@2 11|F23|Evaluate $\displaystyle\int_0^{\pi/2}\sqrt{1-\cos4x}\,dx$.
+$1-\cos4x=2\sin^22x$, and $\sin2x\ge0$ on $\left[0,\frac\pi2\right]$.
+$I=\sqrt2\displaystyle\int_0^{\pi/2}\sin2x\,dx=\sqrt2\left[-\frac{\cos2x}2\right]_0^{\pi/2}=\sqrt2\times1$
+**$\sqrt2$**
+@2 12|J23|Find the area of the region bounded by the curve $y=x^2$, the X axis and the lines $x=1,\;x=3$.
+$A=\displaystyle\int_1^3x^2\,dx=\left[\frac{x^3}3\right]_1^3=\frac{27-1}3$
+**$\dfrac{26}3$ sq. units**
+@2 15|J25|Let $X\sim B(n,p)$ with $E(X)=6$ and Var(X) $=4.2$. Find $n$ and $p$.
+$q=\dfrac{npq}{np}=\dfrac{4.2}6=0.7$, so $p=0.3$ and $n=\dfrac6{0.3}$
+**$n=20,\;p=0.3$**
+@3 1|F24|Construct the truth table for $[(p\to q)\wedge q]\to p$ and state whether it is a tautology, contradiction or contingency.
+[[tt:pq;p>>q;(p>>q)&q;((p>>q)&q)>>p]]
+The last column has both T and F. The statement pattern is a **contingency**.
+@3 3|F24|Prove that $\tan^{-1}\left(\frac12\right)+\tan^{-1}\left(\frac13\right)=\dfrac\pi4$.
+Here $xy=\dfrac16<1$, so $\tan^{-1}x+\tan^{-1}y=\tan^{-1}\left(\dfrac{x+y}{1-xy}\right)$.
+L.H.S. $=\tan^{-1}\left(\dfrac{\frac12+\frac13}{1-\frac16}\right)=\tan^{-1}\left(\dfrac{5/6}{5/6}\right)=\tan^{-1}1=\dfrac\pi4=$ R.H.S.
+@3 4|J24|Show that the difference between the slopes of the lines $(\tan^2\theta+\cos^2\theta)x^2-2xy\tan\theta+(\sin^2\theta)y^2=0$ is 2.
+$m_1+m_2=\dfrac{2\tan\theta}{\sin^2\theta}$ and $m_1m_2=\dfrac{\tan^2\theta+\cos^2\theta}{\sin^2\theta}$
+$(m_1-m_2)^2=\dfrac{4\tan^2\theta}{\sin^4\theta}-\dfrac{4(\tan^2\theta+\cos^2\theta)}{\sin^2\theta}$
+$=4\left[\dfrac1{\sin^2\theta\cos^2\theta}-\dfrac1{\cos^2\theta}-\dfrac{\cos^2\theta}{\sin^2\theta}\right]=4\cdot\dfrac{1-\sin^2\theta-\cos^4\theta}{\sin^2\theta\cos^2\theta}$
+$=4\cdot\dfrac{\cos^2\theta(1-\cos^2\theta)}{\sin^2\theta\cos^2\theta}=4$
+$\therefore\;|m_1-m_2|=2$. Hence proved.
+@3 5|F24|Using vectors, prove that the angle subtended by a diameter at any point on a semicircle is a right angle.
+Let AB be a diameter of a circle with centre O and let P be on the semicircle. Let $\overline{OA}=\bar a$, so $\overline{OB}=-\bar a$, and $\overline{OP}=\bar p$ with $|\bar p|=|\bar a|$.
+$\overline{AP}\cdot\overline{BP}=(\bar p-\bar a)\cdot(\bar p+\bar a)=|\bar p|^2-|\bar a|^2=0$
+So $\overline{AP}\perp\overline{BP}$ and $\angle APB=90°$.
+@3 6|F24|Find the shortest distance between the lines $\bar r=(4\hat i-\hat j)+\lambda(\hat i+2\hat j-3\hat k)$ and $\bar r=(\hat i-\hat j-2\hat k)+\mu(\hat i+4\hat j-5\hat k)$.
+$\bar a_2-\bar a_1=-3\hat i-2\hat k$
+$\bar b_1\times\bar b_2=\begin{vmatrix}\hat i&\hat j&\hat k\\1&2&-3\\1&4&-5\end{vmatrix}=2\hat i+2\hat j+2\hat k$, with magnitude $2\sqrt3$
+$d=\left|\dfrac{(\bar a_2-\bar a_1)\cdot(\bar b_1\times\bar b_2)}{|\bar b_1\times\bar b_2|}\right|=\left|\dfrac{-6-4}{2\sqrt3}\right|$
+**$\dfrac5{\sqrt3}$ units**
+@3 6|F25|Find the vector equation of the plane passing through A(1, 1, 2), B(0, 2, 3) and C(4, 5, 6).
+$\overline{AB}=-\hat i+\hat j+\hat k$ and $\overline{AC}=3\hat i+4\hat j+4\hat k$
+$\overline{AB}\times\overline{AC}=\begin{vmatrix}\hat i&\hat j&\hat k\\-1&1&1\\3&4&4\end{vmatrix}=7\hat j-7\hat k$
+$\bar a\cdot(7\hat j-7\hat k)=7-14=-7$, so $\bar r\cdot(7\hat j-7\hat k)=-7$
+**$\bar r\cdot(\hat j-\hat k)=-1$**
+@3 8|F25|Find the $n$th order derivative of $\log x$.
+$y=\log x,\;y_1=\dfrac1x,\;y_2=-\dfrac1{x^2},\;y_3=\dfrac{1\cdot2}{x^3},\;y_4=-\dfrac{1\cdot2\cdot3}{x^4}$
+The signs alternate, starting with +, and the numerators are $(n-1)!$.
+**$\dfrac{d^ny}{dx^n}=\dfrac{(-1)^{n-1}(n-1)!}{x^n}$**
+@3 9|J24|Find the approximate value of $f(x)=x^3+5x^2-2x+3$ at $x=1.98$.
+Take $a=2,\;h=-0.02$. $f(2)=8+20-4+3=27$
+$f'(x)=3x^2+10x-2$, so $f'(2)=12+20-2=30$
+$f(a+h)\approx f(a)+hf'(a)=27-0.02\times30$
+**26.4**
+@3 10|J24,J25|Evaluate $\displaystyle\int\frac{\sin(x+a)}{\cos(x-b)}\,dx$.
+Write $x+a=(x-b)+(a+b)$.
+$I=\displaystyle\int\frac{\sin(x-b)\cos(a+b)+\cos(x-b)\sin(a+b)}{\cos(x-b)}dx$
+$=\cos(a+b)\displaystyle\int\tan(x-b)\,dx+\sin(a+b)\int dx$
+**$\cos(a+b)\log|\sec(x-b)|+x\sin(a+b)+c$**
+@3 13|F25|Solve $x\dfrac{dy}{dx}=x\tan\left(\dfrac yx\right)+y$.
+$\dfrac{dy}{dx}=\tan\dfrac yx+\dfrac yx$. Put $y=vx$: $v+x\dfrac{dv}{dx}=\tan v+v$
+$\cot v\,dv=\dfrac{dx}x\Rightarrow\log|\sin v|=\log|x|+\log c$
+**$\sin\left(\dfrac yx\right)=cx$**
+@3 14|F24|Find $k$ if $f(x)=kx^2(1-x)$ for $0<x<1$, and $0$ otherwise, is the p.d.f. of a random variable X.
+$\displaystyle\int_0^1kx^2(1-x)\,dx=1$
+$k\left[\dfrac{x^3}3-\dfrac{x^4}4\right]_0^1=1\Rightarrow k\cdot\dfrac1{12}=1$
+**$k=12$**
+@3 15|F24|A die is thrown 6 times. If getting an odd number is a success, find the probability of exactly 5 successes.
+$p=\dfrac12,\;q=\dfrac12,\;n=6$
+$P(X=5)={}^6C_5\left(\dfrac12\right)^5\left(\dfrac12\right)=\dfrac6{64}$
+**$\dfrac3{32}$**
+@4 2|F24|Solve by the method of reduction: $x+y+z=6,\;y+3z=11,\;x+z=2y$.
+$\begin{bmatrix}1&1&1\\0&1&3\\1&-2&1\end{bmatrix}\begin{bmatrix}x\\y\\z\end{bmatrix}=\begin{bmatrix}6\\11\\0\end{bmatrix}$
+$R_3\to R_3-R_1$: $\begin{bmatrix}1&1&1\\0&1&3\\0&-3&0\end{bmatrix}\begin{bmatrix}x\\y\\z\end{bmatrix}=\begin{bmatrix}6\\11\\-6\end{bmatrix}$
+$R_3\to R_3+3R_2$: $\begin{bmatrix}1&1&1\\0&1&3\\0&0&9\end{bmatrix}\begin{bmatrix}x\\y\\z\end{bmatrix}=\begin{bmatrix}6\\11\\27\end{bmatrix}$
+$9z=27\Rightarrow z=3$; $y+9=11\Rightarrow y=2$; $x+2+3=6\Rightarrow x=1$
+**$x=1,\;y=2,\;z=3$**
+@4 3|J23|In $\triangle ABC$, prove that $\tan\left(\dfrac{A-B}2\right)=\left(\dfrac{a-b}{a+b}\right)\cot\dfrac C2$.
+By the sine rule, $a=k\sin A,\;b=k\sin B$.
+$\dfrac{a-b}{a+b}=\dfrac{\sin A-\sin B}{\sin A+\sin B}=\dfrac{2\cos\frac{A+B}2\sin\frac{A-B}2}{2\sin\frac{A+B}2\cos\frac{A-B}2}=\cot\dfrac{A+B}2\,\tan\dfrac{A-B}2$
+As $\dfrac{A+B}2=\dfrac\pi2-\dfrac C2$, $\cot\dfrac{A+B}2=\tan\dfrac C2$.
+$\dfrac{a-b}{a+b}=\tan\dfrac C2\tan\dfrac{A-B}2$
+$$\therefore\;\tan\left(\frac{A-B}2\right)=\left(\frac{a-b}{a+b}\right)\cot\frac C2$$
+@4 5|F24|Find the volume of the parallelepiped with coterminous edges AB, AC and AD, where A(3, 2, −1), B(−2, 2, −3), C(3, 5, −2) and D(−2, 5, 4).
+$\overline{AB}=-5\hat i-2\hat k,\;\overline{AC}=3\hat j-\hat k,\;\overline{AD}=-5\hat i+3\hat j+5\hat k$
+$[\overline{AB}\;\overline{AC}\;\overline{AD}]=\begin{vmatrix}-5&0&-2\\0&3&-1\\-5&3&5\end{vmatrix}$
+$=-5(15+3)-0-2(0+15)=-90-30=-120$
+Volume $=|-120|$
+**120 cubic units**
+@4 7|F25,J23|Solve graphically: maximise $z=3x+5y$ subject to $x+4y\le24,\;3x+y\le21,\;x+y\le9,\;x\ge0,\;y\ge0$.
+[[lpp:1,4,24,l;3,1,21,l;1,1,9,l#0,0;7,0;6,3;4,5;0,6#12]]
+<table><thead><tr><th>Corner point</th><th>z = 3x + 5y</th></tr></thead><tbody><tr><td>O(0, 0)</td><td>0</td></tr><tr><td>A(7, 0)</td><td>21</td></tr><tr><td>B(6, 3)</td><td>33</td></tr><tr><td>C(4, 5)</td><td>37 (greatest)</td></tr><tr><td>D(0, 6)</td><td>30</td></tr></tbody></table>
+**z is maximum at (4, 5) and the maximum value is 37.**
+@4 8|F24,F25,J25|If $x=f(t)$ and $y=g(t)$ are differentiable functions of $t$ and $\dfrac{dx}{dt}\ne0$, prove that $\dfrac{dy}{dx}=\dfrac{dy/dt}{dx/dt}$. Hence find $\dfrac{dy}{dx}$ if $x=at^2,\;y=2at$.
+**Proof:** let $\delta x,\delta y$ be the small changes in $x$ and $y$ for a change $\delta t$ in $t$. As $\delta t\to0$, $\delta x\to0$ and $\delta y\to0$.
+$\dfrac{\delta y}{\delta x}=\dfrac{\delta y/\delta t}{\delta x/\delta t},\;\delta x\ne0$. Taking limits as $\delta t\to0$,
+$$\lim_{\delta x\to0}\frac{\delta y}{\delta x}=\frac{\lim_{\delta t\to0}\frac{\delta y}{\delta t}}{\lim_{\delta t\to0}\frac{\delta x}{\delta t}}=\frac{dy/dt}{dx/dt}$$
+The right side exists and is finite, so $\dfrac{dy}{dx}=\dfrac{dy/dt}{dx/dt}$.
+**Example:** $\dfrac{dx}{dt}=2at,\;\dfrac{dy}{dt}=2a$, so **$\dfrac{dy}{dx}=\dfrac1t$**
+@4 10|F24|Evaluate $\displaystyle\int\frac{5e^x}{(e^x+1)(e^{2x}+9)}\,dx$.
+Put $e^x=t$: $I=\displaystyle\int\frac{5\,dt}{(t+1)(t^2+9)}$. Let $\dfrac5{(t+1)(t^2+9)}=\dfrac A{t+1}+\dfrac{Bt+C}{t^2+9}$.
+$5=A(t^2+9)+(Bt+C)(t+1)$. $t=-1$: $A=\dfrac12$. Comparing $t^2$: $B=-\dfrac12$. Constant: $5=9A+C\Rightarrow C=\dfrac12$.
+$I=\dfrac12\log|t+1|-\dfrac14\log(t^2+9)+\dfrac12\cdot\dfrac13\tan^{-1}\dfrac t3+c$
+**$\dfrac12\log(e^x+1)-\dfrac14\log(e^{2x}+9)+\dfrac16\tan^{-1}\left(\dfrac{e^x}3\right)+c$**
+@4 11|F23,F24|Prove that $\displaystyle\int_0^{2a}f(x)\,dx=\int_0^af(x)\,dx+\int_0^af(2a-x)\,dx$. Hence evaluate $\displaystyle\int_0^\pi\sin^2x\,dx$ using $\displaystyle\int_0^{\pi/2}\sin^2x\,dx=\frac\pi4$.
+**Proof:** $\displaystyle\int_0^{2a}f(x)dx=\int_0^af(x)dx+\int_a^{2a}f(x)dx$
+In the second integral put $x=2a-t$, so $dx=-dt$. When $x=a$, $t=a$, and when $x=2a$, $t=0$.
+$\displaystyle\int_a^{2a}f(x)dx=-\int_a^0f(2a-t)dt=\int_0^af(2a-t)dt=\int_0^af(2a-x)dx$
+Hence the result.
+**Evaluation:** with $2a=\pi$, $\sin^2(\pi-x)=\sin^2x$, so $\displaystyle\int_0^\pi\sin^2x\,dx=2\int_0^{\pi/2}\sin^2x\,dx=2\cdot\frac\pi4=$ **$\dfrac\pi2$**
+@4 12|J25|Find the area of the region lying between the parabolas $y^2=4x$ and $x^2=4y$.
+Substituting $y=\dfrac{x^2}4$: $\dfrac{x^4}{16}=4x\Rightarrow x(x^3-64)=0$, so $x=0$ or $x=4$.
+$$A=\int_0^4\left(2\sqrt x-\frac{x^2}4\right)dx=\left[\frac43x^{3/2}-\frac{x^3}{12}\right]_0^4=\frac{32}3-\frac{16}3$$
+**$\dfrac{16}3$ sq. units**
