@@ -43,6 +43,10 @@ def n(x, sig=3):
     return (rf'{m}\times10^{{{int(p)}}}' if m != '1' else rf'10^{{{int(p)}}}')
 
 
+def strip(t):
+    return re.sub(r'<[^>]+>|\$|\\ce|\\text|[{}^_\s⁻⁺⁴−-]', '', t).lower()
+
+
 class Chapter:
     def __init__(self, name, title):
         self.name, self.title, self.T, self.K = name, title, [], {}
@@ -107,19 +111,20 @@ class Chapter:
                                           {'concept': ce(self._c(c)), 'formula': '', 'steps': list(it['sol']), 'trap': ''}))
 
     def write(self):
-        rng, total, seen = random.Random(self.name), 0, set()
+        rng, total, seen = random.Random(self.name), 0, {}
         for t in self.T:
             def key(q):
                 m = re.match(r'MHT-CET (\d{4})', q[0]); return -int(m.group(1)) if m else 0
             t['qs'].sort(key=key)
             out = []
             for tag, q, right, wrong, sol in t['qs']:
-                if q in seen and tag.startswith('Practice'): continue
-                assert q not in seen, 'repeated: ' + q
-                seen.add(q)
+                if q in seen:              # same question again: keep the first card and list the other session on it
+                    first = seen[q]; assert strip(first['o'][first['a']]) == strip(right), 'two answers for: ' + q
+                    if not tag.startswith('Practice') and tag not in first['tag']: first['tag'] += ' | ' + tag
+                    continue
                 opts = [right] + list(wrong); assert len(set(opts)) == 4, q
                 order = list(range(4)); rng.shuffle(order); sh = [opts[i] for i in order]
-                out.append({'tag': tag, 'q': q, 'o': sh, 'a': sh.index(right), 'exp': sol})
+                out.append({'tag': tag, 'q': q, 'o': sh, 'a': sh.index(right), 'exp': sol}); seen[q] = out[-1]
             t['qs'] = out; total += len(out)
             assert out and t['formulas'] and t['notes'], t['id']
         path = os.path.join(HERE, '..', 'practice', self.name + '.json')

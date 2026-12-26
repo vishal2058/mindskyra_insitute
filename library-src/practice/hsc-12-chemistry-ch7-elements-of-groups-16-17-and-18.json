@@ -1,0 +1,1638 @@
+{
+ "chapter": "Elements of Groups 16, 17 and 18",
+ "math": true,
+ "total": 76,
+ "topics": [
+  {
+   "id": "group16",
+   "title": "Group 16: Oxygen Family",
+   "notes": "<p>Members (chalcogens): O, S, Se, Te, Po. Configuration $ns^2np^4$. Po is a radioactive metal.</p><h4>Allotropes</h4><ul><li>S: rhombic (α) and monoclinic (β), both $\\ce{S8}$ puckered rings with S–S–S angle 107°.</li><li>Se: red (non-metallic) and grey (metallic). Te: crystalline and amorphous. Po: α and β, both metallic.</li></ul><h4>Hydrides $\\ce{H2E}$</h4><p>Central atom is $sp^3$ with 2 bond pairs and 2 lone pairs: bent shape.</p><table><tr><th>Property</th><th>Order</th></tr><tr><td>Thermal stability</td><td>$\\ce{H2O}$ &gt; $\\ce{H2S}$ &gt; $\\ce{H2Se}$ &gt; $\\ce{H2Te}$</td></tr><tr><td>Acidity and reducing power</td><td>$\\ce{H2O}$ &lt; $\\ce{H2S}$ &lt; $\\ce{H2Se}$ &lt; $\\ce{H2Te}$</td></tr></table>",
+   "formulas": [
+    [
+     "Configuration",
+     "ns^2np^4"
+    ],
+    [
+     "Common oxidation states",
+     "-2,\\,+2,\\,+4,\\,+6"
+    ]
+   ],
+   "method": [],
+   "tip": "Longer E–H bond: weaker, easier to break, more acidic, more reducing, less stable. One idea gives all four orders.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "Which factors are responsible for the anomalous behaviour of oxygen? (A) small size (B) high electronegativity (C) low O–O bond dissociation energy (D) absence of d orbitals (E) vacant d orbitals",
+     "o": [
+      "B, C and E",
+      "A, B and E",
+      "A, B and D",
+      "C, D and E"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "The first member of a group (O, F) behaves differently because of its small size, high electronegativity and absence of d orbitals.",
+      "formula": "",
+      "steps": [
+       "The three reasons are small size, high electronegativity and no d orbitals in the valence shell.",
+       "Oxygen is in period 2, so it has only 2s and 2p orbitals: (E) is wrong and (D) is right.",
+       "So A, B and D."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "How many allotropic forms does tellurium have under ordinary conditions?",
+     "o": [
+      "4",
+      "1",
+      "3",
+      "2"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Allotropes are different forms of the same element.",
+      "formula": "",
+      "steps": [
+       "Tellurium exists as crystalline and amorphous forms, so the number is 2."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M)",
+     "q": "The number of metallic allotropes of polonium is",
+     "o": [
+      "1",
+      "2",
+      "0",
+      "3"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Allotropes are different forms of the same element. Metallic character rises down group 16.",
+      "formula": "",
+      "steps": [
+       "Polonium, the last member, is a metal and has two forms, α and β.",
+       "Both are metallic, so the number is 2."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (E)",
+     "q": "In the hydrides of group 16, the number of bond pairs and lone pairs on the chalcogen atom are respectively",
+     "o": [
+      "2 and 1",
+      "1 and 3",
+      "3 and 1",
+      "2 and 2"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Shape = (bond pairs + lone pairs) arranged as far apart as possible (VSEPR). Count the valence electrons of the central atom, subtract those used in bonds, and the rest are lone pairs.",
+      "formula": "",
+      "steps": [
+       "The chalcogen atom has 6 valence electrons.",
+       "2 of them are used in two E–H bonds: 2 bond pairs.",
+       "The remaining 4 electrons make 2 lone pairs."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (M)",
+     "q": "Which group 16 hydride has the highest reducing property?",
+     "o": [
+      "$\\ce{H2Te}$",
+      "$\\ce{H2S}$",
+      "$\\ce{H2O}$",
+      "$\\ce{H2Se}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Down the group the atom gets bigger, so the bond with hydrogen gets longer and weaker. A weaker bond means less thermal stability, more acidity and more reducing power.",
+      "formula": "",
+      "steps": [
+       "A good reducing agent gives hydrogen easily, so it needs a weak E–H bond.",
+       "Te is the largest of the four, so the Te–H bond is the weakest: $\\ce{H2Te}$ is the strongest reducing agent."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 05 May (E)",
+     "q": "The correct order of acidity of the hydrides of group 16 is",
+     "o": [
+      "$\\ce{H2O}$ &lt; $\\ce{H2Te}$ &lt; $\\ce{H2Se}$ &lt; $\\ce{H2S}$",
+      "$\\ce{H2O}$ &lt; $\\ce{H2S}$ &lt; $\\ce{H2Se}$ &lt; $\\ce{H2Te}$",
+      "$\\ce{H2Te}$ &lt; $\\ce{H2Se}$ &lt; $\\ce{H2S}$ &lt; $\\ce{H2O}$",
+      "$\\ce{H2S}$ &lt; $\\ce{H2O}$ &lt; $\\ce{H2Se}$ &lt; $\\ce{H2Te}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Down the group the atom gets bigger, so the bond with hydrogen gets longer and weaker. A weaker bond means less thermal stability, more acidity and more reducing power.",
+      "formula": "",
+      "steps": [
+       "From O to Te the atom gets bigger, so the E–H bond gets longer and weaker.",
+       "A weaker bond releases $\\ce{H+}$ more easily, so acidity increases from $\\ce{H2O}$ to $\\ce{H2Te}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "The correct order of thermal stability of the hydrides of group 16 is",
+     "o": [
+      "$\\ce{H2S}$ &gt; $\\ce{H2O}$ &gt; $\\ce{H2Se}$ &gt; $\\ce{H2Te}$",
+      "$\\ce{H2O}$ &gt; $\\ce{H2S}$ &gt; $\\ce{H2Se}$ &gt; $\\ce{H2Te}$",
+      "$\\ce{H2Te}$ &gt; $\\ce{H2Se}$ &gt; $\\ce{H2S}$ &gt; $\\ce{H2O}$",
+      "$\\ce{H2O}$ &gt; $\\ce{H2Te}$ &gt; $\\ce{H2Se}$ &gt; $\\ce{H2S}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Down the group the atom gets bigger, so the bond with hydrogen gets longer and weaker. A weaker bond means less thermal stability, more acidity and more reducing power.",
+      "formula": "",
+      "steps": [
+       "O–H is the shortest and strongest bond, so $\\ce{H2O}$ is hardest to break by heat.",
+       "Bond strength falls down the group, so stability falls in the same order."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (M)",
+     "q": "Which statement about oxygen and sulphur is FALSE?",
+     "o": [
+      "Sulphur exists as $\\ce{S8}$ molecules",
+      "Oxygen exists as diatomic molecules",
+      "Oxygen shows oxidation states up to +6",
+      "Sulphur can expand its octet"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "The first member of a group (O, F) behaves differently because of its small size, high electronegativity and absence of d orbitals.",
+      "formula": "",
+      "steps": [
+       "Oxygen has no d orbitals, so it cannot show +4 or +6. Its positive state is at most +2 (in $\\ce{OF2}$). The first statement is false.",
+       "$\\ce{O2}$ is diatomic with O=O, sulphur forms $\\ce{S8}$, and sulphur has 3d orbitals to expand its octet: all true."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (M)",
+     "q": "The hybridisation of the central atom in the hydrides of group 16 elements is",
+     "o": [
+      "$sp^3d$",
+      "$sp^2$",
+      "$sp$",
+      "$sp^3$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Shape = (bond pairs + lone pairs) arranged as far apart as possible (VSEPR). Count the valence electrons of the central atom, subtract those used in bonds, and the rest are lone pairs.",
+      "formula": "",
+      "steps": [
+       "2 bond pairs + 2 lone pairs = 4 electron pairs.",
+       "4 pairs need 4 hybrid orbitals: $sp^3$. The shape is bent because 2 positions hold lone pairs."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (E)",
+     "q": "Which group element from following achieves noble gas configuration after gaining two electrons?",
+     "o": [
+      "Group-13",
+      "Group-16",
+      "Group-14",
+      "Group-15"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Valence shell configuration: group 16 $ns^2np^4$ (needs 2 electrons), group 17 $ns^2np^5$ (needs 1), group 18 $ns^2np^6$ (full, He is $1s^2$).",
+      "formula": "",
+      "steps": [
+       "Group 16 elements have the valence configuration ns<sup>2</sup>np<sup>4</sup>.",
+       "Gaining 2 electrons gives ns<sup>2</sup>np<sup>6</sup> — the noble gas configuration (e.g. O<sup>2−</sup>, S<sup>2−</sup>)."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (M)",
+     "q": "The S–S–S bond angle in the puckered $\\ce{S8}$ ring of rhombic sulphur is",
+     "o": [
+      "90°",
+      "107°",
+      "120°",
+      "180°"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Shape = (bond pairs + lone pairs) arranged as far apart as possible (VSEPR). Count the valence electrons of the central atom, subtract those used in bonds, and the rest are lone pairs.",
+      "formula": "",
+      "steps": [
+       "Each S atom forms 2 bonds and has 2 lone pairs: $sp^3$.",
+       "Lone pairs push the bonds closer than 109.5°, giving an angle of 107° and a crown-shaped (puckered) ring."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (M)",
+     "q": "In which compound does oxygen show an oxidation state of +2?",
+     "o": [
+      "$\\ce{OF2}$",
+      "$\\ce{O2F2}$",
+      "$\\ce{H2O}$",
+      "$\\ce{H2O2}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
+      "formula": "",
+      "steps": [
+       "F is more electronegative than O, so F is always −1.",
+       "In $\\ce{OF2}$: $x+2(-1)=0$, so $x=+2$.",
+       "In $\\ce{O2F2}$ it is +1, in $\\ce{H2O2}$ −1 and in $\\ce{H2O}$ −2."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (E)",
+     "q": "Which element from following does NOT belong to chalcogen family?",
+     "o": [
+      "Se",
+      "Te",
+      "Po",
+      "At"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Valence shell configuration: group 16 $ns^2np^4$ (needs 2 electrons), group 17 $ns^2np^5$ (needs 1), group 18 $ns^2np^6$ (full, He is $1s^2$).",
+      "formula": "",
+      "steps": [
+       "Chalcogens (group 16): O, S, Se, Te, Po.",
+       "Astatine (At) is a halogen (group 17)."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2020 · 20 Sep (M)",
+     "q": "How many allotropes of selenium are commonly known?",
+     "o": [
+      "3",
+      "1",
+      "5",
+      "2"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Allotropes are different forms of the same element.",
+      "formula": "",
+      "steps": [
+       "Red selenium is non-metallic and grey selenium is metallic: 2 allotropes."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "compounds16",
+   "title": "Ozone, Sulphur Dioxide, Sulphuric Acid & Oxoacids of Sulphur",
+   "notes": "<ul><li><b>Ozone $\\ce{O3}$:</b> bent, 117°, both O–O bonds equal (128 pm) due to resonance; diamagnetic; strong oxidising agent.</li><li><b>$\\ce{SO2}$:</b> bent, sulphur +4; turns acidified $\\ce{K2Cr2O7}$ from orange to green; decolourises $\\ce{KMnO4}$.</li><li><b>Contact process:</b> $\\ce{2SO2 + O2 <=>[V2O5] 2SO3}$, then $\\ce{SO3 + H2SO4 -> H2S2O7}$ (oleum), then dilute with water.</li><li><b>Conc. $\\ce{H2SO4}$</b> removes water from sugar, leaving black carbon (sugar charcoal).</li></ul><h4>Oxoacids of sulphur</h4><table><tr><th>Name</th><th>Formula</th><th>Note</th></tr><tr><td>Sulphurous</td><td>$\\ce{H2SO3}$</td><td>S = +4</td></tr><tr><td>Sulphuric</td><td>$\\ce{H2SO4}$</td><td>S = +6</td></tr><tr><td>Thiosulphuric</td><td>$\\ce{H2S2O3}$</td><td>has S=S</td></tr><tr><td>Pyrosulphuric (oleum)</td><td>$\\ce{H2S2O7}$</td><td>S–O–S link</td></tr><tr><td>Peroxydisulphuric (Marshall's acid)</td><td>$\\ce{H2S2O8}$</td><td>S–O–O–S link</td></tr></table>",
+   "formulas": [
+    [
+     "Contact process",
+     "\\ce{2SO2 + O2 <=>[V2O5] 2SO3}"
+    ],
+    [
+     "Oleum",
+     "\\ce{SO3 + H2SO4 -> H2S2O7}"
+    ],
+    [
+     "Dichromate test",
+     "\\ce{K2Cr2O7 + H2SO4 + 3SO2 -> K2SO4 + Cr2(SO4)3 + H2O}"
+    ]
+   ],
+   "method": [],
+   "tip": "“Thio” = one O replaced by S. “Peroxy” = contains O–O. “Pyro” = two molecules joined by losing water.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "The black mass of carbon left when concentrated $\\ce{H2SO4}$ dehydrates sugar is called",
+     "o": [
+      "sugar charcoal",
+      "coke",
+      "graphite",
+      "lampblack"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "$\\ce{SO2}$ is a reducing agent in moist conditions: sulphur goes from +4 to +6. Concentrated $\\ce{H2SO4}$ is a dehydrating and oxidising agent.",
+      "formula": "",
+      "steps": [
+       "$\\ce{C12H22O11 ->[conc. H2SO4] 12C + 11H2O}$",
+       "The acid removes all the water. The carbon left behind is called sugar charcoal."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (M)",
+     "q": "In the charring of sugar, concentrated $\\ce{H2SO4}$ acts as",
+     "o": [
+      "an oxidising agent",
+      "a dehydrating agent",
+      "a catalyst",
+      "a reducing agent"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "$\\ce{SO2}$ is a reducing agent in moist conditions: sulphur goes from +4 to +6. Concentrated $\\ce{H2SO4}$ is a dehydrating and oxidising agent.",
+      "formula": "",
+      "steps": [
+       "$\\ce{C12H22O11 -> 12C + 11H2O}$: only water is taken away.",
+       "Removing water is dehydration. (With copper or carbon on heating it acts as an oxidising agent.)"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M)",
+     "q": "The catalyst used for $\\ce{2SO2 + O2 <=> 2SO3}$ in the contact process is",
+     "o": [
+      "$\\ce{V2O5}$",
+      "Pt–Rh gauze",
+      "Fe",
+      "Ni"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Each industrial process has its own catalyst.",
+      "formula": "",
+      "steps": [
+       "Contact process ($\\ce{H2SO4}$): $\\ce{V2O5}$.",
+       "Haber process ($\\ce{NH3}$): Fe. Ostwald process ($\\ce{HNO3}$): Pt–Rh. Hydrogenation of oils: Ni."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "The formula of peroxydisulphuric acid is",
+     "o": [
+      "$\\ce{H2SO5}$",
+      "$\\ce{H2S2O3}$",
+      "$\\ce{H2S2O7}$",
+      "$\\ce{H2S2O8}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "“Disulphuric” means two S atoms. “Peroxy” means an O–O link.",
+      "formula": "",
+      "steps": [
+       "Structure: $\\ce{HO3S-O-O-SO3H}$. Count O: 3 + 2 + 3 = 8. So $\\ce{H2S2O8}$.",
+       "$\\ce{H2SO5}$ is peroxymonosulphuric acid (one S)."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (E)",
+     "q": "The O–O bond length in ozone is",
+     "o": [
+      "121 pm",
+      "128 pm",
+      "148 pm",
+      "110 pm"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Ozone is a resonance hybrid of two structures, so both its O–O bonds are equal and lie between a single and a double bond.",
+      "formula": "",
+      "steps": [
+       "O=O in $\\ce{O2}$ is 121 pm and O–O in $\\ce{H2O2}$ is 148 pm.",
+       "The bond in $\\ce{O3}$ lies between them: 128 pm."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E)",
+     "q": "In which reaction does ozone act as a reducing agent?",
+     "o": [
+      "$\\ce{PbS + 4O3 -> PbSO4 + 4O2}$",
+      "$\\ce{H2O2 + O3 -> H2O + 2O2}$",
+      "$\\ce{NO + O3 -> NO2 + O2}$",
+      "$\\ce{2KI + H2O + O3 -> 2KOH + I2 + O2}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "A reducing agent removes oxygen from the other substance (or gives electrons to it).",
+      "formula": "",
+      "steps": [
+       "PbS → $\\ce{PbSO4}$, $\\ce{I-}$ → $\\ce{I2}$ and NO → $\\ce{NO2}$ are oxidations, so ozone is the oxidising agent there.",
+       "$\\ce{H2O2}$ is changed to $\\ce{H2O}$: it loses oxygen, so it is reduced. Here ozone acts as the reducing agent."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (E)",
+     "q": "The molecular formula of oleum is",
+     "o": [
+      "$\\ce{H2S2O7}$",
+      "$\\ce{H2SO5}$",
+      "$\\ce{H2S2O8}$",
+      "$\\ce{H2S2O3}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Oleum is formed when $\\ce{SO3}$ is absorbed in concentrated sulphuric acid.",
+      "formula": "",
+      "steps": [
+       "$\\ce{SO3 + H2SO4 -> H2S2O7}$",
+       "Count the atoms: H 2, S 1 + 1 = 2, O 3 + 4 = 7."
+      ],
+      "trap": "$\\ce{H2S2O8}$ is peroxydisulphuric acid, with one more oxygen."
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (M)",
+     "q": "In thiosulphuric acid, $\\ce{H2S2O3}$, the bonds between sulphur and oxygen are",
+     "o": [
+      "two S–O single and one S=O double",
+      "one S–O single and two S=O double",
+      "three S=O double",
+      "three S–O single"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "“Thio” acid: one =O of the parent acid is replaced by =S.",
+      "formula": "",
+      "steps": [
+       "$\\ce{H2SO4}$ has 2 S–OH and 2 S=O bonds.",
+       "Replace one S=O by S=S. Left: 2 S–OH (single) and 1 S=O (double)."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M)",
+     "q": "Which statement about ozone is INCORRECT?",
+     "o": [
+      "It is a linear molecule",
+      "It is a powerful oxidising agent",
+      "Both its O–O bonds are equal",
+      "It protects the earth from UV rays"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Ozone is a resonance hybrid of two structures, so both its O–O bonds are equal and lie between a single and a double bond.",
+      "formula": "",
+      "steps": [
+       "The central O has one lone pair, which bends the molecule to 117°. So “linear” is wrong.",
+       "The other three statements are correct."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (E)",
+     "q": "Which statement about $\\ce{O2}$ and $\\ce{O3}$ is correct?",
+     "o": [
+      "Both are diamagnetic",
+      "$\\ce{O2}$ is diamagnetic and $\\ce{O3}$ is paramagnetic",
+      "$\\ce{O2}$ is paramagnetic and $\\ce{O3}$ is diamagnetic",
+      "Both are paramagnetic"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A molecule with unpaired electrons is paramagnetic. If all electrons are paired it is diamagnetic.",
+      "formula": "",
+      "steps": [
+       "$\\ce{O2}$ has 2 unpaired electrons in π* orbitals: paramagnetic.",
+       "$\\ce{O3}$ has all its electrons paired: diamagnetic."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2022 · 11 Aug (M)",
+     "q": "In the contact process, oleum is formed by",
+     "o": [
+      "absorbing $\\ce{SO3}$ in 98% $\\ce{H2SO4}$",
+      "burning sulphur in air",
+      "dissolving $\\ce{SO3}$ in water",
+      "oxidising $\\ce{SO2}$ with air"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Oleum is formed when $\\ce{SO3}$ is absorbed in concentrated sulphuric acid.",
+      "formula": "",
+      "steps": [
+       "Direct mixing of $\\ce{SO3}$ with water gives a dense acid fog that is hard to condense, so it is avoided.",
+       "$\\ce{SO3}$ is absorbed in 98% $\\ce{H2SO4}$: $\\ce{SO3 + H2SO4 -> H2S2O7}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2020 · 12 Oct (M)",
+     "q": "Which oxoacid of sulphur contains an S=S linkage?",
+     "o": [
+      "$\\ce{H2S2O3}$",
+      "$\\ce{H2S2O8}$",
+      "$\\ce{H2S2O7}$",
+      "$\\ce{H2SO3}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "“Thio” acid: one =O of the parent acid is replaced by =S.",
+      "formula": "",
+      "steps": [
+       "$\\ce{H2S2O3}$ is thiosulphuric acid: the central S is joined to another S by a double bond.",
+       "$\\ce{H2S2O7}$ has S–O–S, $\\ce{H2S2O8}$ has S–O–O–S and $\\ce{H2SO3}$ has only one S."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (M)",
+     "q": "When $\\ce{SO2}$ is passed through acidified $\\ce{K2Cr2O7}$, the green product formed is",
+     "o": [
+      "$\\ce{K2CrO4}$",
+      "$\\ce{CrO3}$",
+      "$\\ce{CrO2Cl2}$",
+      "$\\ce{Cr2(SO4)3}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "$\\ce{SO2}$ is a reducing agent in moist conditions: sulphur goes from +4 to +6. Concentrated $\\ce{H2SO4}$ is a dehydrating and oxidising agent.",
+      "formula": "",
+      "steps": [
+       "$\\ce{K2Cr2O7 + H2SO4 + 3SO2 -> K2SO4 + Cr2(SO4)3 + H2O}$",
+       "Cr is reduced from +6 (orange) to +3 (green). This is a test for $\\ce{SO2}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The oxidation state of sulfur in peroxodisulfuric acid (H<sub>2</sub>S<sub>2</sub>O<sub>8</sub>) is",
+     "o": [
+      "+5",
+      "+6",
+      "+8",
+      "+7"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
+      "formula": "",
+      "steps": [
+       "H<sub>2</sub>S<sub>2</sub>O<sub>8</sub> has one peroxide O–O link (each O = −1).",
+       "$2(+1) + 2x + 6(-2) + 2(-1) = 0$ → $x = +6$."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "group17",
+   "title": "Group 17: Halogens & Hydrogen Halides",
+   "notes": "<p>F, Cl (gases), Br (liquid), I (solid), At (radioactive). Configuration $ns^2np^5$. Common oxidation state −1; Cl, Br and I also show +1, +3, +5, +7. <b>F shows only −1.</b></p><table><tr><th>Property</th><th>Order</th></tr><tr><td>Bond dissociation enthalpy</td><td>$\\ce{Cl2}$ &gt; $\\ce{Br2}$ &gt; $\\ce{F2}$ &gt; $\\ce{I2}$</td></tr><tr><td>Electron gain enthalpy (−ve)</td><td>Cl &gt; F &gt; Br &gt; I</td></tr><tr><td>Oxidising power</td><td>$\\ce{F2}$ &gt; $\\ce{Cl2}$ &gt; $\\ce{Br2}$ &gt; $\\ce{I2}$</td></tr><tr><td>Acid strength of HX</td><td>HF &lt; HCl &lt; HBr &lt; HI</td></tr><tr><td>Thermal stability of HX</td><td>HF &gt; HCl &gt; HBr &gt; HI</td></tr></table>",
+   "formulas": [
+    [
+     "Cold, dilute alkali",
+     "\\ce{2NaOH + Cl2 -> NaCl + NaOCl + H2O}"
+    ],
+    [
+     "Hot, conc. alkali",
+     "\\ce{6NaOH + 3Cl2 -> 5NaCl + NaClO3 + 3H2O}"
+    ]
+   ],
+   "method": [],
+   "tip": "Two exceptions to learn: F–F bond is weaker than Cl–Cl, and Cl has a more negative electron gain enthalpy than F. Both are because F is too small.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 14 May (E)",
+     "q": "The correct order of bond dissociation enthalpy of halogens is",
+     "o": [
+      "$\\ce{Cl2}$ &gt; $\\ce{Br2}$ &gt; $\\ce{F2}$ &gt; $\\ce{I2}$",
+      "$\\ce{F2}$ &gt; $\\ce{Cl2}$ &gt; $\\ce{Br2}$ &gt; $\\ce{I2}$",
+      "$\\ce{I2}$ &gt; $\\ce{Br2}$ &gt; $\\ce{Cl2}$ &gt; $\\ce{F2}$",
+      "$\\ce{Cl2}$ &gt; $\\ce{F2}$ &gt; $\\ce{Br2}$ &gt; $\\ce{I2}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Bond dissociation enthalpy normally falls down the group as atoms get bigger. $\\ce{F2}$ is an exception: its small atoms bring lone pairs very close and they repel.",
+      "formula": "",
+      "steps": [
+       "From Cl to I the bond gets longer and weaker: $\\ce{Cl2}$ (243) &gt; $\\ce{Br2}$ (193) &gt; $\\ce{I2}$ (151 kJ mol⁻¹).",
+       "$\\ce{F2}$ (159) is weak because its lone pairs repel. It falls between $\\ce{Br2}$ and $\\ce{I2}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "Which halogen molecule has the highest bond dissociation enthalpy?",
+     "o": [
+      "$\\ce{I2}$",
+      "$\\ce{Cl2}$",
+      "$\\ce{F2}$",
+      "$\\ce{Br2}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Bond dissociation enthalpy normally falls down the group as atoms get bigger. $\\ce{F2}$ is an exception: its small atoms bring lone pairs very close and they repel.",
+      "formula": "",
+      "steps": [
+       "Expected: $\\ce{F2}$, but strong repulsion between lone pairs on the small F atoms weakens the bond.",
+       "So the maximum shifts to $\\ce{Cl2}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M)",
+     "q": "Which of the halogens $\\ce{F2}$, $\\ce{Cl2}$, $\\ce{Br2}$, $\\ce{I2}$ undergo disproportionation?",
+     "o": [
+      "all four",
+      "$\\ce{F2}$ and $\\ce{Cl2}$ only",
+      "$\\ce{Cl2}$, $\\ce{Br2}$ and $\\ce{I2}$",
+      "$\\ce{F2}$ only"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "In disproportionation the same element is oxidised and reduced at the same time, so it must be able to show both positive and negative states.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Cl2}$, $\\ce{Br2}$ and $\\ce{I2}$ can go to −1 and also to positive states (+1, +5).",
+       "F has no positive state, so $\\ce{F2}$ cannot disproportionate."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "Which element from following exhibits anomalous behavior with remaining three members?",
+     "o": [
+      "F",
+      "Cl",
+      "Br",
+      "I"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "The first member of a group (O, F) behaves differently because of its small size, high electronegativity and absence of d orbitals.",
+      "formula": "",
+      "steps": [
+       "Fluorine differs from the other halogens because of its very small size, highest electronegativity, low F–F bond enthalpy and absence of d-orbitals.",
+       "e.g. it shows only −1 oxidation state and forms only one oxoacid."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 05 May (E)",
+     "q": "Which halogen always shows the oxidation state −1 in its compounds?",
+     "o": [
+      "F",
+      "I",
+      "Br",
+      "Cl"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
+      "formula": "",
+      "steps": [
+       "Fluorine is the most electronegative element, so no other element can take electrons from it.",
+       "It also has no d orbitals, so it cannot show +3, +5 or +7. It is always −1."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (M)",
+     "q": "Which statement about fluorine is FALSE?",
+     "o": [
+      "Its hydride is a liquid because of hydrogen bonding",
+      "It forms several oxoacids",
+      "It has no d orbitals in its valence shell",
+      "It has the highest electronegativity"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "The first member of a group (O, F) behaves differently because of its small size, high electronegativity and absence of d orbitals.",
+      "formula": "",
+      "steps": [
+       "Fluorine forms only one oxoacid, HOF. So the first statement is false.",
+       "The rest are true. HF boils at 293 K because of strong hydrogen bonds."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 02 May (M)",
+     "q": "Which element has the outer electronic configuration $ns^2np^5$?",
+     "o": [
+      "Phosphorus",
+      "Chlorine",
+      "Argon",
+      "Sulphur"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Valence shell configuration: group 16 $ns^2np^4$ (needs 2 electrons), group 17 $ns^2np^5$ (needs 1), group 18 $ns^2np^6$ (full, He is $1s^2$).",
+      "formula": "",
+      "steps": [
+       "$2+5=7$ valence electrons, so the element is in group 17.",
+       "Chlorine ($3s^23p^5$) is in group 17. S is in 16, Ar in 18 and P in 15."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (E)",
+     "q": "Which element is a liquid at room temperature?",
+     "o": [
+      "Bromine",
+      "Fluorine",
+      "Iodine",
+      "Chlorine"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "van der Waals forces increase with molecular size, so the halogens change from gas to liquid to solid down the group.",
+      "formula": "",
+      "steps": [
+       "$\\ce{F2}$ and $\\ce{Cl2}$: gases. $\\ce{Br2}$: reddish-brown liquid. $\\ce{I2}$: solid."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 11 May (E)",
+     "q": "Which of the following is the weakest acid?",
+     "o": [
+      "HBr",
+      "HI",
+      "HCl",
+      "HF"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Down the group the atom gets bigger, so the bond with hydrogen gets longer and weaker. A weaker bond means less thermal stability, more acidity and more reducing power.",
+      "formula": "",
+      "steps": [
+       "H–F is the shortest and strongest bond in the series, so it breaks least easily in water.",
+       "So HF is the weakest acid, although F is the most electronegative."
+      ],
+      "trap": "Do not judge halogen acids by electronegativity. Judge by bond strength."
+     }
+    },
+    {
+     "tag": "MHT-CET 2022 · 07 Aug (M)",
+     "q": "Which hydrogen halide is thermally the least stable?",
+     "o": [
+      "HCl",
+      "HBr",
+      "HF",
+      "HI"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Down the group the atom gets bigger, so the bond with hydrogen gets longer and weaker. A weaker bond means less thermal stability, more acidity and more reducing power.",
+      "formula": "",
+      "steps": [
+       "Iodine is the largest, so the H–I bond is the longest and weakest.",
+       "It breaks most easily on heating."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2022 · 10 Aug (E)",
+     "q": "The products of the reaction of chlorine with hot concentrated NaOH are",
+     "o": [
+      "$\\ce{NaCl}$, $\\ce{NaClO3}$ and $\\ce{H2O}$",
+      "NaCl, NaOCl and $\\ce{H2O}$",
+      "$\\ce{NaOCl}$ and $\\ce{H2}$",
+      "$\\ce{NaClO4}$ and $\\ce{H2O}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Chlorine disproportionates in alkali: part of it is oxidised and part reduced. Cold dilute alkali gives hypochlorite, hot concentrated alkali gives chlorate.",
+      "formula": "",
+      "steps": [
+       "$\\ce{6NaOH + 3Cl2 -> 5NaCl + NaClO3 + 3H2O}$",
+       "Cl goes from 0 to −1 (NaCl) and +5 ($\\ce{NaClO3}$)."
+      ],
+      "trap": "NaOCl is formed with <b>cold dilute</b> NaOH."
+     }
+    },
+    {
+     "tag": "MHT-CET 2021 · 21 Sep (E)",
+     "q": "The average oxidation state of iodine in $\\ce{I3-}$ is",
+     "o": [
+      "0",
+      "$-\\dfrac13$",
+      "−1",
+      "−3"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
+      "formula": "",
+      "steps": [
+       "Three iodine atoms share a total charge of −1.",
+       "$3x=-1$, so $x=-\\dfrac13$. (Actually $\\ce{I3-}$ is $\\ce{I2}$ + $\\ce{I-}$: two atoms at 0 and one at −1.)"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2020 · 14 Oct (M)",
+     "q": "Which of the following halogens combine with dihydrogen at lowest temperature?",
+     "o": [
+      "Iodine",
+      "Fluorine",
+      "Chlorine",
+      "Bromine"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Reactivity of halogens with hydrogen falls down the group: $\\ce{F2}$ reacts even in the dark at very low temperature, $\\ce{I2}$ only on heating.",
+      "formula": "",
+      "steps": [
+       "Reactivity of halogens with H<sub>2</sub> decreases down the group: F<sub>2</sub> > Cl<sub>2</sub> > Br<sub>2</sub> > I<sub>2</sub>.",
+       "F<sub>2</sub> reacts with H<sub>2</sub> explosively even in the dark at very low temperature; I<sub>2</sub> needs a catalyst and heat."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The strongest acid among the hydrogen halides is",
+     "o": [
+      "HCl",
+      "HF",
+      "HBr",
+      "HI"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Down the group the atom gets bigger, so the bond with hydrogen gets longer and weaker. A weaker bond means less thermal stability, more acidity and more reducing power.",
+      "formula": "",
+      "steps": [
+       "Acid strength rises as H–X bond enthalpy falls: HF < HCl < HBr < HI."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The bleaching action of moist chlorine is due to",
+     "o": [
+      "acidic nature of chlorine",
+      "reduction",
+      "oxidation",
+      "hydrolysis of the dye"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Moist chlorine gives nascent oxygen: $\\ce{Cl2 + H2O -> 2HCl + [O]}$. The nascent oxygen bleaches coloured matter.",
+      "formula": "",
+      "steps": [
+       "Cl<sub>2</sub> + H<sub>2</sub>O → HCl + HOCl → nascent [O].",
+       "Nascent oxygen oxidises the coloured matter (bleaching by oxidation, which is permanent)."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "oxoacids17",
+   "title": "Oxoacids of Halogens & Interhalogen Compounds",
+   "notes": "<h4>Oxoacids of chlorine</h4><table><tr><th>Acid</th><th>Formula</th><th>State of Cl</th><th>Lone pairs on Cl</th></tr><tr><td>Hypochlorous</td><td>HOCl</td><td>+1</td><td>3</td></tr><tr><td>Chlorous</td><td>$\\ce{HClO2}$</td><td>+3</td><td>2</td></tr><tr><td>Chloric</td><td>$\\ce{HClO3}$</td><td>+5</td><td>1</td></tr><tr><td>Perchloric</td><td>$\\ce{HClO4}$</td><td>+7</td><td>0</td></tr></table><p>Acid strength and thermal stability increase down this table.</p><h4>Interhalogens</h4><table><tr><th>Type</th><th>Examples</th><th>Shape</th></tr><tr><td>XX′</td><td>ClF, BrF, ICl</td><td>Linear</td></tr><tr><td>XX′₃</td><td>$\\ce{ClF3}$, $\\ce{BrF3}$, $\\ce{ICl3}$</td><td>Bent T</td></tr><tr><td>XX′₅</td><td>$\\ce{ClF5}$, $\\ce{BrF5}$, $\\ce{IF5}$</td><td>Square pyramidal</td></tr><tr><td>XX′₇</td><td>$\\ce{IF7}$</td><td>Pentagonal bipyramidal</td></tr></table>",
+   "formulas": [
+    [
+     "Acid strength",
+     "\\ce{HOCl}<\\ce{HClO2}<\\ce{HClO3}<\\ce{HClO4}"
+    ],
+    [
+     "Oxidation state in HClOₙ",
+     "x=2n-1"
+    ],
+    [
+     "Perhalate oxidising power",
+     "\\ce{BrO4-}>\\ce{IO4-}>\\ce{ClO4-}"
+    ]
+   ],
+   "method": [],
+   "tip": "For $\\ce{HClO_n}$ the state of Cl is $2n-1$: n = 1, 2, 3, 4 gives +1, +3, +5, +7.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "Which halogen never acts as the central atom in interhalogen compounds?",
+     "o": [
+      "I",
+      "Cl",
+      "F",
+      "Br"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Interhalogens are compounds of two halogens, XX′, XX′₃, XX′₅, XX′₇. The bigger, less electronegative halogen X is the central atom. Fluorine is the smallest and most electronegative, so it is never central.",
+      "formula": "",
+      "steps": [
+       "The central atom must be the larger and less electronegative halogen.",
+       "F is the smallest and most electronegative and has no d orbitals. So it is always outside."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M)",
+     "q": "Which of the following is chlorous acid?",
+     "o": [
+      "$\\ce{HClO3}$",
+      "HOCl",
+      "$\\ce{HClO2}$",
+      "$\\ce{HClO4}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Names of oxoacids: hypo…ous (+1), …ous (+3), …ic (+5), per…ic (+7).",
+      "formula": "",
+      "steps": [
+       "“Chlorous” means Cl = +3.",
+       "In $\\ce{HClO2}$: $1+x+2(-2)=0$, so $x=+3$. Correct."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (M)",
+     "q": "In which oxoacid does chlorine show the +3 state?",
+     "o": [
+      "$\\ce{HClO2}$",
+      "$\\ce{HClO4}$",
+      "HOCl",
+      "$\\ce{HClO3}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
+      "formula": "$x=2n-1$ for $\\ce{HClO_n}$",
+      "steps": [
+       "HOCl: +1. $\\ce{HClO2}$: $2(2)-1=+3$. $\\ce{HClO3}$: +5. $\\ce{HClO4}$: +7."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E)",
+     "q": "The oxidation state of chlorine in its weakest oxoacid is",
+     "o": [
+      "+1",
+      "+5",
+      "+7",
+      "+3"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Acid strength of chlorine oxoacids rises with the oxidation state of Cl, that is, with the number of O atoms without H: HOCl &lt; $\\ce{HClO2}$ &lt; $\\ce{HClO3}$ &lt; $\\ce{HClO4}$.",
+      "formula": "",
+      "steps": [
+       "The weakest oxoacid is the one with the fewest oxygen atoms: HOCl.",
+       "$1+(-2)+x=0$, so $x=+1$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (M)",
+     "q": "The decreasing order of oxidising power of perhalate ions is",
+     "o": [
+      "$\\ce{ClO4-}$ &gt; $\\ce{BrO4-}$ &gt; $\\ce{IO4-}$",
+      "$\\ce{BrO4-}$ &gt; $\\ce{IO4-}$ &gt; $\\ce{ClO4-}$",
+      "$\\ce{BrO4-}$ &gt; $\\ce{ClO4-}$ &gt; $\\ce{IO4-}$",
+      "$\\ce{IO4-}$ &gt; $\\ce{BrO4-}$ &gt; $\\ce{ClO4-}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Oxidising power is compared with standard reduction potentials. A higher value means a stronger oxidising agent.",
+      "formula": "",
+      "steps": [
+       "$E^\\circ$: $\\ce{BrO4-}$ 1.74 V, $\\ce{IO4-}$ 1.65 V, $\\ce{ClO4-}$ 1.19 V.",
+       "So the order is $\\ce{BrO4-}$ &gt; $\\ce{IO4-}$ &gt; $\\ce{ClO4-}$. It is not a regular group trend, so learn it."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M)",
+     "q": "Which of the following has a square pyramidal structure?",
+     "o": [
+      "$\\ce{ClF3}$",
+      "ICl",
+      "$\\ce{IF7}$",
+      "$\\ce{BrF5}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Shape = (bond pairs + lone pairs) arranged as far apart as possible (VSEPR). Count the valence electrons of the central atom, subtract those used in bonds, and the rest are lone pairs.",
+      "formula": "",
+      "steps": [
+       "Br has 7 valence electrons. 5 are used in bonds, 2 are left = 1 lone pair.",
+       "5 bond pairs + 1 lone pair = 6 pairs, octahedral arrangement with one corner empty: square pyramidal.",
+       "$\\ce{ClF3}$ is bent T, $\\ce{IF7}$ pentagonal bipyramidal, ICl linear."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (M)",
+     "q": "Which of the following is NOT a characteristic of interhalogen compounds?",
+     "o": [
+      "They are more reactive than halogens (except $\\ce{F2}$)",
+      "They are strong oxidising agents",
+      "They are covalent",
+      "They are paramagnetic"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Interhalogens are compounds of two halogens, XX′, XX′₃, XX′₅, XX′₇. The bigger, less electronegative halogen X is the central atom. Fluorine is the smallest and most electronegative, so it is never central.",
+      "formula": "",
+      "steps": [
+       "All electrons in interhalogens are paired, so they are <b>dia</b>magnetic. The first statement is wrong.",
+       "They are covalent, and the X–X′ bond is weaker than X–X, so they are more reactive."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (M)",
+     "q": "Identify the halogen that forms only one type of oxoacid.",
+     "o": [
+      "I",
+      "F",
+      "Br",
+      "Cl"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "The first member of a group (O, F) behaves differently because of its small size, high electronegativity and absence of d orbitals.",
+      "formula": "",
+      "steps": [
+       "Fluorine is the most electronegative element and has no d-orbitals, so it cannot show positive oxidation states (except in HOF).",
+       "It forms only one oxoacid, HOF (hypofluorous acid); Cl, Br, I form HOX, HXO<sub>2</sub>, HXO<sub>3</sub>, HXO<sub>4</sub>."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (E)",
+     "q": "The molecular formula of the halous acid of chlorine is",
+     "o": [
+      "$\\ce{HClO4}$",
+      "HOCl",
+      "$\\ce{HClO2}$",
+      "$\\ce{HClO3}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Names of oxoacids: hypo…ous (+1), …ous (+3), …ic (+5), per…ic (+7).",
+      "formula": "",
+      "steps": [
+       "Halous acid has the general formula $\\ce{HXO2}$ with X = +3.",
+       "For chlorine it is $\\ce{HClO2}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (M)",
+     "q": "How many oxygen atoms are bonded to chlorine in its strongest oxoacid?",
+     "o": [
+      "4",
+      "1",
+      "2",
+      "3"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Acid strength of chlorine oxoacids rises with the oxidation state of Cl, that is, with the number of O atoms without H: HOCl &lt; $\\ce{HClO2}$ &lt; $\\ce{HClO3}$ &lt; $\\ce{HClO4}$.",
+      "formula": "",
+      "steps": [
+       "The strongest oxoacid of chlorine is $\\ce{HClO4}$, with Cl = +7.",
+       "Cl is joined to 4 oxygen atoms: 3 Cl=O and 1 Cl–OH."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (E)",
+     "q": "Which halogen forms the maximum number of oxoacids?",
+     "o": [
+      "I",
+      "F",
+      "Br",
+      "Cl"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Acid strength of chlorine oxoacids rises with the oxidation state of Cl, that is, with the number of O atoms without H: HOCl &lt; $\\ce{HClO2}$ &lt; $\\ce{HClO3}$ &lt; $\\ce{HClO4}$.",
+      "formula": "",
+      "steps": [
+       "F forms only HOF.",
+       "Cl forms all four: HOCl, $\\ce{HClO2}$, $\\ce{HClO3}$ and $\\ce{HClO4}$. Stable bromous and iodous acids are not known."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M)",
+     "q": "Which of the following oxoacids of fluorine exists?",
+     "o": [
+      "$\\ce{HFO3}$",
+      "HOF",
+      "$\\ce{HFO4}$",
+      "$\\ce{HFO2}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "The first member of a group (O, F) behaves differently because of its small size, high electronegativity and absence of d orbitals.",
+      "formula": "",
+      "steps": [
+       "F cannot show positive oxidation states or form more than one bond, because it has no d orbitals and the highest electronegativity.",
+       "So only HOF (hypofluorous acid) is known."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (E)",
+     "q": "Which interhalogen compound is a liquid at room temperature?",
+     "o": [
+      "ClF",
+      "$\\ce{ICl3}$",
+      "IBr",
+      "$\\ce{BrF3}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "The physical state of an interhalogen depends on its molar mass: light ones are gases, heavy ones are solids.",
+      "formula": "",
+      "steps": [
+       "ClF is a gas. $\\ce{ICl3}$ (orange) and IBr (black) are solids.",
+       "$\\ce{BrF3}$ is a yellow-green liquid."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 02 May (E)",
+     "q": "In which compound does chlorine show the +5 oxidation state?",
+     "o": [
+      "$\\ce{KClO4}$",
+      "$\\ce{KClO3}$",
+      "$\\ce{NaClO2}$",
+      "NaOCl"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
+      "formula": "",
+      "steps": [
+       "$\\ce{KClO3}$: $1+x+3(-2)=0$, so $x=+5$.",
+       "$\\ce{KClO4}$ +7, NaOCl +1, $\\ce{NaClO2}$ +3."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 10 May (M)",
+     "q": "Which of the following is the strongest oxoacid?",
+     "o": [
+      "$\\ce{HClO4}$",
+      "$\\ce{HClO2}$",
+      "HOCl",
+      "$\\ce{HClO3}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Acid strength of chlorine oxoacids rises with the oxidation state of Cl, that is, with the number of O atoms without H: HOCl &lt; $\\ce{HClO2}$ &lt; $\\ce{HClO3}$ &lt; $\\ce{HClO4}$.",
+      "formula": "",
+      "steps": [
+       "More oxygen atoms pull electrons away from the O–H bond, so $\\ce{H+}$ leaves more easily.",
+       "$\\ce{ClO4-}$ is also very stable because its charge is spread over 4 oxygen atoms."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2021 · 24 Sep (E)",
+     "q": "In which compound does chlorine show its highest oxidation state?",
+     "o": [
+      "$\\ce{Cl2O}$",
+      "$\\ce{ClO2}$",
+      "$\\ce{Cl2O7}$",
+      "$\\ce{HClO3}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Cl2O7}$: $2x+7(-2)=0$, so $x=+7$, the maximum for group 17.",
+       "$\\ce{ClO2}$ +4, $\\ce{HClO3}$ +5, $\\ce{Cl2O}$ +1."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2020 · 13 Oct (M)",
+     "q": "Which oxoacid of chlorine has the highest thermal stability?",
+     "o": [
+      "$\\ce{HClO2}$",
+      "$\\ce{HClO4}$",
+      "HOCl",
+      "$\\ce{HClO3}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Thermal stability of chlorine oxoacids rises with the number of Cl–O bonds and the oxidation state of Cl.",
+      "formula": "",
+      "steps": [
+       "The number of Cl–O bonds increases: HOCl 1, $\\ce{HClO2}$ 2, $\\ce{HClO3}$ 3, $\\ce{HClO4}$ 4.",
+       "So $\\ce{HClO4}$ is the most stable."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2020 · 15 Oct (M)",
+     "q": "Which oxoacid of chlorine has no lone pair of electrons on the chlorine atom?",
+     "o": [
+      "$\\ce{HClO3}$",
+      "$\\ce{HClO4}$",
+      "HOCl",
+      "$\\ce{HClO2}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Shape = (bond pairs + lone pairs) arranged as far apart as possible (VSEPR). Count the valence electrons of the central atom, subtract those used in bonds, and the rest are lone pairs.",
+      "formula": "",
+      "steps": [
+       "Cl has 7 valence electrons. In $\\ce{HClO4}$ it forms 3 Cl=O (6 electrons) and 1 Cl–O (1 electron): all 7 are used.",
+       "So no lone pair is left."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2020 · 12 Oct (E)",
+     "q": "The number of lone pairs on chlorine in chlorous acid is",
+     "o": [
+      "3",
+      "2",
+      "0",
+      "1"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Shape = (bond pairs + lone pairs) arranged as far apart as possible (VSEPR). Count the valence electrons of the central atom, subtract those used in bonds, and the rest are lone pairs.",
+      "formula": "",
+      "steps": [
+       "$\\ce{HClO2}$ is H–O–Cl=O.",
+       "Cl uses 1 electron for Cl–O and 2 for Cl=O: 3 of its 7 electrons.",
+       "4 electrons remain = 2 lone pairs."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2020 · 16 Oct (M)",
+     "q": "Which pair of halogens forms an interhalogen of the type XX′₇?",
+     "o": [
+      "I and Cl",
+      "Cl and F",
+      "Br and F",
+      "I and F"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Interhalogens are compounds of two halogens, XX′, XX′₃, XX′₅, XX′₇. The bigger, less electronegative halogen X is the central atom. Fluorine is the smallest and most electronegative, so it is never central.",
+      "formula": "",
+      "steps": [
+       "Seven atoms must fit round the central atom. This needs the largest central atom (I) and the smallest outer atom (F).",
+       "Only $\\ce{IF7}$ is known."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The shape of ClF<sub>3</sub> is",
+     "o": [
+      "see-saw",
+      "T-shaped",
+      "trigonal pyramidal",
+      "trigonal planar"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Shape = (bond pairs + lone pairs) arranged as far apart as possible (VSEPR). Count the valence electrons of the central atom, subtract those used in bonds, and the rest are lone pairs.",
+      "formula": "",
+      "steps": [
+       "Cl has 3 bond pairs + 2 lone pairs (sp<sup>3</sup>d).",
+       "Lone pairs take equatorial positions, giving a T shape."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "group18",
+   "title": "Group 18: Noble Gases & Xenon Compounds",
+   "notes": "<p>He, Ne, Ar, Kr, Xe, Rn. Full valence shell, so they are monoatomic and have very low reactivity.</p><h4>Xenon compounds</h4><table><tr><th>Compound</th><th>Lone pairs on Xe</th><th>Hybridisation</th><th>Shape</th></tr><tr><td>$\\ce{XeF2}$</td><td>3</td><td>$sp^3d$</td><td>Linear</td></tr><tr><td>$\\ce{XeF4}$</td><td>2</td><td>$sp^3d^2$</td><td>Square planar</td></tr><tr><td>$\\ce{XeF6}$</td><td>1</td><td>$sp^3d^3$</td><td>Distorted octahedral</td></tr><tr><td>$\\ce{XeO3}$</td><td>1</td><td>$sp^3$</td><td>Trigonal pyramidal</td></tr><tr><td>$\\ce{XeOF4}$</td><td>1</td><td>$sp^3d^2$</td><td>Square pyramidal</td></tr></table><h4>Uses</h4><ul><li><b>He:</b> balloons, cooling MRI magnets, supersonic wind tunnels, diving gas with $\\ce{O2}$.</li><li><b>Ne:</b> advertising signs. <b>Ar:</b> electric bulbs (with $\\ce{N2}$), welding.</li><li><b>Kr:</b> miner's cap lamps. <b>Rn:</b> treatment of cancer.</li></ul>",
+   "formulas": [
+    [
+     "Lone pairs on Xe",
+     "\\dfrac{8-(\\text{electrons used in bonds})}{2}"
+    ],
+    [
+     "Oxidation state in XeOF₄",
+     "x+(-2)+4(-1)=0\\Rightarrow x=+6"
+    ],
+    [
+     "Bartlett's compound",
+     "\\ce{Xe + PtF6 -> Xe+[PtF6]-}"
+    ]
+   ],
+   "method": [
+    "Xe has 8 valence electrons.",
+    "Each F uses 1 and each O uses 2.",
+    "Left over electrons ÷ 2 = lone pairs. Then use VSEPR."
+   ],
+   "tip": "$\\ce{XeF2}$, $\\ce{XeF4}$, $\\ce{XeF6}$ have 3, 2, 1 lone pairs. Shapes: line, square, distorted octahedron.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (E)",
+     "q": "The structures of $\\ce{XeF4}$, $\\ce{XeF6}$, $\\ce{XeOF4}$ and $\\ce{XeO3}$ are respectively",
+     "o": [
+      "square planar, octahedral, trigonal bipyramidal, trigonal planar",
+      "tetrahedral, octahedral, square pyramidal, planar",
+      "square planar, distorted octahedral, square pyramidal, trigonal pyramidal",
+      "square pyramidal, distorted octahedral, square planar, trigonal pyramidal"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Shape = (bond pairs + lone pairs) arranged as far apart as possible (VSEPR). Count the valence electrons of the central atom, subtract those used in bonds, and the rest are lone pairs.",
+      "formula": "$\\text{lone pairs}=\\dfrac{8-\\text{electrons used in bonds}}{2}$",
+      "steps": [
+       "$\\ce{XeF4}$: $(8-4)/2=2$ lone pairs + 4 bonds → square planar.",
+       "$\\ce{XeF6}$: $(8-6)/2=1$ lone pair + 6 bonds → distorted octahedral.",
+       "$\\ce{XeOF4}$: $(8-2-4)/2=1$ lone pair + 5 bonded atoms → square pyramidal.",
+       "$\\ce{XeO3}$: $(8-6)/2=1$ lone pair + 3 bonded atoms → trigonal pyramidal."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (E)",
+     "q": "Which of the following inert gases is used in supersonic wind tunnels?",
+     "o": [
+      "Neon",
+      "Helium",
+      "Xenon",
+      "Argon"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Match the property with the use: He is light and has the lowest boiling point, Ne gives a red-orange glow, Ar is cheap and inert.",
+      "formula": "",
+      "steps": [
+       "Helium is very light and inert, and it does not liquefy easily.",
+       "It is used in supersonic wind tunnels, for filling balloons, and as a coolant for superconducting magnets."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (E)",
+     "q": "Which of the following noble gases exhibits higher oxidation states?",
+     "o": [
+      "Kr",
+      "Ne",
+      "Ar",
+      "Xe"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Xenon is large, so its outer electrons are held loosely (low ionisation enthalpy). Only Xe forms many compounds, mainly with the most electronegative elements F and O.",
+      "formula": "",
+      "steps": [
+       "Xenon has the lowest ionisation enthalpy among these and a large size, so its electrons can be shared with F and O.",
+       "It shows +2, +4, +6 and +8 states (XeF<sub>2</sub>, XeF<sub>4</sub>, XeF<sub>6</sub>, XeO<sub>4</sub>)."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (E)",
+     "q": "The oxidation state of Xe in $\\ce{XeOF4}$ is",
+     "o": [
+      "+6",
+      "+4",
+      "+8",
+      "+2"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
+      "formula": "",
+      "steps": [
+       "O = −2 and F = −1.",
+       "$x+(-2)+4(-1)=0$, so $x=+6$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (M)",
+     "q": "Which of the following inert gases is used for magnetic resonance imaging?",
+     "o": [
+      "He",
+      "Ar",
+      "Xe",
+      "Ne"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Match the property with the use: He is light and has the lowest boiling point, Ne gives a red-orange glow, Ar is cheap and inert.",
+      "formula": "",
+      "steps": [
+       "MRI scanners use superconducting magnets that must be kept at very low temperature.",
+       "Liquid helium (b.p. 4.2 K) is used as the coolant, so helium is the gas used in MRI."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2022 · 08 Aug (M)",
+     "q": "Which gases are used to fill electric bulbs?",
+     "o": [
+      "Neon and hydrogen",
+      "Radon and nitrogen",
+      "Argon and nitrogen",
+      "Helium and oxygen"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Match the property with the use: He is light and has the lowest boiling point, Ne gives a red-orange glow, Ar is cheap and inert.",
+      "formula": "",
+      "steps": [
+       "The hot filament burns if oxygen is present, so an inert gas is needed.",
+       "A mixture of argon and nitrogen is cheap and unreactive."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2021 · 22 Sep (E)",
+     "q": "Which of the following is a use of argon?",
+     "o": [
+      "Filling weather balloons",
+      "Cooling the magnets of MRI machines",
+      "Providing an inert atmosphere in welding",
+      "Treating cancer"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Match the property with the use: He is light and has the lowest boiling point, Ne gives a red-orange glow, Ar is cheap and inert.",
+      "formula": "",
+      "steps": [
+       "Argon keeps air away from hot metal during arc welding.",
+       "Balloons and MRI magnets use helium; radon is used for cancer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2021 · 21 Sep (E)",
+     "q": "Which among the following noble gases reacts with fluorine to give crystalline fluorides?",
+     "o": [
+      "Xe",
+      "He",
+      "Ar",
+      "Ne"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Xenon is large, so its outer electrons are held loosely (low ionisation enthalpy). Only Xe forms many compounds, mainly with the most electronegative elements F and O.",
+      "formula": "",
+      "steps": [
+       "Only xenon (and to a small extent krypton) forms compounds, because its ionisation enthalpy is low enough.",
+       "Xe + F<sub>2</sub> gives crystalline XeF<sub>2</sub>, XeF<sub>4</sub> and XeF<sub>6</sub>."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (E)",
+     "q": "Which inert gas is used for filling balloons?",
+     "o": [
+      "Krypton",
+      "Helium",
+      "Argon",
+      "Neon"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Match the property with the use: He is light and has the lowest boiling point, Ne gives a red-orange glow, Ar is cheap and inert.",
+      "formula": "",
+      "steps": [
+       "Helium is very light and does not burn.",
+       "Hydrogen is lighter but it is inflammable, so helium is preferred."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (M)",
+     "q": "Which noble gas is used in miner's cap lamps?",
+     "o": [
+      "Krypton",
+      "Radon",
+      "Neon",
+      "Helium"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Match the property with the use: He is light and has the lowest boiling point, Ne gives a red-orange glow, Ar is cheap and inert.",
+      "formula": "",
+      "steps": [
+       "Krypton gives a bright white light with little loss of heat, so it is used in miner's cap lamps."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The shape of XeF<sub>4</sub> is",
+     "o": [
+      "square planar",
+      "tetrahedral",
+      "see-saw",
+      "octahedral"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Shape = (bond pairs + lone pairs) arranged as far apart as possible (VSEPR). Count the valence electrons of the central atom, subtract those used in bonds, and the rest are lone pairs.",
+      "formula": "",
+      "steps": [
+       "Xe has 4 bond pairs + 2 lone pairs = 6 electron pairs (sp<sup>3</sup>d<sup>2</sup>).",
+       "The two lone pairs are trans, so the shape is square planar."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The first noble gas compound, prepared by Neil Bartlett, was",
+     "o": [
+      "KrF<sub>2</sub>",
+      "XeF<sub>2</sub>",
+      "Xe<sup>+</sup>[PtF<sub>6</sub>]<sup>−</sup>",
+      "XeO<sub>3</sub>"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Xenon is large, so its outer electrons are held loosely (low ionisation enthalpy). Only Xe forms many compounds, mainly with the most electronegative elements F and O.",
+      "formula": "",
+      "steps": [
+       "Bartlett noticed O<sub>2</sub> and Xe have similar ionisation energies; since O<sub>2</sub>[PtF<sub>6</sub>] existed, he made Xe<sup>+</sup>[PtF<sub>6</sub>]<sup>−</sup> (1962)."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  }
+ ]
+}
