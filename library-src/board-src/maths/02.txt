@@ -1,0 +1,92 @@
+@1 2|F26|Find the adjoint of $A=\begin{bmatrix}2&-4\\3&1\end{bmatrix}$.
+For a $2\times2$ matrix, interchange the diagonal elements and change the signs of the other two.
+**$\begin{bmatrix}1&4\\-3&2\end{bmatrix}$**
+
+@2 2|F25|Find the adjoint of the matrix $\begin{bmatrix}2&-2\\4&3\end{bmatrix}$.
+Cofactors: $A_{11}=3,\;A_{12}=-4,\;A_{21}=2,\;A_{22}=2$.
+adj A is the transpose of the cofactor matrix: **$\begin{bmatrix}3&2\\-4&2\end{bmatrix}$**
+
+@2 2|J24|Find the inverse of $A=\begin{bmatrix}2&-3\\-1&2\end{bmatrix}$.
+$|A|=4-3=1\ne0$ and adj A $=\begin{bmatrix}2&3\\1&2\end{bmatrix}$
+**$A^{-1}=\begin{bmatrix}2&3\\1&2\end{bmatrix}$**
+
+@2 2|F24|Check whether the matrix $\begin{bmatrix}\cos\theta&\sin\theta\\-\sin\theta&\cos\theta\end{bmatrix}$ is invertible.
+$|A|=\cos^2\theta+\sin^2\theta=1\ne0$
+A is non-singular, so it **is invertible**.
+
+@2 2|J23|If $A=\begin{bmatrix}1&2\\3&4\end{bmatrix}$, find the cofactors of $a_{11}$ and $a_{21}$.
+$A_{11}=(-1)^{1+1}M_{11}=$ **4**
+$A_{21}=(-1)^{2+1}M_{21}=$ **−2**
+
+@2 2|F23|Find the inverse of $\begin{bmatrix}2&0&0\\0&1&0\\0&0&-1\end{bmatrix}$ by elementary row operations.
+$AA^{-1}=I$. Apply $R_1\to\dfrac12R_1$ and $R_3\to-R_3$:
+**$A^{-1}=\begin{bmatrix}\frac12&0&0\\0&1&0\\0&0&-1\end{bmatrix}$**
+
+@2 2|M22|Find the cofactors of the elements of $\begin{bmatrix}-1&2\\-3&4\end{bmatrix}$.
+$A_{11}=(-1)^{2}(4)=4,\quad A_{12}=(-1)^{3}(-3)=3$
+$A_{21}=(-1)^{3}(2)=-2,\quad A_{22}=(-1)^{4}(-1)=-1$
+**4, 3, −2, −1**
+
+@2 2|J25|Find the cofactors of the elements of $\begin{bmatrix}2&-3\\3&5\end{bmatrix}$.
+$A_{11}=5,\quad A_{12}=-3,\quad A_{21}=-(-3)=3,\quad A_{22}=2$
+**5, −3, 3, 2**
+
+@3 3||If $A=\begin{bmatrix}3&1\\-1&2\end{bmatrix}$, show that $A^2-5A+7I=O$. Hence find $A^{-1}$.
+$A^2=\begin{bmatrix}8&5\\-5&3\end{bmatrix},\;5A=\begin{bmatrix}15&5\\-5&10\end{bmatrix}$
+$A^2-5A+7I=\begin{bmatrix}8-15+7&5-5\\-5+5&3-10+7\end{bmatrix}=O$
+Multiply by $A^{-1}$: $A-5I+7A^{-1}=O$, so $A^{-1}=\dfrac17(5I-A)$
+**$A^{-1}=\dfrac17\begin{bmatrix}2&-1\\1&3\end{bmatrix}$**
+
+@3 4|F23,F26|For $A=\begin{bmatrix}1&2\\3&4\end{bmatrix}$, verify that $A(\text{adj}\,A)=(\text{adj}\,A)A=|A|I$.
+$|A|=4-6=-2$ and adj A $=\begin{bmatrix}4&-2\\-3&1\end{bmatrix}$
+$A(\text{adj}\,A)=\begin{bmatrix}1&2\\3&4\end{bmatrix}\begin{bmatrix}4&-2\\-3&1\end{bmatrix}=\begin{bmatrix}-2&0\\0&-2\end{bmatrix}$
+$(\text{adj}\,A)A=\begin{bmatrix}4&-2\\-3&1\end{bmatrix}\begin{bmatrix}1&2\\3&4\end{bmatrix}=\begin{bmatrix}-2&0\\0&-2\end{bmatrix}$
+$|A|I=-2\begin{bmatrix}1&0\\0&1\end{bmatrix}=\begin{bmatrix}-2&0\\0&-2\end{bmatrix}$. All three are equal. Hence verified.
+
+@4 4|F24|Solve by the method of reduction: $x+y+z=6,\;y+3z=11,\;x+z=2y$.
+$\begin{bmatrix}1&1&1\\0&1&3\\1&-2&1\end{bmatrix}\begin{bmatrix}x\\y\\z\end{bmatrix}=\begin{bmatrix}6\\11\\0\end{bmatrix}$
+$R_3\to R_3-R_1$: $\begin{bmatrix}1&1&1\\0&1&3\\0&-3&0\end{bmatrix}\begin{bmatrix}x\\y\\z\end{bmatrix}=\begin{bmatrix}6\\11\\-6\end{bmatrix}$
+$R_3\to R_3+3R_2$: $\begin{bmatrix}1&1&1\\0&1&3\\0&0&9\end{bmatrix}\begin{bmatrix}x\\y\\z\end{bmatrix}=\begin{bmatrix}6\\11\\27\end{bmatrix}$
+$9z=27\Rightarrow z=3$; $y+9=11\Rightarrow y=2$; $x+2+3=6\Rightarrow x=1$
+**$x=1,\;y=2,\;z=3$**
+
+@4 4|J24|Find the inverse of $A=\begin{bmatrix}2&-1&1\\-1&2&-1\\1&-1&2\end{bmatrix}$ by the adjoint method.
+$|A|=2(4-1)+1(-2+1)+1(1-2)=6-1-1=4\ne0$
+Cofactors: $A_{11}=3,A_{12}=1,A_{13}=-1;\;A_{21}=1,A_{22}=3,A_{23}=1;\;A_{31}=-1,A_{32}=1,A_{33}=3$
+adj A $=\begin{bmatrix}3&1&-1\\1&3&1\\-1&1&3\end{bmatrix}$
+**$A^{-1}=\dfrac14\begin{bmatrix}3&1&-1\\1&3&1\\-1&1&3\end{bmatrix}$**
+
+@4 4|F25|Find the inverse of $\begin{bmatrix}\cos\theta&-\sin\theta&0\\\sin\theta&\cos\theta&0\\0&0&1\end{bmatrix}$ by elementary row transformations.
+$|A|=1\ne0$, so $A^{-1}$ exists. Start from $AA^{-1}=I$.
+$R_1\to\cos\theta R_1+\sin\theta R_2$: $\begin{bmatrix}1&0&0\\\sin\theta&\cos\theta&0\\0&0&1\end{bmatrix}A^{-1}=\begin{bmatrix}\cos\theta&\sin\theta&0\\0&1&0\\0&0&1\end{bmatrix}$
+$R_2\to R_2-\sin\theta R_1$: $\begin{bmatrix}1&0&0\\0&\cos\theta&0\\0&0&1\end{bmatrix}A^{-1}=\begin{bmatrix}\cos\theta&\sin\theta&0\\-\sin\theta\cos\theta&\cos^2\theta&0\\0&0&1\end{bmatrix}$
+$R_2\to\dfrac1{\cos\theta}R_2$ ($\cos\theta\ne0$):
+**$A^{-1}=\begin{bmatrix}\cos\theta&\sin\theta&0\\-\sin\theta&\cos\theta&0\\0&0&1\end{bmatrix}$**
+
+@4 4|M22|Solve by the inversion method: $x-y+z=4,\;2x+y-3z=0,\;x+y+z=2$.
+$A=\begin{bmatrix}1&-1&1\\2&1&-3\\1&1&1\end{bmatrix}$, $|A|=1(1+3)+1(2+3)+1(2-1)=10\ne0$
+adj A $=\begin{bmatrix}4&2&2\\-5&0&5\\1&-2&3\end{bmatrix}$
+$X=A^{-1}B=\dfrac1{10}\begin{bmatrix}4&2&2\\-5&0&5\\1&-2&3\end{bmatrix}\begin{bmatrix}4\\0\\2\end{bmatrix}=\dfrac1{10}\begin{bmatrix}20\\-10\\10\end{bmatrix}$
+**$x=2,\;y=-1,\;z=1$**
+
+@4 4|J25|The sum of three numbers is 2. If twice the second number is added to the sum of the first and third, we get 0. If five times the first is added to twice the sum of the second and third, we get 7. Find the numbers by the matrix method.
+Let the numbers be $x,y,z$: $x+y+z=2,\;x+2y+z=0,\;5x+2y+2z=7$.
+$$\begin{bmatrix}1&1&1\\1&2&1\\5&2&2\end{bmatrix}\begin{bmatrix}x\\y\\z\end{bmatrix}=\begin{bmatrix}2\\0\\7\end{bmatrix}$$
+$R_2\to R_2-R_1,\;R_3\to R_3-5R_1$:
+$$\begin{bmatrix}1&1&1\\0&1&0\\0&-3&-3\end{bmatrix}\begin{bmatrix}x\\y\\z\end{bmatrix}=\begin{bmatrix}2\\-2\\-3\end{bmatrix}$$
+So $y=-2$. From $-3y-3z=-3$, $z=1-y=3$. From $x+y+z=2$, $x=1$.
+**The numbers are 1, −2 and 3.**
+
+@4 4|J23|Solve by the inversion method: $x-y+z=4,\;2x+y-3z=2,\;x+y+z=2$.
+$A=\begin{bmatrix}1&-1&1\\2&1&-3\\1&1&1\end{bmatrix},\quad|A|=1(1+3)+1(2+3)+1(2-1)=10$
+$$A^{-1}=\frac1{10}\begin{bmatrix}4&2&2\\-5&0&5\\1&-2&3\end{bmatrix}$$
+$$X=A^{-1}B=\frac1{10}\begin{bmatrix}16+4+4\\-20+0+10\\4-4+6\end{bmatrix}=\begin{bmatrix}12/5\\-1\\3/5\end{bmatrix}$$
+**$x=\dfrac{12}5,\;y=-1,\;z=\dfrac35$**
+
+@4 4||The cost of 4 pencils, 3 pens and 2 books is ₹150. The cost of 1 pencil, 2 pens and 3 books is ₹125. The cost of 6 pencils, 2 pens and 3 books is ₹175. Find the cost of each by matrices.
+Let the costs be $x,y,z$: $4x+3y+2z=150,\;x+2y+3z=125,\;6x+2y+3z=175$.
+Take the second equation first and reduce, $R_2\to R_2-4R_1,\;R_3\to R_3-6R_1$:
+$$\begin{bmatrix}1&2&3\\0&-5&-10\\0&-10&-15\end{bmatrix}\begin{bmatrix}x\\y\\z\end{bmatrix}=\begin{bmatrix}125\\-350\\-575\end{bmatrix}$$
+$R_3\to R_3-2R_2$: $5z=125$, so $z=25$.
+$-5y-250=-350$, so $y=20$. Then $x=125-40-75=10$.
+**Pencil ₹10, pen ₹20, book ₹25**

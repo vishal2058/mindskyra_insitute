@@ -1,0 +1,101 @@
+@1 2|F26|Evaluate $\displaystyle\int_1^2\frac{e^{1/x}}{x^2}\,dx$.
+Put $\dfrac1x=t$, so $-\dfrac{dx}{x^2}=dt$. $I=\displaystyle\int_{1/2}^1e^t\,dt=e-\sqrt e$
+**$\sqrt e(\sqrt e-1)$**
+
+@1 2|F24|Evaluate $\displaystyle\int_{-\pi/4}^{\pi/4}x^3\sin^4x\,dx$.
+$f(-x)=(-x)^3\sin^4(-x)=-f(x)$, so $f$ is an odd function.
+**0**
+
+@2 2|F25|Evaluate $\displaystyle\int_{-\pi/4}^{\pi/4}\frac{1}{1-\sin x}\,dx$.
+$=\displaystyle\int_{-\pi/4}^{\pi/4}\frac{1+\sin x}{\cos^2x}dx=\int_{-\pi/4}^{\pi/4}(\sec^2x+\sec x\tan x)\,dx$
+$=\big[\tan x+\sec x\big]_{-\pi/4}^{\pi/4}=(1+\sqrt2)-(-1+\sqrt2)$
+**2**
+
+@2 2|F23|Evaluate $\displaystyle\int_0^{\pi/2}\sqrt{1-\cos4x}\,dx$.
+$1-\cos4x=2\sin^22x$, and $\sin2x\ge0$ on $\left[0,\frac\pi2\right]$.
+$I=\sqrt2\displaystyle\int_0^{\pi/2}\sin2x\,dx=\sqrt2\left[-\frac{\cos2x}2\right]_0^{\pi/2}=\sqrt2\times1$
+**$\sqrt2$**
+
+@2 2|J24|Evaluate $\displaystyle\int_0^{\pi/4}\sqrt{1+\sin2x}\,dx$.
+$1+\sin2x=(\sin x+\cos x)^2$
+$I=\displaystyle\int_0^{\pi/4}(\sin x+\cos x)dx=\big[-\cos x+\sin x\big]_0^{\pi/4}=0-(-1)$
+**1**
+
+@2 2|F24|Evaluate $\displaystyle\int_0^{\pi/2}\cos^2x\,dx$.
+$=\dfrac12\displaystyle\int_0^{\pi/2}(1+\cos2x)dx=\frac12\left[x+\frac{\sin2x}2\right]_0^{\pi/2}$
+**$\dfrac\pi4$**
+
+@2 2|J23|Evaluate $\displaystyle\int_{\pi/6}^{\pi/3}\cos x\,dx$.
+$=\big[\sin x\big]_{\pi/6}^{\pi/3}=\dfrac{\sqrt3}2-\dfrac12$
+**$\dfrac{\sqrt3-1}2$**
+
+@2 2|M22|Evaluate $\displaystyle\int_0^{\pi/4}\sec^4x\,dx$.
+$=\displaystyle\int_0^{\pi/4}(1+\tan^2x)\sec^2x\,dx$. Put $\tan x=t$.
+$=\displaystyle\int_0^1(1+t^2)\,dt=\left[t+\frac{t^3}3\right]_0^1$
+**$\dfrac43$**
+
+@2 2|J25|Evaluate $\displaystyle\int_0^{-1}e^{-x}\,dx$.
+$=\left[-e^{-x}\right]_0^{-1}=-e^1+e^0$
+**$1-e$**
+
+@3 4|F26|Prove that $\displaystyle\int_a^bf(x)\,dx=\int_a^bf(a+b-x)\,dx$. Hence evaluate $\displaystyle\int_{\pi/6}^{\pi/3}\sin^2x\,dx$.
+**Proof:** put $x=a+b-t$, so $dx=-dt$. When $x=a$, $t=b$, and when $x=b$, $t=a$.
+$\displaystyle\int_a^bf(x)dx=-\int_b^af(a+b-t)dt=\int_a^bf(a+b-t)dt=\int_a^bf(a+b-x)dx$
+**Evaluation:** let $I=\displaystyle\int_{\pi/6}^{\pi/3}\sin^2x\,dx$. Here $a+b=\dfrac\pi2$, so $I=\displaystyle\int_{\pi/6}^{\pi/3}\cos^2x\,dx$.
+Adding, $2I=\displaystyle\int_{\pi/6}^{\pi/3}1\,dx=\dfrac\pi3-\dfrac\pi6=\dfrac\pi6$
+**$I=\dfrac\pi{12}$**
+
+@3 4|F23,F24|Prove that $\displaystyle\int_0^{2a}f(x)\,dx=\int_0^af(x)\,dx+\int_0^af(2a-x)\,dx$. Hence evaluate $\displaystyle\int_0^\pi\sin^2x\,dx$ using $\displaystyle\int_0^{\pi/2}\sin^2x\,dx=\frac\pi4$.
+**Proof:** $\displaystyle\int_0^{2a}f(x)dx=\int_0^af(x)dx+\int_a^{2a}f(x)dx$
+In the second integral put $x=2a-t$, so $dx=-dt$. When $x=a$, $t=a$, and when $x=2a$, $t=0$.
+$\displaystyle\int_a^{2a}f(x)dx=-\int_a^0f(2a-t)dt=\int_0^af(2a-t)dt=\int_0^af(2a-x)dx$
+Hence the result.
+**Evaluation:** with $2a=\pi$, $\sin^2(\pi-x)=\sin^2x$, so $\displaystyle\int_0^\pi\sin^2x\,dx=2\int_0^{\pi/2}\sin^2x\,dx=2\cdot\frac\pi4=$ **$\dfrac\pi2$**
+
+@3 4|J24|Prove that $\displaystyle\int_{-a}^af(x)\,dx=2\int_0^af(x)\,dx$ if $f$ is even, and $=0$ if $f$ is odd. Hence find $\displaystyle\int_{-1}^1\tan^{-1}x\,dx$.
+$\displaystyle\int_{-a}^af(x)dx=\int_{-a}^0f(x)dx+\int_0^af(x)dx$
+In the first integral put $x=-t$: $\displaystyle\int_{-a}^0f(x)dx=-\int_a^0f(-t)dt=\int_0^af(-x)dx$
+$\therefore\displaystyle\int_{-a}^af(x)dx=\int_0^a[f(-x)+f(x)]dx$
+**Even:** $f(-x)=f(x)$, so the integral is $2\displaystyle\int_0^af(x)dx$. **Odd:** $f(-x)=-f(x)$, so it is 0.
+$\tan^{-1}(-x)=-\tan^{-1}x$ is odd, so **$\displaystyle\int_{-1}^1\tan^{-1}x\,dx=0$**
+
+@3 4|F25|Prove that $\displaystyle\int_a^bf(x)\,dx=\int_a^bf(a+b-x)\,dx$. Hence evaluate $\displaystyle\int_0^3\frac{\sqrt x}{\sqrt x+\sqrt{3-x}}\,dx$.
+**Proof:** put $x=a+b-t$, so $dx=-dt$. When $x=a$, $t=b$; when $x=b$, $t=a$.
+$\displaystyle\int_a^bf(x)dx=-\int_b^af(a+b-t)dt=\int_a^bf(a+b-t)dt=\int_a^bf(a+b-x)dx$
+**Evaluation:** $I=\displaystyle\int_0^3\frac{\sqrt x}{\sqrt x+\sqrt{3-x}}dx$. By the property, $I=\displaystyle\int_0^3\frac{\sqrt{3-x}}{\sqrt{3-x}+\sqrt x}dx$
+Adding, $2I=\displaystyle\int_0^31\,dx=3$
+**$I=\dfrac32$**
+
+@3 4|M22|Show that $\displaystyle\int_0^{\pi/4}\log(1+\tan x)\,dx=\frac\pi8\log2$.
+Let $I=\displaystyle\int_0^{\pi/4}\log(1+\tan x)\,dx$. Use $\displaystyle\int_0^af(x)\,dx=\int_0^af(a-x)\,dx$.
+$I=\displaystyle\int_0^{\pi/4}\log\left[1+\tan\left(\frac\pi4-x\right)\right]dx=\int_0^{\pi/4}\log\left[1+\frac{1-\tan x}{1+\tan x}\right]dx$
+$=\displaystyle\int_0^{\pi/4}\log\left(\frac2{1+\tan x}\right)dx=\int_0^{\pi/4}\log2\,dx-I$
+$2I=\dfrac\pi4\log2$
+$\therefore\;I=\dfrac\pi8\log2$. Hence proved.
+
+@4 3||Evaluate $\displaystyle\int_0^{\pi/2}\frac{\sin x}{\sin x+\cos x}\,dx$.
+Let $I$ be the integral. Replace $x$ by $\dfrac\pi2-x$: $I=\displaystyle\int_0^{\pi/2}\frac{\cos x}{\cos x+\sin x}\,dx$
+Adding, $2I=\displaystyle\int_0^{\pi/2}1\,dx=\frac\pi2$
+**$I=\dfrac\pi4$**
+
+@4 3||Evaluate $\displaystyle\int_{-a}^a\frac{x+x^3}{16-x^2}\,dx$, where $0<a<4$.
+$f(-x)=\dfrac{-x-x^3}{16-x^2}=-f(x)$, so $f$ is an odd function.
+**0**
+
+@4 4|J25|Evaluate $\displaystyle\int_0^{1/2}\frac{dx}{(1-2x^2)\sqrt{1-x^2}}$.
+Put $x=\sin\theta,\;dx=\cos\theta\,d\theta$. When $x=0$, $\theta=0$; when $x=\dfrac12$, $\theta=\dfrac\pi6$.
+$I=\displaystyle\int_0^{\pi/6}\frac{\cos\theta\,d\theta}{(1-2\sin^2\theta)\cos\theta}=\int_0^{\pi/6}\sec2\theta\,d\theta$
+$=\dfrac12\big[\log|\sec2\theta+\tan2\theta|\big]_0^{\pi/6}=\dfrac12\left[\log(2+\sqrt3)-\log1\right]$
+**$\dfrac12\log(2+\sqrt3)$**
+
+@4 4|J23|Evaluate $\displaystyle\int_0^{\pi/2}\cos^3x\,dx$.
+$=\displaystyle\int_0^{\pi/2}(1-\sin^2x)\cos x\,dx$. Put $\sin x=t$, so $\cos x\,dx=dt$.
+When $x=0,\;t=0$, and when $x=\dfrac\pi2,\;t=1$.
+$=\displaystyle\int_0^1(1-t^2)\,dt=\left[t-\frac{t^3}3\right]_0^1$
+**$\dfrac23$**
+
+@4 4||Evaluate $\displaystyle\int_0^\pi\frac{x\sin x}{1+\cos^2x}\,dx$.
+Let $I$ be the integral. Replace $x$ by $\pi-x$: $I=\displaystyle\int_0^\pi\frac{(\pi-x)\sin x}{1+\cos^2x}\,dx$
+Adding, $2I=\pi\displaystyle\int_0^\pi\frac{\sin x}{1+\cos^2x}\,dx$. Put $\cos x=t$.
+$2I=\pi\displaystyle\int_{-1}^1\frac{dt}{1+t^2}=\pi\left[\tan^{-1}t\right]_{-1}^1=\pi\cdot\frac\pi2$
+**$I=\dfrac{\pi^2}4$**

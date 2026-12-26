@@ -1,0 +1,115 @@
+@1 2|F26|What is the converse of the contrapositive of $\sim p\to q$?
+The contrapositive is $\sim q\to p$. Its converse is **$p\to\;\sim q$**
+
+@1 2|M22|Write the negation of $p\wedge(q\to r)$.
+$\sim[p\wedge(q\to r)]\equiv\;\sim p\vee\sim(q\to r)\equiv\;\sim p\vee(q\wedge\sim r)$
+This is the same as **$p\to(q\wedge\sim r)$**
+
+@1 2|F23|If $p\wedge q$ is false and $p\to q$ is false, find the truth values of $p$ and $q$.
+$p\to q$ is false only when $p$ is true and $q$ is false. Then $p\wedge q$ is also false.
+**$p$ is T and $q$ is F**
+
+@1 2|J23|Write the dual of $p\wedge\sim q$ and express it as an implication.
+Replace $\wedge$ by $\vee$: the dual is $p\vee\sim q$.
+$p\vee\sim q\equiv\;\sim p\to\;\sim q$, so the answer is **$\sim p\to\;\sim q$**
+
+@1 2|F24|Write the dual of $t\vee(p\vee q)$, where $t$ is a tautology.
+Interchange $\vee$ and $\wedge$, and replace $t$ by the contradiction $c$.
+**$c\wedge(p\wedge q)$**
+
+@1 2|F25|Let $A=\{1,2,3,4,5\}$. Which statement is false: (a) $\exists\,x\in A$ with $x+3=8$, (b) $\exists\,x\in A$ with $x+2<9$, (c) $\forall\,x\in A,\;x+6\ge9$, (d) $\exists\,x\in A$ with $x+6<10$?
+For $x=1$, $x+6=7$, which is less than 9. So "for all" fails.
+**(c) is false**
+
+@1 2|J25|Write the inverse of $(p\vee q)\to(p\wedge q)$.
+The inverse of $A\to B$ is $\sim A\to\;\sim B$. Use De Morgan's laws.
+**$(\sim p\wedge\sim q)\to(\sim p\vee\sim q)$**
+
+@1 1|F25|Write the negation of the statement: $\exists\,n\in N$ such that $n+8>11$.
+**$\forall\,n\in N,\;n+8\le11$**
+
+@1 1|F26|Write the dual of $(p\vee q)\vee r\equiv p\vee(q\vee r)$.
+**$(p\wedge q)\wedge r\equiv p\wedge(q\wedge r)$**
+
+@1 1|F24,J23|Write symbolically: "Nagpur is in Maharashtra and Chennai is in Tamil Nadu."
+Let $p$: Nagpur is in Maharashtra, and $q$: Chennai is in Tamil Nadu.
+**$p\wedge q$**
+
+@1 1|J23|Write symbolically: "If $\triangle ABC$ is right-angled at B, then $m\angle A+m\angle C=90°$."
+Let $p$: $\triangle ABC$ is right-angled at B, and $q$: $m\angle A+m\angle C=90°$.
+**$p\to q$**
+
+@2 2|F25|Using a truth table, show that $p\leftrightarrow q\equiv(p\wedge q)\vee(\sim p\wedge\sim q)$.
+[[tt:pq;p^q;p&q;~p&~q;(p&q)|(~p&~q)]]
+The entries in columns 3 and 6 are identical, so the statements are logically equivalent.
+
+@2 2|J25|Using a truth table, show that $\sim p\wedge q\equiv(p\vee q)\wedge\sim p$.
+[[tt:pq;~p;~p&q;p|q;(p|q)&~p]]
+Columns 4 and 6 are identical. Hence proved.
+
+@2 2|F23|Write the converse, inverse and contrapositive of: "If $x<y$ then $x^2<y^2$" ($x,y$ are real numbers).
+**Converse:** if $x^2<y^2$ then $x<y$.
+**Inverse:** if $x\ge y$ then $x^2\ge y^2$.
+**Contrapositive:** if $x^2\ge y^2$ then $x\ge y$.
+
+@2 2|J24|If $p$ and $q$ are true and $r$ and $s$ are false, find the truth value of $(q\wedge r)\vee(\sim p\wedge s)$.
+$(T\wedge F)\vee(\sim T\wedge F)=F\vee(F\wedge F)=F\vee F$
+**F (false)**
+
+@2 2||Write (i) the negation and (ii) the dual of $(p\vee\sim q)\wedge r$.
+**(i)** $\sim[(p\vee\sim q)\wedge r]\equiv\;$**$(\sim p\wedge q)\vee\sim r$**
+**(ii)** **$(p\wedge\sim q)\vee r$**
+
+@2 2|F26|Construct the switching circuit of $(\sim p\wedge q)\vee(p\wedge\sim r)$.
+Let $p$, $q$, $r$ be the statements that switches $S_1,S_2,S_3$ are closed. $S_1'$ and $S_3'$ are the opposite switches.
+$\wedge$ means series and $\vee$ means parallel.
+[[ckt:S₁′,S₂;S₁,S₃′]]
+
+@2 2|M22|Using a truth table, verify that $(p\wedge q)\vee\sim q\equiv p\vee\sim q$.
+[[tt:pq;~q;p&q;(p&q)|~q;p|~q]]
+The last two columns are identical, so the statements are logically equivalent.
+
+@2 2|J24|Using a truth table, show that $p\to(q\to p)$ is a tautology.
+[[tt:pq;q>>p;p>>(q>>p)]]
+All entries in the last column are T. So it is a **tautology**.
+
+@2 2||Write the negation of: "If it rains, then the match will be cancelled."
+$\sim(p\to q)\equiv p\wedge\sim q$
+**It rains and the match will not be cancelled.**
+
+@3 3|F26|Using a truth table, examine whether $(p\wedge q)\wedge(\sim p\vee\sim q)$ is a tautology, a contradiction or a contingency.
+[[tt:pq;p&q;~p|~q;(p&q)&(~p|~q)]]
+All the entries in the last column are F. The statement pattern is a **contradiction**.
+
+@3 3|F24|Construct the truth table for $[(p\to q)\wedge q]\to p$ and state whether it is a tautology, contradiction or contingency.
+[[tt:pq;p>>q;(p>>q)&q;((p>>q)&q)>>p]]
+The last column has both T and F. The statement pattern is a **contingency**.
+
+@3 3||Using a truth table, prove that $p\to q\equiv\;\sim q\to\;\sim p$, and state the name of the statement on the right-hand side.
+[[tt:pq;~p;~q;p>>q;~q>>~p]]
+The last two columns are identical, so the statements are logically equivalent. $\sim q\to\sim p$ is the **contrapositive** of $p\to q$.
+
+@3 3|J23|Prepare the truth table of $(p\to q)\wedge[(q\to r)\to(p\to r)]$ and interpret the result.
+[[tt:pqr;p>>q;q>>r;p>>r;(q>>r)>>(p>>r);(p>>q)&((q>>r)>>(p>>r))]]
+The last column has both T and F, so the statement pattern is a **contingency**. It is identical to the column of $p\to q$, so the pattern is equivalent to $p\to q$.
+
+@3 3||Express the circuit in symbolic form, prepare its switching table and interpret it: switch $S_1$ is in series with $S_1'$, and this pair is in parallel with $S_2$.
+[[ckt:S₁,S₁′;S₂]]
+Symbolic form: $(p\wedge\sim p)\vee q$
+[[tt:pq;~p;p&~p;(p&~p)|q]]
+The last column is the same as the column of $q$. **The lamp glows only when $S_2$ is closed**, whatever the position of $S_1$.
+
+@3 4|M22|Without using a truth table, prove that $(p\wedge q)\vee(\sim p\wedge q)\vee(p\wedge\sim q)\equiv p\vee q$.
+L.H.S. $\equiv[(p\vee\sim p)\wedge q]\vee(p\wedge\sim q)\quad$ (distributive law)
+$\equiv(T\wedge q)\vee(p\wedge\sim q)\quad$ (complement law)
+$\equiv q\vee(p\wedge\sim q)\quad$ (identity law)
+$\equiv(q\vee p)\wedge(q\vee\sim q)\quad$ (distributive law)
+$\equiv(q\vee p)\wedge T\equiv p\vee q=$ R.H.S.
+
+@4 4||Write the symbolic form of the circuit in which the series pair $S_1,S_2$ is in parallel with the series pair $S_1',S_2$. Simplify it and draw the simpler circuit.
+[[ckt:S₁,S₂;S₁′,S₂]]
+Symbolic form: $(p\wedge q)\vee(\sim p\wedge q)$
+$\equiv(p\vee\sim p)\wedge q\quad$ (distributive law)
+$\equiv t\wedge q\equiv q\quad$ (complement law, identity law)
+Only the switch $S_2$ is needed. The current flows whenever $S_2$ is closed.
+[[ckt:S₂]]

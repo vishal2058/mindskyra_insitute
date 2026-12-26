@@ -1,0 +1,136 @@
+@1 2|F24|Find the integrating factor of $x\dfrac{dy}{dx}+2y=x^2\log x$.
+Divide by $x$: $\dfrac{dy}{dx}+\dfrac2xy=x\log x$. I.F. $=e^{\int\frac2xdx}=e^{2\log x}$
+**$x^2$**
+
+@1 2|J24|Verify that $y=c^2+\dfrac cx$ is a solution of $x^4\left(\dfrac{dy}{dx}\right)^2-x\dfrac{dy}{dx}-y=0$.
+$\dfrac{dy}{dx}=-\dfrac c{x^2}$
+L.H.S. $=x^4\cdot\dfrac{c^2}{x^4}+\dfrac cx-c^2-\dfrac cx=0$. **Verified.**
+
+@1 2|F23|Solve $\dfrac{dx}{dt}=\dfrac{x\log x}t$.
+$\displaystyle\int\frac{dx}{x\log x}=\int\frac{dt}t\Rightarrow\log|\log x|=\log|t|+\log c$
+$\log x=ct$
+**$x=e^{ct}$**
+
+@1 2|J25|Solve $\sec^2x\tan y\,dx+\sec^2y\tan x\,dy=0$.
+$\displaystyle\int\frac{\sec^2x}{\tan x}dx+\int\frac{\sec^2y}{\tan y}dy=0\Rightarrow\log|\tan x|+\log|\tan y|=\log c$
+**$\tan x\cdot\tan y=c$**
+
+@1 1|F26|Write the degree of $\left(\dfrac{d^2y}{dx^2}\right)^2+3\dfrac{d^2y}{dx^2}+3x\dfrac{dy}{dx}+5y=0$.
+**2** (the highest derivative is $\frac{d^2y}{dx^2}$ and its highest power is 2)
+
+@1 1|J23,J24|Write the integrating factor of $\dfrac{dy}{dx}+y=e^{-x}$.
+$P=1$, so I.F. $=e^{\int1\,dx}=$ **$e^x$**
+
+@1 1|F25|State the order of the differential equation $\sqrt{1+\left(\dfrac{dy}{dx}\right)^2}=\left(\dfrac{d^2y}{dx^2}\right)^{3/2}$.
+**2**
+
+@1 1|F23|State the degree of the differential equation $e^{\frac{dy}{dx}}+\dfrac{dy}{dx}=x$.
+**Not defined**, because the equation is not a polynomial in $\dfrac{dy}{dx}$.
+
+@1 1|M22|State the degree of the differential equation $\left(\dfrac{d^3y}{dx^3}\right)^2+3\dfrac{d^2y}{dx^2}+3x\dfrac{dy}{dx}+5y=0$.
+The highest derivative is $\dfrac{d^3y}{dx^3}$ and its power is 2.
+**2**
+
+@1 1|F24|A particle moves along the X axis. Its acceleration at time $t$ is proportional to its velocity at that time. Write the differential equation of its motion.
+**$\dfrac{d^2x}{dt^2}=k\dfrac{dx}{dt}$**, where $k$ is a constant
+
+@2 2|J23|Form the differential equation of $y^2=4ax$ by eliminating the arbitrary constant $a$.
+Differentiating, $2y\dfrac{dy}{dx}=4a$. Substituting in $y^2=(4a)x$, $y^2=2xy\dfrac{dy}{dx}$
+**$2x\dfrac{dy}{dx}=y$**
+
+@2 2|M22,J23|Solve $y\dfrac{dy}{dx}+x=0$. Which family of curves does the solution represent?
+$\displaystyle\int y\,dy+\int x\,dx=0\Rightarrow\frac{y^2}2+\frac{x^2}2=c_1$
+**$x^2+y^2=c$**, a family of **circles** with centre at the origin
+
+@2 2|M22|Form the differential equation of all lines whose X-intercept is 3.
+The lines are $y=m(x-3)$, so $\dfrac{dy}{dx}=m$.
+**$y=(x-3)\dfrac{dy}{dx}$**
+
+@2 2|F23|Solve $\cos x\cos y\,dy-\sin x\sin y\,dx=0$.
+$\displaystyle\int\cot y\,dy=\int\tan x\,dx\Rightarrow\log|\sin y|=\log|\sec x|+\log c$
+**$\sin y\cos x=c$**
+
+@2 2|F24|Solve $1+\dfrac{dy}{dx}=\text{cosec}(x+y)$ by putting $x+y=u$.
+$1+\dfrac{dy}{dx}=\dfrac{du}{dx}$, so $\dfrac{du}{dx}=\text{cosec}\,u$
+$\displaystyle\int\sin u\,du=\int dx\Rightarrow-\cos u=x+c_1$
+**$x+\cos(x+y)=c$**
+
+@2 2|J24|Find the particular solution of $r\dfrac{dr}{d\theta}+\cos\theta=5$, given $r=\sqrt2$ when $\theta=0$.
+$\displaystyle\int r\,dr=\int(5-\cos\theta)\,d\theta\Rightarrow\frac{r^2}2=5\theta-\sin\theta+c$
+At $\theta=0,\;r=\sqrt2$: $c=1$
+**$r^2=10\theta-2\sin\theta+2$**
+
+@4 3|F26|Solve $3e^x\tan y\,dx+(1+e^x)\sec^2y\,dy=0$.
+Separating the variables, $\dfrac{3e^x}{1+e^x}dx+\dfrac{\sec^2y}{\tan y}dy=0$
+Integrating, $3\log|1+e^x|+\log|\tan y|=\log c$
+**$(1+e^x)^3\tan y=c$**
+
+@4 3|F25|Solve $x\dfrac{dy}{dx}=x\tan\left(\dfrac yx\right)+y$.
+$\dfrac{dy}{dx}=\tan\dfrac yx+\dfrac yx$. Put $y=vx$: $v+x\dfrac{dv}{dx}=\tan v+v$
+$\cot v\,dv=\dfrac{dx}x\Rightarrow\log|\sin v|=\log|x|+\log c$
+**$\sin\left(\dfrac yx\right)=cx$**
+
+@4 3|J23|Solve $\dfrac{dy}{dx}=(4x+y+1)^2$.
+Put $4x+y+1=u$, so $4+\dfrac{dy}{dx}=\dfrac{du}{dx}$ and $\dfrac{du}{dx}=u^2+4$.
+$\displaystyle\int\frac{du}{u^2+2^2}=\int dx\Rightarrow\frac12\tan^{-1}\frac u2=x+c$
+**$\tan^{-1}\left(\dfrac{4x+y+1}2\right)=2x+c_1$**
+
+@4 3|J24|Solve $dr+(2r\cot\theta+\sin2\theta)\,d\theta=0$.
+$\dfrac{dr}{d\theta}+(2\cot\theta)r=-\sin2\theta$. I.F. $=e^{\int2\cot\theta\,d\theta}=e^{2\log\sin\theta}=\sin^2\theta$
+$r\sin^2\theta=-\displaystyle\int\sin2\theta\sin^2\theta\,d\theta=-2\int\sin^3\theta\cos\theta\,d\theta$
+**$r\sin^2\theta+\dfrac{\sin^4\theta}2=c$**
+
+@4 3|J25|Solve $\dfrac{dy}{dx}+\dfrac yx=x^3-3$.
+I.F. $=e^{\int\frac1xdx}=x$
+$xy=\displaystyle\int x(x^3-3)dx=\int(x^4-3x)dx$
+**$xy=\dfrac{x^5}5-\dfrac{3x^2}2+c$**
+
+@4 3|M22|Solve $x+y\dfrac{dy}{dx}=\sec(x^2+y^2)$.
+Put $x^2+y^2=u$. Then $x+y\dfrac{dy}{dx}=\dfrac12\dfrac{du}{dx}$
+$\dfrac12\dfrac{du}{dx}=\sec u\Rightarrow\displaystyle\int\cos u\,du=2\int dx$
+**$\sin(x^2+y^2)=2x+c$**
+
+@4 3|F23|Find the particular solution of $\dfrac{dy}{dx}=e^{2y}\cos x$, given $y=0$ when $x=\dfrac\pi6$.
+$\displaystyle\int e^{-2y}\,dy=\int\cos x\,dx\Rightarrow-\frac{e^{-2y}}2=\sin x+c$
+At $x=\dfrac\pi6,\;y=0$: $-\dfrac12=\dfrac12+c$, so $c=-1$
+$e^{-2y}=2-2\sin x$
+**$e^{2y}(2-2\sin x)=1$**
+
+@4 3|F24|Solve $x\dfrac{dy}{dx}-y+x\sin\left(\dfrac yx\right)=0$.
+Put $y=vx$: $\dfrac{dy}{dx}=v+x\dfrac{dv}{dx}$. The equation becomes $x\dfrac{dv}{dx}+\sin v=0$
+$\displaystyle\int\text{cosec}\,v\,dv+\int\frac{dx}x=0\Rightarrow\log|\text{cosec}\,v-\cot v|+\log|x|=\log c$
+**$x\left[\text{cosec}\left(\dfrac yx\right)-\cot\left(\dfrac yx\right)\right]=c$**
+
+@4 3|J25|Form the differential equation by eliminating $c_1$ and $c_2$ from $y=c_1\cos(\log x)+c_2\sin(\log x)$.
+$\dfrac{dy}{dx}=\dfrac{-c_1\sin(\log x)+c_2\cos(\log x)}x\Rightarrow x\dfrac{dy}{dx}=-c_1\sin(\log x)+c_2\cos(\log x)$
+Differentiating, $x\dfrac{d^2y}{dx^2}+\dfrac{dy}{dx}=-\dfrac{c_1\cos(\log x)+c_2\sin(\log x)}x=-\dfrac yx$
+**$x^2\dfrac{d^2y}{dx^2}+x\dfrac{dy}{dx}+y=0$**
+
+@4 4|F26|Solve the differential equation $x^2\dfrac{dy}{dx}=x^2+xy+y^2$.
+$\dfrac{dy}{dx}=1+\dfrac yx+\dfrac{y^2}{x^2}$. This is homogeneous. Put $y=vx$, so $\dfrac{dy}{dx}=v+x\dfrac{dv}{dx}$.
+$v+x\dfrac{dv}{dx}=1+v+v^2\Rightarrow\dfrac{dv}{1+v^2}=\dfrac{dx}x$
+Integrating, $\tan^{-1}v=\log|x|+c$
+**$\tan^{-1}\left(\dfrac yx\right)=\log|x|+c$**
+
+@4 4|F25|A body cools from 80°C to 50°C in 30 minutes in a room at 25°C. Find its temperature after 1 hour from the start.
+By Newton's law of cooling, $\dfrac{d\theta}{dt}=-k(\theta-25)\Rightarrow\theta-25=Ce^{-kt}$
+$t=0,\;\theta=80$: $C=55$. $\quad t=30,\;\theta=50$: $25=55e^{-30k}\Rightarrow e^{-30k}=\dfrac5{11}$
+At $t=60$: $\theta-25=55\left(\dfrac5{11}\right)^2=\dfrac{1375}{121}=11.36$
+**θ ≈ 36.36 °C**
+
+@4 4||The population of a town increases at a rate proportional to the population at that time. It grew from 40,000 to 60,000 in 40 years. Find the population after another 20 years. (Take $\sqrt{1.5}=1.2247$)
+$\dfrac{dP}{dt}=kP\Rightarrow P=P_0e^{kt}$, with $P_0=40000$
+At $t=40$: $e^{40k}=\dfrac{60000}{40000}=1.5$
+At $t=60$: $P=40000\,(e^{40k})^{3/2}=40000\times1.5\times1.2247$
+**About 73,482**
+
+@4 4||The rate of growth of bacteria is proportional to the number present. The number doubles in 1 hour. By what factor does it increase in $2\frac12$ hours? (Take $\sqrt2=1.414$)
+$\dfrac{dx}{dt}=kx\Rightarrow x=x_0e^{kt}$
+At $t=1$: $e^k=2$, so $x=x_0\,2^t$
+At $t=\dfrac52$: $x=x_0\,2^{5/2}=4\sqrt2\,x_0$
+**About 5.656 times**
+
+@4 4||Solve $\dfrac{dy}{dx}+y\tan x=\cos x$.
+This is linear with $P=\tan x$ and $Q=\cos x$. I.F. $=e^{\int\tan x\,dx}=e^{\log\sec x}=\sec x$
+$y\sec x=\displaystyle\int\cos x\sec x\,dx+c=\int1\,dx+c$
+**$y\sec x=x+c$**

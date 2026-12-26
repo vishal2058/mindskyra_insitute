@@ -1,0 +1,155 @@
+@1 2|F26,J24|If $\tan^{-1}(2x)+\tan^{-1}(3x)=\dfrac\pi4$, find $x$.
+$\dfrac{2x+3x}{1-6x^2}=1\Rightarrow6x^2+5x-1=0\Rightarrow(6x-1)(x+1)=0$
+$x=-1$ makes the left side negative, so it is rejected.
+**$x=\dfrac16$**
+
+@1 2|F23,M22|In $\triangle ABC$, if $c^2+a^2-b^2=ac$, find $\angle B$.
+$\cos B=\dfrac{c^2+a^2-b^2}{2ac}=\dfrac{ac}{2ac}=\dfrac12$
+**$\angle B=\dfrac\pi3$**
+
+@1 2|J24|Find the value of $\cos\left[\tan^{-1}\frac13+\tan^{-1}\frac12\right]$.
+$\tan^{-1}\frac13+\tan^{-1}\frac12=\tan^{-1}\left(\dfrac{\frac13+\frac12}{1-\frac16}\right)=\tan^{-1}1=\dfrac\pi4$
+**$\dfrac1{\sqrt2}$**
+
+@1 2|F25|In $\triangle ABC$, find the value of $(a+b)\cos C+(b+c)\cos A+(c+a)\cos B$.
+Group the terms: $(b\cos C+c\cos B)+(a\cos C+c\cos A)+(a\cos B+b\cos A)$
+By the projection rule this is **$a+b+c$**
+
+@1 2|J25|In $\triangle ABC$, if $a=2,\;b=3$ and $\sin A=\dfrac23$, find $\angle B$.
+$\dfrac a{\sin A}=\dfrac b{\sin B}\Rightarrow\sin B=\dfrac{3\times\frac23}{2}=1$
+**$\angle B=\dfrac\pi2$**
+
+@1 1|F26|Find the principal value of $\cos^{-1}\left(\frac12\right)+2\sin^{-1}\left(\frac12\right)$.
+$=\dfrac\pi3+2\cdot\dfrac\pi6=$ **$\dfrac{2\pi}3$**
+
+@1 1|J25|Write the general solution of $\tan\theta=0$.
+**$\theta=n\pi,\;n\in Z$**
+
+@1 1|J24|Find the principal value of $\sin^{-1}\left(\sin\dfrac{5\pi}3\right)$.
+$\sin\dfrac{5\pi}3=\sin\left(-\dfrac\pi3\right)$, so the value is **$-\dfrac\pi3$**
+
+@1 1|J23|State the domain of the inverse secant function.
+**$(-\infty,-1]\cup[1,\infty)$**, that is, $R-(-1,1)$
+
+@1 1|M22|Find the principal value of $\cot^{-1}\left(-\dfrac1{\sqrt3}\right)$.
+The principal value of $\cot^{-1}$ lies in $(0,\pi)$ and $\cot\dfrac{2\pi}3=-\dfrac1{\sqrt3}$.
+**$\dfrac{2\pi}3$**
+
+@2 2|F26|Find the general solution of $4\cos^2\theta=3$.
+$\cos^2\theta=\dfrac34=\cos^2\dfrac\pi6$
+**$\theta=n\pi\pm\dfrac\pi6,\;n\in Z$**
+
+@2 2|J25|Find the polar coordinates of the point whose Cartesian coordinates are $(-\sqrt2,-\sqrt2)$.
+$r=\sqrt{2+2}=2$. $\cos\theta=-\dfrac1{\sqrt2}$ and $\sin\theta=-\dfrac1{\sqrt2}$, so $\theta$ is in the third quadrant.
+**$\left(2,\dfrac{5\pi}4\right)$**
+
+@2 2|F26|In $\triangle ABC$, prove that $a(b\cos C-c\cos B)=b^2-c^2$.
+L.H.S. $=ab\cos C-ac\cos B=\dfrac{a^2+b^2-c^2}2-\dfrac{a^2+c^2-b^2}2$
+$=\dfrac{2b^2-2c^2}2=b^2-c^2=$ R.H.S.
+
+@2 2|F24|In $\triangle ABC$, if $a=18,\;b=24,\;c=30$, find $\sin\dfrac A2$.
+$s=36$. $\sin\dfrac A2=\sqrt{\dfrac{(s-b)(s-c)}{bc}}=\sqrt{\dfrac{12\times6}{24\times30}}=\sqrt{\dfrac1{10}}$
+**$\dfrac1{\sqrt{10}}$**
+
+@2 2|F25|Find the general solution of $\tan2\theta=1$.
+$\tan2\theta=\tan\dfrac\pi4\Rightarrow2\theta=n\pi+\dfrac\pi4$
+**$\theta=\dfrac{n\pi}2+\dfrac\pi8,\;n\in Z$**
+
+@2 2|F24,J23|Find the principal solutions of $\cos\theta=\dfrac12$.
+$\cos\theta$ is positive in the first and fourth quadrants. $\cos\dfrac\pi3=\dfrac12$ and $\cos\left(2\pi-\dfrac\pi3\right)=\dfrac12$.
+**$\theta=\dfrac\pi3,\;\dfrac{5\pi}3$**
+
+@2 2|M22|Find the principal solutions of $\cot\theta=0$.
+$\cot\theta=0\Rightarrow\cos\theta=0$, with $0\le\theta<2\pi$.
+**$\theta=\dfrac\pi2,\;\dfrac{3\pi}2$**
+
+@2 2|M22|Find the Cartesian coordinates of the point whose polar coordinates are $\left(\dfrac12,\dfrac\pi3\right)$.
+$x=r\cos\theta=\dfrac12\times\dfrac12,\quad y=r\sin\theta=\dfrac12\times\dfrac{\sqrt3}2$
+**$\left(\dfrac14,\dfrac{\sqrt3}4\right)$**
+
+@2 2|F23|Find the Cartesian coordinates of the point whose polar coordinates are $\left(\sqrt2,\dfrac\pi4\right)$.
+$x=\sqrt2\cos\dfrac\pi4=1,\quad y=\sqrt2\sin\dfrac\pi4=1$
+**(1, 1)**
+
+@2 2|J24|Find the polar coordinates of the point whose Cartesian coordinates are $(1,-\sqrt3)$.
+$r=\sqrt{1+3}=2$. $\cos\theta=\dfrac12,\;\sin\theta=-\dfrac{\sqrt3}2$, so $\theta$ is in the fourth quadrant.
+**$\left(2,\dfrac{5\pi}3\right)$**
+
+@2 2|J25|In $\triangle ABC$, if $a=2,\;b=3,\;c=4$, prove that the triangle is obtuse-angled.
+The largest side is $c$, so C is the largest angle.
+$\cos C=\dfrac{a^2+b^2-c^2}{2ab}=\dfrac{4+9-16}{12}=-\dfrac14<0$
+So C is an obtuse angle. **The triangle is obtuse-angled.**
+
+@3 3|F24|Prove that $\tan^{-1}\left(\frac12\right)+\tan^{-1}\left(\frac13\right)=\dfrac\pi4$.
+Here $xy=\dfrac16<1$, so $\tan^{-1}x+\tan^{-1}y=\tan^{-1}\left(\dfrac{x+y}{1-xy}\right)$.
+L.H.S. $=\tan^{-1}\left(\dfrac{\frac12+\frac13}{1-\frac16}\right)=\tan^{-1}\left(\dfrac{5/6}{5/6}\right)=\tan^{-1}1=\dfrac\pi4=$ R.H.S.
+
+@3 3|F23|Prove that $\sin^{-1}x+\cos^{-1}x=\dfrac\pi2$ for $-1\le x\le1$.
+Let $\sin^{-1}x=\theta$, where $-\dfrac\pi2\le\theta\le\dfrac\pi2$. Then $x=\sin\theta=\cos\left(\dfrac\pi2-\theta\right)$.
+As $0\le\dfrac\pi2-\theta\le\pi$, which is the principal range of $\cos^{-1}$, $\cos^{-1}x=\dfrac\pi2-\theta$.
+$\therefore\;\sin^{-1}x+\cos^{-1}x=\theta+\dfrac\pi2-\theta=\dfrac\pi2$
+
+@3 3|J24|In $\triangle ABC$, if $a\cos A=b\cos B$, prove that the triangle is right-angled or isosceles.
+By the sine rule, $k\sin A\cos A=k\sin B\cos B\Rightarrow\sin2A=\sin2B$
+$\sin2A-\sin2B=0\Rightarrow2\cos(A+B)\sin(A-B)=0$
+$\cos(A+B)=0\Rightarrow A+B=90°$, so $C=90°$ (right-angled)
+or $\sin(A-B)=0\Rightarrow A=B$ (isosceles). Hence proved.
+
+@3 3|F25|Prove that $2\tan^{-1}\left(\frac13\right)+\cos^{-1}\left(\frac35\right)=\dfrac\pi2$.
+$2\tan^{-1}x=\cos^{-1}\left(\dfrac{1-x^2}{1+x^2}\right)$ can be used, or $2\tan^{-1}\dfrac13=\sin^{-1}\left(\dfrac{2\cdot\frac13}{1+\frac19}\right)=\sin^{-1}\left(\dfrac{2/3}{10/9}\right)=\sin^{-1}\dfrac35$
+L.H.S. $=\sin^{-1}\dfrac35+\cos^{-1}\dfrac35=\dfrac\pi2=$ R.H.S., because $\sin^{-1}x+\cos^{-1}x=\dfrac\pi2$.
+
+@3 3|J23|Prove that $\tan^{-1}1+\tan^{-1}2+\tan^{-1}3=\pi$.
+For $x,y>0$ and $xy>1$: $\tan^{-1}x+\tan^{-1}y=\pi+\tan^{-1}\left(\dfrac{x+y}{1-xy}\right)$.
+Here $2\times3=6>1$, so $\tan^{-1}2+\tan^{-1}3=\pi+\tan^{-1}\left(\dfrac5{-5}\right)=\pi-\dfrac\pi4$
+Adding $\tan^{-1}1=\dfrac\pi4$, the sum is $\pi-\dfrac\pi4+\dfrac\pi4=\pi$. Hence proved.
+
+@3 3|F24|In $\triangle ABC$, prove that $\dfrac{\cos A}a+\dfrac{\cos B}b+\dfrac{\cos C}c=\dfrac{a^2+b^2+c^2}{2abc}$.
+By the cosine rule, $\dfrac{\cos A}a=\dfrac{b^2+c^2-a^2}{2abc},\;\dfrac{\cos B}b=\dfrac{c^2+a^2-b^2}{2abc},\;\dfrac{\cos C}c=\dfrac{a^2+b^2-c^2}{2abc}$
+Adding, L.H.S. $=\dfrac{(b^2+c^2-a^2)+(c^2+a^2-b^2)+(a^2+b^2-c^2)}{2abc}=\dfrac{a^2+b^2+c^2}{2abc}=$ R.H.S.
+
+@3 3|J25|In $\triangle ABC$, prove the cosine rule $a^2=b^2+c^2-2bc\cos A$.
+Place A at the origin and AB along the positive X axis. Then $B\equiv(c,0)$ and $C\equiv(b\cos A,\;b\sin A)$.
+By the distance formula, $a^2=BC^2=(b\cos A-c)^2+(b\sin A)^2$
+$=b^2\cos^2A-2bc\cos A+c^2+b^2\sin^2A$
+$=b^2(\cos^2A+\sin^2A)+c^2-2bc\cos A$
+**$a^2=b^2+c^2-2bc\cos A$**. Hence proved.
+
+@3 3||State and prove the sine rule.
+**Statement:** in $\triangle ABC$, $\dfrac a{\sin A}=\dfrac b{\sin B}=\dfrac c{\sin C}$.
+**Proof:** draw $AD\perp BC$ (or BC produced). In $\triangle ABD$, $AD=c\sin B$. In $\triangle ACD$, $AD=b\sin C$.
+So $c\sin B=b\sin C$, that is $\dfrac b{\sin B}=\dfrac c{\sin C}$.
+In the same way, the perpendicular from B gives $\dfrac a{\sin A}=\dfrac c{\sin C}$. Hence the three ratios are equal.
+
+@3 4|J23|In $\triangle ABC$, prove that $\tan\left(\dfrac{A-B}2\right)=\left(\dfrac{a-b}{a+b}\right)\cot\dfrac C2$.
+By the sine rule, $a=k\sin A,\;b=k\sin B$.
+$\dfrac{a-b}{a+b}=\dfrac{\sin A-\sin B}{\sin A+\sin B}=\dfrac{2\cos\frac{A+B}2\sin\frac{A-B}2}{2\sin\frac{A+B}2\cos\frac{A-B}2}=\cot\dfrac{A+B}2\,\tan\dfrac{A-B}2$
+As $\dfrac{A+B}2=\dfrac\pi2-\dfrac C2$, $\cot\dfrac{A+B}2=\tan\dfrac C2$.
+$\dfrac{a-b}{a+b}=\tan\dfrac C2\tan\dfrac{A-B}2$
+$$\therefore\;\tan\left(\frac{A-B}2\right)=\left(\frac{a-b}{a+b}\right)\cot\frac C2$$
+
+@4 3|F26|In $\triangle ABC$, if $\angle A=45°$ and $\angle B=60°$, find the ratio of its sides.
+$\angle C=180°-105°=75°$. By the sine rule, $a:b:c=\sin45°:\sin60°:\sin75°$
+$=\dfrac1{\sqrt2}:\dfrac{\sqrt3}2:\dfrac{\sqrt3+1}{2\sqrt2}$
+Multiplying by $2\sqrt2$, **$a:b:c=2:\sqrt6:(\sqrt3+1)$**
+
+@4 3|F23|Find the general solution of $\sin\theta+\sin3\theta+\sin5\theta=0$.
+$(\sin5\theta+\sin\theta)+\sin3\theta=0\Rightarrow2\sin3\theta\cos2\theta+\sin3\theta=0$
+$\sin3\theta(2\cos2\theta+1)=0$
+$\sin3\theta=0\Rightarrow\theta=\dfrac{n\pi}3$
+$\cos2\theta=-\dfrac12=\cos\dfrac{2\pi}3\Rightarrow2\theta=2m\pi\pm\dfrac{2\pi}3\Rightarrow\theta=m\pi\pm\dfrac\pi3$
+**$\theta=\dfrac{n\pi}3$ or $\theta=m\pi\pm\dfrac\pi3$, where $n,m\in Z$**
+
+@4 3|F25|In $\triangle ABC$, if $a=13,\;b=14,\;c=15$, find (i) $\sec A$ and (ii) $\text{cosec}\dfrac A2$.
+**(i)** $\cos A=\dfrac{b^2+c^2-a^2}{2bc}=\dfrac{196+225-169}{420}=\dfrac35$, so **$\sec A=\dfrac53$**
+**(ii)** $\sin\dfrac A2=\sqrt{\dfrac{1-\cos A}2}=\sqrt{\dfrac15}$, so **$\text{cosec}\dfrac A2=\sqrt5$**
+
+@4 3|M22|If $2\tan^{-1}(\cos x)=\tan^{-1}(2\,\text{cosec}\,x)$, find $x$.
+$\tan^{-1}\left(\dfrac{2\cos x}{1-\cos^2x}\right)=\tan^{-1}\left(\dfrac2{\sin x}\right)$
+$\dfrac{2\cos x}{\sin^2x}=\dfrac2{\sin x}\Rightarrow\cos x=\sin x\Rightarrow\tan x=1$
+**$x=\dfrac\pi4$**
+
+@4 3||Find the general solution of $\cos\theta+\sin\theta=1$.
+Divide by $\sqrt2$: $\cos\theta\cos\dfrac\pi4+\sin\theta\sin\dfrac\pi4=\dfrac1{\sqrt2}$
+$\cos\left(\theta-\dfrac\pi4\right)=\cos\dfrac\pi4\Rightarrow\theta-\dfrac\pi4=2n\pi\pm\dfrac\pi4$
+**$\theta=2n\pi+\dfrac\pi2$ or $\theta=2n\pi,\;n\in Z$**

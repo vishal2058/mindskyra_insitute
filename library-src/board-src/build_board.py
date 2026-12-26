@@ -43,7 +43,17 @@ SUBJECTS = {'physics': {'name': 'Physics', 'chapters': [
     ('Biomolecules', 'biomolecules'), ('Introduction to Polymer Chemistry', 'introduction-to-polymer-chemistry'), ('Green Chemistry and Nanochemistry', 'green-chemistry-and-nanochemistry'))],
     'exam': {**EXAM, 'J25': 'Jul 2025', 'F23': 'Mar 2023'}, 'papers': 'March 2022, March and July 2023, February and July 2024, February and July 2025 and February 2026', 'long': 'derivations, mechanisms and long answers', 'longbtn': 'Long answers',
     'extra': 'Question 31 of the July 2024 paper, and a few 1-mark questions that were printed only as pictures, were not available to us. ',
-    'src': '', 'has': 'reactions, mechanisms, structures and solved numericals', 'seo': 'reactions, mechanisms'}}
+    'src': '', 'has': 'reactions, mechanisms, structures and solved numericals', 'seo': 'reactions, mechanisms'},
+  'maths': {'name': 'Maths', 'chapters': [(t, u, 0, 0) for t, u in (
+    ('Mathematical Logic', 'mathematical-logic'), ('Matrices', 'matrices'), ('Trigonometric Functions', 'trigonometric-functions'), ('Pair of Straight Lines', 'pair-of-straight-lines'),
+    ('Vectors', 'vectors'), ('Line and Plane', 'line-and-plane'), ('Linear Programming', 'linear-programming'), ('Differentiation', 'differentiation'), ('Applications of Derivatives', 'applications-of-derivatives'),
+    ('Indefinite Integration', 'indefinite-integration'), ('Definite Integration', 'definite-integration'), ('Application of Definite Integration', 'application-of-definite-integration'),
+    ('Differential Equations', 'differential-equations'), ('Probability Distributions', 'probability-distributions'), ('Binomial Distribution', 'binomial-distribution'))],
+    'exam': {**EXAM, 'J25': 'Jul 2025', 'F24': 'Mar 2024', 'F23': 'Mar 2023'}, 'papers': 'March 2022, March and July 2023, March and July 2024, February and July 2025 and February 2026', 'long': 'proofs', 'longbtn': 'Proofs',
+    'extra': 'Five switching circuit questions that were printed as pictures, and one multiple choice question of July 2023, were not available to us. ', 'one': '1-mark and MCQ', 'num': 'long problems', 'numbtn': 'Problems',
+    'kind': {'1': ('mcq', 'MCQs and 1-mark questions', 'Multiple choice questions carry 2 marks each in the Maths paper.'), '2': ('short', '2-mark questions', 'Section B. Two or three clear steps are enough.'),
+             '3': ('long', 'Proofs and “show that” questions', 'Learn the steps in order. Each step carries marks.'), '4': ('num', '3 and 4-mark problems', 'Sections C and D. Write the formula, the working and the final answer.')},
+    'src': 'Chapters 1 to 7 are Part 1 and chapters 8 to 15 are Part 2.', 'has': 'proofs, graphs and step-by-step solutions', 'seo': 'proofs'}}
 CHEV = '<svg class="v" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>'
 
 def parse(path):
@@ -56,13 +66,15 @@ def parse(path):
         elif ln.strip(): qs[-1]['a'].append(ln.strip())
     order = sorted(range(len(qs)), key=lambda i: (qs[i]['k'], i)); return [qs[i] for i in order]
 EQ = lambda t: re.sub(r'(?<!\$)(\$(?!\$)(?:[^$]*(?:->|<=>)[^$]*|\\ce\{[^$]{34,})\$)(?!\$)', r'<span class="eq">\1</span>', t)   # long equations scroll sideways on phones
-def esc_q(t): return EQ(_esc_q(t))
+PU = lambda t: re.sub(r'\$\$.*?\$\$|\$([^$]+)\$([.,;:?]?)', lambda m: f'${m[1]}\\text{{{m[2]}}}$' if m[1] and m[2] and '\\ce' not in m[1] else m[0], t)   # keep a full stop with its formula
+def esc_q(t): return EQ(_esc_q(PU(t)))
 def _esc_q(t): return ''.join(p if i % 2 else E(p, quote=False) for i, p in enumerate(re.split(r'(\$[^$]+\$)', t)))
 def body(lines):
     out, li = [], []
     def flush():
         if li: out.append('<ul>' + ''.join(f'<li>{x}</li>' for x in li) + '</ul>'); li.clear()
     for l in lines:
+        if not l.startswith('[['): l = PU(l)
         l = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', l)
         if l.startswith('- '): li.append(EQ(l[2:])); continue
         flush()
@@ -83,18 +95,19 @@ def plain(q):   # readable text for link lists and structured data
 
 WA = '917058623898'; LOGIN = '/login.html?role=student'
 def ico(d, w=2): return f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{d}</svg>'
-I = {'home': ico('<path d="M3.5 11 12 4l8.5 7M6 9.500V20h12V9.500M10 20v-5.500h4V20"/>'), 'arrow': ico('<path d="M5 12h14m-6-6 6 6-6 6"/>', 2.4), 'right': ico('<path d="m9 5 7 7-7 7"/>', 2.6).replace('<svg', '<svg class="arr"'),
+I = {'home': ico('<path d="M3.5 11 12 4l8.5 7M6 9.5V20h12V9.5M10 20v-5.5h4V20"/>'), 'arrow': ico('<path d="M5 12h14m-6-6 6 6-6 6"/>', 2.4), 'right': ico('<path d="m9 5 7 7-7 7"/>', 2.6).replace('<svg', '<svg class="arr"'),
      'search': ico('<circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/>', 2.2), 'dl': ico('<path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/>', 2.3), 'link': ico('<path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3A4.5 4.5 0 0 0 13 4.600l-1 1M14 10a4.5 4.5 0 0 0-6.4 0l-3 3A4.5 4.5 0 0 0 11 19.400l1-1"/>'),
-     'ig': ico('<rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/>', 2.1), 'user': ico('<circle cx="12" cy="8" r="4"/><path d="M4.5 20.500c1-4 4-6 7.5-6s6.5 2 7.5 6"/>', 2.1), 'share': ico('<circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="5.5" r="2.5"/><circle cx="18" cy="18.5" r="2.5"/><path d="m8.3 10.9 7.4-4.200M8.3 13.100l7.4 4.2"/>'),
+     'ig': ico('<rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/>', 2.1), 'user': ico('<circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c1-4 4-6 7.5-6s6.5 2 7.5 6"/>', 2.1), 'share': ico('<circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="5.5" r="2.5"/><circle cx="18" cy="18.5" r="2.5"/><path d="m8.3 10.9 7.4-4.200M8.3 13.100l7.4 4.2"/>'),
      'star': ico('<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4"/><path d="M12 12h.01"/>', 2.1), 'papers': ico('<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M9 13h6M9 17h4"/>'),
-     'wa': '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.100L2 22l5-1.300A10 10 0 1 0 12 2zm5.3 14.200c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.900s.7-2 1-2.300c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.500l.9 2.100c.1.2.1.3 0 .5l-.3.5-.4.400c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.200z"/></svg>',
-     'physics': ico('<circle cx="12" cy="12" r="1.5"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(120 12 12)"/>', 1.8), 'chemistry': ico('<path d="M9 3h6M10 3v5.500L4.8 18.300A1.8 1.8 0 0 0 6.4 21h11.200a1.8 1.8 0 0 0 1.6-2.700L14 8.500V3M7.5 14.500h9"/>', 1.9)}
+     'wa': '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.100L2 22l5-1.300A10 10 0 1 0 12 2zm5.3 14.200c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.900s.7-2 1-2.300c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.100c.1.2.1.3 0 .5l-.3.5-.4.400c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.200z"/></svg>',
+     'maths': ico('<rect x="5" y="3" width="14" height="18" rx="3"/><path d="M8.5 7.5h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"/>', 2.1), 'physics': ico('<circle cx="12" cy="12" r="1.5"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(120 12 12)"/>', 1.8), 'chemistry': ico('<path d="M9 3h6M10 3v5.5L4.8 18.300A1.8 1.8 0 0 0 6.4 21h11.200a1.8 1.8 0 0 0 1.6-2.700L14 8.5V3M7.5 14.5h9"/>', 1.9)}
 # one small line drawing per chapter, in textbook order
-GLYPH = {'physics': ['<circle cx="12" cy="12" r="2.5"/><path d="M20 12a8 8 0 1 1-2.5-5.800M18 2.500v4h-4"/>', '<path d="M12 3s6.5 6.8 6.5 11.300a6.5 6.5 0 0 1-13 0C5.5 9.8 12 3 12 3z"/><path d="M9 14.500a3 3 0 0 0 3 3"/>', '<circle cx="7" cy="8" r="2.5"/><circle cx="17" cy="6" r="2"/><circle cx="15.5" cy="16.5" r="3"/><circle cx="6" cy="18" r="1.8"/><path d="m10 10 2.5 3M15 7.500l-3 1"/>', '<path d="M10 14V5a2.5 2.5 0 0 1 5 0v9a4.5 4.5 0 1 1-5 0zM12.5 9v8"/><path d="M18 5h2M18 9h2"/>',
-    '<path d="M5 3h14M12 3l5 12"/><circle cx="18" cy="17.5" r="2.8"/><path d="M4 18c2 2 5 3 8 3" stroke-dasharray="2 3"/>', '<path d="M2.5 9c2.4-6 4.8-6 7 0s4.7 6 7 0 3.5-5 5-4"/><path d="M2.5 17c1.6-3 3.2-3 4.8 0s3.2 3 4.8 0 3.2-3 4.8 0 3.2 3 4.6 0"/>', '<path d="M4 3v5M4 11v2M4 16v5"/><path d="M8 7a6 6 0 0 1 0 10M12 4.500a10 10 0 0 1 0 15M16 2.500a14 14 0 0 1 0 19"/>', '<circle cx="7" cy="12" r="4.5"/><circle cx="17.5" cy="12" r="4"/><path d="M5 12h4M7 10v4M15.8 12h3.4"/>', '<path d="M13 2.5 5 13.500h6l-1 8 8-11h-6z"/>',
-    '<circle cx="12" cy="12" r="2"/><path d="M17 12a5 5 0 1 1-2-4M21 12a9 9 0 1 1-3.5-7.1"/>', '<path d="M5 4v8a7 7 0 0 0 14 0V4h-4.500v8a2.5 2.5 0 0 1-5 0V4zM5 8.500h4.500M14.5 8.500H19"/>', '<path d="M2 15h3c0-9 4-9 4 0 0-9 4-9 4 0 0-9 4-9 4 0h5M12 19.500h7m-2-2 2 2-2 2"/>', '<circle cx="12" cy="12" r="9"/><path d="M6.5 12c1.8-5 3.7-5 5.5 0s3.7 5 5.5 0"/>', '<path d="M2 8c1.3-3 2.6-3 4 0s2.7 3 4 0 2.6-3 4 0"/><path d="M4 20h16M15 12l3 5m.5-3.500L18 17l-3.5-.5"/><circle cx="20" cy="8" r="1.5"/>', '<circle cx="12" cy="12" r="1.5"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(35 12 12)"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(-35 12 12)"/>', '<path d="M2 12h6M16 12h6M8 6v12l8-6zM16 6v12"/>'],
-  'chemistry': ['<path d="M12 2.5 20 7v10l-8 4.500L4 17V7zM4 7l8 4.500L20 7M12 11.500v10"/>', '<path d="M6 3h12M7 3v15a3 3 0 0 0 3 3h4a3 3 0 0 0 3-3V3M7 11h10M10 15h.01M14 17h.01"/>', '<path d="M4 9h16l-4-4M20 15H4l4 4"/>', '<path d="M12 2.500c1 4 5.5 6 5.5 11a5.5 5.5 0 0 1-11 0c0-2 1-3.5 2-4.5.5 1.5 1.5 2 2 2 .8-3-.5-5 1.5-8.500z"/>', '<path d="M3 9v11h18V9M8 5v11M16 5v11M8 5c2-3 6-3 8 0M3 13h18"/>', '<circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.500v4l2.5 2M9.5 2.500h5M12 2.500V6"/>', '<path d="M4 4h5v16H4zM9 9h11v11H9M14.5 4v16M4 9h5M9 14.500h11M4 14.500h5"/>', '<path d="M3 8h18v9H3zM7.5 8v9M12 8v9M16.5 8v9M3 12.500h18M3 21h18M8 4h8"/>',
-    '<circle cx="12" cy="12" r="2.5"/><circle cx="12" cy="3.5" r="1.5"/><circle cx="12" cy="20.5" r="1.5"/><circle cx="4.5" cy="8" r="1.5"/><circle cx="19.5" cy="8" r="1.5"/><circle cx="4.5" cy="16" r="1.5"/><circle cx="19.5" cy="16" r="1.5"/><path d="M12 5v4.500M12 14.500V19M6 8.800l3.7 2M18 8.800l-3.7 2M6 15.200l3.7-2M18 15.200l-3.7-2"/>', '<path d="M10 7.5 16 11v6.500L10 21l-6-3.500V11zM16 11l3-2.5"/><circle cx="20.5" cy="6.5" r="2"/>', '<path d="M10 6.5 16 10v6.500L10 20l-6-3.500V10zM10 9.5 6.8 11.300v3.800M16 10l3-2"/><circle cx="20.5" cy="6.5" r="1.8"/>', '<path d="m3 18 6-4 6 4M8 14V6.500M10.5 14V6.500M15 18l5-3"/><circle cx="9.2" cy="4" r="1.8"/>', '<circle cx="12" cy="10" r="3"/><path d="M12 7V2.500M9.5 12 5 16.500M14.5 12l4.5 4.5"/><circle cx="4" cy="18" r="1.5"/><circle cx="20" cy="18" r="1.5"/>', '<path d="M7 2.500c0 7 10 7 10 13v6M17 2.500c0 7-10 7-10 13v6M8.5 6h7M8.5 18h7M10 9.500h4M10 14h4"/>', '<rect x="2.5" y="9" width="8" height="6" rx="3"/><rect x="13.5" y="9" width="8" height="6" rx="3"/><path d="M8 12h8"/>', '<path d="M5 19C4 9.5 10 4 20.5 4c0 10.5-6 16-15.5 15z"/><path d="M3.5 21C6 15 9.5 12 14 10"/>']}
+GLYPH = {'physics': ['<circle cx="12" cy="12" r="2.5"/><path d="M20 12a8 8 0 1 1-2.5-5.800M18 2.5v4h-4"/>', '<path d="M12 3s6.5 6.8 6.5 11.300a6.5 6.5 0 0 1-13 0C5.5 9.8 12 3 12 3z"/><path d="M9 14.5a3 3 0 0 0 3 3"/>', '<circle cx="7" cy="8" r="2.5"/><circle cx="17" cy="6" r="2"/><circle cx="15.5" cy="16.5" r="3"/><circle cx="6" cy="18" r="1.8"/><path d="m10 10 2.5 3M15 7.5l-3 1"/>', '<path d="M10 14V5a2.5 2.5 0 0 1 5 0v9a4.5 4.5 0 1 1-5 0zM12.5 9v8"/><path d="M18 5h2M18 9h2"/>',
+    '<path d="M5 3h14M12 3l5 12"/><circle cx="18" cy="17.5" r="2.8"/><path d="M4 18c2 2 5 3 8 3" stroke-dasharray="2 3"/>', '<path d="M2.5 9c2.4-6 4.8-6 7 0s4.7 6 7 0 3.5-5 5-4"/><path d="M2.5 17c1.6-3 3.2-3 4.8 0s3.2 3 4.8 0 3.2-3 4.8 0 3.2 3 4.6 0"/>', '<path d="M4 3v5M4 11v2M4 16v5"/><path d="M8 7a6 6 0 0 1 0 10M12 4.5a10 10 0 0 1 0 15M16 2.5a14 14 0 0 1 0 19"/>', '<circle cx="7" cy="12" r="4.5"/><circle cx="17.5" cy="12" r="4"/><path d="M5 12h4M7 10v4M15.8 12h3.4"/>', '<path d="M13 2.5 5 13.5h6l-1 8 8-11h-6z"/>',
+    '<circle cx="12" cy="12" r="2"/><path d="M17 12a5 5 0 1 1-2-4M21 12a9 9 0 1 1-3.5-7.1"/>', '<path d="M5 4v8a7 7 0 0 0 14 0V4h-4.5v8a2.5 2.5 0 0 1-5 0V4zM5 8.5h4.5M14.5 8.5H19"/>', '<path d="M2 15h3c0-9 4-9 4 0 0-9 4-9 4 0 0-9 4-9 4 0h5M12 19.5h7m-2-2 2 2-2 2"/>', '<circle cx="12" cy="12" r="9"/><path d="M6.5 12c1.8-5 3.7-5 5.5 0s3.7 5 5.5 0"/>', '<path d="M2 8c1.3-3 2.6-3 4 0s2.7 3 4 0 2.6-3 4 0"/><path d="M4 20h16M15 12l3 5m.5-3.5L18 17l-3.5-.5"/><circle cx="20" cy="8" r="1.5"/>', '<circle cx="12" cy="12" r="1.5"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(35 12 12)"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(-35 12 12)"/>', '<path d="M2 12h6M16 12h6M8 6v12l8-6zM16 6v12"/>'],
+  'chemistry': ['<path d="M12 2.5 20 7v10l-8 4.5L4 17V7zM4 7l8 4.5L20 7M12 11.5v10"/>', '<path d="M6 3h12M7 3v15a3 3 0 0 0 3 3h4a3 3 0 0 0 3-3V3M7 11h10M10 15h.01M14 17h.01"/>', '<path d="M4 9h16l-4-4M20 15H4l4 4"/>', '<path d="M12 2.5c1 4 5.5 6 5.5 11a5.5 5.5 0 0 1-11 0c0-2 1-3.5 2-4.5.5 1.5 1.5 2 2 2 .8-3-.5-5 1.5-8.5z"/>', '<path d="M3 9v11h18V9M8 5v11M16 5v11M8 5c2-3 6-3 8 0M3 13h18"/>', '<circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.5h5M12 2.5V6"/>', '<path d="M4 4h5v16H4zM9 9h11v11H9M14.5 4v16M4 9h5M9 14.5h11M4 14.5h5"/>', '<path d="M3 8h18v9H3zM7.5 8v9M12 8v9M16.5 8v9M3 12.5h18M3 21h18M8 4h8"/>',
+    '<circle cx="12" cy="12" r="2.5"/><circle cx="12" cy="3.5" r="1.5"/><circle cx="12" cy="20.5" r="1.5"/><circle cx="4.5" cy="8" r="1.5"/><circle cx="19.5" cy="8" r="1.5"/><circle cx="4.5" cy="16" r="1.5"/><circle cx="19.5" cy="16" r="1.5"/><path d="M12 5v4.5M12 14.5V19M6 8.800l3.7 2M18 8.800l-3.7 2M6 15.200l3.7-2M18 15.200l-3.7-2"/>', '<path d="M10 7.5 16 11v6.5L10 21l-6-3.5V11zM16 11l3-2.5"/><circle cx="20.5" cy="6.5" r="2"/>', '<path d="M10 6.5 16 10v6.5L10 20l-6-3.5V10zM10 9.5 6.8 11.300v3.800M16 10l3-2"/><circle cx="20.5" cy="6.5" r="1.8"/>', '<path d="m3 18 6-4 6 4M8 14V6.5M10.5 14V6.5M15 18l5-3"/><circle cx="9.2" cy="4" r="1.8"/>', '<circle cx="12" cy="10" r="3"/><path d="M12 7V2.5M9.5 12 5 16.5M14.5 12l4.5 4.5"/><circle cx="4" cy="18" r="1.5"/><circle cx="20" cy="18" r="1.5"/>', '<path d="M7 2.5c0 7 10 7 10 13v6M17 2.5c0 7-10 7-10 13v6M8.5 6h7M8.5 18h7M10 9.5h4M10 14h4"/>', '<rect x="2.5" y="9" width="8" height="6" rx="3"/><rect x="13.5" y="9" width="8" height="6" rx="3"/><path d="M8 12h8"/>', '<path d="M5 19C4 9.5 10 4 20.5 4c0 10.5-6 16-15.5 15z"/><path d="M3.5 21C6 15 9.5 12 14 10"/>'],
+  'maths': ['<circle cx="9" cy="12" r="6"/><circle cx="15" cy="12" r="6"/>', '<path d="M7 3H4v18h3M17 3h3v18h-3M9 8h.01M15 8h.01M9 16h.01M15 16h.01M12 12h.01"/>', '<path d="M4 20h16V5zM16.5 20v-3.5H20M8 20a5 5 0 0 0-1.300-3"/>', '<path d="M4 3l16 18M20 3 4 21M2 12h20" />', '<path d="M4 20 19 5m0 0h-6m6 0v6M4 20h13"/>', '<path d="M2 16 8 8h14l-6 8zM12 2v10M12 16v6"/>', '<path d="M4 3v17h17M4 8l6 3 4 9M8 4l12 11"/>', '<path d="M3 20C9 20 8 6 21 5M6 20 20 9"/><circle cx="12.5" cy="14" r="1.5"/>', '<path d="M3 20c3 0 4-13 8-13s4 8 10 8M7 7h8"/>', '<path d="M16 5c0-3-4-3-4 1v12c0 4-4 4-4 1"/>', '<path d="M14 6c0-3-4-3-4 1v10c0 4-4 4-4 1M16 4h3M14 20h3"/>', '<path d="M3 4v16h18M5 17c3-11 8-11 14-1M9 20v-9M12.5 20V9.5M16 20v-8"/>', '<path d="M3 12c3-7 6-7 9 0s6 7 9 0M12 3v18M3 21h18"/>', '<path d="M4 20V12M9 20V6M14 20V9M19 20v-6M2.5 20h19"/>', '<circle cx="12" cy="4" r="1.5"/><circle cx="8" cy="11" r="1.5"/><circle cx="16" cy="11" r="1.5"/><circle cx="4" cy="19" r="1.5"/><circle cx="12" cy="19" r="1.5"/><circle cx="20" cy="19" r="1.5"/><path d="m11 5.5-2.200 4M13 5.5l2.200 4M7 12.5l-2.200 5M9 12.5l2.200 5M15 12.5l-2.200 5M17 12.5l2.200 5"/>']}
 X = EXAM
 def years(y, ex=None): return ', '.join((ex or X)[c] for c in y)
 
@@ -114,7 +127,7 @@ def sentences(t):
                 buf += t[i:j]; bold = False if j > i else bold; out.append(buf.strip()); buf = ''; i = j + 1
     if buf.strip(): out.append(buf.strip())
     return out
-fmt = lambda t: EQ(re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', t))
+fmt = lambda t: EQ(re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', PU(t)))
 def para(t, solo=False):   # a long paragraph becomes a label and short points
     s = sentences(t); m = re.match(r'(\*\*[^*]+:\*\*) (.+)', t, re.S)
     if len(s) < 3: return f'<p>{fmt(t)}</p>'
@@ -143,7 +156,7 @@ def points(lines, k):
             if step and not (k == '4' and step[2]): step[1] += l; step[2] = True
             else: step = ['step', l, True, False]; blocks.append(step)
         elif k == '4' and n == len(lines) - 1 and n and l.startswith('**') and l.endswith('**') and not re.match(r'\*\*\(', l): blocks.append(['raw', f'<div class="key"><p>{fmt(l)}</p></div>']); step = None
-        elif step and re.match(r'[a-z]', l): step[1] += f'<p>{fmt(l)}</p>'
+        elif step and re.match(r'[a-z]|\$=', l): step[1] += f'<p>{fmt(l)}</p>'
         else: step = ['step', para(l), False, True]; blocks.append(step)
     flush()
     n = sum(b[0] == 'step' for b in blocks); out, op = '', False
@@ -172,7 +185,7 @@ def load():
             r = katex([esc_q(q['q']) for q in qs] + [points(q['a'], q['k']) for q in qs])
             for j, q in enumerate(qs): q.update(id=f'q{j+1}', qh=r[j], ah=r[len(qs) + j], no=j + 1)
             rep = sorted([q for q in qs if len(q['y']) > 1 and q['k'] != '1'], key=lambda q: (-len(q['y']), -q['m'], q['no']))
-            if len(rep) < 4: rep += [q for q in sorted(qs, key=lambda q: (-q['m'], q['no'])) if q not in rep and q['k'] == '3' and q['y']][:4 - len(rep)]
+            if len(rep) < 4: rep += [q for q in sorted(qs, key=lambda q: (-q['m'], q['no'])) if q not in rep and q['k'] in ('34' if 'kind' in S else '3') and q['y']][:4 - len(rep)]
             for q in rep[:7]: q['x'] = 1
             chs.append(dict(i=i, t=title, slug=slug, mk=mk, mko=mko, qs=qs, rep=rep[:7], url=f'/12th/{sid}/{slug}.html', g=ico(GLYPH[sid][i], 1.9)))
         best = sorted(((q, c) for c in chs for q in c['qs'] if q['k'] in '234' and len(q['y']) > 1), key=lambda x: (-len(x[0]['y']), -x[0]['m'], x[1]['i']))[:40]
@@ -189,7 +202,7 @@ def page(title, desc, url, main, schemas, js='', key='', og='/assets/og-cover.jp
     ld = ''.join('<script type="application/ld+json">%s</script>' % json.dumps(s, ensure_ascii=False).replace('</', '<\\/') for s in schemas)
     ex = f'/12th/{sub or "physics"}/{EXP}.html'; path = url.replace(SITE, '')
     cur = lambda u: ' aria-current="page"' if (key or path) == u else ''
-    nav = [('/12th/', 'Dashboard', 'home'), ('/12th/physics/', 'Physics', 'physics'), ('/12th/chemistry/', 'Chemistry', 'chemistry'), (ex, 'Expected', 'star'), ('/12th/mock-tests/', 'Papers', 'papers')]
+    nav = [('/12th/', 'Dashboard', 'home'), ('/12th/physics/', 'Physics', 'physics'), ('/12th/chemistry/', 'Chemistry', 'chemistry'), ('/12th/maths/', 'Maths', 'maths'), (ex, 'Expected', 'star'), ('/12th/mock-tests/', 'Papers', 'papers')]
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -216,11 +229,11 @@ def page(title, desc, url, main, schemas, js='', key='', og='/assets/og-cover.jp
 {main}
 <footer><div class="wrap"><div class="fg">
 <div><b>MindSkyra Institute</b>Coaching for Class 7 to 12, MHT-CET, JEE and NEET. Uttam Nagar, Pune, and online across India.</div>
-<div><b>Class 12</b><a href="/12th/">Board Hacks dashboard</a><a href="/12th/physics/">Physics important questions</a><a href="/12th/chemistry/">Chemistry important questions</a><a href="/12th/mock-tests/">Expected papers 2027</a></div>
+<div><b>Class 12</b><a href="/12th/">Board Hacks dashboard</a><a href="/12th/physics/">Physics important questions</a><a href="/12th/chemistry/">Chemistry important questions</a><a href="/12th/maths/">Maths important questions</a><a href="/12th/mock-tests/">Expected papers 2027</a></div>
 <div><b>More</b><a href="/10th/">Class 10 Board Hacks</a><a href="/mhtcet/">MHT-CET mock tests</a><a href="/jee-main/">JEE Main mock tests</a><a href="/neet/">NEET mock test</a></div>
 <div><b>Contact</b><a href="/#contact">Book a free demo</a><a href="https://wa.me/{WA}">WhatsApp us</a><a href="{LOGIN}">Student login</a></div>
 </div><p class="fc">© 2026 MindSkyra Institute, Uttam Nagar, Pune</p></div></footer>
-<nav class="bn g" aria-label="Quick links">{"".join(f'<a href="{u}"{cur(u)}>{I[k]}{n}</a>' for u, n, k in nav)}</nav>
+<nav class="bn g" aria-label="Quick links">{"".join(f'<a href="{u}"{cur(u)}>{I[k]}{n}</a>' for u, n, k in nav[:5])}</nav>
 <script src="/free-library/glass.js?v={VER}" defer></script>{extra_js}{f'<script>{js}</script>' if js else ''}
 <script src="/install.js" defer></script>
 </body>
@@ -238,17 +251,19 @@ def acts(url, text, story, pdf=''):
     return f'<div class="acts" data-u="{full}" data-t="{E(text)}" data-i="{story}">{pdf}<a class="act g" data-s="wa" target="_blank" rel="noopener" href="https://wa.me/?text={quote(text + chr(10) + full)}"><span class="wa">{I["wa"]}</span>WhatsApp</a><button class="act g" type="button" data-s="ig"><span class="ig">{I["ig"]}</span>Instagram</button><button class="act g" type="button" data-s="cp">{I["link"]}Copy link</button></div>'
 def ring(p, label): return f'<div class="ring"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="rg"><stop stop-color="#35a4ff"/><stop offset="1" stop-color="#0a48dc"/></linearGradient></defs><circle class="r0" cx="60" cy="60" r="52"/><circle class="r1" cx="60" cy="60" r="52" stroke-dasharray="{p*3.267:.1f} 326.7"/></svg><div><b>{p}%</b><small>{label}</small></div></div>'
 def overview(h, asked, rows): return f'<section class="ov g"><h2>{h}</h2><div>{ring(asked, "from real<br>board papers")}<ul>{"".join(f"<li>{a}<b>{b}</b></li>" for a, b in rows)}</ul></div></section>'
+def kinds(S):   # section names: Maths has its own, the others use KIND with the subject's word for long answers
+    return S['kind'] if 'kind' in S else {k: (a, S['long'][0].upper() + S['long'][1:] if k == '3' else n, d) for k, (a, n, d) in KIND.items()}
+def btn(S): return (('1', S.get('one', '1 mark')), ('2', 'Short answers'), ('3', S['longbtn']), ('4', S.get('numbtn', 'Numericals')))
 def qcard(q, S, no, ident, chapter=None):
-    kid = KIND[q['k']][0]; n = len(q['y'])
+    kid = kinds(S)[q['k']][0]; n = len(q['y'])
     tags = f'<span>{q["m"]} mark{"s" if q["m"] > 1 else ""}</span>' + (f'<span>{years(q["y"], S["exam"])}</span>' if n else '<span>Extra practice</span>') + (f'<span class="x">Asked {n} times</span>' if n > 1 else '<span class="x">Expected 2027</span>' if q.get('x') else '') + (f'<a href="{chapter["url"]}">{E(chapter["t"])}</a>' if chapter else '')
     share = E(f'Class 12 {S["name"]}: {plain(q["q"])}')
     return f'<details open class="q" id="{ident}" data-k="{kid}"{" data-x=1" if q.get("x") or chapter else ""}><summary><span class="no" data-t="{share}">{no}</span><div><h3>{q["qh"]}</h3><div class="tags">{tags}</div></div>{CHEV}</summary><div class="a"><p class="lb">Answer</p>{q["ah"]}<button class="qs" type="button" data-s="q">{I["share"]}Share this question</button></div></details>\n'
 def sections(qs, S, start, ch=False):
     out = ''; no = 0
-    for k, (kid, kn, kd) in KIND.items():
+    for k, (kid, kn, kd) in kinds(S).items():
         group = [x for x in qs if (x[0] if ch else x)['k'] == k]
         if not group: continue
-        if k == '3': kn = S['long'][0].upper() + S['long'][1:]
         out += f'<section class="sec qsec" id="{kid}"><h2>{kn}</h2><p>{kd}</p>'
         for x in group:
             q, c = x if ch else (x, None); no += 1
@@ -267,7 +282,7 @@ def chapter_cards(S, cls='c3'):
     pl = lambda n, w: f'{n} {w}' + ('' if n == 1 else 's')
     def one(c):
         m = sum(q['k'] == '4' for q in c['qs'])
-        return f'<li><a class="g" href="{c["url"]}"><span class="ic">{c["g"]}</span><span><b>{c["i"]+1}. {E(c["t"])}</b><small>{pl(len(c["qs"]), "question")}{", " + pl(m, "numerical") if m else ""}</small>{f"""<small class="hot">{c["mk"]} marks, {c["mko"]} with option</small>""" if c["mk"] else ""}</span>{I["right"]}</a></li>'
+        return f'<li><a class="g" href="{c["url"]}"><span class="ic">{c["g"]}</span><span><b>{c["i"]+1}. {E(c["t"])}</b><small>{pl(len(c["qs"]), "question")}{", " + pl(m, S.get("num", "numericals")[:-1]) if m else ""}</small>{f"""<small class="hot">{c["mk"]} marks, {c["mko"]} with option</small>""" if c["mk"] else ""}</span>{I["right"]}</a></li>'
     return f'<ol class="chs {cls}">' + ''.join(one(c) for c in S['chs']) + '</ol>'
 
 # ---------- pages ----------
@@ -280,11 +295,11 @@ def chapter_page(S, c):
     li = ''.join(f'<li><a href="#{q["id"]}"><span>{q["qh"]}<small>{q["m"]} marks, {f"asked {len(q[chr(121)])} times" if len(q["y"]) > 1 else "asked in " + years(q["y"], S["exam"])}</small></span></a></li>' for q in c['rep'])
     pv = f'<a class="g{"" if i + 1 < len(chs) else " solo"}" href="{chs[i-1]["url"]}"><small>Previous chapter</small><b>{E(chs[i-1]["t"])}</b></a>' if i else ''
     nx = f'<a class="n g" href="{chs[i+1]["url"]}"><span class="ic">{chs[i+1]["g"]}</span><span><small>Next: chapter {i+2}</small><b>{E(chs[i+1]["t"])}</b></span>{I["arrow"]}</a>' if i + 1 < len(chs) else f'<a class="n g" href="/12th/{sid}/{EXP}.html"><span class="ic">{I["star"]}</span><span><small>All chapters done. Next:</small><b>Most expected {nm} questions 2027</b></span>{I["arrow"]}</a>'
-    cet = f'/free-library/hsc-class-12-pcm/{sid}-{c["slug"]}.html'
+    cet = f'/free-library/hsc-class-12-pcm/{sid}{("-1" if i < 7 else "-2") if sid == "maths" else ""}-{c["slug"]}.html'
     more = f'<p class="txt">Preparing for MHT-CET too? <a href="{cet}">Practise {E(t)} MHT-CET questions with formulas</a>.</p>' if os.path.exists(ROOT + cet) else ''
-    d0 = f'{asked} Maharashtra Board questions (2022–2026) with point-wise answers'; nu = f' and {cnt["4"]} solved numericals' if cnt['4'] else ''
+    d0 = f'{asked} Maharashtra Board questions (2022–2026) with point-wise answers'; nu = f' and {cnt["4"]} solved {S.get("num", "numericals")}' if cnt['4'] else ''
     d = fit(160, f'{t} Class 12 {nm} important questions for HSC 2027: {d0}{nu}. Free PDF.', f'{t} Class 12 important questions, HSC 2027: {d0}. Free PDF.', f'{t}, Class 12: {d0}. Free PDF.')
-    btns = [('all', f'All {len(qs)}'), ('exp', 'Most expected 2027')] + [(KIND[k][0], n) for k, n in (('1', '1 mark'), ('2', 'Short answers'), ('3', S['longbtn']), ('4', 'Numericals')) if cnt[k]]
+    btns = [('all', f'All {len(qs)}'), ('exp', 'Most expected 2027')] + [(kinds(S)[k][0], n) for k, n in btn(S) if cnt[k]]
     main = f"""<main><div class="wrap">{crumb_html(items)}
 <div class="head"><div class="hi"><h1>{E(t)}<small>Class 12 {nm} important questions with answers, HSC 2027</small></h1><span class="ic">{c["g"]}</span></div>
 <p>Chapter {i+1}. Every question is from the Maharashtra Board syllabus, and {asked} of the {len(qs)} came in board papers from March 2022 to February 2026.</p></div>
@@ -300,14 +315,14 @@ def chapter_page(S, c):
 def expected_page(S):
     sid, nm = S['sid'], S['name']; url = f'/12th/{sid}/{EXP}.html'; B = S['best']; items = [('Home', '/'), ('Class 12', '/12th/'), (nm, f'/12th/{sid}/'), ('Most expected 2027', url)]
     four = sum(len(q['y']) > 2 for q, _ in B); ks = {q['k'] for q, _ in B}
-    other = 'chemistry' if sid == 'physics' else 'physics'
+    others = ''.join(f'<a class="g" href="/12th/{o}/{EXP}.html"><small>Most expected 2027</small><b>{SUBJECTS[o]["name"]}</b></a>' for o in SUBJECTS if o != sid)
     main = f"""<main><div class="wrap">{crumb_html(items)}
 <div class="head"><div class="hi"><h1>Most expected {nm} questions 2027<small>Class 12 HSC, Maharashtra Board, with answers</small></h1><img src="/assets/board/expected.svg" alt="" width="70" height="70"></div>
 <p>The {len(B)} {nm} questions the board repeats most, from the 8 papers of March 2022 to February 2026. {four} of them came three or more times.</p></div>
 {acts(url, f"Most expected Class 12 {nm} questions for HSC 2027, with answers. Free PDF.", f"/12th/share/{sid}-{EXP}-story.jpg", f"/12th/pdf/{pdf_name(sid, EXP)}")}</div>
-{bar([('all', f'All {len(B)}')] + [(KIND[k][0], n) for k, n in (('2', 'Short answers'), ('3', S['longbtn']), ('4', 'Numericals')) if k in ks])}
+{bar([('all', f'All {len(B)}')] + [(kinds(S)[k][0], n) for k, n in btn(S) if k in ks])}
 <div class="wrap">{TOOLS}{sections(B, S, 0, True)}
-<nav class="nx" aria-label="More"><a class="n g" href="/12th/mock-tests/#{sid}"><span class="ic">{I["papers"]}</span><span><small>Next: test yourself</small><b>5 expected {nm} papers</b></span>{I["arrow"]}</a><a class="g" href="/12th/{other}/{EXP}.html"><small>Most expected 2027</small><b>{SUBJECTS[other]["name"]}</b></a><a class="g" href="/12th/{sid}/"><small>Back to dashboard</small><b>All {nm} chapters</b></a></nav>{S["note"]}</div></main>"""
+<nav class="nx" aria-label="More"><a class="n g" href="/12th/mock-tests/#{sid}"><span class="ic">{I["papers"]}</span><span><small>Next: test yourself</small><b>5 expected {nm} papers</b></span>{I["arrow"]}</a>{others}<a class="g solo" href="/12th/{sid}/"><small>Back to dashboard</small><b>All {nm} chapters</b></a></nav>{S["note"]}</div></main>"""
     t = f'Most Expected {nm} Questions 2027, Class 12 HSC, with Answers'
     d = f'{len(B)} most repeated Class 12 {nm} questions for the Maharashtra HSC exam 2027, with point-wise answers. From the 2022–2026 board papers. Free PDF.'
     sch = [crumbs(items), {'@context': 'https://schema.org', '@type': 'LearningResource', 'name': f'Most expected Class 12 {nm} questions 2027', 'description': d, 'url': SITE + url, 'inLanguage': 'en-IN', 'educationalLevel': 'Class 12', 'learningResourceType': 'Question bank with solutions', 'isAccessibleForFree': True, 'dateModified': TODAY, 'publisher': ORG}]
@@ -315,50 +330,51 @@ def expected_page(S):
 def expected_list(S, n, h, sub):
     li = ''.join(f'<li><a href="{c["url"]}#{q["id"]}"><span>{q["qh"]}<small>{E(c["t"])}, asked {len(q["y"])} times</small></span></a></li>' for q, c in S['best'][:n])
     return f'<section class="exp g"><div class="sh"><img src="/assets/board/expected.svg" alt="" width="46" height="46"><div><h2>{h}</h2><p>{sub}</p></div></div><ol>{li}</ol><a class="more" href="/12th/{S["sid"]}/{EXP}.html">See all {len(S["best"])} with answers {I["arrow"]}</a></section>'
+PATTERN = ((('A', '10 MCQs and 8 very short answers, 1 mark each', 18), ('B', 'Any 8 of 12, 2 marks each', 16), ('C', 'Any 8 of 12, 3 marks each', 24), ('D', 'Any 3 of 5, 4 marks each', 12)),
+           (('A', '8 MCQs of 2 marks each and 4 very short answers of 1 mark each', 20), ('B', 'Any 8 of 12, 2 marks each', 16), ('C', 'Any 8 of 12, 3 marks each', 24), ('D', 'Any 5 of 8, 4 marks each', 20)))
 def subject_page(S):
     sid, nm = S['sid'], S['name']; url = f'/12th/{sid}/'; items = [('Home', '/'), ('Class 12', '/12th/'), (nm, url)]; chs = S['chs']
     main = f"""<main><div class="wrap">{crumb_html(items)}
 <div class="head"><div class="hi"><h1>Class 12 {nm}<small>Important questions with answers, all {len(chs)} chapters, HSC 2027</small></h1><img src="/assets/board/{sid}.svg" alt="" width="76" height="76"></div>
 <p>Tap a chapter. You get every board question with its answer, on one page.</p></div>
 <section aria-label="{nm} chapters">{chapter_cards(S)}</section>
-{overview("What you get in " + nm, round(100*S["A"]/S["N"]), [("Questions with answers", S["N"]), ("From board papers", S["A"]), (S["longbtn"], S["D"]), ("Solved numericals", S["M"])])}
+{overview("What you get in " + nm, round(100*S["A"]/S["N"]), [("Questions with answers", S["N"]), ("From board papers", S["A"]), (S["longbtn"], S["D"]), ((S["num"][0].upper() + S["num"][1:]) if "num" in S else "Solved numericals", S["M"])])}
 {expected_list(S, 8, f"Most expected {nm} questions 2027", "Asked again and again since 2022.")}
 <section class="sec"><h2>Share {nm} with your class</h2><p>Send this page to your group.</p>{acts(url, f"Class 12 {nm}: all chapters, important questions with answers for HSC 2027. Free.", f"/12th/share/{sid}-story.jpg")}</section>
-<section class="sec"><h2>Paper pattern</h2><p>The {nm} theory paper is 70 marks in 3 hours.</p><div class="tw g"><table><thead><tr><th>Section</th><th>Questions</th><th>Marks</th></tr></thead><tbody>
-<tr><td>A</td><td>10 MCQs and 8 very short answers, 1 mark each</td><td>18</td></tr><tr><td>B</td><td>Any 8 of 12, 2 marks each</td><td>16</td></tr><tr><td>C</td><td>Any 8 of 12, 3 marks each</td><td>24</td></tr><tr><td>D</td><td>Any 3 of 5, 4 marks each</td><td>12</td></tr></tbody></table></div></section>
+<section class="sec"><h2>Paper pattern</h2><p>The {nm} theory paper is {80 if sid == "maths" else 70} marks in 3 hours.</p><div class="tw g"><table><thead><tr><th>Section</th><th>Questions</th><th>Marks</th></tr></thead><tbody>{"".join(f"<tr><td>{x}</td><td>{y}</td><td>{z}</td></tr>" for x, y, z in PATTERN[sid == "maths"])}</tbody></table></div></section>
 <nav class="nx" aria-label="More"><a class="n g" href="/12th/mock-tests/#{sid}"><span class="ic">{I["papers"]}</span><span><small>Next: test yourself</small><b>5 expected {nm} papers 2027</b></span>{I["arrow"]}</a><a class="g solo" href="/12th/"><small>Back to dashboard</small><b>Class 12 Board Hacks</b></a></nav>
 {f'<p class="note" style="margin-bottom:-14px">{S["src"]}</p>' if S["src"] else ""}{S["note"]}</div></main>"""
     t = f'Class 12 {nm} Important Questions 2027 with Answers | HSC Board'
-    d = f'Class 12 {nm} important questions for HSC 2027: all {len(chs)} chapters, {S["A"]} Maharashtra Board questions with answers and {S["M"]} numericals. Free PDFs.'
+    d = f'Class 12 {nm} important questions for HSC 2027: all {len(chs)} chapters, {S["A"]} Maharashtra Board questions with answers, step by step. Free PDFs.'
     sch = [crumbs(items), {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': t, 'description': d, 'url': SITE + url, 'publisher': ORG, 'mainEntity': {'@type': 'ItemList', 'itemListElement': [{'@type': 'ListItem', 'position': j + 1, 'name': c['t'], 'url': SITE + c['url']} for j, c in enumerate(chs)]}}]
     write(url, page(t, d, SITE + url, main, sch, og=f'/12th/share/{sid}.jpg', sub=sid)); return url
 FAQ = [('Is Class 12 Board Hacks free?', 'Yes. Every chapter and every PDF is free, with no login and no phone number.'),
        ('Which board is this for?', 'HSC Class 12 Science, Maharashtra State Board. Physics, Chemistry and Maths are ready now.'),
-       ('What is inside each chapter?', 'Physics and Chemistry chapters have the questions asked in the Maharashtra Board HSC papers from 2022 to 2026, with point-wise answers, derivations, reactions and solved numericals. Maths chapters have formulas and solved MHT-CET previous year questions.'),
+       ('What is inside each chapter?', 'Each chapter has the questions asked in the Maharashtra Board HSC papers from 2022 to 2026, with point-wise answers. Physics has derivations, diagrams and numericals, Chemistry has reactions and structures, and Maths has proofs, graphs and step-by-step solutions. Every chapter has a free PDF.'),
        ('Will the expected questions come in the 2027 exam?', 'No one can promise that. These are the questions the board has repeated most since 2022, so they are the best place to start.'),
        ('Where is MindSkyra Institute?', 'Uttam Nagar, Pune, near NDA Road. We teach Class 7 to 12 in the classroom, and online across India. WhatsApp +91 70586 23898 to book a free demo.')]
 def hub(data):
-    P, C = data['physics'], data['chemistry']; url = '/12th/'; items = [('Home', '/'), ('Class 12 Board Hacks', url)]; maths = json.load(open(os.path.join(HERE, 'maths-chapters.json'), encoding='utf-8'))
-    N, A, D, M = (P[k] + C[k] for k in 'NADM')
-    tiles = [('/12th/physics/', 'physics', 'Physics', '16 chapters'), ('/12th/chemistry/', 'chemistry', 'Chemistry', '16 chapters'), ('#math', 'maths', 'Maths', '15 chapters'), (f'/12th/physics/{EXP}.html', 'expected', 'Expected', '2027 questions'), ('/12th/mock-tests/', 'papers', 'Mock papers', '15 with solutions'), ('/mhtcet/', 'cet', 'MHT-CET', 'Free mock tests')]
-    idx = [[c['t'], c['url'], S['name'], f'{len(c["qs"])} questions'] for S in (P, C) for c in S['chs']] + [[m['t'], m['u'], 'Maths', m['m']] for m in maths]
-    mico = ico('<path d="M5 4h11M5 4l6 8-6 8h12M20 8v3M18.5 9.500h3"/>', 2)
-    lists = ''.join(f'<div class="g"><h3><a href="/12th/{S["sid"]}/">{S["name"]}</a></h3>' + ''.join(f'<a href="{c["url"]}">{c["i"]+1}. {E(c["t"])}</a>' for c in S['chs']) + '</div>' for S in (P, C))
+    ALL = list(data.values()); url = '/12th/'; items = [('Home', '/'), ('Class 12 Board Hacks', url)]
+    N, A = (sum(S[k] for S in ALL) for k in 'NA')
+    tiles = [(f'/12th/{S["sid"]}/', S['sid'], S['name'], f'{len(S["chs"])} chapters') for S in ALL] + [(f'/12th/physics/{EXP}.html', 'expected', 'Expected', '2027 questions'), ('/12th/mock-tests/', 'papers', 'Mock papers', '15 with solutions'), ('/mhtcet/', 'cet', 'MHT-CET', 'Free mock tests')]
+    idx = [[c['t'], c['url'], S['name'], f'{len(c["qs"])} questions'] for S in ALL for c in S['chs']]
+    old = {'maths': 'math'}   # older links point to /12th/#math
+    lists = ''.join(f'<div class="g" id="{old.get(S["sid"], S["sid"])}"><h3><a href="/12th/{S["sid"]}/">{S["name"]}</a></h3>' + ''.join(f'<a href="{c["url"]}">{c["i"]+1}. {E(c["t"])}</a>' for c in S['chs']) + '</div>' for S in ALL)
     main = f"""<main><div class="wrap">{crumb_html(items)}
 <div class="head"><h1>Class 12 Board Hacks<small>HSC Science, Maharashtra Board, exam 2027</small></h1><p>Choose a subject, tap a chapter, and revise every board question with its answer.</p></div>
-<section class="ban"><img src="/assets/board/cap.svg" alt="" width="200" height="200"><p>Learn, practice, excel</p><h2>Most expected questions 2027</h2><div class="go"><a href="/12th/physics/{EXP}.html">Physics {I["arrow"]}</a><a href="/12th/chemistry/{EXP}.html">Chemistry {I["arrow"]}</a></div></section>
+<section class="ban"><img src="/assets/board/cap.svg" alt="" width="200" height="200"><p>Learn, practice, excel</p><h2>Most expected questions 2027</h2><div class="go">{"".join(f'<a href="/12th/{S["sid"]}/{EXP}.html">{S["name"]} {I["arrow"]}</a>' for S in ALL)}</div></section>
 <nav class="tiles" aria-label="Subjects">{"".join(f'<a class="tile g" href="{u}"><img src="/assets/board/{i}.svg" alt="" width="58" height="58"><b>{n}</b><small>{s}</small></a>' for u, i, n, s in tiles)}</nav>
 <div class="find">{I["search"]}<input id="lxSearch" type="search" placeholder="Search a chapter" autocomplete="off" aria-label="Search Class 12 chapters"><div class="res" id="lxResults" hidden></div></div>
-{overview("Physics and Chemistry question bank", round(100*A/N), [("Questions with answers", N), ("From board papers 2022–26", A), ("Long answers", D), ("Solved numericals", M)])}
-<section class="sec"><h2>Share with your class</h2><p>Free for everyone, no login.</p>{acts(url, "Class 12 Board Hacks: Physics and Chemistry important questions with answers for HSC 2027. Free.", "/12th/share/class-12-story.jpg")}</section>
-<section class="sec"><h2>All chapters</h2><p>Physics and Chemistry in textbook order.</p><div class="map" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))">{lists}</div></section>
-<section class="sec" id="math"><h2>Maths</h2><p>Formulas and solved MHT-CET previous year questions, Part 1 and Part 2.</p><ol class="chs c3">{"".join(f'<li><a class="g" href="{m["u"]}"><span class="ic">{mico}</span><span><b>{i+1}. {E(m["t"])}</b><small>{m["m"]}</small></span>{I["right"]}</a></li>' for i, m in enumerate(maths))}</ol></section>
+{overview("Your 2027 question bank", round(100*A/N), [("Questions with answers", f"{N:,}")] + [(S["name"], S["N"]) for S in ALL])}
+<section class="sec"><h2>Share with your class</h2><p>Free for everyone, no login.</p>{acts(url, "Class 12 Board Hacks: Physics, Chemistry and Maths important questions with answers for HSC 2027. Free.", "/12th/share/class-12-story.jpg")}</section>
+<section class="sec"><h2>All chapters</h2><p>In textbook order.</p><div class="map" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))">{lists}</div></section>
+<p class="txt">Preparing for MHT-CET? <a href="/free-library/hsc-class-12-pcm.html">Open formulas and solved MHT-CET questions for every chapter</a>.</p>
 <div id="pdfs"></div>
 <section class="sec faq"><h2>Questions students ask</h2><p></p>{"".join(f'<details class="g"><summary>{q}</summary><p>{a}</p></details>' for q, a in FAQ)}</section></div></main>
 {READER}<script type="application/json" id="idx">{json.dumps(idx, ensure_ascii=False)}</script>"""
     t = 'Class 12 Board Hacks: HSC Important Questions 2027 | MindSkyra'
-    d = f'{N} Class 12 Physics and Chemistry important questions with answers for the Maharashtra HSC 2027 exam. Chapter PDFs, expected papers and Maths. Free.'
-    sch = [crumbs(items), {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': t, 'url': SITE + url, 'description': d, 'publisher': ORG, 'hasPart': [{'@type': 'CollectionPage', 'name': f'Class 12 {S["name"]} important questions', 'url': f'{SITE}/12th/{S["sid"]}/'} for S in (P, C)]},
+    d = f'{N:,} Class 12 Physics, Chemistry and Maths important questions with answers for the Maharashtra HSC 2027 exam. Chapter PDFs and expected papers. Free.'
+    sch = [crumbs(items), {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': t, 'url': SITE + url, 'description': d, 'publisher': ORG, 'hasPart': [{'@type': 'CollectionPage', 'name': f'Class 12 {S["name"]} important questions', 'url': f'{SITE}/12th/{S["sid"]}/'} for S in ALL]},
            {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in FAQ]}]
     write(url, page(t, d, SITE + url, main, sch, og='/12th/share/class-12.jpg', extra_js=f'<script src="/free-library/board-hub.js?v={VER}" defer></script>'))
 READER = open(os.path.join(HERE, 'reader.html'), encoding='utf-8').read()
@@ -374,7 +390,7 @@ def main():
     hub(data)
     json.dump(summary, open(os.path.join(HERE, 'summary.json'), 'w'), indent=1)
     sm = os.path.join(ROOT, 'sitemap.xml'); x = open(sm, encoding='utf-8').read()
-    x = re.sub(r'  <url><loc>[^<]*/12th/(physics|chemistry)/[^\n]*\n', '', x)
+    x = re.sub(r'  <url><loc>[^<]*/12th/(physics|chemistry|maths)/[^\n]*\n', '', x)
     x = re.sub(r'(<loc>[^<]*/12th/</loc><lastmod>)[^<]*', r'\g<1>' + TODAY, x)
     x = x.replace('</urlset>', ''.join(f'  <url><loc>{SITE}{u}</loc><lastmod>{TODAY}</lastmod><priority>{p}</priority></url>\n' for u, p in urls) + '</urlset>')
     open(sm, 'w', encoding='utf-8').write(x)

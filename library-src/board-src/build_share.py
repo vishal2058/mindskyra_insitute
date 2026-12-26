@@ -32,12 +32,12 @@ def doc(S, title, sub, groups):
     return f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>{E(title)} | MindSkyra</title><link rel="stylesheet" href="file://{ROOT}/free-library/katex/katex.min.css"><style>{CSS}</style></head><body class="pp bq"><div class="wm"><img src="file://{ROOT}/assets/logo-mark.png"><b>MindSkyra®</b></div>{b}</body></html>'
 def groups(qs, S, ch=False):
     out = []; no = 0
-    for k, (_, kn, _) in KIND.items():
+    for k, (_, kn, _) in bb.kinds(S).items():
         g = []
         for x in qs:
             q, c = x if ch else (x, None)
             if q['k'] == k: no += 1; g.append(q_html(q, S, no if ch else q['no'], c['t'] if ch else ''))
-        if g: out.append((S['long'][0].upper() + S['long'][1:] if k == '3' else kn, g))
+        if g: out.append((kn, g))
     return out
 def card(title, sub, icon, story, line):
     w, h = (1080, 1920) if story else (1200, 630); fs = (112 if len(title) < 24 else 92 if len(title) < 40 else 78) if story else (86 if len(title) < 24 else 70 if len(title) < 40 else 60)
@@ -54,14 +54,14 @@ def card(title, sub, icon, story, line):
 def main():
     from playwright.sync_api import sync_playwright
     data = bb.load(); do = sys.argv[1:] or ['pdf', 'img']; tot = 0
-    os.makedirs(PDF, exist_ok=True); os.makedirs(IMG, exist_ok=True); docs, cards = [], [('class-12', 'Class 12 Board Hacks', 'Physics and Chemistry important questions with answers, HSC 2027', 'cap', '768 questions with point-wise answers, chapter by chapter')]
+    os.makedirs(PDF, exist_ok=True); os.makedirs(IMG, exist_ok=True); docs, cards = [], [('class-12', 'Class 12 Board Hacks', 'Physics, Chemistry and Maths important questions with answers, HSC 2027', 'cap', f'{sum(S["N"] for S in data.values()):,} questions with point-wise answers, chapter by chapter')]
     for sid, S in data.items():
         nm = S['name']
         for c in S['chs']:
             docs.append((pdf_name(sid, c['slug']), f'{c["t"]}: Class 12 {nm}', doc(S, c['t'], f'Class 12 {nm}, chapter {c["i"]+1}. Important questions with answers for HSC 2027', ([('Most expected in 2027', ['<ol style="margin:0 0 2mm;padding-left:10mm">' + ''.join(f'<li style="margin-bottom:1mm">{q["qh"]} <small style="color:#46527f">(Q. {q["no"]})</small></li>' for q in c['rep']) + '</ol>'])] + groups(c['qs'], S)))))
             cards.append((f'{sid}-{c["slug"]}', c['t'], f'Class 12 {nm} important questions with answers, HSC 2027', c['g'], f'{len(c["qs"])} questions with point-wise answers. Free PDF.'))
         docs.append((pdf_name(sid, EXP), f'Most expected {nm} questions 2027', doc(S, f'Most expected {nm} questions 2027', f'Class 12 HSC, Maharashtra Board. {len(S["best"])} most repeated questions with answers', groups(S['best'], S, True))))
-        cards += [(sid, f'Class 12 {nm}', 'All 16 chapters. Important questions with answers, HSC 2027', sid, f'{S["N"]} questions with point-wise answers. Free PDFs.'), (f'{sid}-{EXP}', f'Most expected {nm} questions 2027', 'Class 12 HSC board, with answers', 'expected', 'The questions the board repeats most. Free PDF.')]
+        cards += [(sid, f'Class 12 {nm}', f'All {len(S["chs"])} chapters. Important questions with answers, HSC 2027', sid, f'{S["N"]} questions with point-wise answers. Free PDFs.'), (f'{sid}-{EXP}', f'Most expected {nm} questions 2027', 'Class 12 HSC board, with answers', 'expected', 'The questions the board repeats most. Free PDF.')]
     with sync_playwright() as p:
         b = p.chromium.launch(executable_path=os.environ.get('CHROME', '/usr/bin/google-chrome'), args=['--no-sandbox']); g = b.new_page(); tmp = '/tmp/msk-share.html'
         def show(h): open(tmp, 'w', encoding='utf-8').write(h); g.goto('file://' + tmp); g.evaluate('document.fonts.ready.then(()=>1)')

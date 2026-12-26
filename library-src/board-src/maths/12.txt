@@ -1,0 +1,69 @@
+@1 2|F25|Find the area bounded by the line $y=x$, the X axis and the lines $x=-1$ and $x=4$.
+The part from $x=-1$ to $0$ is below the X axis, so its area is taken as positive.
+[[area:-2,5,-2,5#x;0#-1,4]]
+$A=\left|\displaystyle\int_{-1}^0x\,dx\right|+\int_0^4x\,dx=\frac12+8$
+**$\dfrac{17}2$ sq. units**
+
+@1 2|J23|Find the area bounded by the line $y=2x$, the X axis and the line $x=3$.
+$A=\displaystyle\int_0^32x\,dx=\left[x^2\right]_0^3$
+**9 sq. units**
+
+@2 2|F25|Find the area bounded by the parabola $y^2=16x$ and its latus rectum.
+[[area:-1,6,-9,9#4*sqrt(x)@0:6;-4*sqrt(x)@0:6;x*=4#0,4]]
+$a=4$; the latus rectum is $x=4$.
+$A=2\displaystyle\int_0^44\sqrt x\,dx=8\cdot\frac23\left[x^{3/2}\right]_0^4=\frac{16}3\times8$
+**$\dfrac{128}{3}$ sq. units**
+
+@2 2|J23|Find the area of the region bounded by the curve $y=x^2$, the X axis and the lines $x=1,\;x=3$.
+$A=\displaystyle\int_1^3x^2\,dx=\left[\frac{x^3}3\right]_1^3=\frac{27-1}3$
+**$\dfrac{26}3$ sq. units**
+
+@2 2|F23|Find the area of the region bounded by $y^2=4x$, the X axis and the lines $x=1,\;x=4$, for $y\ge0$.
+$A=\displaystyle\int_1^42\sqrt x\,dx=\frac43\left[x^{3/2}\right]_1^4=\frac43(8-1)$
+**$\dfrac{28}3$ sq. units**
+
+@2 2|F23|Find the area of the region bounded by the curve $y=x^2$ and the line $y=4$.
+[[area:-3,3,-1,5#4;x*x#-2,2]]
+They meet at $x=\pm2$. $A=2\displaystyle\int_0^2(4-x^2)dx=2\left[4x-\frac{x^3}3\right]_0^2=2\left(8-\frac83\right)$
+**$\dfrac{32}3$ sq. units**
+
+@2 2|F24|Find the area of the region bounded by the curve $y=x^2$, the X axis and the lines $x=1$ and $x=2$.
+$A=\displaystyle\int_1^2x^2\,dx=\left[\frac{x^3}3\right]_1^2=\frac{8-1}3$
+**$\dfrac73$ sq. units**
+
+@4 4|F26|Find the area enclosed between the circle $x^2+y^2=1$ and the line $x+y=1$, lying in the first quadrant.
+[[area:-1.3,1.4,-1.3,1.3#sqrt(1-x*x)@-1:1;1-x;-sqrt(1-x*x)@-1:1#0,1]]
+They meet at (1, 0) and (0, 1).
+$$A=\int_0^1\sqrt{1-x^2}\,dx-\int_0^1(1-x)\,dx$$
+$=\left[\dfrac x2\sqrt{1-x^2}+\dfrac12\sin^{-1}x\right]_0^1-\left[x-\dfrac{x^2}2\right]_0^1=\dfrac12\cdot\dfrac\pi2-\dfrac12$
+**$\left(\dfrac\pi4-\dfrac12\right)$ sq. units**
+
+@4 4|J25|Find the area of the region lying between the parabolas $y^2=4x$ and $x^2=4y$.
+[[area:-2,6,-3,6#2*sqrt(x)@0:6;x*x/4;-2*sqrt(x)@0:6#0,4]]
+Substituting $y=\dfrac{x^2}4$: $\dfrac{x^4}{16}=4x\Rightarrow x(x^3-64)=0$, so $x=0$ or $x=4$.
+$$A=\int_0^4\left(2\sqrt x-\frac{x^2}4\right)dx=\left[\frac43x^{3/2}-\frac{x^3}{12}\right]_0^4=\frac{32}3-\frac{16}3$$
+**$\dfrac{16}3$ sq. units**
+
+@4 4|J24|Find the area of the ellipse $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$. Hence write the area of $\dfrac{x^2}{25}+\dfrac{y^2}{16}=1$.
+By symmetry the area is 4 times the area in the first quadrant, where $y=\dfrac ba\sqrt{a^2-x^2}$.
+$$A=\frac{4b}a\int_0^a\sqrt{a^2-x^2}\,dx=\frac{4b}a\left[\frac x2\sqrt{a^2-x^2}+\frac{a^2}2\sin^{-1}\frac xa\right]_0^a=\frac{4b}a\cdot\frac{a^2}2\cdot\frac\pi2$$
+**$A=\pi ab$ sq. units**
+For $a=5,\;b=4$: **area $=20\pi$ sq. units**
+
+@4 4|M22|Find the area of the region lying between the parabolas $y^2=4ax$ and $x^2=4ay$, where $a>0$.
+Put $y=\dfrac{x^2}{4a}$ in $y^2=4ax$: $x^4=64a^3x$, so $x=0$ or $x=4a$. They meet at (0, 0) and $(4a,4a)$.
+$A=\displaystyle\int_0^{4a}\left(2\sqrt a\sqrt x-\frac{x^2}{4a}\right)dx$
+$=\left[\dfrac43\sqrt a\,x^{3/2}-\dfrac{x^3}{12a}\right]_0^{4a}=\dfrac{32a^2}3-\dfrac{16a^2}3$
+**$\dfrac{16a^2}3$ sq. units**
+
+@4 4||Find the area of the region bounded by the parabola $y=x^2$ and the line $y=x+2$.
+$x^2=x+2\Rightarrow(x-2)(x+1)=0$, so they meet at $x=-1$ and $x=2$.
+[[area:-3,3,-1,6#x+2;x*x#-1,2]]
+$A=\displaystyle\int_{-1}^2(x+2-x^2)\,dx=\left[\frac{x^2}2+2x-\frac{x^3}3\right]_{-1}^2=\frac{10}3-\left(-\frac76\right)$
+**$\dfrac92$ sq. units**
+
+@4 4||Using integration, find the area of the circle $x^2+y^2=a^2$.
+The circle is symmetric about both axes, so the area is 4 times the part in the first quadrant.
+$A=4\displaystyle\int_0^a\sqrt{a^2-x^2}\,dx=4\left[\frac x2\sqrt{a^2-x^2}+\frac{a^2}2\sin^{-1}\frac xa\right]_0^a$
+$=4\left(\dfrac{a^2}2\cdot\dfrac\pi2\right)$
+**$\pi a^2$ sq. units**
