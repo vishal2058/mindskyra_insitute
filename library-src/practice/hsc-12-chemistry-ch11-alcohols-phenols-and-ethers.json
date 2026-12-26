@@ -1,7 +1,7 @@
 {
  "chapter": "Alcohols, Phenols and Ethers",
  "math": true,
- "total": 170,
+ "total": 169,
  "pyqs": 104,
  "topics": [
   {
@@ -2223,9 +2223,9 @@
      "q": "Hydroboration–oxidation of but-1-ene gives",
      "o": [
       "butan-1-ol",
+      "2-methylpropan-1-ol",
       "pentan-1-ol",
-      "propan-1-ol",
-      "2-methylpropan-1-ol"
+      "propan-1-ol"
      ],
      "a": 0,
      "exp": {
@@ -2242,10 +2242,10 @@
      "tag": "Practice (CET pattern)",
      "q": "Hydroboration–oxidation of 2-methylpropene gives",
      "o": [
-      "butan-1-ol",
-      "2-methylpropan-1-ol",
       "propan-1-ol",
-      "pentan-1-ol"
+      "2-methylpropan-1-ol",
+      "pentan-1-ol",
+      "butan-1-ol"
      ],
      "a": 1,
      "exp": {
@@ -2262,9 +2262,9 @@
      "tag": "Practice (CET pattern)",
      "q": "Hydroboration–oxidation of pent-1-ene gives",
      "o": [
+      "propan-1-ol",
       "butan-1-ol",
       "2-methylpropan-1-ol",
-      "propan-1-ol",
       "pentan-1-ol"
      ],
      "a": 3,
@@ -2280,34 +2280,14 @@
     },
     {
      "tag": "Practice (CET pattern)",
-     "q": "Hydroboration–oxidation of propene (first step $\\ce{B2H6}$) gives",
-     "o": [
-      "propan-1-ol",
-      "butan-1-ol",
-      "2-methylpropan-1-ol",
-      "pentan-1-ol"
-     ],
-     "a": 0,
-     "exp": {
-      "concept": "Acid hydration of an alkene follows Markovnikov's rule. Hydroboration–oxidation gives the anti-Markovnikov alcohol, with –OH on the carbon that has more H.",
-      "formula": "",
-      "steps": [
-       "–OH goes to the terminal carbon.",
-       "The product is propan-1-ol."
-      ],
-      "trap": ""
-     }
-    },
-    {
-     "tag": "Practice (CET pattern)",
      "q": "Acid-catalysed hydration of propene gives",
      "o": [
+      "propan-2-ol",
       "2-methylpropan-2-ol",
       "butan-2-ol",
-      "propan-2-ol",
       "pentan-2-ol"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "Acid hydration of an alkene follows Markovnikov's rule. Hydroboration–oxidation gives the anti-Markovnikov alcohol, with –OH on the carbon that has more H.",
       "formula": "",
@@ -2322,12 +2302,12 @@
      "tag": "Practice (CET pattern)",
      "q": "Acid-catalysed hydration of but-1-ene gives",
      "o": [
-      "pentan-2-ol",
-      "butan-2-ol",
+      "2-methylpropan-2-ol",
       "propan-2-ol",
-      "2-methylpropan-2-ol"
+      "butan-2-ol",
+      "pentan-2-ol"
      ],
-     "a": 1,
+     "a": 2,
      "exp": {
       "concept": "Acid hydration of an alkene follows Markovnikov's rule. Hydroboration–oxidation gives the anti-Markovnikov alcohol, with –OH on the carbon that has more H.",
       "formula": "",
@@ -2343,11 +2323,11 @@
      "q": "Acid-catalysed hydration of 2-methylpropene gives",
      "o": [
       "propan-2-ol",
-      "butan-2-ol",
       "2-methylpropan-2-ol",
+      "butan-2-ol",
       "pentan-2-ol"
      ],
-     "a": 2,
+     "a": 1,
      "exp": {
       "concept": "Acid hydration of an alkene follows Markovnikov's rule. Hydroboration–oxidation gives the anti-Markovnikov alcohol, with –OH on the carbon that has more H.",
       "formula": "",
@@ -2362,12 +2342,12 @@
      "tag": "Practice (CET pattern)",
      "q": "Acid-catalysed hydration of pent-1-ene gives",
      "o": [
-      "pentan-2-ol",
       "propan-2-ol",
       "2-methylpropan-2-ol",
+      "pentan-2-ol",
       "butan-2-ol"
      ],
-     "a": 0,
+     "a": 2,
      "exp": {
       "concept": "Acid hydration of an alkene follows Markovnikov's rule. Hydroboration–oxidation gives the anti-Markovnikov alcohol, with –OH on the carbon that has more H.",
       "formula": "",
@@ -2382,12 +2362,12 @@
      "tag": "Practice (CET pattern)",
      "q": "Methanal reacts with $\\ce{CH3MgBr}$ followed by hydrolysis to give",
      "o": [
+      "ethanol",
       "butan-2-ol",
-      "propan-2-ol",
       "2-methylpropan-2-ol",
-      "ethanol"
+      "propan-2-ol"
      ],
-     "a": 3,
+     "a": 0,
      "exp": {
       "concept": "Grignard reagent + HCHO → 1°, other aldehydes → 2°, ketones → 3° alcohol.",
       "formula": "",
@@ -2402,8 +2382,8 @@
      "tag": "Practice (CET pattern)",
      "q": "Ethanal reacts with $\\ce{CH3MgBr}$ followed by hydrolysis to give",
      "o": [
-      "2-methylpropan-2-ol",
       "2-methylbutan-2-ol",
+      "2-methylpropan-2-ol",
       "ethanol",
       "propan-2-ol"
      ],
@@ -2422,12 +2402,12 @@
      "tag": "Practice (CET pattern)",
      "q": "Propanone reacts with $\\ce{CH3MgBr}$ followed by hydrolysis to give",
      "o": [
-      "butan-2-ol",
-      "2-methylpropan-2-ol",
       "propan-2-ol",
-      "ethanol"
+      "ethanol",
+      "butan-2-ol",
+      "2-methylpropan-2-ol"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "Grignard reagent + HCHO → 1°, other aldehydes → 2°, ketones → 3° alcohol.",
       "formula": "",
@@ -2442,12 +2422,12 @@
      "tag": "Practice (CET pattern)",
      "q": "Butanone reacts with $\\ce{CH3MgBr}$ followed by hydrolysis to give",
      "o": [
-      "2-methylbutan-2-ol",
       "propan-2-ol",
-      "2-methylpropan-2-ol",
-      "ethanol"
+      "2-methylbutan-2-ol",
+      "ethanol",
+      "2-methylpropan-2-ol"
      ],
-     "a": 0,
+     "a": 1,
      "exp": {
       "concept": "Grignard reagent + HCHO → 1°, other aldehydes → 2°, ketones → 3° alcohol.",
       "formula": "",
@@ -2462,12 +2442,12 @@
      "tag": "Practice (CET pattern)",
      "q": "Propanal reacts with $\\ce{CH3MgBr}$ followed by hydrolysis to give",
      "o": [
-      "2-methylpropan-2-ol",
-      "propan-2-ol",
       "butan-2-ol",
-      "ethanol"
+      "ethanol",
+      "propan-2-ol",
+      "2-methylpropan-2-ol"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "Grignard reagent + HCHO → 1°, other aldehydes → 2°, ketones → 3° alcohol.",
       "formula": "",
@@ -2482,12 +2462,12 @@
      "tag": "Practice (CET pattern)",
      "q": "Lucas reagent is",
      "o": [
+      "conc. H<sub>2</sub>SO<sub>4</sub> + K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>",
       "NaOH + I<sub>2</sub>",
       "conc. HCl + anhydrous ZnCl<sub>2</sub>",
-      "ammoniacal AgNO<sub>3</sub>",
-      "conc. H<sub>2</sub>SO<sub>4</sub> + K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>"
+      "ammoniacal AgNO<sub>3</sub>"
      ],
-     "a": 1,
+     "a": 2,
      "exp": {
       "concept": "Lucas reagent (conc. HCl + anhydrous $\\ce{ZnCl2}$) turns alcohols into alkyl chlorides through a carbocation: 3° at once, 2° in about 5 minutes, 1° only on heating.",
       "formula": "",
@@ -2525,11 +2505,11 @@
      "q": "Which reagent is used to prepare p-benzoquinone from phenol?",
      "o": [
       "Zn dust",
-      "$\\ce{CHCl3}$ + NaOH",
+      "$\\ce{Na2Cr2O7}$ + $\\ce{H2SO4}$",
       "$\\ce{Br2}$ in $\\ce{CS2}$",
-      "$\\ce{Na2Cr2O7}$ + $\\ce{H2SO4}$"
+      "$\\ce{CHCl3}$ + NaOH"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "Oxidation of phenol with chromic acid removes the H of –OH and puts a second oxygen at the para position.",
       "formula": "",
@@ -2545,8 +2525,8 @@
      "q": "Which substance gives a deep purple, violet or green colour with phenol?",
      "o": [
       "Bromine water",
-      "Lucas reagent",
       "Sodium bicarbonate",
+      "Lucas reagent",
       "Neutral ferric chloride"
      ],
      "a": 3,
@@ -2564,9 +2544,9 @@
      "tag": "MHT-CET 2026 · 12 May (E)",
      "q": "Phenol on reaction with conc. $\\ce{HNO3}$ and conc. $\\ce{H2SO4}$ gives",
      "o": [
-      "m-nitrophenol",
-      "p-nitrophenol only",
       "o-nitrophenol only",
+      "p-nitrophenol only",
+      "m-nitrophenol",
       "2,4,6-trinitrophenol"
      ],
      "a": 3,
@@ -2584,9 +2564,9 @@
      "tag": "MHT-CET 2026 · 15 Apr (M)",
      "q": "Phenol reacts with bromine water to give",
      "o": [
+      "o-bromophenol",
       "3,5-dibromophenol",
       "p-bromophenol",
-      "o-bromophenol",
       "2,4,6-tribromophenol"
      ],
      "a": 3,
@@ -2604,12 +2584,12 @@
      "tag": "MHT-CET 2026 · 15 Apr (E)",
      "q": "The reaction of phenol with chloroform in aqueous NaOH is called",
      "o": [
+      "Friedel–Crafts reaction",
       "Kolbe reaction",
       "Williamson synthesis",
-      "Reimer–Tiemann reaction",
-      "Friedel–Crafts reaction"
+      "Reimer–Tiemann reaction"
      ],
-     "a": 2,
+     "a": 3,
      "exp": {
       "concept": "Reimer–Tiemann puts a –CHO group at the ortho position of phenol.",
       "formula": "",
@@ -2624,12 +2604,12 @@
      "tag": "MHT-CET 2026 · 15 May (M)",
      "q": "Which of the following compounds is obtained when phenol is heated with Zn dust?",
      "o": [
-      "Zinc phenoxide",
       "Cyclohexanol",
-      "Benzoic acid",
-      "Benzene"
+      "Zinc phenoxide",
+      "Benzene",
+      "Benzoic acid"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "–OH pushes electrons into the ring, so phenol reacts very fast with electrophiles at ortho and para positions.",
       "formula": "",
@@ -2642,6 +2622,26 @@
     },
     {
      "tag": "MHT-CET 2024 · 03 May (E) | MHT-CET 2023 · 09 May (M) | MHT-CET 2022 · 06 Aug (M)",
+     "q": "Phenol is treated with zinc dust, heat. The product is",
+     "o": [
+      "salicylaldehyde",
+      "cyclohexanol",
+      "2,4,6-trinitrophenol",
+      "benzene"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "–OH pushes electrons into the ring, so phenol reacts very fast with electrophiles at ortho and para positions.",
+      "formula": "",
+      "steps": [
+       "Zinc removes oxygen: $\\ce{C6H5OH + Zn -> C6H6 + ZnO}$",
+       "Why not the others: cyclohexanol goes with $\\ce{H2}$, Ni at 433 K; salicylaldehyde goes with $\\ce{CHCl3}$ + aq. NaOH, then acid; 2,4,6-trinitrophenol goes with conc. $\\ce{HNO3}$ + conc. $\\ce{H2SO4}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 09 May (M) | MHT-CET 2024 · 03 May (E) | MHT-CET 2022 · 06 Aug (M)",
      "q": "Phenol is treated with zinc dust, heat. The product is",
      "o": [
       "benzene",
@@ -2661,33 +2661,13 @@
      }
     },
     {
-     "tag": "MHT-CET 2023 · 09 May (M) | MHT-CET 2024 · 03 May (E) | MHT-CET 2022 · 06 Aug (M)",
-     "q": "Phenol is treated with zinc dust, heat. The product is",
-     "o": [
-      "salicylaldehyde",
-      "benzene",
-      "2,4,6-trinitrophenol",
-      "cyclohexanol"
-     ],
-     "a": 1,
-     "exp": {
-      "concept": "–OH pushes electrons into the ring, so phenol reacts very fast with electrophiles at ortho and para positions.",
-      "formula": "",
-      "steps": [
-       "Zinc removes oxygen: $\\ce{C6H5OH + Zn -> C6H6 + ZnO}$",
-       "Why not the others: cyclohexanol goes with $\\ce{H2}$, Ni at 433 K; salicylaldehyde goes with $\\ce{CHCl3}$ + aq. NaOH, then acid; 2,4,6-trinitrophenol goes with conc. $\\ce{HNO3}$ + conc. $\\ce{H2SO4}$."
-      ],
-      "trap": ""
-     }
-    },
-    {
      "tag": "MHT-CET 2023 · 09 May (M) | MHT-CET 2021 · 24 Sep (M)",
      "q": "Phenol is treated with conc. $\\ce{HNO3}$ + conc. $\\ce{H2SO4}$. The product is",
      "o": [
-      "cyclohexanol",
+      "benzene",
       "2,4,6-trinitrophenol",
       "salicylic acid",
-      "benzene"
+      "cyclohexanol"
      ],
      "a": 1,
      "exp": {
@@ -2704,12 +2684,12 @@
      "tag": "MHT-CET 2023 · 11 May (M)",
      "q": "Phenol reacts with dilute $\\ce{HNO3}$ at low temperature to give",
      "o": [
+      "only m-nitrophenol",
       "a mixture of o- and p-nitrophenol",
       "nitrobenzene",
-      "only m-nitrophenol",
       "picric acid"
      ],
-     "a": 0,
+     "a": 1,
      "exp": {
       "concept": "–OH pushes electrons into the ring, so phenol reacts very fast with electrophiles at ortho and para positions.",
       "formula": "",
@@ -2725,8 +2705,8 @@
      "q": "Identify the solvent used in bromination of phenol to obtain 2,4,6-tribromophenol.",
      "o": [
       "Water",
-      "Carbon tetrachloride",
       "Chloroform",
+      "Carbon tetrachloride",
       "Carbon disulphide"
      ],
      "a": 0,
@@ -2744,12 +2724,12 @@
      "tag": "MHT-CET 2022 · 06 Aug (M) | MHT-CET 2024 · 03 May (E) | MHT-CET 2023 · 09 May (M)",
      "q": "Phenol is treated with zinc dust, heat. The product is",
      "o": [
-      "salicylaldehyde",
       "benzene",
+      "cyclohexanol",
       "2,4,6-trinitrophenol",
-      "cyclohexanol"
+      "salicylaldehyde"
      ],
-     "a": 1,
+     "a": 0,
      "exp": {
       "concept": "–OH pushes electrons into the ring, so phenol reacts very fast with electrophiles at ortho and para positions.",
       "formula": "",
@@ -2786,8 +2766,8 @@
      "o": [
       "2,4,6-trinitrophenol",
       "salicylic acid",
-      "cyclohexanol",
-      "benzene"
+      "benzene",
+      "cyclohexanol"
      ],
      "a": 1,
      "exp": {
@@ -2804,10 +2784,10 @@
      "tag": "MHT-CET 2022 · 06 Aug (M)",
      "q": "Phenol is heated with conc. $\\ce{H2SO4}$ at 373 K. The main product is",
      "o": [
-      "benzenesulphonic acid",
+      "m-phenolsulphonic acid",
       "p-phenolsulphonic acid",
       "o-phenolsulphonic acid",
-      "m-phenolsulphonic acid"
+      "benzenesulphonic acid"
      ],
      "a": 1,
      "exp": {
@@ -2823,12 +2803,12 @@
      "tag": "MHT-CET 2022 · 11 Aug (E) | MHT-CET 2022 · 10 Aug (E)",
      "q": "Cumene is oxidised by air in the presence of cobalt naphthenate and then treated with dilute acid. The products are",
      "o": [
+      "benzoic acid and methanol",
       "phenol and acetone",
       "phenol and acetaldehyde",
-      "benzaldehyde and acetone",
-      "benzoic acid and methanol"
+      "benzaldehyde and acetone"
      ],
-     "a": 0,
+     "a": 1,
      "exp": {
       "concept": "Industrial phenol is made by the cumene process.",
       "formula": "",
@@ -2843,12 +2823,12 @@
      "tag": "MHT-CET 2022 · 10 Aug (E) | MHT-CET 2022 · 11 Aug (E)",
      "q": "Cumene is oxidised by air in the presence of cobalt naphthenate and then treated with dilute acid. The products are",
      "o": [
-      "benzaldehyde and acetone",
-      "phenol and acetaldehyde",
       "phenol and acetone",
+      "phenol and acetaldehyde",
+      "benzaldehyde and acetone",
       "benzoic acid and methanol"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "Industrial phenol is made by the cumene process.",
       "formula": "",
@@ -2863,12 +2843,12 @@
      "tag": "MHT-CET 2022 · 11 Aug (M)",
      "q": "Air oxidation of cumene in the presence of cobalt naphthenate gives",
      "o": [
-      "cumene hydroperoxide",
-      "benzoic acid",
       "acetophenone",
-      "phenol"
+      "phenol",
+      "cumene hydroperoxide",
+      "benzoic acid"
      ],
-     "a": 0,
+     "a": 2,
      "exp": {
       "concept": "Industrial phenol is made by the cumene process.",
       "formula": "",
@@ -2884,9 +2864,9 @@
      "q": "Phenol is treated with conc. $\\ce{HNO3}$ + conc. $\\ce{H2SO4}$. The product is",
      "o": [
       "2,4,6-trinitrophenol",
-      "cyclohexanol",
+      "salicylic acid",
       "benzene",
-      "salicylic acid"
+      "cyclohexanol"
      ],
      "a": 0,
      "exp": {
@@ -2904,9 +2884,9 @@
      "q": "Phenol is treated with $\\ce{H2}$, Ni at 433 K. The product is",
      "o": [
       "cyclohexanol",
-      "2,4,6-tribromophenol",
       "benzene",
-      "salicylaldehyde"
+      "salicylaldehyde",
+      "2,4,6-tribromophenol"
      ],
      "a": 0,
      "exp": {
@@ -2923,12 +2903,12 @@
      "tag": "Practice (CET pattern)",
      "q": "Phenol is treated with bromine water. The product is",
      "o": [
+      "2,4,6-tribromophenol",
       "p-benzoquinone",
-      "benzene",
       "p-bromophenol",
-      "2,4,6-tribromophenol"
+      "benzene"
      ],
-     "a": 3,
+     "a": 0,
      "exp": {
       "concept": "–OH pushes electrons into the ring, so phenol reacts very fast with electrophiles at ortho and para positions.",
       "formula": "",
@@ -2944,11 +2924,11 @@
      "q": "Phenol is treated with bromine in $\\ce{CS2}$. The product is",
      "o": [
       "salicylic acid",
-      "p-bromophenol",
+      "cyclohexanol",
       "p-benzoquinone",
-      "cyclohexanol"
+      "p-bromophenol"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "–OH pushes electrons into the ring, so phenol reacts very fast with electrophiles at ortho and para positions.",
       "formula": "",
@@ -2963,12 +2943,12 @@
      "tag": "Practice (CET pattern)",
      "q": "Phenol is treated with $\\ce{Na2Cr2O7}$ + $\\ce{H2SO4}$. The product is",
      "o": [
-      "p-benzoquinone",
-      "cyclohexanol",
       "p-bromophenol",
-      "2,4,6-trinitrophenol"
+      "p-benzoquinone",
+      "2,4,6-trinitrophenol",
+      "cyclohexanol"
      ],
-     "a": 0,
+     "a": 1,
      "exp": {
       "concept": "–OH pushes electrons into the ring, so phenol reacts very fast with electrophiles at ortho and para positions.",
       "formula": "",
@@ -2983,12 +2963,12 @@
      "tag": "Practice (CET pattern)",
      "q": "Phenol + CHCl<sub>3</sub> + aqueous NaOH, then acidification, gives salicylaldehyde. This is the",
      "o": [
-      "Kolbe reaction",
+      "Reimer–Tiemann reaction",
       "Williamson synthesis",
-      "Cannizzaro reaction",
-      "Reimer–Tiemann reaction"
+      "Kolbe reaction",
+      "Cannizzaro reaction"
      ],
-     "a": 3,
+     "a": 0,
      "exp": {
       "concept": "–OH pushes electrons into the ring, so phenol reacts very fast with electrophiles at ortho and para positions.",
       "formula": "",
@@ -3029,12 +3009,12 @@
      "tag": "MHT-CET 2026 · 19 May (E)",
      "q": "Which reaction is used to prepare diethyl ether from ethyl chloride?",
      "o": [
-      "Kolbe reaction",
-      "Williamson synthesis",
       "Finkelstein reaction",
-      "Wurtz reaction"
+      "Kolbe reaction",
+      "Wurtz reaction",
+      "Williamson synthesis"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "Williamson synthesis: sodium alkoxide or phenoxide + <b>primary</b> alkyl halide (SN2). Tertiary halides give alkenes and aryl halides do not react.",
       "formula": "",
@@ -3049,12 +3029,12 @@
      "tag": "MHT-CET 2026 · 19 May (M)",
      "q": "Bromination of anisole in acetic acid gives mainly",
      "o": [
+      "o-bromoanisole",
       "p-bromoanisole",
       "2,4,6-tribromoanisole",
-      "o-bromoanisole",
       "m-bromoanisole"
      ],
-     "a": 0,
+     "a": 1,
      "exp": {
       "concept": "–$\\ce{OCH3}$ pushes electrons into the ring by resonance, so it is ortho–para directing.",
       "formula": "",
@@ -3069,12 +3049,12 @@
      "tag": "MHT-CET 2026 · 15 May (E)",
      "q": "Ethanol gives ethoxyethane with conc. $\\ce{H2SO4}$ at",
      "o": [
-      "573 K",
       "413 K",
       "298 K",
+      "573 K",
       "443 K"
      ],
-     "a": 1,
+     "a": 0,
      "exp": {
       "concept": "The temperature decides the product of ethanol and conc. $\\ce{H2SO4}$.",
       "formula": "",
@@ -3087,6 +3067,26 @@
     },
     {
      "tag": "MHT-CET 2026 · 15 May (M) | MHT-CET 2026 · 17 Apr (E)",
+     "q": "Which compound CANNOT be prepared by Williamson synthesis?",
+     "o": [
+      "Anisole",
+      "Diphenyl ether",
+      "Ethoxyethane",
+      "Methoxyethane"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Williamson synthesis: sodium alkoxide or phenoxide + <b>primary</b> alkyl halide (SN2). Tertiary halides give alkenes and aryl halides do not react.",
+      "formula": "",
+      "steps": [
+       "To make $\\ce{C6H5-O-C6H5}$ we would need sodium phenoxide and chlorobenzene.",
+       "Chlorobenzene does not undergo nucleophilic substitution easily, because its C–Cl bond has partial double-bond character. So the method fails."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (E) | MHT-CET 2026 · 15 May (M)",
      "q": "Which compound CANNOT be prepared by Williamson synthesis?",
      "o": [
       "Methoxyethane",
@@ -3106,33 +3106,13 @@
      }
     },
     {
-     "tag": "MHT-CET 2026 · 17 Apr (E) | MHT-CET 2026 · 15 May (M)",
-     "q": "Which compound CANNOT be prepared by Williamson synthesis?",
-     "o": [
-      "Diphenyl ether",
-      "Anisole",
-      "Ethoxyethane",
-      "Methoxyethane"
-     ],
-     "a": 0,
-     "exp": {
-      "concept": "Williamson synthesis: sodium alkoxide or phenoxide + <b>primary</b> alkyl halide (SN2). Tertiary halides give alkenes and aryl halides do not react.",
-      "formula": "",
-      "steps": [
-       "To make $\\ce{C6H5-O-C6H5}$ we would need sodium phenoxide and chlorobenzene.",
-       "Chlorobenzene does not undergo nucleophilic substitution easily, because its C–Cl bond has partial double-bond character. So the method fails."
-      ],
-      "trap": ""
-     }
-    },
-    {
      "tag": "MHT-CET 2026 · 15 Apr (E)",
      "q": "Which compound can be obtained by Williamson synthesis?",
      "o": [
       "Methoxyethane",
       "Di-tert-butyl ether",
-      "Diphenyl ether",
-      "Ethanol"
+      "Ethanol",
+      "Diphenyl ether"
      ],
      "a": 0,
      "exp": {
@@ -3149,12 +3129,12 @@
      "tag": "MHT-CET 2026 · 16 Apr (E)",
      "q": "$\\ce{CH3ONa + CH3CH2Br ->}$ gives",
      "o": [
-      "methoxymethane",
-      "ethoxyethane",
       "methoxyethane",
-      "ethene"
+      "ethene",
+      "ethoxyethane",
+      "methoxymethane"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "Williamson synthesis: sodium alkoxide or phenoxide + <b>primary</b> alkyl halide (SN2). Tertiary halides give alkenes and aryl halides do not react.",
       "formula": "",
@@ -3169,10 +3149,10 @@
      "tag": "MHT-CET 2026 · 14 May (E)",
      "q": "$\\ce{C3H7-O-C3H7}$ reacts with excess hot HI. The products are",
      "o": [
-      "propene and water",
+      "propanol and water",
       "propyl iodide and propanol",
       "propyl iodide and water",
-      "propanol and water"
+      "propene and water"
      ],
      "a": 2,
      "exp": {
@@ -3190,12 +3170,12 @@
      "tag": "MHT-CET 2026 · 12 May (E)",
      "q": "An aryl alkyl ether reacts with cold HI to give",
      "o": [
+      "aryl iodide and alkyl iodide",
       "aryl iodide and alcohol",
       "phenol and alkyl iodide",
-      "aryl iodide and alkyl iodide",
       "phenol and alcohol"
      ],
-     "a": 1,
+     "a": 2,
      "exp": {
       "concept": "HI breaks ethers. Cold HI: one alcohol + one iodide. Excess hot HI: both parts become iodides. With an aryl ether, the –OH always stays on the ring (phenol).",
       "formula": "",
@@ -3212,8 +3192,8 @@
      "o": [
       "methyl iodide and tert-butyl alcohol",
       "tert-butyl iodide and methanol",
-      "methanol and 2-methylpropene",
-      "tert-butyl iodide and methyl iodide"
+      "tert-butyl iodide and methyl iodide",
+      "methanol and 2-methylpropene"
      ],
      "a": 1,
      "exp": {
@@ -3230,12 +3210,12 @@
      "tag": "MHT-CET 2026 · 14 May (E)",
      "q": "Which statement about aromatic ethers such as anisole is correct?",
      "o": [
+      "The –$\\ce{OCH3}$ group is meta directing",
       "The –$\\ce{OCH3}$ group is ortho–para directing",
-      "Anisole gives iodobenzene with HI",
       "The –$\\ce{OCH3}$ group deactivates the ring",
-      "The –$\\ce{OCH3}$ group is meta directing"
+      "Anisole gives iodobenzene with HI"
      ],
-     "a": 0,
+     "a": 1,
      "exp": {
       "concept": "A lone pair of oxygen moves into the ring and increases electron density at ortho and para positions.",
       "formula": "",
@@ -3250,12 +3230,12 @@
      "tag": "MHT-CET 2026 · 14 May (M)",
      "q": "Which statement about ethers is NOT true?",
      "o": [
-      "Ethers are polar molecules",
-      "Ethers are used as solvents for Grignard reagents",
       "Ethers have higher boiling points than isomeric alcohols",
-      "Lower ethers are slightly soluble in water"
+      "Lower ethers are slightly soluble in water",
+      "Ethers are used as solvents for Grignard reagents",
+      "Ethers are polar molecules"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "Alcohols form hydrogen bonds, so they boil much higher than ethers and alkanes of similar mass. For isomers, more branching means less surface contact and lower boiling point.",
       "formula": "",
@@ -3270,12 +3250,12 @@
      "tag": "MHT-CET 2024 · 04 May (M)",
      "q": "Ethers dissolve in cold concentrated $\\ce{H2SO4}$ because they form",
      "o": [
-      "oxonium salts",
+      "alkyl hydrogen sulphates only",
       "alkenes",
-      "peroxides",
-      "alkyl hydrogen sulphates only"
+      "oxonium salts",
+      "peroxides"
      ],
-     "a": 0,
+     "a": 2,
      "exp": {
       "concept": "The oxygen of an ether has lone pairs, so it can accept $\\ce{H+}$ from a strong acid.",
       "formula": "",
@@ -3290,12 +3270,12 @@
      "tag": "MHT-CET 2024 · 02 May (E)",
      "q": "When anisole is brominated with $\\ce{Br2}$ in acetic acid, the percentage of p-bromoanisole is about",
      "o": [
-      "10%",
-      "50%",
+      "90%",
       "60%",
-      "90%"
+      "50%",
+      "10%"
      ],
-     "a": 3,
+     "a": 0,
      "exp": {
       "concept": "–$\\ce{OCH3}$ is ortho–para directing, and the ortho position is crowded.",
       "formula": "",
@@ -3310,11 +3290,11 @@
      "q": "The products of $\\ce{C6H5-O-C2H5}$, hot HI are",
      "o": [
       "$\\ce{2C2H5I + H2O}$",
-      "$\\ce{C6H5OH + C2H5I}$",
+      "$\\ce{C6H5OH + CH3I}$",
       "$\\ce{(CH3)3CI + CH3OH}$",
-      "$\\ce{C6H5OH + CH3I}$"
+      "$\\ce{C6H5OH + C2H5I}$"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "HI breaks ethers. Cold HI: one alcohol + one iodide. Excess hot HI: both parts become iodides. With an aryl ether, the –OH always stays on the ring (phenol).",
       "formula": "",
@@ -3349,10 +3329,10 @@
      "tag": "MHT-CET 2022 · 10 Aug (M)",
      "q": "Alcohols form ethers with conc. $\\ce{H2SO4}$ at",
      "o": [
-      "298 K",
+      "443 K",
       "413 K",
       "573 K",
-      "443 K"
+      "298 K"
      ],
      "a": 1,
      "exp": {
@@ -3370,8 +3350,8 @@
      "o": [
       "$\\ce{C2H5ONa + C2H5Br}$",
       "$\\ce{CH3Br + C2H5ONa}$",
-      "$\\ce{C6H5ONa + C2H5Br}$",
-      "$\\ce{(CH3)3CONa + CH3Br}$"
+      "$\\ce{(CH3)3CONa + CH3Br}$",
+      "$\\ce{C6H5ONa + C2H5Br}$"
      ],
      "a": 1,
      "exp": {
@@ -3389,11 +3369,11 @@
      "q": "The best pair of reagents to prepare anisole by Williamson synthesis is",
      "o": [
       "$\\ce{C6H5ONa + C2H5Br}$",
-      "$\\ce{C2H5ONa + C2H5Br}$",
+      "$\\ce{C6H5ONa + CH3I}$",
       "$\\ce{CH3Br + C2H5ONa}$",
-      "$\\ce{C6H5ONa + CH3I}$"
+      "$\\ce{C2H5ONa + C2H5Br}$"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "Williamson synthesis: sodium alkoxide or phenoxide + <b>primary</b> alkyl halide (SN2). Tertiary halides give alkenes and aryl halides do not react.",
       "formula": "",
@@ -3408,12 +3388,12 @@
      "tag": "Practice (CET pattern)",
      "q": "The best pair of reagents to prepare tert-butyl methyl ether by Williamson synthesis is",
      "o": [
-      "$\\ce{(CH3)3CONa + CH3Br}$",
-      "$\\ce{C6H5ONa + C2H5Br}$",
+      "$\\ce{C2H5ONa + C2H5Br}$",
       "$\\ce{C6H5ONa + CH3I}$",
-      "$\\ce{C2H5ONa + C2H5Br}$"
+      "$\\ce{C6H5ONa + C2H5Br}$",
+      "$\\ce{(CH3)3CONa + CH3Br}$"
      ],
-     "a": 0,
+     "a": 3,
      "exp": {
       "concept": "Williamson synthesis: sodium alkoxide or phenoxide + <b>primary</b> alkyl halide (SN2). Tertiary halides give alkenes and aryl halides do not react.",
       "formula": "",
@@ -3428,12 +3408,12 @@
      "tag": "Practice (CET pattern)",
      "q": "The best pair of reagents to prepare phenetole (ethoxybenzene) by Williamson synthesis is",
      "o": [
-      "$\\ce{(CH3)3CONa + CH3Br}$",
+      "$\\ce{C6H5ONa + C2H5Br}$",
       "$\\ce{C2H5ONa + C2H5Br}$",
-      "$\\ce{C6H5ONa + CH3I}$",
-      "$\\ce{C6H5ONa + C2H5Br}$"
+      "$\\ce{(CH3)3CONa + CH3Br}$",
+      "$\\ce{C6H5ONa + CH3I}$"
      ],
-     "a": 3,
+     "a": 0,
      "exp": {
       "concept": "Williamson synthesis: sodium alkoxide or phenoxide + <b>primary</b> alkyl halide (SN2). Tertiary halides give alkenes and aryl halides do not react.",
       "formula": "",
@@ -3448,12 +3428,12 @@
      "tag": "Practice (CET pattern)",
      "q": "The best pair of reagents to prepare ethoxyethane by Williamson synthesis is",
      "o": [
-      "$\\ce{C2H5ONa + C2H5Br}$",
-      "$\\ce{(CH3)3CONa + CH3Br}$",
+      "$\\ce{C6H5ONa + CH3I}$",
       "$\\ce{CH3Br + C2H5ONa}$",
-      "$\\ce{C6H5ONa + CH3I}$"
+      "$\\ce{(CH3)3CONa + CH3Br}$",
+      "$\\ce{C2H5ONa + C2H5Br}$"
      ],
-     "a": 0,
+     "a": 3,
      "exp": {
       "concept": "Williamson synthesis: sodium alkoxide or phenoxide + <b>primary</b> alkyl halide (SN2). Tertiary halides give alkenes and aryl halides do not react.",
       "formula": "",
@@ -3468,12 +3448,12 @@
      "tag": "Practice (CET pattern)",
      "q": "The products of $\\ce{CH3-O-C2H5}$, cold HI (1 mol) are",
      "o": [
-      "$\\ce{2C2H5I + H2O}$",
       "$\\ce{CH3I + C2H5OH}$",
       "$\\ce{C6H5OH + CH3I}$",
+      "$\\ce{2C2H5I + H2O}$",
       "$\\ce{C6H5OH + C2H5I}$"
      ],
-     "a": 1,
+     "a": 0,
      "exp": {
       "concept": "HI breaks ethers. Cold HI: one alcohol + one iodide. Excess hot HI: both parts become iodides. With an aryl ether, the –OH always stays on the ring (phenol).",
       "formula": "",
@@ -3488,12 +3468,12 @@
      "tag": "Practice (CET pattern)",
      "q": "The products of $\\ce{C2H5-O-C2H5}$, excess hot HI are",
      "o": [
-      "$\\ce{C6H5OH + CH3I}$",
-      "$\\ce{C6H5OH + C2H5I}$",
+      "$\\ce{(CH3)3CI + CH3OH}$",
       "$\\ce{2C2H5I + H2O}$",
-      "$\\ce{(CH3)3CI + CH3OH}$"
+      "$\\ce{C6H5OH + C2H5I}$",
+      "$\\ce{C6H5OH + CH3I}$"
      ],
-     "a": 2,
+     "a": 1,
      "exp": {
       "concept": "HI breaks ethers. Cold HI: one alcohol + one iodide. Excess hot HI: both parts become iodides. With an aryl ether, the –OH always stays on the ring (phenol).",
       "formula": "",
@@ -3508,12 +3488,12 @@
      "tag": "Practice (CET pattern)",
      "q": "The products of $\\ce{C6H5-O-CH3}$, hot HI are",
      "o": [
-      "$\\ce{C6H5OH + C2H5I}$",
-      "$\\ce{2C2H5I + H2O}$",
       "$\\ce{CH3I + C2H5OH}$",
-      "$\\ce{C6H5OH + CH3I}$"
+      "$\\ce{C6H5OH + C2H5I}$",
+      "$\\ce{C6H5OH + CH3I}$",
+      "$\\ce{2C2H5I + H2O}$"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "HI breaks ethers. Cold HI: one alcohol + one iodide. Excess hot HI: both parts become iodides. With an aryl ether, the –OH always stays on the ring (phenol).",
       "formula": "",
@@ -3529,11 +3509,11 @@
      "q": "The products of $\\ce{(CH3)3C-O-CH3}$, HI (1 mol) are",
      "o": [
       "$\\ce{C6H5OH + CH3I}$",
-      "$\\ce{(CH3)3CI + CH3OH}$",
+      "$\\ce{C6H5OH + C2H5I}$",
       "$\\ce{2C2H5I + H2O}$",
-      "$\\ce{C6H5OH + C2H5I}$"
+      "$\\ce{(CH3)3CI + CH3OH}$"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "HI breaks ethers. Cold HI: one alcohol + one iodide. Excess hot HI: both parts become iodides. With an aryl ether, the –OH always stays on the ring (phenol).",
       "formula": "",
@@ -3548,9 +3528,9 @@
      "tag": "Practice (CET pattern)",
      "q": "tert-Butyl methyl ether is best prepared from",
      "o": [
-      "(CH<sub>3</sub>)<sub>3</sub>C–Br + CH<sub>3</sub>–OH",
-      "(CH<sub>3</sub>)<sub>3</sub>C–ONa + CH<sub>3</sub>–Br",
       "(CH<sub>3</sub>)<sub>3</sub>C–Br + CH<sub>3</sub>–ONa",
+      "(CH<sub>3</sub>)<sub>3</sub>C–ONa + CH<sub>3</sub>–Br",
+      "(CH<sub>3</sub>)<sub>3</sub>C–Br + CH<sub>3</sub>–OH",
       "(CH<sub>3</sub>)<sub>3</sub>C–OH + CH<sub>3</sub>–OH with conc. H<sub>2</sub>SO<sub>4</sub> at 413 K"
      ],
      "a": 1,

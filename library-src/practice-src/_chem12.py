@@ -148,12 +148,12 @@ class Chapter:
             wr = rng.sample(others, 3)
             self.add(tid, code, q, right, [w[0] for w in wr], c, None, [f'{i}: {w}.' for i, w in wr] + [f'{right}: {D[target][right]}. This is the answer.'])
 
-    def ask(self, tid, q, D, c, codes=None, f=None, only=None):
-        """one card per item of D = {item: (answer, 'reason > reason')}; @ in q is the item; codes = {item: sessions}."""
+    def ask(self, tid, q, D, c, codes=None, f=None, only=None, avoid={}):
+        """one card per item of D = {item: (answer, 'reason > reason')}; @ in q is the item; codes = {item: sessions}; avoid = {item: answers that are also partly true for it}."""
         rng = random.Random(self.name + q); answers = list(dict.fromkeys(a for a, _ in D.values()))
         for item, (a, why) in D.items():
             if only and item not in only: continue
-            wr = rng.sample([x for x in answers if x != a], 3); st = [w.strip() for w in why.split(' > ')]
+            wr = rng.sample([x for x in answers if x != a and x not in avoid.get(item, ())], 3); st = [w.strip() for w in why.split(' > ')]
             if len(st) == 1:                   # a short solution also says where the other options belong
                 st.append('Why not the others: ' + '; '.join(f'{w} goes with {next(i for i, v in D.items() if v[0] == w).strip()}' for w in wr) + '.')
             self.add(tid, (codes or {}).get(item, 'P'), q.replace('@', item), a, wr, c, f, st)
@@ -164,9 +164,15 @@ class Chapter:
             if it['c'] != chapter or it['cl'] != 12: continue
             tid, c = mapping.get(it['t'], mapping.get('*'))
             if tid is None: continue
-            o = list(it['o']); right = o.pop(it['a'])
+            o = list(it['o']); right = o.pop(it['a']); steps, trap = list(it['sol']), ''
+            if 'to obtain LCD screen' in it['q']:       # board textbook, table of polymers: LCD screens -> Perspex
+                o[o.index('Perspex')] = right; right = 'Perspex'
+                steps = ['Perspex (acrylic glass) is made from methyl methacrylate. The textbook lists its uses as lenses, paint, LCD screens and shatter-resistant glass.', 'Polycarbonate: helmets and electrical and telecom hardware. Buna-N: oil seals. Polyacrylamide: gel used in electrophoresis.']
+                trap = 'Some websites print polycarbonate as the answer. The board textbook gives Perspex for LCD screens.'
+            if 'formation of aldol' in it['q']:
+                trap = 'The textbook calls the whole reaction aldol condensation. In its first step two molecules only add together; water is lost later, on heating.'
             self.topic(tid)['qs'].append((it['src'] or 'Practice (CET pattern)', it['q'], right, o,
-                                          {'concept': txt(self._c(c)), 'formula': '', 'steps': list(it['sol']), 'trap': ''}))
+                                          {'concept': txt(self._c(c)), 'formula': '', 'steps': steps, 'trap': txt(trap)}))
 
     def write(self):
         rng, total = random.Random(self.name), 0
