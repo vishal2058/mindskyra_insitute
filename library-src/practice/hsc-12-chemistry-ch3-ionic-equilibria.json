@@ -1,8 +1,8 @@
 {
  "chapter": "Ionic Equilibria",
  "math": true,
- "total": 73,
- "pyqs": 68,
+ "total": 252,
+ "pyqs": 136,
  "topics": [
   {
    "id": "acids",
@@ -203,21 +203,817 @@
      }
     },
     {
-     "tag": "MHT-CET 2022 · 11 Aug (M)",
-     "q": "Which among the following is NOT Lewis acid?",
+     "tag": "MHT-CET 2024 · 11 May (E)",
+     "q": "The conjugate base of $\\ce{HClO4}$ is",
      "o": [
-      "AlCl<sub>3</sub>",
-      "BF<sub>3</sub>",
-      "Ag<sup>+</sup>",
-      "H<sub>2</sub>O"
+      "$\\ce{NH3}$",
+      "$\\ce{F-}$",
+      "$\\ce{NO3-}$",
+      "$\\ce{ClO4-}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Brønsted–Lowry: an acid gives $\\ce{H+}$, a base takes $\\ce{H+}$. Remove one $\\ce{H+}$ from an acid to get its conjugate base. Add one $\\ce{H+}$ to a base to get its conjugate acid.",
+      "formula": "",
+      "steps": [
+       "Remove one $\\ce{H+}$ from $\\ce{HClO4}$.",
+       "The charge falls by 1, giving $\\ce{ClO4-}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (M)",
+     "q": "The conjugate acid of $\\ce{NH2-}$ is",
+     "o": [
+      "$\\ce{NH3}$",
+      "$\\ce{H2CO3}$",
+      "$\\ce{HCO3-}$",
+      "$\\ce{H3O+}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Brønsted–Lowry: an acid gives $\\ce{H+}$, a base takes $\\ce{H+}$. Remove one $\\ce{H+}$ from an acid to get its conjugate base. Add one $\\ce{H+}$ to a base to get its conjugate acid.",
+      "formula": "",
+      "steps": [
+       "Add one $\\ce{H+}$ to $\\ce{NH2-}$.",
+       "The charge rises by 1, giving $\\ce{NH3}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 03 May (E)",
+     "q": "Which species is amphoteric?",
+     "o": [
+      "$\\ce{Cl-}$",
+      "$\\ce{SO4^2-}$",
+      "$\\ce{HCO3-}$",
+      "$\\ce{Na+}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "An amphoteric species can act both as an acid and as a base.",
+      "formula": "",
+      "steps": [
+       "$\\ce{SO4^2-}$: has no H to give, only a base.",
+       "$\\ce{Na+}$: cannot give or take $\\ce{H+}$.",
+       "$\\ce{Cl-}$: has no H to give.",
+       "$\\ce{HCO3-}$: can give or take $\\ce{H+}$. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2022 · 11 Aug (E)",
+     "q": "Which species is a Lewis acid but NOT a Brønsted acid?",
+     "o": [
+      "$\\ce{F-}$",
+      "$\\ce{NH3}$",
+      "$\\ce{H2O}$",
+      "$\\ce{AlCl3}$"
      ],
      "a": 3,
      "exp": {
       "concept": "Lewis: an acid accepts an electron pair (it is short of electrons). A base donates an electron pair (it has a lone pair).",
       "formula": "",
       "steps": [
+       "$\\ce{NH3}$: N has a lone pair to give.",
+       "$\\ce{H2O}$: O has lone pairs to give.",
+       "$\\ce{F-}$: has lone pairs to give.",
+       "$\\ce{AlCl3}$: Al has only 6 electrons, accepts a pair. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2022 · 11 Aug (M)",
+     "q": "Which among the following is NOT Lewis acid?",
+     "o": [
+      "BF<sub>3</sub>",
+      "AlCl<sub>3</sub>",
+      "H<sub>2</sub>O",
+      "Ag<sup>+</sup>"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Lewis: an acid accepts an electron pair (it is short of electrons). A base donates an electron pair (it has a lone pair).",
+      "formula": "",
+      "steps": [
        "A Lewis acid accepts an electron pair: AlCl<sub>3</sub> and BF<sub>3</sub> have incomplete octets and Ag<sup>+</sup> has vacant orbitals.",
        "H<sub>2</sub>O has two lone pairs on O — it donates electron pairs, so it is a Lewis base."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The conjugate base of $\\ce{H2O}$ is",
+     "o": [
+      "$\\ce{HPO4^2-}$",
+      "$\\ce{HS-}$",
+      "$\\ce{OH-}$",
+      "$\\ce{NO3-}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Brønsted–Lowry: an acid gives $\\ce{H+}$, a base takes $\\ce{H+}$. Remove one $\\ce{H+}$ from an acid to get its conjugate base. Add one $\\ce{H+}$ to a base to get its conjugate acid.",
+      "formula": "",
+      "steps": [
+       "Remove one $\\ce{H+}$ from $\\ce{H2O}$.",
+       "The charge falls by 1, giving $\\ce{OH-}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The conjugate base of $\\ce{H3O+}$ is",
+     "o": [
+      "$\\ce{HPO4^2-}$",
+      "$\\ce{H2O}$",
+      "$\\ce{NO3-}$",
+      "$\\ce{HS-}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Brønsted–Lowry: an acid gives $\\ce{H+}$, a base takes $\\ce{H+}$. Remove one $\\ce{H+}$ from an acid to get its conjugate base. Add one $\\ce{H+}$ to a base to get its conjugate acid.",
+      "formula": "",
+      "steps": [
+       "Remove one $\\ce{H+}$ from $\\ce{H3O+}$.",
+       "The charge falls by 1, giving $\\ce{H2O}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The conjugate base of $\\ce{HNO3}$ is",
+     "o": [
+      "$\\ce{NO3-}$",
+      "$\\ce{CH3COO-}$",
+      "$\\ce{HS-}$",
+      "$\\ce{HPO4^2-}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Brønsted–Lowry: an acid gives $\\ce{H+}$, a base takes $\\ce{H+}$. Remove one $\\ce{H+}$ from an acid to get its conjugate base. Add one $\\ce{H+}$ to a base to get its conjugate acid.",
+      "formula": "",
+      "steps": [
+       "Remove one $\\ce{H+}$ from $\\ce{HNO3}$.",
+       "The charge falls by 1, giving $\\ce{NO3-}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The conjugate base of $\\ce{HSO4-}$ is",
+     "o": [
+      "$\\ce{NH3}$",
+      "$\\ce{F-}$",
+      "$\\ce{OH-}$",
+      "$\\ce{SO4^2-}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Brønsted–Lowry: an acid gives $\\ce{H+}$, a base takes $\\ce{H+}$. Remove one $\\ce{H+}$ from an acid to get its conjugate base. Add one $\\ce{H+}$ to a base to get its conjugate acid.",
+      "formula": "",
+      "steps": [
+       "Remove one $\\ce{H+}$ from $\\ce{HSO4-}$.",
+       "The charge falls by 1, giving $\\ce{SO4^2-}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The conjugate base of $\\ce{H2CO3}$ is",
+     "o": [
+      "$\\ce{HCO3-}$",
+      "$\\ce{H2O}$",
+      "$\\ce{HS-}$",
+      "$\\ce{ClO4-}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Brønsted–Lowry: an acid gives $\\ce{H+}$, a base takes $\\ce{H+}$. Remove one $\\ce{H+}$ from an acid to get its conjugate base. Add one $\\ce{H+}$ to a base to get its conjugate acid.",
+      "formula": "",
+      "steps": [
+       "Remove one $\\ce{H+}$ from $\\ce{H2CO3}$.",
+       "The charge falls by 1, giving $\\ce{HCO3-}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The conjugate base of HF is",
+     "o": [
+      "$\\ce{SO4^2-}$",
+      "$\\ce{HPO4^2-}$",
+      "$\\ce{NH3}$",
+      "$\\ce{F-}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Brønsted–Lowry: an acid gives $\\ce{H+}$, a base takes $\\ce{H+}$. Remove one $\\ce{H+}$ from an acid to get its conjugate base. Add one $\\ce{H+}$ to a base to get its conjugate acid.",
+      "formula": "",
+      "steps": [
+       "Remove one $\\ce{H+}$ from HF.",
+       "The charge falls by 1, giving $\\ce{F-}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The conjugate base of $\\ce{NH4+}$ is",
+     "o": [
+      "$\\ce{ClO4-}$",
+      "$\\ce{NH3}$",
+      "$\\ce{HPO4^2-}$",
+      "$\\ce{F-}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Brønsted–Lowry: an acid gives $\\ce{H+}$, a base takes $\\ce{H+}$. Remove one $\\ce{H+}$ from an acid to get its conjugate base. Add one $\\ce{H+}$ to a base to get its conjugate acid.",
+      "formula": "",
+      "steps": [
+       "Remove one $\\ce{H+}$ from $\\ce{NH4+}$.",
+       "The charge falls by 1, giving $\\ce{NH3}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The conjugate base of $\\ce{H2S}$ is",
+     "o": [
+      "$\\ce{HPO4^2-}$",
+      "$\\ce{HS-}$",
+      "$\\ce{H2O}$",
+      "$\\ce{HCO3-}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Brønsted–Lowry: an acid gives $\\ce{H+}$, a base takes $\\ce{H+}$. Remove one $\\ce{H+}$ from an acid to get its conjugate base. Add one $\\ce{H+}$ to a base to get its conjugate acid.",
+      "formula": "",
+      "steps": [
+       "Remove one $\\ce{H+}$ from $\\ce{H2S}$.",
+       "The charge falls by 1, giving $\\ce{HS-}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The conjugate base of $\\ce{CH3COOH}$ is",
+     "o": [
+      "$\\ce{F-}$",
+      "$\\ce{CH3COO-}$",
+      "$\\ce{HS-}$",
+      "$\\ce{SO4^2-}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Brønsted–Lowry: an acid gives $\\ce{H+}$, a base takes $\\ce{H+}$. Remove one $\\ce{H+}$ from an acid to get its conjugate base. Add one $\\ce{H+}$ to a base to get its conjugate acid.",
+      "formula": "",
+      "steps": [
+       "Remove one $\\ce{H+}$ from $\\ce{CH3COOH}$.",
+       "The charge falls by 1, giving $\\ce{CH3COO-}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The conjugate base of $\\ce{H2PO4-}$ is",
+     "o": [
+      "$\\ce{HS-}$",
+      "$\\ce{HPO4^2-}$",
+      "$\\ce{OH-}$",
+      "$\\ce{ClO4-}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Brønsted–Lowry: an acid gives $\\ce{H+}$, a base takes $\\ce{H+}$. Remove one $\\ce{H+}$ from an acid to get its conjugate base. Add one $\\ce{H+}$ to a base to get its conjugate acid.",
+      "formula": "",
+      "steps": [
+       "Remove one $\\ce{H+}$ from $\\ce{H2PO4-}$.",
+       "The charge falls by 1, giving $\\ce{HPO4^2-}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The conjugate acid of $\\ce{OH-}$ is",
+     "o": [
+      "$\\ce{NH3}$",
+      "$\\ce{CH3NH3+}$",
+      "$\\ce{H2O}$",
+      "$\\ce{H3O+}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Brønsted–Lowry: an acid gives $\\ce{H+}$, a base takes $\\ce{H+}$. Remove one $\\ce{H+}$ from an acid to get its conjugate base. Add one $\\ce{H+}$ to a base to get its conjugate acid.",
+      "formula": "",
+      "steps": [
+       "Add one $\\ce{H+}$ to $\\ce{OH-}$.",
+       "The charge rises by 1, giving $\\ce{H2O}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The conjugate acid of $\\ce{H2O}$ is",
+     "o": [
+      "$\\ce{H3O+}$",
+      "$\\ce{HS-}$",
+      "$\\ce{HSO4-}$",
+      "$\\ce{H2O}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Brønsted–Lowry: an acid gives $\\ce{H+}$, a base takes $\\ce{H+}$. Remove one $\\ce{H+}$ from an acid to get its conjugate base. Add one $\\ce{H+}$ to a base to get its conjugate acid.",
+      "formula": "",
+      "steps": [
+       "Add one $\\ce{H+}$ to $\\ce{H2O}$.",
+       "The charge rises by 1, giving $\\ce{H3O+}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The conjugate acid of $\\ce{HCO3-}$ is",
+     "o": [
+      "$\\ce{H2CO3}$",
+      "$\\ce{HCO3-}$",
+      "$\\ce{NH3}$",
+      "HF"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Brønsted–Lowry: an acid gives $\\ce{H+}$, a base takes $\\ce{H+}$. Remove one $\\ce{H+}$ from an acid to get its conjugate base. Add one $\\ce{H+}$ to a base to get its conjugate acid.",
+      "formula": "",
+      "steps": [
+       "Add one $\\ce{H+}$ to $\\ce{HCO3-}$.",
+       "The charge rises by 1, giving $\\ce{H2CO3}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The conjugate acid of $\\ce{CO3^2-}$ is",
+     "o": [
+      "$\\ce{HCO3-}$",
+      "$\\ce{CH3NH3+}$",
+      "HF",
+      "$\\ce{H2CO3}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Brønsted–Lowry: an acid gives $\\ce{H+}$, a base takes $\\ce{H+}$. Remove one $\\ce{H+}$ from an acid to get its conjugate base. Add one $\\ce{H+}$ to a base to get its conjugate acid.",
+      "formula": "",
+      "steps": [
+       "Add one $\\ce{H+}$ to $\\ce{CO3^2-}$.",
+       "The charge rises by 1, giving $\\ce{HCO3-}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The conjugate acid of $\\ce{SO4^2-}$ is",
+     "o": [
+      "$\\ce{HSO4-}$",
+      "$\\ce{NH3}$",
+      "$\\ce{HCO3-}$",
+      "$\\ce{CH3NH3+}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Brønsted–Lowry: an acid gives $\\ce{H+}$, a base takes $\\ce{H+}$. Remove one $\\ce{H+}$ from an acid to get its conjugate base. Add one $\\ce{H+}$ to a base to get its conjugate acid.",
+      "formula": "",
+      "steps": [
+       "Add one $\\ce{H+}$ to $\\ce{SO4^2-}$.",
+       "The charge rises by 1, giving $\\ce{HSO4-}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The conjugate acid of $\\ce{F-}$ is",
+     "o": [
+      "$\\ce{HCO3-}$",
+      "HF",
+      "$\\ce{NH3}$",
+      "$\\ce{HSO4-}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Brønsted–Lowry: an acid gives $\\ce{H+}$, a base takes $\\ce{H+}$. Remove one $\\ce{H+}$ from an acid to get its conjugate base. Add one $\\ce{H+}$ to a base to get its conjugate acid.",
+      "formula": "",
+      "steps": [
+       "Add one $\\ce{H+}$ to $\\ce{F-}$.",
+       "The charge rises by 1, giving HF."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The conjugate acid of $\\ce{CH3NH2}$ is",
+     "o": [
+      "$\\ce{CH3NH3+}$",
+      "HF",
+      "$\\ce{H2O}$",
+      "$\\ce{HCO3-}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Brønsted–Lowry: an acid gives $\\ce{H+}$, a base takes $\\ce{H+}$. Remove one $\\ce{H+}$ from an acid to get its conjugate base. Add one $\\ce{H+}$ to a base to get its conjugate acid.",
+      "formula": "",
+      "steps": [
+       "Add one $\\ce{H+}$ to $\\ce{CH3NH2}$.",
+       "The charge rises by 1, giving $\\ce{CH3NH3+}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The conjugate acid of $\\ce{S^2-}$ is",
+     "o": [
+      "$\\ce{CH3NH3+}$",
+      "$\\ce{H2O}$",
+      "$\\ce{HS-}$",
+      "HF"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Brønsted–Lowry: an acid gives $\\ce{H+}$, a base takes $\\ce{H+}$. Remove one $\\ce{H+}$ from an acid to get its conjugate base. Add one $\\ce{H+}$ to a base to get its conjugate acid.",
+      "formula": "",
+      "steps": [
+       "Add one $\\ce{H+}$ to $\\ce{S^2-}$.",
+       "The charge rises by 1, giving $\\ce{HS-}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2022 · 11 Aug (E)",
+     "q": "Which species is a Lewis acid but NOT a Brønsted acid?",
+     "o": [
+      "$\\ce{F-}$",
+      "$\\ce{NH3}$",
+      "$\\ce{Ag+}$",
+      "$\\ce{H2O}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Lewis: an acid accepts an electron pair (it is short of electrons). A base donates an electron pair (it has a lone pair).",
+      "formula": "",
+      "steps": [
+       "$\\ce{NH3}$: N has a lone pair to give.",
+       "$\\ce{F-}$: has lone pairs to give.",
+       "$\\ce{H2O}$: O has lone pairs to give.",
+       "$\\ce{Ag+}$: has empty orbitals, accepts a pair. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2022 · 11 Aug (E)",
+     "q": "Which species is a Lewis acid but NOT a Brønsted acid?",
+     "o": [
+      "$\\ce{H2O}$",
+      "$\\ce{CN-}$",
+      "$\\ce{Cu^2+}$",
+      "$\\ce{F-}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Lewis: an acid accepts an electron pair (it is short of electrons). A base donates an electron pair (it has a lone pair).",
+      "formula": "",
+      "steps": [
+       "$\\ce{F-}$: has lone pairs to give.",
+       "$\\ce{CN-}$: has a lone pair to give.",
+       "$\\ce{H2O}$: O has lone pairs to give.",
+       "$\\ce{Cu^2+}$: has empty orbitals, accepts a pair. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which species acts as a Lewis base?",
+     "o": [
+      "$\\ce{BF3}$",
+      "$\\ce{Ag+}$",
+      "$\\ce{Cu^2+}$",
+      "$\\ce{OH-}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Lewis: an acid accepts an electron pair (it is short of electrons). A base donates an electron pair (it has a lone pair).",
+      "formula": "",
+      "steps": [
+       "$\\ce{Ag+}$: has empty orbitals, accepts a pair.",
+       "$\\ce{BF3}$: boron has only 6 electrons, accepts a pair.",
+       "$\\ce{Cu^2+}$: has empty orbitals, accepts a pair.",
+       "$\\ce{OH-}$: has lone pairs to give. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which species acts as a Lewis base?",
+     "o": [
+      "$\\ce{BF3}$",
+      "$\\ce{AlCl3}$",
+      "$\\ce{F-}$",
+      "$\\ce{Ag+}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Lewis: an acid accepts an electron pair (it is short of electrons). A base donates an electron pair (it has a lone pair).",
+      "formula": "",
+      "steps": [
+       "$\\ce{Ag+}$: has empty orbitals, accepts a pair.",
+       "$\\ce{BF3}$: boron has only 6 electrons, accepts a pair.",
+       "$\\ce{AlCl3}$: Al has only 6 electrons, accepts a pair.",
+       "$\\ce{F-}$: has lone pairs to give. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which species acts as a Lewis base?",
+     "o": [
+      "$\\ce{AlCl3}$",
+      "$\\ce{NH3}$",
+      "$\\ce{Ag+}$",
+      "$\\ce{Cu^2+}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Lewis: an acid accepts an electron pair (it is short of electrons). A base donates an electron pair (it has a lone pair).",
+      "formula": "",
+      "steps": [
+       "$\\ce{AlCl3}$: Al has only 6 electrons, accepts a pair.",
+       "$\\ce{Cu^2+}$: has empty orbitals, accepts a pair.",
+       "$\\ce{Ag+}$: has empty orbitals, accepts a pair.",
+       "$\\ce{NH3}$: N has a lone pair to give. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which species acts as a Lewis base?",
+     "o": [
+      "$\\ce{Ag+}$",
+      "$\\ce{Cu^2+}$",
+      "$\\ce{AlCl3}$",
+      "$\\ce{H2O}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Lewis: an acid accepts an electron pair (it is short of electrons). A base donates an electron pair (it has a lone pair).",
+      "formula": "",
+      "steps": [
+       "$\\ce{AlCl3}$: Al has only 6 electrons, accepts a pair.",
+       "$\\ce{Ag+}$: has empty orbitals, accepts a pair.",
+       "$\\ce{Cu^2+}$: has empty orbitals, accepts a pair.",
+       "$\\ce{H2O}$: O has lone pairs to give. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Identify the strong electrolyte.",
+     "o": [
+      "HCN",
+      "$\\ce{CH3COOH}$",
+      "$\\ce{NH4OH}$",
+      "HCl"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Strong electrolytes break up completely into ions in water. Weak electrolytes break up only partly, and an equilibrium is set up between ions and molecules.",
+      "formula": "",
+      "steps": [
+       "$\\ce{NH4OH}$: weak base, partly ionised.",
+       "$\\ce{CH3COOH}$: weak acid, partly ionised.",
+       "HCN: weak acid, partly ionised.",
+       "HCl: strong acid, fully ionised. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Identify the strong electrolyte.",
+     "o": [
+      "$\\ce{BaCl2}$",
+      "$\\ce{CH3COOH}$",
+      "HCN",
+      "HF"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Strong electrolytes break up completely into ions in water. Weak electrolytes break up only partly, and an equilibrium is set up between ions and molecules.",
+      "formula": "",
+      "steps": [
+       "$\\ce{CH3COOH}$: weak acid, partly ionised.",
+       "HCN: weak acid, partly ionised.",
+       "HF: weak acid, partly ionised.",
+       "$\\ce{BaCl2}$: salt, fully ionised. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Identify the strong electrolyte.",
+     "o": [
+      "HCN",
+      "HCOOH",
+      "HF",
+      "$\\ce{H2SO4}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Strong electrolytes break up completely into ions in water. Weak electrolytes break up only partly, and an equilibrium is set up between ions and molecules.",
+      "formula": "",
+      "steps": [
+       "HCN: weak acid, partly ionised.",
+       "HF: weak acid, partly ionised.",
+       "HCOOH: weak acid, partly ionised.",
+       "$\\ce{H2SO4}$: strong acid, fully ionised. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Identify the strong electrolyte.",
+     "o": [
+      "$\\ce{CH3COOH}$",
+      "HCOOH",
+      "$\\ce{KNO3}$",
+      "$\\ce{NH4OH}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Strong electrolytes break up completely into ions in water. Weak electrolytes break up only partly, and an equilibrium is set up between ions and molecules.",
+      "formula": "",
+      "steps": [
+       "$\\ce{NH4OH}$: weak base, partly ionised.",
+       "$\\ce{CH3COOH}$: weak acid, partly ionised.",
+       "HCOOH: weak acid, partly ionised.",
+       "$\\ce{KNO3}$: salt, fully ionised. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Identify the weak electrolyte.",
+     "o": [
+      "$\\ce{CH3COOH}$",
+      "NaOH",
+      "HCl",
+      "$\\ce{BaCl2}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Strong electrolytes break up completely into ions in water. Weak electrolytes break up only partly, and an equilibrium is set up between ions and molecules.",
+      "formula": "",
+      "steps": [
+       "HCl: strong acid, fully ionised.",
+       "NaOH: strong base, fully ionised.",
+       "$\\ce{BaCl2}$: salt, fully ionised.",
+       "$\\ce{CH3COOH}$: weak acid, partly ionised. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Identify the weak electrolyte.",
+     "o": [
+      "$\\ce{KNO3}$",
+      "$\\ce{BaCl2}$",
+      "NaOH",
+      "HCN"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Strong electrolytes break up completely into ions in water. Weak electrolytes break up only partly, and an equilibrium is set up between ions and molecules.",
+      "formula": "",
+      "steps": [
+       "$\\ce{BaCl2}$: salt, fully ionised.",
+       "NaOH: strong base, fully ionised.",
+       "$\\ce{KNO3}$: salt, fully ionised.",
+       "HCN: weak acid, partly ionised. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Identify the weak electrolyte.",
+     "o": [
+      "HCl",
+      "NaOH",
+      "$\\ce{BaCl2}$",
+      "$\\ce{NH4OH}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Strong electrolytes break up completely into ions in water. Weak electrolytes break up only partly, and an equilibrium is set up between ions and molecules.",
+      "formula": "",
+      "steps": [
+       "HCl: strong acid, fully ionised.",
+       "NaOH: strong base, fully ionised.",
+       "$\\ce{BaCl2}$: salt, fully ionised.",
+       "$\\ce{NH4OH}$: weak base, partly ionised. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Identify the weak electrolyte.",
+     "o": [
+      "$\\ce{H2SO4}$",
+      "$\\ce{KNO3}$",
+      "HCOOH",
+      "HCl"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Strong electrolytes break up completely into ions in water. Weak electrolytes break up only partly, and an equilibrium is set up between ions and molecules.",
+      "formula": "",
+      "steps": [
+       "$\\ce{KNO3}$: salt, fully ionised.",
+       "HCl: strong acid, fully ionised.",
+       "$\\ce{H2SO4}$: strong acid, fully ionised.",
+       "HCOOH: weak acid, partly ionised. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2024 · 03 May (E)",
+     "q": "Which species is amphoteric?",
+     "o": [
+      "$\\ce{SO4^2-}$",
+      "$\\ce{HSO4-}$",
+      "$\\ce{Na+}$",
+      "$\\ce{Cl-}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "An amphoteric species can act both as an acid and as a base.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Cl-}$: has no H to give.",
+       "$\\ce{SO4^2-}$: has no H to give, only a base.",
+       "$\\ce{Na+}$: cannot give or take $\\ce{H+}$.",
+       "$\\ce{HSO4-}$: can give or take $\\ce{H+}$. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2024 · 03 May (E)",
+     "q": "Which species is amphoteric?",
+     "o": [
+      "$\\ce{SO4^2-}$",
+      "$\\ce{H2O}$",
+      "$\\ce{Na+}$",
+      "$\\ce{Cl-}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "An amphoteric species can act both as an acid and as a base.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Cl-}$: has no H to give.",
+       "$\\ce{SO4^2-}$: has no H to give, only a base.",
+       "$\\ce{Na+}$: cannot give or take $\\ce{H+}$.",
+       "$\\ce{H2O}$: can give or take $\\ce{H+}$. This is the answer."
       ],
       "trap": ""
      }
@@ -258,9 +1054,9 @@
      "q": "A weak monobasic acid is 0.04% dissociated in 0.2 M solution. Its dissociation constant is",
      "o": [
       "$3.2\\times10^{-8}$",
+      "$8\\times10^{-5}$",
       "$3.2\\times10^{-4}$",
-      "$8\\times10^{-7}$",
-      "$8\\times10^{-5}$"
+      "$8\\times10^{-7}$"
      ],
      "a": 0,
      "exp": {
@@ -279,11 +1075,11 @@
      "q": "A 0.02 M solution of a weak monobasic acid is 0.08% dissociated. The dissociation constant of the acid is",
      "o": [
       "$3.2\\times10^{-5}$",
-      "$1.28\\times10^{-4}$",
       "$1.28\\times10^{-8}$",
-      "$1.6\\times10^{-5}$"
+      "$1.6\\times10^{-5}$",
+      "$1.28\\times10^{-4}$"
      ],
-     "a": 2,
+     "a": 1,
      "exp": {
       "concept": "Ostwald's dilution law: for a weak acid or base of concentration c and degree of dissociation α (small), $K=\\alpha^2c$. On dilution α increases.",
       "formula": "$K_a=\\alpha^2c$",
@@ -299,12 +1095,12 @@
      "tag": "MHT-CET 2026 · 19 Apr (M)",
      "q": "A weak base ($K_b=1.69\\times10^{-5}$) is 1.3% dissociated at 298 K. Its concentration is",
      "o": [
-      "$0.01\\ \\text{M}$",
       "$0.0013\\ \\text{M}$",
-      "$10\\ \\text{M}$",
-      "$0.1\\ \\text{M}$"
+      "$0.01\\ \\text{M}$",
+      "$0.1\\ \\text{M}$",
+      "$10\\ \\text{M}$"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "Ostwald's dilution law: for a weak acid or base of concentration c and degree of dissociation α (small), $K=\\alpha^2c$. On dilution α increases.",
       "formula": "$c=\\dfrac{K_b}{\\alpha^2}$",
@@ -319,12 +1115,12 @@
      "tag": "MHT-CET 2026 · 19 Apr (E)",
      "q": "A weak monobasic acid ($K_a=1.8\\times10^{-5}$) has a degree of dissociation 0.01. Its molar concentration is",
      "o": [
-      "$5.56\\ \\text{M}$",
       "$0.018\\ \\text{M}$",
       "$0.18\\ \\text{M}$",
+      "$5.56\\ \\text{M}$",
       "$0.0018\\ \\text{M}$"
      ],
-     "a": 2,
+     "a": 1,
      "exp": {
       "concept": "Ostwald's dilution law: for a weak acid or base of concentration c and degree of dissociation α (small), $K=\\alpha^2c$. On dilution α increases.",
       "formula": "$c=\\dfrac{K_a}{\\alpha^2}$",
@@ -339,12 +1135,12 @@
      "tag": "MHT-CET 2026 · 14 May (E)",
      "q": "What mass of acetic acid (M = 60) must be present per litre so that it is 1.3% dissociated? ($K_a=1.8\\times10^{-5}$)",
      "o": [
-      "$60\\ \\text{g}$",
-      "$0.106\\ \\text{g}$",
+      "$1.8\\ \\text{g}$",
       "$6.39\\ \\text{g}$",
-      "$1.8\\ \\text{g}$"
+      "$60\\ \\text{g}$",
+      "$0.106\\ \\text{g}$"
      ],
-     "a": 2,
+     "a": 1,
      "exp": {
       "concept": "Ostwald's dilution law: for a weak acid or base of concentration c and degree of dissociation α (small), $K=\\alpha^2c$. On dilution α increases.",
       "formula": "$c=\\dfrac{K_a}{\\alpha^2}$",
@@ -360,10 +1156,10 @@
      "tag": "MHT-CET 2026 · 15 May (M)",
      "q": "The degree of dissociation of 0.01 M $\\ce{NH4OH}$ is ($K_b=1.8\\times10^{-5}$)",
      "o": [
-      "$4.24$",
+      "$0.0018$",
       "$0.0424$",
       "$4.24\\times10^{-4}$",
-      "$0.0018$"
+      "$4.24$"
      ],
      "a": 1,
      "exp": {
@@ -380,12 +1176,12 @@
      "tag": "MHT-CET 2026 · 18 Apr (E)",
      "q": "The percentage dissociation of a monobasic organic acid ($K_a=1.96\\times10^{-8}$) in 0.01 M solution is",
      "o": [
-      "$0.14\\ \\%$",
-      "$0.28\\ \\%$",
       "$0.0014\\ \\%$",
+      "$0.28\\ \\%$",
+      "$0.14\\ \\%$",
       "$1.96\\times10^{-4}\\ \\%$"
      ],
-     "a": 0,
+     "a": 2,
      "exp": {
       "concept": "Ostwald's dilution law: for a weak acid or base of concentration c and degree of dissociation α (small), $K=\\alpha^2c$. On dilution α increases.",
       "formula": "$\\alpha=\\sqrt{\\dfrac Kc}$",
@@ -401,12 +1197,12 @@
      "tag": "MHT-CET 2026 · 20 Apr (M)",
      "q": "A 0.05 M weak monobasic acid is 4% dissociated. Its percentage dissociation in 0.1 M solution is",
      "o": [
-      "$2\\ \\%$",
-      "$5.66\\ \\%$",
       "$8\\ \\%$",
-      "$2.83\\ \\%$"
+      "$2.83\\ \\%$",
+      "$5.66\\ \\%$",
+      "$2\\ \\%$"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "Ostwald's dilution law: for a weak acid or base of concentration c and degree of dissociation α (small), $K=\\alpha^2c$. On dilution α increases.",
       "formula": "$\\dfrac{\\alpha_2}{\\alpha_1}=\\sqrt{\\dfrac{c_1}{c_2}}$",
@@ -423,9 +1219,9 @@
      "q": "A 0.05 M weak monobasic acid is 18% dissociated. At what concentration will it be 10% dissociated? (use $K_a=\\alpha^2c$)",
      "o": [
       "$0.162\\ \\text{M}$",
-      "$0.0278\\ \\text{M}$",
+      "$0.09\\ \\text{M}$",
       "$0.0154\\ \\text{M}$",
-      "$0.09\\ \\text{M}$"
+      "$0.0278\\ \\text{M}$"
      ],
      "a": 0,
      "exp": {
@@ -442,12 +1238,12 @@
      "tag": "MHT-CET 2026 · 15 May (M)",
      "q": "The concentration of acetate ions in 0.1 M acetic acid is ($K_a=1.8\\times10^{-5}$)",
      "o": [
-      "$1.8\\times10^{-6}\\ \\text{M}$",
-      "$0.1\\ \\text{M}$",
       "$0.0134\\ \\text{M}$",
-      "$0.00134\\ \\text{M}$"
+      "$0.1\\ \\text{M}$",
+      "$0.00134\\ \\text{M}$",
+      "$1.8\\times10^{-6}\\ \\text{M}$"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "In a weak acid only a fraction α of the molecules ionise, so $[\\text{H}^+]=\\alpha c=\\sqrt{K_ac}$, not c.",
       "formula": "$[\\text{CH}_3\\text{COO}^-]=\\sqrt{K_ac}$",
@@ -480,15 +1276,156 @@
      }
     },
     {
+     "tag": "MHT-CET 2024 · 11 May (M)",
+     "q": "A weak monobasic acid is 5% dissociated in 0.02 M solution. Its dissociation constant is",
+     "o": [
+      "$5\\times10^{-5}$",
+      "$0.001$",
+      "$0.5$",
+      "$0.125$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Ostwald's dilution law: for a weak acid or base of concentration c and degree of dissociation α (small), $K=\\alpha^2c$. On dilution α increases.",
+      "formula": "$K_a=\\alpha^2c$",
+      "steps": [
+       "$\\alpha=\\dfrac{5}{100}=0.05$",
+       "$K_a=(0.05)^2\\times0.02=0.0025\\times0.02$",
+       "$K_a=5\\times10^{-5}$"
+      ],
+      "trap": "Squaring the percent itself (without dividing by 100) makes the answer 10⁴ times too big."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (M)",
+     "q": "A weak acid has dissociation constant $1.8\\times10^{-5}$ and degree of dissociation $0.03$. Its concentration is",
+     "o": [
+      "$0.02\\ \\text{M}$",
+      "$0.002\\ \\text{M}$",
+      "$6\\times10^{-4}\\ \\text{M}$",
+      "$50\\ \\text{M}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Ostwald's dilution law: for a weak acid or base of concentration c and degree of dissociation α (small), $K=\\alpha^2c$. On dilution α increases.",
+      "formula": "$c=\\dfrac{K_a}{\\alpha^2}$",
+      "steps": [
+       "$\\alpha=0.03$, so $\\alpha^2=9\\times10^{-4}$",
+       "$c=\\dfrac{1.8\\times10^{-5}}{9\\times10^{-4}}=0.02$ M"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (M)",
+     "q": "A weak acid has dissociation constant $5\\times10^{-9}$ and degree of dissociation $5\\times10^{-4}$. Its concentration is",
+     "o": [
+      "$0.002\\ \\text{M}$",
+      "$50\\ \\text{M}$",
+      "$0.02\\ \\text{M}$",
+      "$10^{-5}\\ \\text{M}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Ostwald's dilution law: for a weak acid or base of concentration c and degree of dissociation α (small), $K=\\alpha^2c$. On dilution α increases.",
+      "formula": "$c=\\dfrac{K_a}{\\alpha^2}$",
+      "steps": [
+       "$\\alpha=5\\times10^{-4}$, so $\\alpha^2=2.5\\times10^{-7}$",
+       "$c=\\dfrac{5\\times10^{-9}}{2.5\\times10^{-7}}=0.02$ M"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (M)",
+     "q": "The degree of dissociation of a 0.04 M weak acid with dissociation constant $3.2\\times10^{-4}$ is",
+     "o": [
+      "$0.008$",
+      "$0.179$",
+      "$0.0894$",
+      "$0.00894$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Ostwald's dilution law: for a weak acid or base of concentration c and degree of dissociation α (small), $K=\\alpha^2c$. On dilution α increases.",
+      "formula": "$\\alpha=\\sqrt{\\dfrac Kc}$",
+      "steps": [
+       "$\\dfrac Kc=\\dfrac{3.2\\times10^{-4}}{0.04}=0.008$",
+       "$\\alpha=\\sqrt{0.008}=0.0894$"
+      ],
+      "trap": "Do not stop before taking the square root."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 03 May (E)",
+     "q": "The degree of dissociation of a 0.1 M weak acid with dissociation constant $10^{-5}$ is",
+     "o": [
+      "$0.02$",
+      "$10^{-4}$",
+      "$0.001$",
+      "$0.01$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Ostwald's dilution law: for a weak acid or base of concentration c and degree of dissociation α (small), $K=\\alpha^2c$. On dilution α increases.",
+      "formula": "$\\alpha=\\sqrt{\\dfrac Kc}$",
+      "steps": [
+       "$\\dfrac Kc=\\dfrac{10^{-5}}{0.1}=10^{-4}$",
+       "$\\alpha=\\sqrt{10^{-4}}=0.01$"
+      ],
+      "trap": "Do not stop before taking the square root."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 02 May (E)",
+     "q": "A 0.05 M weak acid is 0.04% dissociated. The value of $[\\text{H}_3\\text{O}^+]$ is",
+     "o": [
+      "$2\\times10^{-5}\\ \\text{M}$",
+      "$0.002\\ \\text{M}$",
+      "$0.05\\ \\text{M}$",
+      "$2\\times10^{-6}\\ \\text{M}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "In a weak acid only a fraction α of the molecules ionise, so $[\\text{H}^+]=\\alpha c=\\sqrt{K_ac}$, not c.",
+      "formula": "$[\\text{ion}]=\\alpha c$",
+      "steps": [
+       "$\\alpha=\\dfrac{0.04}{100}=4\\times10^{-4}$",
+       "$[\\text{H}_3\\text{O}^+]=4\\times10^{-4}\\times0.05=2\\times10^{-5}$ M"
+      ],
+      "trap": "Change percent to a fraction first."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 03 May (M)",
+     "q": "The $[\\text{H}_3\\text{O}^+]$ of a 0.02 M weak monobasic acid is ($K_a=1.8\\times10^{-5}$)",
+     "o": [
+      "$3.6\\times10^{-7}\\ \\text{M}$",
+      "$6\\times10^{-4}\\ \\text{M}$",
+      "$0.02\\ \\text{M}$",
+      "$0.006\\ \\text{M}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "In a weak acid only a fraction α of the molecules ionise, so $[\\text{H}^+]=\\alpha c=\\sqrt{K_ac}$, not c.",
+      "formula": "$[\\text{H}_3\\text{O}^+]=\\sqrt{K_ac}$",
+      "steps": [
+       "$K_ac=1.8\\times10^{-5}\\times0.02=3.6\\times10^{-7}$",
+       "$\\sqrt{3.6\\times10^{-7}}=6.0\\times10^{-4}$ M"
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "MHT-CET 2024 · 10 May (E)",
      "q": "Calculate dissociation constant of a weak monobasic acid if it is $0.05\\ \\%$ dissociated in 0.02 M solution.",
      "o": [
       "$3.0 \\times 10^{-9}$",
-      "$5.0 \\times 10^{-9}$",
       "$4.0 \\times 10^{-9}$",
+      "$5.0 \\times 10^{-9}$",
       "$2.0 \\times 10^{-9}$"
      ],
-     "a": 1,
+     "a": 2,
      "exp": {
       "concept": "Ostwald's dilution law: for a weak acid or base of concentration c and degree of dissociation α (small), $K=\\alpha^2c$. On dilution α increases.",
       "formula": "",
@@ -497,6 +1434,458 @@
        "$K_a = \\alpha^2 C = (5\\times10^{-4})^2 \\times 0.02 = 2.5\\times10^{-7}\\times0.02 = 5.0\\times10^{-9}$."
       ],
       "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (M)",
+     "q": "A weak base is 2% dissociated in 0.001 M solution. Its dissociation constant is",
+     "o": [
+      "$4\\times10^{-7}$",
+      "$2\\times10^{-5}$",
+      "$0.4$",
+      "$0.004$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Ostwald's dilution law: for a weak acid or base of concentration c and degree of dissociation α (small), $K=\\alpha^2c$. On dilution α increases.",
+      "formula": "$K_b=\\alpha^2c$",
+      "steps": [
+       "$\\alpha=\\dfrac{2}{100}=0.02$",
+       "$K_b=(0.02)^2\\times0.001=4\\times10^{-4}\\times0.001$",
+       "$K_b=4\\times10^{-7}$"
+      ],
+      "trap": "Squaring the percent itself (without dividing by 100) makes the answer 10⁴ times too big."
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 11 May (E)",
+     "q": "A weak base is 1.42% dissociated in 0.05 M solution. Its dissociation constant is",
+     "o": [
+      "$1.01\\times10^{-5}$",
+      "$7.1\\times10^{-4}$",
+      "$0.101$",
+      "$0.00403$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Ostwald's dilution law: for a weak acid or base of concentration c and degree of dissociation α (small), $K=\\alpha^2c$. On dilution α increases.",
+      "formula": "$K_b=\\alpha^2c$",
+      "steps": [
+       "$\\alpha=\\dfrac{1.42}{100}=0.0142$",
+       "$K_b=(0.0142)^2\\times0.05=2.02\\times10^{-4}\\times0.05$",
+       "$K_b=1.01\\times10^{-5}$"
+      ],
+      "trap": "Squaring the percent itself (without dividing by 100) makes the answer 10⁴ times too big."
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 10 May (M)",
+     "q": "A weak monobasic acid is 1.2% dissociated in 0.01 M solution. Its dissociation constant is",
+     "o": [
+      "$0.0144$",
+      "$1.44\\times10^{-6}$",
+      "$2.88\\times10^{-6}$",
+      "$1.2\\times10^{-4}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Ostwald's dilution law: for a weak acid or base of concentration c and degree of dissociation α (small), $K=\\alpha^2c$. On dilution α increases.",
+      "formula": "$K_a=\\alpha^2c$",
+      "steps": [
+       "$\\alpha=\\dfrac{1.2}{100}=0.012$",
+       "$K_a=(0.012)^2\\times0.01=1.44\\times10^{-4}\\times0.01$",
+       "$K_a=1.44\\times10^{-6}$"
+      ],
+      "trap": "Squaring the percent itself (without dividing by 100) makes the answer 10⁴ times too big."
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (E)",
+     "q": "A weak acid has dissociation constant $1.8\\times10^{-5}$ and degree of dissociation $0.02$. Its concentration is",
+     "o": [
+      "$9\\times10^{-4}\\ \\text{M}$",
+      "$0.045\\ \\text{M}$",
+      "$22.2\\ \\text{M}$",
+      "$0.0045\\ \\text{M}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Ostwald's dilution law: for a weak acid or base of concentration c and degree of dissociation α (small), $K=\\alpha^2c$. On dilution α increases.",
+      "formula": "$c=\\dfrac{K_a}{\\alpha^2}$",
+      "steps": [
+       "$\\alpha=0.02$, so $\\alpha^2=4\\times10^{-4}$",
+       "$c=\\dfrac{1.8\\times10^{-5}}{4\\times10^{-4}}=0.045$ M"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (E)",
+     "q": "The percentage dissociation of a 0.01 M weak acid with dissociation constant $2.25\\times10^{-6}$ is",
+     "o": [
+      "$3\\ \\%$",
+      "$0.0225\\ \\%$",
+      "$0.15\\ \\%$",
+      "$1.5\\ \\%$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Ostwald's dilution law: for a weak acid or base of concentration c and degree of dissociation α (small), $K=\\alpha^2c$. On dilution α increases.",
+      "formula": "$\\alpha=\\sqrt{\\dfrac Kc}$",
+      "steps": [
+       "$\\dfrac Kc=\\dfrac{2.25\\times10^{-6}}{0.01}=2.25\\times10^{-4}$",
+       "$\\alpha=\\sqrt{2.25\\times10^{-4}}=0.015$",
+       "Percentage $=1.5\\%$"
+      ],
+      "trap": "Do not stop before taking the square root."
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 10 May (E)",
+     "q": "The percentage dissociation of a 0.1 M weak acid with dissociation constant $10^{-5}$ is",
+     "o": [
+      "$1\\ \\%$",
+      "$0.01\\ \\%$",
+      "$2\\ \\%$",
+      "$0.1\\ \\%$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Ostwald's dilution law: for a weak acid or base of concentration c and degree of dissociation α (small), $K=\\alpha^2c$. On dilution α increases.",
+      "formula": "$\\alpha=\\sqrt{\\dfrac Kc}$",
+      "steps": [
+       "$\\dfrac Kc=\\dfrac{10^{-5}}{0.1}=10^{-4}$",
+       "$\\alpha=\\sqrt{10^{-4}}=0.01$",
+       "Percentage $=1\\%$"
+      ],
+      "trap": "Do not stop before taking the square root."
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (M)",
+     "q": "A 0.04 M weak base is 3% dissociated. The value of $[\\text{OH}^-]$ is",
+     "o": [
+      "$1.2\\times10^{-4}\\ \\text{M}$",
+      "$0.0012\\ \\text{M}$",
+      "$0.04\\ \\text{M}$",
+      "$0.12\\ \\text{M}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "In a weak acid only a fraction α of the molecules ionise, so $[\\text{H}^+]=\\alpha c=\\sqrt{K_ac}$, not c.",
+      "formula": "$[\\text{ion}]=\\alpha c$",
+      "steps": [
+       "$\\alpha=\\dfrac{3}{100}=0.03$",
+       "$[\\text{OH}^-]=0.03\\times0.04=0.0012$ M"
+      ],
+      "trap": "Change percent to a fraction first."
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 09 May (E)",
+     "q": "A 0.001 M weak acid is 13.4% dissociated. The value of $[\\text{H}_3\\text{O}^+]$ is",
+     "o": [
+      "$1.34\\times10^{-5}\\ \\text{M}$",
+      "$1.34\\times10^{-4}\\ \\text{M}$",
+      "$0.001\\ \\text{M}$",
+      "$0.0134\\ \\text{M}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "In a weak acid only a fraction α of the molecules ionise, so $[\\text{H}^+]=\\alpha c=\\sqrt{K_ac}$, not c.",
+      "formula": "$[\\text{ion}]=\\alpha c$",
+      "steps": [
+       "$\\alpha=\\dfrac{13.4}{100}=0.134$",
+       "$[\\text{H}_3\\text{O}^+]=0.134\\times0.001=1.34\\times10^{-4}$ M"
+      ],
+      "trap": "Change percent to a fraction first."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A weak monobasic acid is 1% dissociated in 0.1 M solution. Its dissociation constant is",
+     "o": [
+      "$2\\times10^{-5}$",
+      "$10^{-5}$",
+      "$0.1$",
+      "$0.001$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Ostwald's dilution law: for a weak acid or base of concentration c and degree of dissociation α (small), $K=\\alpha^2c$. On dilution α increases.",
+      "formula": "$K_a=\\alpha^2c$",
+      "steps": [
+       "$\\alpha=\\dfrac{1}{100}=0.01$",
+       "$K_a=(0.01)^2\\times0.1=10^{-4}\\times0.1$",
+       "$K_a=10^{-5}$"
+      ],
+      "trap": "Squaring the percent itself (without dividing by 100) makes the answer 10⁴ times too big."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A weak monobasic acid is 3% dissociated in 0.02 M solution. Its dissociation constant is",
+     "o": [
+      "$6\\times10^{-4}$",
+      "$1.8\\times10^{-5}$",
+      "$0.045$",
+      "$0.18$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Ostwald's dilution law: for a weak acid or base of concentration c and degree of dissociation α (small), $K=\\alpha^2c$. On dilution α increases.",
+      "formula": "$K_a=\\alpha^2c$",
+      "steps": [
+       "$\\alpha=\\dfrac{3}{100}=0.03$",
+       "$K_a=(0.03)^2\\times0.02=9\\times10^{-4}\\times0.02$",
+       "$K_a=1.8\\times10^{-5}$"
+      ],
+      "trap": "Squaring the percent itself (without dividing by 100) makes the answer 10⁴ times too big."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A weak base is 0.5% dissociated in 0.04 M solution. Its dissociation constant is",
+     "o": [
+      "$0.01$",
+      "$10^{-6}$",
+      "$2\\times10^{-4}$",
+      "$6.25\\times10^{-4}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Ostwald's dilution law: for a weak acid or base of concentration c and degree of dissociation α (small), $K=\\alpha^2c$. On dilution α increases.",
+      "formula": "$K_b=\\alpha^2c$",
+      "steps": [
+       "$\\alpha=\\dfrac{0.5}{100}=0.005$",
+       "$K_b=(0.005)^2\\times0.04=2.5\\times10^{-5}\\times0.04$",
+       "$K_b=10^{-6}$"
+      ],
+      "trap": "Squaring the percent itself (without dividing by 100) makes the answer 10⁴ times too big."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A weak monobasic acid is 4% dissociated in 0.01 M solution. Its dissociation constant is",
+     "o": [
+      "$4\\times10^{-4}$",
+      "$0.16$",
+      "$1.6\\times10^{-5}$",
+      "$3.2\\times10^{-5}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Ostwald's dilution law: for a weak acid or base of concentration c and degree of dissociation α (small), $K=\\alpha^2c$. On dilution α increases.",
+      "formula": "$K_a=\\alpha^2c$",
+      "steps": [
+       "$\\alpha=\\dfrac{4}{100}=0.04$",
+       "$K_a=(0.04)^2\\times0.01=0.0016\\times0.01$",
+       "$K_a=1.6\\times10^{-5}$"
+      ],
+      "trap": "Squaring the percent itself (without dividing by 100) makes the answer 10⁴ times too big."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A weak monobasic acid is 0.2% dissociated in 0.5 M solution. Its dissociation constant is",
+     "o": [
+      "$0.001$",
+      "$2\\times10^{-6}$",
+      "$8\\times10^{-6}$",
+      "$0.02$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Ostwald's dilution law: for a weak acid or base of concentration c and degree of dissociation α (small), $K=\\alpha^2c$. On dilution α increases.",
+      "formula": "$K_a=\\alpha^2c$",
+      "steps": [
+       "$\\alpha=\\dfrac{0.2}{100}=0.002$",
+       "$K_a=(0.002)^2\\times0.5=4\\times10^{-6}\\times0.5$",
+       "$K_a=2\\times10^{-6}$"
+      ],
+      "trap": "Squaring the percent itself (without dividing by 100) makes the answer 10⁴ times too big."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A weak base has dissociation constant $1.8\\times10^{-5}$ and degree of dissociation $0.05$. Its concentration is",
+     "o": [
+      "$139\\ \\text{M}$",
+      "$7.2\\times10^{-4}\\ \\text{M}$",
+      "$0.0072\\ \\text{M}$",
+      "$3.6\\times10^{-4}\\ \\text{M}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Ostwald's dilution law: for a weak acid or base of concentration c and degree of dissociation α (small), $K=\\alpha^2c$. On dilution α increases.",
+      "formula": "$c=\\dfrac{K_b}{\\alpha^2}$",
+      "steps": [
+       "$\\alpha=0.05$, so $\\alpha^2=0.0025$",
+       "$c=\\dfrac{1.8\\times10^{-5}}{0.0025}=0.0072$ M"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A weak acid has dissociation constant $6.4\\times10^{-5}$ and degree of dissociation $0.04$. Its concentration is",
+     "o": [
+      "$0.0016\\ \\text{M}$",
+      "$25\\ \\text{M}$",
+      "$0.04\\ \\text{M}$",
+      "$0.004\\ \\text{M}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Ostwald's dilution law: for a weak acid or base of concentration c and degree of dissociation α (small), $K=\\alpha^2c$. On dilution α increases.",
+      "formula": "$c=\\dfrac{K_a}{\\alpha^2}$",
+      "steps": [
+       "$\\alpha=0.04$, so $\\alpha^2=0.0016$",
+       "$c=\\dfrac{6.4\\times10^{-5}}{0.0016}=0.04$ M"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A weak acid has dissociation constant $10^{-6}$ and degree of dissociation $0.01$. Its concentration is",
+     "o": [
+      "$10^{-4}\\ \\text{M}$",
+      "$100\\ \\text{M}$",
+      "$0.001\\ \\text{M}$",
+      "$0.01\\ \\text{M}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Ostwald's dilution law: for a weak acid or base of concentration c and degree of dissociation α (small), $K=\\alpha^2c$. On dilution α increases.",
+      "formula": "$c=\\dfrac{K_a}{\\alpha^2}$",
+      "steps": [
+       "$\\alpha=0.01$, so $\\alpha^2=10^{-4}$",
+       "$c=\\dfrac{10^{-6}}{10^{-4}}=0.01$ M"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The degree of dissociation of a 0.01 M weak acid with dissociation constant $4\\times10^{-6}$ is",
+     "o": [
+      "$0.02$",
+      "$4\\times10^{-4}$",
+      "$0.002$",
+      "$0.04$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Ostwald's dilution law: for a weak acid or base of concentration c and degree of dissociation α (small), $K=\\alpha^2c$. On dilution α increases.",
+      "formula": "$\\alpha=\\sqrt{\\dfrac Kc}$",
+      "steps": [
+       "$\\dfrac Kc=\\dfrac{4\\times10^{-6}}{0.01}=4\\times10^{-4}$",
+       "$\\alpha=\\sqrt{4\\times10^{-4}}=0.02$"
+      ],
+      "trap": "Do not stop before taking the square root."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The percentage dissociation of a 0.02 M weak acid with dissociation constant $1.8\\times10^{-5}$ is",
+     "o": [
+      "$6\\ \\%$",
+      "$0.3\\ \\%$",
+      "$3\\ \\%$",
+      "$0.09\\ \\%$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Ostwald's dilution law: for a weak acid or base of concentration c and degree of dissociation α (small), $K=\\alpha^2c$. On dilution α increases.",
+      "formula": "$\\alpha=\\sqrt{\\dfrac Kc}$",
+      "steps": [
+       "$\\dfrac Kc=\\dfrac{1.8\\times10^{-5}}{0.02}=9\\times10^{-4}$",
+       "$\\alpha=\\sqrt{9\\times10^{-4}}=0.03$",
+       "Percentage $=3\\%$"
+      ],
+      "trap": "Do not stop before taking the square root."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The percentage dissociation of a 0.1 M weak acid with dissociation constant $6.4\\times10^{-7}$ is",
+     "o": [
+      "$0.506\\ \\%$",
+      "$6.4\\times10^{-4}\\ \\%$",
+      "$0.0253\\ \\%$",
+      "$0.253\\ \\%$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Ostwald's dilution law: for a weak acid or base of concentration c and degree of dissociation α (small), $K=\\alpha^2c$. On dilution α increases.",
+      "formula": "$\\alpha=\\sqrt{\\dfrac Kc}$",
+      "steps": [
+       "$\\dfrac Kc=\\dfrac{6.4\\times10^{-7}}{0.1}=6.4\\times10^{-6}$",
+       "$\\alpha=\\sqrt{6.4\\times10^{-6}}=0.00253$",
+       "Percentage $=0.253\\%$"
+      ],
+      "trap": "Do not stop before taking the square root."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The degree of dissociation of a 0.2 M weak base with dissociation constant $1.8\\times10^{-5}$ is",
+     "o": [
+      "$0.00949$",
+      "$0.019$",
+      "$9\\times10^{-5}$",
+      "$9.49\\times10^{-4}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Ostwald's dilution law: for a weak acid or base of concentration c and degree of dissociation α (small), $K=\\alpha^2c$. On dilution α increases.",
+      "formula": "$\\alpha=\\sqrt{\\dfrac Kc}$",
+      "steps": [
+       "$\\dfrac Kc=\\dfrac{1.8\\times10^{-5}}{0.2}=9\\times10^{-5}$",
+       "$\\alpha=\\sqrt{9\\times10^{-5}}=0.00949$"
+      ],
+      "trap": "Do not stop before taking the square root."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A 0.1 M weak acid is 2% dissociated. The value of $[\\text{H}_3\\text{O}^+]$ is",
+     "o": [
+      "$0.1\\ \\text{M}$",
+      "$0.2\\ \\text{M}$",
+      "$2\\times10^{-4}\\ \\text{M}$",
+      "$0.002\\ \\text{M}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "In a weak acid only a fraction α of the molecules ionise, so $[\\text{H}^+]=\\alpha c=\\sqrt{K_ac}$, not c.",
+      "formula": "$[\\text{ion}]=\\alpha c$",
+      "steps": [
+       "$\\alpha=\\dfrac{2}{100}=0.02$",
+       "$[\\text{H}_3\\text{O}^+]=0.02\\times0.1=0.002$ M"
+      ],
+      "trap": "Change percent to a fraction first."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A 0.02 M weak base is 1.5% dissociated. The value of $[\\text{OH}^-]$ is",
+     "o": [
+      "$0.03\\ \\text{M}$",
+      "$3\\times10^{-5}\\ \\text{M}$",
+      "$3\\times10^{-4}\\ \\text{M}$",
+      "$0.02\\ \\text{M}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "In a weak acid only a fraction α of the molecules ionise, so $[\\text{H}^+]=\\alpha c=\\sqrt{K_ac}$, not c.",
+      "formula": "$[\\text{ion}]=\\alpha c$",
+      "steps": [
+       "$\\alpha=\\dfrac{1.5}{100}=0.015$",
+       "$[\\text{OH}^-]=0.015\\times0.02=3\\times10^{-4}$ M"
+      ],
+      "trap": "Change percent to a fraction first."
      }
     }
    ]
@@ -534,10 +1923,10 @@
      "tag": "MHT-CET 2026 · 20 Apr (M)",
      "q": "The normal pH range of human blood is",
      "o": [
-      "5.5 to 6.0",
+      "8.36 to 8.42",
       "7.36 to 7.42",
-      "6.36 to 6.42",
-      "8.36 to 8.42"
+      "5.5 to 6.0",
+      "6.36 to 6.42"
      ],
      "a": 1,
      "exp": {
@@ -554,12 +1943,12 @@
      "tag": "MHT-CET 2026 · 14 May (M)",
      "q": "Which of the following 0.1 M solutions has the highest pH?",
      "o": [
-      "$\\ce{NH4OH}$",
       "NaOH",
-      "$\\ce{CH3COOH}$",
-      "HCl"
+      "$\\ce{NH4OH}$",
+      "HCl",
+      "$\\ce{CH3COOH}$"
      ],
-     "a": 1,
+     "a": 0,
      "exp": {
       "concept": "Higher $\\ce{[OH-]}$ means higher pH. At equal concentration a strong base has more $\\ce{OH-}$ than a weak base.",
       "formula": "",
@@ -575,12 +1964,12 @@
      "tag": "MHT-CET 2026 · 17 Apr (E)",
      "q": "20 mL of M/10 NaOH is mixed with 10 mL of M/10 $\\ce{H2SO4}$. The pH of the resulting solution at 298 K is",
      "o": [
-      "12",
       "2",
       "7",
-      "1"
+      "1",
+      "12"
      ],
-     "a": 2,
+     "a": 1,
      "exp": {
       "concept": "Compare the moles of $\\ce{H+}$ and $\\ce{OH-}$. If they are equal, the solution is neutral.",
       "formula": "$\\text{millimoles}=M\\times V(\\text{mL})\\times(\\text{number of H}^+\\text{ or OH}^-)$",
@@ -596,12 +1985,12 @@
      "tag": "MHT-CET 2026 · 12 May (M)",
      "q": "The pH of $10^{-8}$ M HCl at 25 °C is",
      "o": [
-      "between 6 and 7",
       "8",
-      "exactly 7",
-      "between 7 and 8"
+      "between 7 and 8",
+      "between 6 and 7",
+      "exactly 7"
      ],
-     "a": 0,
+     "a": 2,
      "exp": {
       "concept": "In very dilute acid, the $\\ce{H+}$ from water itself ($10^{-7}$ M) cannot be ignored.",
       "formula": "",
@@ -618,12 +2007,12 @@
      "tag": "MHT-CET 2026 · 20 May (M)",
      "q": "The pH of 0.01 M acetic acid that is 1% ionised is",
      "o": [
+      "$10$",
       "$4$",
       "$2$",
-      "$5$",
-      "$10$"
+      "$5$"
      ],
-     "a": 0,
+     "a": 1,
      "exp": {
       "concept": "In a weak acid only a fraction α of the molecules ionise, so $[\\text{H}^+]=\\alpha c=\\sqrt{K_ac}$, not c.",
       "formula": "$\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$",
@@ -638,12 +2027,12 @@
      "tag": "MHT-CET 2026 · 19 May (M)",
      "q": "Phosphoric acid is 80% dissociated (first step) in 0.02 M solution at 25 °C. The pH is",
      "o": [
-      "$1.796$",
       "$1.7$",
-      "$12.2$",
-      "$2.796$"
+      "$1.796$",
+      "$2.796$",
+      "$12.2$"
      ],
-     "a": 0,
+     "a": 1,
      "exp": {
       "concept": "In a weak acid only a fraction α of the molecules ionise, so $[\\text{H}^+]=\\alpha c=\\sqrt{K_ac}$, not c.",
       "formula": "$\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$",
@@ -659,9 +2048,9 @@
      "q": "The pOH of a 0.002 M solution of a strong monoprotic acid at 298 K is",
      "o": [
       "$11.3$",
-      "$2.699$",
       "$12.3$",
-      "$10.3$"
+      "$10.3$",
+      "$2.699$"
      ],
      "a": 0,
      "exp": {
@@ -679,12 +2068,12 @@
      "tag": "MHT-CET 2026 · 12 May (M)",
      "q": "The pOH of a solution with $[\\text{H}_3\\text{O}^+]=1\\times10^{-4}$ M at 298 K is",
      "o": [
-      "$9$",
       "$10$",
+      "$4$",
       "$11$",
-      "$4$"
+      "$9$"
      ],
-     "a": 1,
+     "a": 0,
      "exp": {
       "concept": "pH measures the hydrogen ion concentration: $\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$. At 298 K, pH + pOH = 14.",
       "formula": "$\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$, $\\ \\text{pH}+\\text{pOH}=14$",
@@ -700,12 +2089,12 @@
      "tag": "MHT-CET 2026 · 15 Apr (E)",
      "q": "The pOH of 0.001 M HCl at 298 K is",
      "o": [
-      "$11$",
       "$12$",
       "$3$",
+      "$11$",
       "$10$"
      ],
-     "a": 0,
+     "a": 2,
      "exp": {
       "concept": "pH measures the hydrogen ion concentration: $\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$. At 298 K, pH + pOH = 14.",
       "formula": "$\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$, $\\ \\text{pH}+\\text{pOH}=14$",
@@ -721,12 +2110,12 @@
      "tag": "MHT-CET 2026 · 19 Apr (M)",
      "q": "The pH of a solution containing $5\\times10^{-4}$ M $\\ce{H+}$ is",
      "o": [
+      "$3.301$",
       "$4$",
       "$3.7$",
-      "$3.301$",
       "$10.7$"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "pH measures the hydrogen ion concentration: $\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$. At 298 K, pH + pOH = 14.",
       "formula": "$\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$",
@@ -741,12 +2130,12 @@
      "tag": "MHT-CET 2026 · 20 Apr (E)",
      "q": "What is the pH of 1 M HCl (complete dissociation)?",
      "o": [
-      "$14$",
-      "$1$",
       "$0$",
-      "$7$"
+      "$1$",
+      "$7$",
+      "$14$"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "pH measures the hydrogen ion concentration: $\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$. At 298 K, pH + pOH = 14.",
       "formula": "$\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$",
@@ -763,9 +2152,9 @@
      "q": "The pH of a solution of weak base BOH is 9.75 at 298 K. The $\\ce{[OH-]}$ is",
      "o": [
       "$5.62\\times10^{-6}\\ \\text{M}$",
-      "$4.25\\ \\text{M}$",
+      "$1.78\\times10^{-10}\\ \\text{M}$",
       "$5.62\\times10^{-5}\\ \\text{M}$",
-      "$1.78\\times10^{-10}\\ \\text{M}$"
+      "$4.25\\ \\text{M}$"
      ],
      "a": 2,
      "exp": {
@@ -783,8 +2172,8 @@
      "tag": "MHT-CET 2026 · 19 Apr (E)",
      "q": "The $\\ce{[H3O+]}$ of a solution of pH 4.25 is",
      "o": [
-      "$4.25\\times10^{-4}\\ \\text{M}$",
       "$1.78\\times10^{-10}\\ \\text{M}$",
+      "$4.25\\times10^{-4}\\ \\text{M}$",
       "$1.78\\times10^{-4}\\ \\text{M}$",
       "$5.62\\times10^{-5}\\ \\text{M}$"
      ],
@@ -804,10 +2193,10 @@
      "tag": "MHT-CET 2026 · 20 Apr (E)",
      "q": "The pH of solution A is 4. Solution B has $\\ce{[H+]}$ three times that of A. The pH of B is",
      "o": [
-      "$1.33$",
       "$12$",
+      "$4.48$",
       "$3.52$",
-      "$4.48$"
+      "$1.33$"
      ],
      "a": 2,
      "exp": {
@@ -824,9 +2213,9 @@
      "tag": "MHT-CET 2026 · 18 Apr (M)",
      "q": "What is the molarity of an $\\ce{H2SO4}$ solution of pH 4 (complete dissociation)?",
      "o": [
-      "$10^{-4}\\ \\text{M}$",
-      "$5\\times10^{-5}\\ \\text{M}$",
       "$2.5\\times10^{-5}\\ \\text{M}$",
+      "$5\\times10^{-5}\\ \\text{M}$",
+      "$10^{-4}\\ \\text{M}$",
       "$2\\times10^{-4}\\ \\text{M}$"
      ],
      "a": 1,
@@ -842,12 +2231,276 @@
      }
     },
     {
+     "tag": "MHT-CET 2024 · 16 May (M)",
+     "q": "The pH of 0.01 M solution of $\\ce{H2SO4}$ (complete dissociation, 298 K) is",
+     "o": [
+      "$2.699$",
+      "$2$",
+      "$1.699$",
+      "$12.3$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "pH measures the hydrogen ion concentration: $\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$. At 298 K, pH + pOH = 14.",
+      "formula": "$\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$",
+      "steps": [
+       "Each unit gives 2 $\\ce{H+}$: [$\\ce{H+}$] $=2\\times0.01=0.02$ M",
+       "$\\text{pH}=-\\log(0.02)=2-\\log2=1.7$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (E)",
+     "q": "The pH of centimolar $\\ce{H2SO4}$ solution (complete dissociation, 298 K) is",
+     "o": [
+      "$1.699$",
+      "$2.699$",
+      "$2$",
+      "$12.3$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "pH measures the hydrogen ion concentration: $\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$. At 298 K, pH + pOH = 14.",
+      "formula": "$\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$",
+      "steps": [
+       "Centimolar means 0.01 M. Each unit gives 2 $\\ce{H+}$: [$\\ce{H+}$] $=2\\times0.01=0.02$ M",
+       "$\\text{pH}=-\\log(0.02)=2-\\log2=1.7$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 03 May (E)",
+     "q": "The pH of 0.002 M solution of KOH (complete dissociation, 298 K) is",
+     "o": [
+      "$10.3$",
+      "$12.3$",
+      "$2.699$",
+      "$11.3$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "pH measures the hydrogen ion concentration: $\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$. At 298 K, pH + pOH = 14.",
+      "formula": "$\\text{pOH}=-\\log[\\text{OH}^-]$, $\\ \\text{pH}+\\text{pOH}=14$",
+      "steps": [
+       "Each unit gives 1 $\\ce{OH-}$: [$\\ce{OH-}$] $=1\\times0.002=0.002$ M",
+       "$\\text{pOH}=-\\log(0.002)=3-\\log2=2.7$",
+       "$\\text{pH}=14-2.7=11.3$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (E)",
+     "q": "The pH of $10^{-4}$ M solution of a strong monoacidic base (complete dissociation, 298 K) is",
+     "o": [
+      "$4$",
+      "$10$",
+      "$11$",
+      "$9$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "pH measures the hydrogen ion concentration: $\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$. At 298 K, pH + pOH = 14.",
+      "formula": "$\\text{pOH}=-\\log[\\text{OH}^-]$, $\\ \\text{pH}+\\text{pOH}=14$",
+      "steps": [
+       "Each unit gives 1 $\\ce{OH-}$: [$\\ce{OH-}$] $=1\\times10^{-4}=10^{-4}$ M",
+       "$\\text{pOH}=-\\log(10^{-4})=4$",
+       "$\\text{pH}=14-4=10$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (M)",
+     "q": "The pOH of millimolar $\\ce{Ca(OH)2}$ is",
+     "o": [
+      "$3$",
+      "$2.699$",
+      "$3.699$",
+      "$11.3$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "pH measures the hydrogen ion concentration: $\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$. At 298 K, pH + pOH = 14.",
+      "formula": "$\\text{pOH}=-\\log[\\text{OH}^-]$",
+      "steps": [
+       "Millimolar means 0.001 M.",
+       "$\\ce{Ca(OH)2}$ gives 2 $\\ce{OH-}$: $[\\text{OH}^-]=2\\times10^{-3}$ M",
+       "$\\text{pOH}=-\\log(0.002)=3-\\log2=2.7$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (E)",
+     "q": "The pOH of a solution at 298 K is 4.94. Its $[\\text{OH}^-]$ is",
+     "o": [
+      "$1.15\\times10^{-6}\\ \\text{M}$",
+      "$8.71\\times10^{-10}\\ \\text{M}$",
+      "$1.15\\times10^{-4}\\ \\text{M}$",
+      "$1.15\\times10^{-5}\\ \\text{M}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "pH measures the hydrogen ion concentration: $\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$. At 298 K, pH + pOH = 14.",
+      "formula": "$[\\text{OH}^-]=10^{-\\text{pOH}}$",
+      "steps": [
+       "pOH is given directly.",
+       "$[\\text{OH}^-]=10^{-4.94}=1.15\\times10^{-5}$ M"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 11 May (E)",
+     "q": "The pH of 0.005 M solution of NaOH (complete dissociation, 298 K) is",
+     "o": [
+      "$10.7$",
+      "$12.7$",
+      "$11.7$",
+      "$2.301$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "pH measures the hydrogen ion concentration: $\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$. At 298 K, pH + pOH = 14.",
+      "formula": "$\\text{pOH}=-\\log[\\text{OH}^-]$, $\\ \\text{pH}+\\text{pOH}=14$",
+      "steps": [
+       "Each unit gives 1 $\\ce{OH-}$: [$\\ce{OH-}$] $=1\\times0.005=0.005$ M",
+       "$\\text{pOH}=-\\log(0.005)=3-\\log5=2.3$",
+       "$\\text{pH}=14-2.3=11.7$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (M)",
+     "q": "The pH of 0.01 M solution of a strong dibasic acid (complete dissociation, 298 K) is",
+     "o": [
+      "$2.699$",
+      "$12.3$",
+      "$2$",
+      "$1.699$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "pH measures the hydrogen ion concentration: $\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$. At 298 K, pH + pOH = 14.",
+      "formula": "$\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$",
+      "steps": [
+       "Each unit gives 2 $\\ce{H+}$: [$\\ce{H+}$] $=2\\times0.01=0.02$ M",
+       "$\\text{pH}=-\\log(0.02)=2-\\log2=1.7$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 11 May (M)",
+     "q": "The pH of 0.0136 M solution of perchloric acid (complete dissociation, 298 K) is",
+     "o": [
+      "$0.8665$",
+      "$1.866$",
+      "$2.866$",
+      "$12.13$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "pH measures the hydrogen ion concentration: $\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$. At 298 K, pH + pOH = 14.",
+      "formula": "$\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$",
+      "steps": [
+       "Each unit gives 1 $\\ce{H+}$: [$\\ce{H+}$] $=1\\times0.0136=0.0136$ M",
+       "$\\text{pH}=-\\log(0.0136)=2-\\log1.36=1.87$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (E)",
+     "q": "The pH of a solution with $[\\text{H}^+]=4.62\\times10^{-4}$ M is",
+     "o": [
+      "$10.66$",
+      "$3.335$",
+      "$2.335$",
+      "$4.335$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "pH measures the hydrogen ion concentration: $\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$. At 298 K, pH + pOH = 14.",
+      "formula": "$\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$",
+      "steps": [
+       "$\\ce{[H+]}$ is given, so take the negative log.",
+       "$\\text{pH}=-\\log(4.62\\times10^{-4})=4-\\log4.62=3.34$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 09 May (E)",
+     "q": "The pH of a solution with $[\\text{H}^+]=2.2\\times10^{-6}$ M is",
+     "o": [
+      "$4.658$",
+      "$8.342$",
+      "$6.658$",
+      "$5.658$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "pH measures the hydrogen ion concentration: $\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$. At 298 K, pH + pOH = 14.",
+      "formula": "$\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$",
+      "steps": [
+       "$\\ce{[H+]}$ is given, so take the negative log.",
+       "$\\text{pH}=-\\log(2.2\\times10^{-6})=6-\\log2.2=5.66$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 10 May (M)",
+     "q": "The pOH of a solution at 298 K is 11. Its $[\\text{H}^+]$ is",
+     "o": [
+      "$0.01\\ \\text{M}$",
+      "$10^{-4}\\ \\text{M}$",
+      "$0.001\\ \\text{M}$",
+      "$10^{-11}\\ \\text{M}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "pH measures the hydrogen ion concentration: $\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$. At 298 K, pH + pOH = 14.",
+      "formula": "$[\\text{H}^+]=10^{-\\text{pH}}$",
+      "steps": [
+       "pH $=14-11=3$",
+       "$[\\text{H}^+]=10^{-3}=0.001$ M"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 11 May (M)",
+     "q": "If $[\\text{H}^+]=0.05$ M at 298 K, $[\\text{OH}^-]$ is",
+     "o": [
+      "$2\\times10^{-13}\\ \\text{M}$",
+      "$0.05\\ \\text{M}$",
+      "$5\\times10^{-13}\\ \\text{M}$",
+      "$2\\times10^{-12}\\ \\text{M}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "In every aqueous solution at 298 K the product of the two ion concentrations is $10^{-14}$.",
+      "formula": "$[\\text{OH}^-]=\\dfrac{10^{-14}}{[\\text{H}^+]}$",
+      "steps": [
+       "$[\\text{OH}^-]=\\dfrac{10^{-14}}{0.05}$",
+       "$=2\\times10^{-13}$ M"
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "Practice (CET pattern)",
      "q": "The pH of 0.005 M $\\ce{Ba(OH)2}$ at 298 K is",
      "o": [
       "$11.7$",
-      "$13$",
       "$2$",
+      "$13$",
       "$12$"
      ],
      "a": 3,
@@ -864,11 +2517,381 @@
     },
     {
      "tag": "Practice (CET pattern)",
+     "q": "The pH of 0.05 M solution of HCl (complete dissociation, 298 K) is",
+     "o": [
+      "$0.301$",
+      "$12.7$",
+      "$1.301$",
+      "$2.301$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "pH measures the hydrogen ion concentration: $\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$. At 298 K, pH + pOH = 14.",
+      "formula": "$\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$",
+      "steps": [
+       "Each unit gives 1 $\\ce{H+}$: [$\\ce{H+}$] $=1\\times0.05=0.05$ M",
+       "$\\text{pH}=-\\log(0.05)=2-\\log5=1.3$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The pH of 0.004 M solution of $\\ce{HNO3}$ (complete dissociation, 298 K) is",
+     "o": [
+      "$1.398$",
+      "$2.398$",
+      "$3.398$",
+      "$11.6$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "pH measures the hydrogen ion concentration: $\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$. At 298 K, pH + pOH = 14.",
+      "formula": "$\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$",
+      "steps": [
+       "Each unit gives 1 $\\ce{H+}$: [$\\ce{H+}$] $=1\\times0.004=0.004$ M",
+       "$\\text{pH}=-\\log(0.004)=3-\\log4=2.4$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The pH of 0.02 M solution of $\\ce{Ba(OH)2}$ (complete dissociation, 298 K) is",
+     "o": [
+      "$1.398$",
+      "$1.699$",
+      "$12.6$",
+      "$13.6$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "pH measures the hydrogen ion concentration: $\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$. At 298 K, pH + pOH = 14.",
+      "formula": "$\\text{pOH}=-\\log[\\text{OH}^-]$, $\\ \\text{pH}+\\text{pOH}=14$",
+      "steps": [
+       "Each unit gives 2 $\\ce{OH-}$: [$\\ce{OH-}$] $=2\\times0.02=0.04$ M",
+       "$\\text{pOH}=-\\log(0.04)=2-\\log4=1.4$",
+       "$\\text{pH}=14-1.4=12.6$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The pH of 0.001 M solution of $\\ce{Ca(OH)2}$ (complete dissociation, 298 K) is",
+     "o": [
+      "$3$",
+      "$2.699$",
+      "$11.3$",
+      "$12.3$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "pH measures the hydrogen ion concentration: $\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$. At 298 K, pH + pOH = 14.",
+      "formula": "$\\text{pOH}=-\\log[\\text{OH}^-]$, $\\ \\text{pH}+\\text{pOH}=14$",
+      "steps": [
+       "Each unit gives 2 $\\ce{OH-}$: [$\\ce{OH-}$] $=2\\times0.001=0.002$ M",
+       "$\\text{pOH}=-\\log(0.002)=3-\\log2=2.7$",
+       "$\\text{pH}=14-2.7=11.3$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The pH of $5\\times10^{-4}$ M solution of $\\ce{H2SO4}$ (complete dissociation, 298 K) is",
+     "o": [
+      "$3$",
+      "$11$",
+      "$4$",
+      "$3.301$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "pH measures the hydrogen ion concentration: $\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$. At 298 K, pH + pOH = 14.",
+      "formula": "$\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$",
+      "steps": [
+       "Each unit gives 2 $\\ce{H+}$: [$\\ce{H+}$] $=2\\times5\\times10^{-4}=0.001$ M",
+       "$\\text{pH}=-\\log(10^{-3})=3$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The pH of 0.1 M solution of NaOH (complete dissociation, 298 K) is",
+     "o": [
+      "$1$",
+      "$12$",
+      "$13$",
+      "$14$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "pH measures the hydrogen ion concentration: $\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$. At 298 K, pH + pOH = 14.",
+      "formula": "$\\text{pOH}=-\\log[\\text{OH}^-]$, $\\ \\text{pH}+\\text{pOH}=14$",
+      "steps": [
+       "Each unit gives 1 $\\ce{OH-}$: [$\\ce{OH-}$] $=1\\times0.1=0.1$ M",
+       "$\\text{pOH}=-\\log(10^{-1})=1$",
+       "$\\text{pH}=14-1=13$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The pH of $2\\times10^{-4}$ M solution of HBr (complete dissociation, 298 K) is",
+     "o": [
+      "$10.3$",
+      "$2.699$",
+      "$4.699$",
+      "$3.699$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "pH measures the hydrogen ion concentration: $\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$. At 298 K, pH + pOH = 14.",
+      "formula": "$\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$",
+      "steps": [
+       "Each unit gives 1 $\\ce{H+}$: [$\\ce{H+}$] $=1\\times2\\times10^{-4}=2\\times10^{-4}$ M",
+       "$\\text{pH}=-\\log(2\\times10^{-4})=4-\\log2=3.7$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The pH of 0.005 M solution of KOH (complete dissociation, 298 K) is",
+     "o": [
+      "$11.7$",
+      "$12.7$",
+      "$2.301$",
+      "$10.7$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "pH measures the hydrogen ion concentration: $\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$. At 298 K, pH + pOH = 14.",
+      "formula": "$\\text{pOH}=-\\log[\\text{OH}^-]$, $\\ \\text{pH}+\\text{pOH}=14$",
+      "steps": [
+       "Each unit gives 1 $\\ce{OH-}$: [$\\ce{OH-}$] $=1\\times0.005=0.005$ M",
+       "$\\text{pOH}=-\\log(0.005)=3-\\log5=2.3$",
+       "$\\text{pH}=14-2.3=11.7$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The pH of a solution with $[\\text{H}^+]=3\\times10^{-5}$ M is",
+     "o": [
+      "$5.523$",
+      "$9.477$",
+      "$3.523$",
+      "$4.523$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "pH measures the hydrogen ion concentration: $\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$. At 298 K, pH + pOH = 14.",
+      "formula": "$\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$",
+      "steps": [
+       "$\\ce{[H+]}$ is given, so take the negative log.",
+       "$\\text{pH}=-\\log(3\\times10^{-5})=5-\\log3=4.52$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The pH of a solution with $[\\text{H}^+]=0.006$ M is",
+     "o": [
+      "$3.222$",
+      "$2.222$",
+      "$1.222$",
+      "$11.78$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "pH measures the hydrogen ion concentration: $\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$. At 298 K, pH + pOH = 14.",
+      "formula": "$\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$",
+      "steps": [
+       "$\\ce{[H+]}$ is given, so take the negative log.",
+       "$\\text{pH}=-\\log(0.006)=3-\\log6=2.22$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The pH of a solution with $[\\text{H}^+]=2.5\\times10^{-9}$ M is",
+     "o": [
+      "$8.602$",
+      "$5.398$",
+      "$7.602$",
+      "$9.602$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "pH measures the hydrogen ion concentration: $\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$. At 298 K, pH + pOH = 14.",
+      "formula": "$\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$",
+      "steps": [
+       "$\\ce{[H+]}$ is given, so take the negative log.",
+       "$\\text{pH}=-\\log(2.5\\times10^{-9})=9-\\log2.5=8.6$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The pH of a solution at 298 K is 3.7. Its $[\\text{H}^+]$ is",
+     "o": [
+      "$0.002\\ \\text{M}$",
+      "$5.01\\times10^{-11}\\ \\text{M}$",
+      "$2\\times10^{-5}\\ \\text{M}$",
+      "$2\\times10^{-4}\\ \\text{M}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "pH measures the hydrogen ion concentration: $\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$. At 298 K, pH + pOH = 14.",
+      "formula": "$[\\text{H}^+]=10^{-\\text{pH}}$",
+      "steps": [
+       "pH is given directly.",
+       "$[\\text{H}^+]=10^{-3.7}=2\\times10^{-4}$ M"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The pH of a solution at 298 K is 9. Its $[\\text{OH}^-]$ is",
+     "o": [
+      "$10^{-5}\\ \\text{M}$",
+      "$10^{-6}\\ \\text{M}$",
+      "$10^{-4}\\ \\text{M}$",
+      "$10^{-9}\\ \\text{M}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "pH measures the hydrogen ion concentration: $\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$. At 298 K, pH + pOH = 14.",
+      "formula": "$[\\text{OH}^-]=10^{-\\text{pOH}}$",
+      "steps": [
+       "pOH $=14-9=5$",
+       "$[\\text{OH}^-]=10^{-5}=10^{-5}$ M"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The pH of a solution at 298 K is 11.3. Its $[\\text{OH}^-]$ is",
+     "o": [
+      "$5.01\\times10^{-12}\\ \\text{M}$",
+      "$2\\times10^{-4}\\ \\text{M}$",
+      "$0.002\\ \\text{M}$",
+      "$0.02\\ \\text{M}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "pH measures the hydrogen ion concentration: $\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$. At 298 K, pH + pOH = 14.",
+      "formula": "$[\\text{OH}^-]=10^{-\\text{pOH}}$",
+      "steps": [
+       "pOH $=14-11.3=2.7$",
+       "$[\\text{OH}^-]=10^{-2.7}=0.002$ M"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The pOH of a solution at 298 K is 5.3. Its $[\\text{H}^+]$ is",
+     "o": [
+      "$2\\times10^{-9}\\ \\text{M}$",
+      "$5.01\\times10^{-6}\\ \\text{M}$",
+      "$2\\times10^{-8}\\ \\text{M}$",
+      "$2\\times10^{-10}\\ \\text{M}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "pH measures the hydrogen ion concentration: $\\text{pH}=-\\log[\\text{H}_3\\text{O}^+]$. At 298 K, pH + pOH = 14.",
+      "formula": "$[\\text{H}^+]=10^{-\\text{pH}}$",
+      "steps": [
+       "pH $=14-5.3=8.7$",
+       "$[\\text{H}^+]=10^{-8.7}=2\\times10^{-9}$ M"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "50 mL of 0.1 M HCl is mixed with 50 mL of 0.06 M NaOH. The pH of the mixture is",
+     "o": [
+      "$3.4$",
+      "$1.7$",
+      "$12.3$",
+      "$7$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Acid and base cancel each other. The pH depends on what is left, in the total volume.",
+      "formula": "$[\\text{H}^+]=\\dfrac{\\text{excess mmol}}{\\text{total mL}}$",
+      "steps": [
+       "Millimoles of $\\ce{H+}$ $=50\\times0.1=5$",
+       "Millimoles of $\\ce{OH-}$ $=50\\times0.06=3$",
+       "$[\\text{H}^+]=\\dfrac{2}{100}=0.02$ M",
+       "$\\text{pH}=1.7$"
+      ],
+      "trap": "Use the total volume, not the first volume."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "30 mL of 0.2 M HCl is mixed with 20 mL of 0.1 M NaOH. The pH of the mixture is",
+     "o": [
+      "$1.4$",
+      "$12.9$",
+      "$7$",
+      "$1.1$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Acid and base cancel each other. The pH depends on what is left, in the total volume.",
+      "formula": "$[\\text{H}^+]=\\dfrac{\\text{excess mmol}}{\\text{total mL}}$",
+      "steps": [
+       "Millimoles of $\\ce{H+}$ $=30\\times0.2=6$",
+       "Millimoles of $\\ce{OH-}$ $=20\\times0.1=2$",
+       "$[\\text{H}^+]=\\dfrac{4}{50}=0.08$ M",
+       "$\\text{pH}=1.1$"
+      ],
+      "trap": "Use the total volume, not the first volume."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "100 mL of 0.05 M HCl is mixed with 100 mL of 0.03 M NaOH. The pH of the mixture is",
+     "o": [
+      "$1.7$",
+      "$2$",
+      "$7$",
+      "$12$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Acid and base cancel each other. The pH depends on what is left, in the total volume.",
+      "formula": "$[\\text{H}^+]=\\dfrac{\\text{excess mmol}}{\\text{total mL}}$",
+      "steps": [
+       "Millimoles of $\\ce{H+}$ $=100\\times0.05=5$",
+       "Millimoles of $\\ce{OH-}$ $=100\\times0.03=3$",
+       "$[\\text{H}^+]=\\dfrac{2}{200}=0.01$ M",
+       "$\\text{pH}=2$"
+      ],
+      "trap": "Use the total volume, not the first volume."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
      "q": "The pH of a 0.001 M HCl solution is",
      "o": [
-      "1",
-      "11",
       "2",
+      "11",
+      "1",
       "3"
      ],
      "a": 3,
@@ -887,9 +2910,9 @@
      "q": "The pH of a 0.01 M NaOH solution at 298 K is",
      "o": [
       "12",
-      "10",
       "13",
-      "2"
+      "2",
+      "10"
      ],
      "a": 0,
      "exp": {
@@ -950,12 +2973,12 @@
      "tag": "MHT-CET 2026 · 19 May (M)",
      "q": "Which of the following salts does NOT undergo hydrolysis in water?",
      "o": [
-      "$\\ce{CH3COONa}$",
-      "$\\ce{NH4Cl}$",
       "$\\ce{KNO3}$",
-      "$\\ce{CuSO4}$"
+      "$\\ce{CH3COONa}$",
+      "$\\ce{CuSO4}$",
+      "$\\ce{NH4Cl}$"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "The stronger parent decides. Strong acid + weak base → acidic. Weak acid + strong base → basic. Strong + strong → neutral, no hydrolysis. Only the ion that comes from the weak parent reacts with water.",
       "formula": "",
@@ -971,9 +2994,9 @@
      "q": "A solution of which salt has pH = 7 because the salt is not hydrolysed?",
      "o": [
       "$\\ce{Na2SO4}$",
-      "KCN",
       "$\\ce{FeCl3}$",
-      "$\\ce{NH4NO3}$"
+      "$\\ce{NH4NO3}$",
+      "KCN"
      ],
      "a": 0,
      "exp": {
@@ -990,12 +3013,12 @@
      "tag": "MHT-CET 2026 · 14 May (E)",
      "q": "Which of the following is a salt of a weak acid and a weak base?",
      "o": [
-      "NaCl",
-      "$\\ce{NH4Cl}$",
       "NaCN",
-      "$\\ce{NH4CN}$"
+      "$\\ce{NH4CN}$",
+      "NaCl",
+      "$\\ce{NH4Cl}$"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "The stronger parent decides. Strong acid + weak base → acidic. Weak acid + strong base → basic. Strong + strong → neutral, no hydrolysis. Only the ion that comes from the weak parent reacts with water.",
       "formula": "",
@@ -1010,12 +3033,12 @@
      "tag": "MHT-CET 2026 · 18 Apr (E)",
      "q": "Which of the following aqueous salt solutions of equal concentration has the least pH?",
      "o": [
-      "$\\ce{KNO3}$",
       "$\\ce{CH3COOK}$",
-      "NaCN",
-      "$\\ce{NH4Cl}$"
+      "$\\ce{KNO3}$",
+      "$\\ce{NH4Cl}$",
+      "NaCN"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "The stronger parent decides. Strong acid + weak base → acidic. Weak acid + strong base → basic. Strong + strong → neutral, no hydrolysis. Only the ion that comes from the weak parent reacts with water.",
       "formula": "",
@@ -1031,12 +3054,12 @@
      "tag": "MHT-CET 2026 · 16 Apr (E)",
      "q": "Which of the following salts undergoes anionic hydrolysis?",
      "o": [
-      "$\\ce{KNO3}$",
-      "$\\ce{NH4Cl}$",
       "$\\ce{CH3COONa}$",
-      "$\\ce{CuSO4}$"
+      "$\\ce{KNO3}$",
+      "$\\ce{CuSO4}$",
+      "$\\ce{NH4Cl}$"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "Anionic hydrolysis means that the anion reacts with water. This happens when the anion comes from a weak acid.",
       "formula": "",
@@ -1072,12 +3095,12 @@
      "tag": "MHT-CET 2026 · 19 May (M)",
      "q": "The $\\text{p}K_b$ of fluoride ion at 25 °C is 10.83. The $K_a$ of HF is",
      "o": [
-      "$3.17$",
       "$6.76\\times10^{-4}$",
-      "$6.76\\times10^{-5}$",
-      "$1.48\\times10^{-11}$"
+      "$1.48\\times10^{-11}$",
+      "$3.17$",
+      "$6.76\\times10^{-5}$"
      ],
-     "a": 1,
+     "a": 0,
      "exp": {
       "concept": "HF and $\\ce{F-}$ are a conjugate acid–base pair, so the product of their constants is $K_w$.",
       "formula": "$\\text{p}K_a+\\text{p}K_b=14$",
@@ -1090,15 +3113,59 @@
      }
     },
     {
+     "tag": "MHT-CET 2024 · 11 May (M) | MHT-CET 2023 · 11 May (M)",
+     "q": "Which salt solution turns red litmus blue?",
+     "o": [
+      "$\\ce{Al2(SO4)3}$",
+      "$\\ce{CuSO4}$",
+      "$\\ce{FeCl3}$",
+      "KCN"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "The stronger parent decides. Strong acid + weak base → acidic. Weak acid + strong base → basic. Strong + strong → neutral, no hydrolysis. Only the ion that comes from the weak parent reacts with water.",
+      "formula": "",
+      "steps": [
+       "$\\ce{FeCl3}$: strong acid + weak base: acidic.",
+       "$\\ce{Al2(SO4)3}$: strong acid + weak base: acidic.",
+       "$\\ce{CuSO4}$: strong acid + weak base: acidic.",
+       "KCN: weak acid + strong base: basic. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (E)",
+     "q": "Which salt is NOT formed from a weak acid and a weak base?",
+     "o": [
+      "$\\ce{CH3COONH4}$",
+      "$\\ce{NH4CN}$",
+      "$\\ce{NH4F}$",
+      "$\\ce{Al2(SO4)3}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "The stronger parent decides. Strong acid + weak base → acidic. Weak acid + strong base → basic. Strong + strong → neutral, no hydrolysis. Only the ion that comes from the weak parent reacts with water.",
+      "formula": "",
+      "steps": [
+       "$\\ce{NH4F}$: weak base + weak acid HF.",
+       "$\\ce{CH3COONH4}$: weak acid + weak base.",
+       "$\\ce{NH4CN}$: weak base $\\ce{NH4OH}$ + weak acid HCN.",
+       "$\\ce{Al2(SO4)3}$: strong acid + weak base: acidic. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "MHT-CET 2024 · 02 May (M)",
      "q": "Which of the following salt solutions turns red litmus blue?",
      "o": [
-      "NH<sub>4</sub>CN",
       "NH<sub>4</sub>Cl",
-      "NH<sub>4</sub>NO<sub>3</sub>",
-      "NaNO<sub>3</sub>"
+      "NH<sub>4</sub>CN",
+      "NaNO<sub>3</sub>",
+      "NH<sub>4</sub>NO<sub>3</sub>"
      ],
-     "a": 0,
+     "a": 1,
      "exp": {
       "concept": "The stronger parent decides. Strong acid + weak base → acidic. Weak acid + strong base → basic. Strong + strong → neutral, no hydrolysis. Only the ion that comes from the weak parent reacts with water.",
       "formula": "",
@@ -1111,21 +3178,329 @@
      }
     },
     {
-     "tag": "MHT-CET 2023 · 11 May (E)",
-     "q": "Identify the salt that undergoes hydrolysis and forms acidic solution from following.",
+     "tag": "MHT-CET 2023 · 11 May (M) | MHT-CET 2024 · 11 May (M)",
+     "q": "Which salt solution turns red litmus blue?",
      "o": [
-      "Na<sub>2</sub>CO<sub>3</sub>",
-      "NH<sub>4</sub>NO<sub>3</sub>",
-      "KCN",
-      "NH<sub>4</sub>CN"
+      "$\\ce{FeCl3}$",
+      "$\\ce{Na2SO4}$",
+      "NaF",
+      "KBr"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "The stronger parent decides. Strong acid + weak base → acidic. Weak acid + strong base → basic. Strong + strong → neutral, no hydrolysis. Only the ion that comes from the weak parent reacts with water.",
+      "formula": "",
+      "steps": [
+       "KBr: strong acid + strong base: neutral.",
+       "$\\ce{Na2SO4}$: strong acid + strong base: neutral.",
+       "$\\ce{FeCl3}$: strong acid + weak base: acidic.",
+       "NaF: weak acid + strong base: basic. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (E) | MHT-CET 2023 · 09 May (M)",
+     "q": "Which salt hydrolyses to give a solution of pH below 7?",
+     "o": [
+      "NaCl",
+      "$\\ce{FeCl3}$",
+      "$\\ce{KNO3}$",
+      "$\\ce{CH3COONa}$"
      ],
      "a": 1,
      "exp": {
       "concept": "The stronger parent decides. Strong acid + weak base → acidic. Weak acid + strong base → basic. Strong + strong → neutral, no hydrolysis. Only the ion that comes from the weak parent reacts with water.",
       "formula": "",
       "steps": [
+       "$\\ce{CH3COONa}$: weak acid + strong base: basic.",
+       "NaCl: strong acid + strong base: neutral.",
+       "$\\ce{KNO3}$: strong acid + strong base: neutral.",
+       "$\\ce{FeCl3}$: strong acid + weak base: acidic. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 09 May (M) | MHT-CET 2023 · 13 May (E)",
+     "q": "Which salt hydrolyses to give a solution of pH below 7?",
+     "o": [
+      "$\\ce{Na2CO3}$",
+      "KCN",
+      "$\\ce{KNO3}$",
+      "$\\ce{CuSO4}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "The stronger parent decides. Strong acid + weak base → acidic. Weak acid + strong base → basic. Strong + strong → neutral, no hydrolysis. Only the ion that comes from the weak parent reacts with water.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Na2CO3}$: weak acid + strong base: basic.",
+       "KCN: weak acid + strong base: basic.",
+       "$\\ce{KNO3}$: strong acid + strong base: neutral.",
+       "$\\ce{CuSO4}$: strong acid + weak base: acidic. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 11 May (E)",
+     "q": "Identify the salt that undergoes hydrolysis and forms acidic solution from following.",
+     "o": [
+      "Na<sub>2</sub>CO<sub>3</sub>",
+      "KCN",
+      "NH<sub>4</sub>CN",
+      "NH<sub>4</sub>NO<sub>3</sub>"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "The stronger parent decides. Strong acid + weak base → acidic. Weak acid + strong base → basic. Strong + strong → neutral, no hydrolysis. Only the ion that comes from the weak parent reacts with water.",
+      "formula": "",
+      "steps": [
        "NH<sub>4</sub>NO<sub>3</sub> is a salt of a strong acid (HNO<sub>3</sub>) and a weak base (NH<sub>4</sub>OH): NH<sub>4</sub><sup>+</sup> hydrolyses to give H<sub>3</sub>O<sup>+</sup> → acidic.",
        "Na<sub>2</sub>CO<sub>3</sub> and KCN (weak acid + strong base) are basic; NH<sub>4</sub>CN is basic because $K_a(\\text{HCN}) < K_b(\\text{NH}_3)$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2024 · 11 May (M) | MHT-CET 2023 · 11 May (M)",
+     "q": "Which salt solution turns red litmus blue?",
+     "o": [
+      "KBr",
+      "$\\ce{Al2(SO4)3}$",
+      "$\\ce{NH4Cl}$",
+      "$\\ce{Na2CO3}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "The stronger parent decides. Strong acid + weak base → acidic. Weak acid + strong base → basic. Strong + strong → neutral, no hydrolysis. Only the ion that comes from the weak parent reacts with water.",
+      "formula": "",
+      "steps": [
+       "KBr: strong acid + strong base: neutral.",
+       "$\\ce{NH4Cl}$: strong acid HCl + weak base $\\ce{NH4OH}$: acidic.",
+       "$\\ce{Al2(SO4)3}$: strong acid + weak base: acidic.",
+       "$\\ce{Na2CO3}$: weak acid + strong base: basic. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2023 · 13 May (E) | MHT-CET 2023 · 09 May (M)",
+     "q": "Which salt hydrolyses to give a solution of pH below 7?",
+     "o": [
+      "$\\ce{CH3COONa}$",
+      "$\\ce{Na2CO3}$",
+      "$\\ce{Na2SO4}$",
+      "$\\ce{Al2(SO4)3}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "The stronger parent decides. Strong acid + weak base → acidic. Weak acid + strong base → basic. Strong + strong → neutral, no hydrolysis. Only the ion that comes from the weak parent reacts with water.",
+      "formula": "",
+      "steps": [
+       "$\\ce{CH3COONa}$: weak acid + strong base: basic.",
+       "$\\ce{Na2SO4}$: strong acid + strong base: neutral.",
+       "$\\ce{Na2CO3}$: weak acid + strong base: basic.",
+       "$\\ce{Al2(SO4)3}$: strong acid + weak base: acidic. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2023 · 13 May (E) | MHT-CET 2023 · 09 May (M)",
+     "q": "Which salt hydrolyses to give a solution of pH below 7?",
+     "o": [
+      "$\\ce{NH4Cl}$",
+      "$\\ce{KNO3}$",
+      "$\\ce{Na2CO3}$",
+      "KBr"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "The stronger parent decides. Strong acid + weak base → acidic. Weak acid + strong base → basic. Strong + strong → neutral, no hydrolysis. Only the ion that comes from the weak parent reacts with water.",
+      "formula": "",
+      "steps": [
+       "$\\ce{KNO3}$: strong acid + strong base: neutral.",
+       "$\\ce{Na2CO3}$: weak acid + strong base: basic.",
+       "KBr: strong acid + strong base: neutral.",
+       "$\\ce{NH4Cl}$: strong acid HCl + weak base $\\ce{NH4OH}$: acidic. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which salt gives a neutral aqueous solution?",
+     "o": [
+      "$\\ce{NH4Cl}$",
+      "KCN",
+      "$\\ce{KNO3}$",
+      "$\\ce{CH3COONa}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "The stronger parent decides. Strong acid + weak base → acidic. Weak acid + strong base → basic. Strong + strong → neutral, no hydrolysis. Only the ion that comes from the weak parent reacts with water.",
+      "formula": "",
+      "steps": [
+       "$\\ce{NH4Cl}$: strong acid HCl + weak base $\\ce{NH4OH}$: acidic.",
+       "KCN: weak acid + strong base: basic.",
+       "$\\ce{CH3COONa}$: weak acid + strong base: basic.",
+       "$\\ce{KNO3}$: strong acid + strong base: neutral. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which salt gives a neutral aqueous solution?",
+     "o": [
+      "NaCl",
+      "$\\ce{NH4Cl}$",
+      "KCN",
+      "$\\ce{CuSO4}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "The stronger parent decides. Strong acid + weak base → acidic. Weak acid + strong base → basic. Strong + strong → neutral, no hydrolysis. Only the ion that comes from the weak parent reacts with water.",
+      "formula": "",
+      "steps": [
+       "$\\ce{CuSO4}$: strong acid + weak base: acidic.",
+       "$\\ce{NH4Cl}$: strong acid HCl + weak base $\\ce{NH4OH}$: acidic.",
+       "KCN: weak acid + strong base: basic.",
+       "NaCl: strong acid + strong base: neutral. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which salt gives a neutral aqueous solution?",
+     "o": [
+      "$\\ce{Na2SO4}$",
+      "$\\ce{NH4NO3}$",
+      "NaF",
+      "$\\ce{FeCl3}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "The stronger parent decides. Strong acid + weak base → acidic. Weak acid + strong base → basic. Strong + strong → neutral, no hydrolysis. Only the ion that comes from the weak parent reacts with water.",
+      "formula": "",
+      "steps": [
+       "NaF: weak acid + strong base: basic.",
+       "$\\ce{NH4NO3}$: strong acid + weak base: acidic.",
+       "$\\ce{FeCl3}$: strong acid + weak base: acidic.",
+       "$\\ce{Na2SO4}$: strong acid + strong base: neutral. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which salt gives a neutral aqueous solution?",
+     "o": [
+      "KBr",
+      "$\\ce{FeCl3}$",
+      "NaF",
+      "$\\ce{NH4NO3}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "The stronger parent decides. Strong acid + weak base → acidic. Weak acid + strong base → basic. Strong + strong → neutral, no hydrolysis. Only the ion that comes from the weak parent reacts with water.",
+      "formula": "",
+      "steps": [
+       "$\\ce{NH4NO3}$: strong acid + weak base: acidic.",
+       "NaF: weak acid + strong base: basic.",
+       "$\\ce{FeCl3}$: strong acid + weak base: acidic.",
+       "KBr: strong acid + strong base: neutral. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which salt is formed from a weak acid and a weak base?",
+     "o": [
+      "$\\ce{NH4NO3}$",
+      "$\\ce{NH4F}$",
+      "$\\ce{FeCl3}$",
+      "NaF"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "The stronger parent decides. Strong acid + weak base → acidic. Weak acid + strong base → basic. Strong + strong → neutral, no hydrolysis. Only the ion that comes from the weak parent reacts with water.",
+      "formula": "",
+      "steps": [
+       "NaF: weak acid + strong base: basic.",
+       "$\\ce{NH4NO3}$: strong acid + weak base: acidic.",
+       "$\\ce{FeCl3}$: strong acid + weak base: acidic.",
+       "$\\ce{NH4F}$: weak base + weak acid HF. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which salt is formed from a weak acid and a weak base?",
+     "o": [
+      "NaF",
+      "$\\ce{CH3COONH4}$",
+      "$\\ce{FeCl3}$",
+      "KBr"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "The stronger parent decides. Strong acid + weak base → acidic. Weak acid + strong base → basic. Strong + strong → neutral, no hydrolysis. Only the ion that comes from the weak parent reacts with water.",
+      "formula": "",
+      "steps": [
+       "$\\ce{FeCl3}$: strong acid + weak base: acidic.",
+       "KBr: strong acid + strong base: neutral.",
+       "NaF: weak acid + strong base: basic.",
+       "$\\ce{CH3COONH4}$: weak acid + weak base. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which salt is formed from a weak acid and a weak base?",
+     "o": [
+      "$\\ce{NH4CN}$",
+      "NaCl",
+      "NaF",
+      "$\\ce{Na2SO4}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "The stronger parent decides. Strong acid + weak base → acidic. Weak acid + strong base → basic. Strong + strong → neutral, no hydrolysis. Only the ion that comes from the weak parent reacts with water.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Na2SO4}$: strong acid + strong base: neutral.",
+       "NaCl: strong acid + strong base: neutral.",
+       "NaF: weak acid + strong base: basic.",
+       "$\\ce{NH4CN}$: weak base $\\ce{NH4OH}$ + weak acid HCN. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2024 · 04 May (E)",
+     "q": "Which salt is NOT formed from a weak acid and a weak base?",
+     "o": [
+      "NaCl",
+      "$\\ce{NH4CN}$",
+      "$\\ce{NH4F}$",
+      "$\\ce{CH3COONH4}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "The stronger parent decides. Strong acid + weak base → acidic. Weak acid + strong base → basic. Strong + strong → neutral, no hydrolysis. Only the ion that comes from the weak parent reacts with water.",
+      "formula": "",
+      "steps": [
+       "$\\ce{CH3COONH4}$: weak acid + weak base.",
+       "$\\ce{NH4F}$: weak base + weak acid HF.",
+       "$\\ce{NH4CN}$: weak base $\\ce{NH4OH}$ + weak acid HCN.",
+       "NaCl: strong acid + strong base: neutral. This is the answer."
       ],
       "trap": ""
      }
@@ -1162,12 +3537,12 @@
      "tag": "MHT-CET 2026 · 15 May (M)",
      "q": "A buffer contains 0.02 M weak acid ($K_a=7.2\\times10^{-4}$) and 0.04 M of its salt with a strong base. Its pH is",
      "o": [
+      "$10.6$",
       "$2.84$",
       "$3.14$",
-      "$3.44$",
-      "$10.6$"
+      "$3.44$"
      ],
-     "a": 2,
+     "a": 3,
      "exp": {
       "concept": "A buffer resists change in pH. Acidic buffer = weak acid + its salt with a strong base. Basic buffer = weak base + its salt with a strong acid. Use the Henderson–Hasselbalch equation.",
       "formula": "$\\text{pH}=\\text{p}K_a+\\log\\dfrac{[\\text{salt}]}{[\\text{acid}]}$",
@@ -1183,10 +3558,10 @@
      "tag": "MHT-CET 2026 · 13 May (E)",
      "q": "A buffer contains 0.01 M $\\ce{NH4Cl}$ and 0.1 M $\\ce{NH4OH}$ ($\\text{p}K_b=5$). Its pH is",
      "o": [
-      "$5$",
+      "$4$",
       "$10$",
       "$8$",
-      "$4$"
+      "$5$"
      ],
      "a": 1,
      "exp": {
@@ -1206,11 +3581,11 @@
      "q": "A buffer contains 0.1 M $\\ce{CH3COOH}$ and 0.1 M $\\ce{CH3COONa}$. Its pH is ($K_a=1.8\\times10^{-5}$)",
      "o": [
       "$9.49$",
-      "$4.74$",
+      "$9.26$",
       "$5.74$",
-      "$9.26$"
+      "$4.74$"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "A buffer resists change in pH. Acidic buffer = weak acid + its salt with a strong base. Basic buffer = weak base + its salt with a strong acid. Use the Henderson–Hasselbalch equation.",
       "formula": "$\\text{pH}=\\text{p}K_a+\\log\\dfrac{[\\text{salt}]}{[\\text{acid}]}$",
@@ -1249,12 +3624,12 @@
      "tag": "MHT-CET 2026 · 20 May (M)",
      "q": "Which from following buffers is used as highly effective stabilizer in the preparation of penicillin?",
      "o": [
-      "Acetic acid and sodium acetate",
       "Ammonium hydroxide and ammonium chloride",
-      "Citric acid and sodium citrate",
-      "Formic acid and sodium acetate"
+      "Formic acid and sodium acetate",
+      "Acetic acid and sodium acetate",
+      "Citric acid and sodium citrate"
      ],
-     "a": 2,
+     "a": 3,
      "exp": {
       "concept": "A buffer resists change in pH. Acidic buffer = weak acid + its salt with a strong base. Basic buffer = weak base + its salt with a strong acid. Use the Henderson–Hasselbalch equation.",
       "formula": "",
@@ -1265,15 +3640,227 @@
      }
     },
     {
+     "tag": "MHT-CET 2024 · 15 May (M)",
+     "q": "A buffer contains 0.2 M weak base and 1 M of its salt. If $\\text{p}K_b=7.744$, its pH is",
+     "o": [
+      "$7.74$",
+      "$6.95$",
+      "$8.44$",
+      "$5.56$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A buffer resists change in pH. Acidic buffer = weak acid + its salt with a strong base. Basic buffer = weak base + its salt with a strong acid. Use the Henderson–Hasselbalch equation.",
+      "formula": "$\\text{pOH}=\\text{p}K_b+\\log\\dfrac{[\\text{salt}]}{[\\text{base}]}$",
+      "steps": [
+       "$\\text{p}K_b=7.744$ is given.",
+       "$\\log\\dfrac{[\\text{salt}]}{[\\text{base}]}=\\log\\dfrac{1}{0.2}=0.699$",
+       "$\\text{pOH}=7.74+(0.699)=8.44$",
+       "It is a basic buffer, so $\\text{pH}=14-8.44=5.56$"
+      ],
+      "trap": "Salt goes on top inside the log. And the formula gives pOH, not pH."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (E)",
+     "q": "A buffer contains 0.02 M weak acid and 0.04 M of its salt. If $\\text{p}K_a=3.142$, its pH is",
+     "o": [
+      "$10.6$",
+      "$3.14$",
+      "$3.44$",
+      "$2.84$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A buffer resists change in pH. Acidic buffer = weak acid + its salt with a strong base. Basic buffer = weak base + its salt with a strong acid. Use the Henderson–Hasselbalch equation.",
+      "formula": "$\\text{pH}=\\text{p}K_a+\\log\\dfrac{[\\text{salt}]}{[\\text{acid}]}$",
+      "steps": [
+       "$\\text{p}K_a=3.142$ is given.",
+       "$\\log\\dfrac{[\\text{salt}]}{[\\text{acid}]}=\\log\\dfrac{0.04}{0.02}=0.301$",
+       "$\\text{pH}=3.14+(0.301)=3.44$"
+      ],
+      "trap": "Salt goes on top inside the log. Turning it over changes the sign of the log term."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (M)",
+     "q": "A buffer contains 0.35 M weak acid and 0.7 M of its salt. If $\\text{p}K_a=4.56$, its pH is",
+     "o": [
+      "$9.14$",
+      "$4.56$",
+      "$4.86$",
+      "$4.26$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A buffer resists change in pH. Acidic buffer = weak acid + its salt with a strong base. Basic buffer = weak base + its salt with a strong acid. Use the Henderson–Hasselbalch equation.",
+      "formula": "$\\text{pH}=\\text{p}K_a+\\log\\dfrac{[\\text{salt}]}{[\\text{acid}]}$",
+      "steps": [
+       "$\\text{p}K_a=4.56$ is given.",
+       "$\\log\\dfrac{[\\text{salt}]}{[\\text{acid}]}=\\log\\dfrac{0.7}{0.35}=0.301$",
+       "$\\text{pH}=4.56+(0.301)=4.86$"
+      ],
+      "trap": "Salt goes on top inside the log. Turning it over changes the sign of the log term."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 03 May (M)",
+     "q": "A buffer contains 0.027 M weak acid and 0.054 M of its salt. If $\\text{p}K_a=4.2$, its pH is",
+     "o": [
+      "$9.5$",
+      "$3.9$",
+      "$4.5$",
+      "$4.2$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A buffer resists change in pH. Acidic buffer = weak acid + its salt with a strong base. Basic buffer = weak base + its salt with a strong acid. Use the Henderson–Hasselbalch equation.",
+      "formula": "$\\text{pH}=\\text{p}K_a+\\log\\dfrac{[\\text{salt}]}{[\\text{acid}]}$",
+      "steps": [
+       "$\\text{p}K_a=4.2$ is given.",
+       "$\\log\\dfrac{[\\text{salt}]}{[\\text{acid}]}=\\log\\dfrac{0.054}{0.027}=0.301$",
+       "$\\text{pH}=4.2+(0.301)=4.5$"
+      ],
+      "trap": "Salt goes on top inside the log. Turning it over changes the sign of the log term."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 02 May (M)",
+     "q": "Equal volumes of 0.4 M $\\ce{NH4OH}$ and 0.5 M $\\ce{NH4Cl}$ are mixed. The pH of the buffer is ($\\text{p}K_b=4.730$)",
+     "o": [
+      "$9.37$",
+      "$4.83$",
+      "$9.17$",
+      "$4.73$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A buffer resists change in pH. Acidic buffer = weak acid + its salt with a strong base. Basic buffer = weak base + its salt with a strong acid. Use the Henderson–Hasselbalch equation.",
+      "formula": "$\\text{pOH}=\\text{p}K_b+\\log\\dfrac{[\\text{salt}]}{[\\text{base}]}$",
+      "steps": [
+       "$\\text{p}K_b=4.73$ is given.",
+       "$\\log\\dfrac{[\\text{salt}]}{[\\text{base}]}=\\log\\dfrac{0.5}{0.4}=0.0969$",
+       "$\\text{pOH}=4.73+(0.0969)=4.83$",
+       "It is a basic buffer, so $\\text{pH}=14-4.83=9.17$"
+      ],
+      "trap": "Salt goes on top inside the log. And the formula gives pOH, not pH."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 02 May (M)",
+     "q": "The ratio [salt]/[acid] needed to get a buffer of pH 7.2 from an acid of $\\text{p}K_a=6.2$ is",
+     "o": [
+      "$0.1$",
+      "$10$",
+      "$100$",
+      "$1$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "A buffer resists change in pH. Acidic buffer = weak acid + its salt with a strong base. Basic buffer = weak base + its salt with a strong acid. Use the Henderson–Hasselbalch equation.",
+      "formula": "$\\log\\dfrac{[\\text{salt}]}{[\\text{acid}]}=\\text{pH}-\\text{p}K_a$",
+      "steps": [
+       "$\\log(\\text{ratio})=7.2-6.2=1$",
+       "$\\text{ratio}=10^{1}=10$"
+      ],
+      "trap": "If pH is above pKa, there must be more salt than acid."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (M)",
+     "q": "A solution contains 0.01 M HCN and 0.02 M NaCN ($K_a=6.6\\times10^{-10}$). Its $[\\text{H}^+]$ is",
+     "o": [
+      "$1.32\\times10^{-9}\\ \\text{M}$",
+      "$3.3\\times10^{-10}\\ \\text{M}$",
+      "$6.6\\times10^{-10}\\ \\text{M}$",
+      "$6.6\\times10^{-12}\\ \\text{M}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "A buffer resists change in pH. Acidic buffer = weak acid + its salt with a strong base. Basic buffer = weak base + its salt with a strong acid. Use the Henderson–Hasselbalch equation.",
+      "formula": "$[\\text{H}^+]=K_a\\times\\dfrac{[\\text{acid}]}{[\\text{salt}]}$",
+      "steps": [
+       "From $K_a=\\dfrac{[\\text{H}^+][\\text{CN}^-]}{[\\text{HCN}]}$",
+       "$[\\text{H}^+]=6.6\\times10^{-10}\\times\\dfrac{0.01}{0.02}$",
+       "$=3.3\\times10^{-10}$ M"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (E)",
+     "q": "Which mixture acts as an acidic buffer?",
+     "o": [
+      "HCl + NaCl",
+      "$\\ce{NH4OH}$ + $\\ce{NH4NO3}$",
+      "$\\ce{NH4OH}$ + $\\ce{NH4Cl}$",
+      "$\\ce{CH3COOH}$ + $\\ce{CH3COONa}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A buffer resists change in pH. Acidic buffer = weak acid + its salt with a strong base. Basic buffer = weak base + its salt with a strong acid. Use the Henderson–Hasselbalch equation.",
+      "formula": "",
+      "steps": [
+       "HCl + NaCl: strong acid, so not a buffer.",
+       "$\\ce{NH4OH}$ + $\\ce{NH4Cl}$: weak base + its salt with a strong acid: basic buffer.",
+       "$\\ce{NH4OH}$ + $\\ce{NH4NO3}$: weak base + its salt with a strong acid: basic buffer.",
+       "$\\ce{CH3COOH}$ + $\\ce{CH3COONa}$: weak acid + its salt with a strong base: acidic buffer. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (M)",
+     "q": "Which mixture acts as a basic buffer?",
+     "o": [
+      "HCl + NaCl",
+      "HF + NaF",
+      "$\\ce{NH4OH}$ + $\\ce{NH4NO3}$",
+      "$\\ce{CH3COOH}$ + $\\ce{CH3COONa}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A buffer resists change in pH. Acidic buffer = weak acid + its salt with a strong base. Basic buffer = weak base + its salt with a strong acid. Use the Henderson–Hasselbalch equation.",
+      "formula": "",
+      "steps": [
+       "HCl + NaCl: strong acid, so not a buffer.",
+       "HF + NaF: weak acid + its salt with a strong base: acidic buffer.",
+       "$\\ce{CH3COOH}$ + $\\ce{CH3COONa}$: weak acid + its salt with a strong base: acidic buffer.",
+       "$\\ce{NH4OH}$ + $\\ce{NH4NO3}$: weak base + its salt with a strong acid: basic buffer. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (E)",
+     "q": "Which buffer mainly keeps the pH of human blood constant?",
+     "o": [
+      "$\\ce{NH4OH}$ / $\\ce{NH4+}$",
+      "$\\ce{H2CO3}$ / $\\ce{HCO3-}$",
+      "$\\ce{CH3COOH}$ / $\\ce{CH3COO-}$",
+      "Citric acid / citrate"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "A buffer resists change in pH. Acidic buffer = weak acid + its salt with a strong base. Basic buffer = weak base + its salt with a strong acid. Use the Henderson–Hasselbalch equation.",
+      "formula": "",
+      "steps": [
+       "Carbon dioxide in blood forms carbonic acid, $\\ce{H2CO3}$.",
+       "Together with $\\ce{HCO3-}$ it holds the pH between 7.36 and 7.42."
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "MHT-CET 2024 · 10 May (E)",
      "q": "A buffer solution contains equal concentrations of weak acid and its salt with strong base. Calculate pH of buffer solution if dissociation constant of weak acid is $1.8 \\times 10^{-5}$.",
      "o": [
-      "5.142",
-      "4.7447",
       "5.8496",
-      "4.0128"
+      "4.0128",
+      "5.142",
+      "4.7447"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "A buffer resists change in pH. Acidic buffer = weak acid + its salt with a strong base. Basic buffer = weak base + its salt with a strong acid. Use the Henderson–Hasselbalch equation.",
       "formula": "",
@@ -1285,15 +3872,376 @@
      }
     },
     {
+     "tag": "MHT-CET 2023 · 12 May (E)",
+     "q": "A buffer contains 0.01 M weak acid and 0.05 M of its salt. If $\\text{p}K_a=4.74$, its pH is",
+     "o": [
+      "$4.74$",
+      "$8.56$",
+      "$4.04$",
+      "$5.44$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A buffer resists change in pH. Acidic buffer = weak acid + its salt with a strong base. Basic buffer = weak base + its salt with a strong acid. Use the Henderson–Hasselbalch equation.",
+      "formula": "$\\text{pH}=\\text{p}K_a+\\log\\dfrac{[\\text{salt}]}{[\\text{acid}]}$",
+      "steps": [
+       "$\\text{p}K_a=4.74$ is given.",
+       "$\\log\\dfrac{[\\text{salt}]}{[\\text{acid}]}=\\log\\dfrac{0.05}{0.01}=0.699$",
+       "$\\text{pH}=4.74+(0.699)=5.44$"
+      ],
+      "trap": "Salt goes on top inside the log. Turning it over changes the sign of the log term."
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 10 May (E)",
+     "q": "A buffer contains 0.004 M weak acid and 0.01 M of its salt. If $\\text{p}K_a=4.762$, its pH is",
+     "o": [
+      "$5.16$",
+      "$8.84$",
+      "$4.76$",
+      "$4.36$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A buffer resists change in pH. Acidic buffer = weak acid + its salt with a strong base. Basic buffer = weak base + its salt with a strong acid. Use the Henderson–Hasselbalch equation.",
+      "formula": "$\\text{pH}=\\text{p}K_a+\\log\\dfrac{[\\text{salt}]}{[\\text{acid}]}$",
+      "steps": [
+       "$\\text{p}K_a=4.762$ is given.",
+       "$\\log\\dfrac{[\\text{salt}]}{[\\text{acid}]}=\\log\\dfrac{0.01}{0.004}=0.398$",
+       "$\\text{pH}=4.76+(0.398)=5.16$"
+      ],
+      "trap": "Salt goes on top inside the log. Turning it over changes the sign of the log term."
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 09 May (M)",
+     "q": "A buffer contains 0.1 M weak acid and 0.2 M of its salt. If $\\text{p}K_a=4.7$, its pH is",
+     "o": [
+      "$9$",
+      "$4.4$",
+      "$5$",
+      "$4.7$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A buffer resists change in pH. Acidic buffer = weak acid + its salt with a strong base. Basic buffer = weak base + its salt with a strong acid. Use the Henderson–Hasselbalch equation.",
+      "formula": "$\\text{pH}=\\text{p}K_a+\\log\\dfrac{[\\text{salt}]}{[\\text{acid}]}$",
+      "steps": [
+       "$\\text{p}K_a=4.7$ is given.",
+       "$\\log\\dfrac{[\\text{salt}]}{[\\text{acid}]}=\\log\\dfrac{0.2}{0.1}=0.301$",
+       "$\\text{pH}=4.7+(0.301)=5$"
+      ],
+      "trap": "Salt goes on top inside the log. Turning it over changes the sign of the log term."
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (M)",
+     "q": "50 mL each of 0.1 M sodium acetate and 0.01 M acetic acid are mixed. The pH is ($\\text{p}K_a=4.50$)",
+     "o": [
+      "$3.5$",
+      "$8.5$",
+      "$4.5$",
+      "$5.5$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A buffer resists change in pH. Acidic buffer = weak acid + its salt with a strong base. Basic buffer = weak base + its salt with a strong acid. Use the Henderson–Hasselbalch equation.",
+      "formula": "$\\text{pH}=\\text{p}K_a+\\log\\dfrac{[\\text{salt}]}{[\\text{acid}]}$",
+      "steps": [
+       "$\\text{p}K_a=4.5$ is given.",
+       "$\\log\\dfrac{[\\text{salt}]}{[\\text{acid}]}=\\log\\dfrac{0.1}{0.01}=1$",
+       "$\\text{pH}=4.5+(1)=5.5$"
+      ],
+      "trap": "Salt goes on top inside the log. Turning it over changes the sign of the log term."
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (M)",
+     "q": "The pH of an equimolar mixture of acetic acid and sodium acetate is ($K_a=1.78\\times10^{-5}$)",
+     "o": [
+      "$9.5$",
+      "$9.25$",
+      "$5.75$",
+      "$4.75$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A buffer resists change in pH. Acidic buffer = weak acid + its salt with a strong base. Basic buffer = weak base + its salt with a strong acid. Use the Henderson–Hasselbalch equation.",
+      "formula": "$\\text{pH}=\\text{p}K_a+\\log\\dfrac{[\\text{salt}]}{[\\text{acid}]}$",
+      "steps": [
+       "$\\text{p}K_a=-\\log(1.78\\times10^{-5})=4.75$",
+       "$\\log\\dfrac{[\\text{salt}]}{[\\text{acid}]}=\\log\\dfrac{1}{1}=0$",
+       "$\\text{pH}=4.75+(0)=4.75$"
+      ],
+      "trap": "Salt goes on top inside the log. Turning it over changes the sign of the log term."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A buffer contains 0.2 M weak acid and 0.1 M of its salt. If $\\text{p}K_a=4.74$, its pH is",
+     "o": [
+      "$5.04$",
+      "$9.56$",
+      "$4.74$",
+      "$4.44$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A buffer resists change in pH. Acidic buffer = weak acid + its salt with a strong base. Basic buffer = weak base + its salt with a strong acid. Use the Henderson–Hasselbalch equation.",
+      "formula": "$\\text{pH}=\\text{p}K_a+\\log\\dfrac{[\\text{salt}]}{[\\text{acid}]}$",
+      "steps": [
+       "$\\text{p}K_a=4.74$ is given.",
+       "$\\log\\dfrac{[\\text{salt}]}{[\\text{acid}]}=\\log\\dfrac{0.1}{0.2}=-0.301$",
+       "$\\text{pH}=4.74+(-0.301)=4.44$"
+      ],
+      "trap": "Salt goes on top inside the log. Turning it over changes the sign of the log term."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A buffer contains 0.1 M weak acid and 0.3 M of its salt. If $\\text{p}K_a=4.74$, its pH is",
+     "o": [
+      "$4.26$",
+      "$8.78$",
+      "$5.22$",
+      "$4.74$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A buffer resists change in pH. Acidic buffer = weak acid + its salt with a strong base. Basic buffer = weak base + its salt with a strong acid. Use the Henderson–Hasselbalch equation.",
+      "formula": "$\\text{pH}=\\text{p}K_a+\\log\\dfrac{[\\text{salt}]}{[\\text{acid}]}$",
+      "steps": [
+       "$\\text{p}K_a=4.74$ is given.",
+       "$\\log\\dfrac{[\\text{salt}]}{[\\text{acid}]}=\\log\\dfrac{0.3}{0.1}=0.477$",
+       "$\\text{pH}=4.74+(0.477)=5.22$"
+      ],
+      "trap": "Salt goes on top inside the log. Turning it over changes the sign of the log term."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A buffer contains 0.1 M weak base and 0.2 M of its salt. If $\\text{p}K_b=4.75$, its pH is",
+     "o": [
+      "$8.95$",
+      "$9.55$",
+      "$4.75$",
+      "$5.05$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A buffer resists change in pH. Acidic buffer = weak acid + its salt with a strong base. Basic buffer = weak base + its salt with a strong acid. Use the Henderson–Hasselbalch equation.",
+      "formula": "$\\text{pOH}=\\text{p}K_b+\\log\\dfrac{[\\text{salt}]}{[\\text{base}]}$",
+      "steps": [
+       "$\\text{p}K_b=4.75$ is given.",
+       "$\\log\\dfrac{[\\text{salt}]}{[\\text{base}]}=\\log\\dfrac{0.2}{0.1}=0.301$",
+       "$\\text{pOH}=4.75+(0.301)=5.05$",
+       "It is a basic buffer, so $\\text{pH}=14-5.05=8.95$"
+      ],
+      "trap": "Salt goes on top inside the log. And the formula gives pOH, not pH."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A buffer contains 0.5 M weak base and 0.05 M of its salt. If $\\text{p}K_b=4.75$, its pH is",
+     "o": [
+      "$10.2$",
+      "$8.25$",
+      "$4.75$",
+      "$3.75$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A buffer resists change in pH. Acidic buffer = weak acid + its salt with a strong base. Basic buffer = weak base + its salt with a strong acid. Use the Henderson–Hasselbalch equation.",
+      "formula": "$\\text{pOH}=\\text{p}K_b+\\log\\dfrac{[\\text{salt}]}{[\\text{base}]}$",
+      "steps": [
+       "$\\text{p}K_b=4.75$ is given.",
+       "$\\log\\dfrac{[\\text{salt}]}{[\\text{base}]}=\\log\\dfrac{0.05}{0.5}=-1$",
+       "$\\text{pOH}=4.75+(-1)=3.75$",
+       "It is a basic buffer, so $\\text{pH}=14-3.75=10.2$"
+      ],
+      "trap": "Salt goes on top inside the log. And the formula gives pOH, not pH."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A buffer contains 0.1 M weak acid and 0.1 M of its salt. If $\\text{p}K_a=3.75$, its pH is",
+     "o": [
+      "$7.5$",
+      "$10.2$",
+      "$3.75$",
+      "$4.75$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A buffer resists change in pH. Acidic buffer = weak acid + its salt with a strong base. Basic buffer = weak base + its salt with a strong acid. Use the Henderson–Hasselbalch equation.",
+      "formula": "$\\text{pH}=\\text{p}K_a+\\log\\dfrac{[\\text{salt}]}{[\\text{acid}]}$",
+      "steps": [
+       "$\\text{p}K_a=3.75$ is given.",
+       "$\\log\\dfrac{[\\text{salt}]}{[\\text{acid}]}=\\log\\dfrac{0.1}{0.1}=0$",
+       "$\\text{pH}=3.75+(0)=3.75$"
+      ],
+      "trap": "Salt goes on top inside the log. Turning it over changes the sign of the log term."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A buffer contains 0.1 M weak acid and 0.01 M of its salt. If $\\text{p}K_a=5$, its pH is",
+     "o": [
+      "$6$",
+      "$4$",
+      "$5$",
+      "$10$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "A buffer resists change in pH. Acidic buffer = weak acid + its salt with a strong base. Basic buffer = weak base + its salt with a strong acid. Use the Henderson–Hasselbalch equation.",
+      "formula": "$\\text{pH}=\\text{p}K_a+\\log\\dfrac{[\\text{salt}]}{[\\text{acid}]}$",
+      "steps": [
+       "$\\text{p}K_a=5$ is given.",
+       "$\\log\\dfrac{[\\text{salt}]}{[\\text{acid}]}=\\log\\dfrac{0.01}{0.1}=-1$",
+       "$\\text{pH}=5+(-1)=4$"
+      ],
+      "trap": "Salt goes on top inside the log. Turning it over changes the sign of the log term."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The ratio [salt]/[acid] needed to get a buffer of pH 5.74 from an acid of $\\text{p}K_a=4.74$ is",
+     "o": [
+      "$0.1$",
+      "$1$",
+      "$100$",
+      "$10$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A buffer resists change in pH. Acidic buffer = weak acid + its salt with a strong base. Basic buffer = weak base + its salt with a strong acid. Use the Henderson–Hasselbalch equation.",
+      "formula": "$\\log\\dfrac{[\\text{salt}]}{[\\text{acid}]}=\\text{pH}-\\text{p}K_a$",
+      "steps": [
+       "$\\log(\\text{ratio})=5.74-4.74=1$",
+       "$\\text{ratio}=10^{1}=10$"
+      ],
+      "trap": "If pH is above pKa, there must be more salt than acid."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The ratio [salt]/[acid] needed to get a buffer of pH 4.05 from an acid of $\\text{p}K_a=3.75$ is",
+     "o": [
+      "$0.3$",
+      "$2$",
+      "$0.501$",
+      "$20$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "A buffer resists change in pH. Acidic buffer = weak acid + its salt with a strong base. Basic buffer = weak base + its salt with a strong acid. Use the Henderson–Hasselbalch equation.",
+      "formula": "$\\log\\dfrac{[\\text{salt}]}{[\\text{acid}]}=\\text{pH}-\\text{p}K_a$",
+      "steps": [
+       "$\\log(\\text{ratio})=4.05-3.75=0.3$",
+       "$\\text{ratio}=10^{0.3}=2$"
+      ],
+      "trap": "If pH is above pKa, there must be more salt than acid."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2024 · 15 May (E)",
+     "q": "Which mixture acts as an acidic buffer?",
+     "o": [
+      "$\\ce{HNO3}$ + $\\ce{KNO3}$",
+      "$\\ce{NH4OH}$ + $\\ce{NH4Cl}$",
+      "$\\ce{NH4OH}$ + $\\ce{NH4NO3}$",
+      "HCOOH + HCOONa"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A buffer resists change in pH. Acidic buffer = weak acid + its salt with a strong base. Basic buffer = weak base + its salt with a strong acid. Use the Henderson–Hasselbalch equation.",
+      "formula": "",
+      "steps": [
+       "$\\ce{NH4OH}$ + $\\ce{NH4NO3}$: weak base + its salt with a strong acid: basic buffer.",
+       "$\\ce{HNO3}$ + $\\ce{KNO3}$: strong acid, so not a buffer.",
+       "$\\ce{NH4OH}$ + $\\ce{NH4Cl}$: weak base + its salt with a strong acid: basic buffer.",
+       "HCOOH + HCOONa: weak acid + its salt with a strong base: acidic buffer. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2024 · 15 May (E)",
+     "q": "Which mixture acts as an acidic buffer?",
+     "o": [
+      "HCl + NaCl",
+      "$\\ce{NH4OH}$ + $\\ce{NH4Cl}$",
+      "NaOH + NaCl",
+      "HF + NaF"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A buffer resists change in pH. Acidic buffer = weak acid + its salt with a strong base. Basic buffer = weak base + its salt with a strong acid. Use the Henderson–Hasselbalch equation.",
+      "formula": "",
+      "steps": [
+       "HCl + NaCl: strong acid, so not a buffer.",
+       "NaOH + NaCl: strong base, so not a buffer.",
+       "$\\ce{NH4OH}$ + $\\ce{NH4Cl}$: weak base + its salt with a strong acid: basic buffer.",
+       "HF + NaF: weak acid + its salt with a strong base: acidic buffer. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2024 · 15 May (E)",
+     "q": "Which mixture acts as an acidic buffer?",
+     "o": [
+      "HCl + NaCl",
+      "$\\ce{NH4OH}$ + $\\ce{NH4Cl}$",
+      "NaOH + NaCl",
+      "HCN + NaCN"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A buffer resists change in pH. Acidic buffer = weak acid + its salt with a strong base. Basic buffer = weak base + its salt with a strong acid. Use the Henderson–Hasselbalch equation.",
+      "formula": "",
+      "steps": [
+       "$\\ce{NH4OH}$ + $\\ce{NH4Cl}$: weak base + its salt with a strong acid: basic buffer.",
+       "NaOH + NaCl: strong base, so not a buffer.",
+       "HCl + NaCl: strong acid, so not a buffer.",
+       "HCN + NaCN: weak acid + its salt with a strong base: acidic buffer. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2024 · 04 May (M)",
+     "q": "Which mixture acts as a basic buffer?",
+     "o": [
+      "$\\ce{NH4OH}$ + $\\ce{NH4Cl}$",
+      "HF + NaF",
+      "$\\ce{HNO3}$ + $\\ce{KNO3}$",
+      "HCN + NaCN"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A buffer resists change in pH. Acidic buffer = weak acid + its salt with a strong base. Basic buffer = weak base + its salt with a strong acid. Use the Henderson–Hasselbalch equation.",
+      "formula": "",
+      "steps": [
+       "HCN + NaCN: weak acid + its salt with a strong base: acidic buffer.",
+       "HF + NaF: weak acid + its salt with a strong base: acidic buffer.",
+       "$\\ce{HNO3}$ + $\\ce{KNO3}$: strong acid, so not a buffer.",
+       "$\\ce{NH4OH}$ + $\\ce{NH4Cl}$: weak base + its salt with a strong acid: basic buffer. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "Practice (CET pattern)",
      "q": "A buffer contains 0.01 M acetic acid and 0.1 M sodium acetate (p$K_a$ = 4.74). Its pH is",
      "o": [
-      "5.74",
       "6.74",
       "3.74",
-      "4.74"
+      "4.74",
+      "5.74"
      ],
-     "a": 0,
+     "a": 3,
      "exp": {
       "concept": "A buffer resists change in pH. Acidic buffer = weak acid + its salt with a strong base. Basic buffer = weak base + its salt with a strong acid. Use the Henderson–Hasselbalch equation.",
       "formula": "",
@@ -1360,10 +4308,10 @@
      "tag": "MHT-CET 2026 · 17 Apr (E)",
      "q": "The relation between solubility S and solubility product of silver oxalate, $\\ce{Ag2C2O4}$, is",
      "o": [
-      "$S=\\left(\\dfrac{K_{sp}}{2}\\right)^{1/3}$",
+      "$S=\\sqrt{K_{sp}}$",
       "$S=\\left(\\dfrac{K_{sp}}{4}\\right)^{1/3}$",
       "$S=\\left(\\dfrac{K_{sp}}{27}\\right)^{1/4}$",
-      "$S=\\sqrt{K_{sp}}$"
+      "$S=\\left(\\dfrac{K_{sp}}{2}\\right)^{1/3}$"
      ],
      "a": 1,
      "exp": {
@@ -1381,12 +4329,12 @@
      "tag": "MHT-CET 2026 · 19 May (E)",
      "q": "The solubility product of $\\ce{BA2}$ (M = 175 g mol⁻¹) is $1.08\\times10^{-10}$. Its solubility in g dm⁻³ is",
      "o": [
-      "$0.0525\\ \\text{g dm}^{-3}$",
       "$1.71\\times10^{-6}\\ \\text{g dm}^{-3}$",
+      "$0.0525\\ \\text{g dm}^{-3}$",
       "$3\\times10^{-4}\\ \\text{g dm}^{-3}$",
       "$0.00182\\ \\text{g dm}^{-3}$"
      ],
-     "a": 0,
+     "a": 1,
      "exp": {
       "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
       "formula": "$K_{sp}=4S^3$",
@@ -1402,12 +4350,12 @@
      "tag": "MHT-CET 2026 · 15 May (E)",
      "q": "The solubility product of a salt BA (M = 188 g mol⁻¹) is $5.2\\times10^{-13}$. Its solubility in g dm⁻³ is",
      "o": [
-      "$1.36\\times10^{-4}\\ \\text{g dm}^{-3}$",
+      "$3.84\\times10^{-9}\\ \\text{g dm}^{-3}$",
       "$0.00136\\ \\text{g dm}^{-3}$",
-      "$7.21\\times10^{-7}\\ \\text{g dm}^{-3}$",
-      "$3.84\\times10^{-9}\\ \\text{g dm}^{-3}$"
+      "$1.36\\times10^{-4}\\ \\text{g dm}^{-3}$",
+      "$7.21\\times10^{-7}\\ \\text{g dm}^{-3}$"
      ],
-     "a": 0,
+     "a": 2,
      "exp": {
       "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
       "formula": "$K_{sp}=S^2$",
@@ -1423,12 +4371,12 @@
      "tag": "MHT-CET 2026 · 16 Apr (M)",
      "q": "The solubility of a salt BA (M = 190 g mol⁻¹, $K_{sp}=6.4\\times10^{-13}$) in g dm⁻³ is",
      "o": [
-      "$0.00152\\ \\text{g dm}^{-3}$",
-      "$4.21\\times10^{-9}\\ \\text{g dm}^{-3}$",
       "$1.52\\times10^{-4}\\ \\text{g dm}^{-3}$",
-      "$8\\times10^{-7}\\ \\text{g dm}^{-3}$"
+      "$4.21\\times10^{-9}\\ \\text{g dm}^{-3}$",
+      "$8\\times10^{-7}\\ \\text{g dm}^{-3}$",
+      "$0.00152\\ \\text{g dm}^{-3}$"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
       "formula": "$K_{sp}=S^2$",
@@ -1444,12 +4392,12 @@
      "tag": "MHT-CET 2026 · 13 May (M)",
      "q": "The solubility product of a sparingly soluble salt BA at 25 °C is $6.0\\times10^{-13}$. Its molar solubility is",
      "o": [
-      "$3\\times10^{-13}\\ \\text{mol dm}^{-3}$",
       "$7.75\\times10^{-6}\\ \\text{mol dm}^{-3}$",
-      "$7.75\\times10^{-7}\\ \\text{mol dm}^{-3}$",
-      "$3.87\\times10^{-7}\\ \\text{mol dm}^{-3}$"
+      "$3.87\\times10^{-7}\\ \\text{mol dm}^{-3}$",
+      "$3\\times10^{-13}\\ \\text{mol dm}^{-3}$",
+      "$7.75\\times10^{-7}\\ \\text{mol dm}^{-3}$"
      ],
-     "a": 2,
+     "a": 3,
      "exp": {
       "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
       "formula": "$K_{sp}=S^2$",
@@ -1464,12 +4412,12 @@
      "tag": "MHT-CET 2026 · 17 Apr (M)",
      "q": "If $K_{sp}$ of BA is $8.56\\times10^{-5}$ at 293 K, its solubility is",
      "o": [
-      "$0.0925\\ \\text{mol dm}^{-3}$",
       "$4.28\\times10^{-5}\\ \\text{mol dm}^{-3}$",
+      "$0.00925\\ \\text{mol dm}^{-3}$",
       "$0.00463\\ \\text{mol dm}^{-3}$",
-      "$0.00925\\ \\text{mol dm}^{-3}$"
+      "$0.0925\\ \\text{mol dm}^{-3}$"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
       "formula": "$K_{sp}=S^2$",
@@ -1504,12 +4452,12 @@
      "tag": "MHT-CET 2026 · 18 Apr (M)",
      "q": "The solubility of $\\ce{AB2}$ is $1\\times10^{-6}\\ \\text{mol dm}^{-3}$. Its solubility product is",
      "o": [
-      "$10^{-18}$",
-      "$4\\times10^{-18}$",
+      "$2.7\\times10^{-23}$",
       "$10^{-12}$",
-      "$2.7\\times10^{-23}$"
+      "$10^{-18}$",
+      "$4\\times10^{-18}$"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
       "formula": "$K_{sp}=4S^3$",
@@ -1524,12 +4472,12 @@
      "tag": "MHT-CET 2026 · 18 Apr (E)",
      "q": "The solubility of a salt $\\ce{AX2}$ is $6\\times10^{-12}\\ \\text{mol dm}^{-3}$. Its solubility product is",
      "o": [
-      "$2.16\\times10^{-34}$",
-      "$3.5\\times10^{-44}$",
       "$8.64\\times10^{-34}$",
-      "$3.6\\times10^{-23}$"
+      "$2.16\\times10^{-34}$",
+      "$3.6\\times10^{-23}$",
+      "$3.5\\times10^{-44}$"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
       "formula": "$K_{sp}=4S^3$",
@@ -1544,12 +4492,12 @@
      "tag": "MHT-CET 2026 · 17 Apr (E)",
      "q": "The solubility of $\\ce{AB2}$ (M = 187.8 g mol⁻¹) is $18.78\\times10^{-4}\\ \\text{g dm}^{-3}$. Its solubility product is",
      "o": [
-      "$4\\times10^{-15}$",
-      "$10^{-10}$",
       "$2.7\\times10^{-19}$",
+      "$10^{-10}$",
+      "$4\\times10^{-15}$",
       "$10^{-15}$"
      ],
-     "a": 0,
+     "a": 2,
      "exp": {
       "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
       "formula": "$K_{sp}=4S^3$",
@@ -1565,12 +4513,12 @@
      "tag": "MHT-CET 2026 · 15 Apr (E)",
      "q": "100 mL of a saturated solution of BA contains $10^{-4}$ mol of the salt. Its solubility product is",
      "o": [
+      "$2.7\\times10^{-11}$",
       "$10^{-6}$",
       "$0.002$",
-      "$4\\times10^{-9}$",
-      "$2.7\\times10^{-11}$"
+      "$4\\times10^{-9}$"
      ],
-     "a": 0,
+     "a": 1,
      "exp": {
       "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
       "formula": "$K_{sp}=S^2$",
@@ -1587,11 +4535,11 @@
      "q": "For BA, $K_{sp}=4\\times10^{-13}$. If $[\\text{B}^+]=1\\times10^{-6}$ M, the concentration of $\\ce{A-}$ at saturation is",
      "o": [
       "$6.32\\times10^{-7}\\ \\text{M}$",
+      "$4\\times10^{-19}\\ \\text{M}$",
       "$4\\times10^{-7}\\ \\text{M}$",
-      "$2.5\\times10^{-6}\\ \\text{M}$",
-      "$4\\times10^{-19}\\ \\text{M}$"
+      "$2.5\\times10^{-6}\\ \\text{M}$"
      ],
-     "a": 1,
+     "a": 2,
      "exp": {
       "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
       "formula": "$[\\text{A}^-]=\\dfrac{K_{sp}}{[\\text{B}^+]}$",
@@ -1606,12 +4554,12 @@
      "tag": "MHT-CET 2026 · 16 Apr (M)",
      "q": "The solubility of AgCl in 0.1 M NaCl is ($K_{sp}=1.8\\times10^{-10}$)",
      "o": [
-      "$1.34\\times10^{-5}\\ \\text{mol dm}^{-3}$",
-      "$1.8\\times10^{-9}\\ \\text{mol dm}^{-3}$",
+      "$1.8\\times10^{-11}\\ \\text{mol dm}^{-3}$",
       "$1.8\\times10^{-10}\\ \\text{mol dm}^{-3}$",
-      "$1.8\\times10^{-11}\\ \\text{mol dm}^{-3}$"
+      "$1.34\\times10^{-5}\\ \\text{mol dm}^{-3}$",
+      "$1.8\\times10^{-9}\\ \\text{mol dm}^{-3}$"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "Common ion effect: adding an ion already present in the equilibrium pushes it back, so the weak electrolyte dissociates less or the salt dissolves less.",
       "formula": "$S=\\dfrac{K_{sp}}{[\\text{Cl}^-]}$",
@@ -1628,11 +4576,11 @@
      "q": "What is the highest pH at which 0.1 M $\\ce{Mg^2+}$ stays in solution without precipitating as $\\ce{Mg(OH)2}$? ($K_{sp}=1.2\\times10^{-11}$)",
      "o": [
       "$11$",
-      "$4.96$",
       "$10$",
-      "$9.04$"
+      "$9.04$",
+      "$4.96$"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "A salt starts to precipitate when the ionic product becomes equal to and then greater than $K_{sp}$.",
       "formula": "$K_{sp}=[\\text{Mg}^{2+}][\\text{OH}^-]^2$",
@@ -1646,15 +4594,780 @@
      }
     },
     {
+     "tag": "MHT-CET 2024 · 16 May (M)",
+     "q": "The solubility product of a salt BA is $4.9\\times10^{-13}$. Its molar solubility is",
+     "o": [
+      "$7\\times10^{-7}\\ \\text{mol dm}^{-3}$",
+      "$1.4\\times10^{-6}\\ \\text{mol dm}^{-3}$",
+      "$4.9\\times10^{-13}\\ \\text{mol dm}^{-3}$",
+      "$7\\times10^{-8}\\ \\text{mol dm}^{-3}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
+      "formula": "$K_{sp}=S^2$",
+      "steps": [
+       "BA gives $\\ce{B+}$ = S and $\\ce{A-}$ = S.",
+       "$S=\\sqrt{\\dfrac{4.9\\times10^{-13}}{1}}=7\\times10^{-7}\\ \\text{mol dm}^{-3}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (M)",
+     "q": "The solubility product of a salt BA is $1.6\\times10^{-5}$. Its molar solubility is",
+     "o": [
+      "$4\\times10^{-4}\\ \\text{mol dm}^{-3}$",
+      "$1.6\\times10^{-5}\\ \\text{mol dm}^{-3}$",
+      "$0.008\\ \\text{mol dm}^{-3}$",
+      "$0.004\\ \\text{mol dm}^{-3}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
+      "formula": "$K_{sp}=S^2$",
+      "steps": [
+       "BA gives $\\ce{B+}$ = S and $\\ce{A-}$ = S.",
+       "$S=\\sqrt{\\dfrac{1.6\\times10^{-5}}{1}}=0.004\\ \\text{mol dm}^{-3}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (E)",
+     "q": "The solubility product of a salt BA is $4.9\\times10^{-9}$. Its molar solubility is",
+     "o": [
+      "$1.4\\times10^{-4}\\ \\text{mol dm}^{-3}$",
+      "$4.9\\times10^{-9}\\ \\text{mol dm}^{-3}$",
+      "$7\\times10^{-5}\\ \\text{mol dm}^{-3}$",
+      "$7\\times10^{-6}\\ \\text{mol dm}^{-3}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
+      "formula": "$K_{sp}=S^2$",
+      "steps": [
+       "BA gives $\\ce{B+}$ = S and $\\ce{A-}$ = S.",
+       "$S=\\sqrt{\\dfrac{4.9\\times10^{-9}}{1}}=7\\times10^{-5}\\ \\text{mol dm}^{-3}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (E)",
+     "q": "The solubility of a salt BA is $7.2\\times10^{-7}\\ \\text{mol dm}^{-3}$. Its solubility product is",
+     "o": [
+      "$7.26\\times10^{-24}$",
+      "$5.18\\times10^{-13}$",
+      "$1.49\\times10^{-18}$",
+      "$1.44\\times10^{-6}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
+      "formula": "$K_{sp}=S^2$",
+      "steps": [
+       "$K_{sp}=(7.2\\times10^{-7})^2$",
+       "$K_{sp}=5.18\\times10^{-13}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 02 May (E)",
+     "q": "The solubility of a salt BA is $0.0091\\ \\text{mol dm}^{-3}$. Its solubility product is",
+     "o": [
+      "$1.85\\times10^{-7}$",
+      "$0.0182$",
+      "$8.28\\times10^{-5}$",
+      "$3.01\\times10^{-6}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
+      "formula": "$K_{sp}=S^2$",
+      "steps": [
+       "$K_{sp}=(0.0091)^2$",
+       "$K_{sp}=8.28\\times10^{-5}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (E)",
+     "q": "The solubility of $\\ce{CaCO3}$ is $7\\times10^{-5}\\ \\text{mol dm}^{-3}$. Its solubility product is",
+     "o": [
+      "$4.9\\times10^{-9}$",
+      "$1.4\\times10^{-4}$",
+      "$1.37\\times10^{-12}$",
+      "$4.9\\times10^{-10}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
+      "formula": "$K_{sp}=S^2$",
+      "steps": [
+       "$\\ce{CaCO3 <=> Ca^2+ + CO3^2-}$: 1 : 1",
+       "$K_{sp}=(7\\times10^{-5})^2=4.9\\times10^{-9}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 03 May (M)",
+     "q": "The molar solubility of $\\ce{BA3}$ in terms of its solubility product is",
+     "o": [
+      "$\\left(\\dfrac{K_{sp}}{108}\\right)^{1/5}$",
+      "$\\left(\\dfrac{K_{sp}}{27}\\right)^{1/4}$",
+      "$\\sqrt{K_{sp}}$",
+      "$\\left(\\dfrac{K_{sp}}{4}\\right)^{1/3}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
+      "formula": "",
+      "steps": [
+       "$K_{sp}=(S)(3S)^3=27S^4$",
+       "$S=\\left(\\dfrac{K_{sp}}{27}\\right)^{1/4}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (E)",
+     "q": "The molar solubility of $\\ce{B3A2}$ in terms of its solubility product is",
+     "o": [
+      "$\\left(\\dfrac{K_{sp}}{4}\\right)^{1/3}$",
+      "$\\left(\\dfrac{K_{sp}}{27}\\right)^{1/4}$",
+      "$\\sqrt{K_{sp}}$",
+      "$\\left(\\dfrac{K_{sp}}{108}\\right)^{1/5}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
+      "formula": "",
+      "steps": [
+       "$K_{sp}=(3S)^3(2S)^2=108S^5$",
+       "$S=\\left(\\dfrac{K_{sp}}{108}\\right)^{1/5}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (E)",
+     "q": "The molar solubility of AgCl is ($K_{sp}=1.6\\times10^{-10}$ at 298 K)",
+     "o": [
+      "$1.6\\times10^{-10}\\ \\text{mol dm}^{-3}$",
+      "$2.53\\times10^{-5}\\ \\text{mol dm}^{-3}$",
+      "$1.26\\times10^{-5}\\ \\text{mol dm}^{-3}$",
+      "$1.26\\times10^{-6}\\ \\text{mol dm}^{-3}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
+      "formula": "$K_{sp}=S^2$",
+      "steps": [
+       "AgCl gives 2 ions, so $K_{sp}=S\\times S$",
+       "$S=\\sqrt{1.6\\times10^{-10}}=1.26\\times10^{-5}\\ \\text{mol dm}^{-3}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 10 May (E)",
+     "q": "The molar solubility of AgBr is ($K_{sp}=6.4\\times10^{-13}$ at 298 K)",
+     "o": [
+      "$1.6\\times10^{-6}\\ \\text{mol dm}^{-3}$",
+      "$6.4\\times10^{-13}\\ \\text{mol dm}^{-3}$",
+      "$8\\times10^{-7}\\ \\text{mol dm}^{-3}$",
+      "$8\\times10^{-8}\\ \\text{mol dm}^{-3}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
+      "formula": "$K_{sp}=S^2$",
+      "steps": [
+       "AgBr gives 2 ions, so $K_{sp}=S\\times S$",
+       "$S=\\sqrt{6.4\\times10^{-13}}=8\\times10^{-7}\\ \\text{mol dm}^{-3}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (E)",
+     "q": "The molar solubility of $\\ce{PbCl2}$ is ($K_{sp}=3.2\\times10^{-5}$ at 298 K)",
+     "o": [
+      "$0.02\\ \\text{mol dm}^{-3}$",
+      "$0.00566\\ \\text{mol dm}^{-3}$",
+      "$0.002\\ \\text{mol dm}^{-3}$",
+      "$0.04\\ \\text{mol dm}^{-3}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
+      "formula": "$K_{sp}=4S^3$",
+      "steps": [
+       "$\\ce{PbCl2}$ gives 3 ions, so $K_{sp}=S(2S)^2=4S^3$",
+       "$S=\\sqrt[3]{8\\times10^{-6}}=0.02\\ \\text{mol dm}^{-3}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (M)",
+     "q": "The molar solubility of $\\ce{Mg(OH)2}$ is ($K_{sp}=1.8\\times10^{-11}$ at 298 K)",
+     "o": [
+      "$1.65\\times10^{-4}\\ \\text{mol dm}^{-3}$",
+      "$4.24\\times10^{-6}\\ \\text{mol dm}^{-3}$",
+      "$3.3\\times10^{-4}\\ \\text{mol dm}^{-3}$",
+      "$1.65\\times10^{-5}\\ \\text{mol dm}^{-3}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
+      "formula": "$K_{sp}=4S^3$",
+      "steps": [
+       "$\\ce{Mg(OH)2}$ gives 3 ions, so $K_{sp}=S(2S)^2=4S^3$",
+       "$S=\\sqrt[3]{4.5\\times10^{-12}}=1.65\\times10^{-4}\\ \\text{mol dm}^{-3}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 09 May (E)",
+     "q": "The molar solubility of $\\ce{PbI2}$ is ($K_{sp}=7\\times10^{-9}$ at 298 K)",
+     "o": [
+      "$1.21\\times10^{-4}\\ \\text{mol dm}^{-3}$",
+      "$0.00241\\ \\text{mol dm}^{-3}$",
+      "$8.37\\times10^{-5}\\ \\text{mol dm}^{-3}$",
+      "$0.00121\\ \\text{mol dm}^{-3}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
+      "formula": "$K_{sp}=4S^3$",
+      "steps": [
+       "$\\ce{PbI2}$ gives 3 ions, so $K_{sp}=S(2S)^2=4S^3$",
+       "$S=\\sqrt[3]{1.75\\times10^{-9}}=0.00121\\ \\text{mol dm}^{-3}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 09 May (M)",
+     "q": "The solubility of $\\ce{A2B3}$ is $1\\times10^{-3}\\ \\text{mol dm}^{-3}$. Its solubility product is",
+     "o": [
+      "$2.7\\times10^{-11}$",
+      "$10^{-15}$",
+      "$1.08\\times10^{-13}$",
+      "$4\\times10^{-9}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
+      "formula": "$K_{sp}=108S^5$",
+      "steps": [
+       "$\\ce{A2B3}$ gives 2A and 3B: $K_{sp}=(2S)^2(3S)^3=108S^5$",
+       "$108\\times(10^{-3})^5=108\\times10^{-15}=1.08\\times10^{-13}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (M)",
+     "q": "If S is the molar solubility, the solubility product of $\\ce{Ag2CrO4}$ is",
+     "o": [
+      "$27S^4$",
+      "$S^2$",
+      "$108S^5$",
+      "$4S^3$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
+      "formula": "",
+      "steps": [
+       "2 $\\ce{Ag+}$ and 1 $\\ce{CrO4^2-}$: $(2S)^2(S)=4S^3$",
+       "Why not the others: $108S^5$ goes with $\\ce{Bi2S3}$; $S^2$ goes with $\\ce{BaSO4}$; $27S^4$ goes with $\\ce{Al(OH)3}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (M)",
+     "q": "The molar solubility of $\\ce{Al(OH)3}$ in terms of its solubility product is",
+     "o": [
+      "$\\left(\\dfrac{K_{sp}}{27}\\right)^{1/4}$",
+      "$\\sqrt{K_{sp}}$",
+      "$\\left(\\dfrac{K_{sp}}{4}\\right)^{1/3}$",
+      "$\\left(\\dfrac{K_{sp}}{108}\\right)^{1/5}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
+      "formula": "",
+      "steps": [
+       "$K_{sp}=(S)(3S)^3=27S^4$",
+       "$S=\\left(\\dfrac{K_{sp}}{27}\\right)^{1/4}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The solubility product of a salt BA is $8.1\\times10^{-11}$. Its molar solubility is",
+     "o": [
+      "$9\\times10^{-7}\\ \\text{mol dm}^{-3}$",
+      "$9\\times10^{-6}\\ \\text{mol dm}^{-3}$",
+      "$1.8\\times10^{-5}\\ \\text{mol dm}^{-3}$",
+      "$8.1\\times10^{-11}\\ \\text{mol dm}^{-3}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
+      "formula": "$K_{sp}=S^2$",
+      "steps": [
+       "BA gives $\\ce{B+}$ = S and $\\ce{A-}$ = S.",
+       "$S=\\sqrt{\\dfrac{8.1\\times10^{-11}}{1}}=9\\times10^{-6}\\ \\text{mol dm}^{-3}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The solubility product of a salt BA is $2.5\\times10^{-9}$. Its molar solubility is",
+     "o": [
+      "$2.5\\times10^{-9}\\ \\text{mol dm}^{-3}$",
+      "$5\\times10^{-6}\\ \\text{mol dm}^{-3}$",
+      "$10^{-4}\\ \\text{mol dm}^{-3}$",
+      "$5\\times10^{-5}\\ \\text{mol dm}^{-3}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
+      "formula": "$K_{sp}=S^2$",
+      "steps": [
+       "BA gives $\\ce{B+}$ = S and $\\ce{A-}$ = S.",
+       "$S=\\sqrt{\\dfrac{2.5\\times10^{-9}}{1}}=5\\times10^{-5}\\ \\text{mol dm}^{-3}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The solubility product of a salt $\\ce{BA2}$ is $3.2\\times10^{-11}$. Its molar solubility is",
+     "o": [
+      "$2\\times10^{-5}\\ \\text{mol dm}^{-3}$",
+      "$2\\times10^{-4}\\ \\text{mol dm}^{-3}$",
+      "$4\\times10^{-4}\\ \\text{mol dm}^{-3}$",
+      "$5.66\\times10^{-6}\\ \\text{mol dm}^{-3}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
+      "formula": "$K_{sp}=4S^3$",
+      "steps": [
+       "$\\ce{BA2}$ gives $\\ce{B^2+}$ = S and $\\ce{A-}$ = 2S.",
+       "$S=\\sqrt[3]{\\dfrac{3.2\\times10^{-11}}{4}}=2\\times10^{-4}\\ \\text{mol dm}^{-3}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The solubility product of a salt $\\ce{BA2}$ is $4\\times10^{-12}$. Its molar solubility is",
+     "o": [
+      "$10^{-4}\\ \\text{mol dm}^{-3}$",
+      "$10^{-5}\\ \\text{mol dm}^{-3}$",
+      "$2\\times10^{-4}\\ \\text{mol dm}^{-3}$",
+      "$2\\times10^{-6}\\ \\text{mol dm}^{-3}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
+      "formula": "$K_{sp}=4S^3$",
+      "steps": [
+       "$\\ce{BA2}$ gives $\\ce{B^2+}$ = S and $\\ce{A-}$ = 2S.",
+       "$S=\\sqrt[3]{\\dfrac{4\\times10^{-12}}{4}}=10^{-4}\\ \\text{mol dm}^{-3}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The solubility product of a salt $\\ce{BA3}$ is $2.7\\times10^{-15}$. Its molar solubility is",
+     "o": [
+      "$10^{-4}\\ \\text{mol dm}^{-3}$",
+      "$5.2\\times10^{-8}\\ \\text{mol dm}^{-3}$",
+      "$10^{-5}\\ \\text{mol dm}^{-3}$",
+      "$2\\times10^{-4}\\ \\text{mol dm}^{-3}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
+      "formula": "$K_{sp}=27S^4$",
+      "steps": [
+       "$\\ce{BA3}$ gives $\\ce{B^3+}$ = S and $\\ce{A-}$ = 3S.",
+       "$S=\\sqrt[4]{\\dfrac{2.7\\times10^{-15}}{27}}=10^{-4}\\ \\text{mol dm}^{-3}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The solubility product of a salt BA is $10^{-10}$. Its solubility in g dm⁻³ is (M = 233)",
+     "o": [
+      "$0.00466\\ \\text{g dm}^{-3}$",
+      "$2.33\\times10^{-4}\\ \\text{g dm}^{-3}$",
+      "$0.00233\\ \\text{g dm}^{-3}$",
+      "$10^{-10}\\ \\text{g dm}^{-3}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
+      "formula": "$K_{sp}=S^2$",
+      "steps": [
+       "BA gives $\\ce{B+}$ = S and $\\ce{A-}$ = S.",
+       "$S=\\sqrt{\\dfrac{10^{-10}}{1}}=10^{-5}\\ \\text{mol dm}^{-3}$",
+       "In g dm⁻³: $10^{-5}\\times233=0.00233$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The solubility product of a salt $\\ce{BA2}$ is $3.2\\times10^{-8}$. Its solubility in g dm⁻³ is (M = 461)",
+     "o": [
+      "$0.922\\ \\text{g dm}^{-3}$",
+      "$1.84\\ \\text{g dm}^{-3}$",
+      "$0.0825\\ \\text{g dm}^{-3}$",
+      "$0.0922\\ \\text{g dm}^{-3}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
+      "formula": "$K_{sp}=4S^3$",
+      "steps": [
+       "$\\ce{BA2}$ gives $\\ce{B^2+}$ = S and $\\ce{A-}$ = 2S.",
+       "$S=\\sqrt[3]{\\dfrac{3.2\\times10^{-8}}{4}}=0.002\\ \\text{mol dm}^{-3}$",
+       "In g dm⁻³: $0.002\\times461=0.922$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The solubility of a salt $\\ce{BA2}$ is $2\\times10^{-5}\\ \\text{mol dm}^{-3}$. Its solubility product is",
+     "o": [
+      "$8\\times10^{-15}$",
+      "$3.2\\times10^{-14}$",
+      "$4.32\\times10^{-18}$",
+      "$4\\times10^{-10}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
+      "formula": "$K_{sp}=4S^3$",
+      "steps": [
+       "$K_{sp}=4\\times(2\\times10^{-5})^3=4\\times8\\times10^{-15}$",
+       "$K_{sp}=3.2\\times10^{-14}$"
+      ],
+      "trap": "For an $\\ce{AB2}$ salt the factor 4 comes from $(2S)^2$. Do not drop it."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The solubility of a salt $\\ce{BA2}$ is $1.5\\times10^{-4}\\ \\text{mol dm}^{-3}$. Its solubility product is",
+     "o": [
+      "$1.35\\times10^{-11}$",
+      "$3.37\\times10^{-12}$",
+      "$1.37\\times10^{-14}$",
+      "$2.25\\times10^{-8}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
+      "formula": "$K_{sp}=4S^3$",
+      "steps": [
+       "$K_{sp}=4\\times(1.5\\times10^{-4})^3=4\\times3.37\\times10^{-12}$",
+       "$K_{sp}=1.35\\times10^{-11}$"
+      ],
+      "trap": "For an $\\ce{AB2}$ salt the factor 4 comes from $(2S)^2$. Do not drop it."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The solubility of a salt BA is $4\\times10^{-8}\\ \\text{mol dm}^{-3}$. Its solubility product is",
+     "o": [
+      "$8\\times10^{-8}$",
+      "$2.56\\times10^{-22}$",
+      "$6.91\\times10^{-29}$",
+      "$1.6\\times10^{-15}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
+      "formula": "$K_{sp}=S^2$",
+      "steps": [
+       "$K_{sp}=(4\\times10^{-8})^2$",
+       "$K_{sp}=1.6\\times10^{-15}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The solubility of a salt $\\ce{BA2}$ is $5\\times10^{-6}\\ \\text{mol dm}^{-3}$. Its solubility product is",
+     "o": [
+      "$2.5\\times10^{-11}$",
+      "$1.25\\times10^{-16}$",
+      "$5\\times10^{-16}$",
+      "$1.69\\times10^{-20}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
+      "formula": "$K_{sp}=4S^3$",
+      "steps": [
+       "$K_{sp}=4\\times(5\\times10^{-6})^3=4\\times1.25\\times10^{-16}$",
+       "$K_{sp}=5\\times10^{-16}$"
+      ],
+      "trap": "For an $\\ce{AB2}$ salt the factor 4 comes from $(2S)^2$. Do not drop it."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "If S is the molar solubility, the solubility product of $\\ce{Al(OH)3}$ is",
+     "o": [
+      "$S^2$",
+      "$27S^4$",
+      "$4S^3$",
+      "$108S^5$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
+      "formula": "",
+      "steps": [
+       "1 $\\ce{Al^3+}$ and 3 $\\ce{OH-}$: $(S)(3S)^3=27S^4$",
+       "Why not the others: $4S^3$ goes with $\\ce{Ag2CrO4}$; $S^2$ goes with $\\ce{BaSO4}$; $108S^5$ goes with $\\ce{Bi2S3}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "If S is the molar solubility, the solubility product of $\\ce{BaSO4}$ is",
+     "o": [
+      "$4S^3$",
+      "$S^2$",
+      "$108S^5$",
+      "$27S^4$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
+      "formula": "",
+      "steps": [
+       "1 $\\ce{Ba^2+}$ and 1 $\\ce{SO4^2-}$: $S\\times S=S^2$",
+       "Why not the others: $4S^3$ goes with $\\ce{Ag2CrO4}$; $27S^4$ goes with $\\ce{Al(OH)3}$; $108S^5$ goes with $\\ce{Bi2S3}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "If S is the molar solubility, the solubility product of $\\ce{Bi2S3}$ is",
+     "o": [
+      "$108S^5$",
+      "$S^2$",
+      "$4S^3$",
+      "$27S^4$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
+      "formula": "",
+      "steps": [
+       "2 $\\ce{Bi^3+}$ and 3 $\\ce{S^2-}$: $(2S)^2(3S)^3=108S^5$",
+       "Why not the others: $4S^3$ goes with $\\ce{Ag2CrO4}$; $S^2$ goes with $\\ce{BaSO4}$; $27S^4$ goes with $\\ce{Al(OH)3}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "If S is the molar solubility, the solubility product of $\\ce{CaF2}$ is",
+     "o": [
+      "$4S^3$",
+      "$27S^4$",
+      "$S^2$",
+      "$108S^5$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
+      "formula": "",
+      "steps": [
+       "1 $\\ce{Ca^2+}$ and 2 $\\ce{F-}$: $(S)(2S)^2=4S^3$",
+       "Why not the others: $108S^5$ goes with $\\ce{Bi2S3}$; $27S^4$ goes with $\\ce{Al(OH)3}$; $S^2$ goes with $\\ce{BaSO4}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "If S is the molar solubility, the solubility product of $\\ce{Fe(OH)3}$ is",
+     "o": [
+      "$4S^3$",
+      "$S^2$",
+      "$27S^4$",
+      "$108S^5$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
+      "formula": "",
+      "steps": [
+       "1 $\\ce{Fe^3+}$ and 3 $\\ce{OH-}$: $(S)(3S)^3=27S^4$",
+       "Why not the others: $4S^3$ goes with $\\ce{Ag2CrO4}$; $108S^5$ goes with $\\ce{Bi2S3}$; $S^2$ goes with $\\ce{BaSO4}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "If S is the molar solubility, the solubility product of AgBr is",
+     "o": [
+      "$S^2$",
+      "$108S^5$",
+      "$4S^3$",
+      "$27S^4$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
+      "formula": "",
+      "steps": [
+       "1 $\\ce{Ag+}$ and 1 $\\ce{Br-}$: $S^2$",
+       "Why not the others: $108S^5$ goes with $\\ce{Bi2S3}$; $4S^3$ goes with $\\ce{Ag2CrO4}$; $27S^4$ goes with $\\ce{Al(OH)3}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The molar solubility of $\\ce{BA2}$ in terms of its solubility product is",
+     "o": [
+      "$\\left(\\dfrac{K_{sp}}{4}\\right)^{1/3}$",
+      "$\\left(\\dfrac{K_{sp}}{108}\\right)^{1/5}$",
+      "$\\left(\\dfrac{K_{sp}}{27}\\right)^{1/4}$",
+      "$\\sqrt{K_{sp}}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
+      "formula": "",
+      "steps": [
+       "$K_{sp}=(S)(2S)^2=4S^3$",
+       "$S=\\left(\\dfrac{K_{sp}}{4}\\right)^{1/3}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The molar solubility of BA in terms of its solubility product is",
+     "o": [
+      "$\\sqrt{K_{sp}}$",
+      "$\\left(\\dfrac{K_{sp}}{27}\\right)^{1/4}$",
+      "$\\left(\\dfrac{K_{sp}}{108}\\right)^{1/5}$",
+      "$\\left(\\dfrac{K_{sp}}{4}\\right)^{1/3}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
+      "formula": "",
+      "steps": [
+       "$K_{sp}=S^2$",
+       "$S=\\sqrt{K_{sp}}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The solubility of AgCl in 0.01 M KCl is ($K_{sp}=1.6\\times10^{-10}$)",
+     "o": [
+      "$1.6\\times10^{-7}\\ \\text{mol dm}^{-3}$",
+      "$1.26\\times10^{-5}\\ \\text{mol dm}^{-3}$",
+      "$1.6\\times10^{-8}\\ \\text{mol dm}^{-3}$",
+      "$1.6\\times10^{-10}\\ \\text{mol dm}^{-3}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Common ion effect: adding an ion already present in the equilibrium pushes it back, so the weak electrolyte dissociates less or the salt dissolves less.",
+      "formula": "$S=\\dfrac{K_{sp}}{[\\text{common ion}]}$",
+      "steps": [
+       "KCl gives 0.01 M of the common ion.",
+       "$S=\\dfrac{1.6\\times10^{-10}}{0.01}=1.6\\times10^{-8}\\ \\text{mol dm}^{-3}$",
+       "In pure water it would be $1.26\\times10^{-5}$, much more."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The solubility of $\\ce{BaSO4}$ in 0.05 M $\\ce{Na2SO4}$ is ($K_{sp}=1.1\\times10^{-10}$)",
+     "o": [
+      "$2.2\\times10^{-8}\\ \\text{mol dm}^{-3}$",
+      "$1.1\\times10^{-10}\\ \\text{mol dm}^{-3}$",
+      "$1.05\\times10^{-5}\\ \\text{mol dm}^{-3}$",
+      "$2.2\\times10^{-9}\\ \\text{mol dm}^{-3}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Common ion effect: adding an ion already present in the equilibrium pushes it back, so the weak electrolyte dissociates less or the salt dissolves less.",
+      "formula": "$S=\\dfrac{K_{sp}}{[\\text{common ion}]}$",
+      "steps": [
+       "$\\ce{Na2SO4}$ gives 0.05 M of the common ion.",
+       "$S=\\dfrac{1.1\\times10^{-10}}{0.05}=2.2\\times10^{-9}\\ \\text{mol dm}^{-3}$",
+       "In pure water it would be $1.05\\times10^{-5}$, much more."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The solubility of AgBr in 0.1 M NaBr is ($K_{sp}=6.4\\times10^{-13}$)",
+     "o": [
+      "$6.4\\times10^{-12}\\ \\text{mol dm}^{-3}$",
+      "$8\\times10^{-7}\\ \\text{mol dm}^{-3}$",
+      "$6.4\\times10^{-11}\\ \\text{mol dm}^{-3}$",
+      "$6.4\\times10^{-13}\\ \\text{mol dm}^{-3}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Common ion effect: adding an ion already present in the equilibrium pushes it back, so the weak electrolyte dissociates less or the salt dissolves less.",
+      "formula": "$S=\\dfrac{K_{sp}}{[\\text{common ion}]}$",
+      "steps": [
+       "NaBr gives 0.1 M of the common ion.",
+       "$S=\\dfrac{6.4\\times10^{-13}}{0.1}=6.4\\times10^{-12}\\ \\text{mol dm}^{-3}$",
+       "In pure water it would be $8\\times10^{-7}$, much more."
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "Practice (CET pattern)",
      "q": "If $s$ is the molar solubility of Ag<sub>2</sub>CrO<sub>4</sub>, its solubility product is",
      "o": [
+      "$27s^4$",
       "$4s^3$",
       "$2s^3$",
-      "$27s^4$",
       "$s^2$"
      ],
-     "a": 0,
+     "a": 1,
      "exp": {
       "concept": "For a sparingly soluble salt in a saturated solution, $K_{sp}$ is the product of the ion concentrations, each raised to its number in the formula. $S$ is the molar solubility.",
       "formula": "",

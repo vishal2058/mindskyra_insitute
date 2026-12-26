@@ -1,8 +1,8 @@
 {
  "chapter": "Electrochemistry",
  "math": true,
- "total": 80,
- "pyqs": 72,
+ "total": 219,
+ "pyqs": 125,
  "topics": [
   {
    "id": "conductance",
@@ -283,7 +283,8 @@
       "concept": "Resistance depends on the shape of the conductivity cell. The cell constant (l/a) removes this effect: $\\kappa=\\text{cell constant}/R$.",
       "formula": "$\\kappa=\\dfrac{\\text{cell constant}}{R}$",
       "steps": [
-       "$\\kappa=\\dfrac{1.2}{95.0}=0.0126\\ \\text{S cm}^{-1}$"
+       "Put in the values: $\\kappa=\\dfrac{1.2}{95.0}$",
+       "Work it out: $\\kappa=0.0126\\ \\text{S cm}^{-1}$"
       ],
       "trap": ""
      }
@@ -309,15 +310,734 @@
      }
     },
     {
+     "tag": "MHT-CET 2024 · 15 May (E)",
+     "q": "The conductivity of a 0.02 M $\\ce{AgNO3}$ solution is $0.00216$ S cm⁻¹ at 298 K. Its molar conductivity is",
+     "o": [
+      "$0.0432\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$0.108\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$1080\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$108\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Conductivity κ is the conductance of 1 cm³ of solution. Molar conductivity Λ is the conducting power of all the ions given by 1 mole of electrolyte: $\\Lambda=1000\\kappa/c$.",
+      "formula": "$\\Lambda=\\dfrac{1000\\,\\kappa}{c}$",
+      "steps": [
+       "$1000\\,\\kappa=1000\\times0.00216=2.16$",
+       "$\\Lambda=\\dfrac{2.16}{0.02}=108\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+      ],
+      "trap": "Without the factor 1000 the answer is 1000 times too small."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (M)",
+     "q": "The conductivity of a 0.02 M KCl solution is $0.0025$ S cm⁻¹ at 298 K. Its molar conductivity is",
+     "o": [
+      "$0.125\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$1250\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$125\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$0.05\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Conductivity κ is the conductance of 1 cm³ of solution. Molar conductivity Λ is the conducting power of all the ions given by 1 mole of electrolyte: $\\Lambda=1000\\kappa/c$.",
+      "formula": "$\\Lambda=\\dfrac{1000\\,\\kappa}{c}$",
+      "steps": [
+       "$1000\\,\\kappa=1000\\times0.0025=2.5$",
+       "$\\Lambda=\\dfrac{2.5}{0.02}=125\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+      ],
+      "trap": "Without the factor 1000 the answer is 1000 times too small."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (M) | MHT-CET 2023 · 13 May (E)",
+     "q": "The conductivity of a 0.005 M NaI solution is $6.07\\times10^{-4}$ S cm⁻¹ at 298 K. Its molar conductivity is",
+     "o": [
+      "$0.121\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$121\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$1214\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$0.00304\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Conductivity κ is the conductance of 1 cm³ of solution. Molar conductivity Λ is the conducting power of all the ions given by 1 mole of electrolyte: $\\Lambda=1000\\kappa/c$.",
+      "formula": "$\\Lambda=\\dfrac{1000\\,\\kappa}{c}$",
+      "steps": [
+       "$1000\\,\\kappa=1000\\times6.07\\times10^{-4}=0.607$",
+       "$\\Lambda=\\dfrac{0.607}{0.005}=121\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+      ],
+      "trap": "Without the factor 1000 the answer is 1000 times too small."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (E)",
+     "q": "The molar conductivity of a electrolyte solution is 101 S cm² mol⁻¹ and its conductivity is 0.0101 S cm⁻¹. Its concentration is",
+     "o": [
+      "$0.1\\ \\text{M}$",
+      "$0.05\\ \\text{M}$",
+      "$1\\ \\text{M}$",
+      "$10^{-4}\\ \\text{M}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Conductivity κ is the conductance of 1 cm³ of solution. Molar conductivity Λ is the conducting power of all the ions given by 1 mole of electrolyte: $\\Lambda=1000\\kappa/c$.",
+      "formula": "$c=\\dfrac{1000\\,\\kappa}{\\Lambda}$",
+      "steps": [
+       "$c=\\dfrac{1000\\times0.0101}{101}$",
+       "$c=\\dfrac{10.1}{101}=0.1$ M"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 03 May (M)",
+     "q": "The molar conductivity of 0.02 M KCl is 410 S cm² mol⁻¹. Its conductivity is",
+     "o": [
+      "$20.5\\ \\text{S cm}^{-1}$",
+      "$8.2\\ \\text{S cm}^{-1}$",
+      "$0.0082\\ \\text{S cm}^{-1}$",
+      "$0.082\\ \\text{S cm}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Conductivity κ is the conductance of 1 cm³ of solution. Molar conductivity Λ is the conducting power of all the ions given by 1 mole of electrolyte: $\\Lambda=1000\\kappa/c$.",
+      "formula": "$\\kappa=\\dfrac{\\Lambda c}{1000}$",
+      "steps": [
+       "Put in the values: $\\kappa=\\dfrac{410\\times0.02}{1000}$",
+       "Work it out: $\\kappa=0.0082\\ \\text{S cm}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (E)",
+     "q": "A cell containing 0.1 M KCl has a resistance of 60 Ω. If the conductivity of the solution is $0.014$ S cm⁻¹, the cell constant is",
+     "o": [
+      "$8.4\\ \\text{cm}^{-1}$",
+      "$2.33\\times10^{-4}\\ \\text{cm}^{-1}$",
+      "$0.42\\ \\text{cm}^{-1}$",
+      "$0.84\\ \\text{cm}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Resistance depends on the shape of the conductivity cell. The cell constant (l/a) removes this effect: $\\kappa=\\text{cell constant}/R$.",
+      "formula": "$\\text{cell constant}=\\kappa R$",
+      "steps": [
+       "Put in the values: $\\text{Cell constant}=0.014\\times60$",
+       "Work it out: $\\text{Cell constant}=0.84\\ \\text{cm}^{-1}$"
+      ],
+      "trap": "Multiply κ by R. The concentration is extra data."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (M)",
+     "q": "A cell containing 0.1 M KCl has a resistance of 100 Ω. If the conductivity of the solution is $1.7\\times10^{-4}$ S cm⁻¹, the cell constant is",
+     "o": [
+      "$0.17\\ \\text{cm}^{-1}$",
+      "$0.0085\\ \\text{cm}^{-1}$",
+      "$1.7\\times10^{-6}\\ \\text{cm}^{-1}$",
+      "$0.017\\ \\text{cm}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Resistance depends on the shape of the conductivity cell. The cell constant (l/a) removes this effect: $\\kappa=\\text{cell constant}/R$.",
+      "formula": "$\\text{cell constant}=\\kappa R$",
+      "steps": [
+       "Put in the values: $\\text{Cell constant}=1.7\\times10^{-4}\\times100$",
+       "Work it out: $\\text{Cell constant}=0.017\\ \\text{cm}^{-1}$"
+      ],
+      "trap": "Multiply κ by R. The concentration is extra data."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (M)",
+     "q": "A cell containing 0.05 M KCl has a resistance of 600 Ω. If the conductivity of the solution is $0.0012$ S cm⁻¹, the cell constant is",
+     "o": [
+      "$0.72\\ \\text{cm}^{-1}$",
+      "$0.36\\ \\text{cm}^{-1}$",
+      "$7.2\\ \\text{cm}^{-1}$",
+      "$2\\times10^{-6}\\ \\text{cm}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Resistance depends on the shape of the conductivity cell. The cell constant (l/a) removes this effect: $\\kappa=\\text{cell constant}/R$.",
+      "formula": "$\\text{cell constant}=\\kappa R$",
+      "steps": [
+       "Put in the values: $\\text{Cell constant}=0.0012\\times600$",
+       "Work it out: $\\text{Cell constant}=0.72\\ \\text{cm}^{-1}$"
+      ],
+      "trap": "Multiply κ by R. The concentration is extra data."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 03 May (E)",
+     "q": "A cell containing 0.05 M KCl has a resistance of 600 Ω. If the conductivity of the solution is $0.0015$ S cm⁻¹, the cell constant is",
+     "o": [
+      "$0.45\\ \\text{cm}^{-1}$",
+      "$2.5\\times10^{-6}\\ \\text{cm}^{-1}$",
+      "$0.9\\ \\text{cm}^{-1}$",
+      "$9\\ \\text{cm}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Resistance depends on the shape of the conductivity cell. The cell constant (l/a) removes this effect: $\\kappa=\\text{cell constant}/R$.",
+      "formula": "$\\text{cell constant}=\\kappa R$",
+      "steps": [
+       "Put in the values: $\\text{Cell constant}=0.0015\\times600$",
+       "Work it out: $\\text{Cell constant}=0.9\\ \\text{cm}^{-1}$"
+      ],
+      "trap": "Multiply κ by R. The concentration is extra data."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 02 May (E)",
+     "q": "A cell containing 0.1 M KCl has a resistance of 120 Ω. If the conductivity of the solution is $1.64\\times10^{-4}$ S cm⁻¹, the cell constant is",
+     "o": [
+      "$1.37\\times10^{-6}\\ \\text{cm}^{-1}$",
+      "$0.00984\\ \\text{cm}^{-1}$",
+      "$0.0197\\ \\text{cm}^{-1}$",
+      "$0.197\\ \\text{cm}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Resistance depends on the shape of the conductivity cell. The cell constant (l/a) removes this effect: $\\kappa=\\text{cell constant}/R$.",
+      "formula": "$\\text{cell constant}=\\kappa R$",
+      "steps": [
+       "Put in the values: $\\text{Cell constant}=1.64\\times10^{-4}\\times120$",
+       "Work it out: $\\text{Cell constant}=0.0197\\ \\text{cm}^{-1}$"
+      ],
+      "trap": "Multiply κ by R. The concentration is extra data."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (E)",
+     "q": "A cell containing 0.1 M KCl has a resistance of 115 Ω. If the conductivity of the solution is $1.9\\times10^{-6}$ S cm⁻¹, the cell constant is",
+     "o": [
+      "$1.65\\times10^{-8}\\ \\text{cm}^{-1}$",
+      "$2.18\\times10^{-4}\\ \\text{cm}^{-1}$",
+      "$1.09\\times10^{-4}\\ \\text{cm}^{-1}$",
+      "$0.00218\\ \\text{cm}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Resistance depends on the shape of the conductivity cell. The cell constant (l/a) removes this effect: $\\kappa=\\text{cell constant}/R$.",
+      "formula": "$\\text{cell constant}=\\kappa R$",
+      "steps": [
+       "Put in the values: $\\text{Cell constant}=1.9\\times10^{-6}\\times115$",
+       "Work it out: $\\text{Cell constant}=2.18\\times10^{-4}\\ \\text{cm}^{-1}$"
+      ],
+      "trap": "Multiply κ by R. The concentration is extra data."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (M)",
+     "q": "0.05 M NaOH solution in a cell of constant 0.315 cm⁻¹ has a resistance of 31.5 Ω. Its conductivity is",
+     "o": [
+      "$0.1\\ \\text{S cm}^{-1}$",
+      "$9.92\\ \\text{S cm}^{-1}$",
+      "$0.01\\ \\text{S cm}^{-1}$",
+      "$100\\ \\text{S cm}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Resistance depends on the shape of the conductivity cell. The cell constant (l/a) removes this effect: $\\kappa=\\text{cell constant}/R$.",
+      "formula": "$\\kappa=\\dfrac{\\text{cell constant}}{R}$",
+      "steps": [
+       "Put in the values: $\\kappa=\\dfrac{0.315}{31.5}$",
+       "Work it out: $\\kappa=0.01\\ \\text{S cm}^{-1}$"
+      ],
+      "trap": "Divide the cell constant by the resistance."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (E)",
+     "q": "$\\ce{AgNO3}$ solution in a cell of constant 0.9 cm⁻¹ has a resistance of 6530 Ω. Its conductivity is",
+     "o": [
+      "$1.38\\times10^{-4}\\ \\text{S cm}^{-1}$",
+      "$7256\\ \\text{S cm}^{-1}$",
+      "$0.00138\\ \\text{S cm}^{-1}$",
+      "$5877\\ \\text{S cm}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Resistance depends on the shape of the conductivity cell. The cell constant (l/a) removes this effect: $\\kappa=\\text{cell constant}/R$.",
+      "formula": "$\\kappa=\\dfrac{\\text{cell constant}}{R}$",
+      "steps": [
+       "Put in the values: $\\kappa=\\dfrac{0.9}{6530}$",
+       "Work it out: $\\kappa=1.38\\times10^{-4}\\ \\text{S cm}^{-1}$"
+      ],
+      "trap": "Divide the cell constant by the resistance."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (M)",
+     "q": "0.05 M KCl solution in a cell of constant 1.32 cm⁻¹ has a resistance of 528 Ω. Its conductivity is",
+     "o": [
+      "$697\\ \\text{S cm}^{-1}$",
+      "$400\\ \\text{S cm}^{-1}$",
+      "$0.025\\ \\text{S cm}^{-1}$",
+      "$0.0025\\ \\text{S cm}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Resistance depends on the shape of the conductivity cell. The cell constant (l/a) removes this effect: $\\kappa=\\text{cell constant}/R$.",
+      "formula": "$\\kappa=\\dfrac{\\text{cell constant}}{R}$",
+      "steps": [
+       "Put in the values: $\\kappa=\\dfrac{1.32}{528}$",
+       "Work it out: $\\kappa=0.0025\\ \\text{S cm}^{-1}$"
+      ],
+      "trap": "Divide the cell constant by the resistance."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (E)",
+     "q": "0.02 M $\\ce{AgNO3}$ solution in a cell of constant 1.1 cm⁻¹ has a resistance of 94.5 Ω. Its conductivity is",
+     "o": [
+      "$0.116\\ \\text{S cm}^{-1}$",
+      "$104\\ \\text{S cm}^{-1}$",
+      "$85.9\\ \\text{S cm}^{-1}$",
+      "$0.0116\\ \\text{S cm}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Resistance depends on the shape of the conductivity cell. The cell constant (l/a) removes this effect: $\\kappa=\\text{cell constant}/R$.",
+      "formula": "$\\kappa=\\dfrac{\\text{cell constant}}{R}$",
+      "steps": [
+       "Put in the values: $\\kappa=\\dfrac{1.1}{94.5}$",
+       "Work it out: $\\kappa=0.0116\\ \\text{S cm}^{-1}$"
+      ],
+      "trap": "Divide the cell constant by the resistance."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 02 May (M)",
+     "q": "NaCl solution in a cell of constant 0.33 cm⁻¹ has a resistance of 30 Ω. Its conductivity is",
+     "o": [
+      "$90.9\\ \\text{S cm}^{-1}$",
+      "$0.011\\ \\text{S cm}^{-1}$",
+      "$9.9\\ \\text{S cm}^{-1}$",
+      "$0.11\\ \\text{S cm}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Resistance depends on the shape of the conductivity cell. The cell constant (l/a) removes this effect: $\\kappa=\\text{cell constant}/R$.",
+      "formula": "$\\kappa=\\dfrac{\\text{cell constant}}{R}$",
+      "steps": [
+       "Put in the values: $\\kappa=\\dfrac{0.33}{30}$",
+       "Work it out: $\\kappa=0.011\\ \\text{S cm}^{-1}$"
+      ],
+      "trap": "Divide the cell constant by the resistance."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 03 May (E)",
+     "q": "The electrodes of a conductivity cell are 0.92 cm apart and have an area of 1.2 cm². The cell constant is",
+     "o": [
+      "$2.12\\ \\text{cm}^{-1}$",
+      "$0.767\\ \\text{cm}^{-1}$",
+      "$1.1\\ \\text{cm}^{-1}$",
+      "$1.3\\ \\text{cm}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Cell constant is distance between the electrodes ÷ their area.",
+      "formula": "$\\text{cell constant}=\\dfrac la$",
+      "steps": [
+       "$\\dfrac{0.92}{1.2}=0.767\\ \\text{cm}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (E) | MHT-CET 2024 · 04 May (M)",
+     "q": "The conductivity of a 0.005 M NaI solution is $6.07\\times10^{-4}$ S cm⁻¹ at 298 K. Its molar conductivity is",
+     "o": [
+      "$0.121\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$1213\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$0.00303\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$121\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Conductivity κ is the conductance of 1 cm³ of solution. Molar conductivity Λ is the conducting power of all the ions given by 1 mole of electrolyte: $\\Lambda=1000\\kappa/c$.",
+      "formula": "$\\Lambda=\\dfrac{1000\\,\\kappa}{c}$",
+      "steps": [
+       "$1000\\,\\kappa=1000\\times6.07\\times10^{-4}=0.607$",
+       "$\\Lambda=\\dfrac{0.607}{0.005}=121\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+      ],
+      "trap": "Without the factor 1000 the answer is 1000 times too small."
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (E)",
+     "q": "0.001 M $\\ce{AgNO3}$ solution in a cell of constant 0.653 cm⁻¹ has a resistance of 6530 Ω. Its conductivity is",
+     "o": [
+      "$10000\\ \\text{S cm}^{-1}$",
+      "$0.001\\ \\text{S cm}^{-1}$",
+      "$10^{-4}\\ \\text{S cm}^{-1}$",
+      "$4264\\ \\text{S cm}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Resistance depends on the shape of the conductivity cell. The cell constant (l/a) removes this effect: $\\kappa=\\text{cell constant}/R$.",
+      "formula": "$\\kappa=\\dfrac{\\text{cell constant}}{R}$",
+      "steps": [
+       "Put in the values: $\\kappa=\\dfrac{0.653}{6530}$",
+       "Work it out: $\\kappa=10^{-4}\\ \\text{S cm}^{-1}$"
+      ],
+      "trap": "Divide the cell constant by the resistance."
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (E)",
+     "q": "$5\\times10^{-4}$ M NaCl solution in a cell of constant 0.84 cm⁻¹ has a resistance of 14000 Ω. Its conductivity is",
+     "o": [
+      "$16667\\ \\text{S cm}^{-1}$",
+      "$6\\times10^{-5}\\ \\text{S cm}^{-1}$",
+      "$6\\times10^{-4}\\ \\text{S cm}^{-1}$",
+      "$11760\\ \\text{S cm}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Resistance depends on the shape of the conductivity cell. The cell constant (l/a) removes this effect: $\\kappa=\\text{cell constant}/R$.",
+      "formula": "$\\kappa=\\dfrac{\\text{cell constant}}{R}$",
+      "steps": [
+       "Put in the values: $\\kappa=\\dfrac{0.84}{14000}$",
+       "Work it out: $\\kappa=6\\times10^{-5}\\ \\text{S cm}^{-1}$"
+      ],
+      "trap": "Divide the cell constant by the resistance."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The conductivity of a 0.01 M KCl solution is $0.00141$ S cm⁻¹ at 298 K. Its molar conductivity is",
+     "o": [
+      "$1410\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$141\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$0.0141\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$0.141\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Conductivity κ is the conductance of 1 cm³ of solution. Molar conductivity Λ is the conducting power of all the ions given by 1 mole of electrolyte: $\\Lambda=1000\\kappa/c$.",
+      "formula": "$\\Lambda=\\dfrac{1000\\,\\kappa}{c}$",
+      "steps": [
+       "$1000\\,\\kappa=1000\\times0.00141=1.41$",
+       "$\\Lambda=\\dfrac{1.41}{0.01}=141\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+      ],
+      "trap": "Without the factor 1000 the answer is 1000 times too small."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The conductivity of a 0.05 M NaCl solution is $0.0055$ S cm⁻¹ at 298 K. Its molar conductivity is",
+     "o": [
+      "$110\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$1100\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$0.11\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$0.275\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Conductivity κ is the conductance of 1 cm³ of solution. Molar conductivity Λ is the conducting power of all the ions given by 1 mole of electrolyte: $\\Lambda=1000\\kappa/c$.",
+      "formula": "$\\Lambda=\\dfrac{1000\\,\\kappa}{c}$",
+      "steps": [
+       "$1000\\,\\kappa=1000\\times0.0055=5.5$",
+       "$\\Lambda=\\dfrac{5.5}{0.05}=110\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+      ],
+      "trap": "Without the factor 1000 the answer is 1000 times too small."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The conductivity of a 0.1 M $\\ce{MgCl2}$ solution is $0.0194$ S cm⁻¹ at 298 K. Its molar conductivity is",
+     "o": [
+      "$1940\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$1.94\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$194\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$0.194\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Conductivity κ is the conductance of 1 cm³ of solution. Molar conductivity Λ is the conducting power of all the ions given by 1 mole of electrolyte: $\\Lambda=1000\\kappa/c$.",
+      "formula": "$\\Lambda=\\dfrac{1000\\,\\kappa}{c}$",
+      "steps": [
+       "$1000\\,\\kappa=1000\\times0.0194=19.4$",
+       "$\\Lambda=\\dfrac{19.4}{0.1}=194\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+      ],
+      "trap": "Without the factor 1000 the answer is 1000 times too small."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The conductivity of a 0.001 M HCl solution is $4.2\\times10^{-4}$ S cm⁻¹ at 298 K. Its molar conductivity is",
+     "o": [
+      "$4.2\\times10^{-4}\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$4200\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$0.42\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$420\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Conductivity κ is the conductance of 1 cm³ of solution. Molar conductivity Λ is the conducting power of all the ions given by 1 mole of electrolyte: $\\Lambda=1000\\kappa/c$.",
+      "formula": "$\\Lambda=\\dfrac{1000\\,\\kappa}{c}$",
+      "steps": [
+       "$1000\\,\\kappa=1000\\times4.2\\times10^{-4}=0.42$",
+       "$\\Lambda=\\dfrac{0.42}{0.001}=420\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+      ],
+      "trap": "Without the factor 1000 the answer is 1000 times too small."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The conductivity of a 0.25 M KBr solution is $0.0305$ S cm⁻¹ at 298 K. Its molar conductivity is",
+     "o": [
+      "$7.62\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$0.122\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$1220\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$122\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Conductivity κ is the conductance of 1 cm³ of solution. Molar conductivity Λ is the conducting power of all the ions given by 1 mole of electrolyte: $\\Lambda=1000\\kappa/c$.",
+      "formula": "$\\Lambda=\\dfrac{1000\\,\\kappa}{c}$",
+      "steps": [
+       "$1000\\,\\kappa=1000\\times0.0305=30.5$",
+       "$\\Lambda=\\dfrac{30.5}{0.25}=122\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+      ],
+      "trap": "Without the factor 1000 the answer is 1000 times too small."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The molar conductivity of a KCl solution is 130 S cm² mol⁻¹ and its conductivity is 0.013 S cm⁻¹. Its concentration is",
+     "o": [
+      "$1\\ \\text{M}$",
+      "$10^{-4}\\ \\text{M}$",
+      "$0.1\\ \\text{M}$",
+      "$0.05\\ \\text{M}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Conductivity κ is the conductance of 1 cm³ of solution. Molar conductivity Λ is the conducting power of all the ions given by 1 mole of electrolyte: $\\Lambda=1000\\kappa/c$.",
+      "formula": "$c=\\dfrac{1000\\,\\kappa}{\\Lambda}$",
+      "steps": [
+       "$c=\\dfrac{1000\\times0.013}{130}$",
+       "$c=\\dfrac{13}{130}=0.1$ M"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The molar conductivity of a NaCl solution is 110 S cm² mol⁻¹ and its conductivity is 0.0022 S cm⁻¹. Its concentration is",
+     "o": [
+      "$0.2\\ \\text{M}$",
+      "$0.02\\ \\text{M}$",
+      "$2\\times10^{-5}\\ \\text{M}$",
+      "$0.01\\ \\text{M}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Conductivity κ is the conductance of 1 cm³ of solution. Molar conductivity Λ is the conducting power of all the ions given by 1 mole of electrolyte: $\\Lambda=1000\\kappa/c$.",
+      "formula": "$c=\\dfrac{1000\\,\\kappa}{\\Lambda}$",
+      "steps": [
+       "$c=\\dfrac{1000\\times0.0022}{110}$",
+       "$c=\\dfrac{2.2}{110}=0.02$ M"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The molar conductivity of a $\\ce{K2SO4}$ solution is 250 S cm² mol⁻¹ and its conductivity is 0.0025 S cm⁻¹. Its concentration is",
+     "o": [
+      "$0.1\\ \\text{M}$",
+      "$0.01\\ \\text{M}$",
+      "$0.005\\ \\text{M}$",
+      "$10^{-5}\\ \\text{M}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Conductivity κ is the conductance of 1 cm³ of solution. Molar conductivity Λ is the conducting power of all the ions given by 1 mole of electrolyte: $\\Lambda=1000\\kappa/c$.",
+      "formula": "$c=\\dfrac{1000\\,\\kappa}{\\Lambda}$",
+      "steps": [
+       "$c=\\dfrac{1000\\times0.0025}{250}$",
+       "$c=\\dfrac{2.5}{250}=0.01$ M"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The molar conductivity of 0.1 M NaCl is 107 S cm² mol⁻¹. Its conductivity is",
+     "o": [
+      "$1.07\\ \\text{S cm}^{-1}$",
+      "$0.0107\\ \\text{S cm}^{-1}$",
+      "$0.107\\ \\text{S cm}^{-1}$",
+      "$10.7\\ \\text{S cm}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Conductivity κ is the conductance of 1 cm³ of solution. Molar conductivity Λ is the conducting power of all the ions given by 1 mole of electrolyte: $\\Lambda=1000\\kappa/c$.",
+      "formula": "$\\kappa=\\dfrac{\\Lambda c}{1000}$",
+      "steps": [
+       "Put in the values: $\\kappa=\\dfrac{107\\times0.1}{1000}$",
+       "Work it out: $\\kappa=0.0107\\ \\text{S cm}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The molar conductivity of 0.1 M $\\ce{CH3COOH}$ is 5.2 S cm² mol⁻¹. Its conductivity is",
+     "o": [
+      "$0.052\\ \\text{S cm}^{-1}$",
+      "$5.2\\times10^{-4}\\ \\text{S cm}^{-1}$",
+      "$0.52\\ \\text{S cm}^{-1}$",
+      "$0.0052\\ \\text{S cm}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Conductivity κ is the conductance of 1 cm³ of solution. Molar conductivity Λ is the conducting power of all the ions given by 1 mole of electrolyte: $\\Lambda=1000\\kappa/c$.",
+      "formula": "$\\kappa=\\dfrac{\\Lambda c}{1000}$",
+      "steps": [
+       "Put in the values: $\\kappa=\\dfrac{5.2\\times0.1}{1000}$",
+       "Work it out: $\\kappa=5.2\\times10^{-4}\\ \\text{S cm}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The molar conductivity of 0.05 M $\\ce{BaCl2}$ is 230 S cm² mol⁻¹. Its conductivity is",
+     "o": [
+      "$0.115\\ \\text{S cm}^{-1}$",
+      "$0.0115\\ \\text{S cm}^{-1}$",
+      "$11.5\\ \\text{S cm}^{-1}$",
+      "$4.6\\ \\text{S cm}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Conductivity κ is the conductance of 1 cm³ of solution. Molar conductivity Λ is the conducting power of all the ions given by 1 mole of electrolyte: $\\Lambda=1000\\kappa/c$.",
+      "formula": "$\\kappa=\\dfrac{\\Lambda c}{1000}$",
+      "steps": [
+       "Put in the values: $\\kappa=\\dfrac{230\\times0.05}{1000}$",
+       "Work it out: $\\kappa=0.0115\\ \\text{S cm}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A cell containing 0.01 M KCl has a resistance of 500 Ω. If the conductivity of the solution is $0.00141$ S cm⁻¹, the cell constant is",
+     "o": [
+      "$7.05\\ \\text{cm}^{-1}$",
+      "$0.352\\ \\text{cm}^{-1}$",
+      "$0.705\\ \\text{cm}^{-1}$",
+      "$2.82\\times10^{-6}\\ \\text{cm}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Resistance depends on the shape of the conductivity cell. The cell constant (l/a) removes this effect: $\\kappa=\\text{cell constant}/R$.",
+      "formula": "$\\text{cell constant}=\\kappa R$",
+      "steps": [
+       "Put in the values: $\\text{Cell constant}=0.00141\\times500$",
+       "Work it out: $\\text{Cell constant}=0.705\\ \\text{cm}^{-1}$"
+      ],
+      "trap": "Multiply κ by R. The concentration is extra data."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A cell containing 0.1 M KCl has a resistance of 85 Ω. If the conductivity of the solution is $0.0129$ S cm⁻¹, the cell constant is",
+     "o": [
+      "$11\\ \\text{cm}^{-1}$",
+      "$1.52\\times10^{-4}\\ \\text{cm}^{-1}$",
+      "$1.1\\ \\text{cm}^{-1}$",
+      "$0.548\\ \\text{cm}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Resistance depends on the shape of the conductivity cell. The cell constant (l/a) removes this effect: $\\kappa=\\text{cell constant}/R$.",
+      "formula": "$\\text{cell constant}=\\kappa R$",
+      "steps": [
+       "Put in the values: $\\text{Cell constant}=0.0129\\times85$",
+       "Work it out: $\\text{Cell constant}=1.1\\ \\text{cm}^{-1}$"
+      ],
+      "trap": "Multiply κ by R. The concentration is extra data."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A cell containing 0.02 M KCl has a resistance of 250 Ω. If the conductivity of the solution is $0.00277$ S cm⁻¹, the cell constant is",
+     "o": [
+      "$0.693\\ \\text{cm}^{-1}$",
+      "$1.11\\times10^{-5}\\ \\text{cm}^{-1}$",
+      "$6.92\\ \\text{cm}^{-1}$",
+      "$0.346\\ \\text{cm}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Resistance depends on the shape of the conductivity cell. The cell constant (l/a) removes this effect: $\\kappa=\\text{cell constant}/R$.",
+      "formula": "$\\text{cell constant}=\\kappa R$",
+      "steps": [
+       "Put in the values: $\\text{Cell constant}=0.00277\\times250$",
+       "Work it out: $\\text{Cell constant}=0.693\\ \\text{cm}^{-1}$"
+      ],
+      "trap": "Multiply κ by R. The concentration is extra data."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "0.1 M NaCl solution in a cell of constant 1.25 cm⁻¹ has a resistance of 117 Ω. Its conductivity is",
+     "o": [
+      "$146\\ \\text{S cm}^{-1}$",
+      "$93.6\\ \\text{S cm}^{-1}$",
+      "$0.107\\ \\text{S cm}^{-1}$",
+      "$0.0107\\ \\text{S cm}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Resistance depends on the shape of the conductivity cell. The cell constant (l/a) removes this effect: $\\kappa=\\text{cell constant}/R$.",
+      "formula": "$\\kappa=\\dfrac{\\text{cell constant}}{R}$",
+      "steps": [
+       "Put in the values: $\\kappa=\\dfrac{1.25}{117}$",
+       "Work it out: $\\kappa=0.0107\\ \\text{S cm}^{-1}$"
+      ],
+      "trap": "Divide the cell constant by the resistance."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "0.01 M KCl solution in a cell of constant 0.5 cm⁻¹ has a resistance of 354 Ω. Its conductivity is",
+     "o": [
+      "$0.0141\\ \\text{S cm}^{-1}$",
+      "$0.00141\\ \\text{S cm}^{-1}$",
+      "$177\\ \\text{S cm}^{-1}$",
+      "$708\\ \\text{S cm}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Resistance depends on the shape of the conductivity cell. The cell constant (l/a) removes this effect: $\\kappa=\\text{cell constant}/R$.",
+      "formula": "$\\kappa=\\dfrac{\\text{cell constant}}{R}$",
+      "steps": [
+       "Put in the values: $\\kappa=\\dfrac{0.5}{354}$",
+       "Work it out: $\\kappa=0.00141\\ \\text{S cm}^{-1}$"
+      ],
+      "trap": "Divide the cell constant by the resistance."
+     }
+    },
+    {
      "tag": "Practice (CET pattern)",
      "q": "The unit commonly used for molar conductivity is",
      "o": [
-      "S cm mol<sup>−1</sup>",
       "S cm<sup>−1</sup>",
+      "S cm<sup>2</sup> mol<sup>−1</sup>",
       "Ω cm",
-      "S cm<sup>2</sup> mol<sup>−1</sup>"
+      "S cm mol<sup>−1</sup>"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "Conductivity κ is the conductance of 1 cm³ of solution. Molar conductivity Λ is the conducting power of all the ions given by 1 mole of electrolyte: $\\Lambda=1000\\kappa/c$.",
       "formula": "",
@@ -362,12 +1082,12 @@
      "tag": "MHT-CET 2026 · 19 Apr (E)",
      "q": "$\\Lambda_0$ of $\\ce{H2SO4}$, $\\ce{K2SO4}$ and $\\ce{CH3COOK}$ are x, y and z S cm² mol⁻¹. $\\Lambda_0$ of $\\ce{CH3COOH}$ is",
      "o": [
-      "$x-y+2z$",
-      "$x+y+z$",
       "$z+\\dfrac{x-y}{2}$",
-      "$z+x-y$"
+      "$z+x-y$",
+      "$x-y+2z$",
+      "$x+y+z$"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "Kohlrausch's law: at infinite dilution every ion conducts independently. So $\\Lambda_0$ of an electrolyte is the sum of the values of its ions, and $\\Lambda_0$ values can be added and subtracted like equations.",
       "formula": "$\\Lambda_0(\\text{CH}_3\\text{COOH})=\\lambda_{\\text{CH}_3\\text{COO}^-}+\\lambda_{\\text{H}^+}$",
@@ -385,11 +1105,11 @@
      "q": "Λ₀ of $\\ce{C2H5COONa}$, HCl and NaCl are 91, 426.16 and 126.45 S cm² mol⁻¹. Λ₀ of $\\ce{C2H5COOH}$ is",
      "o": [
       "$461.61\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
-      "$390.71\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$335.16\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
       "$643.61\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
-      "$335.16\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+      "$390.71\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "Kohlrausch's law: at infinite dilution every ion conducts independently. So $\\Lambda_0$ of an electrolyte is the sum of the values of its ions, and $\\Lambda_0$ values can be added and subtracted like equations.",
       "formula": "$\\Lambda_0(\\text{acid})=\\Lambda_0(\\text{salt})+\\Lambda_0(\\text{HCl})-\\Lambda_0(\\text{NaCl})$",
@@ -405,12 +1125,12 @@
      "tag": "MHT-CET 2026 · 14 May (M)",
      "q": "Λ₀ of $\\ce{CH3COONa}$, HCl and NaCl are 91.0, 426.16 and 126.4 S cm² mol⁻¹. Λ₀ of $\\ce{CH3COOH}$ is",
      "o": [
-      "$390.76\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
       "$335.16\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
       "$643.56\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
-      "$461.56\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+      "$461.56\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$390.76\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
      ],
-     "a": 0,
+     "a": 3,
      "exp": {
       "concept": "Kohlrausch's law: at infinite dilution every ion conducts independently. So $\\Lambda_0$ of an electrolyte is the sum of the values of its ions, and $\\Lambda_0$ values can be added and subtracted like equations.",
       "formula": "$\\Lambda_0(\\text{acid})=\\Lambda_0(\\text{salt})+\\Lambda_0(\\text{HCl})-\\Lambda_0(\\text{NaCl})$",
@@ -426,12 +1146,12 @@
      "tag": "MHT-CET 2026 · 19 May (M)",
      "q": "The molar conductivity of 0.01 M acetic acid is 16 S cm² mol⁻¹ and Λ₀ is 390 S cm² mol⁻¹. Its percentage dissociation is",
      "o": [
-      "$16\\ \\%$",
       "$24.4\\ \\%$",
       "$4.1\\ \\%$",
-      "$0.041\\ \\%$"
+      "$0.041\\ \\%$",
+      "$16\\ \\%$"
      ],
-     "a": 2,
+     "a": 1,
      "exp": {
       "concept": "A weak electrolyte is only partly dissociated. Its molar conductivity compared with the value at infinite dilution gives the degree of dissociation: $\\alpha=\\Lambda/\\Lambda_0$.",
       "formula": "$\\alpha=\\dfrac{\\Lambda}{\\Lambda_0}$",
@@ -447,11 +1167,11 @@
      "q": "$\\lambda^0$ of $\\ce{CH3COO-}$ and $\\ce{H+}$ are 50 and 350 S cm² mol⁻¹. If Λ of $5\\times10^{-2}$ M $\\ce{CH3COOH}$ is 20 S cm² mol⁻¹, its $\\ce{[H+]}$ is",
      "o": [
       "$0.005\\ \\text{M}$",
-      "$0.05\\ \\text{M}$",
+      "$0.0025\\ \\text{M}$",
       "$0.025\\ \\text{M}$",
-      "$0.0025\\ \\text{M}$"
+      "$0.05\\ \\text{M}$"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "A weak electrolyte is only partly dissociated. Its molar conductivity compared with the value at infinite dilution gives the degree of dissociation: $\\alpha=\\Lambda/\\Lambda_0$.",
       "formula": "$[\\text{H}^+]=\\alpha c,\\quad\\alpha=\\dfrac{\\Lambda}{\\Lambda_0}$",
@@ -468,8 +1188,8 @@
      "q": "A 0.01 M monobasic acid has Λ = 15 and Λ₀ = 375 S cm² mol⁻¹. Its $\\ce{[H+]}$ is",
      "o": [
       "$0.01\\ \\text{M}$",
-      "$0.004\\ \\text{M}$",
       "$0.04\\ \\text{M}$",
+      "$0.004\\ \\text{M}$",
       "$4\\times10^{-4}\\ \\text{M}$"
      ],
      "a": 3,
@@ -489,8 +1209,8 @@
      "o": [
       "$3.85\\ \\%$",
       "$4.23\\ \\%$",
-      "$26\\ \\%$",
-      "$6.92\\ \\%$"
+      "$6.92\\ \\%$",
+      "$26\\ \\%$"
      ],
      "a": 0,
      "exp": {
@@ -508,12 +1228,12 @@
      "tag": "MHT-CET 2025 · 25 Apr (E)",
      "q": "$\\lambda^0$ of $\\ce{Al^3+}$ and $\\ce{SO4^2-}$ are 189 and 50.1 S cm² mol⁻¹. Λ₀ of aluminium sulphate is",
      "o": [
-      "$478.2\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
-      "$239.1\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
       "$528.3\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
-      "$667.2\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+      "$667.2\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$478.2\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$239.1\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "Kohlrausch's law: at infinite dilution every ion conducts independently. So $\\Lambda_0$ of an electrolyte is the sum of the values of its ions, and $\\Lambda_0$ values can be added and subtracted like equations.",
       "formula": "$\\Lambda_0=2\\lambda^0(\\text{Al}^{3+})+3\\lambda^0(\\text{SO}_4^{2-})$",
@@ -525,15 +1245,447 @@
      }
     },
     {
+     "tag": "MHT-CET 2024 · 15 May (E)",
+     "q": "A 0.05 M weak electrolyte has Λ = 3.3 and Λ₀ = 132 S cm² mol⁻¹. Its degree of dissociation is",
+     "o": [
+      "$0.0025$",
+      "$0.025$",
+      "$2.5$",
+      "$40$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "A weak electrolyte is only partly dissociated. Its molar conductivity compared with the value at infinite dilution gives the degree of dissociation: $\\alpha=\\Lambda/\\Lambda_0$.",
+      "formula": "$\\alpha=\\dfrac{\\Lambda}{\\Lambda_0}$",
+      "steps": [
+       "$\\alpha=\\dfrac{3.3}{132}=0.025$",
+       "That is 2.5% dissociation."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (E)",
+     "q": "A 0.01 M weak electrolyte has Λ = 16.5 and Λ₀ = 390.7 S cm² mol⁻¹. Its degree of dissociation is",
+     "o": [
+      "$23.7$",
+      "$0.0422$",
+      "$4.22$",
+      "$0.00422$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "A weak electrolyte is only partly dissociated. Its molar conductivity compared with the value at infinite dilution gives the degree of dissociation: $\\alpha=\\Lambda/\\Lambda_0$.",
+      "formula": "$\\alpha=\\dfrac{\\Lambda}{\\Lambda_0}$",
+      "steps": [
+       "$\\alpha=\\dfrac{16.5}{390.7}=0.0422$",
+       "That is 4.22% dissociation."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (M)",
+     "q": "A 0.02 M weak electrolyte has Λ = 7.92 and Λ₀ = 232.7 S cm² mol⁻¹. Its degree of dissociation is",
+     "o": [
+      "$29.4$",
+      "$0.034$",
+      "$0.0034$",
+      "$3.4$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "A weak electrolyte is only partly dissociated. Its molar conductivity compared with the value at infinite dilution gives the degree of dissociation: $\\alpha=\\Lambda/\\Lambda_0$.",
+      "formula": "$\\alpha=\\dfrac{\\Lambda}{\\Lambda_0}$",
+      "steps": [
+       "$\\alpha=\\dfrac{7.92}{232.7}=0.034$",
+       "That is 3.4% dissociation."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 03 May (E)",
+     "q": "Λ₀ of NaCl, KBr and KCl are 126, 152 and 150 S cm² mol⁻¹. Λ₀ of NaBr is",
+     "o": [
+      "$128\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$26\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$428\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$124\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Kohlrausch's law: at infinite dilution every ion conducts independently. So $\\Lambda_0$ of an electrolyte is the sum of the values of its ions, and $\\Lambda_0$ values can be added and subtracted like equations.",
+      "formula": "$\\Lambda_0=126+152-150$",
+      "steps": [
+       "NaCl gives $\\ce{Na+}$, KBr gives $\\ce{Br-}$. The extra $\\ce{K+}$ and $\\ce{Cl-}$ are removed as KCl.",
+       "So Λ₀(NaBr) = Λ₀(NaCl) + Λ₀(KBr) − Λ₀(KCl)",
+       "$=126+152-150=128\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (M)",
+     "q": "For which electrolyte can Λ₀ NOT be found by the graphical method?",
+     "o": [
+      "HCl",
+      "KCl",
+      "$\\ce{NH4OH}$",
+      "$\\ce{KNO3}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Kohlrausch's law: at infinite dilution every ion conducts independently. So $\\Lambda_0$ of an electrolyte is the sum of the values of its ions, and $\\Lambda_0$ values can be added and subtracted like equations.",
+      "formula": "",
+      "steps": [
+       "HCl: strong electrolyte, straight line graph.",
+       "$\\ce{KNO3}$: strong electrolyte, straight line graph.",
+       "KCl: strong electrolyte, straight line graph.",
+       "$\\ce{NH4OH}$: weak base, curve cannot be extended to c = 0. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (M)",
+     "q": "Λ₀ of $\\ce{Ba(OH)2}$, $\\ce{BaCl2}$ and $\\ce{NH4Cl}$ are 520, 280 and 129 S cm² mol⁻¹. Λ₀ of $\\ce{NH4OH}$ is",
+     "o": [
+      "$249\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$489\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$929\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$369\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Kohlrausch's law: at infinite dilution every ion conducts independently. So $\\Lambda_0$ of an electrolyte is the sum of the values of its ions, and $\\Lambda_0$ values can be added and subtracted like equations.",
+      "formula": "$\\Lambda_0=\\Lambda_0(\\text{NH}_4\\text{Cl})+\\dfrac{\\Lambda_0(\\text{Ba(OH)}_2)-\\Lambda_0(\\text{BaCl}_2)}{2}$",
+      "steps": [
+       "$\\ce{Ba(OH)2}$ − $\\ce{BaCl2}$ leaves 2 $\\ce{OH-}$ − 2 $\\ce{Cl-}$, so divide by 2.",
+       "$\\dfrac{520-280}{2}=120$",
+       "$\\Lambda_0=129+120=249$"
+      ],
+      "trap": "Forgetting to divide by 2 gives 369."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A 0.1 M weak electrolyte has Λ = 5.2 and Λ₀ = 390 S cm² mol⁻¹. Its degree of dissociation is",
+     "o": [
+      "$0.0133$",
+      "$0.00133$",
+      "$1.33$",
+      "$75$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A weak electrolyte is only partly dissociated. Its molar conductivity compared with the value at infinite dilution gives the degree of dissociation: $\\alpha=\\Lambda/\\Lambda_0$.",
+      "formula": "$\\alpha=\\dfrac{\\Lambda}{\\Lambda_0}$",
+      "steps": [
+       "$\\alpha=\\dfrac{5.2}{390}=0.0133$",
+       "That is 1.33% dissociation."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A 0.02 M weak electrolyte has Λ = 11.7 and Λ₀ = 234 S cm² mol⁻¹. Its degree of dissociation is",
+     "o": [
+      "$20$",
+      "$5$",
+      "$0.05$",
+      "$0.005$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A weak electrolyte is only partly dissociated. Its molar conductivity compared with the value at infinite dilution gives the degree of dissociation: $\\alpha=\\Lambda/\\Lambda_0$.",
+      "formula": "$\\alpha=\\dfrac{\\Lambda}{\\Lambda_0}$",
+      "steps": [
+       "$\\alpha=\\dfrac{11.7}{234}=0.05$",
+       "That is 5% dissociation."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A 0.01 M weak electrolyte has Λ = 20 and Λ₀ = 400 S cm² mol⁻¹. Its $\\ce{[H+]}$ (monobasic acid) is",
+     "o": [
+      "$5\\times10^{-5}\\ \\text{M}$",
+      "$0.05\\ \\text{M}$",
+      "$5\\times10^{-4}\\ \\text{M}$",
+      "$20\\ \\text{M}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A weak electrolyte is only partly dissociated. Its molar conductivity compared with the value at infinite dilution gives the degree of dissociation: $\\alpha=\\Lambda/\\Lambda_0$.",
+      "formula": "$\\alpha=\\dfrac{\\Lambda}{\\Lambda_0}$",
+      "steps": [
+       "$\\alpha=\\dfrac{20}{400}=0.05$",
+       "$[\\text{H}^+]=\\alpha c=0.05\\times0.01=5\\times10^{-4}$ M"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A 0.05 M weak electrolyte has Λ = 9.8 and Λ₀ = 392 S cm² mol⁻¹. Its $\\ce{[H+]}$ (monobasic acid) is",
+     "o": [
+      "$40\\ \\text{M}$",
+      "$0.025\\ \\text{M}$",
+      "$1.25\\times10^{-4}\\ \\text{M}$",
+      "$0.00125\\ \\text{M}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A weak electrolyte is only partly dissociated. Its molar conductivity compared with the value at infinite dilution gives the degree of dissociation: $\\alpha=\\Lambda/\\Lambda_0$.",
+      "formula": "$\\alpha=\\dfrac{\\Lambda}{\\Lambda_0}$",
+      "steps": [
+       "$\\alpha=\\dfrac{9.8}{392}=0.025$",
+       "$[\\text{H}^+]=\\alpha c=0.025\\times0.05=0.00125$ M"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A 0.001 M weak electrolyte has Λ = 48.15 and Λ₀ = 390.5 S cm² mol⁻¹. Its degree of dissociation is",
+     "o": [
+      "$0.123$",
+      "$8.11$",
+      "$12.3$",
+      "$0.0123$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A weak electrolyte is only partly dissociated. Its molar conductivity compared with the value at infinite dilution gives the degree of dissociation: $\\alpha=\\Lambda/\\Lambda_0$.",
+      "formula": "$\\alpha=\\dfrac{\\Lambda}{\\Lambda_0}$",
+      "steps": [
+       "$\\alpha=\\dfrac{48.15}{390.5}=0.123$",
+       "That is 12.3% dissociation."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Λ₀ of HCOONa, HCl and NaCl are 104.7, 426.2 and 126.5 S cm² mol⁻¹. Λ₀ of HCOOH is",
+     "o": [
+      "$404.4\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$657.4\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$321.5\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$-195\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Kohlrausch's law: at infinite dilution every ion conducts independently. So $\\Lambda_0$ of an electrolyte is the sum of the values of its ions, and $\\Lambda_0$ values can be added and subtracted like equations.",
+      "formula": "$\\Lambda_0=104.7+426.2-126.5$",
+      "steps": [
+       "HCOONa gives $\\ce{HCOO-}$, HCl gives $\\ce{H+}$. $\\ce{Na+}$ and $\\ce{Cl-}$ are removed as NaCl.",
+       "So Λ₀(HCOOH) = Λ₀(HCOONa) + Λ₀(HCl) − Λ₀(NaCl)",
+       "$=104.7+426.2-126.5=404.4\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Λ₀ of $\\ce{NH4Cl}$, NaOH and NaCl are 149.7, 248.1 and 126.5 S cm² mol⁻¹. Λ₀ of $\\ce{NH4OH}$ is",
+     "o": [
+      "$524.3\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$98.4\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$28.1\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$271.3\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Kohlrausch's law: at infinite dilution every ion conducts independently. So $\\Lambda_0$ of an electrolyte is the sum of the values of its ions, and $\\Lambda_0$ values can be added and subtracted like equations.",
+      "formula": "$\\Lambda_0=149.7+248.1-126.5$",
+      "steps": [
+       "$\\ce{NH4Cl}$ gives $\\ce{NH4+}$, NaOH gives $\\ce{OH-}$. $\\ce{Na+}$ and $\\ce{Cl-}$ are removed as NaCl.",
+       "So Λ₀($\\ce{NH4OH}$) = Λ₀($\\ce{NH4Cl}$) + Λ₀(NaOH) − Λ₀(NaCl)",
+       "$=149.7+248.1-126.5=271.3\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Λ₀ of NaF, HCl and NaCl are 105.5, 426.2 and 126.5 S cm² mol⁻¹. Λ₀ of HF is",
+     "o": [
+      "$405.2\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$658.2\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$320.7\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$-194.2\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Kohlrausch's law: at infinite dilution every ion conducts independently. So $\\Lambda_0$ of an electrolyte is the sum of the values of its ions, and $\\Lambda_0$ values can be added and subtracted like equations.",
+      "formula": "$\\Lambda_0=105.5+426.2-126.5$",
+      "steps": [
+       "NaF gives $\\ce{F-}$, HCl gives $\\ce{H+}$. $\\ce{Na+}$ and $\\ce{Cl-}$ are removed as NaCl.",
+       "So Λ₀(HF) = Λ₀(NaF) + Λ₀(HCl) − Λ₀(NaCl)",
+       "$=105.5+426.2-126.5=405.2\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Λ₀ of KCl, $\\ce{NaNO3}$ and NaCl are 149.9, 121.6 and 126.5 S cm² mol⁻¹. Λ₀ of $\\ce{KNO3}$ is",
+     "o": [
+      "$145\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$398\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$-28.3\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$154.8\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Kohlrausch's law: at infinite dilution every ion conducts independently. So $\\Lambda_0$ of an electrolyte is the sum of the values of its ions, and $\\Lambda_0$ values can be added and subtracted like equations.",
+      "formula": "$\\Lambda_0=149.9+121.6-126.5$",
+      "steps": [
+       "KCl gives $\\ce{K+}$, $\\ce{NaNO3}$ gives $\\ce{NO3-}$. $\\ce{Na+}$ and $\\ce{Cl-}$ are removed as NaCl.",
+       "So Λ₀($\\ce{KNO3}$) = Λ₀(KCl) + Λ₀($\\ce{NaNO3}$) − Λ₀(NaCl)",
+       "$=149.9+121.6-126.5=145\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The molar ionic conductivities at infinite dilution of the cation and anion of $\\ce{CaCl2}$ are 119 and 76.3 S cm² mol⁻¹. Λ₀ of $\\ce{CaCl2}$ is",
+     "o": [
+      "$314.3\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$271.6\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$195.3\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$135.8\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Kohlrausch's law: at infinite dilution every ion conducts independently. So $\\Lambda_0$ of an electrolyte is the sum of the values of its ions, and $\\Lambda_0$ values can be added and subtracted like equations.",
+      "formula": "$\\Lambda_0=n_+\\lambda^0_++n_-\\lambda^0_-$",
+      "steps": [
+       "$\\ce{CaCl2}$ gives 1 cation(s) and 2 anion(s).",
+       "$\\Lambda_0=1\\times119+2\\times76.3=271.6$"
+      ],
+      "trap": "Multiply by the number of each ion."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The molar ionic conductivities at infinite dilution of the cation and anion of $\\ce{K2SO4}$ are 73.5 and 160 S cm² mol⁻¹. Λ₀ of $\\ce{K2SO4}$ is",
+     "o": [
+      "$233.5\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$393.5\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$153.5\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$307\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Kohlrausch's law: at infinite dilution every ion conducts independently. So $\\Lambda_0$ of an electrolyte is the sum of the values of its ions, and $\\Lambda_0$ values can be added and subtracted like equations.",
+      "formula": "$\\Lambda_0=n_+\\lambda^0_++n_-\\lambda^0_-$",
+      "steps": [
+       "$\\ce{K2SO4}$ gives 2 cation(s) and 1 anion(s).",
+       "$\\Lambda_0=2\\times73.5+1\\times160=307$"
+      ],
+      "trap": "Multiply by the number of each ion."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The molar ionic conductivities at infinite dilution of the cation and anion of $\\ce{MgCl2}$ are 106 and 76.3 S cm² mol⁻¹. Λ₀ of $\\ce{MgCl2}$ is",
+     "o": [
+      "$182.3\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$288.3\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$129.3\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$258.6\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Kohlrausch's law: at infinite dilution every ion conducts independently. So $\\Lambda_0$ of an electrolyte is the sum of the values of its ions, and $\\Lambda_0$ values can be added and subtracted like equations.",
+      "formula": "$\\Lambda_0=n_+\\lambda^0_++n_-\\lambda^0_-$",
+      "steps": [
+       "$\\ce{MgCl2}$ gives 1 cation(s) and 2 anion(s).",
+       "$\\Lambda_0=1\\times106+2\\times76.3=258.6$"
+      ],
+      "trap": "Multiply by the number of each ion."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The molar ionic conductivities at infinite dilution of the cation and anion of $\\ce{Na2SO4}$ are 50.1 and 160 S cm² mol⁻¹. Λ₀ of $\\ce{Na2SO4}$ is",
+     "o": [
+      "$130.1\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$210.1\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$260.2\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+      "$370.1\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Kohlrausch's law: at infinite dilution every ion conducts independently. So $\\Lambda_0$ of an electrolyte is the sum of the values of its ions, and $\\Lambda_0$ values can be added and subtracted like equations.",
+      "formula": "$\\Lambda_0=n_+\\lambda^0_++n_-\\lambda^0_-$",
+      "steps": [
+       "$\\ce{Na2SO4}$ gives 2 cation(s) and 1 anion(s).",
+       "$\\Lambda_0=2\\times50.1+1\\times160=260.2$"
+      ],
+      "trap": "Multiply by the number of each ion."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2024 · 09 May (M)",
+     "q": "For which electrolyte can Λ₀ NOT be found by the graphical method?",
+     "o": [
+      "HCl",
+      "NaCl",
+      "$\\ce{CH3COOH}$",
+      "$\\ce{KNO3}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Kohlrausch's law: at infinite dilution every ion conducts independently. So $\\Lambda_0$ of an electrolyte is the sum of the values of its ions, and $\\Lambda_0$ values can be added and subtracted like equations.",
+      "formula": "",
+      "steps": [
+       "HCl: strong electrolyte, straight line graph.",
+       "NaCl: strong electrolyte, straight line graph.",
+       "$\\ce{KNO3}$: strong electrolyte, straight line graph.",
+       "$\\ce{CH3COOH}$: weak acid, curve cannot be extended to c = 0. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2024 · 09 May (M)",
+     "q": "For which electrolyte can Λ₀ NOT be found by the graphical method?",
+     "o": [
+      "HCOOH",
+      "$\\ce{KNO3}$",
+      "HCl",
+      "KCl"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Kohlrausch's law: at infinite dilution every ion conducts independently. So $\\Lambda_0$ of an electrolyte is the sum of the values of its ions, and $\\Lambda_0$ values can be added and subtracted like equations.",
+      "formula": "",
+      "steps": [
+       "KCl: strong electrolyte, straight line graph.",
+       "$\\ce{KNO3}$: strong electrolyte, straight line graph.",
+       "HCl: strong electrolyte, straight line graph.",
+       "HCOOH: weak acid, curve cannot be extended to c = 0. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "Practice (CET pattern)",
      "q": "Λ°<sub>m</sub> of CH<sub>3</sub>COONa, HCl and NaCl are 91, 426 and 126 S cm<sup>2</sup> mol<sup>−1</sup>. Λ°<sub>m</sub> of CH<sub>3</sub>COOH is",
      "o": [
-      "643 S cm<sup>2</sup> mol<sup>−1</sup>",
-      "209 S cm<sup>2</sup> mol<sup>−1</sup>",
       "391 S cm<sup>2</sup> mol<sup>−1</sup>",
+      "209 S cm<sup>2</sup> mol<sup>−1</sup>",
+      "643 S cm<sup>2</sup> mol<sup>−1</sup>",
       "461 S cm<sup>2</sup> mol<sup>−1</sup>"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "Kohlrausch's law: at infinite dilution every ion conducts independently. So $\\Lambda_0$ of an electrolyte is the sum of the values of its ions, and $\\Lambda_0$ values can be added and subtracted like equations.",
       "formula": "",
@@ -580,12 +1732,12 @@
      "tag": "MHT-CET 2026 · 19 May (M)",
      "q": "A battery gives a current of 3.00 A for 10.0 h. The number of moles of electrons passed is",
      "o": [
+      "$2.24\\ \\text{mol}$",
       "$0.0187\\ \\text{mol}$",
-      "$1.12\\ \\text{mol}$",
       "$0.311\\ \\text{mol}$",
-      "$2.24\\ \\text{mol}$"
+      "$1.12\\ \\text{mol}$"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "Charge = current × time in seconds. One faraday (96500 C) is the charge of one mole of electrons. The half-reaction tells how many moles of electrons are needed per mole of product.",
       "formula": "$n_e=\\dfrac{It}{96500}$",
@@ -622,12 +1774,12 @@
      "tag": "MHT-CET 2026 · 15 May (M)",
      "q": "10 A of current is passed through $\\ce{CoCl2}$ solution for 109 minutes. The mass of cobalt deposited is (Co = 59 g mol⁻¹)",
      "o": [
-      "$20\\ \\text{g}$",
-      "$10\\ \\text{g}$",
+      "$40\\ \\text{g}$",
       "$0.333\\ \\text{g}$",
-      "$40\\ \\text{g}$"
+      "$10\\ \\text{g}$",
+      "$20\\ \\text{g}$"
      ],
-     "a": 0,
+     "a": 3,
      "exp": {
       "concept": "Charge = current × time in seconds. One faraday (96500 C) is the charge of one mole of electrons. The half-reaction tells how many moles of electrons are needed per mole of product.",
       "formula": "$W=\\dfrac{It}{96500}\\times\\dfrac{M}{n}$",
@@ -644,12 +1796,12 @@
      "tag": "MHT-CET 2026 · 13 May (E)",
      "q": "6 g of copper is to be deposited by a current of 3 A. The time needed is (Cu = 63.5 g mol⁻¹)",
      "o": [
-      "$50.7\\ \\text{min}$",
       "$203\\ \\text{min}$",
       "$6079\\ \\text{min}$",
-      "$101\\ \\text{min}$"
+      "$101\\ \\text{min}$",
+      "$50.7\\ \\text{min}$"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "Charge = current × time in seconds. One faraday (96500 C) is the charge of one mole of electrons. The half-reaction tells how many moles of electrons are needed per mole of product.",
       "formula": "$t=\\dfrac{W\\,n\\,F}{M\\,I}$",
@@ -688,12 +1840,12 @@
      "tag": "MHT-CET 2026 · 12 May (E)",
      "q": "The same charge is passed through $\\ce{CuSO4}$ and $\\ce{AgNO3}$ solutions. 0.29 g Cu (M = 63.2) and 0.99 g Ag are deposited. The molar mass of silver from these data is",
      "o": [
-      "$63.2\\ \\text{g mol}^{-1}$",
       "$107.9\\ \\text{g mol}^{-1}$",
-      "$215.8\\ \\text{g mol}^{-1}$",
-      "$54\\ \\text{g mol}^{-1}$"
+      "$63.2\\ \\text{g mol}^{-1}$",
+      "$54\\ \\text{g mol}^{-1}$",
+      "$215.8\\ \\text{g mol}^{-1}$"
      ],
-     "a": 1,
+     "a": 0,
      "exp": {
       "concept": "Faraday's second law: when the same charge passes through different cells, equal moles of electrons are used in each, so masses are in the ratio of M ÷ (electrons per ion).",
       "formula": "$\\dfrac{W_{Ag}}{W_{Cu}}=\\dfrac{M_{Ag}/1}{M_{Cu}/2}$",
@@ -709,12 +1861,12 @@
      "tag": "MHT-CET 2026 · 20 Apr (M)",
      "q": "The quantity of electricity needed to produce 8 g of Mg from molten $\\ce{MgCl2}$ is (Mg = 24 g mol⁻¹)",
      "o": [
-      "$96500\\ \\text{C}$",
       "$64333\\ \\text{C}$",
+      "$32167\\ \\text{C}$",
       "$1.93\\times10^{5}\\ \\text{C}$",
-      "$32167\\ \\text{C}$"
+      "$96500\\ \\text{C}$"
      ],
-     "a": 1,
+     "a": 0,
      "exp": {
       "concept": "Charge = current × time in seconds. One faraday (96500 C) is the charge of one mole of electrons. The half-reaction tells how many moles of electrons are needed per mole of product.",
       "formula": "$Q=n_e\\times96500$",
@@ -730,12 +1882,12 @@
      "tag": "MHT-CET 2026 · 16 Apr (E)",
      "q": "The charge that liberates 5600 mL of $\\ce{O2}$ at STP deposits what mass of silver? (Ag = 108 g mol⁻¹)",
      "o": [
-      "$27\\ \\text{g}$",
       "$54\\ \\text{g}$",
+      "$108\\ \\text{g}$",
       "$216\\ \\text{g}$",
-      "$108\\ \\text{g}$"
+      "$27\\ \\text{g}$"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "Faraday's second law: when the same charge passes through different cells, equal moles of electrons are used in each, so masses are in the ratio of M ÷ (electrons per ion).",
       "formula": "$n_e=4\\times n(\\text{O}_2)$",
@@ -752,12 +1904,12 @@
      "tag": "MHT-CET 2026 · 11 Apr (E)",
      "q": "Match the conversion with the charge needed: (i) 1 mol $\\ce{H2O -> O2}$, (ii) 1 mol $\\ce{MnO4- -> Mn^2+}$, (iii) 1.5 mol Ca from molten $\\ce{CaCl2}$, (iv) 1 mol $\\ce{FeO -> Fe2O3}$",
      "o": [
-      "1F, 5F, 2F, 3F",
-      "2F, 3F, 5F, 1F",
+      "4F, 5F, 3F, 2F",
       "2F, 5F, 3F, 1F",
-      "4F, 5F, 3F, 2F"
+      "2F, 3F, 5F, 1F",
+      "1F, 5F, 2F, 3F"
      ],
-     "a": 2,
+     "a": 1,
      "exp": {
       "concept": "Charge = current × time in seconds. One faraday (96500 C) is the charge of one mole of electrons. The half-reaction tells how many moles of electrons are needed per mole of product.",
       "formula": "",
@@ -774,12 +1926,12 @@
      "tag": "MHT-CET 2026 · 19 Apr (M)",
      "q": "During the electrolysis of aqueous NaCl the product formed at cathode is?",
      "o": [
+      "O<sub>2</sub>",
       "Cl<sub>2</sub>",
       "H<sub>2</sub>",
-      "Na",
-      "O<sub>2</sub>"
+      "Na"
      ],
-     "a": 1,
+     "a": 2,
      "exp": {
       "concept": "Oxidation always takes place at the anode and reduction at the cathode. In a galvanic cell the anode is negative; in an electrolytic cell the anode is positive.",
       "formula": "",
@@ -795,11 +1947,11 @@
      "q": "The charge needed to liberate 0.224 dm³ of $\\ce{Cl2}$ at STP from fused NaCl is",
      "o": [
       "$3860\\ \\text{C}$",
-      "$1930\\ \\text{C}$",
       "$193\\ \\text{C}$",
-      "$965\\ \\text{C}$"
+      "$965\\ \\text{C}$",
+      "$1930\\ \\text{C}$"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "Charge = current × time in seconds. One faraday (96500 C) is the charge of one mole of electrons. The half-reaction tells how many moles of electrons are needed per mole of product.",
       "formula": "$Q=n_e\\times96500$",
@@ -815,12 +1967,12 @@
      "tag": "MHT-CET 2025 · 25 Apr (E)",
      "q": "The charge needed to convert 2 moles of $\\ce{KMnO4}$ to $\\ce{MnSO4}$ is",
      "o": [
-      "10 F",
+      "7 F",
       "2 F",
       "5 F",
-      "7 F"
+      "10 F"
      ],
-     "a": 0,
+     "a": 3,
      "exp": {
       "concept": "Charge = current × time in seconds. One faraday (96500 C) is the charge of one mole of electrons. The half-reaction tells how many moles of electrons are needed per mole of product.",
       "formula": "",
@@ -833,15 +1985,265 @@
      }
     },
     {
+     "tag": "MHT-CET 2025 · 19 Apr (E)",
+     "q": "The number of faradays needed to form 1 mol of $\\ce{H2}$ from $\\ce{H+}$ ions is",
+     "o": [
+      "$4\\ \\text{F}$",
+      "$2\\ \\text{F}$",
+      "$1\\ \\text{F}$",
+      "$6\\ \\text{F}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Charge = current × time in seconds. One faraday (96500 C) is the charge of one mole of electrons. The half-reaction tells how many moles of electrons are needed per mole of product.",
+      "formula": "$\\text{charge}=\\text{moles}\\times n\\ (\\times96500\\ \\text{C})$",
+      "steps": [
+       "$\\ce{2H+ + 2e- -> H2}$: 2 electrons per molecule.",
+       "Moles of electrons $=1\\times2=2$",
+       "Charge = 2 F"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "A current of 100 A is passed through aqueous NaCl. The time needed to release 0.5 mol of $\\ce{Cl2}$ at the anode is",
+     "o": [
+      "$1930\\ \\text{s}$",
+      "$965\\ \\text{s}$",
+      "$96500\\ \\text{s}$",
+      "$482\\ \\text{s}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Charge = current × time in seconds. One faraday (96500 C) is the charge of one mole of electrons. The half-reaction tells how many moles of electrons are needed per mole of product.",
+      "formula": "$t=\\dfrac{n_eF}{I}$",
+      "steps": [
+       "$\\ce{2Cl- -> Cl2 + 2e-}$: $n_e=0.5\\times2=1$ mol",
+       "$t=\\dfrac{1\\times96500}{100}=965$ s"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (M)",
+     "q": "A current of 0.8 A is passed for 60 min through a solution or melt containing $\\ce{Ca^2+}$ ions. The mass of metal deposited is (M = 40 g mol⁻¹)",
+     "o": [
+      "$1.19\\ \\text{g}$",
+      "$0.298\\ \\text{g}$",
+      "$35.8\\ \\text{g}$",
+      "$0.597\\ \\text{g}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Charge = current × time in seconds. One faraday (96500 C) is the charge of one mole of electrons. The half-reaction tells how many moles of electrons are needed per mole of product.",
+      "formula": "$W=\\dfrac{It}{96500}\\times\\dfrac Mn$",
+      "steps": [
+       "$Q=It=0.8\\times3600=2880$ C",
+       "Moles of electrons $=\\dfrac{2880}{96500}=0.0298$",
+       "$\\ce{Ca^2+}$ needs 2 electron(s): moles of metal $=0.0149$",
+       "Mass $=0.0149\\times40=0.597$ g"
+      ],
+      "trap": "Time in seconds, and divide by the charge on the ion."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (E)",
+     "q": "The charge needed to produce 4.8 g of Mg (M = 24) from $\\ce{Mg^2+}$ ions is",
+     "o": [
+      "$19300\\ \\text{C}$",
+      "$9650\\ \\text{C}$",
+      "$38600\\ \\text{C}$",
+      "$77200\\ \\text{C}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Charge = current × time in seconds. One faraday (96500 C) is the charge of one mole of electrons. The half-reaction tells how many moles of electrons are needed per mole of product.",
+      "formula": "$Q=n_e\\times96500$",
+      "steps": [
+       "Moles of Mg $=\\dfrac{4.8}{24}=0.2$",
+       "Moles of electrons $=2\\times0.2=0.4$",
+       "$Q=0.4\\times96500=38600$ C"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (E)",
+     "q": "The number of faradays needed to produce 0.18 g of Al from molten $\\ce{AlCl3}$ is (Al = 27)",
+     "o": [
+      "$0.010005\\ \\text{F}$",
+      "$0.00667\\ \\text{F}$",
+      "$0.02001\\ \\text{F}$",
+      "$0.04002\\ \\text{F}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Charge = current × time in seconds. One faraday (96500 C) is the charge of one mole of electrons. The half-reaction tells how many moles of electrons are needed per mole of product.",
+      "formula": "$\\text{charge}=\\text{moles}\\times n\\ (\\times96500\\ \\text{C})$",
+      "steps": [
+       "$\\ce{Al^3+ + 3e- -> Al}$; moles of Al $=\\dfrac{0.18}{27}=0.00667$",
+       "Moles of electrons $=0.00667\\times3=0.02$",
+       "Charge = 0.02 F"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (M)",
+     "q": "The charge in coulombs needed to reduce 0.08 mol of $\\ce{MnO4-}$ to $\\ce{Mn^2+}$ is",
+     "o": [
+      "$19300\\ \\text{C}$",
+      "$77200\\ \\text{C}$",
+      "$7720\\ \\text{C}$",
+      "$38600\\ \\text{C}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Charge = current × time in seconds. One faraday (96500 C) is the charge of one mole of electrons. The half-reaction tells how many moles of electrons are needed per mole of product.",
+      "formula": "$\\text{charge}=\\text{moles}\\times n\\ (\\times96500\\ \\text{C})$",
+      "steps": [
+       "Mn changes from +7 to +2: 5 electrons.",
+       "Moles of electrons $=0.08\\times5=0.4$",
+       "$Q=0.4\\times96500=38600$ C"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 03 May (M)",
+     "q": "The charge in coulombs needed to reduce 1.1 mol of $\\ce{Cr2O7^2-}$ to $\\ce{Cr^3+}$ in acid is",
+     "o": [
+      "$1.0615\\times10^{5}\\ \\text{C}$",
+      "$3.1845\\times10^{5}\\ \\text{C}$",
+      "$6.369\\times10^{5}\\ \\text{C}$",
+      "$1.2738\\times10^{6}\\ \\text{C}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Charge = current × time in seconds. One faraday (96500 C) is the charge of one mole of electrons. The half-reaction tells how many moles of electrons are needed per mole of product.",
+      "formula": "$\\text{charge}=\\text{moles}\\times n\\ (\\times96500\\ \\text{C})$",
+      "steps": [
+       "Each Cr changes from +6 to +3. Two Cr atoms take $2\\times3=6$ electrons.",
+       "Moles of electrons $=1.1\\times6=6.6$",
+       "$Q=6.6\\times96500=6.369\\times10^{5}$ C"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 02 May (E)",
+     "q": "The charge in coulombs needed to liberate 0.1 mol of $\\ce{Cl2}$ from molten NaCl is",
+     "o": [
+      "$57900\\ \\text{C}$",
+      "$19300\\ \\text{C}$",
+      "$38600\\ \\text{C}$",
+      "$9650\\ \\text{C}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Charge = current × time in seconds. One faraday (96500 C) is the charge of one mole of electrons. The half-reaction tells how many moles of electrons are needed per mole of product.",
+      "formula": "$\\text{charge}=\\text{moles}\\times n\\ (\\times96500\\ \\text{C})$",
+      "steps": [
+       "$\\ce{2Cl- -> Cl2 + 2e-}$: 2 electrons per molecule.",
+       "Moles of electrons $=0.1\\times2=0.2$",
+       "$Q=0.2\\times96500=19300$ C"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (M)",
+     "q": "The volume of $\\ce{Cl2}$ at STP liberated from fused NaCl by 1 A in 965 s is",
+     "o": [
+      "$0.224\\ \\text{dm}^3$",
+      "$0.056\\ \\text{dm}^3$",
+      "$1.12\\ \\text{dm}^3$",
+      "$0.112\\ \\text{dm}^3$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Charge = current × time in seconds. One faraday (96500 C) is the charge of one mole of electrons. The half-reaction tells how many moles of electrons are needed per mole of product.",
+      "formula": "$V=\\dfrac{It}{2F}\\times22.4$",
+      "steps": [
+       "$Q=965$ C, moles of electrons $=0.01$",
+       "Moles of $\\ce{Cl2}$ $=0.005$",
+       "$V=0.005\\times22.4=0.112\\ \\text{dm}^3$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (M)",
+     "q": "Electrolysis: Fused NaCl, cathode. The product formed is",
+     "o": [
+      "Cu",
+      "$\\ce{H2}$",
+      "Na",
+      "$\\ce{Cl2}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "At each electrode the ion or molecule that needs the least energy reacts: easiest reduction at the cathode, easiest oxidation at the anode.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Na+}$ is the only cation.",
+       "$\\ce{Na+ + e- -> Na}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (E)",
+     "q": "Electrolysis: Aqueous NaCl, cathode. The product formed is",
+     "o": [
+      "$\\ce{Cl2}$",
+      "$\\ce{H2}$",
+      "Na",
+      "Cu"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "At each electrode the ion or molecule that needs the least energy reacts: easiest reduction at the cathode, easiest oxidation at the anode.",
+      "formula": "",
+      "steps": [
+       "Water is reduced more easily than $\\ce{Na+}$.",
+       "$\\ce{2H2O + 2e- -> H2 + 2OH-}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (M)",
+     "q": "The time needed to deposit 6.35 g of Cu by a current of 5 A is (Cu = 63.5 g mol⁻¹, ion charge +2)",
+     "o": [
+      "$3860\\ \\text{s}$",
+      "$7720\\ \\text{s}$",
+      "$1930\\ \\text{s}$",
+      "$64.33\\ \\text{s}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Charge = current × time in seconds. One faraday (96500 C) is the charge of one mole of electrons. The half-reaction tells how many moles of electrons are needed per mole of product.",
+      "formula": "$t=\\dfrac{W\\,n\\,F}{M\\,I}$",
+      "steps": [
+       "Moles $=\\dfrac{6.35}{63.5}=0.1$",
+       "$Q=0.1\\times2\\times96500=19300$ C",
+       "$t=\\dfrac{19300}{5}=3860$ s"
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "MHT-CET 2020 · 12 Oct (E)",
      "q": "Which of the following statements is true for electrolytic cell?",
      "o": [
-      "Anode is negative and cathode is positive electrode",
-      "Oxidation occurs at negative electrode",
       "Oxidation occurs at positive electrode",
-      "Reduction occurs at positive electrode"
+      "Reduction occurs at positive electrode",
+      "Oxidation occurs at negative electrode",
+      "Anode is negative and cathode is positive electrode"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "Oxidation always takes place at the anode and reduction at the cathode. In a galvanic cell the anode is negative; in an electrolytic cell the anode is positive.",
       "formula": "",
@@ -854,14 +2256,352 @@
     },
     {
      "tag": "Practice (CET pattern)",
-     "q": "The charge needed to deposit 1 mol of aluminium from Al<sup>3+</sup> ions is",
+     "q": "A current of 5 A is passed for 30 min through a solution or melt containing $\\ce{Cu^2+}$ ions. The mass of metal deposited is (M = 63.5 g mol⁻¹)",
      "o": [
-      "2 F",
-      "1 F",
-      "6 F",
-      "3 F"
+      "$1.48\\ \\text{g}$",
+      "$2.96\\ \\text{g}$",
+      "$5.92\\ \\text{g}$",
+      "$0.0494\\ \\text{g}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Charge = current × time in seconds. One faraday (96500 C) is the charge of one mole of electrons. The half-reaction tells how many moles of electrons are needed per mole of product.",
+      "formula": "$W=\\dfrac{It}{96500}\\times\\dfrac Mn$",
+      "steps": [
+       "$Q=It=5\\times1800=9000$ C",
+       "Moles of electrons $=\\dfrac{9000}{96500}=0.0933$",
+       "$\\ce{Cu^2+}$ needs 2 electron(s): moles of metal $=0.0466$",
+       "Mass $=0.0466\\times63.5=2.96$ g"
+      ],
+      "trap": "Time in seconds, and divide by the charge on the ion."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A current of 2 A is passed for 1 h through a solution or melt containing $\\ce{Ag+}$ ions. The mass of metal deposited is (M = 108 g mol⁻¹)",
+     "o": [
+      "$16.1\\ \\text{g}$",
+      "$4.03\\ \\text{g}$",
+      "$0.134\\ \\text{g}$",
+      "$8.06\\ \\text{g}$"
      ],
      "a": 3,
+     "exp": {
+      "concept": "Charge = current × time in seconds. One faraday (96500 C) is the charge of one mole of electrons. The half-reaction tells how many moles of electrons are needed per mole of product.",
+      "formula": "$W=\\dfrac{It}{96500}\\times\\dfrac Mn$",
+      "steps": [
+       "$Q=It=2\\times3600=7200$ C",
+       "Moles of electrons $=\\dfrac{7200}{96500}=0.0746$",
+       "$\\ce{Ag+}$ needs 1 electron(s): moles of metal $=0.0746$",
+       "Mass $=0.0746\\times108=8.06$ g"
+      ],
+      "trap": "Time in seconds, and divide by the charge on the ion."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A current of 10 A is passed for 40 min through a solution or melt containing $\\ce{Al^3+}$ ions. The mass of metal deposited is (M = 27 g mol⁻¹)",
+     "o": [
+      "$6.72\\ \\text{g}$",
+      "$0.0373\\ \\text{g}$",
+      "$2.24\\ \\text{g}$",
+      "$0.746\\ \\text{g}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Charge = current × time in seconds. One faraday (96500 C) is the charge of one mole of electrons. The half-reaction tells how many moles of electrons are needed per mole of product.",
+      "formula": "$W=\\dfrac{It}{96500}\\times\\dfrac Mn$",
+      "steps": [
+       "$Q=It=10\\times2400=24000$ C",
+       "Moles of electrons $=\\dfrac{24000}{96500}=0.249$",
+       "$\\ce{Al^3+}$ needs 3 electron(s): moles of metal $=0.0829$",
+       "Mass $=0.0829\\times27=2.24$ g"
+      ],
+      "trap": "Time in seconds, and divide by the charge on the ion."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A current of 1.5 A is passed for 2 h through a solution or melt containing $\\ce{Ni^2+}$ ions. The mass of metal deposited is (M = 58.7 g mol⁻¹)",
+     "o": [
+      "$0.0547\\ \\text{g}$",
+      "$6.57\\ \\text{g}$",
+      "$3.28\\ \\text{g}$",
+      "$1.64\\ \\text{g}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Charge = current × time in seconds. One faraday (96500 C) is the charge of one mole of electrons. The half-reaction tells how many moles of electrons are needed per mole of product.",
+      "formula": "$W=\\dfrac{It}{96500}\\times\\dfrac Mn$",
+      "steps": [
+       "$Q=It=1.5\\times7200=10800$ C",
+       "Moles of electrons $=\\dfrac{10800}{96500}=0.112$",
+       "$\\ce{Ni^2+}$ needs 2 electron(s): moles of metal $=0.056$",
+       "Mass $=0.056\\times58.7=3.28$ g"
+      ],
+      "trap": "Time in seconds, and divide by the charge on the ion."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A current of 9.65 A is passed for 1000 s through a solution or melt containing $\\ce{Zn^2+}$ ions. The mass of metal deposited is (M = 65.4 g mol⁻¹)",
+     "o": [
+      "$6.54\\ \\text{g}$",
+      "$3.27\\ \\text{g}$",
+      "$0.0545\\ \\text{g}$",
+      "$1.64\\ \\text{g}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Charge = current × time in seconds. One faraday (96500 C) is the charge of one mole of electrons. The half-reaction tells how many moles of electrons are needed per mole of product.",
+      "formula": "$W=\\dfrac{It}{96500}\\times\\dfrac Mn$",
+      "steps": [
+       "$Q=It=9.65\\times1000=9650$ C",
+       "Moles of electrons $=\\dfrac{9650}{96500}=0.1$",
+       "$\\ce{Zn^2+}$ needs 2 electron(s): moles of metal $=0.05$",
+       "Mass $=0.05\\times65.4=3.27$ g"
+      ],
+      "trap": "Time in seconds, and divide by the charge on the ion."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The time needed to deposit 10.8 g of Ag by a current of 2 A is (Ag = 108 g mol⁻¹, ion charge +1)",
+     "o": [
+      "$80.42\\ \\text{s}$",
+      "$9650\\ \\text{s}$",
+      "$4825\\ \\text{s}$",
+      "$2412\\ \\text{s}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Charge = current × time in seconds. One faraday (96500 C) is the charge of one mole of electrons. The half-reaction tells how many moles of electrons are needed per mole of product.",
+      "formula": "$t=\\dfrac{W\\,n\\,F}{M\\,I}$",
+      "steps": [
+       "Moles $=\\dfrac{10.8}{108}=0.1$",
+       "$Q=0.1\\times1\\times96500=9650$ C",
+       "$t=\\dfrac{9650}{2}=4825$ s"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The time needed to deposit 2.7 g of Al by a current of 10 A is (Al = 27 g mol⁻¹, ion charge +3)",
+     "o": [
+      "$5790\\ \\text{s}$",
+      "$2895\\ \\text{s}$",
+      "$965\\ \\text{s}$",
+      "$48.25\\ \\text{s}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Charge = current × time in seconds. One faraday (96500 C) is the charge of one mole of electrons. The half-reaction tells how many moles of electrons are needed per mole of product.",
+      "formula": "$t=\\dfrac{W\\,n\\,F}{M\\,I}$",
+      "steps": [
+       "Moles $=\\dfrac{2.7}{27}=0.1$",
+       "$Q=0.1\\times3\\times96500=28950$ C",
+       "$t=\\dfrac{28950}{10}=2895$ s"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The time needed to deposit 5.87 g of Ni by a current of 4 A is (Ni = 58.7 g mol⁻¹, ion charge +2)",
+     "o": [
+      "$80.42\\ \\text{s}$",
+      "$2412\\ \\text{s}$",
+      "$4825\\ \\text{s}$",
+      "$9650\\ \\text{s}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Charge = current × time in seconds. One faraday (96500 C) is the charge of one mole of electrons. The half-reaction tells how many moles of electrons are needed per mole of product.",
+      "formula": "$t=\\dfrac{W\\,n\\,F}{M\\,I}$",
+      "steps": [
+       "Moles $=\\dfrac{5.87}{58.7}=0.1$",
+       "$Q=0.1\\times2\\times96500=19300$ C",
+       "$t=\\dfrac{19300}{4}=4825$ s"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The charge needed to produce 5.4 g of Al (M = 27) from $\\ce{Al^3+}$ ions is",
+     "o": [
+      "$19300\\ \\text{C}$",
+      "$1.158\\times10^{5}\\ \\text{C}$",
+      "$14475\\ \\text{C}$",
+      "$57900\\ \\text{C}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Charge = current × time in seconds. One faraday (96500 C) is the charge of one mole of electrons. The half-reaction tells how many moles of electrons are needed per mole of product.",
+      "formula": "$Q=n_e\\times96500$",
+      "steps": [
+       "Moles of Al $=\\dfrac{5.4}{27}=0.2$",
+       "Moles of electrons $=3\\times0.2=0.6$",
+       "$Q=0.6\\times96500=57900$ C"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The charge needed to produce 21.6 g of Ag (M = 108) from $\\ce{Ag^+}$ ions is",
+     "o": [
+      "$19300\\ \\text{C}$",
+      "$9650\\ \\text{C}$",
+      "$38600\\ \\text{C}$",
+      "$4825\\ \\text{C}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Charge = current × time in seconds. One faraday (96500 C) is the charge of one mole of electrons. The half-reaction tells how many moles of electrons are needed per mole of product.",
+      "formula": "$Q=n_e\\times96500$",
+      "steps": [
+       "Moles of Ag $=\\dfrac{21.6}{108}=0.2$",
+       "Moles of electrons $=1\\times0.2=0.2$",
+       "$Q=0.2\\times96500=19300$ C"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The charge needed to produce 12.7 g of Cu (M = 63.5) from $\\ce{Cu^2+}$ ions is",
+     "o": [
+      "$19300\\ \\text{C}$",
+      "$77200\\ \\text{C}$",
+      "$38600\\ \\text{C}$",
+      "$9650\\ \\text{C}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Charge = current × time in seconds. One faraday (96500 C) is the charge of one mole of electrons. The half-reaction tells how many moles of electrons are needed per mole of product.",
+      "formula": "$Q=n_e\\times96500$",
+      "steps": [
+       "Moles of Cu $=\\dfrac{12.7}{63.5}=0.2$",
+       "Moles of electrons $=2\\times0.2=0.4$",
+       "$Q=0.4\\times96500=38600$ C"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The number of faradays needed to reduce 2 mol of $\\ce{Cu^2+}$ to Cu is",
+     "o": [
+      "$4\\ \\text{F}$",
+      "$8\\ \\text{F}$",
+      "$2\\ \\text{F}$",
+      "$12\\ \\text{F}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Charge = current × time in seconds. One faraday (96500 C) is the charge of one mole of electrons. The half-reaction tells how many moles of electrons are needed per mole of product.",
+      "formula": "$\\text{charge}=\\text{moles}\\times n\\ (\\times96500\\ \\text{C})$",
+      "steps": [
+       "$\\ce{Cu^2+ + 2e- -> Cu}$",
+       "Moles of electrons $=2\\times2=4$",
+       "Charge = 4 F"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The number of faradays needed to liberate 0.5 mol of $\\ce{O2}$ from water is",
+     "o": [
+      "$0.5\\ \\text{F}$",
+      "$2\\ \\text{F}$",
+      "$4\\ \\text{F}$",
+      "$1\\ \\text{F}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Charge = current × time in seconds. One faraday (96500 C) is the charge of one mole of electrons. The half-reaction tells how many moles of electrons are needed per mole of product.",
+      "formula": "$\\text{charge}=\\text{moles}\\times n\\ (\\times96500\\ \\text{C})$",
+      "steps": [
+       "$\\ce{2H2O -> O2 + 4H+ + 4e-}$: 4 electrons per molecule.",
+       "Moles of electrons $=0.5\\times4=2$",
+       "Charge = 2 F"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Electrolysis: Fused NaCl, anode. The product formed is",
+     "o": [
+      "Na",
+      "$\\ce{H2}$",
+      "$\\ce{Cl2}$",
+      "Cu"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "At each electrode the ion or molecule that needs the least energy reacts: easiest reduction at the cathode, easiest oxidation at the anode.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Cl-}$ is the only anion.",
+       "$\\ce{2Cl- -> Cl2 + 2e-}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Electrolysis: Dilute $\\ce{H2SO4}$ with Pt, anode. The product formed is",
+     "o": [
+      "$\\ce{Cl2}$",
+      "$\\ce{H2}$",
+      "$\\ce{O2}$",
+      "Na"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "At each electrode the ion or molecule that needs the least energy reacts: easiest reduction at the cathode, easiest oxidation at the anode.",
+      "formula": "",
+      "steps": [
+       "Water is oxidised more easily than $\\ce{SO4^2-}$.",
+       "$\\ce{2H2O -> O2 + 4H+ + 4e-}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Electrolysis: Aqueous $\\ce{CuSO4}$, cathode. The product formed is",
+     "o": [
+      "$\\ce{H2}$",
+      "Cu",
+      "Na",
+      "$\\ce{O2}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "At each electrode the ion or molecule that needs the least energy reacts: easiest reduction at the cathode, easiest oxidation at the anode.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Cu^2+}$ is reduced more easily than water.",
+       "$\\ce{Cu^2+ + 2e- -> Cu}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The charge needed to deposit 1 mol of aluminium from Al<sup>3+</sup> ions is",
+     "o": [
+      "3 F",
+      "1 F",
+      "6 F",
+      "2 F"
+     ],
+     "a": 0,
      "exp": {
       "concept": "Charge = current × time in seconds. One faraday (96500 C) is the charge of one mole of electrons. The half-reaction tells how many moles of electrons are needed per mole of product.",
       "formula": "",
@@ -899,12 +2639,12 @@
      "tag": "MHT-CET 2026 · 15 May (E)",
      "q": "The main function of a salt bridge in an electrochemical cell is to:",
      "o": [
-      "Decreases the reaction rate",
       "Increase the reaction rate",
+      "Maintain electrical neutrality in half-cells",
       "Increase cell potential",
-      "Maintain electrical neutrality in half-cells"
+      "Decreases the reaction rate"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "A salt bridge is a U-tube with a saturated solution of an inert electrolyte (KCl or $\\ce{NH4NO3}$) that joins the two half-cells.",
       "formula": "",
@@ -919,12 +2659,12 @@
      "tag": "MHT-CET 2026 · 15 Apr (E)",
      "q": "Which of the following is an electrolyte in dry cell?",
      "o": [
-      "Sulphuric acid",
-      "Manganese dioxide",
       "Ammonium chloride and zinc chloride",
-      "Potassium hydroxide"
+      "Manganese dioxide",
+      "Potassium hydroxide",
+      "Sulphuric acid"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "Learn four things for each commercial cell: anode, cathode, electrolyte and whether it is rechargeable.",
       "formula": "",
@@ -939,12 +2679,12 @@
      "tag": "MHT-CET 2026 · 13 Apr (E)",
      "q": "Which of the following statements is correct regarding the cathode of electrochemical cell?",
      "o": [
+      "Oxidation occurs at the cathode",
       "Usually denoted by a negative sign",
-      "Reduction occurs at cathode",
       "Is usually made up of non conducting material.",
-      "Oxidation occurs at the cathode"
+      "Reduction occurs at cathode"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "Oxidation always takes place at the anode and reduction at the cathode. In a galvanic cell the anode is negative; in an electrolytic cell the anode is positive.",
       "formula": "",
@@ -956,13 +2696,33 @@
      }
     },
     {
+     "tag": "MHT-CET 2025 · 20 Apr (M)",
+     "q": "The reducing agent of the hydrogen–oxygen fuel cell is",
+     "o": [
+      "Lead with $\\ce{PbO2}$",
+      "38% $\\ce{H2SO4}$",
+      "Graphite with $\\ce{MnO2}$",
+      "Hydrogen gas"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Learn four things for each commercial cell: anode, cathode, electrolyte and whether it is rechargeable.",
+      "formula": "",
+      "steps": [
+       "$\\ce{2H2 + 4OH- -> 4H2O + 4e-}$",
+       "$\\ce{H2}$ loses electrons, so it is the reducing agent."
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "MHT-CET 2023 · 14 May (M)",
      "q": "Which from following is NOT true about voltaic cell?",
      "o": [
-      "The anode acts as negative electrode.",
+      "Dry cell is an example of voltaic cell.",
       "It converts electrical energy into chemical energy",
       "The cathode acts as a positive electrode.",
-      "Dry cell is an example of voltaic cell."
+      "The anode acts as negative electrode."
      ],
      "a": 1,
      "exp": {
@@ -980,11 +2740,11 @@
      "q": "Which of the following is NOT a function of salt bridge?",
      "o": [
       "Maintain electrical neutrality",
-      "Convert electrical energy to chemical energy",
       "Provide electrical contact",
+      "Convert electrical energy to chemical energy",
       "Prevent mixing of solutions"
      ],
-     "a": 1,
+     "a": 2,
      "exp": {
       "concept": "A salt bridge is a U-tube with a saturated solution of an inert electrolyte (KCl or $\\ce{NH4NO3}$) that joins the two half-cells.",
       "formula": "",
@@ -999,10 +2759,10 @@
      "tag": "MHT-CET 2021 · 21 Sep (E)",
      "q": "Which among the following statements is true for Galvanic cell?",
      "o": [
-      "The anode is positive and cathode is negative.",
+      "Electrical energy is converted into chemical energy.",
       "The anode is negative and cathode is positive.",
       "Oxidation takes place at positive electrode and reduction takes place at negative electrode.",
-      "Electrical energy is converted into chemical energy."
+      "The anode is positive and cathode is negative."
      ],
      "a": 1,
      "exp": {
@@ -1020,11 +2780,11 @@
      "q": "During the discharge of a lead storage battery, the substance formed at both electrodes is",
      "o": [
       "Pb",
-      "$\\ce{PbSO4}$",
       "$\\ce{PbO2}$",
+      "$\\ce{PbSO4}$",
       "PbO"
      ],
-     "a": 1,
+     "a": 2,
      "exp": {
       "concept": "Learn four things for each commercial cell: anode, cathode, electrolyte and whether it is rechargeable.",
       "formula": "",
@@ -1040,12 +2800,12 @@
      "tag": "Practice (CET pattern)",
      "q": "The product formed in a hydrogen–oxygen fuel cell is",
      "o": [
-      "ozone",
-      "potassium hydride",
       "water",
-      "hydrogen peroxide"
+      "hydrogen peroxide",
+      "potassium hydride",
+      "ozone"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "A fuel cell converts the energy of combustion of a fuel directly into electricity.",
       "formula": "",
@@ -1058,14 +2818,134 @@
     },
     {
      "tag": "Practice (CET pattern)",
+     "q": "The anode of a dry cell is",
+     "o": [
+      "Graphite with $\\ce{MnO2}$",
+      "Zinc",
+      "Hot aqueous KOH",
+      "38% $\\ce{H2SO4}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Learn four things for each commercial cell: anode, cathode, electrolyte and whether it is rechargeable.",
+      "formula": "",
+      "steps": [
+       "The zinc container is oxidised.",
+       "$\\ce{Zn -> Zn^2+ + 2e-}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The cathode of a dry cell is",
+     "o": [
+      "Graphite with $\\ce{MnO2}$",
+      "38% $\\ce{H2SO4}$",
+      "Hydrogen gas",
+      "Lead with $\\ce{PbO2}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Learn four things for each commercial cell: anode, cathode, electrolyte and whether it is rechargeable.",
+      "formula": "",
+      "steps": [
+       "Graphite rod is surrounded by $\\ce{MnO2}$.",
+       "$\\ce{MnO2}$ is reduced here."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The electrolyte of a lead storage battery is",
+     "o": [
+      "Hydrogen gas",
+      "38% $\\ce{H2SO4}$",
+      "Graphite with $\\ce{MnO2}$",
+      "Lead with $\\ce{PbO2}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Learn four things for each commercial cell: anode, cathode, electrolyte and whether it is rechargeable.",
+      "formula": "",
+      "steps": [
+       "Sulphuric acid takes part in both electrode reactions.",
+       "It is about 38% by mass."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The cathode of a charged lead storage battery is",
+     "o": [
+      "Graphite with $\\ce{MnO2}$",
+      "Lead with $\\ce{PbO2}$",
+      "Hot aqueous KOH",
+      "Cadmium"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Learn four things for each commercial cell: anode, cathode, electrolyte and whether it is rechargeable.",
+      "formula": "",
+      "steps": [
+       "$\\ce{PbO2 + 4H+ + SO4^2- + 2e- -> PbSO4 + 2H2O}$",
+       "$\\ce{PbO2}$ is reduced, so it is the cathode."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The anode of a nickel–cadmium cell is",
+     "o": [
+      "Lead with $\\ce{PbO2}$",
+      "Cadmium",
+      "Zinc",
+      "38% $\\ce{H2SO4}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Learn four things for each commercial cell: anode, cathode, electrolyte and whether it is rechargeable.",
+      "formula": "",
+      "steps": [
+       "Cadmium is oxidised.",
+       "$\\ce{Cd + 2OH- -> Cd(OH)2 + 2e-}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The electrolyte of the hydrogen–oxygen fuel cell is",
+     "o": [
+      "Lead with $\\ce{PbO2}$",
+      "Graphite with $\\ce{MnO2}$",
+      "Hydrogen gas",
+      "Hot aqueous KOH"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Learn four things for each commercial cell: anode, cathode, electrolyte and whether it is rechargeable.",
+      "formula": "",
+      "steps": [
+       "KOH supplies $\\ce{OH-}$ ions.",
+       "$\\ce{H2}$ is oxidised in this alkaline medium."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
      "q": "In a working Daniell cell, electrons flow",
      "o": [
+      "through the salt bridge from zinc to copper",
       "in both directions alternately",
       "from the copper electrode to the zinc electrode through the external wire",
-      "from the zinc electrode to the copper electrode through the external wire",
-      "through the salt bridge from zinc to copper"
+      "from the zinc electrode to the copper electrode through the external wire"
      ],
-     "a": 2,
+     "a": 3,
      "exp": {
       "concept": "Oxidation always takes place at the anode and reduction at the cathode. In a galvanic cell the anode is negative; in an electrolytic cell the anode is positive.",
       "formula": "",
@@ -1107,12 +2987,12 @@
      "tag": "MHT-CET 2026 · 18 Apr (E)",
      "q": "Standard reduction potentials: Zn = −0.76 V, Ni = −0.23 V, Fe = −0.44 V. The reaction $\\ce{X + Y^2+ -> X^2+ + Y}$ is spontaneous when",
      "o": [
-      "X = Zn, Y = Ni",
-      "X = Ni, Y = Fe",
       "X = Ni, Y = Zn",
-      "X = Fe, Y = Zn"
+      "X = Fe, Y = Zn",
+      "X = Zn, Y = Ni",
+      "X = Ni, Y = Fe"
      ],
-     "a": 0,
+     "a": 2,
      "exp": {
       "concept": "The metal with the lower (more negative) reduction potential is oxidised and can displace the metal with the higher reduction potential. The cell reaction is spontaneous if $E^\\circ_{cell}$ is positive.",
       "formula": "$E^\\circ_{cell}=E^\\circ_Y-E^\\circ_X>0$",
@@ -1128,12 +3008,12 @@
      "tag": "MHT-CET 2026 · 18 Apr (E)",
      "q": "Standard reduction potentials: A = +2.5 V, B = +3.0 V, C = −2.0 V, D = −1.5 V. Which pair gives the cell of maximum emf?",
      "o": [
+      "B and C",
       "A and C",
-      "A and D",
       "B and D",
-      "B and C"
+      "A and D"
      ],
-     "a": 3,
+     "a": 0,
      "exp": {
       "concept": "Cell potential = reduction potential of the cathode − reduction potential of the anode. In cell notation the anode (oxidation) is on the left and the cathode (reduction) on the right.",
       "formula": "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$",
@@ -1149,12 +3029,12 @@
      "tag": "MHT-CET 2026 · 17 Apr (E)",
      "q": "Standard reduction potentials: Al −1.66, Fe −0.44, Cu +0.34, Ag +0.79 V. Which reaction is non-spontaneous?",
      "o": [
-      "$\\ce{Fe + Cu^2+ -> Fe^2+ + Cu}$",
-      "$\\ce{Cu + Fe^2+ -> Cu^2+ + Fe}$",
       "$\\ce{2Al + 3Cu^2+ -> 2Al^3+ + 3Cu}$",
-      "$\\ce{Cu + 2Ag+ -> Cu^2+ + 2Ag}$"
+      "$\\ce{Cu + 2Ag+ -> Cu^2+ + 2Ag}$",
+      "$\\ce{Cu + Fe^2+ -> Cu^2+ + Fe}$",
+      "$\\ce{Fe + Cu^2+ -> Fe^2+ + Cu}$"
      ],
-     "a": 1,
+     "a": 2,
      "exp": {
       "concept": "The metal with the lower (more negative) reduction potential is oxidised and can displace the metal with the higher reduction potential. The cell reaction is spontaneous if $E^\\circ_{cell}$ is positive.",
       "formula": "$E^\\circ_{cell}=E^\\circ(\\text{reduced})-E^\\circ(\\text{oxidised})$",
@@ -1169,12 +3049,12 @@
      "tag": "MHT-CET 2026 · 12 May (M)",
      "q": "If $E^\\circ$($\\ce{Ag+}$/Ag) = 0.79 V, the standard potential for $\\ce{2Ag -> 2Ag+ + 2e-}$ is",
      "o": [
-      "+0.79 V",
       "−0.79 V",
-      "−1.58 V",
-      "+1.58 V"
+      "+0.79 V",
+      "+1.58 V",
+      "−1.58 V"
      ],
-     "a": 1,
+     "a": 0,
      "exp": {
       "concept": "The value for oxidation is the same number as for reduction but with the opposite sign. Electrode potential is intensive, so multiplying the equation does not change it.",
       "formula": "",
@@ -1190,12 +3070,12 @@
      "tag": "MHT-CET 2026 · 20 May (M)",
      "q": "The standard emf of the cell made of Zn | $\\ce{Zn^2+}$ (−0.76 V) and $\\ce{Cu^2+}$ | Cu (0.34 V) is",
      "o": [
-      "+1.10 V",
-      "-0.42 V",
       "-1.10 V",
-      "+0.42 V"
+      "+0.42 V",
+      "-0.42 V",
+      "+1.10 V"
      ],
-     "a": 0,
+     "a": 3,
      "exp": {
       "concept": "Cell potential = reduction potential of the cathode − reduction potential of the anode. In cell notation the anode (oxidation) is on the left and the cathode (reduction) on the right.",
       "formula": "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$",
@@ -1211,12 +3091,12 @@
      "tag": "MHT-CET 2026 · 14 May (M)",
      "q": "$E^\\circ$($\\ce{Zn^2+}$/Zn) = −0.763 V. The standard potential of $\\ce{Zn + 2H+(1 M) -> Zn^2+(1 M) + H2(1 atm)}$ is",
      "o": [
-      "-0.763 V",
       "+0.382 V",
+      "+0.763 V",
       "+1.526 V",
-      "+0.763 V"
+      "-0.763 V"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "Cell potential = reduction potential of the cathode − reduction potential of the anode. In cell notation the anode (oxidation) is on the left and the cathode (reduction) on the right.",
       "formula": "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$",
@@ -1233,11 +3113,11 @@
      "q": "For Pb | $\\ce{Pb^2+}$ || $\\ce{Ag+}$ | Ag at 298 K, $E^\\circ$(Pb) = −0.126 V and $E^\\circ$(Ag) = +0.799 V. $E^\\circ_{cell}$ is",
      "o": [
       "+1.724 V",
+      "+0.925 V",
       "-0.925 V",
-      "+0.673 V",
-      "+0.925 V"
+      "+0.673 V"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "Cell potential = reduction potential of the cathode − reduction potential of the anode. In cell notation the anode (oxidation) is on the left and the cathode (reduction) on the right.",
       "formula": "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$",
@@ -1253,12 +3133,12 @@
      "tag": "MHT-CET 2026 · 13 May (M)",
      "q": "For Ni | $\\ce{Ni^2+}$ || $\\ce{Cu^2+}$ | Cu, $E^\\circ_{cell}=0.59$ V and $E^\\circ$(Cu) = 0.34 V. $E^\\circ$ of nickel is",
      "o": [
+      "-0.93 V",
       "+0.25 V",
       "-0.25 V",
-      "+0.93 V",
-      "-0.93 V"
+      "+0.93 V"
      ],
-     "a": 1,
+     "a": 2,
      "exp": {
       "concept": "Cell potential = reduction potential of the cathode − reduction potential of the anode. In cell notation the anode (oxidation) is on the left and the cathode (reduction) on the right.",
       "formula": "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$",
@@ -1275,11 +3155,11 @@
      "q": "For Al | $\\ce{Al^3+}$(1 M) || $\\ce{Pb^2+}$(1 M) | Pb, $E^\\circ_{cell}=1.5$ V and $E^\\circ$(Pb) = −0.14 V. $E^\\circ$ of aluminium is",
      "o": [
       "+1.36 V",
-      "-1.64 V",
       "-1.36 V",
+      "-1.64 V",
       "+1.64 V"
      ],
-     "a": 1,
+     "a": 2,
      "exp": {
       "concept": "Cell potential = reduction potential of the cathode − reduction potential of the anode. In cell notation the anode (oxidation) is on the left and the cathode (reduction) on the right.",
       "formula": "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$",
@@ -1295,12 +3175,12 @@
      "tag": "MHT-CET 2026 · 17 Apr (M)",
      "q": "For Cu | $\\ce{Cu^2+}$(1 M) || $\\ce{Ag+}$(1 M) | Ag, emf = 0.463 V and $E^\\circ$(Cu) = 0.337 V. $E^\\circ$ of silver is",
      "o": [
-      "-0.126 V",
-      "+0.126 V",
+      "+0.80 V",
       "-0.80 V",
-      "+0.80 V"
+      "-0.126 V",
+      "+0.126 V"
      ],
-     "a": 3,
+     "a": 0,
      "exp": {
       "concept": "Cell potential = reduction potential of the cathode − reduction potential of the anode. In cell notation the anode (oxidation) is on the left and the cathode (reduction) on the right.",
       "formula": "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$",
@@ -1317,9 +3197,9 @@
      "q": "If a galvanized iron sheet is scratched and the iron surface is exposed to the atmosphere, the iron does not undergo corrosion. This is because:",
      "o": [
       "Iron has a higher reduction potential than zinc, making iron the cathode.",
-      "Electrons flow from the iron to the zinc to prevent oxidation.",
+      "Zinc has a lower oxidation potential than iron, acting as a sacrificial anode.",
       "Zinc forms a protective oxide layer that covers the scratch.",
-      "Zinc has a lower oxidation potential than iron, acting as a sacrificial anode."
+      "Electrons flow from the iron to the zinc to prevent oxidation."
      ],
      "a": 0,
      "exp": {
@@ -1336,12 +3216,12 @@
      "tag": "MHT-CET 2025 · 25 Apr (E)",
      "q": "Standard reduction potentials: Mg −2.37, Ag +0.79, Zn −0.76, Cu +0.34 V. Which reaction is spontaneous?",
      "o": [
+      "$\\ce{Zn + Mg^2+ -> Zn^2+ + Mg}$",
       "$\\ce{Zn + Cu^2+ -> Zn^2+ + Cu}$",
       "$\\ce{2Ag + Cu^2+ -> 2Ag+ + Cu}$",
-      "$\\ce{Zn + Mg^2+ -> Zn^2+ + Mg}$",
       "$\\ce{Cu + Zn^2+ -> Cu^2+ + Zn}$"
      ],
-     "a": 0,
+     "a": 1,
      "exp": {
       "concept": "The metal with the lower (more negative) reduction potential is oxidised and can displace the metal with the higher reduction potential. The cell reaction is spontaneous if $E^\\circ_{cell}$ is positive.",
       "formula": "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$",
@@ -1357,12 +3237,12 @@
      "tag": "MHT-CET 2025 · 23 Apr (M)",
      "q": "If $E^\\circ$($\\ce{Cu^2+}$/Cu) = 0.34 V, the standard potential for $\\ce{2Cu -> 2Cu^2+ + 4e-}$ is",
      "o": [
-      "+0.34 V",
-      "−0.34 V",
       "−0.68 V",
-      "+0.68 V"
+      "+0.34 V",
+      "+0.68 V",
+      "−0.34 V"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "The value for oxidation is the same number as for reduction but with the opposite sign. Electrode potential is intensive, so multiplying the equation does not change it.",
       "formula": "",
@@ -1378,11 +3258,11 @@
      "q": "Reduction potentials of Fe and Sn electrodes are −0.44 V and −0.14 V. The standard emf of the cell made from them is",
      "o": [
       "+0.58 V",
-      "+0.30 V",
+      "-0.58 V",
       "-0.30 V",
-      "-0.58 V"
+      "+0.30 V"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "Cell potential = reduction potential of the cathode − reduction potential of the anode. In cell notation the anode (oxidation) is on the left and the cathode (reduction) on the right.",
       "formula": "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$",
@@ -1399,11 +3279,11 @@
      "q": "$E^\\circ$ of Ni and Al are −0.25 V and −1.66 V. The standard emf for $\\ce{2Al + 3Ni^2+ -> 2Al^3+ + 3Ni}$ is",
      "o": [
       "+1.91 V",
-      "+1.41 V",
       "+2.57 V",
+      "+1.41 V",
       "-1.41 V"
      ],
-     "a": 1,
+     "a": 2,
      "exp": {
       "concept": "Cell potential = reduction potential of the cathode − reduction potential of the anode. In cell notation the anode (oxidation) is on the left and the cathode (reduction) on the right.",
       "formula": "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$",
@@ -1416,13 +3296,428 @@
      }
     },
     {
+     "tag": "MHT-CET 2024 · 10 May (E)",
+     "q": "For Al | $\\ce{Al^3+}$(1 M) || $\\ce{H+}$(1 M) | $\\ce{H2}$(1 atm), Pt, $E^\\circ$(Al) = −1.66 V. The emf is",
+     "o": [
+      "+0.83 V",
+      "+1.66 V",
+      "-1.66 V",
+      "+0.553 V"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Cell potential = reduction potential of the cathode − reduction potential of the anode. In cell notation the anode (oxidation) is on the left and the cathode (reduction) on the right.",
+      "formula": "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$",
+      "steps": [
+       "Anode (oxidation): Al, $E^\\circ=-1.66$ V",
+       "Cathode (reduction): hydrogen electrode, $E^\\circ=+0.00$ V",
+       "$E^\\circ_{cell}=+0.00-(-1.66)=+1.66$ V"
+      ],
+      "trap": "Use the values with their signs. Minus a negative number becomes plus."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (M)",
+     "q": "$E^\\circ_{cell}$ of Cu | $\\ce{Cu^2+}$ || $\\ce{Ag+}$ | Ag is 0.647 V and $E^\\circ$(Cu) = 0.153 V. $E^\\circ$ of silver is",
+     "o": [
+      "+0.494 V",
+      "-0.80 V",
+      "+0.80 V",
+      "-0.494 V"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Cell potential = reduction potential of the cathode − reduction potential of the anode. In cell notation the anode (oxidation) is on the left and the cathode (reduction) on the right.",
+      "formula": "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$",
+      "steps": [
+       "Ag is on the right, so it is the cathode.",
+       "$E^\\circ_{cathode}=E^\\circ_{cell}+E^\\circ_{anode}$",
+       "$=+0.647+(+0.153)=+0.80$ V"
+      ],
+      "trap": "Use the values with their signs. Minus a negative number becomes plus."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (M)",
+     "q": "$E^\\circ_{cell}$ of Zn | $\\ce{Zn^2+}$(1 M) || saturated calomel electrode is 1.007 V. If $E^\\circ$(calomel) = 0.242 V, $E^\\circ$(Zn) is",
+     "o": [
+      "-0.765 V",
+      "+1.249 V",
+      "+0.765 V",
+      "-1.249 V"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Cell potential = reduction potential of the cathode − reduction potential of the anode. In cell notation the anode (oxidation) is on the left and the cathode (reduction) on the right.",
+      "formula": "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$",
+      "steps": [
+       "Zn is on the left, so it is the anode.",
+       "$E^\\circ_{anode}=E^\\circ_{cathode}-E^\\circ_{cell}$",
+       "$=+0.242-(+1.007)=-0.765$ V"
+      ],
+      "trap": "Use the values with their signs. Minus a negative number becomes plus."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (E)",
+     "q": "$E^\\circ$: $\\ce{Ag+}$ 0.80, $\\ce{Cu^2+}$ 0.337, $\\ce{Sn^2+}$ −0.136, $\\ce{Cd^2+}$ −0.403 V. The order in which the metals are deposited at a cathode is",
+     "o": [
+      "Ag, Sn, Cu, Cd",
+      "Cd, Sn, Cu, Ag",
+      "Cu, Ag, Sn, Cd",
+      "Ag, Cu, Sn, Cd"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "The ion with the highest reduction potential is reduced first.",
+      "formula": "",
+      "steps": [
+       "Arrange from high to low: 0.80 (Ag), 0.337 (Cu), −0.136 (Sn), −0.403 (Cd).",
+       "So Ag is deposited first and Cd last."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (E)",
+     "q": "For Cd | $\\ce{Cd^2+}$(1 M) || $\\ce{Ag+}$(1 M) | Ag, $E^\\circ$(Cd) = −0.403 V and $E^\\circ$(Ag) = +0.799 V. $E^\\circ_{cell}$ is",
+     "o": [
+      "-1.202 V",
+      "+0.396 V",
+      "+0.601 V",
+      "+1.202 V"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Cell potential = reduction potential of the cathode − reduction potential of the anode. In cell notation the anode (oxidation) is on the left and the cathode (reduction) on the right.",
+      "formula": "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$",
+      "steps": [
+       "Anode (oxidation): Cd, $E^\\circ=-0.403$ V",
+       "Cathode (reduction): Ag, $E^\\circ=+0.799$ V",
+       "$E^\\circ_{cell}=+0.799-(-0.403)=+1.202$ V"
+      ],
+      "trap": "Use the values with their signs. Minus a negative number becomes plus."
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (E)",
+     "q": "For Zn | $\\ce{Zn^2+}$(1 M) || $\\ce{Pb^2+}$(1 M) | Pb, $E^\\circ$(Zn) = −0.763 V and $E^\\circ$(Pb) = −0.126 V. $E^\\circ_{cell}$ is",
+     "o": [
+      "-0.889 V",
+      "+0.889 V",
+      "-0.637 V",
+      "+0.637 V"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Cell potential = reduction potential of the cathode − reduction potential of the anode. In cell notation the anode (oxidation) is on the left and the cathode (reduction) on the right.",
+      "formula": "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$",
+      "steps": [
+       "Anode (oxidation): Zn, $E^\\circ=-0.763$ V",
+       "Cathode (reduction): Pb, $E^\\circ=-0.126$ V",
+       "$E^\\circ_{cell}=-0.126-(-0.763)=+0.637$ V"
+      ],
+      "trap": "Use the values with their signs. Minus a negative number becomes plus."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$E^\\circ$ of Zn is -0.76 V and of Ag is +0.80 V. The standard emf of the cell with Zn as anode and Ag as cathode is",
+     "o": [
+      "-1.56 V",
+      "+0.78 V",
+      "+1.56 V",
+      "+0.04 V"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Cell potential = reduction potential of the cathode − reduction potential of the anode. In cell notation the anode (oxidation) is on the left and the cathode (reduction) on the right.",
+      "formula": "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$",
+      "steps": [
+       "Anode (oxidation): Zn, $E^\\circ=-0.76$ V",
+       "Cathode (reduction): Ag, $E^\\circ=+0.80$ V",
+       "$E^\\circ_{cell}=+0.80-(-0.76)=+1.56$ V"
+      ],
+      "trap": "Use the values with their signs. Minus a negative number becomes plus."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$E^\\circ$ of Mg is -2.37 V and of Cu is +0.34 V. The standard emf of the cell with Mg as anode and Cu as cathode is",
+     "o": [
+      "-2.71 V",
+      "+1.35 V",
+      "+2.71 V",
+      "-2.03 V"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Cell potential = reduction potential of the cathode − reduction potential of the anode. In cell notation the anode (oxidation) is on the left and the cathode (reduction) on the right.",
+      "formula": "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$",
+      "steps": [
+       "Anode (oxidation): Mg, $E^\\circ=-2.37$ V",
+       "Cathode (reduction): Cu, $E^\\circ=+0.34$ V",
+       "$E^\\circ_{cell}=+0.34-(-2.37)=+2.71$ V"
+      ],
+      "trap": "Use the values with their signs. Minus a negative number becomes plus."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$E^\\circ$ of Fe is -0.44 V and of Cu is +0.34 V. The standard emf of the cell with Fe as anode and Cu as cathode is",
+     "o": [
+      "+0.39 V",
+      "-0.10 V",
+      "-0.78 V",
+      "+0.78 V"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Cell potential = reduction potential of the cathode − reduction potential of the anode. In cell notation the anode (oxidation) is on the left and the cathode (reduction) on the right.",
+      "formula": "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$",
+      "steps": [
+       "Anode (oxidation): Fe, $E^\\circ=-0.44$ V",
+       "Cathode (reduction): Cu, $E^\\circ=+0.34$ V",
+       "$E^\\circ_{cell}=+0.34-(-0.44)=+0.78$ V"
+      ],
+      "trap": "Use the values with their signs. Minus a negative number becomes plus."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$E^\\circ$ of Al is -1.66 V and of Ag is +0.80 V. The standard emf of the cell with Al as anode and Ag as cathode is",
+     "o": [
+      "-2.46 V",
+      "-0.86 V",
+      "+2.46 V",
+      "+1.23 V"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Cell potential = reduction potential of the cathode − reduction potential of the anode. In cell notation the anode (oxidation) is on the left and the cathode (reduction) on the right.",
+      "formula": "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$",
+      "steps": [
+       "Anode (oxidation): Al, $E^\\circ=-1.66$ V",
+       "Cathode (reduction): Ag, $E^\\circ=+0.80$ V",
+       "$E^\\circ_{cell}=+0.80-(-1.66)=+2.46$ V"
+      ],
+      "trap": "Use the values with their signs. Minus a negative number becomes plus."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$E^\\circ$ of Ni is -0.25 V and of Ag is +0.80 V. The standard emf of the cell with Ni as anode and Ag as cathode is",
+     "o": [
+      "+0.53 V",
+      "+1.05 V",
+      "+0.55 V",
+      "-1.05 V"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Cell potential = reduction potential of the cathode − reduction potential of the anode. In cell notation the anode (oxidation) is on the left and the cathode (reduction) on the right.",
+      "formula": "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$",
+      "steps": [
+       "Anode (oxidation): Ni, $E^\\circ=-0.25$ V",
+       "Cathode (reduction): Ag, $E^\\circ=+0.80$ V",
+       "$E^\\circ_{cell}=+0.80-(-0.25)=+1.05$ V"
+      ],
+      "trap": "Use the values with their signs. Minus a negative number becomes plus."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$E^\\circ$ of Zn is -0.76 V and of Ni is -0.25 V. The standard emf of the cell with Zn as anode and Ni as cathode is",
+     "o": [
+      "-0.51 V",
+      "+0.51 V",
+      "+0.26 V",
+      "-1.01 V"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Cell potential = reduction potential of the cathode − reduction potential of the anode. In cell notation the anode (oxidation) is on the left and the cathode (reduction) on the right.",
+      "formula": "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$",
+      "steps": [
+       "Anode (oxidation): Zn, $E^\\circ=-0.76$ V",
+       "Cathode (reduction): Ni, $E^\\circ=-0.25$ V",
+       "$E^\\circ_{cell}=-0.25-(-0.76)=+0.51$ V"
+      ],
+      "trap": "Use the values with their signs. Minus a negative number becomes plus."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$E^\\circ$ of Sn is -0.14 V and of Cu is +0.34 V. The standard emf of the cell with Sn as anode and Cu as cathode is",
+     "o": [
+      "+0.48 V",
+      "-0.48 V",
+      "+0.24 V",
+      "+0.20 V"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Cell potential = reduction potential of the cathode − reduction potential of the anode. In cell notation the anode (oxidation) is on the left and the cathode (reduction) on the right.",
+      "formula": "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$",
+      "steps": [
+       "Anode (oxidation): Sn, $E^\\circ=-0.14$ V",
+       "Cathode (reduction): Cu, $E^\\circ=+0.34$ V",
+       "$E^\\circ_{cell}=+0.34-(-0.14)=+0.48$ V"
+      ],
+      "trap": "Use the values with their signs. Minus a negative number becomes plus."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$E^\\circ$ of Cd is -0.40 V and of Cu is +0.34 V. The standard emf of the cell with Cd as anode and Cu as cathode is",
+     "o": [
+      "+0.37 V",
+      "+0.74 V",
+      "-0.74 V",
+      "-0.06 V"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Cell potential = reduction potential of the cathode − reduction potential of the anode. In cell notation the anode (oxidation) is on the left and the cathode (reduction) on the right.",
+      "formula": "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$",
+      "steps": [
+       "Anode (oxidation): Cd, $E^\\circ=-0.40$ V",
+       "Cathode (reduction): Cu, $E^\\circ=+0.34$ V",
+       "$E^\\circ_{cell}=+0.34-(-0.40)=+0.74$ V"
+      ],
+      "trap": "Use the values with their signs. Minus a negative number becomes plus."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$E^\\circ$ of Mg is -2.37 V and of Zn is -0.76 V. The standard emf of the cell with Mg as anode and Zn as cathode is",
+     "o": [
+      "-3.13 V",
+      "+0.81 V",
+      "-1.61 V",
+      "+1.61 V"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Cell potential = reduction potential of the cathode − reduction potential of the anode. In cell notation the anode (oxidation) is on the left and the cathode (reduction) on the right.",
+      "formula": "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$",
+      "steps": [
+       "Anode (oxidation): Mg, $E^\\circ=-2.37$ V",
+       "Cathode (reduction): Zn, $E^\\circ=-0.76$ V",
+       "$E^\\circ_{cell}=-0.76-(-2.37)=+1.61$ V"
+      ],
+      "trap": "Use the values with their signs. Minus a negative number becomes plus."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$E^\\circ$ of Fe is -0.44 V and of Sn is -0.14 V. The standard emf of the cell with Fe as anode and Sn as cathode is",
+     "o": [
+      "+0.30 V",
+      "-0.30 V",
+      "-0.58 V",
+      "+0.15 V"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Cell potential = reduction potential of the cathode − reduction potential of the anode. In cell notation the anode (oxidation) is on the left and the cathode (reduction) on the right.",
+      "formula": "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$",
+      "steps": [
+       "Anode (oxidation): Fe, $E^\\circ=-0.44$ V",
+       "Cathode (reduction): Sn, $E^\\circ=-0.14$ V",
+       "$E^\\circ_{cell}=-0.14-(-0.44)=+0.30$ V"
+      ],
+      "trap": "Use the values with their signs. Minus a negative number becomes plus."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Standard reduction potentials: Mg -2.37 V, Zn -0.76 V, Cu +0.34 V, Ag +0.80 V. The strongest reducing agent is",
+     "o": [
+      "Mg",
+      "Zn",
+      "Cu",
+      "Ag"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A reducing agent is itself oxidised. The lower the reduction potential, the more easily the metal is oxidised.",
+      "formula": "",
+      "steps": [
+       "Arrange from low to high: Mg < Zn < Cu < Ag.",
+       "Lowest potential: Mg, so it is the strongest reducing agent."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Standard reduction potentials: Al -1.66 V, Fe -0.44 V, Ni -0.25 V, Cu +0.34 V. The strongest reducing agent is",
+     "o": [
+      "Fe",
+      "Ni",
+      "Al",
+      "Cu"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A reducing agent is itself oxidised. The lower the reduction potential, the more easily the metal is oxidised.",
+      "formula": "",
+      "steps": [
+       "Arrange from low to high: Al < Fe < Ni < Cu.",
+       "Lowest potential: Al, so it is the strongest reducing agent."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Standard reduction potentials: Zn -0.76 V, Sn -0.14 V, Cu +0.34 V, Ag +0.80 V. The weakest reducing agent is",
+     "o": [
+      "Ag",
+      "Cu",
+      "Sn",
+      "Zn"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A reducing agent is itself oxidised. The lower the reduction potential, the more easily the metal is oxidised.",
+      "formula": "",
+      "steps": [
+       "Arrange from low to high: Zn < Sn < Cu < Ag.",
+       "Highest potential: Ag, so it is the weakest reducing agent."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Standard reduction potentials: Mg -2.37 V, Al -1.66 V, Fe -0.44 V, Ni -0.25 V. The weakest reducing agent is",
+     "o": [
+      "Mg",
+      "Al",
+      "Fe",
+      "Ni"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A reducing agent is itself oxidised. The lower the reduction potential, the more easily the metal is oxidised.",
+      "formula": "",
+      "steps": [
+       "Arrange from low to high: Mg < Al < Fe < Ni.",
+       "Highest potential: Ni, so it is the weakest reducing agent."
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "Practice (CET pattern)",
      "q": "For the Daniell cell Zn | Zn<sup>2+</sup> || Cu<sup>2+</sup> | Cu, $E^\\circ_{\\text{Zn}^{2+}/\\text{Zn}} = -0.76$ V and $E^\\circ_{\\text{Cu}^{2+}/\\text{Cu}} = +0.34$ V. $E^\\circ_{cell}$ is",
      "o": [
       "1.10 V",
-      "−0.42 V",
       "−1.10 V",
-      "0.42 V"
+      "0.42 V",
+      "−0.42 V"
      ],
      "a": 0,
      "exp": {
@@ -1470,12 +3765,12 @@
      "tag": "MHT-CET 2026 · 19 May (E)",
      "q": "For Ni | $\\ce{Ni^2+}$(1 M) || $\\ce{Cu^2+}$(1 M) | Cu at 298 K, the ion concentration in the anode compartment is doubled. The emf",
      "o": [
-      "increases by 0.0089 V",
       "does not change",
-      "decreases by 0.0089 V",
-      "decreases by 0.0178 V"
+      "increases by 0.0089 V",
+      "decreases by 0.0178 V",
+      "decreases by 0.0089 V"
      ],
-     "a": 2,
+     "a": 3,
      "exp": {
       "concept": "The Nernst equation corrects the standard potential for concentration. Put products over reactants inside the log; pure solids and liquids are taken as 1.",
       "formula": "$E=E^\\circ-\\dfrac{0.0592}{2}\\log\\dfrac{[\\text{Ni}^{2+}]}{[\\text{Cu}^{2+}]}$",
@@ -1491,12 +3786,12 @@
      "tag": "MHT-CET 2026 · 13 May (E)",
      "q": "$E^\\circ$($\\ce{Mg^2+}$/Mg) = -2.36 V. The electrode potential when [Mg²⁺] = 0.01 M at 298 K is",
      "o": [
+      "+2.4192 V",
       "-2.4192 V",
       "-2.3600 V",
-      "+2.4192 V",
       "-2.3008 V"
      ],
-     "a": 0,
+     "a": 1,
      "exp": {
       "concept": "The Nernst equation corrects the standard potential for concentration. Put products over reactants inside the log; pure solids and liquids are taken as 1.",
       "formula": "$E_{red}=E^\\circ+\\dfrac{0.0592}{n}\\log[\\text{M}^{n+}]$",
@@ -1512,12 +3807,12 @@
      "tag": "MHT-CET 2026 · 20 Apr (E)",
      "q": "$E^\\circ$($\\ce{Sn^2+}$/Sn) = -0.136 V. The electrode potential when [Sn²⁺] = 0.01 M at 298 K is",
      "o": [
-      "-0.1952 V",
-      "-0.1360 V",
       "-0.0768 V",
-      "+0.1952 V"
+      "-0.1952 V",
+      "+0.1952 V",
+      "-0.1360 V"
      ],
-     "a": 0,
+     "a": 1,
      "exp": {
       "concept": "The Nernst equation corrects the standard potential for concentration. Put products over reactants inside the log; pure solids and liquids are taken as 1.",
       "formula": "$E_{red}=E^\\circ+\\dfrac{0.0592}{n}\\log[\\text{M}^{n+}]$",
@@ -1533,10 +3828,10 @@
      "tag": "MHT-CET 2026 · 11 Apr (E)",
      "q": "$E^\\circ$($\\ce{Cu^2+}$/Cu) = +0.34 V. The electrode potential when [Cu²⁺] = 0.1 M at 298 K is",
      "o": [
-      "-0.3104 V",
+      "+0.3400 V",
       "+0.3696 V",
       "+0.3104 V",
-      "+0.3400 V"
+      "-0.3104 V"
      ],
      "a": 2,
      "exp": {
@@ -1555,11 +3850,11 @@
      "q": "For $\\ce{X + Y^2+ -> X^2+ + Y}$, $E^\\circ_{cell}=0.0296$ V at 298 K. The equilibrium constant is",
      "o": [
       "$2$",
+      "$100$",
       "$1$",
-      "$10$",
-      "$100$"
+      "$10$"
      ],
-     "a": 2,
+     "a": 3,
      "exp": {
       "concept": "Electrical work equals the decrease in Gibbs energy: $\\Delta G^\\circ=-nFE^\\circ_{cell}$. The same $E^\\circ$ also gives the equilibrium constant.",
       "formula": "$\\log K=\\dfrac{nE^\\circ}{0.0592}$",
@@ -1575,12 +3870,12 @@
      "tag": "MHT-CET 2025 · 23 Apr (E)",
      "q": "For Cd | $\\ce{Cd^2+}$(1 M) || $\\ce{Cu^2+}$(1 M) | Cu, $E^\\circ=0.74$ V. If both concentrations are made 10 times smaller, the emf is",
      "o": [
-      "0.77 V",
       "0.70 V",
-      "0.68 V",
-      "0.74 V"
+      "0.74 V",
+      "0.77 V",
+      "0.68 V"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "The Nernst equation corrects the standard potential for concentration. Put products over reactants inside the log; pure solids and liquids are taken as 1.",
       "formula": "$E=E^\\circ-\\dfrac{0.0592}{2}\\log\\dfrac{[\\text{Cd}^{2+}]}{[\\text{Cu}^{2+}]}$",
@@ -1596,12 +3891,12 @@
      "tag": "MHT-CET 2025 · 23 Apr (M)",
      "q": "For $\\ce{Zn + Cu^2+(0.1 M) -> Zn^2+(0.1 M) + Cu}$, $E^\\circ_{cell}=1.1$ V. $E_{cell}$ at 298 K is",
      "o": [
-      "1.10 V",
       "1.13 V",
-      "1.07 V",
-      "1.04 V"
+      "1.10 V",
+      "1.04 V",
+      "1.07 V"
      ],
-     "a": 0,
+     "a": 1,
      "exp": {
       "concept": "The Nernst equation corrects the standard potential for concentration. Put products over reactants inside the log; pure solids and liquids are taken as 1.",
       "formula": "$E=E^\\circ-\\dfrac{0.0592}{2}\\log\\dfrac{[\\text{Zn}^{2+}]}{[\\text{Cu}^{2+}]}$",
@@ -1617,9 +3912,9 @@
      "q": "For Zn | $\\ce{Zn^2+}$(1 M) || $\\ce{Ag+}$(1 M) | Ag at 298 K, $\\ce{[Ag+]}$ is reduced to 0.1 M. The emf",
      "o": [
       "decreases by 0.0592 V",
+      "decreases by 0.0296 V",
       "increases by 0.0592 V",
-      "decreases by 0.118 V",
-      "decreases by 0.0296 V"
+      "decreases by 0.118 V"
      ],
      "a": 0,
      "exp": {
@@ -1637,12 +3932,12 @@
      "tag": "MHT-CET 2025 · 26 Apr (M)",
      "q": "$E^\\circ$($\\ce{Cu^2+}$/Cu) = +0.34 V. The potential for the oxidation $\\ce{Cu -> Cu^2+}$(0.1 M) + 2e⁻ at 298 K is",
      "o": [
-      "-0.3696 V",
       "-0.3400 V",
       "+0.3104 V",
-      "-0.3104 V"
+      "-0.3104 V",
+      "-0.3696 V"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "The Nernst equation corrects the standard potential for concentration. Put products over reactants inside the log; pure solids and liquids are taken as 1.",
       "formula": "$E_{red}=E^\\circ+\\dfrac{0.0592}{n}\\log[\\text{M}^{n+}]$",
@@ -1681,12 +3976,12 @@
      "tag": "MHT-CET 2025 · 22 Apr (E)",
      "q": "$E^\\circ$($\\ce{Al^3+}$/Al) = -1.66 V. The potential for the oxidation $\\ce{Al -> Al^3+}$(0.1 M) + 3e⁻ at 298 K is",
      "o": [
-      "+1.6797 V",
+      "-1.6797 V",
       "+1.6403 V",
       "+1.6600 V",
-      "-1.6797 V"
+      "+1.6797 V"
      ],
-     "a": 0,
+     "a": 3,
      "exp": {
       "concept": "The Nernst equation corrects the standard potential for concentration. Put products over reactants inside the log; pure solids and liquids are taken as 1.",
       "formula": "$E_{red}=E^\\circ+\\dfrac{0.0592}{n}\\log[\\text{M}^{n+}]$",
@@ -1703,12 +3998,12 @@
      "tag": "MHT-CET 2025 · 22 Apr (M)",
      "q": "$E^\\circ$($\\ce{Mg^2+}$/Mg) = -2.37 V. The potential for the oxidation $\\ce{Mg -> Mg^2+}$(0.01 M) + 2e⁻ at 298 K is",
      "o": [
-      "-2.4292 V",
-      "+2.4292 V",
       "+2.3108 V",
-      "+2.3700 V"
+      "+2.3700 V",
+      "-2.4292 V",
+      "+2.4292 V"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "The Nernst equation corrects the standard potential for concentration. Put products over reactants inside the log; pure solids and liquids are taken as 1.",
       "formula": "$E_{red}=E^\\circ+\\dfrac{0.0592}{n}\\log[\\text{M}^{n+}]$",
@@ -1725,12 +4020,12 @@
      "tag": "MHT-CET 2025 · 21 Apr (E)",
      "q": "$E^\\circ$($\\ce{Ag^+}$/Ag) = +0.80 V. The potential for the oxidation $\\ce{Ag -> Ag^+}$(0.01 M) + e⁻ at 298 K is",
      "o": [
-      "-0.9184 V",
       "+0.6816 V",
+      "-0.6816 V",
       "-0.8000 V",
-      "-0.6816 V"
+      "-0.9184 V"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "The Nernst equation corrects the standard potential for concentration. Put products over reactants inside the log; pure solids and liquids are taken as 1.",
       "formula": "$E_{red}=E^\\circ+\\dfrac{0.0592}{n}\\log[\\text{M}^{n+}]$",
@@ -1747,12 +4042,12 @@
      "tag": "MHT-CET 2025 · 26 Apr (E)",
      "q": "The reduction potential of a hydrogen electrode at 1 atm dipped in HCl of pH 1 at 298 K is",
      "o": [
-      "+0.0592 V",
-      "0 V",
       "−0.118 V",
-      "−0.0592 V"
+      "−0.0592 V",
+      "+0.0592 V",
+      "0 V"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "The Nernst equation corrects the standard potential for concentration. Put products over reactants inside the log; pure solids and liquids are taken as 1.",
       "formula": "$E=-0.0592\\times\\text{pH}$",
@@ -1768,12 +4063,12 @@
      "tag": "MHT-CET 2025 · 26 Apr (M)",
      "q": "The equilibrium constant of a one-electron cell reaction is $10^4$ at 298 K. Its standard emf is",
      "o": [
-      "0.4736 V",
-      "0.0592 V",
+      "0.1184 V",
       "0.2368 V",
-      "0.1184 V"
+      "0.0592 V",
+      "0.4736 V"
      ],
-     "a": 2,
+     "a": 1,
      "exp": {
       "concept": "Electrical work equals the decrease in Gibbs energy: $\\Delta G^\\circ=-nFE^\\circ_{cell}$. The same $E^\\circ$ also gives the equilibrium constant.",
       "formula": "$E^\\circ=\\dfrac{0.0592}{n}\\log K$",
@@ -1789,9 +4084,9 @@
      "q": "For $\\ce{Zn + Ni^2+ -> Zn^2+ + Ni}$, $E^\\circ_{cell}=0.5$ V. The standard Gibbs energy change is",
      "o": [
       "$96.5\\ \\text{kJ}$",
-      "$-48.2\\ \\text{kJ}$",
+      "$-193\\ \\text{kJ}$",
       "$-96.5\\ \\text{kJ}$",
-      "$-193\\ \\text{kJ}$"
+      "$-48.2\\ \\text{kJ}$"
      ],
      "a": 2,
      "exp": {
@@ -1801,6 +4096,562 @@
        "$n=2$",
        "$\\Delta G^\\circ=-2\\times96500\\times0.5=-96500$ J",
        "$\\Delta G^\\circ=-96.5$ kJ. A positive emf gives a negative ΔG°: spontaneous."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (M)",
+     "q": "$E^\\circ$($\\ce{Mg^2+}$/Mg) = -2.37 V. The potential for the oxidation $\\ce{Mg -> Mg^2+}$(0.1 M) + 2e⁻ at 298 K is",
+     "o": [
+      "-2.3996 V",
+      "+2.3404 V",
+      "+2.3996 V",
+      "+2.3700 V"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "The Nernst equation corrects the standard potential for concentration. Put products over reactants inside the log; pure solids and liquids are taken as 1.",
+      "formula": "$E_{red}=E^\\circ+\\dfrac{0.0592}{n}\\log[\\text{M}^{n+}]$",
+      "steps": [
+       "Reduction: $\\ce{Mg^2+}$ + 2e⁻ → Mg, so $n=2$",
+       "$\\log0.1=-1$",
+       "$E_{red}=-2.370+\\dfrac{0.0592}{2}\\times(-1)=-2.3996$ V",
+       "The question asks for <b>oxidation</b>, so change the sign: $+2.3996$ V"
+      ],
+      "trap": "Dilution always <b>lowers</b> a reduction potential. Use this to check your sign."
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (E)",
+     "q": "For Zn | $\\ce{Zn^2+}$(0.1 M) || $\\ce{Ag^+}$(1 M) | Ag, $E^\\circ_{cell}=1.56$ V. The emf at 298 K is",
+     "o": [
+      "1.5896 V",
+      "1.5304 V",
+      "1.5600 V",
+      "1.5396 V"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "The Nernst equation corrects the standard potential for concentration. Put products over reactants inside the log; pure solids and liquids are taken as 1.",
+      "formula": "$E=E^\\circ-\\dfrac{0.0592}{2}\\log\\dfrac{[\\text{anode ion}]^{1}}{[\\text{cathode ion}]^{2}}$",
+      "steps": [
+       "Electrons in the balanced equation: $n=2$",
+       "Ratio $=\\dfrac{(0.1)^1}{(1)^2}=0.1$, log $=-1$",
+       "$E=1.56-\\dfrac{0.0592}{2}\\times(-1)=1.5896$ V"
+      ],
+      "trap": "Anode ion on top. Raise each concentration to its coefficient."
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (E)",
+     "q": "For $\\ce{2Al + 3Cu^2+ -> 2Al^3+ + 3Cu}$, ΔG° = −1158 kJ. $E^\\circ_{cell}$ is",
+     "o": [
+      "$12\\ \\text{V}$",
+      "$-2\\ \\text{V}$",
+      "$1\\ \\text{V}$",
+      "$2\\ \\text{V}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Electrical work equals the decrease in Gibbs energy: $\\Delta G^\\circ=-nFE^\\circ_{cell}$. The same $E^\\circ$ also gives the equilibrium constant.",
+      "formula": "$E^\\circ=\\dfrac{-\\Delta G^\\circ}{nF}$",
+      "steps": [
+       "$n=6$",
+       "$E^\\circ=\\dfrac{1158000}{6\\times96500}=2$ V"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (E)",
+     "q": "For $\\ce{A + B^2+ -> A^2+ + B}$, ΔG° = −386 kJ. $E^\\circ_{cell}$ is",
+     "o": [
+      "$1\\ \\text{V}$",
+      "$-2\\ \\text{V}$",
+      "$2\\ \\text{V}$",
+      "$4\\ \\text{V}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Electrical work equals the decrease in Gibbs energy: $\\Delta G^\\circ=-nFE^\\circ_{cell}$. The same $E^\\circ$ also gives the equilibrium constant.",
+      "formula": "$E^\\circ=\\dfrac{-\\Delta G^\\circ}{nF}$",
+      "steps": [
+       "$n=2$",
+       "$E^\\circ=\\dfrac{386000}{2\\times96500}=2$ V"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (M)",
+     "q": "For Zn | $\\ce{Zn^2+}$(1 M) || $\\ce{Ag+}$(1 M) | Ag, $E^\\circ=1.55$ V. The maximum electrical work obtained per mole of reaction is",
+     "o": [
+      "$149.6\\ \\text{kJ}$",
+      "$299.15\\ \\text{kJ}$",
+      "$1.55\\ \\text{kJ}$",
+      "$598.3\\ \\text{kJ}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Electrical work equals the decrease in Gibbs energy: $\\Delta G^\\circ=-nFE^\\circ_{cell}$. The same $E^\\circ$ also gives the equilibrium constant.",
+      "formula": "$W_{elec}=nFE^\\circ$",
+      "steps": [
+       "$\\ce{Zn + 2Ag+ -> Zn^2+ + 2Ag}$: $n=2$",
+       "$2\\times96500\\times1.55=299150$ J $=299.15$ kJ"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "For $\\ce{Zn + 2Ag+ -> Zn^2+ + 2Ag}$ at 298 K, $E_{cell}$ is lower than $E^\\circ_{cell}$ by 0.0592 V when",
+     "o": [
+      "$\\ce{[Zn^2+]}$ = 1 M and $\\ce{[Ag+]}$ = 0.1 M",
+      "$\\ce{[Zn^2+]}$ = 0.1 M and $\\ce{[Ag+]}$ = 1 M",
+      "both are 0.1 M",
+      "both are 1 M"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "The Nernst equation corrects the standard potential for concentration. Put products over reactants inside the log; pure solids and liquids are taken as 1.",
+      "formula": "$E=E^\\circ-\\dfrac{0.0592}{2}\\log\\dfrac{[\\text{Zn}^{2+}]}{[\\text{Ag}^+]^2}$",
+      "steps": [
+       "A fall of 0.0592 V needs log(ratio) = 2, so ratio = 100.",
+       "$\\dfrac{1}{(0.1)^2}=100$. This is $\\ce{[Zn^2+]}$ = 1 M, $\\ce{[Ag+]}$ = 0.1 M."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (M)",
+     "q": "For $\\ce{Mg + Sn^2+ -> Mg^2+ + Sn}$, $E^\\circ_{cell}=2.23$ V. ΔG° is",
+     "o": [
+      "$-860.8\\ \\text{kJ}$",
+      "$-430.4\\ \\text{kJ}$",
+      "$-215.2\\ \\text{kJ}$",
+      "$430.4\\ \\text{kJ}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Electrical work equals the decrease in Gibbs energy: $\\Delta G^\\circ=-nFE^\\circ_{cell}$. The same $E^\\circ$ also gives the equilibrium constant.",
+      "formula": "$\\Delta G^\\circ=-nFE^\\circ$",
+      "steps": [
+       "Electrons transferred: $n=2$",
+       "$\\Delta G^\\circ=-2\\times96500\\times2.23=-4.3039\\times10^{5}$ J $=-430.4$ kJ"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (M)",
+     "q": "The equilibrium constant of a cell reaction (n = 1) at 298 K is $1.2\\times10^{6}$. $E^\\circ_{cell}$ is",
+     "o": [
+      "$0.18\\ \\text{V}$",
+      "$1.08\\ \\text{V}$",
+      "$0.72\\ \\text{V}$",
+      "$0.36\\ \\text{V}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Electrical work equals the decrease in Gibbs energy: $\\Delta G^\\circ=-nFE^\\circ_{cell}$. The same $E^\\circ$ also gives the equilibrium constant.",
+      "formula": "$E^\\circ=\\dfrac{0.0592}{n}\\log K$",
+      "steps": [
+       "$\\log(1.2\\times10^{6})=6.079$",
+       "$E^\\circ=\\dfrac{0.0592}{1}\\times6.079=0.36$ V"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$E^\\circ$($\\ce{Zn^2+}$/Zn) = -0.76 V. The electrode potential when [Zn²⁺] = 0.001 M at 298 K is",
+     "o": [
+      "+0.8488 V",
+      "-0.6712 V",
+      "-0.8488 V",
+      "-0.7600 V"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "The Nernst equation corrects the standard potential for concentration. Put products over reactants inside the log; pure solids and liquids are taken as 1.",
+      "formula": "$E_{red}=E^\\circ+\\dfrac{0.0592}{n}\\log[\\text{M}^{n+}]$",
+      "steps": [
+       "Reduction: $\\ce{Zn^2+}$ + 2e⁻ → Zn, so $n=2$",
+       "$\\log0.001=-3$",
+       "$E_{red}=-0.760+\\dfrac{0.0592}{2}\\times(-3)=-0.8488$ V"
+      ],
+      "trap": "Dilution always <b>lowers</b> a reduction potential. Use this to check your sign."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$E^\\circ$($\\ce{Ag^+}$/Ag) = +0.8 V. The electrode potential when [Ag⁺] = 0.1 M at 298 K is",
+     "o": [
+      "+0.8000 V",
+      "+0.7408 V",
+      "-0.7408 V",
+      "+0.8592 V"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "The Nernst equation corrects the standard potential for concentration. Put products over reactants inside the log; pure solids and liquids are taken as 1.",
+      "formula": "$E_{red}=E^\\circ+\\dfrac{0.0592}{n}\\log[\\text{M}^{n+}]$",
+      "steps": [
+       "Reduction: $\\ce{Ag^+}$ + 1e⁻ → Ag, so $n=1$",
+       "$\\log0.1=-1$",
+       "$E_{red}=+0.800+\\dfrac{0.0592}{1}\\times(-1)=+0.7408$ V"
+      ],
+      "trap": "Dilution always <b>lowers</b> a reduction potential. Use this to check your sign."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$E^\\circ$($\\ce{Ni^2+}$/Ni) = -0.25 V. The electrode potential when [Ni²⁺] = 0.01 M at 298 K is",
+     "o": [
+      "-0.1908 V",
+      "+0.3092 V",
+      "-0.3092 V",
+      "-0.2500 V"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "The Nernst equation corrects the standard potential for concentration. Put products over reactants inside the log; pure solids and liquids are taken as 1.",
+      "formula": "$E_{red}=E^\\circ+\\dfrac{0.0592}{n}\\log[\\text{M}^{n+}]$",
+      "steps": [
+       "Reduction: $\\ce{Ni^2+}$ + 2e⁻ → Ni, so $n=2$",
+       "$\\log0.01=-2$",
+       "$E_{red}=-0.250+\\dfrac{0.0592}{2}\\times(-2)=-0.3092$ V"
+      ],
+      "trap": "Dilution always <b>lowers</b> a reduction potential. Use this to check your sign."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$E^\\circ$($\\ce{Fe^2+}$/Fe) = -0.44 V. The potential for the oxidation $\\ce{Fe -> Fe^2+}$(0.1 M) + 2e⁻ at 298 K is",
+     "o": [
+      "+0.4400 V",
+      "-0.4696 V",
+      "+0.4104 V",
+      "+0.4696 V"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "The Nernst equation corrects the standard potential for concentration. Put products over reactants inside the log; pure solids and liquids are taken as 1.",
+      "formula": "$E_{red}=E^\\circ+\\dfrac{0.0592}{n}\\log[\\text{M}^{n+}]$",
+      "steps": [
+       "Reduction: $\\ce{Fe^2+}$ + 2e⁻ → Fe, so $n=2$",
+       "$\\log0.1=-1$",
+       "$E_{red}=-0.440+\\dfrac{0.0592}{2}\\times(-1)=-0.4696$ V",
+       "The question asks for <b>oxidation</b>, so change the sign: $+0.4696$ V"
+      ],
+      "trap": "Dilution always <b>lowers</b> a reduction potential. Use this to check your sign."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$E^\\circ$($\\ce{Cu^2+}$/Cu) = +0.34 V. The electrode potential when [Cu²⁺] = 0.001 M at 298 K is",
+     "o": [
+      "+0.3400 V",
+      "+0.2512 V",
+      "+0.4288 V",
+      "-0.2512 V"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "The Nernst equation corrects the standard potential for concentration. Put products over reactants inside the log; pure solids and liquids are taken as 1.",
+      "formula": "$E_{red}=E^\\circ+\\dfrac{0.0592}{n}\\log[\\text{M}^{n+}]$",
+      "steps": [
+       "Reduction: $\\ce{Cu^2+}$ + 2e⁻ → Cu, so $n=2$",
+       "$\\log0.001=-3$",
+       "$E_{red}=+0.340+\\dfrac{0.0592}{2}\\times(-3)=+0.2512$ V"
+      ],
+      "trap": "Dilution always <b>lowers</b> a reduction potential. Use this to check your sign."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$E^\\circ$($\\ce{Al^3+}$/Al) = -1.66 V. The electrode potential when [Al³⁺] = 0.001 M at 298 K is",
+     "o": [
+      "+1.7192 V",
+      "-1.6600 V",
+      "-1.7192 V",
+      "-1.6008 V"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "The Nernst equation corrects the standard potential for concentration. Put products over reactants inside the log; pure solids and liquids are taken as 1.",
+      "formula": "$E_{red}=E^\\circ+\\dfrac{0.0592}{n}\\log[\\text{M}^{n+}]$",
+      "steps": [
+       "Reduction: $\\ce{Al^3+}$ + 3e⁻ → Al, so $n=3$",
+       "$\\log0.001=-3$",
+       "$E_{red}=-1.660+\\dfrac{0.0592}{3}\\times(-3)=-1.7192$ V"
+      ],
+      "trap": "Dilution always <b>lowers</b> a reduction potential. Use this to check your sign."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For Zn | $\\ce{Zn^2+}$(0.1 M) || $\\ce{Cu^2+}$(0.01 M) | Cu, $E^\\circ_{cell}=1.1$ V. The emf at 298 K is",
+     "o": [
+      "1.0704 V",
+      "1.1000 V",
+      "1.0204 V",
+      "1.1296 V"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "The Nernst equation corrects the standard potential for concentration. Put products over reactants inside the log; pure solids and liquids are taken as 1.",
+      "formula": "$E=E^\\circ-\\dfrac{0.0592}{2}\\log\\dfrac{[\\text{anode ion}]^{1}}{[\\text{cathode ion}]^{1}}$",
+      "steps": [
+       "Electrons in the balanced equation: $n=2$",
+       "Ratio $=\\dfrac{(0.1)^1}{(0.01)^1}=10$, log $=1$",
+       "$E=1.1-\\dfrac{0.0592}{2}\\times(1)=1.0704$ V"
+      ],
+      "trap": "Anode ion on top. Raise each concentration to its coefficient."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For Zn | $\\ce{Zn^2+}$(0.01 M) || $\\ce{Cu^2+}$(1 M) | Cu, $E^\\circ_{cell}=1.1$ V. The emf at 298 K is",
+     "o": [
+      "1.0408 V",
+      "1.1092 V",
+      "1.1592 V",
+      "1.1000 V"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "The Nernst equation corrects the standard potential for concentration. Put products over reactants inside the log; pure solids and liquids are taken as 1.",
+      "formula": "$E=E^\\circ-\\dfrac{0.0592}{2}\\log\\dfrac{[\\text{anode ion}]^{1}}{[\\text{cathode ion}]^{1}}$",
+      "steps": [
+       "Electrons in the balanced equation: $n=2$",
+       "Ratio $=\\dfrac{(0.01)^1}{(1)^1}=0.01$, log $=-2$",
+       "$E=1.1-\\dfrac{0.0592}{2}\\times(-2)=1.1592$ V"
+      ],
+      "trap": "Anode ion on top. Raise each concentration to its coefficient."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For Ni | $\\ce{Ni^2+}$(1 M) || $\\ce{Ag^+}$(0.1 M) | Ag, $E^\\circ_{cell}=1.05$ V. The emf at 298 K is",
+     "o": [
+      "1.0500 V",
+      "0.9908 V",
+      "1.1092 V",
+      "0.9408 V"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "The Nernst equation corrects the standard potential for concentration. Put products over reactants inside the log; pure solids and liquids are taken as 1.",
+      "formula": "$E=E^\\circ-\\dfrac{0.0592}{2}\\log\\dfrac{[\\text{anode ion}]^{1}}{[\\text{cathode ion}]^{2}}$",
+      "steps": [
+       "Electrons in the balanced equation: $n=2$",
+       "Ratio $=\\dfrac{(1)^1}{(0.1)^2}=100$, log $=2$",
+       "$E=1.05-\\dfrac{0.0592}{2}\\times(2)=0.9908$ V"
+      ],
+      "trap": "Anode ion on top. Raise each concentration to its coefficient."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For Mg | $\\ce{Mg^2+}$(0.1 M) || $\\ce{Ag^+}$(0.1 M) | Ag, $E^\\circ_{cell}=3.17$ V. The emf at 298 K is",
+     "o": [
+      "3.0904 V",
+      "3.1404 V",
+      "3.1996 V",
+      "3.1700 V"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "The Nernst equation corrects the standard potential for concentration. Put products over reactants inside the log; pure solids and liquids are taken as 1.",
+      "formula": "$E=E^\\circ-\\dfrac{0.0592}{2}\\log\\dfrac{[\\text{anode ion}]^{1}}{[\\text{cathode ion}]^{2}}$",
+      "steps": [
+       "Electrons in the balanced equation: $n=2$",
+       "Ratio $=\\dfrac{(0.1)^1}{(0.1)^2}=10$, log $=1$",
+       "$E=3.17-\\dfrac{0.0592}{2}\\times(1)=3.1404$ V"
+      ],
+      "trap": "Anode ion on top. Raise each concentration to its coefficient."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For Cd | $\\ce{Cd^2+}$(0.001 M) || $\\ce{Cu^2+}$(0.1 M) | Cu, $E^\\circ_{cell}=0.74$ V. The emf at 298 K is",
+     "o": [
+      "0.7992 V",
+      "0.6808 V",
+      "0.7400 V",
+      "0.7492 V"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "The Nernst equation corrects the standard potential for concentration. Put products over reactants inside the log; pure solids and liquids are taken as 1.",
+      "formula": "$E=E^\\circ-\\dfrac{0.0592}{2}\\log\\dfrac{[\\text{anode ion}]^{1}}{[\\text{cathode ion}]^{1}}$",
+      "steps": [
+       "Electrons in the balanced equation: $n=2$",
+       "Ratio $=\\dfrac{(0.001)^1}{(0.1)^1}=0.01$, log $=-2$",
+       "$E=0.74-\\dfrac{0.0592}{2}\\times(-2)=0.7992$ V"
+      ],
+      "trap": "Anode ion on top. Raise each concentration to its coefficient."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For Fe | $\\ce{Fe^2+}$(1 M) || $\\ce{Sn^2+}$(0.01 M) | Sn, $E^\\circ_{cell}=0.3$ V. The emf at 298 K is",
+     "o": [
+      "0.3592 V",
+      "0.1908 V",
+      "0.2408 V",
+      "0.3000 V"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "The Nernst equation corrects the standard potential for concentration. Put products over reactants inside the log; pure solids and liquids are taken as 1.",
+      "formula": "$E=E^\\circ-\\dfrac{0.0592}{2}\\log\\dfrac{[\\text{anode ion}]^{1}}{[\\text{cathode ion}]^{1}}$",
+      "steps": [
+       "Electrons in the balanced equation: $n=2$",
+       "Ratio $=\\dfrac{(1)^1}{(0.01)^1}=100$, log $=2$",
+       "$E=0.3-\\dfrac{0.0592}{2}\\times(2)=0.2408$ V"
+      ],
+      "trap": "Anode ion on top. Raise each concentration to its coefficient."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For $\\ce{Zn + Cu^2+ -> Zn^2+ + Cu}$, $E^\\circ_{cell}=1.1$ V. ΔG° is",
+     "o": [
+      "$212.3\\ \\text{kJ}$",
+      "$-424.6\\ \\text{kJ}$",
+      "$-106.2\\ \\text{kJ}$",
+      "$-212.3\\ \\text{kJ}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Electrical work equals the decrease in Gibbs energy: $\\Delta G^\\circ=-nFE^\\circ_{cell}$. The same $E^\\circ$ also gives the equilibrium constant.",
+      "formula": "$\\Delta G^\\circ=-nFE^\\circ$",
+      "steps": [
+       "Electrons transferred: $n=2$",
+       "$\\Delta G^\\circ=-2\\times96500\\times1.1=-2.123\\times10^{5}$ J $=-212.3$ kJ"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For $\\ce{2Al + 3Cu^2+ -> 2Al^3+ + 3Cu}$, $E^\\circ_{cell}=2.0$ V. ΔG° is",
+     "o": [
+      "$-579\\ \\text{kJ}$",
+      "$-1158\\ \\text{kJ}$",
+      "$1158\\ \\text{kJ}$",
+      "$-193\\ \\text{kJ}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Electrical work equals the decrease in Gibbs energy: $\\Delta G^\\circ=-nFE^\\circ_{cell}$. The same $E^\\circ$ also gives the equilibrium constant.",
+      "formula": "$\\Delta G^\\circ=-nFE^\\circ$",
+      "steps": [
+       "Electrons transferred: $n=6$",
+       "$\\Delta G^\\circ=-6\\times96500\\times2.0=-1.158\\times10^{6}$ J $=-1158$ kJ"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For $\\ce{Cu + 2Ag+ -> Cu^2+ + 2Ag}$, $E^\\circ_{cell}=0.46$ V. ΔG° is",
+     "o": [
+      "$88.78\\ \\text{kJ}$",
+      "$-44.39\\ \\text{kJ}$",
+      "$-177.6\\ \\text{kJ}$",
+      "$-88.78\\ \\text{kJ}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Electrical work equals the decrease in Gibbs energy: $\\Delta G^\\circ=-nFE^\\circ_{cell}$. The same $E^\\circ$ also gives the equilibrium constant.",
+      "formula": "$\\Delta G^\\circ=-nFE^\\circ$",
+      "steps": [
+       "Electrons transferred: $n=2$",
+       "$\\Delta G^\\circ=-2\\times96500\\times0.46=-88780$ J $=-88.78$ kJ"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For $\\ce{Zn + 2Ag+ -> Zn^2+ + 2Ag}$, ΔG° = −301 kJ. $E^\\circ_{cell}$ is",
+     "o": [
+      "$-1.56\\ \\text{V}$",
+      "$1.56\\ \\text{V}$",
+      "$3.12\\ \\text{V}$",
+      "$0.78\\ \\text{V}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Electrical work equals the decrease in Gibbs energy: $\\Delta G^\\circ=-nFE^\\circ_{cell}$. The same $E^\\circ$ also gives the equilibrium constant.",
+      "formula": "$E^\\circ=\\dfrac{-\\Delta G^\\circ}{nF}$",
+      "steps": [
+       "$n=2$",
+       "$E^\\circ=\\dfrac{301000}{2\\times96500}=1.56$ V"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The equilibrium constant of a cell reaction (n = 2) at 298 K is $10^{10}$. $E^\\circ_{cell}$ is",
+     "o": [
+      "$0.296\\ \\text{V}$",
+      "$0.592\\ \\text{V}$",
+      "$0.148\\ \\text{V}$",
+      "$0.888\\ \\text{V}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Electrical work equals the decrease in Gibbs energy: $\\Delta G^\\circ=-nFE^\\circ_{cell}$. The same $E^\\circ$ also gives the equilibrium constant.",
+      "formula": "$E^\\circ=\\dfrac{0.0592}{n}\\log K$",
+      "steps": [
+       "$\\log(10^{10})=10$",
+       "$E^\\circ=\\dfrac{0.0592}{2}\\times10=0.296$ V"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The equilibrium constant of a cell reaction (n = 2) at 298 K is $10^{37}$. $E^\\circ_{cell}$ is",
+     "o": [
+      "$2.19\\ \\text{V}$",
+      "$1.1\\ \\text{V}$",
+      "$3.29\\ \\text{V}$",
+      "$0.548\\ \\text{V}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Electrical work equals the decrease in Gibbs energy: $\\Delta G^\\circ=-nFE^\\circ_{cell}$. The same $E^\\circ$ also gives the equilibrium constant.",
+      "formula": "$E^\\circ=\\dfrac{0.0592}{n}\\log K$",
+      "steps": [
+       "$\\log(10^{37})=37$",
+       "$E^\\circ=\\dfrac{0.0592}{2}\\times37=1.1$ V"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The equilibrium constant of a cell reaction (n = 1) at 298 K is $10^{5}$. $E^\\circ_{cell}$ is",
+     "o": [
+      "$0.592\\ \\text{V}$",
+      "$0.296\\ \\text{V}$",
+      "$0.148\\ \\text{V}$",
+      "$0.888\\ \\text{V}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Electrical work equals the decrease in Gibbs energy: $\\Delta G^\\circ=-nFE^\\circ_{cell}$. The same $E^\\circ$ also gives the equilibrium constant.",
+      "formula": "$E^\\circ=\\dfrac{0.0592}{n}\\log K$",
+      "steps": [
+       "$\\log(10^{5})=5$",
+       "$E^\\circ=\\dfrac{0.0592}{1}\\times5=0.296$ V"
       ],
       "trap": ""
      }

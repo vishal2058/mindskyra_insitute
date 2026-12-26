@@ -59,6 +59,31 @@ def strip(t):
     return re.sub(r'<[^>]+>|\$|\\ce|\\text|[{}^_\s⁻⁺⁴−-]', '', t).lower()
 
 
+def unfold(sol):
+    """a one-line calculation $x=formula=values=result$ becomes one step for each part"""
+    if len(sol['steps']) != 1: return sol
+    m = re.fullmatch(r'(?:([^$]*)\s)?\$([^$]+)\$(\s?[^$=]*)', sol['steps'][0])
+    if not m or 'ce{' in m[2]: return sol
+    parts = m[2].split('=')
+    if len(parts) < 3 or any(x.count('{') != x.count('}') or not x.strip() for x in parts): return sol
+    lead, unit, x = (m[1] or '').strip(), m[3], parts[0]
+    st = []
+    for i, part in enumerate(parts[1:]):
+        last = i == len(parts) - 2
+        say = 'Work it out:' if last else 'Write the formula:' if re.search(r'[A-Za-z]', re.sub(r'\\[a-zA-Z]+', '', part)) else 'Put in the values:'
+        st.append(f'{lead + " " if lead and not i else ""}{say} ${x}={part}${unit if last else ""}')
+    return {**sol, 'steps': st}
+
+
+# The same paper question is already on the page with its original options: do not list it twice.
+TWICE = [('2021 · 22 Sep (M)', 'tert-Butyl bromide is heated with'), ('2026 · 13 May (E)', 'tert-Butyl alcohol in the carbinol'), ('2026 · 15 May (M)', 'Phenol is heated with zinc'),
+         ('2025 · 05 May (E)', 'Which is a dicarboxylic acid?'), ('2024 · 02 May (E)', 'Which is a tricarboxylic acid?'), ('2026 · 20 Apr (E)', 'Hinsberg’s reagent is'),
+         ('2026 · 19 May (E)', 'Which of the following is an elastomer?'), ('2025 · 27 Apr (E)', 'Which of the following is a thermosetting polymer?'), ('2026 · 13 May (E)', 'Which of the following is a biodegradable polymer?', 'ylon 2'),
+         ('2024 · 10 May (E)', 'A weak monobasic acid is'), ('2024 · 02 May (M)', 'Which salt solution turns red'), ('2023 · 11 May (E)', 'Which salt hydrolyses to give'),
+         ('2023 · 14 May (E)', 'Which of the following is a path function?'), ('2025 · 05 May (E)', 'Which of the following is an inner transition element?'),
+         ('2026 · 13 May (M)', 'Which of the following is a hexadentate ligand?', '^4-'), ('2026 · 13 May (E)', 'Which complex exhibits geometrical isomerism?', 'Pt(NH3)2Cl2')]
+
+
 class Chapter:
     def __init__(self, name, title):
         self.name, self.title, self.T, self.K = name, title, [], {}
@@ -112,6 +137,27 @@ class Chapter:
             last = k
         flush()
 
+    def pick(self, tid, q, D, target, c, codes='', extra=0):
+        """“Which of these is X?” from a fact table D = {category: {item: reason}}.
+        codes: one card per dated session; extra: number of additional practice cards. Every option is explained."""
+        rng = random.Random(self.name + q + target)
+        rights = list(D[target]); others = [(i, w) for k, d in D.items() if k != target for i, w in d.items() if i not in D[target]]
+        rng.shuffle(rights)
+        for j, code in enumerate([x for x in codes.split()] + ['P'] * extra):
+            right = rights[j % len(rights)]
+            wr = rng.sample(others, 3)
+            self.add(tid, code, q, right, [w[0] for w in wr], c, None, [f'{i}: {w}.' for i, w in wr] + [f'{right}: {D[target][right]}. This is the answer.'])
+
+    def ask(self, tid, q, D, c, codes=None, f=None, only=None):
+        """one card per item of D = {item: (answer, 'reason > reason')}; @ in q is the item; codes = {item: sessions}."""
+        rng = random.Random(self.name + q); answers = list(dict.fromkeys(a for a, _ in D.values()))
+        for item, (a, why) in D.items():
+            if only and item not in only: continue
+            wr = rng.sample([x for x in answers if x != a], 3); st = [w.strip() for w in why.split(' > ')]
+            if len(st) == 1:                   # a short solution also says where the other options belong
+                st.append('Why not the others: ' + '; '.join(f'{w} goes with {next(i for i, v in D.items() if v[0] == w).strip()}' for w in wr) + '.')
+            self.add(tid, (codes or {}).get(item, 'P'), q.replace('@', item), a, wr, c, f, st)
+
     def bank(self, chapter, mapping):
         """re-use the checked MHT-CET bank questions; mapping: bank topic -> (topic id, concept or @key)"""
         for it in _BANK:
@@ -123,20 +169,31 @@ class Chapter:
                                           {'concept': txt(self._c(c)), 'formula': '', 'steps': list(it['sol']), 'trap': ''}))
 
     def write(self):
-        rng, total, seen = random.Random(self.name), 0, {}
+        rng, total = random.Random(self.name), 0
         for t in self.T:
-            def key(q):
-                m = re.match(r'MHT-CET (\d{4})', q[0]); return -int(m.group(1)) if m else 0
-            t['qs'].sort(key=key)
-            out = []
+            cards, seen = [], {}
             for tag, q, right, wrong, sol in t['qs']:
-                first = seen.get(q)         # same stem again: same answer -> one card listing both sessions; other options -> keep both
-                if first and (tag.startswith('Practice') or strip(first['o'][first['a']]) == strip(right)):
-                    if not tag.startswith('Practice') and tag not in first['tag']: first['tag'] += ' | ' + tag
-                    continue
+                tags = tag.split(' | ')
+                tags = [g for g in tags if not any(d[0] in g and q.startswith(d[1]) and (len(d) < 3 or d[2] in right) for d in TWICE)]
+                for g in tags:                 # a question asked in several sessions gets a card for each session
+                    key = (q, strip(right), tuple(sorted(strip(w) for w in wrong)) if g.startswith('Practice') else g)
+                    if key in seen: continue
+                    if g.startswith('Practice') and any(k[:2] == key[:2] for k in seen): continue
+                    seen[key] = 1
+                    cards.append((g, q, right, wrong, sol))
+            # the same question with new options is still a repeat, unless its stem is a general one
+            same = {}; same_q = lambda q, r: (q, strip(r)) if re.search(r'statement|true|false|correct|order|following\?$', q, re.I) else q
+            for g, q, right, wrong, sol in cards:
+                if not g.startswith('Practice'): same.setdefault(same_q(q, right), []).append(g)
+            def key(x):
+                m = re.match(r'MHT-CET (\d{4})', x[0]); return -int(m.group(1)) if m else 0
+            cards.sort(key=key)
+            out = []
+            for g, q, right, wrong, sol in cards:
                 opts = [right] + list(wrong); assert len(set(opts)) == 4, q
                 order = list(range(4)); rng.shuffle(order); sh = [opts[i] for i in order]
-                out.append({'tag': tag, 'q': q, 'o': sh, 'a': sh.index(right), 'exp': sol}); seen[q] = out[-1]
+                rep = [x for x in same.get(same_q(q, right), []) if x != g]
+                out.append({'tag': ' | '.join([g] + rep), 'q': q, 'o': sh, 'a': sh.index(right), 'exp': unfold(sol)})
             t['qs'] = out; total += len(out)
             assert out and t['formulas'] and t['notes'], t['id']
         path = os.path.join(HERE, '..', 'practice', self.name + '.json')

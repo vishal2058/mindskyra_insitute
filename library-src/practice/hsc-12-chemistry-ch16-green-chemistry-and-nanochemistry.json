@@ -1,8 +1,8 @@
 {
  "chapter": "Green Chemistry and Nanochemistry",
  "math": true,
- "total": 16,
- "pyqs": 3,
+ "total": 98,
+ "pyqs": 46,
  "topics": [
   {
    "id": "green",
@@ -25,6 +25,635 @@
    ],
    "tip": "Atom economy is not the same as percentage yield. Yield compares with theory; atom economy looks at waste in the equation itself.",
    "qs": [
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (M)",
+     "q": "The desired product has formula mass 65 u and the sum of formula masses of the reactants is 130 u. The percentage atom economy is",
+     "o": [
+      "50%",
+      "38%",
+      "25%",
+      "65%"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Atom economy shows how much of the mass of all reactants ends up in the desired product. A high value means less waste.",
+      "formula": "$\\%\\text{ atom economy}=\\dfrac{\\text{formula mass of desired product}}{\\text{sum of formula masses of reactants}}\\times100$",
+      "steps": [
+       "Desired product = 65 u, reactants = 130 u.",
+       "$\\%=\\dfrac{65}{130}\\times100$",
+       "$=50.0\\%$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (M) | MHT-CET 2025 · 22 Apr (M) | MHT-CET 2024 · 09 May (M)",
+     "q": "Which of the following is a green solvent?",
+     "o": [
+      "Benzene",
+      "Carbon tetrachloride",
+      "Water",
+      "Dichloromethane"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Green chemistry means designing products and processes that reduce or remove the use and formation of hazardous substances. It has 12 principles.",
+      "formula": "",
+      "steps": [
+       "Benzene: causes cancer.",
+       "Carbon tetrachloride: damages the liver and ozone.",
+       "Dichloromethane: toxic and volatile.",
+       "Water: safe and cheap. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "Which is a principle of green chemistry?",
+     "o": [
+      "High energy consumption",
+      "Use of toxic solvents",
+      "Use of more reagents than needed",
+      "Prevention of waste"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Green chemistry means designing products and processes that reduce or remove the use and formation of hazardous substances. It has 12 principles.",
+      "formula": "",
+      "steps": [
+       "Use of more reagents than needed: it makes waste.",
+       "Use of toxic solvents: against safer solvents.",
+       "High energy consumption: against energy efficiency.",
+       "Prevention of waste: a principle. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "The ozone layer protects life by",
+     "o": [
+      "absorbing visible light",
+      "stopping rain",
+      "supplying oxygen for breathing",
+      "absorbing harmful ultraviolet rays"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Green chemistry means designing products and processes that reduce or remove the use and formation of hazardous substances. It has 12 principles.",
+      "formula": "",
+      "steps": [
+       "Ozone in the stratosphere absorbs UV radiation from the Sun.",
+       "UV can cause skin cancer and eye damage."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (M)",
+     "q": "Which substance can replace chlorinated solvents in dry cleaning?",
+     "o": [
+      "Chloroform",
+      "Benzene",
+      "Tetrachloroethene",
+      "Liquid $\\ce{CO2}$ with a detergent"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Green chemistry means designing products and processes that reduce or remove the use and formation of hazardous substances. It has 12 principles.",
+      "formula": "",
+      "steps": [
+       "Tetrachloroethene is a suspected cancer-causing agent and pollutes ground water.",
+       "Liquid $\\ce{CO2}$ is safe and can be collected again."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M)",
+     "q": "Ethanol (46 u) is prepared from $\\ce{C2H5Cl}$ (64.5 u) and KOH (56 u). The percentage atom economy is",
+     "o": [
+      "38.2%",
+      "61.8%",
+      "53.2%",
+      "19.1%"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Atom economy shows how much of the mass of all reactants ends up in the desired product. A high value means less waste.",
+      "formula": "$\\%\\text{ atom economy}=\\dfrac{\\text{formula mass of desired product}}{\\text{sum of formula masses of reactants}}\\times100$",
+      "steps": [
+       "Desired product = 46 u, reactants = 120.5 u.",
+       "$\\%=\\dfrac{46}{120.5}\\times100$",
+       "$=38.2\\%$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (M)",
+     "q": "Aspirin (180 u) is prepared from salicylic acid (138 u) and acetic anhydride (102 u). The percentage atom economy is",
+     "o": [
+      "90%",
+      "25%",
+      "37.5%",
+      "75%"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Atom economy shows how much of the mass of all reactants ends up in the desired product. A high value means less waste.",
+      "formula": "$\\%\\text{ atom economy}=\\dfrac{\\text{formula mass of desired product}}{\\text{sum of formula masses of reactants}}\\times100$",
+      "steps": [
+       "Desired product = 180 u, reactants = 240 u.",
+       "$\\%=\\dfrac{180}{240}\\times100$",
+       "$=75.0\\%$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "The sum of formula masses of the reactants is 274 u and the atom economy is 50%. The formula mass of the product is",
+     "o": [
+      "137 u",
+      "68.5 u",
+      "274 u",
+      "548 u"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Atom economy shows how much of the mass of all reactants ends up in the desired product. A high value means less waste.",
+      "formula": "$\\%\\text{ atom economy}=\\dfrac{\\text{formula mass of desired product}}{\\text{sum of formula masses of reactants}}\\times100$",
+      "steps": [
+       "$50=\\dfrac{M}{274}\\times100$",
+       "$M=0.50\\times274=137$ u"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 05 May (E) | MHT-CET 2025 · 23 Apr (M)",
+     "q": "Which principle of green chemistry is followed in avoiding protecting groups in a synthesis?",
+     "o": [
+      "Use renewable feedstocks",
+      "Design for energy efficiency",
+      "Reduce derivatives",
+      "Design for degradation"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Green chemistry means designing products and processes that reduce or remove the use and formation of hazardous substances. It has 12 principles.",
+      "formula": "",
+      "steps": [
+       "Protection and deprotection add steps and waste.",
+       "Why not the others: Design for energy efficiency goes with running a reaction at room temperature and pressure; Use renewable feedstocks goes with using sugar cane instead of petroleum as raw material; Design for degradation goes with making a plastic that breaks down after use."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (M) | MHT-CET 2025 · 05 May (E)",
+     "q": "Which principle of green chemistry is followed in avoiding protecting groups in a synthesis?",
+     "o": [
+      "Design for degradation",
+      "Design for energy efficiency",
+      "Reduce derivatives",
+      "Use renewable feedstocks"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Green chemistry means designing products and processes that reduce or remove the use and formation of hazardous substances. It has 12 principles.",
+      "formula": "",
+      "steps": [
+       "Protection and deprotection add steps and waste.",
+       "Why not the others: Design for energy efficiency goes with running a reaction at room temperature and pressure; Use renewable feedstocks goes with using sugar cane instead of petroleum as raw material; Design for degradation goes with making a plastic that breaks down after use."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (M)",
+     "q": "Which principle of green chemistry is followed in using sugar cane instead of petroleum as raw material?",
+     "o": [
+      "Safer solvents and auxiliaries",
+      "Prevention of waste",
+      "Reduce derivatives",
+      "Use renewable feedstocks"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Green chemistry means designing products and processes that reduce or remove the use and formation of hazardous substances. It has 12 principles.",
+      "formula": "",
+      "steps": [
+       "Plants grow again, petroleum does not.",
+       "Why not the others: Prevention of waste goes with designing a process in which no waste is formed; Reduce derivatives goes with avoiding protecting groups in a synthesis; Safer solvents and auxiliaries goes with using water or supercritical $\\ce{CO2}$ in place of benzene."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (M) | MHT-CET 2026 · 15 May (M) | MHT-CET 2024 · 09 May (M)",
+     "q": "Which of the following is a green solvent?",
+     "o": [
+      "Carbon tetrachloride",
+      "Toluene",
+      "Dichloromethane",
+      "Ionic liquids"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Green chemistry means designing products and processes that reduce or remove the use and formation of hazardous substances. It has 12 principles.",
+      "formula": "",
+      "steps": [
+       "Toluene: toxic vapour.",
+       "Carbon tetrachloride: damages the liver and ozone.",
+       "Dichloromethane: toxic and volatile.",
+       "Ionic liquids: do not evaporate. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (E)",
+     "q": "Which solvent helps to avoid pollution?",
+     "o": [
+      "Benzene",
+      "Dichloromethane",
+      "Carbon tetrachloride",
+      "Supercritical $\\ce{CO2}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Green chemistry means designing products and processes that reduce or remove the use and formation of hazardous substances. It has 12 principles.",
+      "formula": "",
+      "steps": [
+       "Carbon tetrachloride: damages the liver and ozone.",
+       "Dichloromethane: toxic and volatile.",
+       "Benzene: causes cancer.",
+       "Supercritical $\\ce{CO2}$: non-toxic and can be used again. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 05 May (E) | MHT-CET 2025 · 21 Apr (M)",
+     "q": "Which gas is responsible for depletion of the ozone layer?",
+     "o": [
+      "Chlorofluorocarbon (CFC)",
+      "Nitrogen",
+      "Helium",
+      "Water vapour"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "CFCs give chlorine radicals in ultraviolet light. One radical destroys many ozone molecules. NO also destroys ozone.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Cl + O3 -> ClO + O2}$",
+       "The chlorine radical is formed again and repeats the reaction."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (M) | MHT-CET 2025 · 05 May (E)",
+     "q": "Which gas is responsible for depletion of the ozone layer?",
+     "o": [
+      "Chlorofluorocarbon (CFC)",
+      "Water vapour",
+      "Helium",
+      "Nitrogen"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "CFCs give chlorine radicals in ultraviolet light. One radical destroys many ozone molecules. NO also destroys ozone.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Cl + O3 -> ClO + O2}$",
+       "The chlorine radical is formed again and repeats the reaction."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (M)",
+     "q": "The desired product has formula mass 70 u and the sum of formula masses of the reactants is 140 u. The percentage atom economy is",
+     "o": [
+      "38%",
+      "65%",
+      "50%",
+      "25%"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Atom economy shows how much of the mass of all reactants ends up in the desired product. A high value means less waste.",
+      "formula": "$\\%\\text{ atom economy}=\\dfrac{\\text{formula mass of desired product}}{\\text{sum of formula masses of reactants}}\\times100$",
+      "steps": [
+       "Desired product = 70 u, reactants = 140 u.",
+       "$\\%=\\dfrac{70}{140}\\times100$",
+       "$=50.0\\%$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (E)",
+     "q": "Which reaction has 100% atom economy?",
+     "o": [
+      "$\\ce{C2H4 + Br2 -> C2H4Br2}$",
+      "$\\ce{CH3Cl + NaOH -> CH3OH + NaCl}$",
+      "$\\ce{C2H5Br + KOH -> C2H4 + KBr + H2O}$",
+      "$\\ce{C2H5OH + SOCl2 -> C2H5Cl + SO2 + HCl}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Atom economy shows how much of the mass of all reactants ends up in the desired product. A high value means less waste.",
+      "formula": "",
+      "steps": [
+       "$\\ce{C2H5Br + KOH -> C2H4 + KBr + H2O}$: KBr and $\\ce{H2O}$ are waste.",
+       "$\\ce{C2H5OH + SOCl2 -> C2H5Cl + SO2 + HCl}$: $\\ce{SO2}$ and HCl are waste.",
+       "$\\ce{CH3Cl + NaOH -> CH3OH + NaCl}$: NaCl is waste.",
+       "$\\ce{C2H4 + Br2 -> C2H4Br2}$: addition, nothing is lost: 100%. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (M) | MHT-CET 2026 · 15 May (M) | MHT-CET 2025 · 22 Apr (M)",
+     "q": "Which of the following is a green solvent?",
+     "o": [
+      "Toluene",
+      "Benzene",
+      "Supercritical $\\ce{CO2}$",
+      "Dichloromethane"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Green chemistry means designing products and processes that reduce or remove the use and formation of hazardous substances. It has 12 principles.",
+      "formula": "",
+      "steps": [
+       "Benzene: causes cancer.",
+       "Dichloromethane: toxic and volatile.",
+       "Toluene: toxic vapour.",
+       "Supercritical $\\ce{CO2}$: non-toxic and can be used again. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 03 May (M) | MHT-CET 2022 · 06 Aug (M) | MHT-CET 2023 · 10 May (M) | MHT-CET 2022 · 11 Aug (M)",
+     "q": "Which is NOT a principle of green chemistry?",
+     "o": [
+      "Production of more waste",
+      "Atom economy",
+      "Use of renewable feedstocks",
+      "Use of catalysts"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Green chemistry means designing products and processes that reduce or remove the use and formation of hazardous substances. It has 12 principles.",
+      "formula": "",
+      "steps": [
+       "Atom economy: a principle.",
+       "Use of renewable feedstocks: a principle.",
+       "Use of catalysts: a principle.",
+       "Production of more waste: against prevention of waste. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (M)",
+     "q": "In the green method, adipic acid is made from",
+     "o": [
+      "glucose",
+      "benzene",
+      "toluene",
+      "phenol"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Green chemistry means designing products and processes that reduce or remove the use and formation of hazardous substances. It has 12 principles.",
+      "formula": "",
+      "steps": [
+       "The old method starts from benzene, which causes cancer.",
+       "Glucose is renewable and safe."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (M)",
+     "q": "The desired product has formula mass 175 u and the sum of formula masses of the reactants is 225 u. The percentage atom economy is",
+     "o": [
+      "38.9%",
+      "77.8%",
+      "92.8%",
+      "22.2%"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Atom economy shows how much of the mass of all reactants ends up in the desired product. A high value means less waste.",
+      "formula": "$\\%\\text{ atom economy}=\\dfrac{\\text{formula mass of desired product}}{\\text{sum of formula masses of reactants}}\\times100$",
+      "steps": [
+       "Desired product = 175 u, reactants = 225 u.",
+       "$\\%=\\dfrac{175}{225}\\times100$",
+       "$=77.8\\%$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 11 May (E)",
+     "q": "The desired product has formula mass 75 u and the sum of formula masses of the reactants is 225 u. The percentage atom economy is",
+     "o": [
+      "16.7%",
+      "48.3%",
+      "33.3%",
+      "66.7%"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Atom economy shows how much of the mass of all reactants ends up in the desired product. A high value means less waste.",
+      "formula": "$\\%\\text{ atom economy}=\\dfrac{\\text{formula mass of desired product}}{\\text{sum of formula masses of reactants}}\\times100$",
+      "steps": [
+       "Desired product = 75 u, reactants = 225 u.",
+       "$\\%=\\dfrac{75}{225}\\times100$",
+       "$=33.3\\%$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 10 May (M) | MHT-CET 2022 · 06 Aug (M) | MHT-CET 2024 · 03 May (M) | MHT-CET 2022 · 11 Aug (M)",
+     "q": "Which is NOT a principle of green chemistry?",
+     "o": [
+      "Atom economy",
+      "Use of renewable feedstocks",
+      "Use of more reagents than needed",
+      "Safer solvents"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Green chemistry means designing products and processes that reduce or remove the use and formation of hazardous substances. It has 12 principles.",
+      "formula": "",
+      "steps": [
+       "Atom economy: a principle.",
+       "Use of renewable feedstocks: a principle.",
+       "Safer solvents: a principle.",
+       "Use of more reagents than needed: it makes waste. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2022 · 07 Aug (E)",
+     "q": "The desired product has formula mass 27 u and the sum of formula masses of the reactants is 36 u. The percentage atom economy is",
+     "o": [
+      "37.5%",
+      "75%",
+      "25%",
+      "90%"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Atom economy shows how much of the mass of all reactants ends up in the desired product. A high value means less waste.",
+      "formula": "$\\%\\text{ atom economy}=\\dfrac{\\text{formula mass of desired product}}{\\text{sum of formula masses of reactants}}\\times100$",
+      "steps": [
+       "Desired product = 27 u, reactants = 36 u.",
+       "$\\%=\\dfrac{27}{36}\\times100$",
+       "$=75.0\\%$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2022 · 07 Aug (M)",
+     "q": "The desired product has formula mass 35 u and the sum of formula masses of the reactants is 45 u. The percentage atom economy is",
+     "o": [
+      "22.2%",
+      "92.8%",
+      "38.9%",
+      "77.8%"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Atom economy shows how much of the mass of all reactants ends up in the desired product. A high value means less waste.",
+      "formula": "$\\%\\text{ atom economy}=\\dfrac{\\text{formula mass of desired product}}{\\text{sum of formula masses of reactants}}\\times100$",
+      "steps": [
+       "Desired product = 35 u, reactants = 45 u.",
+       "$\\%=\\dfrac{35}{45}\\times100$",
+       "$=77.8\\%$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2022 · 06 Aug (E)",
+     "q": "A product of formula mass 54 u is formed with 75% atom economy. The sum of formula masses of the reactants is",
+     "o": [
+      "72 u",
+      "108 u",
+      "40.5 u",
+      "129 u"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Atom economy shows how much of the mass of all reactants ends up in the desired product. A high value means less waste.",
+      "formula": "$\\%\\text{ atom economy}=\\dfrac{\\text{formula mass of desired product}}{\\text{sum of formula masses of reactants}}\\times100$",
+      "steps": [
+       "$75=\\dfrac{54}{R}\\times100$",
+       "$R=\\dfrac{54\\times100}{75}=72$ u"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2022 · 06 Aug (M) | MHT-CET 2024 · 03 May (M) | MHT-CET 2023 · 10 May (M) | MHT-CET 2022 · 11 Aug (M)",
+     "q": "Which is NOT a principle of green chemistry?",
+     "o": [
+      "Design for degradation",
+      "Use of catalysts",
+      "Safer solvents",
+      "High energy consumption"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Green chemistry means designing products and processes that reduce or remove the use and formation of hazardous substances. It has 12 principles.",
+      "formula": "",
+      "steps": [
+       "Use of catalysts: a principle.",
+       "Safer solvents: a principle.",
+       "Design for degradation: a principle.",
+       "High energy consumption: against energy efficiency. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2022 · 11 Aug (M) | MHT-CET 2022 · 06 Aug (M) | MHT-CET 2024 · 03 May (M) | MHT-CET 2023 · 10 May (M)",
+     "q": "Which is NOT a principle of green chemistry?",
+     "o": [
+      "Safer solvents",
+      "Use of renewable feedstocks",
+      "Use of catalysts",
+      "Use of non-renewable raw materials"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Green chemistry means designing products and processes that reduce or remove the use and formation of hazardous substances. It has 12 principles.",
+      "formula": "",
+      "steps": [
+       "Use of catalysts: a principle.",
+       "Use of renewable feedstocks: a principle.",
+       "Safer solvents: a principle.",
+       "Use of non-renewable raw materials: against renewable feedstocks. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2021 · 24 Sep (E)",
+     "q": "The desired product has formula mass 123 u and the sum of formula masses of the reactants is 246 u. The percentage atom economy is",
+     "o": [
+      "50%",
+      "38%",
+      "65%",
+      "25%"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Atom economy shows how much of the mass of all reactants ends up in the desired product. A high value means less waste.",
+      "formula": "$\\%\\text{ atom economy}=\\dfrac{\\text{formula mass of desired product}}{\\text{sum of formula masses of reactants}}\\times100$",
+      "steps": [
+       "Desired product = 123 u, reactants = 246 u.",
+       "$\\%=\\dfrac{123}{246}\\times100$",
+       "$=50.0\\%$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2021 · 22 Sep (M)",
+     "q": "Atom economy is calculated as",
+     "o": [
+      "(actual yield ÷ theoretical yield) × 100",
+      "(sum of formula masses of reactants ÷ formula mass of product) × 100",
+      "(formula mass of desired product ÷ sum of formula masses of reactants) × 100",
+      "(formula mass of waste ÷ formula mass of product) × 100"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Atom economy shows how much of the mass of all reactants ends up in the desired product. A high value means less waste.",
+      "formula": "",
+      "steps": [
+       "Atom economy compares useful atoms with all atoms used.",
+       "Actual ÷ theoretical is percentage yield, not atom economy."
+      ],
+      "trap": ""
+     }
+    },
     {
      "tag": "Practice (CET pattern)",
      "q": "The atom economy for the formation of 1-bromobutane in $\\ce{C4H9OH + NaBr + H2SO4 -> C4H9Br + NaHSO4 + H2O}$ is about (H 1, C 12, O 16, Na 23, S 32, Br 80)",
@@ -50,12 +679,12 @@
      "tag": "Practice (CET pattern)",
      "q": "Which type of reaction has 100% atom economy?",
      "o": [
-      "Substitution reaction",
-      "Elimination reaction",
       "Addition reaction",
+      "Elimination reaction",
+      "Substitution reaction",
       "Condensation with loss of water"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "In addition and rearrangement reactions all atoms of the reactants enter the product, so atom economy is 100%. In substitution and elimination some atoms leave as by-products.",
       "formula": "",
@@ -70,12 +699,12 @@
      "tag": "Practice (CET pattern)",
      "q": "Which of the following follows the principle of using renewable raw materials?",
      "o": [
-      "Using DDT as an insecticide",
       "Using benzene as a solvent",
       "Making polythene from petroleum",
-      "Making plastic (PLA) from corn starch"
+      "Making plastic (PLA) from corn starch",
+      "Using DDT as an insecticide"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "Green chemistry means designing products and processes that reduce or remove the use and formation of hazardous substances. It has 12 principles.",
       "formula": "",
@@ -90,8 +719,8 @@
      "tag": "Practice (CET pattern)",
      "q": "Who is known as the father of green chemistry?",
      "o": [
-      "Richard Feynman",
       "Alfred Werner",
+      "Richard Feynman",
       "Norio Taniguchi",
       "Paul T. Anastas"
      ],
@@ -128,14 +757,412 @@
     },
     {
      "tag": "Practice (CET pattern)",
-     "q": "Atom economy of a reaction is",
+     "q": "The desired product has formula mass 60 u and the sum of formula masses of the reactants is 80 u. The percentage atom economy is",
      "o": [
-      "(formula mass of desired product ÷ sum of formula masses of all reactants) × 100",
-      "(mass of product ÷ mass of limiting reagent) × 100",
-      "(mass of waste ÷ mass of product) × 100",
-      "(actual yield ÷ theoretical yield) × 100"
+      "90%",
+      "75%",
+      "25%",
+      "37.5%"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Atom economy shows how much of the mass of all reactants ends up in the desired product. A high value means less waste.",
+      "formula": "$\\%\\text{ atom economy}=\\dfrac{\\text{formula mass of desired product}}{\\text{sum of formula masses of reactants}}\\times100$",
+      "steps": [
+       "Desired product = 60 u, reactants = 80 u.",
+       "$\\%=\\dfrac{60}{80}\\times100$",
+       "$=75.0\\%$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The desired product has formula mass 90 u and the sum of formula masses of the reactants is 150 u. The percentage atom economy is",
+     "o": [
+      "30%",
+      "75%",
+      "40%",
+      "60%"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Atom economy shows how much of the mass of all reactants ends up in the desired product. A high value means less waste.",
+      "formula": "$\\%\\text{ atom economy}=\\dfrac{\\text{formula mass of desired product}}{\\text{sum of formula masses of reactants}}\\times100$",
+      "steps": [
+       "Desired product = 90 u, reactants = 150 u.",
+       "$\\%=\\dfrac{90}{150}\\times100$",
+       "$=60.0\\%$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The desired product has formula mass 44 u and the sum of formula masses of the reactants is 110 u. The percentage atom economy is",
+     "o": [
+      "40%",
+      "20%",
+      "55%",
+      "60%"
      ],
      "a": 0,
+     "exp": {
+      "concept": "Atom economy shows how much of the mass of all reactants ends up in the desired product. A high value means less waste.",
+      "formula": "$\\%\\text{ atom economy}=\\dfrac{\\text{formula mass of desired product}}{\\text{sum of formula masses of reactants}}\\times100$",
+      "steps": [
+       "Desired product = 44 u, reactants = 110 u.",
+       "$\\%=\\dfrac{44}{110}\\times100$",
+       "$=40.0\\%$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The desired product has formula mass 112 u and the sum of formula masses of the reactants is 140 u. The percentage atom economy is",
+     "o": [
+      "80%",
+      "95%",
+      "20%",
+      "40%"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Atom economy shows how much of the mass of all reactants ends up in the desired product. A high value means less waste.",
+      "formula": "$\\%\\text{ atom economy}=\\dfrac{\\text{formula mass of desired product}}{\\text{sum of formula masses of reactants}}\\times100$",
+      "steps": [
+       "Desired product = 112 u, reactants = 140 u.",
+       "$\\%=\\dfrac{112}{140}\\times100$",
+       "$=80.0\\%$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The desired product has formula mass 48 u and the sum of formula masses of the reactants is 160 u. The percentage atom economy is",
+     "o": [
+      "30%",
+      "45%",
+      "70%",
+      "15%"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Atom economy shows how much of the mass of all reactants ends up in the desired product. A high value means less waste.",
+      "formula": "$\\%\\text{ atom economy}=\\dfrac{\\text{formula mass of desired product}}{\\text{sum of formula masses of reactants}}\\times100$",
+      "steps": [
+       "Desired product = 48 u, reactants = 160 u.",
+       "$\\%=\\dfrac{48}{160}\\times100$",
+       "$=30.0\\%$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Butan-1-ol (74 u) + NaBr (103 u) + $\\ce{H2SO4}$ (98 u) give 1-bromobutane (137 u). The percentage atom economy is",
+     "o": [
+      "24.9%",
+      "37.8%",
+      "49.8%",
+      "64.8%"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Atom economy shows how much of the mass of all reactants ends up in the desired product. A high value means less waste.",
+      "formula": "$\\%\\text{ atom economy}=\\dfrac{\\text{formula mass of desired product}}{\\text{sum of formula masses of reactants}}\\times100$",
+      "steps": [
+       "Desired product = 137 u, reactants = 275 u.",
+       "$\\%=\\dfrac{137}{275}\\times100$",
+       "$=49.8\\%$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The atom economy is 80% and the reactants add up to 150 u. The formula mass of the product is",
+     "o": [
+      "80 u",
+      "187.5 u",
+      "120 u",
+      "30 u"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Atom economy shows how much of the mass of all reactants ends up in the desired product. A high value means less waste.",
+      "formula": "$\\%\\text{ atom economy}=\\dfrac{\\text{formula mass of desired product}}{\\text{sum of formula masses of reactants}}\\times100$",
+      "steps": [
+       "Put in the values: $M=0.80\\times150$",
+       "Work it out: $M=120$ u"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A product of 90 u is formed with 60% atom economy. The sum of formula masses of the reactants is",
+     "o": [
+      "54 u",
+      "120 u",
+      "144 u",
+      "150 u"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Atom economy shows how much of the mass of all reactants ends up in the desired product. A high value means less waste.",
+      "formula": "$\\%\\text{ atom economy}=\\dfrac{\\text{formula mass of desired product}}{\\text{sum of formula masses of reactants}}\\times100$",
+      "steps": [
+       "Put in the values: $R=\\dfrac{90\\times100}{60}$",
+       "Work it out: $R=150$ u"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2024 · 10 May (E)",
+     "q": "Which reaction has 100% atom economy?",
+     "o": [
+      "$\\ce{C2H5OH + SOCl2 -> C2H5Cl + SO2 + HCl}$",
+      "$\\ce{C2H5Br + KOH -> C2H4 + KBr + H2O}$",
+      "$\\ce{CH4 + Cl2 -> CH3Cl + HCl}$",
+      "$\\ce{C2H4 + H2 -> C2H6}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Atom economy shows how much of the mass of all reactants ends up in the desired product. A high value means less waste.",
+      "formula": "",
+      "steps": [
+       "$\\ce{CH4 + Cl2 -> CH3Cl + HCl}$: HCl is waste.",
+       "$\\ce{C2H5Br + KOH -> C2H4 + KBr + H2O}$: KBr and $\\ce{H2O}$ are waste.",
+       "$\\ce{C2H5OH + SOCl2 -> C2H5Cl + SO2 + HCl}$: $\\ce{SO2}$ and HCl are waste.",
+       "$\\ce{C2H4 + H2 -> C2H6}$: addition, nothing is lost: 100%. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2024 · 10 May (E)",
+     "q": "Which reaction has 100% atom economy?",
+     "o": [
+      "$\\ce{CH3CHO + HCN -> CH3CH(OH)CN}$",
+      "$\\ce{CH4 + Cl2 -> CH3Cl + HCl}$",
+      "$\\ce{C2H5Br + KOH -> C2H4 + KBr + H2O}$",
+      "$\\ce{CH3Cl + NaOH -> CH3OH + NaCl}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Atom economy shows how much of the mass of all reactants ends up in the desired product. A high value means less waste.",
+      "formula": "",
+      "steps": [
+       "$\\ce{C2H5Br + KOH -> C2H4 + KBr + H2O}$: KBr and $\\ce{H2O}$ are waste.",
+       "$\\ce{CH4 + Cl2 -> CH3Cl + HCl}$: HCl is waste.",
+       "$\\ce{CH3Cl + NaOH -> CH3OH + NaCl}$: NaCl is waste.",
+       "$\\ce{CH3CHO + HCN -> CH3CH(OH)CN}$: addition, nothing is lost: 100%. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which principle of green chemistry is followed in using a catalyst in place of a large amount of reagent?",
+     "o": [
+      "Use of catalysis",
+      "Reduce derivatives",
+      "Design for degradation",
+      "Safer solvents and auxiliaries"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Green chemistry means designing products and processes that reduce or remove the use and formation of hazardous substances. It has 12 principles.",
+      "formula": "",
+      "steps": [
+       "A catalyst is used again and again.",
+       "Why not the others: Reduce derivatives goes with avoiding protecting groups in a synthesis; Safer solvents and auxiliaries goes with using water or supercritical $\\ce{CO2}$ in place of benzene; Design for degradation goes with making a plastic that breaks down after use."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which principle of green chemistry is followed in running a reaction at room temperature and pressure?",
+     "o": [
+      "Prevention of waste",
+      "Design for energy efficiency",
+      "Safer solvents and auxiliaries",
+      "Use renewable feedstocks"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Green chemistry means designing products and processes that reduce or remove the use and formation of hazardous substances. It has 12 principles.",
+      "formula": "",
+      "steps": [
+       "No heating or high pressure is needed.",
+       "Why not the others: Prevention of waste goes with designing a process in which no waste is formed; Use renewable feedstocks goes with using sugar cane instead of petroleum as raw material; Safer solvents and auxiliaries goes with using water or supercritical $\\ce{CO2}$ in place of benzene."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which principle of green chemistry is followed in making a plastic that breaks down after use?",
+     "o": [
+      "Use renewable feedstocks",
+      "Prevention of waste",
+      "Safer solvents and auxiliaries",
+      "Design for degradation"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Green chemistry means designing products and processes that reduce or remove the use and formation of hazardous substances. It has 12 principles.",
+      "formula": "",
+      "steps": [
+       "It does not stay in soil and water.",
+       "Why not the others: Prevention of waste goes with designing a process in which no waste is formed; Use renewable feedstocks goes with using sugar cane instead of petroleum as raw material; Safer solvents and auxiliaries goes with using water or supercritical $\\ce{CO2}$ in place of benzene."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which principle of green chemistry is followed in using water or supercritical $\\ce{CO2}$ in place of benzene?",
+     "o": [
+      "Safer solvents and auxiliaries",
+      "Design for energy efficiency",
+      "Prevention of waste",
+      "Use of catalysis"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Green chemistry means designing products and processes that reduce or remove the use and formation of hazardous substances. It has 12 principles.",
+      "formula": "",
+      "steps": [
+       "Benzene is toxic, water and $\\ce{CO2}$ are not.",
+       "Why not the others: Use of catalysis goes with using a catalyst in place of a large amount of reagent; Prevention of waste goes with designing a process in which no waste is formed; Design for energy efficiency goes with running a reaction at room temperature and pressure."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which principle of green chemistry is followed in designing a process in which no waste is formed?",
+     "o": [
+      "Use renewable feedstocks",
+      "Prevention of waste",
+      "Use of catalysis",
+      "Safer solvents and auxiliaries"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Green chemistry means designing products and processes that reduce or remove the use and formation of hazardous substances. It has 12 principles.",
+      "formula": "",
+      "steps": [
+       "It is better to prevent waste than to clean it.",
+       "Why not the others: Safer solvents and auxiliaries goes with using water or supercritical $\\ce{CO2}$ in place of benzene; Use of catalysis goes with using a catalyst in place of a large amount of reagent; Use renewable feedstocks goes with using sugar cane instead of petroleum as raw material."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2022 · 06 Aug (M) | MHT-CET 2024 · 03 May (M) | MHT-CET 2023 · 10 May (M) | MHT-CET 2022 · 11 Aug (M)",
+     "q": "Which is NOT a principle of green chemistry?",
+     "o": [
+      "Use of toxic solvents",
+      "Use of catalysts",
+      "Prevention of waste",
+      "Use of renewable feedstocks"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Green chemistry means designing products and processes that reduce or remove the use and formation of hazardous substances. It has 12 principles.",
+      "formula": "",
+      "steps": [
+       "Use of catalysts: a principle.",
+       "Prevention of waste: a principle.",
+       "Use of renewable feedstocks: a principle.",
+       "Use of toxic solvents: against safer solvents. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2026 · 19 May (M)",
+     "q": "Which is a principle of green chemistry?",
+     "o": [
+      "Use of toxic solvents",
+      "High energy consumption",
+      "Use of more reagents than needed",
+      "Use of renewable feedstocks"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Green chemistry means designing products and processes that reduce or remove the use and formation of hazardous substances. It has 12 principles.",
+      "formula": "",
+      "steps": [
+       "Use of more reagents than needed: it makes waste.",
+       "Use of toxic solvents: against safer solvents.",
+       "High energy consumption: against energy efficiency.",
+       "Use of renewable feedstocks: a principle. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2026 · 19 May (M)",
+     "q": "Which is a principle of green chemistry?",
+     "o": [
+      "Production of more waste",
+      "High energy consumption",
+      "Use of non-renewable raw materials",
+      "Use of catalysts"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Green chemistry means designing products and processes that reduce or remove the use and formation of hazardous substances. It has 12 principles.",
+      "formula": "",
+      "steps": [
+       "Use of non-renewable raw materials: against renewable feedstocks.",
+       "Production of more waste: against prevention of waste.",
+       "High energy consumption: against energy efficiency.",
+       "Use of catalysts: a principle. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2026 · 19 May (M)",
+     "q": "Which is a principle of green chemistry?",
+     "o": [
+      "Use of toxic solvents",
+      "High energy consumption",
+      "Use of more reagents than needed",
+      "Safer solvents"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Green chemistry means designing products and processes that reduce or remove the use and formation of hazardous substances. It has 12 principles.",
+      "formula": "",
+      "steps": [
+       "High energy consumption: against energy efficiency.",
+       "Use of toxic solvents: against safer solvents.",
+       "Use of more reagents than needed: it makes waste.",
+       "Safer solvents: a principle. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Atom economy of a reaction is",
+     "o": [
+      "(mass of waste ÷ mass of product) × 100",
+      "(formula mass of desired product ÷ sum of formula masses of all reactants) × 100",
+      "(mass of product ÷ mass of limiting reagent) × 100",
+      "(actual yield ÷ theoretical yield) × 100"
+     ],
+     "a": 1,
      "exp": {
       "concept": "Atom economy shows how much of the mass of all reactants ends up in the desired product. A high value means less waste.",
       "formula": "",
@@ -166,15 +1193,59 @@
    "tip": "Dimension number = number of directions that are <b>not</b> nano. Particle 0, wire 1, film 2.",
    "qs": [
     {
+     "tag": "MHT-CET 2026 · 11 Apr (E)",
+     "q": "Which nanomaterial has all three dimensions in the nanoscale (below 100 nm)?",
+     "o": [
+      "Nanocoatings",
+      "Quantum dots",
+      "Nanorods",
+      "Nanolayers"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "A nanomaterial has at least one dimension between 1 and 100 nm. Count how many dimensions are <b>larger</b> than 100 nm to get its type (0-D, 1-D, 2-D, 3-D).",
+      "formula": "",
+      "steps": [
+       "Nanolayers: one dimension below 100 nm: 2-D.",
+       "Nanocoatings: one dimension below 100 nm: 2-D.",
+       "Nanorods: two dimensions below 100 nm: 1-D.",
+       "Quantum dots: all three dimensions below 100 nm: 0-D. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E)",
+     "q": "Which nanomaterial has only one dimension in the nanoscale (below 100 nm)?",
+     "o": [
+      "Quantum dots",
+      "Nanoshells",
+      "Nanocoatings",
+      "Nanowires"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A nanomaterial has at least one dimension between 1 and 100 nm. Count how many dimensions are <b>larger</b> than 100 nm to get its type (0-D, 1-D, 2-D, 3-D).",
+      "formula": "",
+      "steps": [
+       "Nanowires: two dimensions below 100 nm: 1-D.",
+       "Nanoshells: all three dimensions below 100 nm: 0-D.",
+       "Quantum dots: all three dimensions below 100 nm: 0-D.",
+       "Nanocoatings: one dimension below 100 nm: 2-D. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "MHT-CET 2026 · 13 Apr (M)",
      "q": "Identify the dimensional nature of nanoparticles by the following.",
      "o": [
-      "four dimensional",
-      "two dimensional",
+      "zero dimensional",
       "one dimensional",
-      "zero dimensional"
+      "two dimensional",
+      "four dimensional"
      ],
-     "a": 3,
+     "a": 0,
      "exp": {
       "concept": "A nanomaterial has at least one dimension between 1 and 100 nm. Count how many dimensions are <b>larger</b> than 100 nm to get its type (0-D, 1-D, 2-D, 3-D).",
       "formula": "",
@@ -189,12 +1260,12 @@
      "tag": "MHT-CET 2026 · 17 Apr (M)",
      "q": "Identify a nanomaterial having all three dimensions less than 100 nm?",
      "o": [
-      "Quantum dots",
-      "Thin films",
+      "Nanotubes",
       "Fibers",
-      "Nanotubes"
+      "Thin films",
+      "Quantum dots"
      ],
-     "a": 0,
+     "a": 3,
      "exp": {
       "concept": "A nanomaterial has at least one dimension between 1 and 100 nm. Count how many dimensions are <b>larger</b> than 100 nm to get its type (0-D, 1-D, 2-D, 3-D).",
       "formula": "",
@@ -209,12 +1280,12 @@
      "tag": "MHT-CET 2026 · 12 May (M)",
      "q": "Which of the following types of nanostructures, the thin film is?",
      "o": [
-      "zero dimensional nano structure",
-      "three dimensional nano structure",
+      "one dimensional nano structure",
       "two dimensional nano structure",
-      "one dimensional nano structure"
+      "three dimensional nano structure",
+      "zero dimensional nano structure"
      ],
-     "a": 2,
+     "a": 1,
      "exp": {
       "concept": "A nanomaterial has at least one dimension between 1 and 100 nm. Count how many dimensions are <b>larger</b> than 100 nm to get its type (0-D, 1-D, 2-D, 3-D).",
       "formula": "",
@@ -226,15 +1297,249 @@
      }
     },
     {
+     "tag": "MHT-CET 2025 · 26 Apr (E)",
+     "q": "Which technique is used to find the particle size and crystal structure?",
+     "o": [
+      "Scanning electron microscopy (SEM)",
+      "FT-IR spectroscopy",
+      "UV–visible spectroscopy",
+      "X-ray diffraction (XRD)"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Different instruments give different information about nanomaterials: size, shape, crystal structure or bonds.",
+      "formula": "",
+      "steps": [
+       "The width of the peaks gives the particle size.",
+       "Why not the others: Scanning electron microscopy (SEM) goes with the surface structure (morphology); UV–visible spectroscopy goes with the preliminary confirmation that nanoparticles have formed; FT-IR spectroscopy goes with the functional groups on nanoparticles."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (E)",
+     "q": "An important use of silver nanoparticles is",
+     "o": [
+      "Removing bacteria such as E. coli from water",
+      "Finding and treating cancer",
+      "Car tyres",
+      "Sunscreen lotions"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Nanoparticles have a very large surface area, so a small amount does a lot of work.",
+      "formula": "",
+      "steps": [
+       "Silver kills bacteria.",
+       "Why not the others: Finding and treating cancer goes with gold nanoparticles; Sunscreen lotions goes with titanium dioxide and zinc oxide nanoparticles; Car tyres goes with carbon black nanoparticles."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (E) | MHT-CET 2023 · 12 May (M)",
+     "q": "Which is an example of a zero-dimensional (0-D) nanomaterial?",
+     "o": [
+      "Nanocoatings",
+      "Quantum dots",
+      "Nanowires",
+      "Nanorods"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "A nanomaterial has at least one dimension between 1 and 100 nm. Count how many dimensions are <b>larger</b> than 100 nm to get its type (0-D, 1-D, 2-D, 3-D).",
+      "formula": "",
+      "steps": [
+       "Nanowires: two dimensions below 100 nm: 1-D.",
+       "Nanorods: two dimensions below 100 nm: 1-D.",
+       "Nanocoatings: one dimension below 100 nm: 2-D.",
+       "Quantum dots: all three dimensions below 100 nm: 0-D. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (M) | MHT-CET 2024 · 11 May (E)",
+     "q": "Which is an example of a one-dimensional (1-D) nanomaterial?",
+     "o": [
+      "Nanowires",
+      "Nanoshells",
+      "Nanolayers",
+      "Nanocoatings"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A nanomaterial has at least one dimension between 1 and 100 nm. Count how many dimensions are <b>larger</b> than 100 nm to get its type (0-D, 1-D, 2-D, 3-D).",
+      "formula": "",
+      "steps": [
+       "Nanoshells: all three dimensions below 100 nm: 0-D.",
+       "Nanolayers: one dimension below 100 nm: 2-D.",
+       "Nanocoatings: one dimension below 100 nm: 2-D.",
+       "Nanowires: two dimensions below 100 nm: 1-D. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (E) | MHT-CET 2024 · 16 May (M)",
+     "q": "Which is an example of a one-dimensional (1-D) nanomaterial?",
+     "o": [
+      "Nanorods",
+      "Quantum dots",
+      "Nanoparticles",
+      "Nanoshells"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A nanomaterial has at least one dimension between 1 and 100 nm. Count how many dimensions are <b>larger</b> than 100 nm to get its type (0-D, 1-D, 2-D, 3-D).",
+      "formula": "",
+      "steps": [
+       "Quantum dots: all three dimensions below 100 nm: 0-D.",
+       "Nanoshells: all three dimensions below 100 nm: 0-D.",
+       "Nanoparticles: all three dimensions below 100 nm: 0-D.",
+       "Nanorods: two dimensions below 100 nm: 1-D. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 02 May (E)",
+     "q": "Which nanomaterial has two dimensions in the nanoscale (below 100 nm)?",
+     "o": [
+      "Nanowires",
+      "Thin films",
+      "Nanoshells",
+      "Nanoparticles"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A nanomaterial has at least one dimension between 1 and 100 nm. Count how many dimensions are <b>larger</b> than 100 nm to get its type (0-D, 1-D, 2-D, 3-D).",
+      "formula": "",
+      "steps": [
+       "Nanoshells: all three dimensions below 100 nm: 0-D.",
+       "Nanoparticles: all three dimensions below 100 nm: 0-D.",
+       "Thin films: one dimension below 100 nm: 2-D.",
+       "Nanowires: two dimensions below 100 nm: 1-D. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 02 May (M)",
+     "q": "Which technique is used to find the preliminary confirmation that nanoparticles have formed?",
+     "o": [
+      "Transmission electron microscopy (TEM)",
+      "FT-IR spectroscopy",
+      "UV–visible spectroscopy",
+      "X-ray diffraction (XRD)"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Different instruments give different information about nanomaterials: size, shape, crystal structure or bonds.",
+      "formula": "",
+      "steps": [
+       "The colour and absorption change when nanoparticles form.",
+       "Why not the others: X-ray diffraction (XRD) goes with the particle size and crystal structure; Transmission electron microscopy (TEM) goes with the size and shape of single particles with electrons passing through; FT-IR spectroscopy goes with the functional groups on nanoparticles."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (M) | MHT-CET 2024 · 04 May (E)",
+     "q": "Which is an example of a zero-dimensional (0-D) nanomaterial?",
+     "o": [
+      "Nanolayers",
+      "Nanocoatings",
+      "Nanowires",
+      "Nanoparticles"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A nanomaterial has at least one dimension between 1 and 100 nm. Count how many dimensions are <b>larger</b> than 100 nm to get its type (0-D, 1-D, 2-D, 3-D).",
+      "formula": "",
+      "steps": [
+       "Nanocoatings: one dimension below 100 nm: 2-D.",
+       "Nanolayers: one dimension below 100 nm: 2-D.",
+       "Nanowires: two dimensions below 100 nm: 1-D.",
+       "Nanoparticles: all three dimensions below 100 nm: 0-D. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (E) | MHT-CET 2022 · 08 Aug (M)",
+     "q": "Which is an example of a two-dimensional (2-D) nanomaterial?",
+     "o": [
+      "Nanoshells",
+      "Nanowires",
+      "Nanorods",
+      "Nanocoatings"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A nanomaterial has at least one dimension between 1 and 100 nm. Count how many dimensions are <b>larger</b> than 100 nm to get its type (0-D, 1-D, 2-D, 3-D).",
+      "formula": "",
+      "steps": [
+       "Nanoshells: all three dimensions below 100 nm: 0-D.",
+       "Nanorods: two dimensions below 100 nm: 1-D.",
+       "Nanowires: two dimensions below 100 nm: 1-D.",
+       "Nanocoatings: one dimension below 100 nm: 2-D. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2022 · 08 Aug (M) | MHT-CET 2023 · 14 May (E)",
+     "q": "Which is an example of a two-dimensional (2-D) nanomaterial?",
+     "o": [
+      "Quantum dots",
+      "Nanorods",
+      "Nanolayers",
+      "Nanoparticles"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A nanomaterial has at least one dimension between 1 and 100 nm. Count how many dimensions are <b>larger</b> than 100 nm to get its type (0-D, 1-D, 2-D, 3-D).",
+      "formula": "",
+      "steps": [
+       "Nanorods: two dimensions below 100 nm: 1-D.",
+       "Quantum dots: all three dimensions below 100 nm: 0-D.",
+       "Nanoparticles: all three dimensions below 100 nm: 0-D.",
+       "Nanolayers: one dimension below 100 nm: 2-D. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2021 · 21 Sep (M)",
+     "q": "An important use of titanium dioxide and zinc oxide nanoparticles is",
+     "o": [
+      "Removing bacteria such as E. coli from water",
+      "Car tyres",
+      "Sunscreen lotions",
+      "Finding and treating cancer"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Nanoparticles have a very large surface area, so a small amount does a lot of work.",
+      "formula": "",
+      "steps": [
+       "They absorb UV and look clear on the skin.",
+       "Why not the others: Removing bacteria such as E. coli from water goes with silver nanoparticles; Car tyres goes with carbon black nanoparticles; Finding and treating cancer goes with gold nanoparticles."
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "Practice (CET pattern)",
      "q": "A carbon nanotube is an example of a",
      "o": [
-      "three-dimensional nanostructure",
-      "zero-dimensional nanostructure",
+      "two-dimensional nanostructure",
       "one-dimensional nanostructure",
-      "two-dimensional nanostructure"
+      "three-dimensional nanostructure",
+      "zero-dimensional nanostructure"
      ],
-     "a": 2,
+     "a": 1,
      "exp": {
       "concept": "A nanomaterial has at least one dimension between 1 and 100 nm. Count how many dimensions are <b>larger</b> than 100 nm to get its type (0-D, 1-D, 2-D, 3-D).",
       "formula": "",
@@ -249,8 +1554,8 @@
      "tag": "Practice (CET pattern)",
      "q": "Which instrument is used to find the particle size of a nanomaterial?",
      "o": [
-      "Conductometer",
       "FTIR spectrophotometer",
+      "Conductometer",
       "Polarimeter",
       "Transmission electron microscope"
      ],
@@ -269,12 +1574,12 @@
      "tag": "Practice (CET pattern)",
      "q": "If the radius of a spherical particle is reduced from 100 nm to 10 nm, its surface area to volume ratio becomes",
      "o": [
-      "1/10 times",
-      "100 times",
+      "10 times",
       "1000 times",
-      "10 times"
+      "1/10 times",
+      "100 times"
      ],
-     "a": 3,
+     "a": 0,
      "exp": {
       "concept": "Smaller particles have a much larger surface area for the same mass. More atoms are on the surface, so reactivity, colour, melting point and strength change.",
       "formula": "$\\dfrac{\\text{surface area}}{\\text{volume}}=\\dfrac3r$",
@@ -289,12 +1594,12 @@
      "tag": "Practice (CET pattern)",
      "q": "Silver nanoparticles are used in water purifiers because they",
      "o": [
-      "absorb UV light",
       "add minerals",
-      "remove the hardness of water",
-      "kill bacteria"
+      "kill bacteria",
+      "absorb UV light",
+      "remove the hardness of water"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "Smaller particles have a much larger surface area for the same mass. More atoms are on the surface, so reactivity, colour, melting point and strength change.",
       "formula": "",
@@ -310,8 +1615,8 @@
      "q": "The sol-gel method of making nanoparticles is an example of",
      "o": [
       "the bottom-up approach",
-      "the top-down approach",
       "mechanical grinding",
+      "the top-down approach",
       "laser cutting of bulk metal"
      ],
      "a": 0,
@@ -329,12 +1634,12 @@
      "tag": "Practice (CET pattern)",
      "q": "Nanoparticles used in sunscreen lotions to protect skin from UV rays are",
      "o": [
-      "ZnO and $\\ce{TiO2}$",
+      "Ag and Au",
       "Carbon black and Cu",
-      "$\\ce{SiO2}$ and Fe",
-      "Ag and Au"
+      "ZnO and $\\ce{TiO2}$",
+      "$\\ce{SiO2}$ and Fe"
      ],
-     "a": 0,
+     "a": 2,
      "exp": {
       "concept": "Smaller particles have a much larger surface area for the same mass. More atoms are on the surface, so reactivity, colour, melting point and strength change.",
       "formula": "",
@@ -346,15 +1651,433 @@
      }
     },
     {
+     "tag": "Practice (CET pattern) | MHT-CET 2024 · 04 May (E) | MHT-CET 2023 · 12 May (M)",
+     "q": "Which is an example of a zero-dimensional (0-D) nanomaterial?",
+     "o": [
+      "Nanowires",
+      "Nanorods",
+      "Nanoshells",
+      "Nanocoatings"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A nanomaterial has at least one dimension between 1 and 100 nm. Count how many dimensions are <b>larger</b> than 100 nm to get its type (0-D, 1-D, 2-D, 3-D).",
+      "formula": "",
+      "steps": [
+       "Nanorods: two dimensions below 100 nm: 1-D.",
+       "Nanowires: two dimensions below 100 nm: 1-D.",
+       "Nanocoatings: one dimension below 100 nm: 2-D.",
+       "Nanoshells: all three dimensions below 100 nm: 0-D. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2024 · 16 May (M) | MHT-CET 2024 · 11 May (E)",
+     "q": "Which is an example of a one-dimensional (1-D) nanomaterial?",
+     "o": [
+      "Nanotubes",
+      "Thin films",
+      "Nanolayers",
+      "Nanoparticles"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A nanomaterial has at least one dimension between 1 and 100 nm. Count how many dimensions are <b>larger</b> than 100 nm to get its type (0-D, 1-D, 2-D, 3-D).",
+      "formula": "",
+      "steps": [
+       "Nanoparticles: all three dimensions below 100 nm: 0-D.",
+       "Thin films: one dimension below 100 nm: 2-D.",
+       "Nanolayers: one dimension below 100 nm: 2-D.",
+       "Nanotubes: two dimensions below 100 nm: 1-D. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2023 · 14 May (E) | MHT-CET 2022 · 08 Aug (M)",
+     "q": "Which is an example of a two-dimensional (2-D) nanomaterial?",
+     "o": [
+      "Nanorods",
+      "Nanowires",
+      "Nanoparticles",
+      "Thin films"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A nanomaterial has at least one dimension between 1 and 100 nm. Count how many dimensions are <b>larger</b> than 100 nm to get its type (0-D, 1-D, 2-D, 3-D).",
+      "formula": "",
+      "steps": [
+       "Nanowires: two dimensions below 100 nm: 1-D.",
+       "Nanoparticles: all three dimensions below 100 nm: 0-D.",
+       "Nanorods: two dimensions below 100 nm: 1-D.",
+       "Thin films: one dimension below 100 nm: 2-D. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2026 · 11 Apr (E)",
+     "q": "Which nanomaterial has all three dimensions in the nanoscale (below 100 nm)?",
+     "o": [
+      "Nanocoatings",
+      "Nanolayers",
+      "Nanoparticles",
+      "Nanowires"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A nanomaterial has at least one dimension between 1 and 100 nm. Count how many dimensions are <b>larger</b> than 100 nm to get its type (0-D, 1-D, 2-D, 3-D).",
+      "formula": "",
+      "steps": [
+       "Nanowires: two dimensions below 100 nm: 1-D.",
+       "Nanocoatings: one dimension below 100 nm: 2-D.",
+       "Nanolayers: one dimension below 100 nm: 2-D.",
+       "Nanoparticles: all three dimensions below 100 nm: 0-D. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2026 · 11 Apr (E)",
+     "q": "Which nanomaterial has all three dimensions in the nanoscale (below 100 nm)?",
+     "o": [
+      "Nanolayers",
+      "Nanotubes",
+      "Nanoshells",
+      "Nanorods"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A nanomaterial has at least one dimension between 1 and 100 nm. Count how many dimensions are <b>larger</b> than 100 nm to get its type (0-D, 1-D, 2-D, 3-D).",
+      "formula": "",
+      "steps": [
+       "Nanorods: two dimensions below 100 nm: 1-D.",
+       "Nanotubes: two dimensions below 100 nm: 1-D.",
+       "Nanolayers: one dimension below 100 nm: 2-D.",
+       "Nanoshells: all three dimensions below 100 nm: 0-D. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A nanomaterial with all three dimensions below 100 nm is called",
+     "o": [
+      "3-D nanomaterial",
+      "2-D nanomaterial",
+      "1-D nanomaterial",
+      "0-D nanomaterial"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A nanomaterial has at least one dimension between 1 and 100 nm. Count how many dimensions are <b>larger</b> than 100 nm to get its type (0-D, 1-D, 2-D, 3-D).",
+      "formula": "",
+      "steps": [
+       "The number before D counts the dimensions that are NOT in the nanoscale.",
+       "All three dimensions below 100 nm leaves 0: 0-D."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2024 · 02 May (E)",
+     "q": "Which nanomaterial has two dimensions in the nanoscale (below 100 nm)?",
+     "o": [
+      "Thin films",
+      "Nanoparticles",
+      "Nanocoatings",
+      "Nanotubes"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A nanomaterial has at least one dimension between 1 and 100 nm. Count how many dimensions are <b>larger</b> than 100 nm to get its type (0-D, 1-D, 2-D, 3-D).",
+      "formula": "",
+      "steps": [
+       "Nanoparticles: all three dimensions below 100 nm: 0-D.",
+       "Thin films: one dimension below 100 nm: 2-D.",
+       "Nanocoatings: one dimension below 100 nm: 2-D.",
+       "Nanotubes: two dimensions below 100 nm: 1-D. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2024 · 02 May (E)",
+     "q": "Which nanomaterial has two dimensions in the nanoscale (below 100 nm)?",
+     "o": [
+      "Nanorods",
+      "Nanoparticles",
+      "Nanolayers",
+      "Quantum dots"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A nanomaterial has at least one dimension between 1 and 100 nm. Count how many dimensions are <b>larger</b> than 100 nm to get its type (0-D, 1-D, 2-D, 3-D).",
+      "formula": "",
+      "steps": [
+       "Quantum dots: all three dimensions below 100 nm: 0-D.",
+       "Nanolayers: one dimension below 100 nm: 2-D.",
+       "Nanoparticles: all three dimensions below 100 nm: 0-D.",
+       "Nanorods: two dimensions below 100 nm: 1-D. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A nanomaterial with two dimensions below 100 nm is called",
+     "o": [
+      "2-D nanomaterial",
+      "3-D nanomaterial",
+      "0-D nanomaterial",
+      "1-D nanomaterial"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A nanomaterial has at least one dimension between 1 and 100 nm. Count how many dimensions are <b>larger</b> than 100 nm to get its type (0-D, 1-D, 2-D, 3-D).",
+      "formula": "",
+      "steps": [
+       "The number before D counts the dimensions that are NOT in the nanoscale.",
+       "Two dimensions below 100 nm leaves 1: 1-D."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2026 · 20 Apr (E)",
+     "q": "Which nanomaterial has only one dimension in the nanoscale (below 100 nm)?",
+     "o": [
+      "Nanoshells",
+      "Nanotubes",
+      "Quantum dots",
+      "Nanolayers"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A nanomaterial has at least one dimension between 1 and 100 nm. Count how many dimensions are <b>larger</b> than 100 nm to get its type (0-D, 1-D, 2-D, 3-D).",
+      "formula": "",
+      "steps": [
+       "Quantum dots: all three dimensions below 100 nm: 0-D.",
+       "Nanoshells: all three dimensions below 100 nm: 0-D.",
+       "Nanotubes: two dimensions below 100 nm: 1-D.",
+       "Nanolayers: one dimension below 100 nm: 2-D. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2026 · 20 Apr (E)",
+     "q": "Which nanomaterial has only one dimension in the nanoscale (below 100 nm)?",
+     "o": [
+      "Nanoparticles",
+      "Nanowires",
+      "Thin films",
+      "Nanoshells"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A nanomaterial has at least one dimension between 1 and 100 nm. Count how many dimensions are <b>larger</b> than 100 nm to get its type (0-D, 1-D, 2-D, 3-D).",
+      "formula": "",
+      "steps": [
+       "Nanoparticles: all three dimensions below 100 nm: 0-D.",
+       "Nanowires: two dimensions below 100 nm: 1-D.",
+       "Nanoshells: all three dimensions below 100 nm: 0-D.",
+       "Thin films: one dimension below 100 nm: 2-D. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A nanomaterial with only one dimension below 100 nm is called",
+     "o": [
+      "3-D nanomaterial",
+      "0-D nanomaterial",
+      "1-D nanomaterial",
+      "2-D nanomaterial"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A nanomaterial has at least one dimension between 1 and 100 nm. Count how many dimensions are <b>larger</b> than 100 nm to get its type (0-D, 1-D, 2-D, 3-D).",
+      "formula": "",
+      "steps": [
+       "The number before D counts the dimensions that are NOT in the nanoscale.",
+       "Only one dimension below 100 nm leaves 2: 2-D."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which technique is used to find the surface structure (morphology)?",
+     "o": [
+      "X-ray diffraction (XRD)",
+      "UV–visible spectroscopy",
+      "Scanning electron microscopy (SEM)",
+      "Transmission electron microscopy (TEM)"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Different instruments give different information about nanomaterials: size, shape, crystal structure or bonds.",
+      "formula": "",
+      "steps": [
+       "Electrons scan the surface.",
+       "Why not the others: X-ray diffraction (XRD) goes with the particle size and crystal structure; Transmission electron microscopy (TEM) goes with the size and shape of single particles with electrons passing through; UV–visible spectroscopy goes with the preliminary confirmation that nanoparticles have formed."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which technique is used to find the size and shape of single particles with electrons passing through?",
+     "o": [
+      "Transmission electron microscopy (TEM)",
+      "UV–visible spectroscopy",
+      "FT-IR spectroscopy",
+      "Scanning electron microscopy (SEM)"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Different instruments give different information about nanomaterials: size, shape, crystal structure or bonds.",
+      "formula": "",
+      "steps": [
+       "Electrons pass through a thin sample.",
+       "Why not the others: FT-IR spectroscopy goes with the functional groups on nanoparticles; Scanning electron microscopy (SEM) goes with the surface structure (morphology); UV–visible spectroscopy goes with the preliminary confirmation that nanoparticles have formed."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which technique is used to find the functional groups on nanoparticles?",
+     "o": [
+      "FT-IR spectroscopy",
+      "Transmission electron microscopy (TEM)",
+      "UV–visible spectroscopy",
+      "X-ray diffraction (XRD)"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Different instruments give different information about nanomaterials: size, shape, crystal structure or bonds.",
+      "formula": "",
+      "steps": [
+       "Bonds absorb infrared at their own frequencies.",
+       "Why not the others: Transmission electron microscopy (TEM) goes with the size and shape of single particles with electrons passing through; X-ray diffraction (XRD) goes with the particle size and crystal structure; UV–visible spectroscopy goes with the preliminary confirmation that nanoparticles have formed."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "An important use of carbon black nanoparticles is",
+     "o": [
+      "Sunscreen lotions",
+      "Car tyres",
+      "Removing bacteria such as E. coli from water",
+      "Finding and treating cancer"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Nanoparticles have a very large surface area, so a small amount does a lot of work.",
+      "formula": "",
+      "steps": [
+       "They make rubber stronger and last longer.",
+       "Why not the others: Finding and treating cancer goes with gold nanoparticles; Removing bacteria such as E. coli from water goes with silver nanoparticles; Sunscreen lotions goes with titanium dioxide and zinc oxide nanoparticles."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "An important use of gold nanoparticles is",
+     "o": [
+      "Sunscreen lotions",
+      "Car tyres",
+      "Finding and treating cancer",
+      "Removing bacteria such as E. coli from water"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Nanoparticles have a very large surface area, so a small amount does a lot of work.",
+      "formula": "",
+      "steps": [
+       "They carry drugs and absorb light.",
+       "Why not the others: Car tyres goes with carbon black nanoparticles; Sunscreen lotions goes with titanium dioxide and zinc oxide nanoparticles; Removing bacteria such as E. coli from water goes with silver nanoparticles."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A particle of size 10 nm has size in metres",
+     "o": [
+      "1.0 × 10⁻¹¹ m",
+      "1.0 × 10⁻⁷ m",
+      "1.0 × 10⁻⁸ m",
+      "1.0 × 10⁻⁶ m"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A nanomaterial has at least one dimension between 1 and 100 nm. Count how many dimensions are <b>larger</b> than 100 nm to get its type (0-D, 1-D, 2-D, 3-D).",
+      "formula": "$1\\ \\text{nm}=10^{-9}\\ \\text{m}$",
+      "steps": [
+       "10 nm $=10\\times10^{-9}$ m",
+       "= 1.0 × 10⁻⁸ m"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A particle of size 50 nm has size in metres",
+     "o": [
+      "5.0 × 10⁻⁶ m",
+      "5.0 × 10⁻⁷ m",
+      "5.0 × 10⁻⁸ m",
+      "5.0 × 10⁻¹¹ m"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A nanomaterial has at least one dimension between 1 and 100 nm. Count how many dimensions are <b>larger</b> than 100 nm to get its type (0-D, 1-D, 2-D, 3-D).",
+      "formula": "$1\\ \\text{nm}=10^{-9}\\ \\text{m}$",
+      "steps": [
+       "50 nm $=50\\times10^{-9}$ m",
+       "= 5.0 × 10⁻⁸ m"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A particle of size 1 nm has size in metres",
+     "o": [
+      "1.0 × 10⁻⁶ m",
+      "1.0 × 10⁻¹² m",
+      "1.0 × 10⁻⁹ m",
+      "1.0 × 10⁻¹⁰ m"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A nanomaterial has at least one dimension between 1 and 100 nm. Count how many dimensions are <b>larger</b> than 100 nm to get its type (0-D, 1-D, 2-D, 3-D).",
+      "formula": "$1\\ \\text{nm}=10^{-9}\\ \\text{m}$",
+      "steps": [
+       "1 nm $=1\\times10^{-9}$ m",
+       "= 1.0 × 10⁻⁹ m"
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "Practice (CET pattern)",
      "q": "Nanoparticles generally have a size in the range",
      "o": [
-      "100–1000 nm",
       "0.01–0.1 nm",
       "1–100 nm",
-      "1–100 μm"
+      "1–100 μm",
+      "100–1000 nm"
      ],
-     "a": 2,
+     "a": 1,
      "exp": {
       "concept": "A nanomaterial has at least one dimension between 1 and 100 nm. Count how many dimensions are <b>larger</b> than 100 nm to get its type (0-D, 1-D, 2-D, 3-D).",
       "formula": "",

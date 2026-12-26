@@ -1,8 +1,8 @@
 {
  "chapter": "Transition and Inner Transition Elements",
  "math": true,
- "total": 66,
- "pyqs": 58,
+ "total": 187,
+ "pyqs": 86,
  "topics": [
   {
    "id": "config",
@@ -290,21 +290,723 @@
      }
     },
     {
+     "tag": "MHT-CET 2022 · 06 Aug (M)",
+     "q": "The number of unpaired d electrons in Cr (Z = 24) that gives it extra stability is",
+     "o": [
+      "6",
+      "4",
+      "5",
+      "3"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "General configuration of d-block: $(n-1)d^{1-10}\\,ns^{0-2}$. Half-filled ($d^5$) and completely filled ($d^{10}$) sets are extra stable, so Cr is $3d^54s^1$ and Cu is $3d^{10}4s^1$.",
+      "formula": "",
+      "steps": [
+       "Cr is $3d^54s^1$.",
+       "The half-filled 3d subshell has 5 unpaired electrons."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2022 · 06 Aug (M)",
+     "q": "The outer electronic configuration of the first element of the first transition series is",
+     "o": [
+      "$3d^14s^1$",
+      "$3d^24s^2$",
+      "$3d^14s^2$",
+      "$3d^{10}4s^2$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "General configuration of d-block: $(n-1)d^{1-10}\\,ns^{0-2}$. Half-filled ($d^5$) and completely filled ($d^{10}$) sets are extra stable, so Cr is $3d^54s^1$ and Cu is $3d^{10}4s^1$.",
+      "formula": "",
+      "steps": [
+       "The first element is scandium, Z = 21.",
+       "$21-18=3$ outer electrons: $3d^14s^2$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2022 · 07 Aug (E)",
+     "q": "Which element shows only the +2 common oxidation state?",
+     "o": [
+      "Mn",
+      "Fe",
+      "Zn",
+      "Cu"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Variable oxidation states arise because (n−1)d and ns electrons have nearly equal energy, so both can take part in bonding.",
+      "formula": "",
+      "steps": [
+       "Zn is $3d^{10}4s^2$ and loses only its two 4s electrons.",
+       "Fe, Mn and Cu show variable states."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2021 · 22 Sep (M)",
+     "q": "Which element shows oxidation states from +2 to +7?",
+     "o": [
+      "Fe",
+      "Mn",
+      "V",
+      "Cr"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Variable oxidation states arise because (n−1)d and ns electrons have nearly equal energy, so both can take part in bonding.",
+      "formula": "",
+      "steps": [
+       "Mn is $3d^54s^2$ with 7 outer electrons.",
+       "It shows +2, +3, +4, +5, +6 and +7."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2021 · 20 Sep (M)",
+     "q": "Which element has a completely filled 4d subshell?",
+     "o": [
+      "Zr",
+      "Nb",
+      "Pd",
+      "Mo"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "General configuration of d-block: $(n-1)d^{1-10}\\,ns^{0-2}$. Half-filled ($d^5$) and completely filled ($d^{10}$) sets are extra stable, so Cr is $3d^54s^1$ and Cu is $3d^{10}4s^1$.",
+      "formula": "",
+      "steps": [
+       "Pd (Z = 46) is $[\\text{Kr}]4d^{10}5s^0$.",
+       "Mo is $4d^55s^1$, Nb $4d^45s^1$ and Zr $4d^25s^2$."
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "MHT-CET 2021 · 22 Sep (M)",
      "q": "Which block elements from following are known as transition elements?",
      "o": [
-      "p-block",
       "f-block",
-      "d-block",
-      "s-block"
+      "p-block",
+      "s-block",
+      "d-block"
      ],
-     "a": 2,
+     "a": 3,
      "exp": {
       "concept": "A transition element has a partly filled d subshell in the atom or in at least one common oxidation state. Zn, Cd and Hg are $d^{10}$ in both, so they are not true transition elements.",
       "formula": "",
       "steps": [
        "Elements whose atoms or common ions have partly filled d-orbitals are called transition elements.",
        "They form the d-block (groups 3–12); the f-block elements are the inner transition elements."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2020 · 19 Oct (M)",
+     "q": "The highest oxidation state shown by any transition element is",
+     "o": [
+      "+5",
+      "+7",
+      "+6",
+      "+8"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Variable oxidation states arise because (n−1)d and ns electrons have nearly equal energy, so both can take part in bonding.",
+      "formula": "",
+      "steps": [
+       "Osmium and ruthenium show +8.",
+       "Example: $\\ce{OsO4}$, $x-8=0$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The outer electronic configuration of $\\ce{Ti^3+}$ (Z = 22) is",
+     "o": [
+      "$3d^{10}$",
+      "$3d^{1}$",
+      "$3d^{4}$",
+      "$3d^{3}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "When a d-block atom forms an ion, the <b>4s electrons leave first</b>, then 3d.",
+      "formula": "",
+      "steps": [
+       "Write the atom first: Z = 22, [Ar] core 18.",
+       "Remove the 4s electrons first, then 3d.",
+       "Left: $3d^{1}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The outer electronic configuration of $\\ce{V^3+}$ (Z = 23) is",
+     "o": [
+      "$3d^{6}$",
+      "$3d^{2}$",
+      "$3d^{1}$",
+      "$3d^{8}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "When a d-block atom forms an ion, the <b>4s electrons leave first</b>, then 3d.",
+      "formula": "",
+      "steps": [
+       "Write the atom first: Z = 23, [Ar] core 18.",
+       "Remove the 4s electrons first, then 3d.",
+       "Left: $3d^{2}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The outer electronic configuration of $\\ce{V^2+}$ (Z = 23) is",
+     "o": [
+      "$3d^{10}$",
+      "$3d^{3}$",
+      "$3d^0$",
+      "$3d^{2}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "When a d-block atom forms an ion, the <b>4s electrons leave first</b>, then 3d.",
+      "formula": "",
+      "steps": [
+       "Write the atom first: Z = 23, [Ar] core 18.",
+       "Remove the 4s electrons first, then 3d.",
+       "Left: $3d^{3}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The outer electronic configuration of $\\ce{Cr^2+}$ (Z = 24) is",
+     "o": [
+      "$3d^{4}$",
+      "$3d^{6}$",
+      "$3d^{10}$",
+      "$3d^{7}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "When a d-block atom forms an ion, the <b>4s electrons leave first</b>, then 3d.",
+      "formula": "",
+      "steps": [
+       "Write the atom first: Z = 24, [Ar] core 18.",
+       "Remove the 4s electrons first, then 3d.",
+       "Left: $3d^{4}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The outer electronic configuration of $\\ce{Cr^3+}$ (Z = 24) is",
+     "o": [
+      "$3d^{1}$",
+      "$3d^{4}$",
+      "$3d^{8}$",
+      "$3d^{3}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "When a d-block atom forms an ion, the <b>4s electrons leave first</b>, then 3d.",
+      "formula": "",
+      "steps": [
+       "Write the atom first: Z = 24, [Ar] core 18.",
+       "Remove the 4s electrons first, then 3d.",
+       "Left: $3d^{3}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The outer electronic configuration of $\\ce{Mn^2+}$ (Z = 25) is",
+     "o": [
+      "$3d^{7}$",
+      "$3d^{4}$",
+      "$3d^{5}$",
+      "$3d^{2}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "When a d-block atom forms an ion, the <b>4s electrons leave first</b>, then 3d.",
+      "formula": "",
+      "steps": [
+       "Write the atom first: Z = 25, [Ar] core 18.",
+       "Remove the 4s electrons first, then 3d.",
+       "Left: $3d^{5}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The outer electronic configuration of $\\ce{Mn^3+}$ (Z = 25) is",
+     "o": [
+      "$3d^{4}$",
+      "$3d^{8}$",
+      "$3d^{1}$",
+      "$3d^{9}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "When a d-block atom forms an ion, the <b>4s electrons leave first</b>, then 3d.",
+      "formula": "",
+      "steps": [
+       "Write the atom first: Z = 25, [Ar] core 18.",
+       "Remove the 4s electrons first, then 3d.",
+       "Left: $3d^{4}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The outer electronic configuration of $\\ce{Fe^2+}$ (Z = 26) is",
+     "o": [
+      "$3d^{8}$",
+      "$3d^{9}$",
+      "$3d^{6}$",
+      "$3d^{4}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "When a d-block atom forms an ion, the <b>4s electrons leave first</b>, then 3d.",
+      "formula": "",
+      "steps": [
+       "Write the atom first: Z = 26, [Ar] core 18.",
+       "Remove the 4s electrons first, then 3d.",
+       "Left: $3d^{6}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The outer electronic configuration of $\\ce{Fe^3+}$ (Z = 26) is",
+     "o": [
+      "$3d^{10}$",
+      "$3d^{2}$",
+      "$3d^{5}$",
+      "$3d^{1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "When a d-block atom forms an ion, the <b>4s electrons leave first</b>, then 3d.",
+      "formula": "",
+      "steps": [
+       "Write the atom first: Z = 26, [Ar] core 18.",
+       "Remove the 4s electrons first, then 3d.",
+       "Left: $3d^{5}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The outer electronic configuration of $\\ce{Co^2+}$ (Z = 27) is",
+     "o": [
+      "$3d^{6}$",
+      "$3d^0$",
+      "$3d^{7}$",
+      "$3d^{2}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "When a d-block atom forms an ion, the <b>4s electrons leave first</b>, then 3d.",
+      "formula": "",
+      "steps": [
+       "Write the atom first: Z = 27, [Ar] core 18.",
+       "Remove the 4s electrons first, then 3d.",
+       "Left: $3d^{7}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The outer electronic configuration of $\\ce{Co^3+}$ (Z = 27) is",
+     "o": [
+      "$3d^{10}$",
+      "$3d^{3}$",
+      "$3d^{7}$",
+      "$3d^{6}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "When a d-block atom forms an ion, the <b>4s electrons leave first</b>, then 3d.",
+      "formula": "",
+      "steps": [
+       "Write the atom first: Z = 27, [Ar] core 18.",
+       "Remove the 4s electrons first, then 3d.",
+       "Left: $3d^{6}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The outer electronic configuration of $\\ce{Ni^2+}$ (Z = 28) is",
+     "o": [
+      "$3d^{6}$",
+      "$3d^{8}$",
+      "$3d^{4}$",
+      "$3d^{5}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "When a d-block atom forms an ion, the <b>4s electrons leave first</b>, then 3d.",
+      "formula": "",
+      "steps": [
+       "Write the atom first: Z = 28, [Ar] core 18.",
+       "Remove the 4s electrons first, then 3d.",
+       "Left: $3d^{8}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The outer electronic configuration of $\\ce{Cu^2+}$ (Z = 29) is",
+     "o": [
+      "$3d^{10}$",
+      "$3d^{9}$",
+      "$3d^{8}$",
+      "$3d^{6}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "When a d-block atom forms an ion, the <b>4s electrons leave first</b>, then 3d.",
+      "formula": "",
+      "steps": [
+       "Write the atom first: Z = 29, [Ar] core 18.",
+       "Remove the 4s electrons first, then 3d.",
+       "Left: $3d^{9}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The outer electronic configuration of $\\ce{Zn^2+}$ (Z = 30) is",
+     "o": [
+      "$3d^{1}$",
+      "$3d^{2}$",
+      "$3d^0$",
+      "$3d^{10}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "When a d-block atom forms an ion, the <b>4s electrons leave first</b>, then 3d.",
+      "formula": "",
+      "steps": [
+       "Write the atom first: Z = 30, [Ar] core 18.",
+       "Remove the 4s electrons first, then 3d.",
+       "Left: $3d^{10}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The outer electronic configuration of $\\ce{Sc^3+}$ (Z = 21) is",
+     "o": [
+      "$3d^{3}$",
+      "$3d^{6}$",
+      "$3d^{5}$",
+      "$3d^0$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "When a d-block atom forms an ion, the <b>4s electrons leave first</b>, then 3d.",
+      "formula": "",
+      "steps": [
+       "Write the atom first: Z = 21, [Ar] core 18.",
+       "Remove the 4s electrons first, then 3d.",
+       "Left: $3d^{0}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The outer electronic configuration of $\\ce{Cu+}$ (Z = 29) is",
+     "o": [
+      "$3d^{9}$",
+      "$3d^{4}$",
+      "$3d^{1}$",
+      "$3d^{10}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "When a d-block atom forms an ion, the <b>4s electrons leave first</b>, then 3d.",
+      "formula": "",
+      "steps": [
+       "Write the atom first: Z = 29, [Ar] core 18.",
+       "Remove the 4s electrons first, then 3d.",
+       "Left: $3d^{10}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The oxidation state of the metal (Mn, Cr, V, Ti or Os) in $\\ce{KMnO4}$ is",
+     "o": [
+      "+7",
+      "+5",
+      "+8",
+      "+3"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Oxidation states add up to zero in a compound. Take O = −2, Cl = −1, K = +1.",
+      "formula": "",
+      "steps": [
+       "$1+x+4(-2)=0$",
+       "$x=+7$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The oxidation state of the metal (Mn, Cr, V, Ti or Os) in $\\ce{K2MnO4}$ is",
+     "o": [
+      "+2",
+      "+6",
+      "+5",
+      "+4"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Oxidation states add up to zero in a compound. Take O = −2, Cl = −1, K = +1.",
+      "formula": "",
+      "steps": [
+       "$2+x+4(-2)=0$",
+       "$x=+6$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The oxidation state of the metal (Mn, Cr, V, Ti or Os) in $\\ce{MnO2}$ is",
+     "o": [
+      "+7",
+      "+2",
+      "+3",
+      "+4"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Oxidation states add up to zero in a compound. Take O = −2, Cl = −1, K = +1.",
+      "formula": "",
+      "steps": [
+       "$x+2(-2)=0$",
+       "$x=+4$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The oxidation state of the metal (Mn, Cr, V, Ti or Os) in $\\ce{K2Cr2O7}$ is",
+     "o": [
+      "+3",
+      "+5",
+      "+7",
+      "+6"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Oxidation states add up to zero in a compound. Take O = −2, Cl = −1, K = +1.",
+      "formula": "",
+      "steps": [
+       "$2+2x+7(-2)=0$",
+       "$x=+6$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The oxidation state of the metal (Mn, Cr, V, Ti or Os) in $\\ce{Cr2O3}$ is",
+     "o": [
+      "+5",
+      "+4",
+      "+6",
+      "+3"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Oxidation states add up to zero in a compound. Take O = −2, Cl = −1, K = +1.",
+      "formula": "",
+      "steps": [
+       "$2x+3(-2)=0$",
+       "$x=+3$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The oxidation state of the metal (Mn, Cr, V, Ti or Os) in $\\ce{V2O5}$ is",
+     "o": [
+      "+2",
+      "+7",
+      "+4",
+      "+5"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Oxidation states add up to zero in a compound. Take O = −2, Cl = −1, K = +1.",
+      "formula": "",
+      "steps": [
+       "$2x+5(-2)=0$",
+       "$x=+5$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The oxidation state of the metal (Mn, Cr, V, Ti or Os) in $\\ce{TiCl4}$ is",
+     "o": [
+      "+6",
+      "+3",
+      "+7",
+      "+4"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Oxidation states add up to zero in a compound. Take O = −2, Cl = −1, K = +1.",
+      "formula": "",
+      "steps": [
+       "$x+4(-1)=0$",
+       "$x=+4$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The oxidation state of the metal (Mn, Cr, V, Ti or Os) in $\\ce{MnSO4}$ is",
+     "o": [
+      "+7",
+      "+2",
+      "+3",
+      "+6"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Oxidation states add up to zero in a compound. Take O = −2, Cl = −1, K = +1.",
+      "formula": "",
+      "steps": [
+       "$\\ce{SO4}$ is −2, so $x-2=0$",
+       "$x=+2$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The oxidation state of the metal (Mn, Cr, V, Ti or Os) in $\\ce{OsO4}$ is",
+     "o": [
+      "+8",
+      "+6",
+      "+2",
+      "+3"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Oxidation states add up to zero in a compound. Take O = −2, Cl = −1, K = +1.",
+      "formula": "",
+      "steps": [
+       "$x+4(-2)=0$",
+       "$x=+8$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a d-block transition element?",
+     "o": [
+      "Am",
+      "Er",
+      "Ti",
+      "Cm"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A transition element has a partly filled d subshell in the atom or in at least one common oxidation state. Zn, Cd and Hg are $d^{10}$ in both, so they are not true transition elements.",
+      "formula": "",
+      "steps": [
+       "Er: Z = 68, 4f.",
+       "Am: Z = 95, 5f.",
+       "Cm: Z = 96, 5f.",
+       "Ti: 3d series. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a d-block transition element?",
+     "o": [
+      "Er",
+      "Am",
+      "Ta",
+      "U"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A transition element has a partly filled d subshell in the atom or in at least one common oxidation state. Zn, Cd and Hg are $d^{10}$ in both, so they are not true transition elements.",
+      "formula": "",
+      "steps": [
+       "U: Z = 92, 5f.",
+       "Am: Z = 95, 5f.",
+       "Er: Z = 68, 4f.",
+       "Ta: 5d series. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a d-block transition element?",
+     "o": [
+      "U",
+      "Ce",
+      "Nd",
+      "Hf"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A transition element has a partly filled d subshell in the atom or in at least one common oxidation state. Zn, Cd and Hg are $d^{10}$ in both, so they are not true transition elements.",
+      "formula": "",
+      "steps": [
+       "U: Z = 92, 5f.",
+       "Nd: Z = 60, 4f.",
+       "Ce: Z = 58, 4f.",
+       "Hf: 5d series. This is the answer."
       ],
       "trap": ""
      }
@@ -332,12 +1034,12 @@
      "tag": "MHT-CET 2026 · 14 May (E)",
      "q": "The spin-only magnetic moment of a divalent cation of an element with Z = 25 is",
      "o": [
+      "5.92 BM",
       "2.83 BM",
       "4.90 BM",
-      "5.92 BM",
       "3.87 BM"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "Spin-only magnetic moment depends only on the number of unpaired electrons n: $\\mu=\\sqrt{n(n+2)}$ BM.",
       "formula": "$\\mu=\\sqrt{n(n+2)}$",
@@ -353,12 +1055,12 @@
      "tag": "MHT-CET 2026 · 14 May (E)",
      "q": "The magnetic moment of $\\ce{Fe^3+}$ (Z = 26) is due to how many unpaired electrons, and what is its value?",
      "o": [
-      "3, 3.87 BM",
-      "4, 4.90 BM",
       "5, 5.92 BM",
-      "1, 1.73 BM"
+      "1, 1.73 BM",
+      "3, 3.87 BM",
+      "4, 4.90 BM"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "Spin-only magnetic moment depends only on the number of unpaired electrons n: $\\mu=\\sqrt{n(n+2)}$ BM.",
       "formula": "$\\mu=\\sqrt{n(n+2)}$",
@@ -373,12 +1075,12 @@
      "tag": "MHT-CET 2026 · 14 May (M)",
      "q": "The number of unpaired electrons in the divalent cation of an element with Z = 25 is",
      "o": [
-      "4",
-      "5",
+      "3",
       "2",
-      "3"
+      "5",
+      "4"
      ],
-     "a": 1,
+     "a": 2,
      "exp": {
       "concept": "When a d-block atom forms an ion, the <b>4s electrons leave first</b>, then 3d.",
       "formula": "",
@@ -393,8 +1095,8 @@
      "tag": "MHT-CET 2026 · 14 May (M)",
      "q": "Which cation has the maximum number of unpaired electrons?",
      "o": [
-      "$\\ce{Cu^2+}$",
       "$\\ce{Ni^2+}$",
+      "$\\ce{Cu^2+}$",
       "$\\ce{Mn^2+}$",
       "$\\ce{Cr^3+}$"
      ],
@@ -413,9 +1115,9 @@
      "tag": "MHT-CET 2026 · 13 May (E)",
      "q": "The magnetic moment of $\\ce{Cr^3+}$ is 3.87 BM. The number of unpaired electrons in it is",
      "o": [
+      "5",
       "2",
       "4",
-      "5",
       "3"
      ],
      "a": 3,
@@ -433,12 +1135,12 @@
      "tag": "MHT-CET 2026 · 15 Apr (M)",
      "q": "The calculated spin-only magnetic moment of $\\ce{Cu^2+}$ (Z = 29) is",
      "o": [
-      "0",
-      "2.83 BM",
       "3.87 BM",
-      "1.73 BM"
+      "1.73 BM",
+      "2.83 BM",
+      "0"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "Spin-only magnetic moment depends only on the number of unpaired electrons n: $\\mu=\\sqrt{n(n+2)}$ BM.",
       "formula": "$\\mu=\\sqrt{n(n+2)}$",
@@ -454,12 +1156,12 @@
      "tag": "MHT-CET 2026 · 13 Apr (E)",
      "q": "Which two ions have the same spin-only magnetic moment?",
      "o": [
-      "$\\ce{Ti^3+}$ and $\\ce{Cr^3+}$",
       "$\\ce{Mn^2+}$ and $\\ce{Fe^3+}$",
+      "$\\ce{Cr^3+}$ and $\\ce{Mn^2+}$",
       "$\\ce{Sc^3+}$ and $\\ce{Ti^3+}$",
-      "$\\ce{Cr^3+}$ and $\\ce{Mn^2+}$"
+      "$\\ce{Ti^3+}$ and $\\ce{Cr^3+}$"
      ],
-     "a": 1,
+     "a": 0,
      "exp": {
       "concept": "Spin-only magnetic moment depends only on the number of unpaired electrons n: $\\mu=\\sqrt{n(n+2)}$ BM.",
       "formula": "",
@@ -476,11 +1178,11 @@
      "q": "Which pair has the same calculated spin-only magnetic moment?",
      "o": [
       "$\\ce{Cr^3+}$ and $\\ce{Zn^2+}$",
-      "$\\ce{Cu^2+}$ and $\\ce{Ti^3+}$",
       "$\\ce{Fe^2+}$ and $\\ce{Fe^3+}$",
+      "$\\ce{Cu^2+}$ and $\\ce{Ti^3+}$",
       "$\\ce{Ni^2+}$ and $\\ce{Co^2+}$"
      ],
-     "a": 1,
+     "a": 2,
      "exp": {
       "concept": "Spin-only magnetic moment depends only on the number of unpaired electrons n: $\\mu=\\sqrt{n(n+2)}$ BM.",
       "formula": "",
@@ -495,12 +1197,12 @@
      "tag": "MHT-CET 2026 · 11 Apr (M)",
      "q": "Which set contains only paramagnetic ions?",
      "o": [
-      "$\\ce{Sc^3+}$, $\\ce{Ti^3+}$, $\\ce{V^3+}$",
-      "$\\ce{Cr^3+}$, $\\ce{Fe^2+}$, $\\ce{Cu^2+}$",
       "$\\ce{Zn^2+}$, $\\ce{Ni^2+}$, $\\ce{Co^2+}$",
-      "$\\ce{Cu+}$, $\\ce{Fe^3+}$, $\\ce{Mn^2+}$"
+      "$\\ce{Sc^3+}$, $\\ce{Ti^3+}$, $\\ce{V^3+}$",
+      "$\\ce{Cu+}$, $\\ce{Fe^3+}$, $\\ce{Mn^2+}$",
+      "$\\ce{Cr^3+}$, $\\ce{Fe^2+}$, $\\ce{Cu^2+}$"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "Spin-only magnetic moment depends only on the number of unpaired electrons n: $\\mu=\\sqrt{n(n+2)}$ BM.",
       "formula": "",
@@ -517,9 +1219,9 @@
      "q": "Which 3d ion forms colourless compounds?",
      "o": [
       "$\\ce{Sc^3+}$",
-      "$\\ce{Ti^3+}$",
+      "$\\ce{V^3+}$",
       "$\\ce{Cr^3+}$",
-      "$\\ce{V^3+}$"
+      "$\\ce{Ti^3+}$"
      ],
      "a": 0,
      "exp": {
@@ -537,8 +1239,8 @@
      "q": "Which ion can show d–d transition and is paramagnetic?",
      "o": [
       "$\\ce{Zn^2+}$",
-      "$\\ce{Sc^3+}$",
       "$\\ce{Cu+}$",
+      "$\\ce{Sc^3+}$",
       "$\\ce{Ni^2+}$"
      ],
      "a": 3,
@@ -559,10 +1261,10 @@
      "o": [
       "half-filled only",
       "partly filled",
-      "empty or completely filled",
-      "filled with one electron"
+      "filled with one electron",
+      "empty or completely filled"
      ],
-     "a": 2,
+     "a": 3,
      "exp": {
       "concept": "Colour is due to d–d transition: an electron jumps between split d orbitals by absorbing visible light. This needs a partly filled d subshell. $d^0$ and $d^{10}$ ions are colourless.",
       "formula": "",
@@ -577,12 +1279,12 @@
      "tag": "MHT-CET 2026 · 16 Apr (M)",
      "q": "The colour of compounds of transition metals is mainly due to",
      "o": [
-      "the presence of unpaired d electrons and d–d transitions",
+      "the presence of 4s electrons",
       "high density of the metal",
       "large atomic size",
-      "the presence of 4s electrons"
+      "the presence of unpaired d electrons and d–d transitions"
      ],
-     "a": 0,
+     "a": 3,
      "exp": {
       "concept": "Colour is due to d–d transition: an electron jumps between split d orbitals by absorbing visible light. This needs a partly filled d subshell. $d^0$ and $d^{10}$ ions are colourless.",
       "formula": "",
@@ -597,8 +1299,8 @@
      "tag": "MHT-CET 2026 · 15 Apr (E)",
      "q": "Which element forms colourless compounds in its +3 state?",
      "o": [
-      "V",
       "Fe",
+      "V",
       "La",
       "Ti"
      ],
@@ -617,12 +1319,12 @@
      "tag": "MHT-CET 2026 · 13 Apr (E)",
      "q": "Which cation forms coloured compounds?",
      "o": [
-      "$\\ce{Ti^4+}$",
-      "$\\ce{Zn^2+}$",
       "$\\ce{V^3+}$",
-      "$\\ce{Sc^3+}$"
+      "$\\ce{Zn^2+}$",
+      "$\\ce{Sc^3+}$",
+      "$\\ce{Ti^4+}$"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "Colour is due to d–d transition: an electron jumps between split d orbitals by absorbing visible light. This needs a partly filled d subshell. $d^0$ and $d^{10}$ ions are colourless.",
       "formula": "",
@@ -637,12 +1339,12 @@
      "tag": "MHT-CET 2025 · 27 Apr (E)",
      "q": "Which pair of ions forms colourless compounds?",
      "o": [
-      "$\\ce{Ti^3+}$ and $\\ce{Zn^2+}$",
       "$\\ce{Ni^2+}$ and $\\ce{Sc^3+}$",
-      "$\\ce{Ti^4+}$ and $\\ce{Zn^2+}$",
-      "$\\ce{Cu^2+}$ and $\\ce{Cu+}$"
+      "$\\ce{Cu^2+}$ and $\\ce{Cu+}$",
+      "$\\ce{Ti^3+}$ and $\\ce{Zn^2+}$",
+      "$\\ce{Ti^4+}$ and $\\ce{Zn^2+}$"
      ],
-     "a": 2,
+     "a": 3,
      "exp": {
       "concept": "Colour is due to d–d transition: an electron jumps between split d orbitals by absorbing visible light. This needs a partly filled d subshell. $d^0$ and $d^{10}$ ions are colourless.",
       "formula": "",
@@ -657,12 +1359,12 @@
      "tag": "MHT-CET 2025 · 26 Apr (M)",
      "q": "Which cation has zero magnetic moment?",
      "o": [
-      "$\\ce{Co^2+}$",
+      "$\\ce{Zn^2+}$",
       "$\\ce{Cu^2+}$",
       "$\\ce{Fe^2+}$",
-      "$\\ce{Zn^2+}$"
+      "$\\ce{Co^2+}$"
      ],
-     "a": 3,
+     "a": 0,
      "exp": {
       "concept": "Spin-only magnetic moment depends only on the number of unpaired electrons n: $\\mu=\\sqrt{n(n+2)}$ BM.",
       "formula": "",
@@ -677,12 +1379,12 @@
      "tag": "MHT-CET 2025 · 25 Apr (E)",
      "q": "Which ion has the highest spin-only magnetic moment?",
      "o": [
-      "$\\ce{Co^2+}$",
-      "$\\ce{Mn^2+}$",
+      "$\\ce{Fe^2+}$",
       "$\\ce{Cr^3+}$",
-      "$\\ce{Fe^2+}$"
+      "$\\ce{Co^2+}$",
+      "$\\ce{Mn^2+}$"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "Spin-only magnetic moment depends only on the number of unpaired electrons n: $\\mu=\\sqrt{n(n+2)}$ BM.",
       "formula": "",
@@ -694,13 +1396,1003 @@
      }
     },
     {
+     "tag": "MHT-CET 2021 · 23 Sep (E)",
+     "q": "The spin-only magnetic moment of $\\ce{Ni^2+}$ (Z = 28) is",
+     "o": [
+      "2.83 BM",
+      "3.87 BM",
+      "5.92 BM",
+      "1.73 BM"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Spin-only magnetic moment depends only on the number of unpaired electrons n: $\\mu=\\sqrt{n(n+2)}$ BM.",
+      "formula": "$\\mu=\\sqrt{n(n+2)}\\ \\text{BM}$",
+      "steps": [
+       "$\\ce{Ni^2+}$ is $3d^{8}$, so unpaired electrons $n=2$.",
+       "$\\mu=\\sqrt{2\\times4}=\\sqrt{8}$",
+       "$\\mu=2.83$ BM"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2021 · 21 Sep (M)",
+     "q": "The spin-only magnetic moment of a species with one unpaired electron is",
+     "o": [
+      "2.83 BM",
+      "1.00 BM",
+      "1.73 BM",
+      "3.87 BM"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Spin-only magnetic moment depends only on the number of unpaired electrons n: $\\mu=\\sqrt{n(n+2)}$ BM.",
+      "formula": "$\\mu=\\sqrt{n(n+2)}$",
+      "steps": [
+       "$n=1$",
+       "$\\mu=\\sqrt{1\\times3}=1.73$ BM"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2021 · 24 Sep (E)",
+     "q": "Which ion will NOT form coloured compounds?",
+     "o": [
+      "$\\ce{Mn^3+}$",
+      "$\\ce{Cu+}$",
+      "$\\ce{Co^3+}$",
+      "$\\ce{Fe^2+}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Colour is due to d–d transition: an electron jumps between split d orbitals by absorbing visible light. This needs a partly filled d subshell. $d^0$ and $d^{10}$ ions are colourless.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Co^3+}$: $3d^{6}$, d–d transition possible, coloured.",
+       "$\\ce{Mn^3+}$: $3d^{4}$, d–d transition possible, coloured.",
+       "$\\ce{Fe^2+}$: $3d^{6}$, d–d transition possible, coloured.",
+       "$\\ce{Cu+}$: $3d^{10}$, d subshell full, colourless. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2020 · 15 Oct (E)",
+     "q": "The spin-only magnetic moment of $\\ce{Cr^3+}$ (Z = 24) is",
+     "o": [
+      "2.83 BM",
+      "5.92 BM",
+      "3.87 BM",
+      "4.90 BM"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Spin-only magnetic moment depends only on the number of unpaired electrons n: $\\mu=\\sqrt{n(n+2)}$ BM.",
+      "formula": "$\\mu=\\sqrt{n(n+2)}\\ \\text{BM}$",
+      "steps": [
+       "$\\ce{Cr^3+}$ is $3d^{3}$, so unpaired electrons $n=3$.",
+       "$\\mu=\\sqrt{3\\times5}=\\sqrt{15}$",
+       "$\\mu=3.87$ BM"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The number of unpaired electrons in $\\ce{Ti^3+}$ (Z = 22) is",
+     "o": [
+      "2",
+      "4",
+      "0",
+      "1"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "When a d-block atom forms an ion, the <b>4s electrons leave first</b>, then 3d.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Ti^3+}$ is $3d^{1}$.",
+       "Put one electron in each of the five boxes, then pair.",
+       "Unpaired electrons = 1."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The number of unpaired electrons in $\\ce{V^3+}$ (Z = 23) is",
+     "o": [
+      "2",
+      "3",
+      "0",
+      "4"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "When a d-block atom forms an ion, the <b>4s electrons leave first</b>, then 3d.",
+      "formula": "",
+      "steps": [
+       "$\\ce{V^3+}$ is $3d^{2}$.",
+       "Put one electron in each of the five boxes, then pair.",
+       "Unpaired electrons = 2."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The number of unpaired electrons in $\\ce{V^2+}$ (Z = 23) is",
+     "o": [
+      "3",
+      "1",
+      "4",
+      "0"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "When a d-block atom forms an ion, the <b>4s electrons leave first</b>, then 3d.",
+      "formula": "",
+      "steps": [
+       "$\\ce{V^2+}$ is $3d^{3}$.",
+       "Put one electron in each of the five boxes, then pair.",
+       "Unpaired electrons = 3."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The number of unpaired electrons in $\\ce{Cr^2+}$ (Z = 24) is",
+     "o": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "When a d-block atom forms an ion, the <b>4s electrons leave first</b>, then 3d.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Cr^2+}$ is $3d^{4}$.",
+       "Put one electron in each of the five boxes, then pair.",
+       "Unpaired electrons = 4."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The number of unpaired electrons in $\\ce{Cr^3+}$ (Z = 24) is",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "5"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "When a d-block atom forms an ion, the <b>4s electrons leave first</b>, then 3d.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Cr^3+}$ is $3d^{3}$.",
+       "Put one electron in each of the five boxes, then pair.",
+       "Unpaired electrons = 3."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The number of unpaired electrons in $\\ce{Mn^2+}$ (Z = 25) is",
+     "o": [
+      "5",
+      "1",
+      "2",
+      "4"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "When a d-block atom forms an ion, the <b>4s electrons leave first</b>, then 3d.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Mn^2+}$ is $3d^{5}$.",
+       "Put one electron in each of the five boxes, then pair.",
+       "Unpaired electrons = 5."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The number of unpaired electrons in $\\ce{Mn^3+}$ (Z = 25) is",
+     "o": [
+      "5",
+      "0",
+      "2",
+      "4"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "When a d-block atom forms an ion, the <b>4s electrons leave first</b>, then 3d.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Mn^3+}$ is $3d^{4}$.",
+       "Put one electron in each of the five boxes, then pair.",
+       "Unpaired electrons = 4."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The number of unpaired electrons in $\\ce{Fe^2+}$ (Z = 26) is",
+     "o": [
+      "3",
+      "0",
+      "4",
+      "1"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "When a d-block atom forms an ion, the <b>4s electrons leave first</b>, then 3d.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Fe^2+}$ is $3d^{6}$.",
+       "Put one electron in each of the five boxes, then pair.",
+       "Unpaired electrons = 4."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The number of unpaired electrons in $\\ce{Fe^3+}$ (Z = 26) is",
+     "o": [
+      "3",
+      "0",
+      "5",
+      "1"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "When a d-block atom forms an ion, the <b>4s electrons leave first</b>, then 3d.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Fe^3+}$ is $3d^{5}$.",
+       "Put one electron in each of the five boxes, then pair.",
+       "Unpaired electrons = 5."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The number of unpaired electrons in $\\ce{Co^2+}$ (Z = 27) is",
+     "o": [
+      "4",
+      "2",
+      "3",
+      "1"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "When a d-block atom forms an ion, the <b>4s electrons leave first</b>, then 3d.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Co^2+}$ is $3d^{7}$.",
+       "Put one electron in each of the five boxes, then pair.",
+       "Unpaired electrons = 3."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The number of unpaired electrons in $\\ce{Co^3+}$ (Z = 27) is",
+     "o": [
+      "3",
+      "2",
+      "4",
+      "1"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "When a d-block atom forms an ion, the <b>4s electrons leave first</b>, then 3d.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Co^3+}$ is $3d^{6}$.",
+       "Put one electron in each of the five boxes, then pair.",
+       "Unpaired electrons = 4."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The number of unpaired electrons in $\\ce{Ni^2+}$ (Z = 28) is",
+     "o": [
+      "3",
+      "5",
+      "2",
+      "0"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "When a d-block atom forms an ion, the <b>4s electrons leave first</b>, then 3d.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Ni^2+}$ is $3d^{8}$.",
+       "Put one electron in each of the five boxes, then pair.",
+       "Unpaired electrons = 2."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The number of unpaired electrons in $\\ce{Cu^2+}$ (Z = 29) is",
+     "o": [
+      "3",
+      "2",
+      "1",
+      "4"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "When a d-block atom forms an ion, the <b>4s electrons leave first</b>, then 3d.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Cu^2+}$ is $3d^{9}$.",
+       "Put one electron in each of the five boxes, then pair.",
+       "Unpaired electrons = 1."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The number of unpaired electrons in $\\ce{Zn^2+}$ (Z = 30) is",
+     "o": [
+      "3",
+      "0",
+      "2",
+      "4"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "When a d-block atom forms an ion, the <b>4s electrons leave first</b>, then 3d.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Zn^2+}$ is $3d^{10}$.",
+       "Put one electron in each of the five boxes, then pair.",
+       "Unpaired electrons = 0."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The number of unpaired electrons in $\\ce{Sc^3+}$ (Z = 21) is",
+     "o": [
+      "1",
+      "2",
+      "0",
+      "4"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "When a d-block atom forms an ion, the <b>4s electrons leave first</b>, then 3d.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Sc^3+}$ is $3d^{0}$.",
+       "Put one electron in each of the five boxes, then pair.",
+       "Unpaired electrons = 0."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The number of unpaired electrons in $\\ce{Cu+}$ (Z = 29) is",
+     "o": [
+      "5",
+      "4",
+      "1",
+      "0"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "When a d-block atom forms an ion, the <b>4s electrons leave first</b>, then 3d.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Cu+}$ is $3d^{10}$.",
+       "Put one electron in each of the five boxes, then pair.",
+       "Unpaired electrons = 0."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The spin-only magnetic moment of $\\ce{Ti^3+}$ (Z = 22) is",
+     "o": [
+      "0 BM",
+      "1.73 BM",
+      "4.90 BM",
+      "2.83 BM"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Spin-only magnetic moment depends only on the number of unpaired electrons n: $\\mu=\\sqrt{n(n+2)}$ BM.",
+      "formula": "$\\mu=\\sqrt{n(n+2)}\\ \\text{BM}$",
+      "steps": [
+       "$\\ce{Ti^3+}$ is $3d^{1}$, so unpaired electrons $n=1$.",
+       "$\\mu=\\sqrt{1\\times3}=\\sqrt{3}$",
+       "$\\mu=1.73$ BM"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The spin-only magnetic moment of $\\ce{V^3+}$ (Z = 23) is",
+     "o": [
+      "0 BM",
+      "4.90 BM",
+      "2.83 BM",
+      "3.87 BM"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Spin-only magnetic moment depends only on the number of unpaired electrons n: $\\mu=\\sqrt{n(n+2)}$ BM.",
+      "formula": "$\\mu=\\sqrt{n(n+2)}\\ \\text{BM}$",
+      "steps": [
+       "$\\ce{V^3+}$ is $3d^{2}$, so unpaired electrons $n=2$.",
+       "$\\mu=\\sqrt{2\\times4}=\\sqrt{8}$",
+       "$\\mu=2.83$ BM"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The spin-only magnetic moment of $\\ce{V^2+}$ (Z = 23) is",
+     "o": [
+      "0 BM",
+      "1.73 BM",
+      "2.83 BM",
+      "3.87 BM"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Spin-only magnetic moment depends only on the number of unpaired electrons n: $\\mu=\\sqrt{n(n+2)}$ BM.",
+      "formula": "$\\mu=\\sqrt{n(n+2)}\\ \\text{BM}$",
+      "steps": [
+       "$\\ce{V^2+}$ is $3d^{3}$, so unpaired electrons $n=3$.",
+       "$\\mu=\\sqrt{3\\times5}=\\sqrt{15}$",
+       "$\\mu=3.87$ BM"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The spin-only magnetic moment of $\\ce{Cr^2+}$ (Z = 24) is",
+     "o": [
+      "2.83 BM",
+      "4.90 BM",
+      "3.87 BM",
+      "1.73 BM"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Spin-only magnetic moment depends only on the number of unpaired electrons n: $\\mu=\\sqrt{n(n+2)}$ BM.",
+      "formula": "$\\mu=\\sqrt{n(n+2)}\\ \\text{BM}$",
+      "steps": [
+       "$\\ce{Cr^2+}$ is $3d^{4}$, so unpaired electrons $n=4$.",
+       "$\\mu=\\sqrt{4\\times6}=\\sqrt{24}$",
+       "$\\mu=4.90$ BM"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The spin-only magnetic moment of $\\ce{Mn^2+}$ (Z = 25) is",
+     "o": [
+      "0 BM",
+      "4.90 BM",
+      "5.92 BM",
+      "2.83 BM"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Spin-only magnetic moment depends only on the number of unpaired electrons n: $\\mu=\\sqrt{n(n+2)}$ BM.",
+      "formula": "$\\mu=\\sqrt{n(n+2)}\\ \\text{BM}$",
+      "steps": [
+       "$\\ce{Mn^2+}$ is $3d^{5}$, so unpaired electrons $n=5$.",
+       "$\\mu=\\sqrt{5\\times7}=\\sqrt{35}$",
+       "$\\mu=5.92$ BM"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The spin-only magnetic moment of $\\ce{Mn^3+}$ (Z = 25) is",
+     "o": [
+      "1.73 BM",
+      "3.87 BM",
+      "4.90 BM",
+      "0 BM"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Spin-only magnetic moment depends only on the number of unpaired electrons n: $\\mu=\\sqrt{n(n+2)}$ BM.",
+      "formula": "$\\mu=\\sqrt{n(n+2)}\\ \\text{BM}$",
+      "steps": [
+       "$\\ce{Mn^3+}$ is $3d^{4}$, so unpaired electrons $n=4$.",
+       "$\\mu=\\sqrt{4\\times6}=\\sqrt{24}$",
+       "$\\mu=4.90$ BM"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The spin-only magnetic moment of $\\ce{Fe^2+}$ (Z = 26) is",
+     "o": [
+      "5.92 BM",
+      "0 BM",
+      "1.73 BM",
+      "4.90 BM"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Spin-only magnetic moment depends only on the number of unpaired electrons n: $\\mu=\\sqrt{n(n+2)}$ BM.",
+      "formula": "$\\mu=\\sqrt{n(n+2)}\\ \\text{BM}$",
+      "steps": [
+       "$\\ce{Fe^2+}$ is $3d^{6}$, so unpaired electrons $n=4$.",
+       "$\\mu=\\sqrt{4\\times6}=\\sqrt{24}$",
+       "$\\mu=4.90$ BM"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The spin-only magnetic moment of $\\ce{Fe^3+}$ (Z = 26) is",
+     "o": [
+      "4.90 BM",
+      "1.73 BM",
+      "3.87 BM",
+      "5.92 BM"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Spin-only magnetic moment depends only on the number of unpaired electrons n: $\\mu=\\sqrt{n(n+2)}$ BM.",
+      "formula": "$\\mu=\\sqrt{n(n+2)}\\ \\text{BM}$",
+      "steps": [
+       "$\\ce{Fe^3+}$ is $3d^{5}$, so unpaired electrons $n=5$.",
+       "$\\mu=\\sqrt{5\\times7}=\\sqrt{35}$",
+       "$\\mu=5.92$ BM"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The spin-only magnetic moment of $\\ce{Co^2+}$ (Z = 27) is",
+     "o": [
+      "5.92 BM",
+      "1.73 BM",
+      "3.87 BM",
+      "2.83 BM"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Spin-only magnetic moment depends only on the number of unpaired electrons n: $\\mu=\\sqrt{n(n+2)}$ BM.",
+      "formula": "$\\mu=\\sqrt{n(n+2)}\\ \\text{BM}$",
+      "steps": [
+       "$\\ce{Co^2+}$ is $3d^{7}$, so unpaired electrons $n=3$.",
+       "$\\mu=\\sqrt{3\\times5}=\\sqrt{15}$",
+       "$\\mu=3.87$ BM"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The spin-only magnetic moment of $\\ce{Co^3+}$ (Z = 27) is",
+     "o": [
+      "4.90 BM",
+      "1.73 BM",
+      "3.87 BM",
+      "5.92 BM"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Spin-only magnetic moment depends only on the number of unpaired electrons n: $\\mu=\\sqrt{n(n+2)}$ BM.",
+      "formula": "$\\mu=\\sqrt{n(n+2)}\\ \\text{BM}$",
+      "steps": [
+       "$\\ce{Co^3+}$ is $3d^{6}$, so unpaired electrons $n=4$.",
+       "$\\mu=\\sqrt{4\\times6}=\\sqrt{24}$",
+       "$\\mu=4.90$ BM"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The spin-only magnetic moment of $\\ce{Cu^2+}$ (Z = 29) is",
+     "o": [
+      "1.73 BM",
+      "5.92 BM",
+      "4.90 BM",
+      "2.83 BM"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Spin-only magnetic moment depends only on the number of unpaired electrons n: $\\mu=\\sqrt{n(n+2)}$ BM.",
+      "formula": "$\\mu=\\sqrt{n(n+2)}\\ \\text{BM}$",
+      "steps": [
+       "$\\ce{Cu^2+}$ is $3d^{9}$, so unpaired electrons $n=1$.",
+       "$\\mu=\\sqrt{1\\times3}=\\sqrt{3}$",
+       "$\\mu=1.73$ BM"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The spin-only magnetic moment of $\\ce{Zn^2+}$ (Z = 30) is",
+     "o": [
+      "5.92 BM",
+      "0 BM",
+      "2.83 BM",
+      "4.90 BM"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Spin-only magnetic moment depends only on the number of unpaired electrons n: $\\mu=\\sqrt{n(n+2)}$ BM.",
+      "formula": "$\\mu=\\sqrt{n(n+2)}\\ \\text{BM}$",
+      "steps": [
+       "$\\ce{Zn^2+}$ is $3d^{10}$, so unpaired electrons $n=0$.",
+       "$\\mu=\\sqrt{0\\times2}=\\sqrt{0}$",
+       "$\\mu=0$ BM"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The spin-only magnetic moment of $\\ce{Sc^3+}$ (Z = 21) is",
+     "o": [
+      "2.83 BM",
+      "1.73 BM",
+      "5.92 BM",
+      "0 BM"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Spin-only magnetic moment depends only on the number of unpaired electrons n: $\\mu=\\sqrt{n(n+2)}$ BM.",
+      "formula": "$\\mu=\\sqrt{n(n+2)}\\ \\text{BM}$",
+      "steps": [
+       "$\\ce{Sc^3+}$ is $3d^{0}$, so unpaired electrons $n=0$.",
+       "$\\mu=\\sqrt{0\\times2}=\\sqrt{0}$",
+       "$\\mu=0$ BM"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The spin-only magnetic moment of $\\ce{Cu+}$ (Z = 29) is",
+     "o": [
+      "5.92 BM",
+      "3.87 BM",
+      "0 BM",
+      "2.83 BM"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Spin-only magnetic moment depends only on the number of unpaired electrons n: $\\mu=\\sqrt{n(n+2)}$ BM.",
+      "formula": "$\\mu=\\sqrt{n(n+2)}\\ \\text{BM}$",
+      "steps": [
+       "$\\ce{Cu+}$ is $3d^{10}$, so unpaired electrons $n=0$.",
+       "$\\mu=\\sqrt{0\\times2}=\\sqrt{0}$",
+       "$\\mu=0$ BM"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A transition metal ion has a magnetic moment of 1.73 BM. The number of unpaired electrons is",
+     "o": [
+      "4",
+      "2",
+      "1",
+      "3"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Spin-only magnetic moment depends only on the number of unpaired electrons n: $\\mu=\\sqrt{n(n+2)}$ BM.",
+      "formula": "$\\mu=\\sqrt{n(n+2)}$",
+      "steps": [
+       "$1.73^2\\approx3$",
+       "$n(n+2)=3=1\\times3$, so $n=1$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A transition metal ion has a magnetic moment of 2.83 BM. The number of unpaired electrons is",
+     "o": [
+      "2",
+      "4",
+      "1",
+      "3"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Spin-only magnetic moment depends only on the number of unpaired electrons n: $\\mu=\\sqrt{n(n+2)}$ BM.",
+      "formula": "$\\mu=\\sqrt{n(n+2)}$",
+      "steps": [
+       "$2.83^2\\approx8$",
+       "$n(n+2)=8=2\\times4$, so $n=2$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A transition metal ion has a magnetic moment of 3.87 BM. The number of unpaired electrons is",
+     "o": [
+      "4",
+      "2",
+      "1",
+      "3"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Spin-only magnetic moment depends only on the number of unpaired electrons n: $\\mu=\\sqrt{n(n+2)}$ BM.",
+      "formula": "$\\mu=\\sqrt{n(n+2)}$",
+      "steps": [
+       "$3.87^2\\approx15$",
+       "$n(n+2)=15=3\\times5$, so $n=3$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A transition metal ion has a magnetic moment of 4.90 BM. The number of unpaired electrons is",
+     "o": [
+      "2",
+      "4",
+      "1",
+      "3"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Spin-only magnetic moment depends only on the number of unpaired electrons n: $\\mu=\\sqrt{n(n+2)}$ BM.",
+      "formula": "$\\mu=\\sqrt{n(n+2)}$",
+      "steps": [
+       "$4.90^2\\approx24$",
+       "$n(n+2)=24=4\\times6$, so $n=4$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A transition metal ion has a magnetic moment of 5.92 BM. The number of unpaired electrons is",
+     "o": [
+      "1",
+      "3",
+      "5",
+      "2"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Spin-only magnetic moment depends only on the number of unpaired electrons n: $\\mu=\\sqrt{n(n+2)}$ BM.",
+      "formula": "$\\mu=\\sqrt{n(n+2)}$",
+      "steps": [
+       "$5.92^2\\approx35$",
+       "$n(n+2)=35=5\\times7$, so $n=5$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2021 · 24 Sep (E)",
+     "q": "Which ion will NOT form coloured compounds?",
+     "o": [
+      "$\\ce{Fe^3+}$",
+      "$\\ce{Ti^4+}$",
+      "$\\ce{Ti^3+}$",
+      "$\\ce{Cu^2+}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Colour is due to d–d transition: an electron jumps between split d orbitals by absorbing visible light. This needs a partly filled d subshell. $d^0$ and $d^{10}$ ions are colourless.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Ti^3+}$: $3d^{1}$, d–d transition possible, coloured.",
+       "$\\ce{Cu^2+}$: $3d^{9}$, d–d transition possible, coloured.",
+       "$\\ce{Fe^3+}$: $3d^{5}$, d–d transition possible, coloured.",
+       "$\\ce{Ti^4+}$: $3d^0$, no d electron, colourless. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2021 · 24 Sep (E)",
+     "q": "Which ion will NOT form coloured compounds?",
+     "o": [
+      "$\\ce{Fe^2+}$",
+      "$\\ce{V^2+}$",
+      "$\\ce{Sc^3+}$",
+      "$\\ce{V^3+}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Colour is due to d–d transition: an electron jumps between split d orbitals by absorbing visible light. This needs a partly filled d subshell. $d^0$ and $d^{10}$ ions are colourless.",
+      "formula": "",
+      "steps": [
+       "$\\ce{V^3+}$: $3d^{2}$, d–d transition possible, coloured.",
+       "$\\ce{Fe^2+}$: $3d^{6}$, d–d transition possible, coloured.",
+       "$\\ce{V^2+}$: $3d^{3}$, d–d transition possible, coloured.",
+       "$\\ce{Sc^3+}$: $3d^0$, no d electron, colourless. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2021 · 24 Sep (E)",
+     "q": "Which ion will NOT form coloured compounds?",
+     "o": [
+      "$\\ce{Fe^3+}$",
+      "$\\ce{Co^3+}$",
+      "$\\ce{Cr^2+}$",
+      "$\\ce{Zn^2+}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Colour is due to d–d transition: an electron jumps between split d orbitals by absorbing visible light. This needs a partly filled d subshell. $d^0$ and $d^{10}$ ions are colourless.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Cr^2+}$: $3d^{4}$, d–d transition possible, coloured.",
+       "$\\ce{Co^3+}$: $3d^{6}$, d–d transition possible, coloured.",
+       "$\\ce{Fe^3+}$: $3d^{5}$, d–d transition possible, coloured.",
+       "$\\ce{Zn^2+}$: $3d^{10}$, d subshell full, colourless. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which ion forms coloured aqueous solutions?",
+     "o": [
+      "$\\ce{Sc^3+}$",
+      "$\\ce{Cu+}$",
+      "$\\ce{Mn^3+}$",
+      "$\\ce{Ti^4+}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Colour is due to d–d transition: an electron jumps between split d orbitals by absorbing visible light. This needs a partly filled d subshell. $d^0$ and $d^{10}$ ions are colourless.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Ti^4+}$: $3d^0$, no d electron, colourless.",
+       "$\\ce{Sc^3+}$: $3d^0$, no d electron, colourless.",
+       "$\\ce{Cu+}$: $3d^{10}$, d subshell full, colourless.",
+       "$\\ce{Mn^3+}$: $3d^{4}$, d–d transition possible, coloured. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which ion forms coloured aqueous solutions?",
+     "o": [
+      "$\\ce{V^2+}$",
+      "$\\ce{Ti^4+}$",
+      "$\\ce{Cu+}$",
+      "$\\ce{Sc^3+}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Colour is due to d–d transition: an electron jumps between split d orbitals by absorbing visible light. This needs a partly filled d subshell. $d^0$ and $d^{10}$ ions are colourless.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Cu+}$: $3d^{10}$, d subshell full, colourless.",
+       "$\\ce{Ti^4+}$: $3d^0$, no d electron, colourless.",
+       "$\\ce{Sc^3+}$: $3d^0$, no d electron, colourless.",
+       "$\\ce{V^2+}$: $3d^{3}$, d–d transition possible, coloured. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which ion forms coloured aqueous solutions?",
+     "o": [
+      "$\\ce{Zn^2+}$",
+      "$\\ce{Ti^4+}$",
+      "$\\ce{Sc^3+}$",
+      "$\\ce{Ni^2+}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Colour is due to d–d transition: an electron jumps between split d orbitals by absorbing visible light. This needs a partly filled d subshell. $d^0$ and $d^{10}$ ions are colourless.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Zn^2+}$: $3d^{10}$, d subshell full, colourless.",
+       "$\\ce{Sc^3+}$: $3d^0$, no d electron, colourless.",
+       "$\\ce{Ti^4+}$: $3d^0$, no d electron, colourless.",
+       "$\\ce{Ni^2+}$: $3d^{8}$, d–d transition possible, coloured. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which ion forms coloured aqueous solutions?",
+     "o": [
+      "$\\ce{Cu+}$",
+      "$\\ce{Sc^3+}$",
+      "$\\ce{Zn^2+}$",
+      "$\\ce{Fe^2+}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Colour is due to d–d transition: an electron jumps between split d orbitals by absorbing visible light. This needs a partly filled d subshell. $d^0$ and $d^{10}$ ions are colourless.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Zn^2+}$: $3d^{10}$, d subshell full, colourless.",
+       "$\\ce{Cu+}$: $3d^{10}$, d subshell full, colourless.",
+       "$\\ce{Sc^3+}$: $3d^0$, no d electron, colourless.",
+       "$\\ce{Fe^2+}$: $3d^{6}$, d–d transition possible, coloured. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which ion forms coloured aqueous solutions?",
+     "o": [
+      "$\\ce{Cu^2+}$",
+      "$\\ce{Ti^4+}$",
+      "$\\ce{Zn^2+}$",
+      "$\\ce{Sc^3+}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Colour is due to d–d transition: an electron jumps between split d orbitals by absorbing visible light. This needs a partly filled d subshell. $d^0$ and $d^{10}$ ions are colourless.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Ti^4+}$: $3d^0$, no d electron, colourless.",
+       "$\\ce{Zn^2+}$: $3d^{10}$, d subshell full, colourless.",
+       "$\\ce{Sc^3+}$: $3d^0$, no d electron, colourless.",
+       "$\\ce{Cu^2+}$: $3d^{9}$, d–d transition possible, coloured. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "Practice (CET pattern)",
      "q": "The spin-only magnetic moment of Fe<sup>3+</sup> is",
      "o": [
-      "4.90 BM",
+      "3.87 BM",
       "5.92 BM",
-      "1.73 BM",
-      "3.87 BM"
+      "4.90 BM",
+      "1.73 BM"
      ],
      "a": 1,
      "exp": {
@@ -718,8 +2410,8 @@
      "q": "The colour of most transition-metal ions in solution is due to",
      "o": [
       "complete d subshells",
-      "nuclear spin",
       "the presence of s electrons",
+      "nuclear spin",
       "d–d transitions of electrons"
      ],
      "a": 3,
@@ -737,12 +2429,12 @@
      "tag": "Practice (CET pattern)",
      "q": "Which of the following ions is colourless in aqueous solution?",
      "o": [
+      "Sc<sup>3+</sup>",
       "Cr<sup>3+</sup>",
-      "Cu<sup>2+</sup>",
       "Ti<sup>3+</sup>",
-      "Sc<sup>3+</sup>"
+      "Cu<sup>2+</sup>"
      ],
-     "a": 3,
+     "a": 0,
      "exp": {
       "concept": "Colour is due to d–d transition: an electron jumps between split d orbitals by absorbing visible light. This needs a partly filled d subshell. $d^0$ and $d^{10}$ ions are colourless.",
       "formula": "",
@@ -780,12 +2472,12 @@
      "tag": "MHT-CET 2026 · 15 May (E)",
      "q": "The formation of interstitial compounds by transition metals is due to",
      "o": [
-      "variable oxidation states",
-      "high ionisation enthalpy",
       "unpaired d electrons",
-      "the presence of vacant spaces in the metal lattice that trap small atoms"
+      "variable oxidation states",
+      "the presence of vacant spaces in the metal lattice that trap small atoms",
+      "high ionisation enthalpy"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "Interstitial compounds form when small atoms (H, C, N, B) sit in the empty spaces of a metal lattice.",
       "formula": "",
@@ -801,8 +2493,8 @@
      "q": "Which catalyst is used in the Fischer–Tropsch process for making synthetic gasoline?",
      "o": [
       "Co–Th alloy",
-      "Finely divided Ni",
       "$\\ce{V2O5}$",
+      "Finely divided Ni",
       "Fe–Mo"
      ],
      "a": 0,
@@ -842,10 +2534,10 @@
      "o": [
       "Mn",
       "Cr",
-      "Fe",
-      "V"
+      "V",
+      "Fe"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "Melting point depends on the strength of metallic bonding, which rises with the number of unpaired d electrons and falls towards the end of the series.",
       "formula": "",
@@ -861,11 +2553,11 @@
      "q": "Identify metals present in brass.",
      "o": [
       "Ni and Cu",
-      "Fe and Zn",
+      "Cu and Zn",
       "Cr and Sn",
-      "Cu and Zn"
+      "Fe and Zn"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "An alloy is a homogeneous mixture of a metal with other metals or non-metals.",
       "formula": "",
@@ -880,12 +2572,12 @@
      "tag": "MHT-CET 2023 · 14 May (E)",
      "q": "Which among the following elements does NOT exhibit ferromagnetic properties?",
      "o": [
-      "Co",
+      "Cr",
       "Ni",
-      "Fe",
-      "Cr"
+      "Co",
+      "Fe"
      ],
-     "a": 3,
+     "a": 0,
      "exp": {
       "concept": "Only Fe, Co and Ni in the 3d series are ferromagnetic: strongly attracted by a magnet.",
       "formula": "",
@@ -897,15 +2589,180 @@
      }
     },
     {
+     "tag": "MHT-CET 2021 · 23 Sep (M) | MHT-CET 2021 · 21 Sep (E)",
+     "q": "Which element is ferromagnetic?",
+     "o": [
+      "Mn",
+      "Cu",
+      "Cr",
+      "Ni"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Among the 3d elements only Fe, Co and Ni are ferromagnetic.",
+      "formula": "",
+      "steps": [
+       "Mn: not ferromagnetic.",
+       "Cr: not ferromagnetic.",
+       "Cu: no unpaired d electron, not ferromagnetic.",
+       "Ni: strongly attracted by a magnet. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2021 · 21 Sep (E) | MHT-CET 2021 · 23 Sep (M)",
+     "q": "Which element is ferromagnetic?",
+     "o": [
+      "Fe",
+      "Cu",
+      "Mn",
+      "Cr"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Among the 3d elements only Fe, Co and Ni are ferromagnetic.",
+      "formula": "",
+      "steps": [
+       "Mn: not ferromagnetic.",
+       "Cu: no unpaired d electron, not ferromagnetic.",
+       "Cr: not ferromagnetic.",
+       "Fe: strongly attracted by a magnet. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2021 · 21 Sep (E)",
+     "q": "Which property is NOT shown by interstitial compounds?",
+     "o": [
+      "They conduct electricity",
+      "They are chemically more reactive than the parent metal",
+      "They are very hard",
+      "They have high melting points"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Interstitial compounds form when small atoms (H, C, N, B) sit in the empty spaces of a metal lattice.",
+      "formula": "",
+      "steps": [
+       "Interstitial compounds are chemically inert, so the first statement is wrong.",
+       "They are hard, high melting and keep metallic conductivity."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2020 · 14 Oct (M)",
+     "q": "When $\\ce{SO2}$ is passed through acidified $\\ce{K2Cr2O7}$, chromium is",
+     "o": [
+      "not changed in oxidation state",
+      "reduced from +6 to +3",
+      "reduced from +6 to +2",
+      "oxidised from +3 to +6"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "To find the number of electrons gained by Cr or Mn, compare its oxidation state before and after the reaction.",
+      "formula": "",
+      "steps": [
+       "$\\ce{K2Cr2O7 + H2SO4 + 3SO2 -> K2SO4 + Cr2(SO4)3 + H2O}$",
+       "Cr goes from +6 (orange) to +3 (green): reduction."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2020 · 15 Oct (M)",
+     "q": "The charge and magnetic nature of the manganate ion are",
+     "o": [
+      "−2 and diamagnetic",
+      "−1 and paramagnetic",
+      "−1 and diamagnetic",
+      "−2 and paramagnetic"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Spin-only magnetic moment depends only on the number of unpaired electrons n: $\\mu=\\sqrt{n(n+2)}$ BM.",
+      "formula": "",
+      "steps": [
+       "Manganate is $\\ce{MnO4^2-}$, Mn = +6.",
+       "Mn(+6) is $3d^1$: 1 unpaired electron, paramagnetic.",
+       "Permanganate $\\ce{MnO4-}$ is $3d^0$ and diamagnetic."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2019 · 02 May (E)",
+     "q": "$\\ce{MnO2}$ is fused with KOH and $\\ce{KClO3}$. The product is",
+     "o": [
+      "$\\ce{KMnO4}$",
+      "$\\ce{MnCl2}$",
+      "$\\ce{K2MnO4}$",
+      "$\\ce{Mn2O3}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "To find the number of electrons gained by Cr or Mn, compare its oxidation state before and after the reaction.",
+      "formula": "",
+      "steps": [
+       "$\\ce{3MnO2 + 6KOH + KClO3 -> 3K2MnO4 + KCl + 3H2O}$",
+       "The green mass is potassium manganate, Mn = +6."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2019 · 02 May (M)",
+     "q": "The charges on chromate and dichromate ions are respectively",
+     "o": [
+      "−2 and −1",
+      "−1 and −2",
+      "−2 and −3",
+      "−2 and −2"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "The charge is the sum of oxidation states. Cr = +6, O = −2.",
+      "formula": "",
+      "steps": [
+       "$\\ce{CrO4^2-}$: $6-8=-2$",
+       "$\\ce{Cr2O7^2-}$: $12-14=-2$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2019 · 03 May (M)",
+     "q": "The shape and magnetic nature of the permanganate ion are",
+     "o": [
+      "octahedral and paramagnetic",
+      "tetrahedral and paramagnetic",
+      "tetrahedral and diamagnetic",
+      "square planar and diamagnetic"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Spin-only magnetic moment depends only on the number of unpaired electrons n: $\\mu=\\sqrt{n(n+2)}$ BM.",
+      "formula": "",
+      "steps": [
+       "Mn is joined to 4 O atoms: tetrahedral.",
+       "Mn(+7) is $3d^0$: no unpaired electron, diamagnetic."
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "Practice (CET pattern)",
      "q": "The number of electrons gained by one $\\ce{MnO4-}$ ion in acidic medium is",
      "o": [
+      "5",
       "3",
-      "1",
       "6",
-      "5"
+      "1"
      ],
-     "a": 3,
+     "a": 0,
      "exp": {
       "concept": "To find the number of electrons gained by Cr or Mn, compare its oxidation state before and after the reaction.",
       "formula": "",
@@ -920,12 +2777,12 @@
      "tag": "Practice (CET pattern)",
      "q": "On adding acid to a yellow solution of $\\ce{K2CrO4}$, the colour changes to orange because of the formation of",
      "o": [
-      "$\\ce{KCrO2}$",
       "$\\ce{Cr2(SO4)3}$",
       "$\\ce{CrO3}$",
-      "$\\ce{K2Cr2O7}$"
+      "$\\ce{K2Cr2O7}$",
+      "$\\ce{KCrO2}$"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "Chromate and dichromate ions change into each other with pH. Chromium stays +6 in both.",
       "formula": "",
@@ -937,15 +2794,257 @@
      }
     },
     {
+     "tag": "Practice (CET pattern) | MHT-CET 2021 · 23 Sep (M) | MHT-CET 2021 · 21 Sep (E)",
+     "q": "Which element is ferromagnetic?",
+     "o": [
+      "Cr",
+      "Cu",
+      "Co",
+      "Zn"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Among the 3d elements only Fe, Co and Ni are ferromagnetic.",
+      "formula": "",
+      "steps": [
+       "Zn: no unpaired electron, not ferromagnetic.",
+       "Cr: not ferromagnetic.",
+       "Cu: no unpaired d electron, not ferromagnetic.",
+       "Co: strongly attracted by a magnet. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The metals present in Brass are",
+     "o": [
+      "Fe + Cr + Ni",
+      "Cu + Sn",
+      "Cu + Zn",
+      "Ni + Cr"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "An alloy is a homogeneous mixture of a metal with other elements.",
+      "formula": "",
+      "steps": [
+       "Brass is an alloy of copper and zinc.",
+       "Why not the others: Cu + Sn goes with Bronze; Fe + Cr + Ni goes with Stainless steel; Ni + Cr goes with Nichrome."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The metals present in Bronze are",
+     "o": [
+      "Cu + Ni",
+      "Cu + Zn + Ni",
+      "Fe + Cr + Ni",
+      "Cu + Sn"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "An alloy is a homogeneous mixture of a metal with other elements.",
+      "formula": "",
+      "steps": [
+       "Bronze is an alloy of copper and tin.",
+       "Why not the others: Cu + Ni goes with Cupronickel; Cu + Zn + Ni goes with German silver; Fe + Cr + Ni goes with Stainless steel."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The metals present in Nichrome are",
+     "o": [
+      "Ni + Cr",
+      "Fe + Cr + Ni",
+      "Cu + Sn",
+      "Cu + Zn + Ni"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "An alloy is a homogeneous mixture of a metal with other elements.",
+      "formula": "",
+      "steps": [
+       "Nichrome is used in heating coils.",
+       "Why not the others: Cu + Sn goes with Bronze; Fe + Cr + Ni goes with Stainless steel; Cu + Zn + Ni goes with German silver."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The metals present in Stainless steel are",
+     "o": [
+      "Cu + Zn",
+      "Fe + Cr + Ni",
+      "Cu + Ni",
+      "Cu + Sn"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "An alloy is a homogeneous mixture of a metal with other elements.",
+      "formula": "",
+      "steps": [
+       "Chromium and nickel stop rusting.",
+       "Why not the others: Cu + Ni goes with Cupronickel; Cu + Zn goes with Brass; Cu + Sn goes with Bronze."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The metals present in Cupronickel are",
+     "o": [
+      "Cu + Zn + Ni",
+      "Ni + Cr",
+      "Cu + Zn",
+      "Cu + Ni"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "An alloy is a homogeneous mixture of a metal with other elements.",
+      "formula": "",
+      "steps": [
+       "It resists sea water, so it is used in ships.",
+       "Why not the others: Ni + Cr goes with Nichrome; Cu + Zn goes with Brass; Cu + Zn + Ni goes with German silver."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The metals present in German silver are",
+     "o": [
+      "Cu + Zn",
+      "Cu + Ni",
+      "Cu + Zn + Ni",
+      "Cu + Sn"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "An alloy is a homogeneous mixture of a metal with other elements.",
+      "formula": "",
+      "steps": [
+       "It has no silver in spite of its name.",
+       "Why not the others: Cu + Zn goes with Brass; Cu + Sn goes with Bronze; Cu + Ni goes with Cupronickel."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The catalyst used in the Haber process ($\\ce{NH3}$) is",
+     "o": [
+      "Fe with Mo",
+      "$\\ce{MnO2}$",
+      "Co–Th alloy",
+      "Finely divided Ni"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Transition metals and their compounds are good catalysts because of variable oxidation states.",
+      "formula": "",
+      "steps": [
+       "Iron is the catalyst, molybdenum helps it.",
+       "Why not the others: Co–Th alloy goes with Fischer–Tropsch process (gasoline); Finely divided Ni goes with hydrogenation of vegetable oils; $\\ce{MnO2}$ goes with decomposition of $\\ce{KClO3}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The catalyst used in the contact process ($\\ce{H2SO4}$) is",
+     "o": [
+      "Co–Th alloy",
+      "Finely divided Ni",
+      "$\\ce{V2O5}$",
+      "$\\ce{MnO2}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Transition metals and their compounds are good catalysts because of variable oxidation states.",
+      "formula": "",
+      "steps": [
+       "$\\ce{2SO2 + O2 ->[V2O5] 2SO3}$",
+       "Why not the others: $\\ce{MnO2}$ goes with decomposition of $\\ce{KClO3}$; Finely divided Ni goes with hydrogenation of vegetable oils; Co–Th alloy goes with Fischer–Tropsch process (gasoline)."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The catalyst used in the hydrogenation of vegetable oils is",
+     "o": [
+      "$\\ce{V2O5}$",
+      "Co–Th alloy",
+      "$\\ce{MnO2}$",
+      "Finely divided Ni"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Transition metals and their compounds are good catalysts because of variable oxidation states.",
+      "formula": "",
+      "steps": [
+       "Nickel holds $\\ce{H2}$ on its surface.",
+       "Why not the others: $\\ce{V2O5}$ goes with contact process ($\\ce{H2SO4}$); $\\ce{MnO2}$ goes with decomposition of $\\ce{KClO3}$; Co–Th alloy goes with Fischer–Tropsch process (gasoline)."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The catalyst used in the Fischer–Tropsch process (gasoline) is",
+     "o": [
+      "Finely divided Ni",
+      "Fe with Mo",
+      "$\\ce{V2O5}$",
+      "Co–Th alloy"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Transition metals and their compounds are good catalysts because of variable oxidation states.",
+      "formula": "",
+      "steps": [
+       "It changes water gas into petrol.",
+       "Why not the others: $\\ce{V2O5}$ goes with contact process ($\\ce{H2SO4}$); Finely divided Ni goes with hydrogenation of vegetable oils; Fe with Mo goes with Haber process ($\\ce{NH3}$)."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The catalyst used in the decomposition of $\\ce{KClO3}$ is",
+     "o": [
+      "Fe with Mo",
+      "Finely divided Ni",
+      "$\\ce{MnO2}$",
+      "$\\ce{V2O5}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Transition metals and their compounds are good catalysts because of variable oxidation states.",
+      "formula": "",
+      "steps": [
+       "$\\ce{2KClO3 ->[MnO2] 2KCl + 3O2}$",
+       "Why not the others: Fe with Mo goes with Haber process ($\\ce{NH3}$); $\\ce{V2O5}$ goes with contact process ($\\ce{H2SO4}$); Finely divided Ni goes with hydrogenation of vegetable oils."
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "Practice (CET pattern)",
      "q": "The oxidation state of manganese in KMnO<sub>4</sub> is",
      "o": [
-      "+6",
-      "+7",
+      "+4",
       "+2",
-      "+4"
+      "+6",
+      "+7"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "Oxidation states add up to the charge on the species. K = +1 and O = −2.",
       "formula": "",
@@ -978,12 +3077,12 @@
      "tag": "MHT-CET 2026 · 20 May (M)",
      "q": "Among Ce, Pr, Nd, Pm, Sm, Eu, Gd, Tb and Dy, how many show the +4 oxidation state?",
      "o": [
-      "5",
-      "7",
+      "4",
       "3",
-      "4"
+      "5",
+      "7"
      ],
-     "a": 0,
+     "a": 2,
      "exp": {
       "concept": "Lanthanoids (Ce to Lu, Z = 58–71) fill 4f; +3 is the common state. +2 or +4 is seen when it gives $f^0$, $f^7$ or $f^{14}$.",
       "formula": "",
@@ -998,12 +3097,12 @@
      "tag": "MHT-CET 2026 · 12 May (M)",
      "q": "The electronic configuration of lanthanum (Z = 57) is",
      "o": [
-      "$[\\text{Xe}]\\,4f^1\\,5d^1\\,6s^1$",
-      "$[\\text{Xe}]\\,4f^1\\,6s^2$",
       "$[\\text{Xe}]\\,5d^1\\,6s^2$",
-      "$[\\text{Xe}]\\,5d^2\\,6s^1$"
+      "$[\\text{Xe}]\\,4f^1\\,6s^2$",
+      "$[\\text{Xe}]\\,5d^2\\,6s^1$",
+      "$[\\text{Xe}]\\,4f^1\\,5d^1\\,6s^1$"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "Xenon has Z = 54, so lanthanum has 3 electrons after the xenon core.",
       "formula": "",
@@ -1019,11 +3118,11 @@
      "q": "Which lanthanoid has the $4f^{14}$ configuration in its +3 state?",
      "o": [
       "Eu",
+      "Yb",
       "Gd",
-      "Lu",
-      "Yb"
+      "Lu"
      ],
-     "a": 2,
+     "a": 3,
      "exp": {
       "concept": "Lanthanoids (Ce to Lu, Z = 58–71) fill 4f; +3 is the common state. +2 or +4 is seen when it gives $f^0$, $f^7$ or $f^{14}$.",
       "formula": "",
@@ -1038,9 +3137,9 @@
      "tag": "MHT-CET 2026 · 15 Apr (M)",
      "q": "The main cause of lanthanoid contraction is",
      "o": [
+      "decrease in nuclear charge",
       "strong shielding by 4f electrons",
       "filling of the 5d subshell",
-      "decrease in nuclear charge",
       "poor shielding of the outer electrons by 4f electrons"
      ],
      "a": 3,
@@ -1058,12 +3157,12 @@
      "tag": "MHT-CET 2026 · 13 Apr (M)",
      "q": "Which element is doped in the fibre amplifiers used in optical communication?",
      "o": [
-      "Erbium",
-      "Promethium",
+      "Lutetium",
       "Cerium",
-      "Lutetium"
+      "Promethium",
+      "Erbium"
      ],
-     "a": 0,
+     "a": 3,
      "exp": {
       "concept": "Lanthanoid ions have sharp f–f transitions, which makes them useful in lasers and amplifiers.",
       "formula": "",
@@ -1078,12 +3177,12 @@
      "tag": "MHT-CET 2026 · 11 Apr (E)",
      "q": "Which lanthanoid is radioactive?",
      "o": [
-      "Promethium",
-      "Europium",
+      "Neodymium",
       "Samarium",
-      "Neodymium"
+      "Europium",
+      "Promethium"
      ],
-     "a": 0,
+     "a": 3,
      "exp": {
       "concept": "Lanthanoids (Ce to Lu, Z = 58–71) fill 4f; +3 is the common state. +2 or +4 is seen when it gives $f^0$, $f^7$ or $f^{14}$.",
       "formula": "",
@@ -1097,12 +3196,12 @@
      "tag": "MHT-CET 2026 · 15 May (M)",
      "q": "Which of the following elements does not belong to Lanthanoids?",
      "o": [
-      "Nd",
       "Lu",
-      "Pa",
-      "Pr"
+      "Pr",
+      "Nd",
+      "Pa"
      ],
-     "a": 2,
+     "a": 3,
      "exp": {
       "concept": "Lanthanoids (Ce to Lu, Z = 58–71) fill 4f; +3 is the common state. +2 or +4 is seen when it gives $f^0$, $f^7$ or $f^{14}$.",
       "formula": "",
@@ -1118,11 +3217,11 @@
      "q": "Which hydroxide is the strongest base?",
      "o": [
       "$\\ce{Gd(OH)3}$",
+      "$\\ce{Lu(OH)3}$",
       "$\\ce{Ce(OH)3}$",
-      "$\\ce{La(OH)3}$",
-      "$\\ce{Lu(OH)3}$"
+      "$\\ce{La(OH)3}$"
      ],
-     "a": 2,
+     "a": 3,
      "exp": {
       "concept": "Lanthanoid contraction: atomic and ionic radii decrease steadily from La to Lu, because 4f electrons shield the outer electrons poorly while nuclear charge rises.",
       "formula": "",
@@ -1137,12 +3236,12 @@
      "tag": "MHT-CET 2025 · 26 Apr (E)",
      "q": "The number of unpaired electrons in the f orbitals of $\\ce{Lu^3+}$ is",
      "o": [
-      "14",
       "1",
-      "7",
-      "0"
+      "14",
+      "0",
+      "7"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "Lanthanoids (Ce to Lu, Z = 58–71) fill 4f; +3 is the common state. +2 or +4 is seen when it gives $f^0$, $f^7$ or $f^{14}$.",
       "formula": "",
@@ -1157,10 +3256,10 @@
      "tag": "MHT-CET 2025 · 26 Apr (M)",
      "q": "Which lanthanoid shows a +4 state with $f^0$ configuration?",
      "o": [
-      "Eu",
-      "Ce",
       "Tb",
-      "Yb"
+      "Ce",
+      "Yb",
+      "Eu"
      ],
      "a": 1,
      "exp": {
@@ -1177,12 +3276,12 @@
      "tag": "MHT-CET 2025 · 25 Apr (E)",
      "q": "Which lanthanoid has the smallest ionic size in the +3 state?",
      "o": [
-      "Lu",
+      "La",
       "Ce",
       "Gd",
-      "La"
+      "Lu"
      ],
-     "a": 0,
+     "a": 3,
      "exp": {
       "concept": "Lanthanoid contraction: atomic and ionic radii decrease steadily from La to Lu, because 4f electrons shield the outer electrons poorly while nuclear charge rises.",
       "formula": "",
@@ -1197,12 +3296,12 @@
      "tag": "MHT-CET 2024 · 02 May (E)",
      "q": "Which from following is NOT a lanthonoid element?",
      "o": [
-      "Yb",
+      "Pm",
       "Er",
-      "Hf",
-      "Pm"
+      "Yb",
+      "Hf"
      ],
-     "a": 2,
+     "a": 3,
      "exp": {
       "concept": "Lanthanoids (Ce to Lu, Z = 58–71) fill 4f; +3 is the common state. +2 or +4 is seen when it gives $f^0$, $f^7$ or $f^{14}$.",
       "formula": "",
@@ -1214,15 +3313,321 @@
      }
     },
     {
+     "tag": "MHT-CET 2022 · 06 Aug (E)",
+     "q": "Which lanthanoid has the most stable +2 oxidation state?",
+     "o": [
+      "Ce",
+      "Eu",
+      "Nd",
+      "Lu"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Lanthanoids (Ce to Lu, Z = 58–71) fill 4f; +3 is the common state. +2 or +4 is seen when it gives $f^0$, $f^7$ or $f^{14}$.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Eu^2+}$ is $4f^7$, half-filled and stable.",
+       "Ce prefers +4 besides +3."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2022 · 05 Aug (E)",
+     "q": "The number of unpaired f electrons in $\\ce{Lu^3+}$ (Z = 71) is",
+     "o": [
+      "1",
+      "0",
+      "7",
+      "14"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Lanthanoids (Ce to Lu, Z = 58–71) fill 4f; +3 is the common state. +2 or +4 is seen when it gives $f^0$, $f^7$ or $f^{14}$.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Lu^3+}$ is $4f^{14}$: all paired."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2021 · 22 Sep (E)",
+     "q": "Which lanthanoid has a half-filled 4f subshell in both the expected and the observed configurations?",
+     "o": [
+      "Gd",
+      "Ce",
+      "Eu",
+      "Yb"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Lanthanoids (Ce to Lu, Z = 58–71) fill 4f; +3 is the common state. +2 or +4 is seen when it gives $f^0$, $f^7$ or $f^{14}$.",
+      "formula": "",
+      "steps": [
+       "Eu (Z = 63) is $4f^76s^2$, expected and observed.",
+       "Gd is expected $4f^8$ but observed $4f^75d^1$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2021 · 24 Sep (E)",
+     "q": "Which element forms colourless compounds in its +3 state?",
+     "o": [
+      "Er",
+      "Pr",
+      "Nd",
+      "Lu"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Lanthanoids (Ce to Lu, Z = 58–71) fill 4f; +3 is the common state. +2 or +4 is seen when it gives $f^0$, $f^7$ or $f^{14}$.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Lu^3+}$ is $4f^{14}$: no f–f transition is possible.",
+       "The others have partly filled 4f subshells."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2020 · 16 Oct (E)",
+     "q": "Which element belongs to the lanthanoids (first inner transition series)?",
+     "o": [
+      "Am",
+      "Yb",
+      "Mo",
+      "Pu"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Lanthanoids (Ce to Lu, Z = 58–71) fill 4f; +3 is the common state. +2 or +4 is seen when it gives $f^0$, $f^7$ or $f^{14}$.",
+      "formula": "",
+      "steps": [
+       "Am: Z = 95, 5f.",
+       "Pu: Z = 94, 5f.",
+       "Mo: 4d series.",
+       "Yb: Z = 70, 4f. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2020 · 13 Oct (E)",
+     "q": "Which lanthanoid has the smallest atomic size?",
+     "o": [
+      "Ce",
+      "Lu",
+      "Eu",
+      "La"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Lanthanoid contraction: atomic and ionic radii decrease steadily from La to Lu, because 4f electrons shield the outer electrons poorly while nuclear charge rises.",
+      "formula": "",
+      "steps": [
+       "Size decreases from La to Lu.",
+       "Lu is the last, so it is the smallest."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2020 · 14 Oct (M)",
+     "q": "The correct decreasing order of ionic radii is",
+     "o": [
+      "$\\ce{Lu^3+}$ > $\\ce{Gd^3+}$ > $\\ce{Ce^3+}$ > $\\ce{La^3+}$",
+      "$\\ce{Ce^3+}$ > $\\ce{La^3+}$ > $\\ce{Gd^3+}$ > $\\ce{Lu^3+}$",
+      "$\\ce{Gd^3+}$ > $\\ce{La^3+}$ > $\\ce{Ce^3+}$ > $\\ce{Lu^3+}$",
+      "$\\ce{La^3+}$ > $\\ce{Ce^3+}$ > $\\ce{Gd^3+}$ > $\\ce{Lu^3+}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Lanthanoid contraction: atomic and ionic radii decrease steadily from La to Lu, because 4f electrons shield the outer electrons poorly while nuclear charge rises.",
+      "formula": "",
+      "steps": [
+       "Radius falls with atomic number.",
+       "Z: La 57, Ce 58, Gd 64, Lu 71."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2020 · 13 Oct (E)",
+     "q": "Which pair does NOT represent chemical twins?",
+     "o": [
+      "Zn and Hg",
+      "Zr and Hf",
+      "Mo and W",
+      "Nb and Ta"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Lanthanoid contraction: atomic and ionic radii decrease steadily from La to Lu, because 4f electrons shield the outer electrons poorly while nuclear charge rises.",
+      "formula": "",
+      "steps": [
+       "Because of lanthanoid contraction, 4d and 5d elements of a group have nearly equal size.",
+       "Zr/Hf, Nb/Ta and Mo/W are such pairs. Zn is a 3d element and much smaller than Hg."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2020 · 16 Oct (E)",
+     "q": "Which element belongs to the lanthanoids (first inner transition series)?",
+     "o": [
+      "Ce",
+      "Ta",
+      "U",
+      "Hf"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Lanthanoids (Ce to Lu, Z = 58–71) fill 4f; +3 is the common state. +2 or +4 is seen when it gives $f^0$, $f^7$ or $f^{14}$.",
+      "formula": "",
+      "steps": [
+       "Ta: 5d series.",
+       "U: Z = 92, 5f.",
+       "Hf: 5d series.",
+       "Ce: Z = 58, 4f. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2020 · 16 Oct (E)",
+     "q": "Which element belongs to the lanthanoids (first inner transition series)?",
+     "o": [
+      "U",
+      "Hf",
+      "Pu",
+      "Gd"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Lanthanoids (Ce to Lu, Z = 58–71) fill 4f; +3 is the common state. +2 or +4 is seen when it gives $f^0$, $f^7$ or $f^{14}$.",
+      "formula": "",
+      "steps": [
+       "Pu: Z = 94, 5f.",
+       "U: Z = 92, 5f.",
+       "Hf: 5d series.",
+       "Gd: Z = 64, 4f. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2020 · 16 Oct (E)",
+     "q": "Which element belongs to the lanthanoids (first inner transition series)?",
+     "o": [
+      "Mo",
+      "Nd",
+      "W",
+      "U"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Lanthanoids (Ce to Lu, Z = 58–71) fill 4f; +3 is the common state. +2 or +4 is seen when it gives $f^0$, $f^7$ or $f^{14}$.",
+      "formula": "",
+      "steps": [
+       "U: Z = 92, 5f.",
+       "W: 5d series.",
+       "Mo: 4d series.",
+       "Nd: Z = 60, 4f. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The size of 4d and 5d elements of the same group is nearly equal because of",
+     "o": [
+      "actinoid contraction",
+      "lanthanoid contraction",
+      "strong shielding by 4f electrons",
+      "inert pair effect"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Lanthanoid contraction: atomic and ionic radii decrease steadily from La to Lu, because 4f electrons shield the outer electrons poorly while nuclear charge rises.",
+      "formula": "",
+      "steps": [
+       "14 lanthanoids come before Hf.",
+       "The steady decrease in size cancels the expected increase from 4d to 5d."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "From $\\ce{La(OH)3}$ to $\\ce{Lu(OH)3}$, basic strength",
+     "o": [
+      "decreases",
+      "increases",
+      "remains the same",
+      "first increases then decreases"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Lanthanoid contraction: atomic and ionic radii decrease steadily from La to Lu, because 4f electrons shield the outer electrons poorly while nuclear charge rises.",
+      "formula": "",
+      "steps": [
+       "The $\\ce{Ln^3+}$ ion becomes smaller.",
+       "A smaller ion holds $\\ce{OH-}$ more tightly, so basic strength falls."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The common oxidation state of lanthanoids is",
+     "o": [
+      "+3",
+      "+1",
+      "+2",
+      "+4"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Lanthanoids (Ce to Lu, Z = 58–71) fill 4f; +3 is the common state. +2 or +4 is seen when it gives $f^0$, $f^7$ or $f^{14}$.",
+      "formula": "",
+      "steps": [
+       "They lose two 6s electrons and one 5d or 4f electron."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\ce{Ce^4+}$ is stable because it has",
+     "o": [
+      "a half-filled 5d subshell",
+      "a completely filled 4f subshell",
+      "the noble gas configuration of xenon",
+      "a half-filled 4f subshell"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Lanthanoids (Ce to Lu, Z = 58–71) fill 4f; +3 is the common state. +2 or +4 is seen when it gives $f^0$, $f^7$ or $f^{14}$.",
+      "formula": "",
+      "steps": [
+       "Ce: $4f^15d^16s^2$.",
+       "Loss of 4 electrons leaves the Xe core: $4f^0$."
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "Practice (CET pattern)",
      "q": "A consequence of lanthanoid contraction is that",
      "o": [
       "Sc and Y have very different radii",
-      "basicity of Ln(OH)<sub>3</sub> increases from La to Lu",
+      "Zr and Hf have almost the same atomic radii",
       "lanthanoids show +2 oxidation state only",
-      "Zr and Hf have almost the same atomic radii"
+      "basicity of Ln(OH)<sub>3</sub> increases from La to Lu"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "Lanthanoid contraction: atomic and ionic radii decrease steadily from La to Lu, because 4f electrons shield the outer electrons poorly while nuclear charge rises.",
       "formula": "",
@@ -1237,12 +3642,12 @@
      "tag": "Practice (CET pattern)",
      "q": "The most common oxidation state of the lanthanoids is",
      "o": [
-      "+3",
-      "+4",
       "+1",
-      "+2"
+      "+2",
+      "+4",
+      "+3"
      ],
-     "a": 0,
+     "a": 3,
      "exp": {
       "concept": "Lanthanoids (Ce to Lu, Z = 58–71) fill 4f; +3 is the common state. +2 or +4 is seen when it gives $f^0$, $f^7$ or $f^{14}$.",
       "formula": "",
@@ -1277,10 +3682,10 @@
      "o": [
       "Ce",
       "Lu",
-      "U",
-      "Hf"
+      "Hf",
+      "U"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "Inner transition elements are the 4f (Z = 58–71) and 5f (Z = 90–103) series.",
       "formula": "",
@@ -1295,12 +3700,12 @@
      "tag": "MHT-CET 2026 · 18 Apr (M)",
      "q": "Which actinoid has the smallest ionic size in the +3 state?",
      "o": [
-      "Th",
-      "Am",
       "U",
-      "Lr"
+      "Th",
+      "Lr",
+      "Am"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "In the actinoids the size decreases with increasing atomic number because of poor shielding by 5f electrons (actinoid contraction).",
       "formula": "",
@@ -1315,12 +3720,12 @@
      "tag": "MHT-CET 2026 · 17 Apr (E)",
      "q": "The atomic number of the first post-actinoid element is",
      "o": [
-      "92",
       "103",
+      "104",
       "90",
-      "104"
+      "92"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "Actinoids (Th to Lr, Z = 90–103) fill 5f. The 5f, 6d and 7s levels have nearly equal energy, so they show many oxidation states. All are radioactive.",
       "formula": "",
@@ -1335,8 +3740,8 @@
      "tag": "MHT-CET 2026 · 15 Apr (M)",
      "q": "Actinoids show a larger number of oxidation states than lanthanoids because",
      "o": [
-      "actinoids have larger atomic mass",
       "actinoids are radioactive",
+      "actinoids have larger atomic mass",
       "5f, 6d and 7s subshells have comparable energies",
       "5f electrons shield very strongly"
      ],
@@ -1356,9 +3761,9 @@
      "q": "Why is actinoid contraction more as compared to lanthanoide contraction?",
      "o": [
       "Poor shielding is offered by 5f electrons compared to 4f electrons in actinoids.",
-      "4f orbitals are more diffused as compared to 5f orbitals",
       "The azimuthal quantum numbers of 4f and 5f are same",
-      "The shielding effect of electrons present in 4f and 5f orbitals is equal"
+      "The shielding effect of electrons present in 4f and 5f orbitals is equal",
+      "4f orbitals are more diffused as compared to 5f orbitals"
      ],
      "a": 0,
      "exp": {
@@ -1375,12 +3780,12 @@
      "tag": "MHT-CET 2026 · 13 May (M)",
      "q": "Which of the following properties do the lanthanoides and actinoides resemble?",
      "o": [
-      "Oxidation state",
+      "Electronic configuration",
       "Ionisation enthalpy",
       "Formation of complexes",
-      "Electronic configuration"
+      "Oxidation state"
      ],
-     "a": 3,
+     "a": 0,
      "exp": {
       "concept": "Actinoids (Th to Lr, Z = 90–103) fill 5f. The 5f, 6d and 7s levels have nearly equal energy, so they show many oxidation states. All are radioactive.",
       "formula": "",
@@ -1393,40 +3798,148 @@
     },
     {
      "tag": "MHT-CET 2025 · 05 May (E)",
-     "q": "Which of the following is an inner transition element?",
-     "o": [
-      "Th",
-      "Hf",
-      "Zr",
-      "Ta"
-     ],
-     "a": 0,
-     "exp": {
-      "concept": "Inner transition elements are the 4f (Z = 58–71) and 5f (Z = 90–103) series.",
-      "formula": "",
-      "steps": [
-       "Th has Z = 90: the first actinoid.",
-       "Zr (40), Hf (72) and Ta (73) are d-block elements."
-      ],
-      "trap": ""
-     }
-    },
-    {
-     "tag": "MHT-CET 2025 · 05 May (E)",
      "q": "Which from following elements belongs to inner transition elements?",
      "o": [
       "W",
       "Ru",
-      "Mo",
-      "Cm"
+      "Cm",
+      "Mo"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "Actinoids (Th to Lr, Z = 90–103) fill 5f. The 5f, 6d and 7s levels have nearly equal energy, so they show many oxidation states. All are radioactive.",
       "formula": "",
       "steps": [
        "Inner transition elements are the lanthanoids and actinoids (f-block).",
        "Cm (curium, Z = 96) is an actinoid; W, Mo and Ru are d-block transition metals."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2022 · 05 Aug (M)",
+     "q": "Which of the following is an actinoid?",
+     "o": [
+      "Ce",
+      "U",
+      "Nd",
+      "Ta"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Actinoids (Th to Lr, Z = 90–103) fill 5f. The 5f, 6d and 7s levels have nearly equal energy, so they show many oxidation states. All are radioactive.",
+      "formula": "",
+      "steps": [
+       "Ce: Z = 58, 4f.",
+       "Nd: Z = 60, 4f.",
+       "Ta: 5d series.",
+       "U: Z = 92, 5f. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2020 · 19 Oct (M)",
+     "q": "The highest oxidation state shown by the actinoids is",
+     "o": [
+      "+8",
+      "+3",
+      "+7",
+      "+4"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Actinoids (Th to Lr, Z = 90–103) fill 5f. The 5f, 6d and 7s levels have nearly equal energy, so they show many oxidation states. All are radioactive.",
+      "formula": "",
+      "steps": [
+       "Np and Pu show +7.",
+       "Lanthanoids go only up to +4."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2019 · 03 May (M)",
+     "q": "The highest oxidation state shown by plutonium (Z = 94) is",
+     "o": [
+      "+3",
+      "+4",
+      "+7",
+      "+5"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Actinoids (Th to Lr, Z = 90–103) fill 5f. The 5f, 6d and 7s levels have nearly equal energy, so they show many oxidation states. All are radioactive.",
+      "formula": "",
+      "steps": [
+       "5f, 6d and 7s electrons can all take part.",
+       "Np and Pu show states up to +7."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2022 · 05 Aug (M)",
+     "q": "Which of the following is an actinoid?",
+     "o": [
+      "Th",
+      "Er",
+      "Ce",
+      "Hf"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Actinoids (Th to Lr, Z = 90–103) fill 5f. The 5f, 6d and 7s levels have nearly equal energy, so they show many oxidation states. All are radioactive.",
+      "formula": "",
+      "steps": [
+       "Hf: 5d series.",
+       "Er: Z = 68, 4f.",
+       "Ce: Z = 58, 4f.",
+       "Th: Z = 90, 5f. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2022 · 05 Aug (M)",
+     "q": "Which of the following is an actinoid?",
+     "o": [
+      "Hf",
+      "Cm",
+      "W",
+      "Ti"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Actinoids (Th to Lr, Z = 90–103) fill 5f. The 5f, 6d and 7s levels have nearly equal energy, so they show many oxidation states. All are radioactive.",
+      "formula": "",
+      "steps": [
+       "W: 5d series.",
+       "Hf: 5d series.",
+       "Ti: 3d series.",
+       "Cm: Z = 96, 5f. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2022 · 05 Aug (M)",
+     "q": "Which of the following is an actinoid?",
+     "o": [
+      "Pu",
+      "Ta",
+      "Hf",
+      "Mo"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Actinoids (Th to Lr, Z = 90–103) fill 5f. The 5f, 6d and 7s levels have nearly equal energy, so they show many oxidation states. All are radioactive.",
+      "formula": "",
+      "steps": [
+       "Ta: 5d series.",
+       "Mo: 4d series.",
+       "Hf: 5d series.",
+       "Pu: Z = 94, 5f. This is the answer."
       ],
       "trap": ""
      }

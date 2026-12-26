@@ -434,6 +434,82 @@ for codes, m, kind in [('260419M', .5, 'tetrahedral'), ('260416M', .8, 'tetrahed
     k = 2 if kind == 'tetrahedral' else 1; N = m * NA
     C.num('voids', codes, f'Calculate the number of {kind} voids in {m} mol of a compound that forms an hcp structure.', k * N, '', [(3 - k) * N, 4 * N, N / 2], '@void', rf'$\text{{{kind.capitalize()} voids}}={"2N" if k == 2 else "N"}$',
           [rf'Number of particles $N={m}\times6.022\times10^{{23}}={n(N, 4)}$', rf'{kind.capitalize()} voids $={"2N" if k == 2 else "N"}={n(k * N, 4)}$'], 'Tetrahedral voids are twice the particles; octahedral voids are equal to the particles.', sig=4)
+# ── more dated PYQs and practice sets ──
+from fractions import Fraction
+rho('240509M', r'Calculate the volume of a bcc unit cell of an element of molar mass 23 g mol⁻¹ and density 1 g cm⁻³. ($\rho N_A=6.022\times10^{23}\ \text{g cm}^{-3}\,\text{mol}^{-1}$)', 'V', 'bcc', M=23, dN=6.022e23)
+rho('240504M', r'An element has a bcc structure with density 8.6 g cm⁻³ and $a^3N_A=22.0\ \text{cm}^3\,\text{mol}^{-1}$. Its molar mass is', 'M', 'bcc', d=8.6, a3N=22.0)
+rho('240503M', r'A metal of molar mass 63 g mol⁻¹ forms an fcc unit cell with $a^3N_A=28\ \text{cm}^3\,\text{mol}^{-1}$. Its density is', 'd', 'fcc', M=63, a3N=28)
+rho('240502M', r'An fcc metal has molar mass 27 g mol⁻¹ and $\rho N_A=16.0\times10^{23}\ \text{g cm}^{-3}\,\text{mol}^{-1}$. The volume of its unit cell is', 'V', 'fcc', M=27, dN=16e23)
+rho('230514E', r'An element of molar mass 210 g mol⁻¹ forms a simple cubic structure with $a^3N_A=21.5\ \text{cm}^3\,\text{mol}^{-1}$. Its density is', 'd', 'simple cubic', M=210, a3N=21.5)
+rho('230514M', r'A bcc metal has molar mass 56 g mol⁻¹ and $\rho N_A=4.8\times10^{24}\ \text{g cm}^{-3}\,\text{mol}^{-1}$. The volume of its unit cell is', 'V', 'bcc', M=56, dN=4.8e24)
+void('240516M', r'The volume of an fcc unit cell is $1.25\times10^{-22}\ \text{cm}^3$. Its void volume is', 'fcc', V=1.25e-22)
+void('240503E', r'The volume of a bcc unit cell is $1.5\times10^{-22}\ \text{cm}^3$. Its void volume is', 'bcc', V=1.5e-22)
+def edge(codes, q, cell, r):
+    k, f, d = R[cell]; inv = {'fcc': (r'a=2\sqrt2\,r', 2.828), 'bcc': (r'a=\dfrac{4r}{\sqrt3}', 2.309), 'simple cubic': ('a=2r', 2)}[cell]
+    C.num('radius', codes, q, r / k, r'\text{pm}', [r / R[o][0] for o in other(cell)] + [r * 3], '@touch', f'${inv[0]}$', [f'In {cell} the particles touch along the {d}: ${f}$', f'Turn it round: ${inv[0]}$', rf'$a={inv[1]}\times{r}={n(r / k)}$ pm'])
+def rad(codes, q, cell, a):
+    k, f, d = R[cell]; C.num('radius', codes, q, a * k, r'\text{pm}', [a * R[o][0] for o in other(cell)] + [a / k / 4], '@touch', f'${f}$', [f'The cell is {cell}, so the particles touch along the {d}: ${f}$', rf'$r={n(k, 4)}\times{a}={n(a * k)}$ pm'], 'Check the type of cell first. Each has its own relation.')
+def cnt(codes, q, x, m, z, atoms):
+    s = [rf'Mass of one unit cell $=\rho a^3={n(m)}$ g', rf'Number of unit cells $=\dfrac{{{x}}}{{{n(m)}}}={n(x / m)}$'] + ([rf'Each cell has {z} atom{"s" if z > 1 else ""}: atoms $={z}\times{n(x / m)}={n(z * x / m)}$'] if atoms else [])
+    v = x / m * (z if atoms else 1); C.num('radius', codes, q, v, '', [x / m * o for o in (1, 2, 4)] + [v * 10], '@cells', r'$\text{Unit cells}=\dfrac{x}{\rho a^3},\ \text{atoms}=\dfrac{x\,n}{\rho a^3}$', s, 'Read whether unit cells or atoms are asked.')
+rad('240504M', 'A bcc metal has edge length 530 pm. The radius of its atom is', 'bcc', 530)
+cnt('240516M', r'How many unit cells are present in 0.9 g of a bcc metal? ($\rho a^3=3\times10^{-22}$ g)', .9, 3e-22, 2, False)
+cnt('240504E', r'How many atoms are present in 0.3 g of a bcc metal? ($\rho a^3=3\times10^{-22}$ g)', .3, 3e-22, 2, True)
+cnt('240502E', r'The number of unit cells in 10.8 g of a metal is ($\rho a^3=7.2\times10^{-22}$ g)', 10.8, 7.2e-22, 1, False)
+C.num('packing', '240515M', r'The radius of an atom in a simple cubic unit cell is $3\times10^{-8}$ cm. The total volume of atoms in the unit cell is', 4 / 3 * pi * 27e-24, r'\text{cm}^3', [216e-24, 4 / 3 * pi * 54e-24, .68 * 216e-24], '@pack', r'$V=n\times\dfrac43\pi r^3$', ['Simple cubic has 1 atom per cell.', r'$r^3=27\times10^{-24}\ \text{cm}^3$', r'$V=\dfrac43\times3.142\times27\times10^{-24}=1.13\times10^{-22}\ \text{cm}^3$'], '$2.16\\times10^{-22}$ is the volume of the whole cell.')
+def cellv(codes, q, cell, r):
+    a = r / R[cell][0] * 1e-10; C.num('packing', codes, q, a ** 3, r'\text{cm}^3', [(r / R[o][0] * 1e-10) ** 3 for o in other(cell)] + [a ** 3 * FILL[cell]], '@touch', r'$V=a^3$', [rf'Edge from radius: $a={n(1 / R[cell][0], 4)}\,r={n(a * 1e10, 4)}$ pm', rf'$a={n(a, 4)}$ cm', rf'$V=a^3={n(a ** 3)}\ \text{{cm}}^3$'])
+cellv('240510E', 'The radius of a particle in a simple cubic structure is 400 pm. The volume of the unit cell is', 'simple cubic', 400)
+cellv('240509E', 'The radius of a particle in an fcc structure is 106.05 pm. The volume of the unit cell is', 'fcc', 106.05)
+for codes, q, a, w in [('240509M', 'The total number of atoms in an fcc unit cell is', '4', ['2', '1', '6']), ('240502M', 'The total number of particles in a bcc unit cell is', '2', ['1', '4', '9'])]:
+    C.add('cells', codes, q, a, w, '@count', None, [f'Corners: $8\\times\\dfrac18=1$', 'Faces: $6\\times\\dfrac12=3$, total $1+3=4$' if a == '4' else 'Body centre: 1, total $1+1=2$'], 'Do not count all the corner particles as full particles.')
+for codes, q, a, w, s in [('240509E', 'The coordination number of a particle in an fcc structure is', '12', ['8', '6', '4'], 'fcc is close packed: 4 neighbours in its own plane, 4 above and 4 below, total 12.'), ('240503M', 'The coordination number in an hcp structure is', '12', ['8', '6', '10'], '6 neighbours in its own layer, 3 above and 3 below: total 12.')]:
+    C.add('cells', codes, q, a, w, 'The coordination number is the number of nearest particles touching a given particle.', None, [s])
+def vform(codes, X, Y, lat, f, kind, second=None):
+    N = 2 * f if kind == 'tetrahedral' else f; a, b = N.numerator, N.denominator
+    F = lambda p, q_: '{' + X + (str(p) if p > 1 else '') + Y + (str(q_) if q_ > 1 else '') + '}'
+    M = f if kind == 'tetrahedral' else 2 * f
+    o = [F(b, a), F(M.numerator, M.denominator), F(1, 2), F(2, 1), F(1, 3), F(3, 1), F(3, 4), F(1, 1), F(2, 3)]; right = F(a, b); wr = []
+    for x in o:
+        if x != right and x not in wr: wr.append(x)
+    frac = 'all' if f == 1 else f'{f.numerator}/{f.denominator} of'
+    C.add('voids', codes, f'{Y} atoms form a {lat} lattice and {X} atoms occupy {frac} the {kind} voids. The formula of the compound is', right, wr[:3], '@form', rf'$\text{{{kind.capitalize()} voids}}={"2N" if kind == "tetrahedral" else "N"}$',
+          [f'Let {Y} = N, so {kind} voids = {"2N" if kind == "tetrahedral" else "N"}.', rf'{X} $=\dfrac{{{f.numerator}}}{{{f.denominator}}}\times {"2N" if kind == "tetrahedral" else "N"}={"" if N == 1 else n(a) if b == 1 else rf"\dfrac{{{a}}}{{{b}}}"}N$' if f != 1 else f'{X} = {"2N" if kind == "tetrahedral" else "N"}', f'{X} : {Y} = {a} : {b}, so the formula is {right}.'], 'Tetrahedral voids are 2N, octahedral voids are N.')
+vform('240515E', 'A', 'B', 'ccp', Fraction(1, 2), 'tetrahedral'); vform('240515M', 'A', 'B', 'ccp', Fraction(1, 3), 'tetrahedral'); vform('230514M', 'X', 'Y', 'hcp', Fraction(1, 3), 'tetrahedral')
+for X, Y, lat, f, k in [('M', 'O', 'ccp', (1, 4), 'tetrahedral'), ('A', 'Z', 'hcp', (1, 1), 'tetrahedral'), ('P', 'Q', 'ccp', (1, 2), 'octahedral'), ('A', 'B', 'hcp', (1, 3), 'octahedral'), ('M', 'X', 'ccp', (2, 3), 'octahedral'), ('X', 'Y', 'hcp', (3, 4), 'tetrahedral'), ('A', 'O', 'hcp', (1, 8), 'tetrahedral'), ('M', 'S', 'ccp', (1, 1), 'octahedral'), ('P', 'O', 'hcp', (2, 3), 'tetrahedral')]:
+    vform('P', X, Y, lat, Fraction(*f), k)
+def tv(codes, m, kind):
+    k = 2 if kind == 'tetrahedral' else 1; N = m * NA
+    C.num('voids', codes, f'The number of {kind} voids in {m} mol of a compound with hcp structure is', k * N, '', [(3 - k) * N, 4 * N, N / 2], '@void', rf'$\text{{Voids}}={"2N" if k == 2 else "N"}$', [rf'$N={m}\times6.022\times10^{{23}}={n(N, 4)}$', rf'{kind.capitalize()} voids $={n(k * N, 4)}$'], sig=4)
+tv('240516E', .6, 'tetrahedral')
+for m, k in [(.4, 'octahedral'), (.25, 'tetrahedral'), (1.5, 'tetrahedral'), (.75, 'octahedral'), (.1, 'tetrahedral')]: tv('P', m, k)
+for el, cell, M_, a in [('Sodium', 'bcc', 23, 429), ('Iron', 'bcc', 56, 287), ('Copper', 'fcc', 63.5, 361), ('Silver', 'fcc', 108, 409), ('Gold', 'fcc', 197, 408), ('Aluminium', 'fcc', 27, 405), ('Tungsten', 'bcc', 184, 316), ('Polonium', 'simple cubic', 209, 336), ('Nickel', 'fcc', 58.7, 352), ('Potassium', 'bcc', 39, 533)]:
+    rho('P', rf'{el} (molar mass {M_} g mol⁻¹) has a {cell} structure with edge length {a} pm. Its density is ($N_A=6.022\times10^{{23}}$)', 'd', cell, M=M_, apm=a)
+for cell, d, a in [('fcc', 8.9, 360), ('bcc', 7.2, 300), ('simple cubic', 6, 400), ('fcc', 2.7, 405), ('bcc', 5, 350), ('fcc', 10.5, 409)]:
+    rho('P', f'An element with {cell} structure has edge length {a} pm and density {d} g cm⁻³. Its molar mass is', 'M', cell, d=d, apm=a)
+for M_, d, a in [(56, 7.9, 287), (108, 10.5, 409), (52, 7.2, 288), (27, 2.7, 405), (63.5, 8.96, 361), (209, 9.2, 336)]:
+    v, f, s = rho('P', '', 'n', M=M_, d=d, apm=a); z = round(v); nm = {1: 'simple cubic', 2: 'bcc', 4: 'fcc'}[z]
+    C.add('radius', 'P', f'An element of molar mass {M_} g mol⁻¹ has density {d} g cm⁻³ and edge length {a} pm. Its cubic unit cell is', nm, [x for x in ('simple cubic', 'bcc', 'fcc', 'hcp') if x != nm], 'The number of particles n tells the type of cubic cell: 1 = simple cubic, 2 = bcc, 4 = fcc.', f, s + [f'$n={z}$ means {nm}.'])
+for cell, a in [('fcc', 350), ('bcc', 400), ('simple cubic', 310), ('fcc', 500), ('bcc', 316), ('fcc', 392), ('bcc', 288), ('simple cubic', 336)]: rad('P', f'An element with {cell} structure has edge length {a} pm. The radius of its atom is', cell, a)
+for cell, r in [('fcc', 125), ('bcc', 186), ('simple cubic', 167), ('fcc', 143), ('bcc', 137), ('fcc', 175), ('bcc', 125)]: edge('P', f'The radius of an atom in a {cell} structure is {r} pm. The edge length of the unit cell is', cell, r)
+for x, m, z, cell, at in [(2, 4e-22, 4, 'an fcc', True), (5, 2.5e-22, 2, 'a bcc', True), (1, 5e-22, 1, 'a simple cubic', True), (12, 3e-22, 4, 'an fcc', False), (.8, 1.6e-22, 2, 'a bcc', False), (25, 1.25e-22, 4, 'an fcc', True)]:
+    cnt('P', rf'The number of {"atoms" if at else "unit cells"} in {x} g of a metal with {cell} structure is ($\rho a^3={n(m)}$ g)', x, m, z, at)
+for cell, a in [('fcc', 400), ('bcc', 300), ('simple cubic', 350), ('bcc', 500), ('fcc', 361), ('simple cubic', 500)]: void('P', f'Calculate the void volume in a {cell} unit cell of edge length {a} pm.', cell, a=a)
+for cell, r in [('bcc', 150), ('fcc', 144), ('simple cubic', 200)]: cellv('P', f'The radius of an atom in a {cell} structure is {r} pm. The volume of the unit cell is', cell, r)
+SOL = {'ionic': {'NaCl': 'made of {Na+} and {Cl-} ions', 'ZnS': 'made of {Zn^2+} and {S^2-} ions', '{CaF2}': 'made of {Ca^2+} and {F-} ions', 'MgO': 'made of {Mg^2+} and {O^2-} ions', '{K2SO4}': 'made of {K+} and {SO4^2-} ions'},
+       'covalent network': {'Diamond': 'every C is bonded to 4 C atoms in a giant network', 'Silicon carbide': 'Si and C are bonded in a giant network', 'Quartz': '{SiO2} units form a giant network', 'Boron nitride': 'B and N are bonded in a giant network'},
+       'molecular': {'Iodine': 'separate {I2} molecules held by weak forces', 'Dry ice': 'separate {CO2} molecules', 'Ice': 'separate {H2O} molecules held by hydrogen bonds', 'Naphthalene': 'separate non-polar molecules', 'Solid argon': 'separate atoms held by weak forces'},
+       'metallic': {'Copper': 'metal ions in a sea of electrons', 'Iron': 'metal ions in a sea of electrons', 'Sodium': 'metal ions in a sea of electrons', 'Magnesium': 'metal ions in a sea of electrons'}}
+for t in SOL: C.pick('types', f'Which of the following is {"an" if t[0] == "i" else "a"} {t} solid?', SOL, t, '@class', extra=3)
+UC = {'bcc': {'Sodium': 'bcc', 'Potassium': 'bcc', 'Iron (α)': 'bcc', 'Tungsten': 'bcc', 'Chromium': 'bcc'}, 'fcc (ccp)': {'Copper': 'fcc', 'Silver': 'fcc', 'Gold': 'fcc', 'Aluminium': 'fcc', 'Nickel': 'fcc'}, 'hcp': {'Magnesium': 'hcp', 'Zinc': 'hcp', 'Cadmium': 'hcp'}}
+for t in UC: C.pick('cells', f'Which metal crystallises in the {t} structure?', UC, t, 'The unit cell of common metals must be remembered: Na, K, Fe, W, Cr are bcc; Cu, Ag, Au, Al, Ni are fcc; Mg, Zn, Cd are hcp.', extra=2)
+DF = {'Frenkel': {'AgCl': 'small {Ag+} shifts to a gap: Frenkel', 'ZnS': 'small {Zn^2+} shifts to a gap: Frenkel', 'AgI': 'small {Ag+} shifts to a gap: Frenkel'}, 'Schottky': {'NaCl': 'ions of similar size are missing in pairs: Schottky', 'KCl': 'ions of similar size are missing in pairs: Schottky', 'CsCl': 'ions of similar size are missing in pairs: Schottky'}, 'substitutional impurity': {'Brass': 'Zn atoms replace Cu atoms: substitutional impurity', 'Bronze': 'Sn atoms replace Cu atoms: substitutional impurity'}, 'interstitial impurity': {'Steel': 'C atoms sit in the gaps of Fe: interstitial impurity'}}
+for t in DF: C.pick('defects', f'Which of the following shows {t} defect?', DF, t, '@defect', extra=3)
+MG = {'diamagnetic': {'{N2}': 'all electrons are paired', '{H2O}': 'all electrons are paired', 'NaCl': 'all electrons are paired', 'Benzene': 'all electrons are paired'}, 'paramagnetic': {'{O2}': '2 unpaired electrons, weakly attracted', '{Cu^2+}': '1 unpaired electron, weakly attracted', '{Cr^3+}': '3 unpaired electrons, weakly attracted'}, 'ferromagnetic': {'{CrO2}': 'all domains stay aligned', 'Cobalt': 'all domains stay aligned', 'Gadolinium': 'all domains stay aligned'}}
+for t in MG: C.pick('electric', f'Identify the {t} substance.', MG, t, '@mag', extra=3)
+DP = {'n-type': {'Phosphorus': 'group 15, gives an extra electron', 'Arsenic': 'group 15, gives an extra electron', 'Antimony': 'group 15, gives an extra electron'}, 'p-type': {'Boron': 'group 13, creates a hole', 'Aluminium': 'group 13, creates a hole', 'Gallium': 'group 13, creates a hole', 'Indium': 'group 13, creates a hole'}}
+C.pick('electric', 'Silicon doped with which element gives an n-type semiconductor?', DP, 'n-type', '@dope', extra=3); C.pick('electric', 'Germanium doped with which element gives a p-type semiconductor?', DP, 'p-type', '@dope', extra=4)
+# ── end of sets ──
 C.bank('Solid State', {'Packing efficiency': ('packing', '@pack'), 'Unit cells': ('cells', '@count'), 'Radius and edge length': ('radius', '@touch'), 'Density of unit cell': ('radius', '@dens'),
        'Defects in solids': ('defects', '@defect'), 'Crystal defects': ('defects', '@defect'), 'Voids': ('voids', '@void'), 'Types of solids': ('types', '@class'), 'Crystal systems': ('cells', '@lattice'),
        'Crystal structure determination': ('types', 'X-rays have wavelengths close to the distance between atoms, so layers of atoms in a crystal diffract them.'), '*': ('cells', 'The coordination number is the number of nearest particles touching a given particle: simple cubic 6, bcc 8, fcc and hcp 12.')})

@@ -227,7 +227,7 @@ def build_practice(c, s, ch, ready, idx):
     q_chip = f'{pyqs} PYQs' + (f' + {extra} practice' if extra else '') if pyqs is not None else f'{total} PYQs'
     n_pyq = pyqs if pyqs is not None else total
     asked = sum(len([t for t in q['tag'].split(' | ') if not t.startswith('Practice')]) for t_ in data['topics'] for q in t_['qs'])
-    asked_chip = f'<span>{asked} exam appearances covered</span>' if asked > total else ''
+    asked_chip = f'<span>{asked} exam appearances covered</span>' if asked > total and data.get('pyqs') is None else ''
     items = [('Home', SITE + '/'), ('Free Library', SITE + '/free-library.html'), (c['name'], SITE + f'/free-library/{c["slug"]}.html'),
              (f'{s["short"]} · Ch {ch["n"]} {ch["title"]}', url)]
     title = f'{ch["title"]} MHT-CET PYQs with Solutions, Formulas & Topic-wise MCQs | {lvl} {s["short"]} Ch {ch["n"]} | MindSkyra'
@@ -238,8 +238,12 @@ def build_practice(c, s, ch, ready, idx):
         latex = data.get('math', False)   # True when formulas are written in LaTeX
         fc = ''.join(f'<div class="fcard"><small>{E(a)}</small><div class="fm">{fm("$$" + b + "$$") if latex else rich(b)}</div></div>' for a, b in t['formulas'])
         qh = ''
+        practising = False
         for q in t['qs']:
             qn += 1
+            if pyqs is not None and not practising and q['tag'].startswith('Practice'):
+                practising = True
+                qh += '<h3 class="sub-h">More practice questions</h3>'
             opts = ''.join(f'<button class="opt" type="button" aria-pressed="false"><span class="l">{"ABCD"[i]}</span><span class="ot">{fm(o)}</span></button>' for i, o in enumerate(q['o']))
             exp = q['exp']
             full = isinstance(exp, dict)      # fully worked: concept -> formula -> steps -> answer -> common mistake
@@ -255,7 +259,7 @@ def build_practice(c, s, ch, ready, idx):
                         '<div class="exp"><ol class="steps">' + ''.join(f'<li>{fm(x)}</li>' for x in exp) + '</ol></div>')
             pr = ' pr' if q['tag'].startswith('Practice') else ''
             tags = q['tag'].split(' | ')          # one question asked in several shifts: newest first
-            more = (f'<span class="src more">+{len(tags) - 1} more</span>' if len(tags) > 1 else '')
+            more = (f'<span class="src more">' + (f'Repeated: asked {len(tags)} times' if pyqs is not None else f'+{len(tags) - 1} more') + '</span>' if len(tags) > 1 else '')
             also = (f'<p class="also"><b>Also asked in:</b> {E(" · ".join(t.replace("MHT-CET ", "") for t in tags[1:]))}</p>' if len(tags) > 1 else '')
             qh += (f'<div class="qc" id="q{qn}" data-a="{q["a"]}" data-n="{qn}"><div class="qtop"><span class="qn">Q{qn}</span><span class="src{pr}">{E(tags[0])}</span>{more}</div>{also}'
                    f'<p class="qt">{fm(q["q"])}</p><div class="opts" role="group" aria-label="Options for question {qn}">{opts}</div>'
@@ -265,7 +269,7 @@ def build_practice(c, s, ch, ready, idx):
         secs += (f'<section class="topic" id="{t["id"]}" data-title="{E(t["title"])}"><div class="thead"><span class="tn">Topic {ti + 1}</span><h2>{E(t["title"])}</h2><span class="cnt">{len(t["qs"])} questions</span></div>'
                  f'<h3 class="sub-h">Concept in short</h3><div class="notes">{fm(t["notes"], raw=True)}</div>'
                  f'<h3 class="sub-h">Formulas to remember</h3><div class="fgrid">{fc}</div>{how}{tip}'
-                 f'<h3 class="sub-h">{"Solved questions, step by step" if pyqs is not None else "MHT-CET previous year questions"}</h3>{qh}<div class="tscore" role="status"></div></section>')
+                 f'<h3 class="sub-h">MHT-CET previous year questions</h3>{qh}<div class="tscore" role="status"></div></section>')
     prev_ = ready[idx - 1] if idx > 0 else None
     next_ = ready[idx + 1] if idx + 1 < len(ready) else None
     pager = '<div class="pager">'

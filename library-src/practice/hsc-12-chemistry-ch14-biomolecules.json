@@ -1,8 +1,8 @@
 {
  "chapter": "Biomolecules",
  "math": true,
- "total": 34,
- "pyqs": 11,
+ "total": 184,
+ "pyqs": 85,
  "topics": [
   {
    "id": "carbs",
@@ -26,15 +26,279 @@
    "tip": "“Aldo” or “keto” tells the group, “tri, tetr, pent, hex” tells the carbons. Ribose = aldopentose, fructose = ketohexose.",
    "qs": [
     {
-     "tag": "MHT-CET 2026 · 20 May (M)",
-     "q": "Which of the following is Polysachharide?",
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "Which of the following is NOT a disaccharide?",
      "o": [
       "Sucrose",
       "Maltose",
-      "Cellulose",
-      "Galactose"
+      "Mannose",
+      "Lactose"
      ],
      "a": 2,
+     "exp": {
+      "concept": "Monosaccharides cannot be hydrolysed. Oligosaccharides give 2 to 10 units. Polysaccharides give very many units.",
+      "formula": "",
+      "steps": [
+       "Maltose: glucose + glucose.",
+       "Lactose: glucose + galactose.",
+       "Sucrose: glucose + fructose.",
+       "Mannose: single sugar unit. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (M)",
+     "q": "Which of the following is an oligosaccharide?",
+     "o": [
+      "Galactose",
+      "Maltose",
+      "Fructose",
+      "Starch"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Monosaccharides cannot be hydrolysed. Oligosaccharides give 2 to 10 units. Polysaccharides give very many units.",
+      "formula": "",
+      "steps": [
+       "Starch: many α-glucose units.",
+       "Fructose: single sugar unit.",
+       "Galactose: single sugar unit.",
+       "Maltose: glucose + glucose. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (M)",
+     "q": "Which of the following is an aldohexose?",
+     "o": [
+      "Glucose",
+      "Fructose",
+      "Ribose",
+      "2-Deoxyribose"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Carbohydrates are classified by hydrolysis: monosaccharides cannot be hydrolysed, oligosaccharides give 2–10 units, polysaccharides give very many units.",
+      "formula": "",
+      "steps": [
+       "Ribose: 5 C with –CHO.",
+       "Fructose: 6 C with C=O at C2.",
+       "2-Deoxyribose: 5 C with –CHO.",
+       "Glucose: 6 C with –CHO. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E)",
+     "q": "Glucose reacts with $\\ce{Br2}$ water to give",
+     "o": [
+      "glucose pentaacetate",
+      "glucose oxime",
+      "n-hexane",
+      "gluconic acid"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Each reaction of glucose proves one part of its open-chain structure.",
+      "formula": "",
+      "steps": [
+       "Mild oxidation changes –CHO to –COOH.",
+       "Why not the others: glucose oxime goes with $\\ce{NH2OH}$; glucose pentaacetate goes with acetic anhydride; n-hexane goes with $\\ce{HI}$, heat."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (M)",
+     "q": "The reaction of glucose with $\\ce{NH2OH}$ confirms the presence of",
+     "o": [
+      "a carbonyl (C=O) group",
+      "a straight chain of six carbons",
+      "five –OH groups",
+      "an aldehyde group"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Each reaction of glucose proves one part of its open-chain structure.",
+      "formula": "",
+      "steps": [
+       "An oxime forms only from C=O.",
+       "Why not the others: an aldehyde group goes with $\\ce{Br2}$ water; five –OH groups goes with acetic anhydride; a straight chain of six carbons goes with hot HI."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (M)",
+     "q": "The reaction of glucose with acetic anhydride confirms the presence of",
+     "o": [
+      "a straight chain of six carbons",
+      "an aldehyde group",
+      "a primary alcohol group",
+      "five –OH groups"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Each reaction of glucose proves one part of its open-chain structure.",
+      "formula": "",
+      "steps": [
+       "Five acetyl groups enter: pentaacetate.",
+       "Why not the others: a primary alcohol group goes with dilute $\\ce{HNO3}$; an aldehyde group goes with $\\ce{Br2}$ water; a straight chain of six carbons goes with hot HI."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M)",
+     "q": "1 mol of sucrose (342 g) is completely hydrolysed. The total mass of the products is",
+     "o": [
+      "360 g",
+      "342 g",
+      "180 g",
+      "324 g"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Each reaction of glucose shows one part of its structure: HI → straight chain of 6 C; $\\ce{NH2OH}$ and HCN → C=O; $\\ce{Br2}$ water → –CHO; $\\ce{HNO3}$ → –CHO and primary –OH; acetic anhydride → five –OH.",
+      "formula": "",
+      "steps": [
+       "$\\ce{C12H22O11 + H2O -> C6H12O6 + C6H12O6}$",
+       "$342+18=360$ g"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "The numbers of chiral carbons in the open-chain forms of glucose and fructose are respectively",
+     "o": [
+      "5 and 4",
+      "3 and 4",
+      "4 and 4",
+      "4 and 3"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Carbohydrates are classified by hydrolysis: monosaccharides cannot be hydrolysed, oligosaccharides give 2–10 units, polysaccharides give very many units.",
+      "formula": "",
+      "steps": [
+       "Glucose: C2, C3, C4, C5.",
+       "Fructose: C3, C4, C5."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (M)",
+     "q": "In glucose, the carbons that take part in forming the ring hemiacetal are",
+     "o": [
+      "C-1 and C-6",
+      "C-1 and C-4",
+      "C-1 and C-5",
+      "C-2 and C-5"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Carbohydrates are classified by hydrolysis: monosaccharides cannot be hydrolysed, oligosaccharides give 2–10 units, polysaccharides give very many units.",
+      "formula": "",
+      "steps": [
+       "The –OH of C5 adds to the –CHO of C1.",
+       "A six-membered ring with O forms."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (E)",
+     "q": "In D-glucose the letter ‘D’ shows",
+     "o": [
+      "that it is dextrorotatory",
+      "that it is a dihydroxy compound",
+      "the configuration of the –OH on the lowest chiral carbon (C-5)",
+      "the size of the ring"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Carbohydrates are classified by hydrolysis: monosaccharides cannot be hydrolysed, oligosaccharides give 2–10 units, polysaccharides give very many units.",
+      "formula": "",
+      "steps": [
+       "–OH on C5 to the right in the Fischer formula = D.",
+       "The sign of rotation is shown by (+) or (−), not by D or L."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (E)",
+     "q": "The polymer stored in the liver of animals is",
+     "o": [
+      "glycogen",
+      "cellulose",
+      "amylopectin",
+      "amylose"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Starch, cellulose and glycogen are all made of glucose. The difference is in the type of glycosidic link (α or β) and branching.",
+      "formula": "",
+      "steps": [
+       "Glycogen is called animal starch."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (E)",
+     "q": "Which monomer forms starch?",
+     "o": [
+      "α-Glucose",
+      "β-Glucose",
+      "Fructose",
+      "Galactose"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Starch, cellulose and glycogen are all made of glucose. The difference is in the type of glycosidic link (α or β) and branching.",
+      "formula": "",
+      "steps": [
+       "Starch = amylose + amylopectin, both of α-glucose.",
+       "β-Glucose gives cellulose."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "Which statement about oligosaccharides is false?",
+     "o": [
+      "Sucrose is an example",
+      "They cannot be hydrolysed",
+      "Raffinose is an example",
+      "They give 2 to 10 monosaccharide units"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Monosaccharides cannot be hydrolysed. Oligosaccharides give 2 to 10 units. Polysaccharides give very many units.",
+      "formula": "",
+      "steps": [
+       "Only monosaccharides cannot be hydrolysed."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "Which of the following is Polysachharide?",
+     "o": [
+      "Galactose",
+      "Cellulose",
+      "Maltose",
+      "Sucrose"
+     ],
+     "a": 1,
      "exp": {
       "concept": "Carbohydrates are classified by hydrolysis: monosaccharides cannot be hydrolysed, oligosaccharides give 2–10 units, polysaccharides give very many units.",
       "formula": "",
@@ -46,15 +310,93 @@
      }
     },
     {
+     "tag": "MHT-CET 2025 · 27 Apr (E) | MHT-CET 2025 · 23 Apr (E)",
+     "q": "n mol of a triglyceride is completely hydrolysed. The number of moles of glycerol formed is",
+     "o": [
+      "n",
+      "n/3",
+      "3n",
+      "2n"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A triglyceride has one glycerol joined to three fatty acids.",
+      "formula": "",
+      "steps": [
+       "1 mol of triglyceride + 3 $\\ce{H2O}$ → 1 mol of glycerol + 3 mol of fatty acids.",
+       "So n mol give n mol of glycerol."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (E) | MHT-CET 2025 · 27 Apr (E)",
+     "q": "n mol of a triglyceride is completely hydrolysed. The number of moles of glycerol formed is",
+     "o": [
+      "3n",
+      "n",
+      "2n",
+      "n/3"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "A triglyceride has one glycerol joined to three fatty acids.",
+      "formula": "",
+      "steps": [
+       "1 mol of triglyceride + 3 $\\ce{H2O}$ → 1 mol of glycerol + 3 mol of fatty acids.",
+       "So n mol give n mol of glycerol."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (M)",
+     "q": "The anomeric carbon in glucopyranose is",
+     "o": [
+      "C-5",
+      "C-6",
+      "C-1",
+      "C-2"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Carbohydrates are classified by hydrolysis: monosaccharides cannot be hydrolysed, oligosaccharides give 2–10 units, polysaccharides give very many units.",
+      "formula": "",
+      "steps": [
+       "C1 was the –CHO carbon and becomes a new chiral centre in the ring."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 27 Apr (E)",
+     "q": "Which carbohydrate acts as dietary fibre?",
+     "o": [
+      "Starch",
+      "Sucrose",
+      "Glycogen",
+      "Cellulose"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Starch, cellulose and glycogen are all made of glucose. The difference is in the type of glycosidic link (α or β) and branching.",
+      "formula": "",
+      "steps": [
+       "Humans have no enzyme to break β-1,4 links, so cellulose passes undigested."
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "Practice (CET pattern)",
      "q": "Glucose on oxidation with bromine water gives",
      "o": [
       "sorbitol",
-      "gluconic acid",
+      "saccharic acid",
       "n-hexane",
-      "saccharic acid"
+      "gluconic acid"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "Each reaction of glucose shows one part of its structure: HI → straight chain of 6 C; $\\ce{NH2OH}$ and HCN → C=O; $\\ce{Br2}$ water → –CHO; $\\ce{HNO3}$ → –CHO and primary –OH; acetic anhydride → five –OH.",
       "formula": "",
@@ -69,12 +411,12 @@
      "tag": "Practice (CET pattern)",
      "q": "Which reaction shows that glucose has five –OH groups?",
      "o": [
+      "Formation of gluconic acid with bromine water",
       "Formation of pentaacetate with acetic anhydride",
-      "Formation of n-hexane with HI",
       "Formation of an oxime with hydroxylamine",
-      "Formation of gluconic acid with bromine water"
+      "Formation of n-hexane with HI"
      ],
-     "a": 0,
+     "a": 1,
      "exp": {
       "concept": "Each reaction of glucose shows one part of its structure: HI → straight chain of 6 C; $\\ce{NH2OH}$ and HCN → C=O; $\\ce{Br2}$ water → –CHO; $\\ce{HNO3}$ → –CHO and primary –OH; acetic anhydride → five –OH.",
       "formula": "",
@@ -89,12 +431,12 @@
      "tag": "Practice (CET pattern)",
      "q": "Fructose is",
      "o": [
-      "an aldopentose",
       "an aldohexose",
-      "a ketopentose",
-      "a ketohexose"
+      "a ketohexose",
+      "an aldopentose",
+      "a ketopentose"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "Carbohydrates are classified by hydrolysis: monosaccharides cannot be hydrolysed, oligosaccharides give 2–10 units, polysaccharides give very many units.",
       "formula": "",
@@ -109,12 +451,12 @@
      "tag": "Practice (CET pattern)",
      "q": "Glucose reacts with dilute nitric acid to give",
      "o": [
-      "saccharic acid",
+      "gluconic acid",
       "lactic acid",
-      "glucose cyanohydrin",
-      "gluconic acid"
+      "saccharic acid",
+      "glucose cyanohydrin"
      ],
-     "a": 0,
+     "a": 2,
      "exp": {
       "concept": "Each reaction of glucose shows one part of its structure: HI → straight chain of 6 C; $\\ce{NH2OH}$ and HCN → C=O; $\\ce{Br2}$ water → –CHO; $\\ce{HNO3}$ → –CHO and primary –OH; acetic anhydride → five –OH.",
       "formula": "",
@@ -126,12 +468,502 @@
      }
     },
     {
+     "tag": "Practice (CET pattern) | MHT-CET 2026 · 19 May (M)",
+     "q": "Which of the following is NOT a disaccharide?",
+     "o": [
+      "Maltose",
+      "Sucrose",
+      "Glucose",
+      "Lactose"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Monosaccharides cannot be hydrolysed. Oligosaccharides give 2 to 10 units. Polysaccharides give very many units.",
+      "formula": "",
+      "steps": [
+       "Lactose: glucose + galactose.",
+       "Sucrose: glucose + fructose.",
+       "Maltose: glucose + glucose.",
+       "Glucose: single sugar unit. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2026 · 19 May (M)",
+     "q": "Which of the following is NOT a disaccharide?",
+     "o": [
+      "Maltose",
+      "Lactose",
+      "Sucrose",
+      "Ribose"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Monosaccharides cannot be hydrolysed. Oligosaccharides give 2 to 10 units. Polysaccharides give very many units.",
+      "formula": "",
+      "steps": [
+       "Lactose: glucose + galactose.",
+       "Sucrose: glucose + fructose.",
+       "Maltose: glucose + glucose.",
+       "Ribose: single sugar unit. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2026 · 19 Apr (M)",
+     "q": "Which of the following is an oligosaccharide?",
+     "o": [
+      "Raffinose",
+      "Glycogen",
+      "Mannose",
+      "Fructose"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Monosaccharides cannot be hydrolysed. Oligosaccharides give 2 to 10 units. Polysaccharides give very many units.",
+      "formula": "",
+      "steps": [
+       "Fructose: single sugar unit.",
+       "Glycogen: many α-glucose units.",
+       "Mannose: single sugar unit.",
+       "Raffinose: glucose + fructose + galactose. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2026 · 19 Apr (M)",
+     "q": "Which of the following is an oligosaccharide?",
+     "o": [
+      "Mannose",
+      "Starch",
+      "Cellulose",
+      "Sucrose"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Monosaccharides cannot be hydrolysed. Oligosaccharides give 2 to 10 units. Polysaccharides give very many units.",
+      "formula": "",
+      "steps": [
+       "Starch: many α-glucose units.",
+       "Cellulose: many β-glucose units.",
+       "Mannose: single sugar unit.",
+       "Sucrose: glucose + fructose. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a monosaccharide?",
+     "o": [
+      "Cellulose",
+      "Maltose",
+      "Glycogen",
+      "Mannose"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Monosaccharides cannot be hydrolysed. Oligosaccharides give 2 to 10 units. Polysaccharides give very many units.",
+      "formula": "",
+      "steps": [
+       "Maltose: glucose + glucose.",
+       "Glycogen: many α-glucose units.",
+       "Cellulose: many β-glucose units.",
+       "Mannose: single sugar unit. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a monosaccharide?",
+     "o": [
+      "Cellulose",
+      "Glycogen",
+      "Lactose",
+      "Fructose"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Monosaccharides cannot be hydrolysed. Oligosaccharides give 2 to 10 units. Polysaccharides give very many units.",
+      "formula": "",
+      "steps": [
+       "Glycogen: many α-glucose units.",
+       "Lactose: glucose + galactose.",
+       "Cellulose: many β-glucose units.",
+       "Fructose: single sugar unit. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a monosaccharide?",
+     "o": [
+      "Lactose",
+      "Starch",
+      "Cellulose",
+      "Glucose"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Monosaccharides cannot be hydrolysed. Oligosaccharides give 2 to 10 units. Polysaccharides give very many units.",
+      "formula": "",
+      "steps": [
+       "Cellulose: many β-glucose units.",
+       "Lactose: glucose + galactose.",
+       "Starch: many α-glucose units.",
+       "Glucose: single sugar unit. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a polysaccharide?",
+     "o": [
+      "Cellulose",
+      "Ribose",
+      "Sucrose",
+      "Mannose"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Monosaccharides cannot be hydrolysed. Oligosaccharides give 2 to 10 units. Polysaccharides give very many units.",
+      "formula": "",
+      "steps": [
+       "Sucrose: glucose + fructose.",
+       "Ribose: single sugar unit.",
+       "Mannose: single sugar unit.",
+       "Cellulose: many β-glucose units. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a polysaccharide?",
+     "o": [
+      "Glycogen",
+      "Maltose",
+      "Glucose",
+      "Raffinose"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Monosaccharides cannot be hydrolysed. Oligosaccharides give 2 to 10 units. Polysaccharides give very many units.",
+      "formula": "",
+      "steps": [
+       "Glucose: single sugar unit.",
+       "Raffinose: glucose + fructose + galactose.",
+       "Maltose: glucose + glucose.",
+       "Glycogen: many α-glucose units. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a polysaccharide?",
+     "o": [
+      "Glucose",
+      "Mannose",
+      "Galactose",
+      "Starch"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Monosaccharides cannot be hydrolysed. Oligosaccharides give 2 to 10 units. Polysaccharides give very many units.",
+      "formula": "",
+      "steps": [
+       "Galactose: single sugar unit.",
+       "Glucose: single sugar unit.",
+       "Mannose: single sugar unit.",
+       "Starch: many α-glucose units. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2026 · 19 Apr (M)",
+     "q": "Which of the following is an aldohexose?",
+     "o": [
+      "Dihydroxyacetone",
+      "Erythrose",
+      "Mannose",
+      "Fructose"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Carbohydrates are classified by hydrolysis: monosaccharides cannot be hydrolysed, oligosaccharides give 2–10 units, polysaccharides give very many units.",
+      "formula": "",
+      "steps": [
+       "Dihydroxyacetone: 3 C with a ketone group.",
+       "Fructose: 6 C with C=O at C2.",
+       "Erythrose: 4 C with –CHO.",
+       "Mannose: 6 C with –CHO. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2026 · 19 Apr (M)",
+     "q": "Which of the following is an aldohexose?",
+     "o": [
+      "Galactose",
+      "2-Deoxyribose",
+      "Fructose",
+      "Erythrose"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Carbohydrates are classified by hydrolysis: monosaccharides cannot be hydrolysed, oligosaccharides give 2–10 units, polysaccharides give very many units.",
+      "formula": "",
+      "steps": [
+       "Erythrose: 4 C with –CHO.",
+       "2-Deoxyribose: 5 C with –CHO.",
+       "Fructose: 6 C with C=O at C2.",
+       "Galactose: 6 C with –CHO. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is an aldopentose?",
+     "o": [
+      "Dihydroxyacetone",
+      "Mannose",
+      "2-Deoxyribose",
+      "Galactose"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Carbohydrates are classified by hydrolysis: monosaccharides cannot be hydrolysed, oligosaccharides give 2–10 units, polysaccharides give very many units.",
+      "formula": "",
+      "steps": [
+       "Dihydroxyacetone: 3 C with a ketone group.",
+       "Mannose: 6 C with –CHO.",
+       "Galactose: 6 C with –CHO.",
+       "2-Deoxyribose: 5 C with –CHO. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is an aldopentose?",
+     "o": [
+      "Fructose",
+      "Dihydroxyacetone",
+      "Glucose",
+      "Ribose"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Carbohydrates are classified by hydrolysis: monosaccharides cannot be hydrolysed, oligosaccharides give 2–10 units, polysaccharides give very many units.",
+      "formula": "",
+      "steps": [
+       "Glucose: 6 C with –CHO.",
+       "Dihydroxyacetone: 3 C with a ketone group.",
+       "Fructose: 6 C with C=O at C2.",
+       "Ribose: 5 C with –CHO. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a ketose?",
+     "o": [
+      "Glucose",
+      "Fructose",
+      "2-Deoxyribose",
+      "Xylose"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Carbohydrates are classified by hydrolysis: monosaccharides cannot be hydrolysed, oligosaccharides give 2–10 units, polysaccharides give very many units.",
+      "formula": "",
+      "steps": [
+       "Xylose: 5 C with –CHO.",
+       "2-Deoxyribose: 5 C with –CHO.",
+       "Glucose: 6 C with –CHO.",
+       "Fructose: 6 C with C=O at C2. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Glucose reacts with $\\ce{HI}$, heat to give",
+     "o": [
+      "glucose cyanohydrin",
+      "glucose oxime",
+      "saccharic acid",
+      "n-hexane"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Each reaction of glucose proves one part of its open-chain structure.",
+      "formula": "",
+      "steps": [
+       "It proves that the 6 carbons are in a straight chain.",
+       "Why not the others: saccharic acid goes with dilute $\\ce{HNO3}$; glucose oxime goes with $\\ce{NH2OH}$; glucose cyanohydrin goes with HCN."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Glucose reacts with dilute $\\ce{HNO3}$ to give",
+     "o": [
+      "n-hexane",
+      "glucose oxime",
+      "glucose cyanohydrin",
+      "saccharic acid"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Each reaction of glucose proves one part of its open-chain structure.",
+      "formula": "",
+      "steps": [
+       "Both –CHO and $\\ce{-CH2OH}$ become –COOH.",
+       "Why not the others: glucose oxime goes with $\\ce{NH2OH}$; n-hexane goes with $\\ce{HI}$, heat; glucose cyanohydrin goes with HCN."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Glucose reacts with $\\ce{NH2OH}$ to give",
+     "o": [
+      "glucose oxime",
+      "glucose pentaacetate",
+      "gluconic acid",
+      "glucose cyanohydrin"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Each reaction of glucose proves one part of its open-chain structure.",
+      "formula": "",
+      "steps": [
+       "It proves the presence of a C=O group.",
+       "Why not the others: glucose pentaacetate goes with acetic anhydride; glucose cyanohydrin goes with HCN; gluconic acid goes with $\\ce{Br2}$ water."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Glucose reacts with acetic anhydride to give",
+     "o": [
+      "glucose pentaacetate",
+      "gluconic acid",
+      "glucose oxime",
+      "saccharic acid"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Each reaction of glucose proves one part of its open-chain structure.",
+      "formula": "",
+      "steps": [
+       "It proves the presence of five –OH groups.",
+       "Why not the others: glucose oxime goes with $\\ce{NH2OH}$; gluconic acid goes with $\\ce{Br2}$ water; saccharic acid goes with dilute $\\ce{HNO3}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Glucose reacts with HCN to give",
+     "o": [
+      "n-hexane",
+      "glucose pentaacetate",
+      "glucose cyanohydrin",
+      "glucose oxime"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Each reaction of glucose proves one part of its open-chain structure.",
+      "formula": "",
+      "steps": [
+       "It proves the presence of a C=O group.",
+       "Why not the others: glucose pentaacetate goes with acetic anhydride; n-hexane goes with $\\ce{HI}$, heat; glucose oxime goes with $\\ce{NH2OH}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The reaction of glucose with hot HI confirms the presence of",
+     "o": [
+      "a primary alcohol group",
+      "a carbonyl (C=O) group",
+      "an aldehyde group",
+      "a straight chain of six carbons"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Each reaction of glucose proves one part of its open-chain structure.",
+      "formula": "",
+      "steps": [
+       "n-Hexane is formed.",
+       "Why not the others: a carbonyl (C=O) group goes with $\\ce{NH2OH}$; a primary alcohol group goes with dilute $\\ce{HNO3}$; an aldehyde group goes with $\\ce{Br2}$ water."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The reaction of glucose with $\\ce{Br2}$ water confirms the presence of",
+     "o": [
+      "an aldehyde group",
+      "a straight chain of six carbons",
+      "a carbonyl (C=O) group",
+      "five –OH groups"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Each reaction of glucose proves one part of its open-chain structure.",
+      "formula": "",
+      "steps": [
+       "Only –CHO is oxidised by this mild reagent.",
+       "Why not the others: five –OH groups goes with acetic anhydride; a straight chain of six carbons goes with hot HI; a carbonyl (C=O) group goes with $\\ce{NH2OH}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The reaction of glucose with dilute $\\ce{HNO3}$ confirms the presence of",
+     "o": [
+      "five –OH groups",
+      "a carbonyl (C=O) group",
+      "a straight chain of six carbons",
+      "a primary alcohol group"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Each reaction of glucose proves one part of its open-chain structure.",
+      "formula": "",
+      "steps": [
+       "A dicarboxylic acid with 6 C is formed, so the other end is $\\ce{-CH2OH}$.",
+       "Why not the others: five –OH groups goes with acetic anhydride; a carbonyl (C=O) group goes with $\\ce{NH2OH}$; a straight chain of six carbons goes with hot HI."
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "Practice (CET pattern)",
      "q": "Prolonged heating of glucose with HI gives",
      "o": [
       "cyclohexane",
-      "gluconic acid",
       "n-pentane",
+      "gluconic acid",
       "n-hexane"
      ],
      "a": 3,
@@ -149,12 +981,12 @@
      "tag": "Practice (CET pattern)",
      "q": "The number of chiral (asymmetric) carbon atoms in the open-chain form of glucose is",
      "o": [
-      "4",
       "6",
-      "5",
-      "3"
+      "4",
+      "3",
+      "5"
      ],
-     "a": 0,
+     "a": 1,
      "exp": {
       "concept": "Each reaction of glucose shows one part of its structure: HI → straight chain of 6 C; $\\ce{NH2OH}$ and HCN → C=O; $\\ce{Br2}$ water → –CHO; $\\ce{HNO3}$ → –CHO and primary –OH; acetic anhydride → five –OH.",
       "formula": "",
@@ -185,11 +1017,251 @@
    "tip": "Non-reducing sugar in any CET option list = sucrose.",
    "qs": [
     {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "Hydrolysis of sucrose gives",
+     "o": [
+      "glucose and galactose",
+      "glucose, galactose and fructose",
+      "glucose and fructose",
+      "only glucose"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Learn the units of each sugar: they are asked almost every year.",
+      "formula": "",
+      "steps": [
+       "This 1 : 1 mixture is called invert sugar.",
+       "Why not the others: only glucose goes with maltose; glucose and galactose goes with lactose; glucose, galactose and fructose goes with raffinose."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (E)",
+     "q": "Which pair of sugars contains galactose units in both?",
+     "o": [
+      "Sucrose and maltose",
+      "Lactose and raffinose",
+      "Sucrose and raffinose",
+      "Maltose and lactose"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Learn the units of each sugar: they are asked almost every year.",
+      "formula": "",
+      "steps": [
+       "Lactose = glucose + galactose.",
+       "Raffinose = galactose + glucose + fructose."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (M) | MHT-CET 2025 · 25 Apr (M)",
+     "q": "The linkage present in maltose is",
+     "o": [
+      "α-1,4-glycosidic",
+      "β-1,4-glycosidic",
+      "α-1,6-glycosidic",
+      "α,β-1,2-glycosidic"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Each reaction of glucose shows one part of its structure: HI → straight chain of 6 C; $\\ce{NH2OH}$ and HCN → C=O; $\\ce{Br2}$ water → –CHO; $\\ce{HNO3}$ → –CHO and primary –OH; acetic anhydride → five –OH.",
+      "formula": "",
+      "steps": [
+       "C1 of one α-glucose is joined to C4 of the next.",
+       "Why not the others: α,β-1,2-glycosidic goes with sucrose; β-1,4-glycosidic goes with lactose; α-1,6-glycosidic goes with the branch points of amylopectin."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E) | MHT-CET 2026 · 18 Apr (E)",
+     "q": "The linkage present in lactose is",
+     "o": [
+      "α,β-1,2-glycosidic",
+      "α-1,6-glycosidic",
+      "β-1,4-glycosidic",
+      "α-1,4-glycosidic"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Each reaction of glucose shows one part of its structure: HI → straight chain of 6 C; $\\ce{NH2OH}$ and HCN → C=O; $\\ce{Br2}$ water → –CHO; $\\ce{HNO3}$ → –CHO and primary –OH; acetic anhydride → five –OH.",
+      "formula": "",
+      "steps": [
+       "C1 of β-galactose is joined to C4 of glucose.",
+       "Why not the others: α-1,6-glycosidic goes with the branch points of amylopectin; α,β-1,2-glycosidic goes with sucrose; α-1,4-glycosidic goes with maltose."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E) | MHT-CET 2026 · 12 May (E)",
+     "q": "The linkage present in lactose is",
+     "o": [
+      "β-1,4-glycosidic",
+      "α,β-1,2-glycosidic",
+      "α-1,6-glycosidic",
+      "α-1,4-glycosidic"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Each reaction of glucose shows one part of its structure: HI → straight chain of 6 C; $\\ce{NH2OH}$ and HCN → C=O; $\\ce{Br2}$ water → –CHO; $\\ce{HNO3}$ → –CHO and primary –OH; acetic anhydride → five –OH.",
+      "formula": "",
+      "steps": [
+       "C1 of β-galactose is joined to C4 of glucose.",
+       "Why not the others: α-1,6-glycosidic goes with the branch points of amylopectin; α,β-1,2-glycosidic goes with sucrose; α-1,4-glycosidic goes with maltose."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "Which of the following is a non-reducing sugar?",
+     "o": [
+      "Maltose",
+      "Sucrose",
+      "Glucose",
+      "Fructose"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "A sugar is reducing if it has a free anomeric (hemiacetal) –OH, which can open to a free –CHO or C=O group. If both anomeric carbons are locked in the glycosidic bond, it is non-reducing.",
+      "formula": "",
+      "steps": [
+       "Glucose: free –CHO: reducing.",
+       "Maltose: one free anomeric carbon: reducing.",
+       "Fructose: changes to an aldose in alkali: reducing.",
+       "Sucrose: both anomeric carbons are used in the bond: non-reducing. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 05 May (E)",
+     "q": "Which carbohydrate gives glucose, galactose and fructose on hydrolysis?",
+     "o": [
+      "Raffinose",
+      "Sucrose",
+      "Maltose",
+      "Lactose"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Learn the units of each sugar: they are asked almost every year.",
+      "formula": "",
+      "steps": [
+       "Three different units are formed, so it is a trisaccharide: raffinose."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (E)",
+     "q": "Which sugar gives invert sugar on hydrolysis?",
+     "o": [
+      "Lactose",
+      "Cellulose",
+      "Maltose",
+      "Sucrose"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Learn the units of each sugar: they are asked almost every year.",
+      "formula": "",
+      "steps": [
+       "Sucrose is dextrorotatory. The mixture of glucose and fructose formed is laevorotatory.",
+       "The sign is inverted, so the mixture is called invert sugar."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M) | MHT-CET 2026 · 20 Apr (M)",
+     "q": "The linkage present in maltose is",
+     "o": [
+      "α-1,4-glycosidic",
+      "α-1,6-glycosidic",
+      "β-1,4-glycosidic",
+      "α,β-1,2-glycosidic"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Each reaction of glucose shows one part of its structure: HI → straight chain of 6 C; $\\ce{NH2OH}$ and HCN → C=O; $\\ce{Br2}$ water → –CHO; $\\ce{HNO3}$ → –CHO and primary –OH; acetic anhydride → five –OH.",
+      "formula": "",
+      "steps": [
+       "C1 of one α-glucose is joined to C4 of the next.",
+       "Why not the others: α,β-1,2-glycosidic goes with sucrose; β-1,4-glycosidic goes with lactose; α-1,6-glycosidic goes with the branch points of amylopectin."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (M)",
+     "q": "The linkage present in cellulose is",
+     "o": [
+      "α-1,4-glycosidic",
+      "β-1,4-glycosidic",
+      "α-1,6-glycosidic",
+      "α,β-1,2-glycosidic"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Each reaction of glucose shows one part of its structure: HI → straight chain of 6 C; $\\ce{NH2OH}$ and HCN → C=O; $\\ce{Br2}$ water → –CHO; $\\ce{HNO3}$ → –CHO and primary –OH; acetic anhydride → five –OH.",
+      "formula": "",
+      "steps": [
+       "β-glucose units are joined C1 to C4.",
+       "Why not the others: α,β-1,2-glycosidic goes with sucrose; α-1,6-glycosidic goes with the branch points of amylopectin; α-1,4-glycosidic goes with maltose."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (E)",
+     "q": "The linkage present in amylose is",
+     "o": [
+      "α-1,4-glycosidic",
+      "α,β-1,2-glycosidic",
+      "β-1,4-glycosidic",
+      "α-1,6-glycosidic"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Each reaction of glucose shows one part of its structure: HI → straight chain of 6 C; $\\ce{NH2OH}$ and HCN → C=O; $\\ce{Br2}$ water → –CHO; $\\ce{HNO3}$ → –CHO and primary –OH; acetic anhydride → five –OH.",
+      "formula": "",
+      "steps": [
+       "α-glucose units are joined C1 to C4 in a straight chain.",
+       "Why not the others: α,β-1,2-glycosidic goes with sucrose; β-1,4-glycosidic goes with lactose; α-1,6-glycosidic goes with the branch points of amylopectin."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (E)",
+     "q": "In sucrose, the glycosidic bond joins",
+     "o": [
+      "C-1 of glucose and C-2 of fructose",
+      "C-1 of galactose and C-4 of glucose",
+      "C-1 of glucose and C-4 of glucose",
+      "C-1 of glucose and C-6 of fructose"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Each reaction of glucose shows one part of its structure: HI → straight chain of 6 C; $\\ce{NH2OH}$ and HCN → C=O; $\\ce{Br2}$ water → –CHO; $\\ce{HNO3}$ → –CHO and primary –OH; acetic anhydride → five –OH.",
+      "formula": "",
+      "steps": [
+       "Both are anomeric carbons, so sucrose is non-reducing."
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "MHT-CET 2023 · 14 May (M)",
      "q": "Identify non reducing sugar from following.",
      "o": [
-      "Glucose",
       "Lactose",
+      "Glucose",
       "Maltose",
       "Sucrose"
      ],
@@ -210,10 +1282,10 @@
      "o": [
       "β-1,4",
       "α-1,6",
-      "α-1,4",
-      "α,β-1,2"
+      "α,β-1,2",
+      "α-1,4"
      ],
-     "a": 2,
+     "a": 3,
      "exp": {
       "concept": "A sugar is reducing if it has a free anomeric (hemiacetal) –OH, which can open to a free –CHO or C=O group. If both anomeric carbons are locked in the glycosidic bond, it is non-reducing.",
       "formula": "",
@@ -229,11 +1301,11 @@
      "q": "Cellulose is a polymer of",
      "o": [
       "α-D-glucose with α-1,4 links",
-      "β-D-fructose with β-1,2 links",
       "β-D-glucose with β-1,4 links",
-      "α-D-glucose with α-1,6 links"
+      "α-D-glucose with α-1,6 links",
+      "β-D-fructose with β-1,2 links"
      ],
-     "a": 2,
+     "a": 1,
      "exp": {
       "concept": "Starch, cellulose and glycogen are all made of glucose. The difference is in the type of glycosidic link (α or β) and branching.",
       "formula": "",
@@ -248,12 +1320,12 @@
      "tag": "Practice (CET pattern)",
      "q": "Hydrolysis of lactose gives",
      "o": [
-      "glucose and galactose",
       "glucose and fructose",
       "galactose and fructose",
+      "glucose and galactose",
       "two glucose units"
      ],
-     "a": 0,
+     "a": 2,
      "exp": {
       "concept": "Carbohydrates are classified by hydrolysis: monosaccharides cannot be hydrolysed, oligosaccharides give 2–10 units, polysaccharides give very many units.",
       "formula": "",
@@ -268,12 +1340,12 @@
      "tag": "Practice (CET pattern)",
      "q": "Which storage polysaccharide is present in animals?",
      "o": [
-      "Glycogen",
       "Amylose",
+      "Glycogen",
       "Cellulose",
       "Amylopectin"
      ],
-     "a": 0,
+     "a": 1,
      "exp": {
       "concept": "Starch, cellulose and glycogen are all made of glucose. The difference is in the type of glycosidic link (α or β) and branching.",
       "formula": "",
@@ -286,19 +1358,146 @@
     },
     {
      "tag": "Practice (CET pattern)",
-     "q": "Hydrolysis of sucrose gives",
+     "q": "Hydrolysis of maltose gives",
      "o": [
-      "glucose and galactose",
       "glucose and fructose",
-      "fructose and galactose",
-      "glucose only"
+      "only glucose",
+      "glucose and galactose",
+      "glucose, galactose and fructose"
      ],
      "a": 1,
      "exp": {
-      "concept": "Carbohydrates are classified by hydrolysis: monosaccharides cannot be hydrolysed, oligosaccharides give 2–10 units, polysaccharides give very many units.",
+      "concept": "Learn the units of each sugar: they are asked almost every year.",
       "formula": "",
       "steps": [
-       "Sucrose → α-D-glucose + β-D-fructose (invert sugar). Lactose gives glucose + galactose."
+       "Two glucose units.",
+       "Why not the others: glucose, galactose and fructose goes with raffinose; glucose and galactose goes with lactose; glucose and fructose goes with sucrose."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Hydrolysis of raffinose gives",
+     "o": [
+      "glucose and galactose",
+      "glucose, galactose and fructose",
+      "only glucose",
+      "glucose and fructose"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Learn the units of each sugar: they are asked almost every year.",
+      "formula": "",
+      "steps": [
+       "It is a trisaccharide.",
+       "Why not the others: glucose and galactose goes with lactose; only glucose goes with maltose; glucose and fructose goes with sucrose."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The linkage present in sucrose is",
+     "o": [
+      "α-1,6-glycosidic",
+      "α-1,4-glycosidic",
+      "α,β-1,2-glycosidic",
+      "β-1,4-glycosidic"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Each reaction of glucose shows one part of its structure: HI → straight chain of 6 C; $\\ce{NH2OH}$ and HCN → C=O; $\\ce{Br2}$ water → –CHO; $\\ce{HNO3}$ → –CHO and primary –OH; acetic anhydride → five –OH.",
+      "formula": "",
+      "steps": [
+       "C1 of α-glucose is joined to C2 of β-fructose.",
+       "Why not the others: α-1,4-glycosidic goes with maltose; β-1,4-glycosidic goes with lactose; α-1,6-glycosidic goes with the branch points of amylopectin."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The linkage present in the branch points of amylopectin is",
+     "o": [
+      "α-1,4-glycosidic",
+      "β-1,4-glycosidic",
+      "α,β-1,2-glycosidic",
+      "α-1,6-glycosidic"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Each reaction of glucose shows one part of its structure: HI → straight chain of 6 C; $\\ce{NH2OH}$ and HCN → C=O; $\\ce{Br2}$ water → –CHO; $\\ce{HNO3}$ → –CHO and primary –OH; acetic anhydride → five –OH.",
+      "formula": "",
+      "steps": [
+       "The chain is α-1,4 and each branch starts with α-1,6.",
+       "Why not the others: α-1,4-glycosidic goes with maltose; α,β-1,2-glycosidic goes with sucrose; β-1,4-glycosidic goes with lactose."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a reducing sugar?",
+     "o": [
+      "Fructose",
+      "Sucrose",
+      "Cellulose",
+      "Starch"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A sugar is reducing if it has a free anomeric (hemiacetal) –OH, which can open to a free –CHO or C=O group. If both anomeric carbons are locked in the glycosidic bond, it is non-reducing.",
+      "formula": "",
+      "steps": [
+       "Sucrose: non-reducing.",
+       "Cellulose: polysaccharide, non-reducing.",
+       "Starch: polysaccharide, non-reducing.",
+       "Fructose: changes to an aldose in alkali: reducing. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a reducing sugar?",
+     "o": [
+      "Sucrose",
+      "Glycogen",
+      "Lactose",
+      "Starch"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A sugar is reducing if it has a free anomeric (hemiacetal) –OH, which can open to a free –CHO or C=O group. If both anomeric carbons are locked in the glycosidic bond, it is non-reducing.",
+      "formula": "",
+      "steps": [
+       "Glycogen: polysaccharide, non-reducing.",
+       "Starch: polysaccharide, non-reducing.",
+       "Sucrose: non-reducing.",
+       "Lactose: one free anomeric carbon: reducing. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a reducing sugar?",
+     "o": [
+      "Maltose",
+      "Cellulose",
+      "Starch",
+      "Sucrose"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A sugar is reducing if it has a free anomeric (hemiacetal) –OH, which can open to a free –CHO or C=O group. If both anomeric carbons are locked in the glycosidic bond, it is non-reducing.",
+      "formula": "",
+      "steps": [
+       "Cellulose: polysaccharide, non-reducing.",
+       "Sucrose: non-reducing.",
+       "Starch: polysaccharide, non-reducing.",
+       "Maltose: one free anomeric carbon: reducing. This is the answer."
       ],
       "trap": ""
      }
@@ -327,15 +1526,316 @@
    "tip": "Tripeptide = 3 amino acids but only 2 peptide bonds.",
    "qs": [
     {
+     "tag": "MHT-CET 2026 · 14 May (M)",
+     "q": "Which amino acid has the side chain –$\\ce{CH2CONH2}$?",
+     "o": [
+      "Lysine",
+      "Asparagine",
+      "Phenylalanine",
+      "Leucine"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "α-Amino acids have –$\\ce{NH2}$ and –COOH on the same carbon. All except glycine have a chiral carbon. Essential amino acids cannot be made by the body and must come from food.",
+      "formula": "",
+      "steps": [
+       "General formula: $\\ce{H2N-CH(R)-COOH}$.",
+       "R = –$\\ce{CH2CONH2}$ belongs to asparagine."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (M)",
+     "q": "Which of the following is an essential amino acid?",
+     "o": [
+      "Alanine",
+      "Glutamic acid",
+      "Lysine",
+      "Glycine"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Essential amino acids cannot be made in the body and must come from food. Memory aid: PVT TIM HALL.",
+      "formula": "",
+      "steps": [
+       "Glutamic acid: made in the body: non-essential.",
+       "Glycine: made in the body: non-essential.",
+       "Alanine: made in the body: non-essential.",
+       "Lysine: not made in the body: essential. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (E)",
+     "q": "Tryptophan is called an essential amino acid because",
+     "o": [
+      "the body cannot make it, so it must come from food",
+      "the body makes it in large amounts",
+      "it is the simplest amino acid",
+      "it is present in every protein"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Essential amino acids cannot be made in the body and must come from food. Memory aid: PVT TIM HALL.",
+      "formula": "",
+      "steps": [
+       "“Essential” means essential in the diet."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (E)",
+     "q": "In which amino acid is the side chain joined at two points (to the α-carbon and to N)?",
+     "o": [
+      "Valine",
+      "Glycine",
+      "Proline",
+      "Histidine"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "α-Amino acids have –$\\ce{NH2}$ and –COOH on the same carbon. All except glycine have a chiral carbon. Essential amino acids cannot be made by the body and must come from food.",
+      "formula": "",
+      "steps": [
+       "The side chain of proline closes a five-membered ring with N.",
+       "So proline has a secondary amino group."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M)",
+     "q": "A dipolar ion formed by an amino acid is called",
+     "o": [
+      "a carbocation",
+      "a zwitter ion",
+      "a nucleoside",
+      "an anomer"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "In an amino acid the –COOH gives $\\ce{H+}$ to the –$\\ce{NH2}$, forming a zwitterion $\\ce{H3N+-CHR-COO-}$. At the isoelectric point it has no net charge and does not move in an electric field.",
+      "formula": "",
+      "steps": [
+       "–COOH gives its $\\ce{H+}$ to –$\\ce{NH2}$ in the same molecule.",
+       "One end is + and the other −: zwitter ion."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (E)",
+     "q": "In aqueous solution an amino acid exists as $^+$H₃N–CHR–COO$^-$. This form is called",
+     "o": [
+      "a nucleoside",
+      "a zwitter ion",
+      "a carbocation",
+      "an anomer"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "In an amino acid the –COOH gives $\\ce{H+}$ to the –$\\ce{NH2}$, forming a zwitterion $\\ce{H3N+-CHR-COO-}$. At the isoelectric point it has no net charge and does not move in an electric field.",
+      "formula": "",
+      "steps": [
+       "–COOH gives its $\\ce{H+}$ to –$\\ce{NH2}$ in the same molecule.",
+       "One end is + and the other −: zwitter ion."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (E)",
+     "q": "The building blocks of proteins are",
+     "o": [
+      "nucleotides",
+      "monosaccharides",
+      "α-amino acids",
+      "fatty acids"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Proteins are chains of amino acids joined by peptide bonds –CO–NH–. Fibrous proteins are thread-like and insoluble in water; globular proteins are folded into balls and soluble.",
+      "formula": "",
+      "steps": [
+       "α-Amino acids join by peptide bonds, –CO–NH–."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (M)",
+     "q": "Which of the following is a globular protein?",
+     "o": [
+      "Keratin",
+      "Haemoglobin",
+      "Myosin",
+      "Fibroin (silk)"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Proteins are chains of amino acids joined by peptide bonds –CO–NH–. Fibrous proteins are thread-like and insoluble in water; globular proteins are folded into balls and soluble.",
+      "formula": "",
+      "steps": [
+       "Keratin: long and insoluble: fibrous.",
+       "Myosin: long and insoluble: fibrous.",
+       "Fibroin (silk): long and insoluble: fibrous.",
+       "Haemoglobin: folded and soluble: globular. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M) | MHT-CET 2025 · 25 Apr (M)",
+     "q": "Which of the following is NOT a globular protein?",
+     "o": [
+      "Haemoglobin",
+      "Serum albumin",
+      "Collagen",
+      "Egg albumin"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Proteins are chains of amino acids joined by peptide bonds –CO–NH–. Fibrous proteins are thread-like and insoluble in water; globular proteins are folded into balls and soluble.",
+      "formula": "",
+      "steps": [
+       "Serum albumin: folded and soluble: globular.",
+       "Egg albumin: folded and soluble: globular.",
+       "Haemoglobin: folded and soluble: globular.",
+       "Collagen: long and insoluble: fibrous. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E)",
+     "q": "Legumelin is",
+     "o": [
+      "a fibrous protein",
+      "a globular protein",
+      "a polysaccharide",
+      "an enzyme inhibitor"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Proteins are chains of amino acids joined by peptide bonds –CO–NH–. Fibrous proteins are thread-like and insoluble in water; globular proteins are folded into balls and soluble.",
+      "formula": "",
+      "steps": [
+       "Legumelin, from pulses, is folded and soluble in water."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (E)",
+     "q": "The protein present in muscles is",
+     "o": [
+      "keratin",
+      "insulin",
+      "albumin",
+      "myosin"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Proteins are chains of amino acids joined by peptide bonds –CO–NH–. Fibrous proteins are thread-like and insoluble in water; globular proteins are folded into balls and soluble.",
+      "formula": "",
+      "steps": [
+       "Myosin is the fibrous protein of muscles.",
+       "Keratin is in hair, nails and wool."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "The primary structure of a protein describes",
+     "o": [
+      "the sequence of amino acids",
+      "overall three-dimensional folding of one chain",
+      "α-helix and β-pleated sheet, held by hydrogen bonds",
+      "arrangement of two or more folded chains"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Primary structure = sequence of amino acids. Secondary = α-helix or β-sheet (hydrogen bonds). Tertiary = overall folding. Quaternary = more than one chain together.",
+      "formula": "",
+      "steps": [
+       "It is held by peptide bonds.",
+       "Why not the others: overall three-dimensional folding of one chain goes with tertiary; arrangement of two or more folded chains goes with quaternary; α-helix and β-pleated sheet, held by hydrogen bonds goes with secondary."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M)",
+     "q": "The number of subunits (polypeptide chains) in haemoglobin is",
+     "o": [
+      "3",
+      "2",
+      "4",
+      "6"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Primary structure = sequence of amino acids. Secondary = α-helix or β-sheet (hydrogen bonds). Tertiary = overall folding. Quaternary = more than one chain together.",
+      "formula": "",
+      "steps": [
+       "Two α chains and two β chains: $2+2=4$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (E)",
+     "q": "Which structure of a protein remains unchanged during denaturation?",
+     "o": [
+      "Primary",
+      "Tertiary",
+      "Quaternary",
+      "Secondary"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Primary structure = sequence of amino acids. Secondary = α-helix or β-sheet (hydrogen bonds). Tertiary = overall folding. Quaternary = more than one chain together.",
+      "formula": "",
+      "steps": [
+       "Heat or acid breaks hydrogen bonds and folding.",
+       "Peptide bonds are not broken, so the sequence stays the same."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (M)",
+     "q": "The secondary structure of a protein is held mainly by",
+     "o": [
+      "phosphodiester bonds",
+      "hydrogen bonds between C=O and N–H groups",
+      "ionic bonds between side chains",
+      "peptide bonds"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Primary structure = sequence of amino acids. Secondary = α-helix or β-sheet (hydrogen bonds). Tertiary = overall folding. Quaternary = more than one chain together.",
+      "formula": "",
+      "steps": [
+       "The α-helix and the β-sheet both need regular H-bonds along the chain."
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "MHT-CET 2026 · 15 May (E)",
      "q": "Which of the following forms of proteins is used for transport of cholesterol in our body?",
      "o": [
-      "Glycoprotein",
-      "Lipoprotein",
       "Chromoprotein",
-      "Enzymes"
+      "Glycoprotein",
+      "Enzymes",
+      "Lipoprotein"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "Proteins are chains of amino acids joined by peptide bonds –CO–NH–. Fibrous proteins are thread-like and insoluble in water; globular proteins are folded into balls and soluble.",
       "formula": "",
@@ -350,9 +1850,9 @@
      "q": "Identify a protein present in nails",
      "o": [
       "Keratin",
-      "Insulin",
+      "Myosin",
       "Legumelin",
-      "Myosin"
+      "Insulin"
      ],
      "a": 0,
      "exp": {
@@ -370,11 +1870,11 @@
      "q": "Which from following amino acids does NOT contain chiral carbon?",
      "o": [
       "Isoleucine",
+      "Alanine",
       "Glycine",
-      "Valine",
-      "Alanine"
+      "Valine"
      ],
-     "a": 1,
+     "a": 2,
      "exp": {
       "concept": "α-Amino acids have –$\\ce{NH2}$ and –COOH on the same carbon. All except glycine have a chiral carbon. Essential amino acids cannot be made by the body and must come from food.",
       "formula": "",
@@ -386,15 +1886,226 @@
      }
     },
     {
+     "tag": "MHT-CET 2025 · 05 May (E)",
+     "q": "The side chain (R) of the amino acid leucine is",
+     "o": [
+      "–$\\ce{CH2CH(CH3)2}$",
+      "–$\\ce{CH2C6H5}$",
+      "–$\\ce{CH3}$",
+      "–$\\ce{CH2SH}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "α-Amino acids have –$\\ce{NH2}$ and –COOH on the same carbon. All except glycine have a chiral carbon. Essential amino acids cannot be made by the body and must come from food.",
+      "formula": "",
+      "steps": [
+       "General formula: $\\ce{H2N-CH(R)-COOH}$.",
+       "For leucine, R = –$\\ce{CH2CH(CH3)2}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (E)",
+     "q": "Which amino acid has the side chain –$\\ce{CH3}$?",
+     "o": [
+      "Asparagine",
+      "Phenylalanine",
+      "Alanine",
+      "Aspartic acid"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "α-Amino acids have –$\\ce{NH2}$ and –COOH on the same carbon. All except glycine have a chiral carbon. Essential amino acids cannot be made by the body and must come from food.",
+      "formula": "",
+      "steps": [
+       "General formula: $\\ce{H2N-CH(R)-COOH}$.",
+       "R = –$\\ce{CH3}$ belongs to alanine."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (E) | MHT-CET 2025 · 23 Apr (E)",
+     "q": "Which of the following is an acidic amino acid?",
+     "o": [
+      "Arginine",
+      "Histidine",
+      "Glutamic acid",
+      "Leucine"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "α-Amino acids have –$\\ce{NH2}$ and –COOH on the same carbon. All except glycine have a chiral carbon. Essential amino acids cannot be made by the body and must come from food.",
+      "formula": "",
+      "steps": [
+       "Histidine: basic ring in the side chain: basic.",
+       "Leucine: side chain –$\\ce{CH2CH(CH3)2}$: neutral.",
+       "Arginine: extra basic group in the side chain: basic.",
+       "Glutamic acid: side chain –$\\ce{CH2CH2COOH}$: acidic. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (E) | MHT-CET 2025 · 26 Apr (E)",
+     "q": "Which of the following is an acidic amino acid?",
+     "o": [
+      "Valine",
+      "Aspartic acid",
+      "Alanine",
+      "Lysine"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "α-Amino acids have –$\\ce{NH2}$ and –COOH on the same carbon. All except glycine have a chiral carbon. Essential amino acids cannot be made by the body and must come from food.",
+      "formula": "",
+      "steps": [
+       "Lysine: side chain –$\\ce{(CH2)4NH2}$: basic.",
+       "Alanine: side chain –$\\ce{CH3}$: neutral.",
+       "Valine: side chain –$\\ce{CH(CH3)2}$: neutral.",
+       "Aspartic acid: side chain –$\\ce{CH2COOH}$: acidic. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (M) | MHT-CET 2025 · 20 Apr (E)",
+     "q": "Which of the following is a neutral amino acid?",
+     "o": [
+      "Glycine",
+      "Glutamic acid",
+      "Arginine",
+      "Aspartic acid"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "α-Amino acids have –$\\ce{NH2}$ and –COOH on the same carbon. All except glycine have a chiral carbon. Essential amino acids cannot be made by the body and must come from food.",
+      "formula": "",
+      "steps": [
+       "Arginine: extra basic group in the side chain: basic.",
+       "Glutamic acid: side chain –$\\ce{CH2CH2COOH}$: acidic.",
+       "Aspartic acid: side chain –$\\ce{CH2COOH}$: acidic.",
+       "Glycine: side chain –H: neutral. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (E) | MHT-CET 2025 · 26 Apr (M)",
+     "q": "Which of the following is a neutral amino acid?",
+     "o": [
+      "Glutamic acid",
+      "Lysine",
+      "Histidine",
+      "Phenylalanine"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "α-Amino acids have –$\\ce{NH2}$ and –COOH on the same carbon. All except glycine have a chiral carbon. Essential amino acids cannot be made by the body and must come from food.",
+      "formula": "",
+      "steps": [
+       "Glutamic acid: side chain –$\\ce{CH2CH2COOH}$: acidic.",
+       "Histidine: basic ring in the side chain: basic.",
+       "Lysine: side chain –$\\ce{(CH2)4NH2}$: basic.",
+       "Phenylalanine: side chain –$\\ce{CH2C6H5}$: neutral. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (M)",
+     "q": "Which amino acid is NOT synthesised in the human body?",
+     "o": [
+      "Aspartic acid",
+      "Alanine",
+      "Proline",
+      "Valine"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Essential amino acids cannot be made in the body and must come from food. Memory aid: PVT TIM HALL.",
+      "formula": "",
+      "steps": [
+       "Proline: made in the body: non-essential.",
+       "Aspartic acid: made in the body: non-essential.",
+       "Alanine: made in the body: non-essential.",
+       "Valine: not made in the body: essential. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (E)",
+     "q": "Which amino acid contains sulphur in its side chain?",
+     "o": [
+      "Methionine",
+      "Lysine",
+      "Tyrosine",
+      "Serine"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "α-Amino acids have –$\\ce{NH2}$ and –COOH on the same carbon. All except glycine have a chiral carbon. Essential amino acids cannot be made by the body and must come from food.",
+      "formula": "",
+      "steps": [
+       "Methionine: –$\\ce{CH2CH2SCH3}$. Cysteine is the other one: –$\\ce{CH2SH}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (M)",
+     "q": "Which amino acid has a heterocyclic ring in its side chain?",
+     "o": [
+      "Aspartic acid",
+      "Histidine",
+      "Phenylalanine",
+      "Leucine"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "α-Amino acids have –$\\ce{NH2}$ and –COOH on the same carbon. All except glycine have a chiral carbon. Essential amino acids cannot be made by the body and must come from food.",
+      "formula": "",
+      "steps": [
+       "Histidine has an imidazole ring with N atoms.",
+       "The ring of phenylalanine has only carbon."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M) | MHT-CET 2026 · 18 Apr (M)",
+     "q": "Which of the following is NOT a globular protein?",
+     "o": [
+      "Haemoglobin",
+      "Legumelin",
+      "Serum albumin",
+      "Keratin"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Proteins are chains of amino acids joined by peptide bonds –CO–NH–. Fibrous proteins are thread-like and insoluble in water; globular proteins are folded into balls and soluble.",
+      "formula": "",
+      "steps": [
+       "Serum albumin: folded and soluble: globular.",
+       "Haemoglobin: folded and soluble: globular.",
+       "Legumelin: folded and soluble: globular.",
+       "Keratin: long and insoluble: fibrous. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "MHT-CET 2025 · 20 Apr (M)",
      "q": "Which from following is an essential amino acid?",
      "o": [
+      "Histidine",
       "Glycine",
       "Tyrosine",
-      "Histidine",
       "Serine"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "α-Amino acids have –$\\ce{NH2}$ and –COOH on the same carbon. All except glycine have a chiral carbon. Essential amino acids cannot be made by the body and must come from food.",
       "formula": "",
@@ -409,12 +2120,12 @@
      "tag": "MHT-CET 2024 · 09 May (E)",
      "q": "Which from following is NOT a globular protein?",
      "o": [
-      "Insulin",
       "Egg albumin",
+      "Myosin",
       "Legumelin",
-      "Myosin"
+      "Insulin"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "Proteins are chains of amino acids joined by peptide bonds –CO–NH–. Fibrous proteins are thread-like and insoluble in water; globular proteins are folded into balls and soluble.",
       "formula": "",
@@ -429,12 +2140,12 @@
      "tag": "MHT-CET 2022 · 07 Aug (M)",
      "q": "Which from following amino acids contains sulfur?",
      "o": [
-      "Tryptophan",
-      "Histidine",
       "Serine",
-      "Cysteine"
+      "Cysteine",
+      "Tryptophan",
+      "Histidine"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "α-Amino acids have –$\\ce{NH2}$ and –COOH on the same carbon. All except glycine have a chiral carbon. Essential amino acids cannot be made by the body and must come from food.",
       "formula": "",
@@ -450,11 +2161,11 @@
      "q": "How many peptide bonds are present in a tetrapeptide?",
      "o": [
       "5",
-      "3",
       "4",
+      "3",
       "2"
      ],
-     "a": 1,
+     "a": 2,
      "exp": {
       "concept": "Each peptide bond joins two amino acids and removes one water molecule.",
       "formula": "$\\text{peptide bonds}=n-1$",
@@ -469,12 +2180,12 @@
      "tag": "Practice (CET pattern)",
      "q": "During denaturation of a protein, which structure is NOT destroyed?",
      "o": [
-      "Secondary",
       "Primary",
+      "Secondary",
       "Tertiary",
       "Quaternary"
      ],
-     "a": 1,
+     "a": 0,
      "exp": {
       "concept": "Primary structure = sequence of amino acids. Secondary = α-helix or β-sheet (hydrogen bonds). Tertiary = overall folding. Quaternary = more than one chain together.",
       "formula": "",
@@ -490,11 +2201,11 @@
      "q": "The α-helix structure of proteins is held by",
      "o": [
       "peptide bonds between chains",
-      "glycosidic bonds",
       "hydrogen bonds between C=O and N–H groups",
+      "glycosidic bonds",
       "ionic bonds with metal ions"
      ],
-     "a": 2,
+     "a": 1,
      "exp": {
       "concept": "Primary structure = sequence of amino acids. Secondary = α-helix or β-sheet (hydrogen bonds). Tertiary = overall folding. Quaternary = more than one chain together.",
       "formula": "",
@@ -511,16 +2222,664 @@
      "o": [
       "breaks into ammonia and an acid",
       "moves to the anode",
-      "does not move towards any electrode",
-      "moves to the cathode"
+      "moves to the cathode",
+      "does not move towards any electrode"
      ],
-     "a": 2,
+     "a": 3,
      "exp": {
       "concept": "In an amino acid the –COOH gives $\\ce{H+}$ to the –$\\ce{NH2}$, forming a zwitterion $\\ce{H3N+-CHR-COO-}$. At the isoelectric point it has no net charge and does not move in an electric field.",
       "formula": "",
       "steps": [
        "At this pH the molecule is a zwitterion with one + and one − charge.",
        "Net charge is zero, so an electric field does not move it."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The side chain (R) of the amino acid glycine is",
+     "o": [
+      "–$\\ce{CH2OH}$",
+      "–$\\ce{CH2CONH2}$",
+      "–$\\ce{CH2CH2COOH}$",
+      "–H"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "α-Amino acids have –$\\ce{NH2}$ and –COOH on the same carbon. All except glycine have a chiral carbon. Essential amino acids cannot be made by the body and must come from food.",
+      "formula": "",
+      "steps": [
+       "General formula: $\\ce{H2N-CH(R)-COOH}$.",
+       "For glycine, R = –H."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The side chain (R) of the amino acid alanine is",
+     "o": [
+      "–$\\ce{CH3}$",
+      "–$\\ce{CH2CH2COOH}$",
+      "–$\\ce{CH2SH}$",
+      "–$\\ce{(CH2)4NH2}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "α-Amino acids have –$\\ce{NH2}$ and –COOH on the same carbon. All except glycine have a chiral carbon. Essential amino acids cannot be made by the body and must come from food.",
+      "formula": "",
+      "steps": [
+       "General formula: $\\ce{H2N-CH(R)-COOH}$.",
+       "For alanine, R = –$\\ce{CH3}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The side chain (R) of the amino acid valine is",
+     "o": [
+      "–H",
+      "–$\\ce{CH3}$",
+      "–$\\ce{CH(CH3)2}$",
+      "–$\\ce{CH2OH}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "α-Amino acids have –$\\ce{NH2}$ and –COOH on the same carbon. All except glycine have a chiral carbon. Essential amino acids cannot be made by the body and must come from food.",
+      "formula": "",
+      "steps": [
+       "General formula: $\\ce{H2N-CH(R)-COOH}$.",
+       "For valine, R = –$\\ce{CH(CH3)2}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The side chain (R) of the amino acid serine is",
+     "o": [
+      "–$\\ce{CH3}$",
+      "–$\\ce{CH2COOH}$",
+      "–$\\ce{(CH2)4NH2}$",
+      "–$\\ce{CH2OH}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "α-Amino acids have –$\\ce{NH2}$ and –COOH on the same carbon. All except glycine have a chiral carbon. Essential amino acids cannot be made by the body and must come from food.",
+      "formula": "",
+      "steps": [
+       "General formula: $\\ce{H2N-CH(R)-COOH}$.",
+       "For serine, R = –$\\ce{CH2OH}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The side chain (R) of the amino acid cysteine is",
+     "o": [
+      "–$\\ce{CH2SH}$",
+      "–$\\ce{CH2COOH}$",
+      "–$\\ce{(CH2)4NH2}$",
+      "–$\\ce{CH3}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "α-Amino acids have –$\\ce{NH2}$ and –COOH on the same carbon. All except glycine have a chiral carbon. Essential amino acids cannot be made by the body and must come from food.",
+      "formula": "",
+      "steps": [
+       "General formula: $\\ce{H2N-CH(R)-COOH}$.",
+       "For cysteine, R = –$\\ce{CH2SH}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The side chain (R) of the amino acid aspartic acid is",
+     "o": [
+      "–$\\ce{CH2CH(CH3)2}$",
+      "–$\\ce{CH3}$",
+      "–$\\ce{CH(CH3)2}$",
+      "–$\\ce{CH2COOH}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "α-Amino acids have –$\\ce{NH2}$ and –COOH on the same carbon. All except glycine have a chiral carbon. Essential amino acids cannot be made by the body and must come from food.",
+      "formula": "",
+      "steps": [
+       "General formula: $\\ce{H2N-CH(R)-COOH}$.",
+       "For aspartic acid, R = –$\\ce{CH2COOH}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The side chain (R) of the amino acid glutamic acid is",
+     "o": [
+      "–$\\ce{(CH2)4NH2}$",
+      "–$\\ce{CH2CH2COOH}$",
+      "–$\\ce{CH2SH}$",
+      "–$\\ce{CH(CH3)2}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "α-Amino acids have –$\\ce{NH2}$ and –COOH on the same carbon. All except glycine have a chiral carbon. Essential amino acids cannot be made by the body and must come from food.",
+      "formula": "",
+      "steps": [
+       "General formula: $\\ce{H2N-CH(R)-COOH}$.",
+       "For glutamic acid, R = –$\\ce{CH2CH2COOH}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The side chain (R) of the amino acid asparagine is",
+     "o": [
+      "–$\\ce{(CH2)4NH2}$",
+      "–$\\ce{CH(CH3)2}$",
+      "–$\\ce{CH2CONH2}$",
+      "–$\\ce{CH2C6H5}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "α-Amino acids have –$\\ce{NH2}$ and –COOH on the same carbon. All except glycine have a chiral carbon. Essential amino acids cannot be made by the body and must come from food.",
+      "formula": "",
+      "steps": [
+       "General formula: $\\ce{H2N-CH(R)-COOH}$.",
+       "For asparagine, R = –$\\ce{CH2CONH2}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The side chain (R) of the amino acid lysine is",
+     "o": [
+      "–$\\ce{CH2C6H5}$",
+      "–$\\ce{(CH2)4NH2}$",
+      "–$\\ce{CH2CH2COOH}$",
+      "–$\\ce{CH3}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "α-Amino acids have –$\\ce{NH2}$ and –COOH on the same carbon. All except glycine have a chiral carbon. Essential amino acids cannot be made by the body and must come from food.",
+      "formula": "",
+      "steps": [
+       "General formula: $\\ce{H2N-CH(R)-COOH}$.",
+       "For lysine, R = –$\\ce{(CH2)4NH2}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The side chain (R) of the amino acid phenylalanine is",
+     "o": [
+      "–$\\ce{CH2C6H5}$",
+      "–$\\ce{(CH2)4NH2}$",
+      "–$\\ce{CH2CH(CH3)2}$",
+      "–$\\ce{CH2CONH2}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "α-Amino acids have –$\\ce{NH2}$ and –COOH on the same carbon. All except glycine have a chiral carbon. Essential amino acids cannot be made by the body and must come from food.",
+      "formula": "",
+      "steps": [
+       "General formula: $\\ce{H2N-CH(R)-COOH}$.",
+       "For phenylalanine, R = –$\\ce{CH2C6H5}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which amino acid has the side chain –H?",
+     "o": [
+      "Glutamic acid",
+      "Cysteine",
+      "Lysine",
+      "Glycine"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "α-Amino acids have –$\\ce{NH2}$ and –COOH on the same carbon. All except glycine have a chiral carbon. Essential amino acids cannot be made by the body and must come from food.",
+      "formula": "",
+      "steps": [
+       "General formula: $\\ce{H2N-CH(R)-COOH}$.",
+       "R = –H belongs to glycine."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which amino acid has the side chain –$\\ce{CH2OH}$?",
+     "o": [
+      "Serine",
+      "Phenylalanine",
+      "Aspartic acid",
+      "Glycine"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "α-Amino acids have –$\\ce{NH2}$ and –COOH on the same carbon. All except glycine have a chiral carbon. Essential amino acids cannot be made by the body and must come from food.",
+      "formula": "",
+      "steps": [
+       "General formula: $\\ce{H2N-CH(R)-COOH}$.",
+       "R = –$\\ce{CH2OH}$ belongs to serine."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which amino acid has the side chain –$\\ce{CH2SH}$?",
+     "o": [
+      "Valine",
+      "Glutamic acid",
+      "Cysteine",
+      "Aspartic acid"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "α-Amino acids have –$\\ce{NH2}$ and –COOH on the same carbon. All except glycine have a chiral carbon. Essential amino acids cannot be made by the body and must come from food.",
+      "formula": "",
+      "steps": [
+       "General formula: $\\ce{H2N-CH(R)-COOH}$.",
+       "R = –$\\ce{CH2SH}$ belongs to cysteine."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which amino acid has the side chain –$\\ce{(CH2)4NH2}$?",
+     "o": [
+      "Glycine",
+      "Lysine",
+      "Asparagine",
+      "Phenylalanine"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "α-Amino acids have –$\\ce{NH2}$ and –COOH on the same carbon. All except glycine have a chiral carbon. Essential amino acids cannot be made by the body and must come from food.",
+      "formula": "",
+      "steps": [
+       "General formula: $\\ce{H2N-CH(R)-COOH}$.",
+       "R = –$\\ce{(CH2)4NH2}$ belongs to lysine."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a basic amino acid?",
+     "o": [
+      "Asparagine",
+      "Cysteine",
+      "Glutamic acid",
+      "Histidine"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "α-Amino acids have –$\\ce{NH2}$ and –COOH on the same carbon. All except glycine have a chiral carbon. Essential amino acids cannot be made by the body and must come from food.",
+      "formula": "",
+      "steps": [
+       "Asparagine: side chain –$\\ce{CH2CONH2}$: neutral.",
+       "Cysteine: side chain –$\\ce{CH2SH}$: neutral.",
+       "Glutamic acid: side chain –$\\ce{CH2CH2COOH}$: acidic.",
+       "Histidine: basic ring in the side chain: basic. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a basic amino acid?",
+     "o": [
+      "Serine",
+      "Glutamic acid",
+      "Glycine",
+      "Lysine"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "α-Amino acids have –$\\ce{NH2}$ and –COOH on the same carbon. All except glycine have a chiral carbon. Essential amino acids cannot be made by the body and must come from food.",
+      "formula": "",
+      "steps": [
+       "Glycine: side chain –H: neutral.",
+       "Serine: side chain –$\\ce{CH2OH}$: neutral.",
+       "Glutamic acid: side chain –$\\ce{CH2CH2COOH}$: acidic.",
+       "Lysine: side chain –$\\ce{(CH2)4NH2}$: basic. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2025 · 26 Apr (M) | MHT-CET 2025 · 20 Apr (E)",
+     "q": "Which of the following is a neutral amino acid?",
+     "o": [
+      "Histidine",
+      "Arginine",
+      "Leucine",
+      "Lysine"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "α-Amino acids have –$\\ce{NH2}$ and –COOH on the same carbon. All except glycine have a chiral carbon. Essential amino acids cannot be made by the body and must come from food.",
+      "formula": "",
+      "steps": [
+       "Lysine: side chain –$\\ce{(CH2)4NH2}$: basic.",
+       "Arginine: extra basic group in the side chain: basic.",
+       "Histidine: basic ring in the side chain: basic.",
+       "Leucine: side chain –$\\ce{CH2CH(CH3)2}$: neutral. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2025 · 26 Apr (M) | MHT-CET 2025 · 20 Apr (E)",
+     "q": "Which of the following is a neutral amino acid?",
+     "o": [
+      "Glutamic acid",
+      "Serine",
+      "Arginine",
+      "Histidine"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "α-Amino acids have –$\\ce{NH2}$ and –COOH on the same carbon. All except glycine have a chiral carbon. Essential amino acids cannot be made by the body and must come from food.",
+      "formula": "",
+      "steps": [
+       "Histidine: basic ring in the side chain: basic.",
+       "Glutamic acid: side chain –$\\ce{CH2CH2COOH}$: acidic.",
+       "Arginine: extra basic group in the side chain: basic.",
+       "Serine: side chain –$\\ce{CH2OH}$: neutral. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2026 · 20 Apr (M)",
+     "q": "Which of the following is an essential amino acid?",
+     "o": [
+      "Asparagine",
+      "Valine",
+      "Proline",
+      "Aspartic acid"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Essential amino acids cannot be made in the body and must come from food. Memory aid: PVT TIM HALL.",
+      "formula": "",
+      "steps": [
+       "Asparagine: made in the body: non-essential.",
+       "Proline: made in the body: non-essential.",
+       "Aspartic acid: made in the body: non-essential.",
+       "Valine: not made in the body: essential. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2026 · 20 Apr (M)",
+     "q": "Which of the following is an essential amino acid?",
+     "o": [
+      "Methionine",
+      "Proline",
+      "Serine",
+      "Asparagine"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Essential amino acids cannot be made in the body and must come from food. Memory aid: PVT TIM HALL.",
+      "formula": "",
+      "steps": [
+       "Asparagine: made in the body: non-essential.",
+       "Proline: made in the body: non-essential.",
+       "Serine: made in the body: non-essential.",
+       "Methionine: not made in the body: essential. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2026 · 20 Apr (M)",
+     "q": "Which of the following is an essential amino acid?",
+     "o": [
+      "Glycine",
+      "Alanine",
+      "Aspartic acid",
+      "Phenylalanine"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Essential amino acids cannot be made in the body and must come from food. Memory aid: PVT TIM HALL.",
+      "formula": "",
+      "steps": [
+       "Glycine: made in the body: non-essential.",
+       "Aspartic acid: made in the body: non-essential.",
+       "Alanine: made in the body: non-essential.",
+       "Phenylalanine: not made in the body: essential. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2025 · 21 Apr (M)",
+     "q": "Which amino acid is NOT synthesised in the human body?",
+     "o": [
+      "Lysine",
+      "Proline",
+      "Glutamic acid",
+      "Asparagine"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Essential amino acids cannot be made in the body and must come from food. Memory aid: PVT TIM HALL.",
+      "formula": "",
+      "steps": [
+       "Asparagine: made in the body: non-essential.",
+       "Glutamic acid: made in the body: non-essential.",
+       "Proline: made in the body: non-essential.",
+       "Lysine: not made in the body: essential. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a non-essential amino acid?",
+     "o": [
+      "Valine",
+      "Serine",
+      "Threonine",
+      "Lysine"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Essential amino acids cannot be made in the body and must come from food. Memory aid: PVT TIM HALL.",
+      "formula": "",
+      "steps": [
+       "Threonine: not made in the body: essential.",
+       "Lysine: not made in the body: essential.",
+       "Valine: not made in the body: essential.",
+       "Serine: made in the body: non-essential. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a non-essential amino acid?",
+     "o": [
+      "Lysine",
+      "Alanine",
+      "Threonine",
+      "Phenylalanine"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Essential amino acids cannot be made in the body and must come from food. Memory aid: PVT TIM HALL.",
+      "formula": "",
+      "steps": [
+       "Threonine: not made in the body: essential.",
+       "Phenylalanine: not made in the body: essential.",
+       "Lysine: not made in the body: essential.",
+       "Alanine: made in the body: non-essential. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a non-essential amino acid?",
+     "o": [
+      "Leucine",
+      "Aspartic acid",
+      "Methionine",
+      "Phenylalanine"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Essential amino acids cannot be made in the body and must come from food. Memory aid: PVT TIM HALL.",
+      "formula": "",
+      "steps": [
+       "Methionine: not made in the body: essential.",
+       "Phenylalanine: not made in the body: essential.",
+       "Leucine: not made in the body: essential.",
+       "Aspartic acid: made in the body: non-essential. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2026 · 13 Apr (M)",
+     "q": "Which of the following is a globular protein?",
+     "o": [
+      "Keratin",
+      "Fibroin (silk)",
+      "Collagen",
+      "Insulin"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Proteins are chains of amino acids joined by peptide bonds –CO–NH–. Fibrous proteins are thread-like and insoluble in water; globular proteins are folded into balls and soluble.",
+      "formula": "",
+      "steps": [
+       "Fibroin (silk): long and insoluble: fibrous.",
+       "Collagen: long and insoluble: fibrous.",
+       "Keratin: long and insoluble: fibrous.",
+       "Insulin: folded and soluble: globular. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2026 · 13 Apr (M)",
+     "q": "Which of the following is a globular protein?",
+     "o": [
+      "Myosin",
+      "Serum albumin",
+      "Fibroin (silk)",
+      "Collagen"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Proteins are chains of amino acids joined by peptide bonds –CO–NH–. Fibrous proteins are thread-like and insoluble in water; globular proteins are folded into balls and soluble.",
+      "formula": "",
+      "steps": [
+       "Myosin: long and insoluble: fibrous.",
+       "Collagen: long and insoluble: fibrous.",
+       "Fibroin (silk): long and insoluble: fibrous.",
+       "Serum albumin: folded and soluble: globular. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2026 · 18 Apr (M) | MHT-CET 2025 · 25 Apr (M)",
+     "q": "Which of the following is NOT a globular protein?",
+     "o": [
+      "Insulin",
+      "Myosin",
+      "Legumelin",
+      "Egg albumin"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Proteins are chains of amino acids joined by peptide bonds –CO–NH–. Fibrous proteins are thread-like and insoluble in water; globular proteins are folded into balls and soluble.",
+      "formula": "",
+      "steps": [
+       "Egg albumin: folded and soluble: globular.",
+       "Insulin: folded and soluble: globular.",
+       "Legumelin: folded and soluble: globular.",
+       "Myosin: long and insoluble: fibrous. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The secondary structure of a protein describes",
+     "o": [
+      "arrangement of two or more folded chains",
+      "α-helix and β-pleated sheet, held by hydrogen bonds",
+      "overall three-dimensional folding of one chain",
+      "the sequence of amino acids"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Primary structure = sequence of amino acids. Secondary = α-helix or β-sheet (hydrogen bonds). Tertiary = overall folding. Quaternary = more than one chain together.",
+      "formula": "",
+      "steps": [
+       "The bonds are between C=O and N–H of the chain.",
+       "Why not the others: the sequence of amino acids goes with primary; overall three-dimensional folding of one chain goes with tertiary; arrangement of two or more folded chains goes with quaternary."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The tertiary structure of a protein describes",
+     "o": [
+      "arrangement of two or more folded chains",
+      "overall three-dimensional folding of one chain",
+      "the sequence of amino acids",
+      "α-helix and β-pleated sheet, held by hydrogen bonds"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Primary structure = sequence of amino acids. Secondary = α-helix or β-sheet (hydrogen bonds). Tertiary = overall folding. Quaternary = more than one chain together.",
+      "formula": "",
+      "steps": [
+       "Side chains attract each other.",
+       "Why not the others: the sequence of amino acids goes with primary; α-helix and β-pleated sheet, held by hydrogen bonds goes with secondary; arrangement of two or more folded chains goes with quaternary."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The quaternary structure of a protein describes",
+     "o": [
+      "the sequence of amino acids",
+      "overall three-dimensional folding of one chain",
+      "arrangement of two or more folded chains",
+      "α-helix and β-pleated sheet, held by hydrogen bonds"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Primary structure = sequence of amino acids. Secondary = α-helix or β-sheet (hydrogen bonds). Tertiary = overall folding. Quaternary = more than one chain together.",
+      "formula": "",
+      "steps": [
+       "Example: haemoglobin with 4 chains.",
+       "Why not the others: overall three-dimensional folding of one chain goes with tertiary; the sequence of amino acids goes with primary; α-helix and β-pleated sheet, held by hydrogen bonds goes with secondary."
       ],
       "trap": ""
      }
@@ -540,25 +2899,6 @@
       "formula": "",
       "steps": [
        "Amino acids join by an amide bond between –COOH of one and –NH<sub>2</sub> of the next: –CO–NH–."
-      ],
-      "trap": ""
-     }
-    },
-    {
-     "tag": "Practice (CET pattern)",
-     "q": "Which of the following is an essential amino acid?",
-     "o": [
-      "Valine",
-      "Glycine",
-      "Alanine",
-      "Serine"
-     ],
-     "a": 0,
-     "exp": {
-      "concept": "α-Amino acids have –$\\ce{NH2}$ and –COOH on the same carbon. All except glycine have a chiral carbon. Essential amino acids cannot be made by the body and must come from food.",
-      "formula": "",
-      "steps": [
-       "Essential amino acids cannot be made by the body: valine, leucine, isoleucine, lysine, etc. Glycine, alanine and serine are non-essential."
       ],
       "trap": ""
      }
@@ -583,15 +2923,93 @@
    "tip": "The first part of the name is the substance acted on: malt-ase on maltose, lact-ase on lactose.",
    "qs": [
     {
+     "tag": "MHT-CET 2026 · 17 Apr (E)",
+     "q": "The enzyme that hydrolyses sucrose is",
+     "o": [
+      "Lactase",
+      "Pepsin",
+      "Urease",
+      "Invertase"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Enzymes are biological catalysts, nearly all proteins. Each is specific to one reaction, and the name usually ends in -ase.",
+      "formula": "",
+      "steps": [
+       "It gives glucose and fructose.",
+       "Why not the others: Pepsin goes with proteins; Lactase goes with lactose; Urease goes with urea."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (E)",
+     "q": "Which statement about enzymes is true?",
+     "o": [
+      "They are highly specific biological catalysts",
+      "They increase the activation energy",
+      "They work best at 100 °C",
+      "They are used up in the reaction"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Enzymes are biological catalysts, nearly all proteins. Each is specific to one reaction, and the name usually ends in -ase.",
+      "formula": "",
+      "steps": [
+       "An enzyme fits only its own substrate.",
+       "It lowers the activation energy, is not used up and is destroyed by strong heat."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (M) | MHT-CET 2026 · 15 Apr (E)",
+     "q": "Which is a natural source of ascorbic acid (vitamin C)?",
+     "o": [
+      "Citrus fruits",
+      "Butter",
+      "Rice",
+      "Egg yolk"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Vitamins are needed in small amounts and come from food. Vitamin C is water soluble.",
+      "formula": "",
+      "steps": [
+       "Lemon, orange and amla are rich in vitamin C."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (E) | MHT-CET 2026 · 20 Apr (M)",
+     "q": "Which is a natural source of ascorbic acid (vitamin C)?",
+     "o": [
+      "Butter",
+      "Citrus fruits",
+      "Egg yolk",
+      "Rice"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Vitamins are needed in small amounts and come from food. Vitamin C is water soluble.",
+      "formula": "",
+      "steps": [
+       "Lemon, orange and amla are rich in vitamin C."
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "MHT-CET 2026 · 19 May (E)",
      "q": "Which of the following is an Omega-3 fatty acid?",
      "o": [
+      "octadecatrienoic acid",
       "Hexadecanoic acid",
-      "Octanoic acid",
       "Octadecanoic acid",
-      "octadecatrienoic acid"
+      "Octanoic acid"
      ],
-     "a": 3,
+     "a": 0,
      "exp": {
       "concept": "In omega-3 fatty acids the first C=C bond is at the third carbon counted from the $\\ce{CH3}$ end.",
       "formula": "",
@@ -606,12 +3024,12 @@
      "tag": "MHT-CET 2023 · 11 May (E)",
      "q": "Which of the following enzymes is found in saliva?",
      "o": [
-      "Lipase",
       "Proteases",
-      "Glucose isomerase",
-      "Amylase"
+      "Amylase",
+      "Lipase",
+      "Glucose isomerase"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "Enzymes are biological catalysts, nearly all proteins. Each is specific to one reaction, and the name usually ends in -ase.",
       "formula": "",
@@ -625,12 +3043,12 @@
      "tag": "MHT-CET 2022 · 08 Aug (E)",
      "q": "Which among the following enzymes converts glucose to fructose?",
      "o": [
-      "Lipase",
-      "Amylase",
       "Proteases",
-      "Glucose isomerase"
+      "Lipase",
+      "Glucose isomerase",
+      "Amylase"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "Enzymes are biological catalysts, nearly all proteins. Each is specific to one reaction, and the name usually ends in -ase.",
       "formula": "",
@@ -660,6 +3078,206 @@
       ],
       "trap": ""
      }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The enzyme that hydrolyses maltose is",
+     "o": [
+      "Amylase",
+      "Maltase",
+      "Pepsin",
+      "Urease"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Enzymes are biological catalysts, nearly all proteins. Each is specific to one reaction, and the name usually ends in -ase.",
+      "formula": "",
+      "steps": [
+       "It gives two glucose units.",
+       "Why not the others: Amylase goes with starch; Urease goes with urea; Pepsin goes with proteins."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The enzyme that hydrolyses lactose is",
+     "o": [
+      "Lactase",
+      "Pepsin",
+      "Urease",
+      "Amylase"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Enzymes are biological catalysts, nearly all proteins. Each is specific to one reaction, and the name usually ends in -ase.",
+      "formula": "",
+      "steps": [
+       "It gives glucose and galactose.",
+       "Why not the others: Amylase goes with starch; Urease goes with urea; Pepsin goes with proteins."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The enzyme that hydrolyses starch is",
+     "o": [
+      "Maltase",
+      "Pepsin",
+      "Urease",
+      "Amylase"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Enzymes are biological catalysts, nearly all proteins. Each is specific to one reaction, and the name usually ends in -ase.",
+      "formula": "",
+      "steps": [
+       "It gives maltose.",
+       "Why not the others: Maltase goes with maltose; Urease goes with urea; Pepsin goes with proteins."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The enzyme that hydrolyses urea is",
+     "o": [
+      "Invertase",
+      "Amylase",
+      "Maltase",
+      "Urease"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Enzymes are biological catalysts, nearly all proteins. Each is specific to one reaction, and the name usually ends in -ase.",
+      "formula": "",
+      "steps": [
+       "It gives $\\ce{NH3}$ and $\\ce{CO2}$.",
+       "Why not the others: Amylase goes with starch; Maltase goes with maltose; Invertase goes with sucrose."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The enzyme that hydrolyses proteins is",
+     "o": [
+      "Lactase",
+      "Amylase",
+      "Pepsin",
+      "Invertase"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Enzymes are biological catalysts, nearly all proteins. Each is specific to one reaction, and the name usually ends in -ase.",
+      "formula": "",
+      "steps": [
+       "It breaks peptide bonds in the stomach.",
+       "Why not the others: Amylase goes with starch; Invertase goes with sucrose; Lactase goes with lactose."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Lack of vitamin A causes",
+     "o": [
+      "Scurvy",
+      "Beriberi",
+      "Rickets",
+      "Night blindness"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Fat-soluble vitamins: A, D, E, K. Water-soluble vitamins: B group and C.",
+      "formula": "",
+      "steps": [
+       "Fat soluble; from carrots and fish oil.",
+       "Why not the others: Scurvy goes with vitamin C; Beriberi goes with vitamin $\\ce{B1}$; Rickets goes with vitamin D."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Lack of vitamin $\\ce{B1}$ causes",
+     "o": [
+      "Pernicious anaemia",
+      "Scurvy",
+      "Beriberi",
+      "Night blindness"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Fat-soluble vitamins: A, D, E, K. Water-soluble vitamins: B group and C.",
+      "formula": "",
+      "steps": [
+       "Water soluble; from whole grains.",
+       "Why not the others: Night blindness goes with vitamin A; Scurvy goes with vitamin C; Pernicious anaemia goes with vitamin $\\ce{B12}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Lack of vitamin C causes",
+     "o": [
+      "Rickets",
+      "Scurvy",
+      "Pernicious anaemia",
+      "Beriberi"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Fat-soluble vitamins: A, D, E, K. Water-soluble vitamins: B group and C.",
+      "formula": "",
+      "steps": [
+       "Water soluble; from citrus fruits.",
+       "Why not the others: Rickets goes with vitamin D; Pernicious anaemia goes with vitamin $\\ce{B12}$; Beriberi goes with vitamin $\\ce{B1}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Lack of vitamin D causes",
+     "o": [
+      "Beriberi",
+      "Pernicious anaemia",
+      "Rickets",
+      "Scurvy"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Fat-soluble vitamins: A, D, E, K. Water-soluble vitamins: B group and C.",
+      "formula": "",
+      "steps": [
+       "Fat soluble; made in skin in sunlight.",
+       "Why not the others: Pernicious anaemia goes with vitamin $\\ce{B12}$; Beriberi goes with vitamin $\\ce{B1}$; Scurvy goes with vitamin C."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Lack of vitamin $\\ce{B12}$ causes",
+     "o": [
+      "Rickets",
+      "Pernicious anaemia",
+      "Scurvy",
+      "Night blindness"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Fat-soluble vitamins: A, D, E, K. Water-soluble vitamins: B group and C.",
+      "formula": "",
+      "steps": [
+       "It contains cobalt.",
+       "Why not the others: Night blindness goes with vitamin A; Rickets goes with vitamin D; Scurvy goes with vitamin C."
+      ],
+      "trap": ""
+     }
     }
    ]
   },
@@ -685,15 +3303,331 @@
    "tip": "Purines are AG (“pure silver”, Ag). CUT are pyrimidines (C, U, T).",
    "qs": [
     {
+     "tag": "MHT-CET 2026 · 14 May (E)",
+     "q": "In DNA, the base that pairs with guanine is",
+     "o": [
+      "Cytosine",
+      "Adenine",
+      "Thymine",
+      "Uracil"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "In DNA, A pairs with T (2 hydrogen bonds) and G pairs with C (3 hydrogen bonds). So A = T and G = C in amount.",
+      "formula": "",
+      "steps": [
+       "A pairs with T (2 H-bonds). G pairs with C (3 H-bonds).",
+       "Guanine pairs with cytosine through three hydrogen bonds."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "Which base is absent in RNA?",
+     "o": [
+      "Adenine",
+      "Thymine",
+      "Uracil",
+      "Cytosine"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "A nucleotide = sugar + base + phosphate. A nucleoside = sugar + base. DNA has deoxyribose with A, G, C, T; RNA has ribose with A, G, C, U.",
+      "formula": "",
+      "steps": [
+       "RNA has A, G, C and U.",
+       "Thymine is present only in DNA."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "Which base contains two keto (C=O) groups?",
+     "o": [
+      "Cytosine",
+      "Guanine",
+      "Thymine",
+      "Adenine"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A nucleotide = sugar + base + phosphate. A nucleoside = sugar + base. DNA has deoxyribose with A, G, C, T; RNA has ribose with A, G, C, U.",
+      "formula": "",
+      "steps": [
+       "Thymine and uracil: 2 C=O. Guanine and cytosine: 1. Adenine: none."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "A ribonucleoside is made up of",
+     "o": [
+      "base and phosphate",
+      "deoxyribose and phosphate",
+      "ribose, base and phosphate",
+      "ribose and a base"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A nucleotide = sugar + base + phosphate. A nucleoside = sugar + base. DNA has deoxyribose with A, G, C, T; RNA has ribose with A, G, C, U.",
+      "formula": "",
+      "steps": [
+       "Nucleoside = sugar + base. Nucleotide = sugar + base + phosphate."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "The linkage in the backbone of a DNA strand is",
+     "o": [
+      "glycosidic linkage",
+      "phosphodiester linkage",
+      "peptide linkage",
+      "hydrogen bond"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "A nucleotide = sugar + base + phosphate. A nucleoside = sugar + base. DNA has deoxyribose with A, G, C, T; RNA has ribose with A, G, C, U.",
+      "formula": "",
+      "steps": [
+       "Phosphate joins C3′ of one sugar to C5′ of the next."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (M)",
+     "q": "Genetic information in DNA is stored in",
+     "o": [
+      "the sequence of nitrogen bases",
+      "the sugar units",
+      "the hydrogen bonds",
+      "the phosphate groups"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A nucleotide = sugar + base + phosphate. A nucleoside = sugar + base. DNA has deoxyribose with A, G, C, T; RNA has ribose with A, G, C, U.",
+      "formula": "",
+      "steps": [
+       "Sugar and phosphate repeat in the same way everywhere.",
+       "Only the order of bases changes from gene to gene."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M)",
+     "q": "Which statement about DNA is true?",
+     "o": [
+      "It contains uracil",
+      "Adenine pairs with guanine",
+      "Its sugar is ribose",
+      "The two strands run in opposite directions"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A nucleotide = sugar + base + phosphate. A nucleoside = sugar + base. DNA has deoxyribose with A, G, C, T; RNA has ribose with A, G, C, U.",
+      "formula": "",
+      "steps": [
+       "One strand is 5′→3′ and the other 3′→5′ (antiparallel).",
+       "DNA has deoxyribose, thymine and A–T, G–C pairs."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M) | MHT-CET 2025 · 26 Apr (E)",
+     "q": "In 2-deoxyribose, the carbon atom that has no –OH group (compared with ribose) is",
+     "o": [
+      "C-3′",
+      "C-5′",
+      "C-1′",
+      "C-2′"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A nucleotide = sugar + base + phosphate. A nucleoside = sugar + base. DNA has deoxyribose with A, G, C, T; RNA has ribose with A, G, C, U.",
+      "formula": "",
+      "steps": [
+       "“2-deoxy” means oxygen is missing at carbon 2."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (E)",
+     "q": "One DNA strand is 5′-GACGTAC-3′. The complementary strand is",
+     "o": [
+      "3′-CUGCAUG-5′",
+      "3′-CTGCATG-5′",
+      "3′-GACGTAC-5′",
+      "5′-CTGCATG-3′"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "In DNA, A pairs with T (2 hydrogen bonds) and G pairs with C (3 hydrogen bonds). So A = T and G = C in amount.",
+      "formula": "",
+      "steps": [
+       "Write the partner of each base: A–T and G–C.",
+       "GACGTAC → CTGCATG",
+       "The new strand runs the opposite way, so it starts with 3′."
+      ],
+      "trap": "Check the 5′ and 3′ ends. The same letters with wrong ends is a wrong answer."
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 27 Apr (E)",
+     "q": "Which of the following is a purine base?",
+     "o": [
+      "Cytosine",
+      "Uracil",
+      "Thymine",
+      "Adenine"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A nucleotide = sugar + base + phosphate. A nucleoside = sugar + base. DNA has deoxyribose with A, G, C, T; RNA has ribose with A, G, C, U.",
+      "formula": "",
+      "steps": [
+       "Thymine: one ring: pyrimidine.",
+       "Cytosine: one ring: pyrimidine.",
+       "Uracil: one ring: pyrimidine.",
+       "Adenine: two fused rings: purine. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (M)",
+     "q": "Which nitrogen base has no –$\\ce{NH2}$ group?",
+     "o": [
+      "Uracil",
+      "Guanine",
+      "Cytosine",
+      "Adenine"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A nucleotide = sugar + base + phosphate. A nucleoside = sugar + base. DNA has deoxyribose with A, G, C, T; RNA has ribose with A, G, C, U.",
+      "formula": "",
+      "steps": [
+       "Uracil and thymine have two C=O groups and no –$\\ce{NH2}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (M)",
+     "q": "The positions of the N atoms in the purine ring are",
+     "o": [
+      "2, 4, 7 and 9",
+      "1, 3, 7 and 9",
+      "1 and 3 only",
+      "1, 3, 5 and 7"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "A nucleotide = sugar + base + phosphate. A nucleoside = sugar + base. DNA has deoxyribose with A, G, C, T; RNA has ribose with A, G, C, U.",
+      "formula": "",
+      "steps": [
+       "Six-membered ring: N1 and N3.",
+       "Five-membered ring: N7 and N9."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (E)",
+     "q": "The positions of the N atoms in the pyrimidine ring are",
+     "o": [
+      "1 and 3",
+      "2 and 5",
+      "1 and 2",
+      "1 and 4"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A nucleotide = sugar + base + phosphate. A nucleoside = sugar + base. DNA has deoxyribose with A, G, C, T; RNA has ribose with A, G, C, U.",
+      "formula": "",
+      "steps": [
+       "Pyrimidine is a six-membered ring with N at 1 and 3."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (E)",
+     "q": "The number of carbon atoms in the sugar of RNA is",
+     "o": [
+      "3",
+      "6",
+      "4",
+      "5"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A nucleotide = sugar + base + phosphate. A nucleoside = sugar + base. DNA has deoxyribose with A, G, C, T; RNA has ribose with A, G, C, U.",
+      "formula": "",
+      "steps": [
+       "The sugar is ribose, $\\ce{C5H10O5}$: a pentose."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (M)",
+     "q": "The number of –OH groups in the sugar part of a ribonucleoside is",
+     "o": [
+      "4",
+      "3",
+      "2",
+      "1"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "A nucleotide = sugar + base + phosphate. A nucleoside = sugar + base. DNA has deoxyribose with A, G, C, T; RNA has ribose with A, G, C, U.",
+      "formula": "",
+      "steps": [
+       "Free ribose ring has –OH at C1′, C2′, C3′ and C5′.",
+       "The –OH at C1′ is lost in joining the base.",
+       "$4-1=3$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (E) | MHT-CET 2026 · 17 Apr (M)",
+     "q": "In 2-deoxyribose, the carbon atom that has no –OH group (compared with ribose) is",
+     "o": [
+      "C-1′",
+      "C-5′",
+      "C-2′",
+      "C-3′"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A nucleotide = sugar + base + phosphate. A nucleoside = sugar + base. DNA has deoxyribose with A, G, C, T; RNA has ribose with A, G, C, U.",
+      "formula": "",
+      "steps": [
+       "“2-deoxy” means oxygen is missing at carbon 2."
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "Practice (CET pattern)",
      "q": "The number of hydrogen bonds between guanine and cytosine in DNA is",
      "o": [
-      "3",
-      "1",
       "2",
-      "4"
+      "1",
+      "4",
+      "3"
      ],
-     "a": 0,
+     "a": 3,
      "exp": {
       "concept": "In DNA, A pairs with T (2 hydrogen bonds) and G pairs with C (3 hydrogen bonds). So A = T and G = C in amount.",
       "formula": "",
@@ -708,12 +3642,12 @@
      "tag": "Practice (CET pattern)",
      "q": "A sample of double-stranded DNA has 30% adenine. The percentage of guanine is",
      "o": [
-      "20%",
-      "70%",
+      "40%",
       "30%",
-      "40%"
+      "70%",
+      "20%"
      ],
-     "a": 0,
+     "a": 3,
      "exp": {
       "concept": "In DNA, A pairs with T (2 hydrogen bonds) and G pairs with C (3 hydrogen bonds). So A = T and G = C in amount.",
       "formula": "$A=T,\\quad G=C,\\quad A+T+G+C=100\\%$",
@@ -729,12 +3663,12 @@
      "tag": "Practice (CET pattern)",
      "q": "Which base is a purine?",
      "o": [
-      "Thymine",
       "Uracil",
+      "Guanine",
       "Cytosine",
-      "Guanine"
+      "Thymine"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "A nucleotide = sugar + base + phosphate. A nucleoside = sugar + base. DNA has deoxyribose with A, G, C, T; RNA has ribose with A, G, C, U.",
       "formula": "",
@@ -749,12 +3683,12 @@
      "tag": "Practice (CET pattern)",
      "q": "A nucleoside is made of",
      "o": [
-      "a base, a sugar and a phosphate",
-      "a base and a phosphate",
       "a base and a sugar",
+      "a base and a phosphate",
+      "a base, a sugar and a phosphate",
       "a sugar and a phosphate"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "A nucleotide = sugar + base + phosphate. A nucleoside = sugar + base. DNA has deoxyribose with A, G, C, T; RNA has ribose with A, G, C, U.",
       "formula": "",
@@ -766,15 +3700,160 @@
      }
     },
     {
-     "tag": "Practice (CET pattern)",
-     "q": "Which base is present in DNA but absent in RNA?",
+     "tag": "Practice (CET pattern) | MHT-CET 2025 · 27 Apr (E)",
+     "q": "Which of the following is a purine base?",
      "o": [
-      "Thymine",
-      "Adenine",
+      "Guanine",
       "Uracil",
+      "Thymine",
       "Cytosine"
      ],
      "a": 0,
+     "exp": {
+      "concept": "A nucleotide = sugar + base + phosphate. A nucleoside = sugar + base. DNA has deoxyribose with A, G, C, T; RNA has ribose with A, G, C, U.",
+      "formula": "",
+      "steps": [
+       "Uracil: one ring: pyrimidine.",
+       "Cytosine: one ring: pyrimidine.",
+       "Thymine: one ring: pyrimidine.",
+       "Guanine: two fused rings: purine. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "In DNA, the base that pairs with adenine is",
+     "o": [
+      "Uracil",
+      "Thymine",
+      "Cytosine",
+      "Guanine"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "In DNA, A pairs with T (2 hydrogen bonds) and G pairs with C (3 hydrogen bonds). So A = T and G = C in amount.",
+      "formula": "",
+      "steps": [
+       "A pairs with T (2 H-bonds). G pairs with C (3 H-bonds).",
+       "Adenine pairs with thymine through two hydrogen bonds."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "In DNA, the base that pairs with cytosine is",
+     "o": [
+      "Uracil",
+      "Guanine",
+      "Adenine",
+      "Thymine"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "In DNA, A pairs with T (2 hydrogen bonds) and G pairs with C (3 hydrogen bonds). So A = T and G = C in amount.",
+      "formula": "",
+      "steps": [
+       "A pairs with T (2 H-bonds). G pairs with C (3 H-bonds).",
+       "Cytosine pairs with guanine through three hydrogen bonds."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "In DNA, the base that pairs with thymine is",
+     "o": [
+      "Cytosine",
+      "Uracil",
+      "Adenine",
+      "Guanine"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "In DNA, A pairs with T (2 hydrogen bonds) and G pairs with C (3 hydrogen bonds). So A = T and G = C in amount.",
+      "formula": "",
+      "steps": [
+       "A pairs with T (2 H-bonds). G pairs with C (3 H-bonds).",
+       "Thymine pairs with adenine through two hydrogen bonds."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "One DNA strand is 5′-ATGCCGT-3′. The complementary strand is",
+     "o": [
+      "3′-UACGGCA-5′",
+      "5′-TACGGCA-3′",
+      "3′-TACGGCA-5′",
+      "3′-ATGCCGT-5′"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "In DNA, A pairs with T (2 hydrogen bonds) and G pairs with C (3 hydrogen bonds). So A = T and G = C in amount.",
+      "formula": "",
+      "steps": [
+       "Write the partner of each base: A–T and G–C.",
+       "ATGCCGT → TACGGCA",
+       "The new strand runs the opposite way, so it starts with 3′."
+      ],
+      "trap": "Check the 5′ and 3′ ends. The same letters with wrong ends is a wrong answer."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "One DNA strand is 5′-TTAGCAC-3′. The complementary strand is",
+     "o": [
+      "3′-TTAGCAC-5′",
+      "3′-AAUCGUG-5′",
+      "5′-AATCGTG-3′",
+      "3′-AATCGTG-5′"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "In DNA, A pairs with T (2 hydrogen bonds) and G pairs with C (3 hydrogen bonds). So A = T and G = C in amount.",
+      "formula": "",
+      "steps": [
+       "Write the partner of each base: A–T and G–C.",
+       "TTAGCAC → AATCGTG",
+       "The new strand runs the opposite way, so it starts with 3′."
+      ],
+      "trap": "Check the 5′ and 3′ ends. The same letters with wrong ends is a wrong answer."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "One DNA strand is 5′-CGATTGA-3′. The complementary strand is",
+     "o": [
+      "3′-GCUAACU-5′",
+      "3′-CGATTGA-5′",
+      "3′-GCTAACT-5′",
+      "5′-GCTAACT-3′"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "In DNA, A pairs with T (2 hydrogen bonds) and G pairs with C (3 hydrogen bonds). So A = T and G = C in amount.",
+      "formula": "",
+      "steps": [
+       "Write the partner of each base: A–T and G–C.",
+       "CGATTGA → GCTAACT",
+       "The new strand runs the opposite way, so it starts with 3′."
+      ],
+      "trap": "Check the 5′ and 3′ ends. The same letters with wrong ends is a wrong answer."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which base is present in DNA but absent in RNA?",
+     "o": [
+      "Adenine",
+      "Thymine",
+      "Cytosine",
+      "Uracil"
+     ],
+     "a": 1,
      "exp": {
       "concept": "A nucleotide = sugar + base + phosphate. A nucleoside = sugar + base. DNA has deoxyribose with A, G, C, T; RNA has ribose with A, G, C, U.",
       "formula": "",

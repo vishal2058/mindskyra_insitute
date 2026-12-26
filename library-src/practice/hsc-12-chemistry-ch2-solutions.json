@@ -1,8 +1,8 @@
 {
  "chapter": "Solutions",
  "math": true,
- "total": 80,
- "pyqs": 73,
+ "total": 243,
+ "pyqs": 134,
  "topics": [
   {
    "id": "types",
@@ -254,15 +254,175 @@
      }
     },
     {
+     "tag": "MHT-CET 2025 · 20 Apr (M)",
+     "q": "$K_H$ of a gas at 25 °C is 0.15 mol dm⁻³ atm⁻¹. Its solubility at a partial pressure of 0.15 atm is",
+     "o": [
+      "$0.0225\\ \\text{mol dm}^{-3}$",
+      "$1\\ \\text{mol dm}^{-3}$",
+      "$0.045\\ \\text{mol dm}^{-3}$",
+      "$0.00225\\ \\text{mol dm}^{-3}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Henry's law: at constant temperature, the solubility of a gas in a liquid is directly proportional to the pressure of that gas above the solution.",
+      "formula": "$S=K_HP$",
+      "steps": [
+       "Pressure is in atm, the same unit as in $K_H$.",
+       "$S=0.15\\times0.15=0.0225\\ \\text{mol dm}^{-3}$"
+      ],
+      "trap": "Multiply, do not divide."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (E)",
+     "q": "$K_H$ of a gas at 25 °C is 0.16 mol dm⁻³ bar⁻¹. Its solubility at a partial pressure of 0.15 bar is",
+     "o": [
+      "$0.938\\ \\text{mol dm}^{-3}$",
+      "$0.0024\\ \\text{mol dm}^{-3}$",
+      "$1.07\\ \\text{mol dm}^{-3}$",
+      "$0.024\\ \\text{mol dm}^{-3}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Henry's law: at constant temperature, the solubility of a gas in a liquid is directly proportional to the pressure of that gas above the solution.",
+      "formula": "$S=K_HP$",
+      "steps": [
+       "Pressure is in bar, the same unit as in $K_H$.",
+       "$S=0.16\\times0.15=0.024\\ \\text{mol dm}^{-3}$"
+      ],
+      "trap": "Multiply, do not divide."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (M)",
+     "q": "The solubility of a gas at 25 °C is $5.14\\times10^{-4}$ mol dm⁻³ at 0.75 bar. Henry’s constant is",
+     "o": [
+      "$0.00137\\ \\text{mol dm}^{-3}\\text{bar}^{-1}$",
+      "$1459\\ \\text{mol dm}^{-3}\\text{bar}^{-1}$",
+      "$6.85\\times10^{-4}\\ \\text{mol dm}^{-3}\\text{bar}^{-1}$",
+      "$3.85\\times10^{-4}\\ \\text{mol dm}^{-3}\\text{bar}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Henry's law: at constant temperature, the solubility of a gas in a liquid is directly proportional to the pressure of that gas above the solution.",
+      "formula": "$K_H=\\dfrac SP$",
+      "steps": [
+       "Put in the values: $K_H=\\dfrac{5.14\\times10^{-4}}{0.75}$",
+       "Work it out: $K_H=6.85\\times10^{-4}\\ \\text{mol dm}^{-3}\\text{bar}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (E)",
+     "q": "What type of solution is this: Carbonated water?",
+     "o": [
+      "Gas in liquid",
+      "Gas in solid",
+      "Liquid in liquid",
+      "Gas in gas"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Name a solution as “solute in solvent”. The solvent decides the physical state of the solution.",
+      "formula": "",
+      "steps": [
+       "Carbonated water: $\\ce{CO2}$ (gas) in water (liquid).",
+       "The solute is named first and the solvent last: gas in liquid."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (E)",
+     "q": "What type of solution is this: Iodine in air?",
+     "o": [
+      "Gas in gas",
+      "Gas in liquid",
+      "Gas in solid",
+      "Solid in gas"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Name a solution as “solute in solvent”. The solvent decides the physical state of the solution.",
+      "formula": "",
+      "steps": [
+       "Iodine in air: iodine (a solid) spread in air (a gas).",
+       "The solute is named first and the solvent last: solid in gas."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (E)",
+     "q": "$K_H$ of a gas at 25 °C is 0.159 mol dm⁻³ bar⁻¹. Its solubility at a partial pressure of 0.346 bar is",
+     "o": [
+      "$2.18\\ \\text{mol dm}^{-3}$",
+      "$0.46\\ \\text{mol dm}^{-3}$",
+      "$0.055\\ \\text{mol dm}^{-3}$",
+      "$0.0055\\ \\text{mol dm}^{-3}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Henry's law: at constant temperature, the solubility of a gas in a liquid is directly proportional to the pressure of that gas above the solution.",
+      "formula": "$S=K_HP$",
+      "steps": [
+       "Pressure is in bar, the same unit as in $K_H$.",
+       "$S=0.159\\times0.346=0.055\\ \\text{mol dm}^{-3}$"
+      ],
+      "trap": "Multiply, do not divide."
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (E)",
+     "q": "The solubility of a gas at 25 °C is $0.028$ mol dm⁻³ at 0.346 bar. Henry’s constant is",
+     "o": [
+      "$12.4\\ \\text{mol dm}^{-3}\\text{bar}^{-1}$",
+      "$0.162\\ \\text{mol dm}^{-3}\\text{bar}^{-1}$",
+      "$0.00969\\ \\text{mol dm}^{-3}\\text{bar}^{-1}$",
+      "$0.0809\\ \\text{mol dm}^{-3}\\text{bar}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Henry's law: at constant temperature, the solubility of a gas in a liquid is directly proportional to the pressure of that gas above the solution.",
+      "formula": "$K_H=\\dfrac SP$",
+      "steps": [
+       "Put in the values: $K_H=\\dfrac{0.028}{0.346}$",
+       "Work it out: $K_H=0.0809\\ \\text{mol dm}^{-3}\\text{bar}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (E)",
+     "q": "What type of solution is this: Gasoline?",
+     "o": [
+      "Solid in solid",
+      "Solid in gas",
+      "Liquid in solid",
+      "Liquid in liquid"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Name a solution as “solute in solvent”. The solvent decides the physical state of the solution.",
+      "formula": "",
+      "steps": [
+       "Gasoline: liquid hydrocarbons mixed together.",
+       "The solute is named first and the solvent last: liquid in liquid."
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "MHT-CET 2023 · 10 May (M)",
      "q": "What type of solution is the ethyl alcohol in water?",
      "o": [
-      "Liquid in liquid",
       "Solid in liquid",
+      "Gas in liquid",
       "Liquid in solid",
-      "Gas in liquid"
+      "Liquid in liquid"
      ],
-     "a": 0,
+     "a": 3,
      "exp": {
       "concept": "Name a solution as “solute in solvent”. The solvent decides the physical state of the solution.",
       "formula": "",
@@ -278,11 +438,11 @@
      "q": "What type of solution is sea water?",
      "o": [
       "Solid in solid",
+      "Solid in liquid",
       "Liquid in liquid",
-      "Liquid in solid",
-      "Solid in liquid"
+      "Liquid in solid"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "Name a solution as “solute in solvent”. The solvent decides the physical state of the solution.",
       "formula": "",
@@ -297,18 +457,338 @@
      "tag": "MHT-CET 2020 · 15 Oct (M)",
      "q": "An amalgum of mercury with sodium is an example",
      "o": [
-      "solid in liquid solution",
-      "solid in solid solution",
       "liquid in solid solution",
-      "liquid in liquid solution"
+      "solid in liquid solution",
+      "liquid in liquid solution",
+      "solid in solid solution"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "Name a solution as “solute in solvent”. The solvent decides the physical state of the solution.",
       "formula": "",
       "steps": [
        "In sodium amalgam, liquid mercury is dissolved in solid sodium.",
        "So it is a liquid-in-solid solution."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$K_H$ of a gas at 25 °C is 0.034 mol dm⁻³ atm⁻¹. Its solubility at a partial pressure of 2 atm is",
+     "o": [
+      "$0.017\\ \\text{mol dm}^{-3}$",
+      "$0.068\\ \\text{mol dm}^{-3}$",
+      "$58.8\\ \\text{mol dm}^{-3}$",
+      "$0.0068\\ \\text{mol dm}^{-3}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Henry's law: at constant temperature, the solubility of a gas in a liquid is directly proportional to the pressure of that gas above the solution.",
+      "formula": "$S=K_HP$",
+      "steps": [
+       "Pressure is in atm, the same unit as in $K_H$.",
+       "$S=0.034\\times2=0.068\\ \\text{mol dm}^{-3}$"
+      ],
+      "trap": "Multiply, do not divide."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$K_H$ of a gas at 25 °C is 0.16 mol dm⁻³ bar⁻¹. Its solubility at a partial pressure of 0.25 bar is",
+     "o": [
+      "$0.04\\ \\text{mol dm}^{-3}$",
+      "$0.004\\ \\text{mol dm}^{-3}$",
+      "$1.56\\ \\text{mol dm}^{-3}$",
+      "$0.64\\ \\text{mol dm}^{-3}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Henry's law: at constant temperature, the solubility of a gas in a liquid is directly proportional to the pressure of that gas above the solution.",
+      "formula": "$S=K_HP$",
+      "steps": [
+       "Pressure is in bar, the same unit as in $K_H$.",
+       "$S=0.16\\times0.25=0.04\\ \\text{mol dm}^{-3}$"
+      ],
+      "trap": "Multiply, do not divide."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$K_H$ of a gas at 25 °C is 0.0013 mol dm⁻³ bar⁻¹. Its solubility at a partial pressure of 0.8 bar is",
+     "o": [
+      "$0.00162\\ \\text{mol dm}^{-3}$",
+      "$615\\ \\text{mol dm}^{-3}$",
+      "$0.00104\\ \\text{mol dm}^{-3}$",
+      "$1.04\\times10^{-4}\\ \\text{mol dm}^{-3}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Henry's law: at constant temperature, the solubility of a gas in a liquid is directly proportional to the pressure of that gas above the solution.",
+      "formula": "$S=K_HP$",
+      "steps": [
+       "Pressure is in bar, the same unit as in $K_H$.",
+       "$S=0.0013\\times0.8=0.00104\\ \\text{mol dm}^{-3}$"
+      ],
+      "trap": "Multiply, do not divide."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$K_H$ of a gas at 25 °C is 0.05 mol dm⁻³ atm⁻¹. Its solubility at a partial pressure of 1.5 atm is",
+     "o": [
+      "$30\\ \\text{mol dm}^{-3}$",
+      "$0.0075\\ \\text{mol dm}^{-3}$",
+      "$0.075\\ \\text{mol dm}^{-3}$",
+      "$0.0333\\ \\text{mol dm}^{-3}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Henry's law: at constant temperature, the solubility of a gas in a liquid is directly proportional to the pressure of that gas above the solution.",
+      "formula": "$S=K_HP$",
+      "steps": [
+       "Pressure is in atm, the same unit as in $K_H$.",
+       "$S=0.05\\times1.5=0.075\\ \\text{mol dm}^{-3}$"
+      ],
+      "trap": "Multiply, do not divide."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The solubility of a gas at 25 °C is $0.0012$ mol dm⁻³ at 2 bar. Henry’s constant is",
+     "o": [
+      "$0.0024\\ \\text{mol dm}^{-3}\\text{bar}^{-1}$",
+      "$6\\times10^{-4}\\ \\text{mol dm}^{-3}\\text{bar}^{-1}$",
+      "$0.0012\\ \\text{mol dm}^{-3}\\text{bar}^{-1}$",
+      "$1667\\ \\text{mol dm}^{-3}\\text{bar}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Henry's law: at constant temperature, the solubility of a gas in a liquid is directly proportional to the pressure of that gas above the solution.",
+      "formula": "$K_H=\\dfrac SP$",
+      "steps": [
+       "Put in the values: $K_H=\\dfrac{0.0012}{2}$",
+       "Work it out: $K_H=6\\times10^{-4}\\ \\text{mol dm}^{-3}\\text{bar}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The solubility of a gas at 25 °C is $0.064$ mol dm⁻³ at 0.4 bar. Henry’s constant is",
+     "o": [
+      "$6.25\\ \\text{mol dm}^{-3}\\text{bar}^{-1}$",
+      "$0.16\\ \\text{mol dm}^{-3}\\text{bar}^{-1}$",
+      "$0.0256\\ \\text{mol dm}^{-3}\\text{bar}^{-1}$",
+      "$0.32\\ \\text{mol dm}^{-3}\\text{bar}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Henry's law: at constant temperature, the solubility of a gas in a liquid is directly proportional to the pressure of that gas above the solution.",
+      "formula": "$K_H=\\dfrac SP$",
+      "steps": [
+       "Put in the values: $K_H=\\dfrac{0.064}{0.4}$",
+       "Work it out: $K_H=0.16\\ \\text{mol dm}^{-3}\\text{bar}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "What type of solution is this: Sea water?",
+     "o": [
+      "Liquid in solid",
+      "Gas in liquid",
+      "Solid in liquid",
+      "Solid in gas"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Name a solution as “solute in solvent”. The solvent decides the physical state of the solution.",
+      "formula": "",
+      "steps": [
+       "Sea water: salts (solid) in water (liquid).",
+       "The solute is named first and the solvent last: solid in liquid."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "What type of solution is this: Sugar syrup?",
+     "o": [
+      "Solid in solid",
+      "Gas in liquid",
+      "Solid in liquid",
+      "Solid in gas"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Name a solution as “solute in solvent”. The solvent decides the physical state of the solution.",
+      "formula": "",
+      "steps": [
+       "Sugar syrup: sugar (solid) in water (liquid).",
+       "The solute is named first and the solvent last: solid in liquid."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "What type of solution is this: Ethanol in water?",
+     "o": [
+      "Solid in solid",
+      "Solid in liquid",
+      "Liquid in liquid",
+      "Gas in solid"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Name a solution as “solute in solvent”. The solvent decides the physical state of the solution.",
+      "formula": "",
+      "steps": [
+       "Ethanol in water: both are liquids.",
+       "The solute is named first and the solvent last: liquid in liquid."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "What type of solution is this: Vinegar?",
+     "o": [
+      "Liquid in solid",
+      "Solid in liquid",
+      "Liquid in liquid",
+      "Gas in gas"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Name a solution as “solute in solvent”. The solvent decides the physical state of the solution.",
+      "formula": "",
+      "steps": [
+       "Vinegar: acetic acid (liquid) in water.",
+       "The solute is named first and the solvent last: liquid in liquid."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "What type of solution is this: Oxygen in water?",
+     "o": [
+      "Liquid in liquid",
+      "Gas in liquid",
+      "Solid in solid",
+      "Gas in gas"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Name a solution as “solute in solvent”. The solvent decides the physical state of the solution.",
+      "formula": "",
+      "steps": [
+       "Oxygen in water: gas in liquid.",
+       "The solute is named first and the solvent last: gas in liquid."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "What type of solution is this: Brass?",
+     "o": [
+      "Gas in gas",
+      "Solid in solid",
+      "Solid in gas",
+      "Gas in solid"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Name a solution as “solute in solvent”. The solvent decides the physical state of the solution.",
+      "formula": "",
+      "steps": [
+       "Brass: Zn in Cu, both solids.",
+       "The solute is named first and the solvent last: solid in solid."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "What type of solution is this: Bronze?",
+     "o": [
+      "Liquid in liquid",
+      "Solid in solid",
+      "Gas in liquid",
+      "Gas in gas"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Name a solution as “solute in solvent”. The solvent decides the physical state of the solution.",
+      "formula": "",
+      "steps": [
+       "Bronze: Sn in Cu, both solids.",
+       "The solute is named first and the solvent last: solid in solid."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "What type of solution is this: Sodium amalgam?",
+     "o": [
+      "Gas in gas",
+      "Solid in gas",
+      "Liquid in solid",
+      "Liquid in liquid"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Name a solution as “solute in solvent”. The solvent decides the physical state of the solution.",
+      "formula": "",
+      "steps": [
+       "Sodium amalgam: mercury (liquid) in sodium (solid).",
+       "The solute is named first and the solvent last: liquid in solid."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "What type of solution is this: Hydrogen in palladium?",
+     "o": [
+      "Gas in gas",
+      "Liquid in solid",
+      "Gas in solid",
+      "Solid in gas"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Name a solution as “solute in solvent”. The solvent decides the physical state of the solution.",
+      "formula": "",
+      "steps": [
+       "Hydrogen in palladium: gas absorbed by a solid metal.",
+       "The solute is named first and the solvent last: gas in solid."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "What type of solution is this: Air?",
+     "o": [
+      "Gas in solid",
+      "Gas in gas",
+      "Liquid in solid",
+      "Solid in liquid"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Name a solution as “solute in solvent”. The solvent decides the physical state of the solution.",
+      "formula": "",
+      "steps": [
+       "Air: $\\ce{O2}$ and other gases in $\\ce{N2}$.",
+       "The solute is named first and the solvent last: gas in gas."
       ],
       "trap": ""
      }
@@ -344,12 +824,12 @@
      "tag": "MHT-CET 2026 · 16 Apr (M)",
      "q": "The vapour pressure of a solvent falls by 20% when a non-volatile solute is added. The mole fraction of the solvent is",
      "o": [
-      "0.8",
       "0.4",
+      "0.8",
       "0.6",
       "0.2"
      ],
-     "a": 0,
+     "a": 1,
      "exp": {
       "concept": "Relative lowering of vapour pressure equals the mole fraction of the solute.",
       "formula": "$\\dfrac{P_1^0-P_1}{P_1^0}=x_2$",
@@ -365,12 +845,12 @@
      "tag": "MHT-CET 2026 · 15 May (M)",
      "q": "Calculate the vapour pressure of a solution of 136.8 g sucrose (M = 342) in 1 kg water at 298 K. (vapour pressure of pure water = 18 mmHg)",
      "o": [
-      "$17.1\\ \\text{mmHg}$",
       "$0.1287\\ \\text{mmHg}$",
       "$18.13\\ \\text{mmHg}$",
-      "$17.87\\ \\text{mmHg}$"
+      "$17.87\\ \\text{mmHg}$",
+      "$17.1\\ \\text{mmHg}$"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "Raoult's law: the vapour pressure of a solvent above a solution equals its mole fraction multiplied by the vapour pressure of the pure solvent. A non-volatile solute lowers the vapour pressure.",
       "formula": "$P_1=P_1^0x_1$",
@@ -388,11 +868,11 @@
      "q": "The mole fraction of water in a sucrose solution is 0.9964. If the vapour pressure of pure water at 298 K is 18 mmHg, the vapour pressure of the solution is",
      "o": [
       "$18.07\\ \\text{mmHg}$",
-      "$0.0648\\ \\text{mmHg}$",
       "$17.94\\ \\text{mmHg}$",
+      "$0.0648\\ \\text{mmHg}$",
       "$17.5\\ \\text{mmHg}$"
      ],
-     "a": 2,
+     "a": 1,
      "exp": {
       "concept": "Raoult's law: the vapour pressure of a solvent above a solution equals its mole fraction multiplied by the vapour pressure of the pure solvent. A non-volatile solute lowers the vapour pressure.",
       "formula": "$P_1=P_1^0x_1$",
@@ -408,8 +888,8 @@
      "q": "72 g of a non-volatile solute in 1000 g water gives a relative lowering of vapour pressure of $7.2\\times10^{-3}$. The molar mass of the solute is",
      "o": [
       "$90\\ \\text{g mol}^{-1}$",
-      "$342\\ \\text{g mol}^{-1}$",
       "$18\\ \\text{g mol}^{-1}$",
+      "$342\\ \\text{g mol}^{-1}$",
       "$180\\ \\text{g mol}^{-1}$"
      ],
      "a": 3,
@@ -428,12 +908,12 @@
      "tag": "MHT-CET 2026 · 17 Apr (E)",
      "q": "The relative lowering of vapour pressure of a solution of 6.4 g of a non-volatile solute in 100 g water is 0.016 at 300 K. Molar mass of the solute is",
      "o": [
-      "$36\\ \\text{g mol}^{-1}$",
       "$144\\ \\text{g mol}^{-1}$",
       "$180\\ \\text{g mol}^{-1}$",
-      "$72\\ \\text{g mol}^{-1}$"
+      "$72\\ \\text{g mol}^{-1}$",
+      "$36\\ \\text{g mol}^{-1}$"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "Relative lowering of vapour pressure equals the mole fraction of the solute.",
       "formula": "$\\dfrac{P_1^0-P_1}{P_1^0}=\\dfrac{W_2M_1}{M_2W_1}$",
@@ -449,12 +929,12 @@
      "tag": "MHT-CET 2026 · 11 Apr (M)",
      "q": "The vapour pressure of pure $\\ce{CCl4}$ at 25 °C is 143 mmHg. 0.5 g of a non-volatile solute (M = 65) is dissolved in 100 cm³ of $\\ce{CCl4}$ (density 1.58 g cm⁻³). The vapour pressure of the solution is about",
      "o": [
-      "$1.072\\ \\text{mmHg}$",
-      "$144.1\\ \\text{mmHg}$",
       "$139.2\\ \\text{mmHg}$",
-      "$141.9\\ \\text{mmHg}$"
+      "$141.9\\ \\text{mmHg}$",
+      "$1.072\\ \\text{mmHg}$",
+      "$144.1\\ \\text{mmHg}$"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "Raoult's law: the vapour pressure of a solvent above a solution equals its mole fraction multiplied by the vapour pressure of the pure solvent. A non-volatile solute lowers the vapour pressure.",
       "formula": "$P_1=P_1^0(1-x_2)$",
@@ -471,10 +951,10 @@
      "tag": "MHT-CET 2026 · 12 May (M)",
      "q": "Which of the following binary solution exhibits higher vapor pressure than the vapour pressure of its pure components at same temperature?",
      "o": [
-      "Chloroform + acetone",
+      "Benzene + toluene",
       "Ethanol + acetone",
       "Phenol + aniline",
-      "Benzene + toluene"
+      "Chloroform + acetone"
      ],
      "a": 1,
      "exp": {
@@ -488,15 +968,99 @@
      }
     },
     {
+     "tag": "MHT-CET 2025 · 21 Apr (E)",
+     "q": "Calculate the relative lowering of vapour pressure when 0.56 g of a non-volatile solute (M = 60) is dissolved in 100 g water.",
+     "o": [
+      "$0.998$",
+      "$0.00336$",
+      "$0.0168$",
+      "$0.00168$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Relative lowering of vapour pressure equals the mole fraction of the solute.",
+      "formula": "$\\dfrac{P_1^0-P_1}{P_1^0}=x_2$",
+      "steps": [
+       "Moles of solute $=\\dfrac{0.56}{60}=9.33\\times10^{-3}$",
+       "Moles of water $=\\dfrac{100}{18}=5.556$",
+       "Relative lowering $\\approx\\dfrac{9.33\\times10^{-3}}{5.556}=0.00168$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "20 g of a non-volatile solute in 200 g water gives a relative lowering of vapour pressure of 0.02. The molar mass of the solute is",
+     "o": [
+      "$45\\ \\text{g mol}^{-1}$",
+      "$90\\ \\text{g mol}^{-1}$",
+      "$5\\ \\text{g mol}^{-1}$",
+      "$900\\ \\text{g mol}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Relative lowering of vapour pressure equals the mole fraction of the solute.",
+      "formula": "$M_2=\\dfrac{W_2M_1}{W_1\\times\\text{relative lowering}}$",
+      "steps": [
+       "$W_2=20$ g, $W_1=200$ g, $M_1=18$",
+       "$M_2=\\dfrac{20\\times18}{200\\times0.02}=90\\ \\text{g mol}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (E)",
+     "q": "In an ideal solution $x_B=0.4$, $P_A^0=400$ mmHg and the total vapour pressure is 600 mmHg. The vapour pressure of pure B is",
+     "o": [
+      "$500\\ \\text{mmHg}$",
+      "$1500\\ \\text{mmHg}$",
+      "$900\\ \\text{mmHg}$",
+      "$600\\ \\text{mmHg}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Raoult's law: the vapour pressure of a solvent above a solution equals its mole fraction multiplied by the vapour pressure of the pure solvent. A non-volatile solute lowers the vapour pressure.",
+      "formula": "$P=P_A^0x_A+P_B^0x_B$",
+      "steps": [
+       "$x_A=1-0.4=0.6$",
+       "$600=400\\times0.6+P_B^0\\times0.4$",
+       "$P_B^0=\\dfrac{600-240}{0.4}=900$ mmHg"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "Which mixture obeys Raoult’s law nearly at all concentrations?",
+     "o": [
+      "Chloroform + acetone",
+      "n-Hexane + n-heptane",
+      "Ethanol + acetone",
+      "Phenol + aniline"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Compare the new A–B attraction with the old A–A and B–B attractions. Weaker → molecules escape easily → positive deviation. Stronger → negative deviation. Equal → ideal.",
+      "formula": "",
+      "steps": [
+       "Ethanol + acetone: H-bonds are broken, positive deviation.",
+       "Phenol + aniline: new H-bonds form, negative deviation.",
+       "Chloroform + acetone: new H-bonds form, negative deviation.",
+       "n-Hexane + n-heptane: similar molecules, nearly ideal. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "MHT-CET 2025 · 27 Apr (E)",
      "q": "Which from the following liquid mixtures behaves nearly an ideal solution?",
      "o": [
-      "Benzene + toluene",
-      "Phenol + aniline",
       "Chloroform + acetone",
-      "Ethanol + acetone"
+      "Benzene + toluene",
+      "Ethanol + acetone",
+      "Phenol + aniline"
      ],
-     "a": 0,
+     "a": 1,
      "exp": {
       "concept": "Compare the new A–B attraction with the old A–A and B–B attractions. Weaker → molecules escape easily → positive deviation. Stronger → negative deviation. Equal → ideal.",
       "formula": "",
@@ -511,12 +1075,12 @@
      "tag": "MHT-CET 2025 · 22 Apr (M)",
      "q": "Which from following mixtures exhibits positive deviation from Raoult's law?",
      "o": [
-      "Benzene and toluene",
       "Ethanol and acetone",
       "Phenol and aniline",
+      "Benzene and toluene",
       "Chloroform and acetone"
      ],
-     "a": 1,
+     "a": 0,
      "exp": {
       "concept": "Compare the new A–B attraction with the old A–A and B–B attractions. Weaker → molecules escape easily → positive deviation. Stronger → negative deviation. Equal → ideal.",
       "formula": "",
@@ -528,15 +1092,141 @@
      }
     },
     {
+     "tag": "MHT-CET 2024 · 16 May (E)",
+     "q": "The vapour pressure of a pure solvent is 32 mmHg and that of its solution is 30 mmHg. The relative lowering of vapour pressure (mole fraction of solute) is",
+     "o": [
+      "$0.625$",
+      "$0.125$",
+      "$0.938$",
+      "$0.0625$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Relative lowering of vapour pressure equals the mole fraction of the solute.",
+      "formula": "$\\dfrac{P_1^0-P_1}{P_1^0}=x_2$",
+      "steps": [
+       "Lowering $=32-30=2$ mmHg",
+       "Relative lowering $=\\dfrac{2}{32}=0.0625$",
+       "By Raoult’s law this equals the mole fraction of the solute."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (M)",
+     "q": "The vapour pressure of a pure solvent is 550 mmHg and that of its solution is 510 mmHg. The relative lowering of vapour pressure (mole fraction of solute) is",
+     "o": [
+      "$0.727$",
+      "$0.927$",
+      "$0.145$",
+      "$0.0727$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Relative lowering of vapour pressure equals the mole fraction of the solute.",
+      "formula": "$\\dfrac{P_1^0-P_1}{P_1^0}=x_2$",
+      "steps": [
+       "Lowering $=550-510=40$ mmHg",
+       "Relative lowering $=\\dfrac{40}{550}=0.0727$",
+       "By Raoult’s law this equals the mole fraction of the solute."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (M)",
+     "q": "The vapour pressures of pure liquids A and B are 420 and 610 mmHg. The vapour pressure of an ideal solution in which the mole fraction of A is 0.4 is",
+     "o": [
+      "$1030\\ \\text{mmHg}$",
+      "$515\\ \\text{mmHg}$",
+      "$496\\ \\text{mmHg}$",
+      "$534\\ \\text{mmHg}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "In an ideal solution each liquid gives vapour in proportion to its mole fraction, and the two pressures add up.",
+      "formula": "$P=P_A^0x_A+P_B^0x_B$",
+      "steps": [
+       "$x_B=1-0.4=0.6$",
+       "$P_A=420\\times0.4=168$, $P_B=610\\times0.6=366$",
+       "$P=168+366=534$ mmHg"
+      ],
+      "trap": "Do not interchange the two mole fractions."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (E)",
+     "q": "0.1 mol of a non-volatile solute is dissolved in 16.2 g water (vapour pressure 24 mmHg). The vapour pressure of the solution is",
+     "o": [
+      "$26.67\\ \\text{mmHg}$",
+      "$2.4\\ \\text{mmHg}$",
+      "$43.2\\ \\text{mmHg}$",
+      "$21.6\\ \\text{mmHg}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Raoult's law: the vapour pressure of a solvent above a solution equals its mole fraction multiplied by the vapour pressure of the pure solvent. A non-volatile solute lowers the vapour pressure.",
+      "formula": "$P_1=P_1^0x_1$",
+      "steps": [
+       "Moles: solvent $0.9$, solute $0.1$",
+       "$x_1=\\dfrac{0.9}{1}=0.9$",
+       "$P_1=24\\times0.9=21.6$ mmHg"
+      ],
+      "trap": "The answer must be less than the vapour pressure of the pure solvent."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 02 May (M)",
+     "q": "2 g of a solute (M = 64) is dissolved in 50 g benzene (M = 78, vapour pressure 640 mmHg). The vapour pressure of the solution is",
+     "o": [
+      "$29.75\\ \\text{mmHg}$",
+      "$671.2\\ \\text{mmHg}$",
+      "$576\\ \\text{mmHg}$",
+      "$610.3\\ \\text{mmHg}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Raoult's law: the vapour pressure of a solvent above a solution equals its mole fraction multiplied by the vapour pressure of the pure solvent. A non-volatile solute lowers the vapour pressure.",
+      "formula": "$P_1=P_1^0x_1$",
+      "steps": [
+       "Moles: solvent $0.641$, solute $0.03125$",
+       "$x_1=\\dfrac{0.641}{0.6723}=0.9535$",
+       "$P_1=640\\times0.9535=610.3$ mmHg"
+      ],
+      "trap": "The answer must be less than the vapour pressure of the pure solvent."
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (M)",
+     "q": "The vapour pressure of a pure solvent is 640 mmHg and that of its solution is 590 mmHg. The relative lowering of vapour pressure (mole fraction of solute) is",
+     "o": [
+      "$0.156$",
+      "$0.922$",
+      "$0.0781$",
+      "$0.781$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Relative lowering of vapour pressure equals the mole fraction of the solute.",
+      "formula": "$\\dfrac{P_1^0-P_1}{P_1^0}=x_2$",
+      "steps": [
+       "Lowering $=640-590=50$ mmHg",
+       "Relative lowering $=\\dfrac{50}{640}=0.0781$",
+       "By Raoult’s law this equals the mole fraction of the solute."
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "MHT-CET 2021 · 22 Sep (M)",
      "q": "The vapour pressure of a solvent decreases by 2.5 mm Hg by adding a solute. What is the mole fraction of solute? (Vapour pressure of pure solvent is 250 mm Hg)",
      "o": [
+      "0.1",
       "0.01",
       "0.88",
-      "0.99",
-      "0.1"
+      "0.99"
      ],
-     "a": 0,
+     "a": 1,
      "exp": {
       "concept": "Relative lowering of vapour pressure equals the mole fraction of the solute.",
       "formula": "",
@@ -552,11 +1242,11 @@
      "q": "At a certain temperature the vapour pressures of pure A and B are 400 mmHg and 200 mmHg. The total vapour pressure of an ideal solution with mole fraction of A = 0.25 is",
      "o": [
       "300 mmHg",
-      "350 mmHg",
       "250 mmHg",
-      "600 mmHg"
+      "600 mmHg",
+      "350 mmHg"
      ],
-     "a": 2,
+     "a": 1,
      "exp": {
       "concept": "In an ideal solution of two volatile liquids each one gives vapour in proportion to its own mole fraction.",
       "formula": "$P=P_A^0x_A+P_B^0x_B$",
@@ -570,14 +1260,475 @@
     },
     {
      "tag": "Practice (CET pattern)",
-     "q": "The relative lowering of vapour pressure of a dilute solution of a non-volatile solute is equal to",
+     "q": "The vapour pressure of a pure solvent is 760 mmHg and that of its solution is 722 mmHg. The relative lowering of vapour pressure (mole fraction of solute) is",
      "o": [
-      "the molarity of the solution",
-      "the molality of the solution",
-      "the mole fraction of the solute",
-      "the mole fraction of the solvent"
+      "$0.95$",
+      "$0.5$",
+      "$0.05$",
+      "$0.1$"
      ],
      "a": 2,
+     "exp": {
+      "concept": "Relative lowering of vapour pressure equals the mole fraction of the solute.",
+      "formula": "$\\dfrac{P_1^0-P_1}{P_1^0}=x_2$",
+      "steps": [
+       "Lowering $=760-722=38$ mmHg",
+       "Relative lowering $=\\dfrac{38}{760}=0.05$",
+       "By Raoult’s law this equals the mole fraction of the solute."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The vapour pressure of a pure solvent is 400 mmHg and that of its solution is 380 mmHg. The relative lowering of vapour pressure (mole fraction of solute) is",
+     "o": [
+      "$0.95$",
+      "$0.05$",
+      "$0.1$",
+      "$0.5$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Relative lowering of vapour pressure equals the mole fraction of the solute.",
+      "formula": "$\\dfrac{P_1^0-P_1}{P_1^0}=x_2$",
+      "steps": [
+       "Lowering $=400-380=20$ mmHg",
+       "Relative lowering $=\\dfrac{20}{400}=0.05$",
+       "By Raoult’s law this equals the mole fraction of the solute."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The vapour pressure of a pure solvent is 250 mmHg and that of its solution is 240 mmHg. The relative lowering of vapour pressure (mole fraction of solute) is",
+     "o": [
+      "$0.96$",
+      "$0.04$",
+      "$0.4$",
+      "$0.08$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Relative lowering of vapour pressure equals the mole fraction of the solute.",
+      "formula": "$\\dfrac{P_1^0-P_1}{P_1^0}=x_2$",
+      "steps": [
+       "Lowering $=250-240=10$ mmHg",
+       "Relative lowering $=\\dfrac{10}{250}=0.04$",
+       "By Raoult’s law this equals the mole fraction of the solute."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The vapour pressure of a pure solvent is 120 mmHg and that of its solution is 117 mmHg. The relative lowering of vapour pressure (mole fraction of solute) is",
+     "o": [
+      "$0.025$",
+      "$0.975$",
+      "$0.05$",
+      "$0.25$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Relative lowering of vapour pressure equals the mole fraction of the solute.",
+      "formula": "$\\dfrac{P_1^0-P_1}{P_1^0}=x_2$",
+      "steps": [
+       "Lowering $=120-117=3$ mmHg",
+       "Relative lowering $=\\dfrac{3}{120}=0.025$",
+       "By Raoult’s law this equals the mole fraction of the solute."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The vapour pressure of a pure solvent is 500 mmHg and that of its solution is 460 mmHg. The relative lowering of vapour pressure (mole fraction of solute) is",
+     "o": [
+      "$0.16$",
+      "$0.92$",
+      "$0.08$",
+      "$0.8$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Relative lowering of vapour pressure equals the mole fraction of the solute.",
+      "formula": "$\\dfrac{P_1^0-P_1}{P_1^0}=x_2$",
+      "steps": [
+       "Lowering $=500-460=40$ mmHg",
+       "Relative lowering $=\\dfrac{40}{500}=0.08$",
+       "By Raoult’s law this equals the mole fraction of the solute."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The vapour pressure of a pure solvent is 80 mmHg and that of its solution is 76 mmHg. The relative lowering of vapour pressure (mole fraction of solute) is",
+     "o": [
+      "$0.95$",
+      "$0.1$",
+      "$0.5$",
+      "$0.05$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Relative lowering of vapour pressure equals the mole fraction of the solute.",
+      "formula": "$\\dfrac{P_1^0-P_1}{P_1^0}=x_2$",
+      "steps": [
+       "Lowering $=80-76=4$ mmHg",
+       "Relative lowering $=\\dfrac{4}{80}=0.05$",
+       "By Raoult’s law this equals the mole fraction of the solute."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "5 g of a non-volatile solute in 90 g water gives a relative lowering of vapour pressure of 0.01. The molar mass of the solute is",
+     "o": [
+      "$5.56\\ \\text{g mol}^{-1}$",
+      "$100\\ \\text{g mol}^{-1}$",
+      "$50\\ \\text{g mol}^{-1}$",
+      "$1000\\ \\text{g mol}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Relative lowering of vapour pressure equals the mole fraction of the solute.",
+      "formula": "$M_2=\\dfrac{W_2M_1}{W_1\\times\\text{relative lowering}}$",
+      "steps": [
+       "$W_2=5$ g, $W_1=90$ g, $M_1=18$",
+       "$M_2=\\dfrac{5\\times18}{90\\times0.01}=100\\ \\text{g mol}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "12 g of a non-volatile solute in 180 g water gives a relative lowering of vapour pressure of 0.02. The molar mass of the solute is",
+     "o": [
+      "$600\\ \\text{g mol}^{-1}$",
+      "$60\\ \\text{g mol}^{-1}$",
+      "$30\\ \\text{g mol}^{-1}$",
+      "$3.33\\ \\text{g mol}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Relative lowering of vapour pressure equals the mole fraction of the solute.",
+      "formula": "$M_2=\\dfrac{W_2M_1}{W_1\\times\\text{relative lowering}}$",
+      "steps": [
+       "$W_2=12$ g, $W_1=180$ g, $M_1=18$",
+       "$M_2=\\dfrac{12\\times18}{180\\times0.02}=60\\ \\text{g mol}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "9 g of a non-volatile solute in 162 g water gives a relative lowering of vapour pressure of 0.005. The molar mass of the solute is",
+     "o": [
+      "$2000\\ \\text{g mol}^{-1}$",
+      "$200\\ \\text{g mol}^{-1}$",
+      "$11.1\\ \\text{g mol}^{-1}$",
+      "$100\\ \\text{g mol}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Relative lowering of vapour pressure equals the mole fraction of the solute.",
+      "formula": "$M_2=\\dfrac{W_2M_1}{W_1\\times\\text{relative lowering}}$",
+      "steps": [
+       "$W_2=9$ g, $W_1=162$ g, $M_1=18$",
+       "$M_2=\\dfrac{9\\times18}{162\\times0.005}=200\\ \\text{g mol}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "3 g of a non-volatile solute in 50 g water gives a relative lowering of vapour pressure of 0.018. The molar mass of the solute is",
+     "o": [
+      "$30\\ \\text{g mol}^{-1}$",
+      "$3.33\\ \\text{g mol}^{-1}$",
+      "$60\\ \\text{g mol}^{-1}$",
+      "$600\\ \\text{g mol}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Relative lowering of vapour pressure equals the mole fraction of the solute.",
+      "formula": "$M_2=\\dfrac{W_2M_1}{W_1\\times\\text{relative lowering}}$",
+      "steps": [
+       "$W_2=3$ g, $W_1=50$ g, $M_1=18$",
+       "$M_2=\\dfrac{3\\times18}{50\\times0.018}=60\\ \\text{g mol}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The vapour pressures of pure liquids A and B are 300 and 500 mmHg. The vapour pressure of an ideal solution in which the mole fraction of A is 0.3 is",
+     "o": [
+      "$800\\ \\text{mmHg}$",
+      "$360\\ \\text{mmHg}$",
+      "$400\\ \\text{mmHg}$",
+      "$440\\ \\text{mmHg}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "In an ideal solution each liquid gives vapour in proportion to its mole fraction, and the two pressures add up.",
+      "formula": "$P=P_A^0x_A+P_B^0x_B$",
+      "steps": [
+       "$x_B=1-0.3=0.7$",
+       "$P_A=300\\times0.3=90$, $P_B=500\\times0.7=350$",
+       "$P=90+350=440$ mmHg"
+      ],
+      "trap": "Do not interchange the two mole fractions."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The vapour pressures of pure liquids A and B are 100 and 150 mmHg. The vapour pressure of an ideal solution in which the mole fraction of A is 0.5 is",
+     "o": [
+      "$125\\ \\text{mmHg}$",
+      "$187.5\\ \\text{mmHg}$",
+      "$250\\ \\text{mmHg}$",
+      "$62.5\\ \\text{mmHg}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "In an ideal solution each liquid gives vapour in proportion to its mole fraction, and the two pressures add up.",
+      "formula": "$P=P_A^0x_A+P_B^0x_B$",
+      "steps": [
+       "$x_B=1-0.5=0.5$",
+       "$P_A=100\\times0.5=50$, $P_B=150\\times0.5=75$",
+       "$P=50+75=125$ mmHg"
+      ],
+      "trap": "Do not interchange the two mole fractions."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The vapour pressures of pure liquids A and B are 640 and 200 mmHg. The vapour pressure of an ideal solution in which the mole fraction of A is 0.25 is",
+     "o": [
+      "$420\\ \\text{mmHg}$",
+      "$310\\ \\text{mmHg}$",
+      "$530\\ \\text{mmHg}$",
+      "$840\\ \\text{mmHg}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "In an ideal solution each liquid gives vapour in proportion to its mole fraction, and the two pressures add up.",
+      "formula": "$P=P_A^0x_A+P_B^0x_B$",
+      "steps": [
+       "$x_B=1-0.25=0.75$",
+       "$P_A=640\\times0.25=160$, $P_B=200\\times0.75=150$",
+       "$P=160+150=310$ mmHg"
+      ],
+      "trap": "Do not interchange the two mole fractions."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The vapour pressures of pure liquids A and B are 450 and 700 mmHg. The vapour pressure of an ideal solution in which the mole fraction of A is 0.4 is",
+     "o": [
+      "$550\\ \\text{mmHg}$",
+      "$600\\ \\text{mmHg}$",
+      "$1150\\ \\text{mmHg}$",
+      "$575\\ \\text{mmHg}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "In an ideal solution each liquid gives vapour in proportion to its mole fraction, and the two pressures add up.",
+      "formula": "$P=P_A^0x_A+P_B^0x_B$",
+      "steps": [
+       "$x_B=1-0.4=0.6$",
+       "$P_A=450\\times0.4=180$, $P_B=700\\times0.6=420$",
+       "$P=180+420=600$ mmHg"
+      ],
+      "trap": "Do not interchange the two mole fractions."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The vapour pressures of pure liquids A and B are 72 and 22 mmHg. The vapour pressure of an ideal solution in which the mole fraction of A is 0.6 is",
+     "o": [
+      "$42\\ \\text{mmHg}$",
+      "$47\\ \\text{mmHg}$",
+      "$52\\ \\text{mmHg}$",
+      "$94\\ \\text{mmHg}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "In an ideal solution each liquid gives vapour in proportion to its mole fraction, and the two pressures add up.",
+      "formula": "$P=P_A^0x_A+P_B^0x_B$",
+      "steps": [
+       "$x_B=1-0.6=0.4$",
+       "$P_A=72\\times0.6=43.2$, $P_B=22\\times0.4=8.8$",
+       "$P=43.2+8.8=52$ mmHg"
+      ],
+      "trap": "Do not interchange the two mole fractions."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The vapour pressures of pure liquids A and B are 55 and 95 mmHg. The vapour pressure of an ideal solution in which the mole fraction of A is 0.2 is",
+     "o": [
+      "$75\\ \\text{mmHg}$",
+      "$87\\ \\text{mmHg}$",
+      "$150\\ \\text{mmHg}$",
+      "$63\\ \\text{mmHg}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "In an ideal solution each liquid gives vapour in proportion to its mole fraction, and the two pressures add up.",
+      "formula": "$P=P_A^0x_A+P_B^0x_B$",
+      "steps": [
+       "$x_B=1-0.2=0.8$",
+       "$P_A=55\\times0.2=11$, $P_B=95\\times0.8=76$",
+       "$P=11+76=87$ mmHg"
+      ],
+      "trap": "Do not interchange the two mole fractions."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "18 g of a non-volatile solute (M = 180) is dissolved in 180 g water. If the vapour pressure of pure water is 24 mmHg, that of the solution is",
+     "o": [
+      "$0.2376\\ \\text{mmHg}$",
+      "$21.6\\ \\text{mmHg}$",
+      "$23.76\\ \\text{mmHg}$",
+      "$24.24\\ \\text{mmHg}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Raoult's law: the vapour pressure of a solvent above a solution equals its mole fraction multiplied by the vapour pressure of the pure solvent. A non-volatile solute lowers the vapour pressure.",
+      "formula": "$P_1=P_1^0x_1$",
+      "steps": [
+       "Moles: solvent $10$, solute $0.1$",
+       "$x_1=\\dfrac{10}{10.1}=0.9901$",
+       "$P_1=24\\times0.9901=23.76$ mmHg"
+      ],
+      "trap": "The answer must be less than the vapour pressure of the pure solvent."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "34.2 g of a non-volatile solute (M = 342) is dissolved in 90 g water. If the vapour pressure of pure water is 20 mmHg, that of the solution is",
+     "o": [
+      "$20.4\\ \\text{mmHg}$",
+      "$0.3922\\ \\text{mmHg}$",
+      "$19.61\\ \\text{mmHg}$",
+      "$18\\ \\text{mmHg}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Raoult's law: the vapour pressure of a solvent above a solution equals its mole fraction multiplied by the vapour pressure of the pure solvent. A non-volatile solute lowers the vapour pressure.",
+      "formula": "$P_1=P_1^0x_1$",
+      "steps": [
+       "Moles: solvent $5$, solute $0.1$",
+       "$x_1=\\dfrac{5}{5.1}=0.9804$",
+       "$P_1=20\\times0.9804=19.61$ mmHg"
+      ],
+      "trap": "The answer must be less than the vapour pressure of the pure solvent."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "6 g of a non-volatile solute (M = 60) is dissolved in 72 g water. If the vapour pressure of pure water is 30 mmHg, that of the solution is",
+     "o": [
+      "$30.75\\ \\text{mmHg}$",
+      "$27\\ \\text{mmHg}$",
+      "$0.7317\\ \\text{mmHg}$",
+      "$29.27\\ \\text{mmHg}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Raoult's law: the vapour pressure of a solvent above a solution equals its mole fraction multiplied by the vapour pressure of the pure solvent. A non-volatile solute lowers the vapour pressure.",
+      "formula": "$P_1=P_1^0x_1$",
+      "steps": [
+       "Moles: solvent $4$, solute $0.1$",
+       "$x_1=\\dfrac{4}{4.1}=0.9756$",
+       "$P_1=30\\times0.9756=29.27$ mmHg"
+      ],
+      "trap": "The answer must be less than the vapour pressure of the pure solvent."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which mixture shows a positive deviation from Raoult’s law?",
+     "o": [
+      "Benzene + toluene",
+      "Chloroform + acetone",
+      "n-Hexane + n-heptane",
+      "Ethanol + acetone"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Compare the new A–B attraction with the old A–A and B–B attractions. Weaker → molecules escape easily → positive deviation. Stronger → negative deviation. Equal → ideal.",
+      "formula": "",
+      "steps": [
+       "n-Hexane + n-heptane: similar molecules, nearly ideal.",
+       "Benzene + toluene: similar molecules, nearly ideal.",
+       "Chloroform + acetone: new H-bonds form, negative deviation.",
+       "Ethanol + acetone: acetone breaks the H-bonds of ethanol, positive deviation. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which mixture shows a positive deviation from Raoult’s law?",
+     "o": [
+      "Phenol + aniline",
+      "n-Hexane + n-heptane",
+      "Carbon disulphide + acetone",
+      "Benzene + toluene"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Compare the new A–B attraction with the old A–A and B–B attractions. Weaker → molecules escape easily → positive deviation. Stronger → negative deviation. Equal → ideal.",
+      "formula": "",
+      "steps": [
+       "Phenol + aniline: new H-bonds form, negative deviation.",
+       "Benzene + toluene: similar molecules, nearly ideal.",
+       "n-Hexane + n-heptane: similar molecules, nearly ideal.",
+       "Carbon disulphide + acetone: A–B forces are weaker, positive deviation. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2025 · 19 Apr (M)",
+     "q": "Which mixture obeys Raoult’s law nearly at all concentrations?",
+     "o": [
+      "Phenol + aniline",
+      "Ethanol + acetone",
+      "Chloroform + acetone",
+      "Benzene + toluene"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Compare the new A–B attraction with the old A–A and B–B attractions. Weaker → molecules escape easily → positive deviation. Stronger → negative deviation. Equal → ideal.",
+      "formula": "",
+      "steps": [
+       "Ethanol + acetone: H-bonds are broken, positive deviation.",
+       "Phenol + aniline: new H-bonds form, negative deviation.",
+       "Chloroform + acetone: new H-bonds form, negative deviation.",
+       "Benzene + toluene: similar molecules, nearly ideal. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The relative lowering of vapour pressure of a dilute solution of a non-volatile solute is equal to",
+     "o": [
+      "the mole fraction of the solute",
+      "the molality of the solution",
+      "the molarity of the solution",
+      "the mole fraction of the solvent"
+     ],
+     "a": 0,
      "exp": {
       "concept": "Raoult's law: the vapour pressure of a solvent above a solution equals its mole fraction multiplied by the vapour pressure of the pure solvent. A non-volatile solute lowers the vapour pressure.",
       "formula": "",
@@ -591,12 +1742,12 @@
      "tag": "Practice (CET pattern)",
      "q": "Which pair of liquids shows a negative deviation from Raoult’s law?",
      "o": [
-      "Benzene + toluene",
-      "Acetone + chloroform",
+      "Ethanol + cyclohexane",
       "Acetone + carbon disulfide",
-      "Ethanol + cyclohexane"
+      "Benzene + toluene",
+      "Acetone + chloroform"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "Compare the new A–B attraction with the old A–A and B–B attractions. Weaker → molecules escape easily → positive deviation. Stronger → negative deviation. Equal → ideal.",
       "formula": "",
@@ -638,12 +1789,12 @@
      "tag": "MHT-CET 2026 · 15 May (E)",
      "q": "Calculate the elevation in boiling point when 0.5 g glucose (M = 180) is dissolved in 20 g water. ($K_b=0.52$  K kg mol⁻¹)",
      "o": [
-      "$0.00722\\ \\text{K}$",
       "$0.0722\\ \\text{K}$",
       "$0.722\\ \\text{K}$",
-      "$0.267\\ \\text{K}$"
+      "$0.267\\ \\text{K}$",
+      "$0.00722\\ \\text{K}$"
      ],
-     "a": 1,
+     "a": 0,
      "exp": {
       "concept": "A non-volatile solute lowers the vapour pressure, so the solution must be heated more before it boils. The rise in boiling point is proportional to molality.",
       "formula": "$\\Delta T_b=K_b\\,m$",
@@ -659,17 +1810,18 @@
      "tag": "MHT-CET 2026 · 20 Apr (M)",
      "q": "The elevation in boiling point of a 0.45 m solution of a non-electrolyte is ($K_b=3.0$  K kg mol⁻¹)",
      "o": [
-      "$0.135\\ \\text{K}$",
       "$0.15\\ \\text{K}$",
+      "$13.5\\ \\text{K}$",
       "$1.35\\ \\text{K}$",
-      "$13.5\\ \\text{K}$"
+      "$0.135\\ \\text{K}$"
      ],
      "a": 2,
      "exp": {
       "concept": "A non-volatile solute lowers the vapour pressure, so the solution must be heated more before it boils. The rise in boiling point is proportional to molality.",
       "formula": "$\\Delta T_b=K_b\\,m$",
       "steps": [
-       "$\\Delta T_b=3.0\\times0.45=1.35$ K"
+       "Put in the values: $\\Delta T_b=3.0\\times0.45$",
+       "Work it out: $\\Delta T_b=1.35$ K"
       ],
       "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
      }
@@ -678,12 +1830,12 @@
      "tag": "MHT-CET 2026 · 14 May (E)",
      "q": "10.0 g of a non-volatile non-electrolyte in 0.2 kg benzene boils at 81.2 °C. Pure benzene boils at 80.1 °C and $K_b=2.53$  K kg mol⁻¹. The molar mass of the solute is",
      "o": [
-      "$172\\ \\text{g mol}^{-1}$",
-      "$11.5\\ \\text{g mol}^{-1}$",
       "$115\\ \\text{g mol}^{-1}$",
-      "$57.5\\ \\text{g mol}^{-1}$"
+      "$11.5\\ \\text{g mol}^{-1}$",
+      "$57.5\\ \\text{g mol}^{-1}$",
+      "$172\\ \\text{g mol}^{-1}$"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "A non-volatile solute lowers the vapour pressure, so the solution must be heated more before it boils. The rise in boiling point is proportional to molality.",
       "formula": "$M_2=\\dfrac{1000\\,K_b\\,W_2}{\\Delta T_b\\,W_1}$",
@@ -699,12 +1851,12 @@
      "tag": "MHT-CET 2026 · 17 Apr (M)",
      "q": "A solution of 4 g solute in 100 g solvent boils at 319.4 K. The pure solvent boils at 319 K. ($K_b=2.4$  K kg mol⁻¹) The molar mass of the solute is",
      "o": [
-      "$360\\ \\text{g mol}^{-1}$",
-      "$24\\ \\text{g mol}^{-1}$",
       "$240\\ \\text{g mol}^{-1}$",
-      "$120\\ \\text{g mol}^{-1}$"
+      "$120\\ \\text{g mol}^{-1}$",
+      "$360\\ \\text{g mol}^{-1}$",
+      "$24\\ \\text{g mol}^{-1}$"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "A non-volatile solute lowers the vapour pressure, so the solution must be heated more before it boils. The rise in boiling point is proportional to molality.",
       "formula": "$M_2=\\dfrac{1000\\,K_b\\,W_2}{\\Delta T_b\\,W_1}$",
@@ -721,9 +1873,9 @@
      "q": "50 g of solute X in 150 g of solvent Y boils at 357.27 K. If pure Y boils at 350.06 K and $K_b=2.77$  K kg mol⁻¹, the molar mass of X is about",
      "o": [
       "$12.8\\ \\text{g mol}^{-1}$",
-      "$64\\ \\text{g mol}^{-1}$",
+      "$192\\ \\text{g mol}^{-1}$",
       "$128\\ \\text{g mol}^{-1}$",
-      "$192\\ \\text{g mol}^{-1}$"
+      "$64\\ \\text{g mol}^{-1}$"
      ],
      "a": 2,
      "exp": {
@@ -741,12 +1893,12 @@
      "tag": "MHT-CET 2026 · 18 Apr (M)",
      "q": "A solution boils at 319.8 K and its pure solvent at 319.5 K. If $K_b=2.5$  K kg mol⁻¹, the molality of the solution is",
      "o": [
-      "$8.33\\ \\text{mol kg}^{-1}$",
       "$0.12\\ \\text{mol kg}^{-1}$",
       "$0.75\\ \\text{mol kg}^{-1}$",
-      "$1.2\\ \\text{mol kg}^{-1}$"
+      "$1.2\\ \\text{mol kg}^{-1}$",
+      "$8.33\\ \\text{mol kg}^{-1}$"
      ],
-     "a": 1,
+     "a": 0,
      "exp": {
       "concept": "A non-volatile solute lowers the vapour pressure, so the solution must be heated more before it boils. The rise in boiling point is proportional to molality.",
       "formula": "$\\Delta T_b=K_b\\,m$",
@@ -761,17 +1913,19 @@
      "tag": "MHT-CET 2026 · 19 Apr (M)",
      "q": "What molality of a non-electrolyte solution gives an elevation in boiling point of 0.70 K? ($K_b=2.44$  K kg mol⁻¹)",
      "o": [
-      "$3.49\\ \\text{mol kg}^{-1}$",
-      "$0.287\\ \\text{mol kg}^{-1}$",
       "$1.71\\ \\text{mol kg}^{-1}$",
-      "$2.87\\ \\text{mol kg}^{-1}$"
+      "$2.87\\ \\text{mol kg}^{-1}$",
+      "$3.49\\ \\text{mol kg}^{-1}$",
+      "$0.287\\ \\text{mol kg}^{-1}$"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "A non-volatile solute lowers the vapour pressure, so the solution must be heated more before it boils. The rise in boiling point is proportional to molality.",
       "formula": "$\\Delta T_b=K_b\\,m$",
       "steps": [
-       "$m=\\dfrac{\\Delta T_b}{K_b}=\\dfrac{0.7}{2.44}=0.287\\ \\text{mol kg}^{-1}$"
+       "Write the formula: $m=\\dfrac{\\Delta T_b}{K_b}$",
+       "Put in the values: $m=\\dfrac{0.7}{2.44}$",
+       "Work it out: $m=0.287\\ \\text{mol kg}^{-1}$"
       ],
       "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
      }
@@ -780,12 +1934,12 @@
      "tag": "MHT-CET 2026 · 16 Apr (E)",
      "q": "Ethyl acetate boils at 77 °C. A solution in it boils at 78 °C. ($K_b=2.77$  K kg mol⁻¹) The molality of the solution is",
      "o": [
+      "$0.722\\ \\text{mol kg}^{-1}$",
       "$3.61\\ \\text{mol kg}^{-1}$",
       "$0.361\\ \\text{mol kg}^{-1}$",
-      "$2.77\\ \\text{mol kg}^{-1}$",
-      "$0.722\\ \\text{mol kg}^{-1}$"
+      "$2.77\\ \\text{mol kg}^{-1}$"
      ],
-     "a": 1,
+     "a": 2,
      "exp": {
       "concept": "A non-volatile solute lowers the vapour pressure, so the solution must be heated more before it boils. The rise in boiling point is proportional to molality.",
       "formula": "$\\Delta T_b=K_b\\,m$",
@@ -800,17 +1954,18 @@
      "tag": "MHT-CET 2026 · 13 May (E)",
      "q": "What mass of a solute (M = 120) in 100 g of solvent raises the boiling point by 0.5 K? ($K_b=2$  K kg mol⁻¹)",
      "o": [
+      "$30\\ \\text{g}$",
       "$6\\ \\text{g}$",
       "$1.5\\ \\text{g}$",
-      "$3\\ \\text{g}$",
-      "$30\\ \\text{g}$"
+      "$3\\ \\text{g}$"
      ],
-     "a": 2,
+     "a": 3,
      "exp": {
       "concept": "A non-volatile solute lowers the vapour pressure, so the solution must be heated more before it boils. The rise in boiling point is proportional to molality.",
       "formula": "$W_2=\\dfrac{\\Delta T_b\\,M_2\\,W_1}{1000\\,K_b}$",
       "steps": [
-       "$W_2=\\dfrac{0.5\\times120\\times100}{1000\\times2}=3$ g"
+       "Put in the values: $W_2=\\dfrac{0.5\\times120\\times100}{1000\\times2}$",
+       "Work it out: $W_2=3$ g"
       ],
       "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
      }
@@ -819,12 +1974,12 @@
      "tag": "MHT-CET 2026 · 13 Apr (M)",
      "q": "2 g of a non-electrolyte in 50 g water raises the boiling point by 0.13 K. The molar mass of the solute is ($K_b=0.52$  K kg mol⁻¹)",
      "o": [
-      "$16\\ \\text{g mol}^{-1}$",
-      "$240\\ \\text{g mol}^{-1}$",
       "$160\\ \\text{g mol}^{-1}$",
-      "$80\\ \\text{g mol}^{-1}$"
+      "$16\\ \\text{g mol}^{-1}$",
+      "$80\\ \\text{g mol}^{-1}$",
+      "$240\\ \\text{g mol}^{-1}$"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "A non-volatile solute lowers the vapour pressure, so the solution must be heated more before it boils. The rise in boiling point is proportional to molality.",
       "formula": "$M_2=\\dfrac{1000\\,K_b\\,W_2}{\\Delta T_b\\,W_1}$",
@@ -839,12 +1994,12 @@
      "tag": "MHT-CET 2026 · 16 Apr (M)",
      "q": "The boiling point of a solution of 18 g glucose (M = 180) in 100 g water is ($K_b=0.5$  K kg mol⁻¹, water boils at 100 °C)",
      "o": [
-      "$100\\ ^\\circ\\text{C}$",
       "$100.5\\ ^\\circ\\text{C}$",
       "$105\\ ^\\circ\\text{C}$",
-      "$99.5\\ ^\\circ\\text{C}$"
+      "$99.5\\ ^\\circ\\text{C}$",
+      "$100\\ ^\\circ\\text{C}$"
      ],
-     "a": 1,
+     "a": 0,
      "exp": {
       "concept": "A non-volatile solute lowers the vapour pressure, so the solution must be heated more before it boils. The rise in boiling point is proportional to molality.",
       "formula": "$T_b=T_b^0+K_bm$",
@@ -860,12 +2015,12 @@
      "tag": "MHT-CET 2026 · 12 May (E)",
      "q": "2.93 g of solute (M = 32) is dissolved in 0.059 kg of a solvent of boiling point 61.2 °C. The boiling point of the solution is ($K_b=3.85$  K kg mol⁻¹)",
      "o": [
-      "$5.97\\ ^\\circ\\text{C}$",
       "$67.2\\ ^\\circ\\text{C}$",
-      "$63.2\\ ^\\circ\\text{C}$",
-      "$55.2\\ ^\\circ\\text{C}$"
+      "$5.97\\ ^\\circ\\text{C}$",
+      "$55.2\\ ^\\circ\\text{C}$",
+      "$63.2\\ ^\\circ\\text{C}$"
      ],
-     "a": 1,
+     "a": 0,
      "exp": {
       "concept": "A non-volatile solute lowers the vapour pressure, so the solution must be heated more before it boils. The rise in boiling point is proportional to molality.",
       "formula": "$T_b=T_b^0+K_bm$",
@@ -881,8 +2036,8 @@
      "tag": "MHT-CET 2026 · 15 Apr (M)",
      "q": "5 g urea (M = 60) in 100 g water has some boiling point. What mass of glucose (M = 180) in 120 g water gives the same boiling point?",
      "o": [
-      "$15\\ \\text{g}$",
       "$12\\ \\text{g}$",
+      "$15\\ \\text{g}$",
       "$18\\ \\text{g}$",
       "$6\\ \\text{g}$"
      ],
@@ -900,15 +2055,534 @@
      }
     },
     {
+     "tag": "MHT-CET 2025 · 21 Apr (M)",
+     "q": "The elevation in boiling point of a solution of a non-electrolyte is 0.2 K. If $K_b=0.52$ K kg mol⁻¹, its molality is",
+     "o": [
+      "$3.85\\ \\text{mol kg}^{-1}$",
+      "$0.385\\ \\text{mol kg}^{-1}$",
+      "$2.6\\ \\text{mol kg}^{-1}$",
+      "$0.104\\ \\text{mol kg}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "A non-volatile solute lowers the vapour pressure, so the solution must be heated more before it boils. The rise in boiling point is proportional to molality.",
+      "formula": "$\\Delta T_b=K_b\\,m$",
+      "steps": [
+       "Write the formula: $m=\\dfrac{\\Delta T_b}{K_b}$",
+       "Put in the values: $m=\\dfrac{0.2}{0.52}$",
+       "Work it out: $m=0.385\\ \\text{mol kg}^{-1}$"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (E)",
+     "q": "A 0.12 m solution boils at 319.8 K and the pure solvent at 319.5 K. The molal elevation constant is",
+     "o": [
+      "$0.036\\ \\text{K kg mol}^{-1}$",
+      "$0.4\\ \\text{K kg mol}^{-1}$",
+      "$1.25\\ \\text{K kg mol}^{-1}$",
+      "$2.5\\ \\text{K kg mol}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A non-volatile solute lowers the vapour pressure, so the solution must be heated more before it boils. The rise in boiling point is proportional to molality.",
+      "formula": "$\\Delta T_b=K_b\\,m$",
+      "steps": [
+       "Write the formula: $K_b=\\dfrac{\\Delta T_b}{m}$",
+       "Put in the values: $K_b=\\dfrac{0.3}{0.12}$",
+       "Work it out: $K_b=2.5\\ \\text{K kg mol}^{-1}$"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (E)",
+     "q": "The elevation in boiling point of a solution of a non-electrolyte is 0.5 K. If $K_b=2.4$ K kg mol⁻¹, its molality is",
+     "o": [
+      "$2.08\\ \\text{mol kg}^{-1}$",
+      "$0.208\\ \\text{mol kg}^{-1}$",
+      "$1.2\\ \\text{mol kg}^{-1}$",
+      "$4.8\\ \\text{mol kg}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "A non-volatile solute lowers the vapour pressure, so the solution must be heated more before it boils. The rise in boiling point is proportional to molality.",
+      "formula": "$\\Delta T_b=K_b\\,m$",
+      "steps": [
+       "Write the formula: $m=\\dfrac{\\Delta T_b}{K_b}$",
+       "Put in the values: $m=\\dfrac{0.5}{2.4}$",
+       "Work it out: $m=0.208\\ \\text{mol kg}^{-1}$"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 03 May (M)",
+     "q": "The elevation in boiling point of a solution of a non-electrolyte is 1.75 K. If $K_b=3.5$ K kg mol⁻¹, its molality is",
+     "o": [
+      "$2\\ \\text{mol kg}^{-1}$",
+      "$5\\ \\text{mol kg}^{-1}$",
+      "$0.5\\ \\text{mol kg}^{-1}$",
+      "$6.12\\ \\text{mol kg}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A non-volatile solute lowers the vapour pressure, so the solution must be heated more before it boils. The rise in boiling point is proportional to molality.",
+      "formula": "$\\Delta T_b=K_b\\,m$",
+      "steps": [
+       "Write the formula: $m=\\dfrac{\\Delta T_b}{K_b}$",
+       "Put in the values: $m=\\dfrac{1.75}{3.5}$",
+       "Work it out: $m=0.5\\ \\text{mol kg}^{-1}$"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (E)",
+     "q": "0.35 g of a non-volatile solute in 100 g solvent raises the boiling point by 0.01 K. If $K_b=0.5$ K kg mol⁻¹, the molar mass of the solute is",
+     "o": [
+      "$262\\ \\text{g mol}^{-1}$",
+      "$87.5\\ \\text{g mol}^{-1}$",
+      "$175\\ \\text{g mol}^{-1}$",
+      "$17.5\\ \\text{g mol}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A non-volatile solute lowers the vapour pressure, so the solution must be heated more before it boils. The rise in boiling point is proportional to molality.",
+      "formula": "$M_2=\\dfrac{1000\\,K_b\\,W_2}{\\Delta T_b\\,W_1}$",
+      "steps": [
+       "$W_2=0.35$ g, $W_1=100$ g",
+       "$M_2=\\dfrac{1000\\times0.5\\times0.35}{0.01\\times100}=175\\ \\text{g mol}^{-1}$"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 02 May (E)",
+     "q": "A solution of 5 g solute in 50 g solvent boils at 119.6 °C. The pure solvent boils at 118 °C and $K_b=3.2$ K kg mol⁻¹. The molar mass of the solute is",
+     "o": [
+      "$20\\ \\text{g mol}^{-1}$",
+      "$300\\ \\text{g mol}^{-1}$",
+      "$100\\ \\text{g mol}^{-1}$",
+      "$200\\ \\text{g mol}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A non-volatile solute lowers the vapour pressure, so the solution must be heated more before it boils. The rise in boiling point is proportional to molality.",
+      "formula": "$M_2=\\dfrac{1000\\,K_b\\,W_2}{\\Delta T_b\\,W_1}$",
+      "steps": [
+       "$\\Delta T_b=119.6-118=1.6$ K",
+       "$W_2=5$ g, $W_1=50$ g",
+       "$M_2=\\dfrac{1000\\times3.2\\times5}{1.6\\times50}=200\\ \\text{g mol}^{-1}$"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 03 May (E)",
+     "q": "The boiling point of a solution of 0.1 mol sugar in 200 g water is ($K_b=0.513$ °C kg mol⁻¹)",
+     "o": [
+      "$99.743\\ ^\\circ\\text{C}$",
+      "$100.05\\ ^\\circ\\text{C}$",
+      "$100.26\\ ^\\circ\\text{C}$",
+      "$100.51\\ ^\\circ\\text{C}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A non-volatile solute lowers the vapour pressure, so the solution must be heated more before it boils. The rise in boiling point is proportional to molality.",
+      "formula": "$T_b=T_b^0+K_bm$",
+      "steps": [
+       "$m=\\dfrac{0.1}{0.2}=0.5$",
+       "$\\Delta T_b=0.513\\times0.5=0.257$",
+       "$T_b=100+0.257=100.26\\,^\\circ$C"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (M)",
+     "q": "A 0.1 molal glucose solution boils at 100.16 °C. The boiling point of a 0.5 molal glucose solution is",
+     "o": [
+      "$100.3\\ ^\\circ\\text{C}$",
+      "$100.5\\ ^\\circ\\text{C}$",
+      "$100.8\\ ^\\circ\\text{C}$",
+      "$500.8\\ ^\\circ\\text{C}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A non-volatile solute lowers the vapour pressure, so the solution must be heated more before it boils. The rise in boiling point is proportional to molality.",
+      "formula": "$\\dfrac{\\Delta T_{b,2}}{\\Delta T_{b,1}}=\\dfrac{m_2}{m_1}$",
+      "steps": [
+       "$\\Delta T_{b,1}=0.16$ for 0.1 m",
+       "5 times the molality gives 5 times the elevation: $0.16\\times5=0.80$",
+       "$T_b=100+0.80=100.80\\,^\\circ$C"
+      ],
+      "trap": "Multiply the elevation by 5, not the boiling point."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (E)",
+     "q": "A glucose solution (18 g dm⁻³, M = 180) and a solution of A (6 g dm⁻³) boil at the same temperature. The molar mass of A is",
+     "o": [
+      "$30\\ \\text{g mol}^{-1}$",
+      "$540\\ \\text{g mol}^{-1}$",
+      "$60\\ \\text{g mol}^{-1}$",
+      "$180\\ \\text{g mol}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Colligative properties depend only on the number of solute particles, not on what the particles are.",
+      "formula": "$\\dfrac{W_A}{M_A}=\\dfrac{W_G}{M_G}$",
+      "steps": [
+       "Same boiling point means equal moles of particles in the same volume.",
+       "$\\dfrac{6}{M_A}=\\dfrac{18}{180}=0.1$",
+       "$M_A=60\\ \\text{g mol}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (E)",
+     "q": "The elevation in boiling point of a solution of a non-electrolyte is 7.15 K. If $K_b=2.75$ K kg mol⁻¹, its molality is",
+     "o": [
+      "$2.6\\ \\text{mol kg}^{-1}$",
+      "$26\\ \\text{mol kg}^{-1}$",
+      "$0.385\\ \\text{mol kg}^{-1}$",
+      "$19.7\\ \\text{mol kg}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A non-volatile solute lowers the vapour pressure, so the solution must be heated more before it boils. The rise in boiling point is proportional to molality.",
+      "formula": "$\\Delta T_b=K_b\\,m$",
+      "steps": [
+       "Write the formula: $m=\\dfrac{\\Delta T_b}{K_b}$",
+       "Put in the values: $m=\\dfrac{7.15}{2.75}$",
+       "Work it out: $m=2.6\\ \\text{mol kg}^{-1}$"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (M)",
+     "q": "5.6 g of a non-volatile solute in 50 g solvent raises the boiling point by 1.75 K. If $K_b=3$ K kg mol⁻¹, the molar mass of the solute is",
+     "o": [
+      "$288\\ \\text{g mol}^{-1}$",
+      "$96\\ \\text{g mol}^{-1}$",
+      "$192\\ \\text{g mol}^{-1}$",
+      "$19.2\\ \\text{g mol}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A non-volatile solute lowers the vapour pressure, so the solution must be heated more before it boils. The rise in boiling point is proportional to molality.",
+      "formula": "$M_2=\\dfrac{1000\\,K_b\\,W_2}{\\Delta T_b\\,W_1}$",
+      "steps": [
+       "$W_2=5.6$ g, $W_1=50$ g",
+       "$M_2=\\dfrac{1000\\times3\\times5.6}{1.75\\times50}=192\\ \\text{g mol}^{-1}$"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The elevation in boiling point of a solution of a non-electrolyte is 0.26 K. If $K_b=0.52$ K kg mol⁻¹, its molality is",
+     "o": [
+      "$0.135\\ \\text{mol kg}^{-1}$",
+      "$0.5\\ \\text{mol kg}^{-1}$",
+      "$2\\ \\text{mol kg}^{-1}$",
+      "$5\\ \\text{mol kg}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "A non-volatile solute lowers the vapour pressure, so the solution must be heated more before it boils. The rise in boiling point is proportional to molality.",
+      "formula": "$\\Delta T_b=K_b\\,m$",
+      "steps": [
+       "Write the formula: $m=\\dfrac{\\Delta T_b}{K_b}$",
+       "Put in the values: $m=\\dfrac{0.26}{0.52}$",
+       "Work it out: $m=0.5\\ \\text{mol kg}^{-1}$"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The elevation in boiling point of a solution of a non-electrolyte is 1.2 K. If $K_b=2.4$ K kg mol⁻¹, its molality is",
+     "o": [
+      "$2\\ \\text{mol kg}^{-1}$",
+      "$5\\ \\text{mol kg}^{-1}$",
+      "$0.5\\ \\text{mol kg}^{-1}$",
+      "$2.88\\ \\text{mol kg}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A non-volatile solute lowers the vapour pressure, so the solution must be heated more before it boils. The rise in boiling point is proportional to molality.",
+      "formula": "$\\Delta T_b=K_b\\,m$",
+      "steps": [
+       "Write the formula: $m=\\dfrac{\\Delta T_b}{K_b}$",
+       "Put in the values: $m=\\dfrac{1.2}{2.4}$",
+       "Work it out: $m=0.5\\ \\text{mol kg}^{-1}$"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The elevation in boiling point of a solution of a non-electrolyte is 0.9 K. If $K_b=3$ K kg mol⁻¹, its molality is",
+     "o": [
+      "$2.7\\ \\text{mol kg}^{-1}$",
+      "$0.3\\ \\text{mol kg}^{-1}$",
+      "$3.33\\ \\text{mol kg}^{-1}$",
+      "$3\\ \\text{mol kg}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "A non-volatile solute lowers the vapour pressure, so the solution must be heated more before it boils. The rise in boiling point is proportional to molality.",
+      "formula": "$\\Delta T_b=K_b\\,m$",
+      "steps": [
+       "Write the formula: $m=\\dfrac{\\Delta T_b}{K_b}$",
+       "Put in the values: $m=\\dfrac{0.9}{3}$",
+       "Work it out: $m=0.3\\ \\text{mol kg}^{-1}$"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The elevation in boiling point of a solution of a non-electrolyte is 0.35 K. If $K_b=0.5$ K kg mol⁻¹, its molality is",
+     "o": [
+      "$1.43\\ \\text{mol kg}^{-1}$",
+      "$0.7\\ \\text{mol kg}^{-1}$",
+      "$0.175\\ \\text{mol kg}^{-1}$",
+      "$7\\ \\text{mol kg}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "A non-volatile solute lowers the vapour pressure, so the solution must be heated more before it boils. The rise in boiling point is proportional to molality.",
+      "formula": "$\\Delta T_b=K_b\\,m$",
+      "steps": [
+       "Write the formula: $m=\\dfrac{\\Delta T_b}{K_b}$",
+       "Put in the values: $m=\\dfrac{0.35}{0.5}$",
+       "Work it out: $m=0.7\\ \\text{mol kg}^{-1}$"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "3 g of a non-volatile solute in 100 g solvent raises the boiling point by 0.26 K. If $K_b=0.52$ K kg mol⁻¹, the molar mass of the solute is",
+     "o": [
+      "$30\\ \\text{g mol}^{-1}$",
+      "$60\\ \\text{g mol}^{-1}$",
+      "$6\\ \\text{g mol}^{-1}$",
+      "$90\\ \\text{g mol}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "A non-volatile solute lowers the vapour pressure, so the solution must be heated more before it boils. The rise in boiling point is proportional to molality.",
+      "formula": "$M_2=\\dfrac{1000\\,K_b\\,W_2}{\\Delta T_b\\,W_1}$",
+      "steps": [
+       "$W_2=3$ g, $W_1=100$ g",
+       "$M_2=\\dfrac{1000\\times0.52\\times3}{0.26\\times100}=60\\ \\text{g mol}^{-1}$"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "1.8 g of a non-volatile solute in 45 g solvent raises the boiling point by 0.4 K. If $K_b=2$ K kg mol⁻¹, the molar mass of the solute is",
+     "o": [
+      "$100\\ \\text{g mol}^{-1}$",
+      "$20\\ \\text{g mol}^{-1}$",
+      "$200\\ \\text{g mol}^{-1}$",
+      "$300\\ \\text{g mol}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A non-volatile solute lowers the vapour pressure, so the solution must be heated more before it boils. The rise in boiling point is proportional to molality.",
+      "formula": "$M_2=\\dfrac{1000\\,K_b\\,W_2}{\\Delta T_b\\,W_1}$",
+      "steps": [
+       "$W_2=1.8$ g, $W_1=45$ g",
+       "$M_2=\\dfrac{1000\\times2\\times1.8}{0.4\\times45}=200\\ \\text{g mol}^{-1}$"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "6 g of a non-volatile solute in 200 g solvent raises the boiling point by 0.26 K. If $K_b=0.52$ K kg mol⁻¹, the molar mass of the solute is",
+     "o": [
+      "$60\\ \\text{g mol}^{-1}$",
+      "$30\\ \\text{g mol}^{-1}$",
+      "$6\\ \\text{g mol}^{-1}$",
+      "$90\\ \\text{g mol}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A non-volatile solute lowers the vapour pressure, so the solution must be heated more before it boils. The rise in boiling point is proportional to molality.",
+      "formula": "$M_2=\\dfrac{1000\\,K_b\\,W_2}{\\Delta T_b\\,W_1}$",
+      "steps": [
+       "$W_2=6$ g, $W_1=200$ g",
+       "$M_2=\\dfrac{1000\\times0.52\\times6}{0.26\\times200}=60\\ \\text{g mol}^{-1}$"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "2.5 g of a non-volatile solute in 50 g solvent raises the boiling point by 1.25 K. If $K_b=2.5$ K kg mol⁻¹, the molar mass of the solute is",
+     "o": [
+      "$150\\ \\text{g mol}^{-1}$",
+      "$100\\ \\text{g mol}^{-1}$",
+      "$10\\ \\text{g mol}^{-1}$",
+      "$50\\ \\text{g mol}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "A non-volatile solute lowers the vapour pressure, so the solution must be heated more before it boils. The rise in boiling point is proportional to molality.",
+      "formula": "$M_2=\\dfrac{1000\\,K_b\\,W_2}{\\Delta T_b\\,W_1}$",
+      "steps": [
+       "$W_2=2.5$ g, $W_1=50$ g",
+       "$M_2=\\dfrac{1000\\times2.5\\times2.5}{1.25\\times50}=100\\ \\text{g mol}^{-1}$"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A 1 m solution of a non-electrolyte has a boiling point elevation of 0.52 K. $K_b$ of the solvent is",
+     "o": [
+      "$0.26\\ \\text{K kg mol}^{-1}$",
+      "$1.92\\ \\text{K kg mol}^{-1}$",
+      "$1.04\\ \\text{K kg mol}^{-1}$",
+      "$0.52\\ \\text{K kg mol}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A non-volatile solute lowers the vapour pressure, so the solution must be heated more before it boils. The rise in boiling point is proportional to molality.",
+      "formula": "$\\Delta T_b=K_b\\,m$",
+      "steps": [
+       "Write the formula: $K_b=\\dfrac{\\Delta T_b}{m}$",
+       "Put in the values: $K_b=\\dfrac{0.52}{1}$",
+       "Work it out: $K_b=0.52\\ \\text{K kg mol}^{-1}$"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A 0.5 m solution of a non-electrolyte has a boiling point elevation of 1.5 K. $K_b$ of the solvent is",
+     "o": [
+      "$0.75\\ \\text{K kg mol}^{-1}$",
+      "$0.333\\ \\text{K kg mol}^{-1}$",
+      "$1.5\\ \\text{K kg mol}^{-1}$",
+      "$3\\ \\text{K kg mol}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A non-volatile solute lowers the vapour pressure, so the solution must be heated more before it boils. The rise in boiling point is proportional to molality.",
+      "formula": "$\\Delta T_b=K_b\\,m$",
+      "steps": [
+       "Write the formula: $K_b=\\dfrac{\\Delta T_b}{m}$",
+       "Put in the values: $K_b=\\dfrac{1.5}{0.5}$",
+       "Work it out: $K_b=3\\ \\text{K kg mol}^{-1}$"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A 0.3 m solution of a non-electrolyte has a boiling point elevation of 0.78 K. $K_b$ of the solvent is",
+     "o": [
+      "$2.6\\ \\text{K kg mol}^{-1}$",
+      "$0.234\\ \\text{K kg mol}^{-1}$",
+      "$1.3\\ \\text{K kg mol}^{-1}$",
+      "$0.385\\ \\text{K kg mol}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A non-volatile solute lowers the vapour pressure, so the solution must be heated more before it boils. The rise in boiling point is proportional to molality.",
+      "formula": "$\\Delta T_b=K_b\\,m$",
+      "steps": [
+       "Write the formula: $K_b=\\dfrac{\\Delta T_b}{m}$",
+       "Put in the values: $K_b=\\dfrac{0.78}{0.3}$",
+       "Work it out: $K_b=2.6\\ \\text{K kg mol}^{-1}$"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "12 g of urea (M = 60) is dissolved in 400 g water. The elevation in boiling point is ($K_b=0.52$ K kg mol⁻¹)",
+     "o": [
+      "$0.26\\ \\text{K}$",
+      "$0.026\\ \\text{K}$",
+      "$0.962\\ \\text{K}$",
+      "$2.6\\ \\text{K}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A non-volatile solute lowers the vapour pressure, so the solution must be heated more before it boils. The rise in boiling point is proportional to molality.",
+      "formula": "$\\Delta T_b=K_b\\,m$",
+      "steps": [
+       "Moles of solute $=\\dfrac{12}{60}=0.2$; solvent $=0.4$ kg",
+       "Molality $m=\\dfrac{0.2}{0.4}=0.5\\ \\text{mol kg}^{-1}$",
+       "$\\Delta T_b=0.52\\times0.5=0.26$ K"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "9 g of glucose (M = 180) is dissolved in 100 g water. The elevation in boiling point is ($K_b=0.52$ K kg mol⁻¹)",
+     "o": [
+      "$0.962\\ \\text{K}$",
+      "$0.026\\ \\text{K}$",
+      "$2.6\\ \\text{K}$",
+      "$0.26\\ \\text{K}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A non-volatile solute lowers the vapour pressure, so the solution must be heated more before it boils. The rise in boiling point is proportional to molality.",
+      "formula": "$\\Delta T_b=K_b\\,m$",
+      "steps": [
+       "Moles of solute $=\\dfrac{9}{180}=0.05$; solvent $=0.1$ kg",
+       "Molality $m=\\dfrac{0.05}{0.1}=0.5\\ \\text{mol kg}^{-1}$",
+       "$\\Delta T_b=0.52\\times0.5=0.26$ K"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "34.2 g of sucrose (M = 342) is dissolved in 500 g water. The elevation in boiling point is ($K_b=0.52$ K kg mol⁻¹)",
+     "o": [
+      "$0.0104\\ \\text{K}$",
+      "$1.04\\ \\text{K}$",
+      "$0.385\\ \\text{K}$",
+      "$0.104\\ \\text{K}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A non-volatile solute lowers the vapour pressure, so the solution must be heated more before it boils. The rise in boiling point is proportional to molality.",
+      "formula": "$\\Delta T_b=K_b\\,m$",
+      "steps": [
+       "Moles of solute $=\\dfrac{34.2}{342}=0.1$; solvent $=0.5$ kg",
+       "Molality $m=\\dfrac{0.1}{0.5}=0.2\\ \\text{mol kg}^{-1}$",
+       "$\\Delta T_b=0.52\\times0.2=0.104$ K"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
      "tag": "Practice (CET pattern)",
      "q": "0.25 mol of urea is dissolved in 500 g of water ($K_b = 0.52$ K kg mol<sup>−1</sup>). The elevation in boiling point is",
      "o": [
       "1.04 K",
-      "0.26 K",
       "0.13 K",
+      "0.26 K",
       "0.52 K"
      ],
-     "a": 1,
+     "a": 2,
      "exp": {
       "concept": "A non-volatile solute lowers the vapour pressure, so the solution must be heated more before it boils. The rise in boiling point is proportional to molality.",
       "formula": "",
@@ -950,12 +2624,12 @@
      "tag": "MHT-CET 2026 · 19 May (M)",
      "q": "0.6 g of a non-electrolyte in 30 g water freezes at −0.6 °C. The molar mass of the solute is ($K_f=1.8$  K kg mol⁻¹)",
      "o": [
-      "$30\\ \\text{g mol}^{-1}$",
       "$6\\ \\text{g mol}^{-1}$",
-      "$90\\ \\text{g mol}^{-1}$",
-      "$60\\ \\text{g mol}^{-1}$"
+      "$30\\ \\text{g mol}^{-1}$",
+      "$60\\ \\text{g mol}^{-1}$",
+      "$90\\ \\text{g mol}^{-1}$"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "A solute lowers the freezing point of the solvent. The depression is proportional to molality.",
       "formula": "$M_2=\\dfrac{1000\\,K_f\\,W_2}{\\Delta T_f\\,W_1}$",
@@ -970,12 +2644,12 @@
      "tag": "MHT-CET 2026 · 19 May (E)",
      "q": "0.643 g of a compound in 50 mL benzene (density 0.879 g mL⁻¹) lowers the freezing point from 5.51 °C to 5.03 °C. ($K_f=5.12$  K kg mol⁻¹) The molar mass of the compound is about",
      "o": [
-      "$234\\ \\text{g mol}^{-1}$",
-      "$78\\ \\text{g mol}^{-1}$",
       "$156\\ \\text{g mol}^{-1}$",
-      "$15.6\\ \\text{g mol}^{-1}$"
+      "$78\\ \\text{g mol}^{-1}$",
+      "$15.6\\ \\text{g mol}^{-1}$",
+      "$234\\ \\text{g mol}^{-1}$"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "A solute lowers the freezing point of the solvent. The depression is proportional to molality.",
       "formula": "$M_2=\\dfrac{1000\\,K_f\\,W_2}{\\Delta T_f\\,W_1}$",
@@ -991,17 +2665,19 @@
      "tag": "MHT-CET 2026 · 17 Apr (E)",
      "q": "A 0.3 m solution of a non-electrolyte lowers the freezing point by 0.48 K. The cryoscopic constant of the solvent is",
      "o": [
-      "$0.8\\ \\text{K kg mol}^{-1}$",
       "$1.6\\ \\text{K kg mol}^{-1}$",
       "$0.144\\ \\text{K kg mol}^{-1}$",
+      "$0.8\\ \\text{K kg mol}^{-1}$",
       "$0.625\\ \\text{K kg mol}^{-1}$"
      ],
-     "a": 1,
+     "a": 0,
      "exp": {
       "concept": "A solute lowers the freezing point of the solvent. The depression is proportional to molality.",
       "formula": "$\\Delta T_f=K_f\\,m$",
       "steps": [
-       "$K_f=\\dfrac{\\Delta T_f}{m}=\\dfrac{0.48}{0.3}=1.6\\ \\text{K kg mol}^{-1}$"
+       "Write the formula: $K_f=\\dfrac{\\Delta T_f}{m}$",
+       "Put in the values: $K_f=\\dfrac{0.48}{0.3}$",
+       "Work it out: $K_f=1.6\\ \\text{K kg mol}^{-1}$"
       ],
       "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
      }
@@ -1010,17 +2686,19 @@
      "tag": "MHT-CET 2026 · 15 Apr (E)",
      "q": "A 0.4 molal solution of a non-electrolyte lowers the freezing point by 2.4 K. The molal depression constant is",
      "o": [
-      "$0.96\\ \\text{K kg mol}^{-1}$",
-      "$6\\ \\text{K kg mol}^{-1}$",
+      "$0.167\\ \\text{K kg mol}^{-1}$",
       "$3\\ \\text{K kg mol}^{-1}$",
-      "$0.167\\ \\text{K kg mol}^{-1}$"
+      "$6\\ \\text{K kg mol}^{-1}$",
+      "$0.96\\ \\text{K kg mol}^{-1}$"
      ],
-     "a": 1,
+     "a": 2,
      "exp": {
       "concept": "A solute lowers the freezing point of the solvent. The depression is proportional to molality.",
       "formula": "$\\Delta T_f=K_f\\,m$",
       "steps": [
-       "$K_f=\\dfrac{\\Delta T_f}{m}=\\dfrac{2.4}{0.4}=6\\ \\text{K kg mol}^{-1}$"
+       "Write the formula: $K_f=\\dfrac{\\Delta T_f}{m}$",
+       "Put in the values: $K_f=\\dfrac{2.4}{0.4}$",
+       "Work it out: $K_f=6\\ \\text{K kg mol}^{-1}$"
       ],
       "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
      }
@@ -1031,10 +2709,10 @@
      "o": [
       "$0.093\\ ^\\circ\\text{C}$",
       "$-0.0372\\ ^\\circ\\text{C}$",
-      "$-0.93\\ ^\\circ\\text{C}$",
-      "$-0.093\\ ^\\circ\\text{C}$"
+      "$-0.093\\ ^\\circ\\text{C}$",
+      "$-0.93\\ ^\\circ\\text{C}$"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "A solute lowers the freezing point of the solvent. The depression is proportional to molality.",
       "formula": "$T_f=T_f^0-K_fm$",
@@ -1050,12 +2728,12 @@
      "tag": "MHT-CET 2026 · 19 Apr (E)",
      "q": "The freezing point of an aqueous electrolyte solution is −0.93 °C. If $i=1.25$ and $K_f=1.86$  K kg mol⁻¹, its molality is",
      "o": [
-      "$0.5\\ \\text{mol kg}^{-1}$",
-      "$0.4\\ \\text{mol kg}^{-1}$",
       "$0.25\\ \\text{mol kg}^{-1}$",
-      "$0.625\\ \\text{mol kg}^{-1}$"
+      "$0.5\\ \\text{mol kg}^{-1}$",
+      "$0.625\\ \\text{mol kg}^{-1}$",
+      "$0.4\\ \\text{mol kg}^{-1}$"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
       "formula": "$m=\\dfrac{\\Delta T_f}{i\\,K_f}$",
@@ -1071,12 +2749,12 @@
      "tag": "MHT-CET 2026 · 12 May (M)",
      "q": "What mass of KCl (M = 74.5, 90% dissociated) must be added to 100 g water to lower its freezing point by 0.3535 K? ($K_f=1.86$  K kg mol⁻¹)",
      "o": [
-      "$1.42\\ \\text{g}$",
       "$1.49\\ \\text{g}$",
       "$0.745\\ \\text{g}$",
+      "$1.42\\ \\text{g}$",
       "$0.708\\ \\text{g}$"
      ],
-     "a": 2,
+     "a": 1,
      "exp": {
       "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
       "formula": "$\\Delta T_f=\\dfrac{1000\\,i\\,K_fW_2}{M_2W_1}$",
@@ -1086,6 +2764,376 @@
        "$W_2=\\dfrac{2633.6}{3534}=0.745$ g"
       ],
       "trap": "Forgetting i gives 1.416 g."
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (E)",
+     "q": "A non-electrolyte solution lowers the freezing point of its solvent by 0.95 K. If $K_f=1.86$ K kg mol⁻¹, the molality is",
+     "o": [
+      "$0.511\\ \\text{mol kg}^{-1}$",
+      "$5.11\\ \\text{mol kg}^{-1}$",
+      "$1.77\\ \\text{mol kg}^{-1}$",
+      "$1.96\\ \\text{mol kg}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A solute lowers the freezing point of the solvent. The depression is proportional to molality.",
+      "formula": "$\\Delta T_f=K_f\\,m$",
+      "steps": [
+       "Write the formula: $m=\\dfrac{\\Delta T_f}{K_f}$",
+       "Put in the values: $m=\\dfrac{0.95}{1.86}$",
+       "Work it out: $m=0.511\\ \\text{mol kg}^{-1}$"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (E)",
+     "q": "A non-electrolyte solution lowers the freezing point of its solvent by 0.18 K. If $K_f=1.6$ K kg mol⁻¹, the molality is",
+     "o": [
+      "$0.112\\ \\text{mol kg}^{-1}$",
+      "$0.288\\ \\text{mol kg}^{-1}$",
+      "$1.12\\ \\text{mol kg}^{-1}$",
+      "$8.89\\ \\text{mol kg}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A solute lowers the freezing point of the solvent. The depression is proportional to molality.",
+      "formula": "$\\Delta T_f=K_f\\,m$",
+      "steps": [
+       "Write the formula: $m=\\dfrac{\\Delta T_f}{K_f}$",
+       "Put in the values: $m=\\dfrac{0.18}{1.6}$",
+       "Work it out: $m=0.112\\ \\text{mol kg}^{-1}$"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 02 May (M)",
+     "q": "A non-electrolyte solution lowers the freezing point of its solvent by 0.93 K. If $K_f=1.86$ K kg mol⁻¹, the molality is",
+     "o": [
+      "$2\\ \\text{mol kg}^{-1}$",
+      "$5\\ \\text{mol kg}^{-1}$",
+      "$0.5\\ \\text{mol kg}^{-1}$",
+      "$1.73\\ \\text{mol kg}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A solute lowers the freezing point of the solvent. The depression is proportional to molality.",
+      "formula": "$\\Delta T_f=K_f\\,m$",
+      "steps": [
+       "Write the formula: $m=\\dfrac{\\Delta T_f}{K_f}$",
+       "Put in the values: $m=\\dfrac{0.93}{1.86}$",
+       "Work it out: $m=0.5\\ \\text{mol kg}^{-1}$"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (M)",
+     "q": "1 g of a non-electrolyte in 100 g solvent lowers the freezing point by 0.2 K. If $K_f=1.2$ K kg mol⁻¹, the molar mass of the solute is",
+     "o": [
+      "$30\\ \\text{g mol}^{-1}$",
+      "$90\\ \\text{g mol}^{-1}$",
+      "$60\\ \\text{g mol}^{-1}$",
+      "$6\\ \\text{g mol}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A solute lowers the freezing point of the solvent. The depression is proportional to molality.",
+      "formula": "$M_2=\\dfrac{1000\\,K_f\\,W_2}{\\Delta T_f\\,W_1}$",
+      "steps": [
+       "$W_2=1$ g, $W_1=100$ g",
+       "$M_2=\\dfrac{1000\\times1.2\\times1}{0.2\\times100}=60\\ \\text{g mol}^{-1}$"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 03 May (M)",
+     "q": "1.5 g of a non-electrolyte in 90 g solvent lowers the freezing point by 0.25 K. If $K_f=1.2$ K kg mol⁻¹, the molar mass of the solute is",
+     "o": [
+      "$120\\ \\text{g mol}^{-1}$",
+      "$40\\ \\text{g mol}^{-1}$",
+      "$80\\ \\text{g mol}^{-1}$",
+      "$8\\ \\text{g mol}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A solute lowers the freezing point of the solvent. The depression is proportional to molality.",
+      "formula": "$M_2=\\dfrac{1000\\,K_f\\,W_2}{\\Delta T_f\\,W_1}$",
+      "steps": [
+       "$W_2=1.5$ g, $W_1=90$ g",
+       "$M_2=\\dfrac{1000\\times1.2\\times1.5}{0.25\\times90}=80\\ \\text{g mol}^{-1}$"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (M)",
+     "q": "2.5 g of a solute (M = 117) in 35 g solvent lowers the freezing point by 3 K. The cryoscopic constant is",
+     "o": [
+      "$2.46\\ \\text{K kg mol}^{-1}$",
+      "$9.83\\ \\text{K kg mol}^{-1}$",
+      "$4.91\\ \\text{K kg mol}^{-1}$",
+      "$0.491\\ \\text{K kg mol}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A solute lowers the freezing point of the solvent. The depression is proportional to molality.",
+      "formula": "$K_f=\\dfrac{\\Delta T_f\\,M_2W_1}{1000\\,W_2}$",
+      "steps": [
+       "$K_f=\\dfrac{3\\times117\\times35}{1000\\times2.5}$",
+       "$K_f=4.91\\ \\text{K kg mol}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (E)",
+     "q": "15 g of a non-electrolyte in 200 g solvent lowers the freezing point by 0.75 K. If $K_f=1.86$ K kg mol⁻¹, the molar mass of the solute is",
+     "o": [
+      "$18.6\\ \\text{g mol}^{-1}$",
+      "$186\\ \\text{g mol}^{-1}$",
+      "$93\\ \\text{g mol}^{-1}$",
+      "$279\\ \\text{g mol}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "A solute lowers the freezing point of the solvent. The depression is proportional to molality.",
+      "formula": "$M_2=\\dfrac{1000\\,K_f\\,W_2}{\\Delta T_f\\,W_1}$",
+      "steps": [
+       "$W_2=15$ g, $W_1=200$ g",
+       "$M_2=\\dfrac{1000\\times1.86\\times15}{0.75\\times200}=186\\ \\text{g mol}^{-1}$"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (M)",
+     "q": "4 g of a non-electrolyte (M = 126) is dissolved in 80 g water. The depression in freezing point is ($K_f=1.86$ K kg mol⁻¹)",
+     "o": [
+      "$0.213\\ \\text{K}$",
+      "$0.0738\\ \\text{K}$",
+      "$7.38\\ \\text{K}$",
+      "$0.738\\ \\text{K}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A solute lowers the freezing point of the solvent. The depression is proportional to molality.",
+      "formula": "$\\Delta T_f=K_f\\,m$",
+      "steps": [
+       "Moles of solute $=\\dfrac{4}{126}=0.0317$; solvent $=0.08$ kg",
+       "Molality $m=\\dfrac{0.0317}{0.08}=0.397\\ \\text{mol kg}^{-1}$",
+       "$\\Delta T_f=1.86\\times0.397=0.738$ K"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A non-electrolyte solution lowers the freezing point of its solvent by 0.372 K. If $K_f=1.86$ K kg mol⁻¹, the molality is",
+     "o": [
+      "$2\\ \\text{mol kg}^{-1}$",
+      "$5\\ \\text{mol kg}^{-1}$",
+      "$0.692\\ \\text{mol kg}^{-1}$",
+      "$0.2\\ \\text{mol kg}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A solute lowers the freezing point of the solvent. The depression is proportional to molality.",
+      "formula": "$\\Delta T_f=K_f\\,m$",
+      "steps": [
+       "Write the formula: $m=\\dfrac{\\Delta T_f}{K_f}$",
+       "Put in the values: $m=\\dfrac{0.372}{1.86}$",
+       "Work it out: $m=0.2\\ \\text{mol kg}^{-1}$"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A non-electrolyte solution lowers the freezing point of its solvent by 2.56 K. If $K_f=5.12$ K kg mol⁻¹, the molality is",
+     "o": [
+      "$0.5\\ \\text{mol kg}^{-1}$",
+      "$2\\ \\text{mol kg}^{-1}$",
+      "$13.1\\ \\text{mol kg}^{-1}$",
+      "$5\\ \\text{mol kg}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A solute lowers the freezing point of the solvent. The depression is proportional to molality.",
+      "formula": "$\\Delta T_f=K_f\\,m$",
+      "steps": [
+       "Write the formula: $m=\\dfrac{\\Delta T_f}{K_f}$",
+       "Put in the values: $m=\\dfrac{2.56}{5.12}$",
+       "Work it out: $m=0.5\\ \\text{mol kg}^{-1}$"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A non-electrolyte solution lowers the freezing point of its solvent by 0.6 K. If $K_f=1.5$ K kg mol⁻¹, the molality is",
+     "o": [
+      "$0.4\\ \\text{mol kg}^{-1}$",
+      "$2.5\\ \\text{mol kg}^{-1}$",
+      "$4\\ \\text{mol kg}^{-1}$",
+      "$0.9\\ \\text{mol kg}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A solute lowers the freezing point of the solvent. The depression is proportional to molality.",
+      "formula": "$\\Delta T_f=K_f\\,m$",
+      "steps": [
+       "Write the formula: $m=\\dfrac{\\Delta T_f}{K_f}$",
+       "Put in the values: $m=\\dfrac{0.6}{1.5}$",
+       "Work it out: $m=0.4\\ \\text{mol kg}^{-1}$"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "1.8 g of a non-electrolyte in 100 g solvent lowers the freezing point by 0.186 K. If $K_f=1.86$ K kg mol⁻¹, the molar mass of the solute is",
+     "o": [
+      "$180\\ \\text{g mol}^{-1}$",
+      "$90\\ \\text{g mol}^{-1}$",
+      "$270\\ \\text{g mol}^{-1}$",
+      "$18\\ \\text{g mol}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A solute lowers the freezing point of the solvent. The depression is proportional to molality.",
+      "formula": "$M_2=\\dfrac{1000\\,K_f\\,W_2}{\\Delta T_f\\,W_1}$",
+      "steps": [
+       "$W_2=1.8$ g, $W_1=100$ g",
+       "$M_2=\\dfrac{1000\\times1.86\\times1.8}{0.186\\times100}=180\\ \\text{g mol}^{-1}$"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "3.42 g of a non-electrolyte in 50 g solvent lowers the freezing point by 0.372 K. If $K_f=1.86$ K kg mol⁻¹, the molar mass of the solute is",
+     "o": [
+      "$513\\ \\text{g mol}^{-1}$",
+      "$342\\ \\text{g mol}^{-1}$",
+      "$34.2\\ \\text{g mol}^{-1}$",
+      "$171\\ \\text{g mol}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "A solute lowers the freezing point of the solvent. The depression is proportional to molality.",
+      "formula": "$M_2=\\dfrac{1000\\,K_f\\,W_2}{\\Delta T_f\\,W_1}$",
+      "steps": [
+       "$W_2=3.42$ g, $W_1=50$ g",
+       "$M_2=\\dfrac{1000\\times1.86\\times3.42}{0.372\\times50}=342\\ \\text{g mol}^{-1}$"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "1.28 g of a non-electrolyte in 50 g solvent lowers the freezing point by 1.024 K. If $K_f=5.12$ K kg mol⁻¹, the molar mass of the solute is",
+     "o": [
+      "$128\\ \\text{g mol}^{-1}$",
+      "$12.8\\ \\text{g mol}^{-1}$",
+      "$64\\ \\text{g mol}^{-1}$",
+      "$192\\ \\text{g mol}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A solute lowers the freezing point of the solvent. The depression is proportional to molality.",
+      "formula": "$M_2=\\dfrac{1000\\,K_f\\,W_2}{\\Delta T_f\\,W_1}$",
+      "steps": [
+       "$W_2=1.28$ g, $W_1=50$ g",
+       "$M_2=\\dfrac{1000\\times5.12\\times1.28}{1.02\\times50}=128\\ \\text{g mol}^{-1}$"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "4.5 g of a non-electrolyte in 150 g solvent lowers the freezing point by 0.93 K. If $K_f=1.86$ K kg mol⁻¹, the molar mass of the solute is",
+     "o": [
+      "$30\\ \\text{g mol}^{-1}$",
+      "$6\\ \\text{g mol}^{-1}$",
+      "$90\\ \\text{g mol}^{-1}$",
+      "$60\\ \\text{g mol}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A solute lowers the freezing point of the solvent. The depression is proportional to molality.",
+      "formula": "$M_2=\\dfrac{1000\\,K_f\\,W_2}{\\Delta T_f\\,W_1}$",
+      "steps": [
+       "$W_2=4.5$ g, $W_1=150$ g",
+       "$M_2=\\dfrac{1000\\times1.86\\times4.5}{0.93\\times150}=60\\ \\text{g mol}^{-1}$"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "9 g of glucose (M = 180) is dissolved in 250 g water. The depression in freezing point is ($K_f=1.86$ K kg mol⁻¹)",
+     "o": [
+      "$0.108\\ \\text{K}$",
+      "$3.72\\ \\text{K}$",
+      "$0.0372\\ \\text{K}$",
+      "$0.372\\ \\text{K}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A solute lowers the freezing point of the solvent. The depression is proportional to molality.",
+      "formula": "$\\Delta T_f=K_f\\,m$",
+      "steps": [
+       "Moles of solute $=\\dfrac{9}{180}=0.05$; solvent $=0.25$ kg",
+       "Molality $m=\\dfrac{0.05}{0.25}=0.2\\ \\text{mol kg}^{-1}$",
+       "$\\Delta T_f=1.86\\times0.2=0.372$ K"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "6 g of urea (M = 60) is dissolved in 500 g water. The depression in freezing point is ($K_f=1.86$ K kg mol⁻¹)",
+     "o": [
+      "$0.0372\\ \\text{K}$",
+      "$3.72\\ \\text{K}$",
+      "$0.372\\ \\text{K}$",
+      "$0.108\\ \\text{K}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A solute lowers the freezing point of the solvent. The depression is proportional to molality.",
+      "formula": "$\\Delta T_f=K_f\\,m$",
+      "steps": [
+       "Moles of solute $=\\dfrac{6}{60}=0.1$; solvent $=0.5$ kg",
+       "Molality $m=\\dfrac{0.1}{0.5}=0.2\\ \\text{mol kg}^{-1}$",
+       "$\\Delta T_f=1.86\\times0.2=0.372$ K"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "17.1 g of sucrose (M = 342) is dissolved in 200 g water. The depression in freezing point is ($K_f=1.86$ K kg mol⁻¹)",
+     "o": [
+      "$0.0465\\ \\text{K}$",
+      "$0.465\\ \\text{K}$",
+      "$0.134\\ \\text{K}$",
+      "$4.65\\ \\text{K}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "A solute lowers the freezing point of the solvent. The depression is proportional to molality.",
+      "formula": "$\\Delta T_f=K_f\\,m$",
+      "steps": [
+       "Moles of solute $=\\dfrac{17.1}{342}=0.05$; solvent $=0.2$ kg",
+       "Molality $m=\\dfrac{0.05}{0.2}=0.25\\ \\text{mol kg}^{-1}$",
+       "$\\Delta T_f=1.86\\times0.25=0.465$ K"
+      ],
+      "trap": "Molality uses the mass of the <b>solvent</b> in kilograms, not of the solution and not in grams."
      }
     }
    ]
@@ -1124,11 +3172,11 @@
      "q": "Which of the following pairs of solutions is isotonic at the same temperature?",
      "o": [
       "0.1 M NaCl and 0.1 M $\\ce{AlCl3}$",
-      "0.1 M urea and 0.1 M glucose",
       "0.1 M urea and 0.1 M NaCl",
-      "0.1 M glucose and 0.1 M $\\ce{CaCl2}$"
+      "0.1 M glucose and 0.1 M $\\ce{CaCl2}$",
+      "0.1 M urea and 0.1 M glucose"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "Isotonic solutions have equal osmotic pressure. At the same temperature this means equal molar concentration of particles.",
       "formula": "$\\pi=iMRT$",
@@ -1144,12 +3192,12 @@
      "tag": "MHT-CET 2026 · 20 May (M)",
      "q": "A glucose solution is isotonic with 0.1 M NaCl (completely dissociated) at the same temperature. The mass of glucose (M = 180) in 1 dm³ of the solution is",
      "o": [
-      "18 g",
-      "36 g",
       "9 g",
-      "54 g"
+      "18 g",
+      "54 g",
+      "36 g"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "Isotonic solutions have equal osmotic pressure. At the same temperature this means equal molar concentration of particles.",
       "formula": "$i_1M_1=i_2M_2$",
@@ -1167,8 +3215,8 @@
      "o": [
       "They have the same osmotic pressure",
       "Urea solution has the higher osmotic pressure",
-      "Sucrose solution has the higher osmotic pressure",
-      "Solvent flows from urea to sucrose solution"
+      "Solvent flows from urea to sucrose solution",
+      "Sucrose solution has the higher osmotic pressure"
      ],
      "a": 0,
      "exp": {
@@ -1186,12 +3234,12 @@
      "tag": "MHT-CET 2026 · 19 May (M)",
      "q": "Calculate the osmotic pressure of 3.42 g fructose (M = 180) in 1 dm³ solution at 400 K. ($R=0.082$)",
      "o": [
-      "$0.0623\\ \\text{atm}$",
       "$1.25\\ \\text{atm}$",
-      "$0.198\\ \\text{atm}$",
-      "$0.623\\ \\text{atm}$"
+      "$0.623\\ \\text{atm}$",
+      "$0.0623\\ \\text{atm}$",
+      "$0.198\\ \\text{atm}$"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "Osmotic pressure is the extra pressure needed to stop solvent flowing into the solution through a semipermeable membrane. It follows an equation like the gas equation. Always use kelvin.",
       "formula": "$\\pi=MRT$",
@@ -1206,12 +3254,12 @@
      "tag": "MHT-CET 2026 · 20 Apr (E)",
      "q": "The osmotic pressure of a 0.01 M solution of a non-electrolyte at 25 °C is ($R=0.0821$)",
      "o": [
-      "$0.0245\\ \\text{atm}$",
-      "$0.0205\\ \\text{atm}$",
       "$0.489\\ \\text{atm}$",
-      "$0.245\\ \\text{atm}$"
+      "$0.0245\\ \\text{atm}$",
+      "$0.245\\ \\text{atm}$",
+      "$0.0205\\ \\text{atm}$"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "Osmotic pressure is the extra pressure needed to stop solvent flowing into the solution through a semipermeable membrane. It follows an equation like the gas equation. Always use kelvin.",
       "formula": "$\\pi=MRT$",
@@ -1226,12 +3274,12 @@
      "tag": "MHT-CET 2026 · 16 Apr (E)",
      "q": "Calculate the osmotic pressure of a solution of 18 g glucose (M = 180) in 500 mL at 15 °C. ($R=0.0821$)",
      "o": [
-      "$9.46\\ \\text{atm}$",
+      "$4.73\\ \\text{atm}$",
       "$0.473\\ \\text{atm}$",
-      "$0.246\\ \\text{atm}$",
-      "$4.73\\ \\text{atm}$"
+      "$9.46\\ \\text{atm}$",
+      "$0.246\\ \\text{atm}$"
      ],
-     "a": 3,
+     "a": 0,
      "exp": {
       "concept": "Osmotic pressure is the extra pressure needed to stop solvent flowing into the solution through a semipermeable membrane. It follows an equation like the gas equation. Always use kelvin.",
       "formula": "$\\pi=MRT$",
@@ -1248,8 +3296,8 @@
      "q": "0.8 g of a solute in 0.3 dm³ solution has an osmotic pressure of 0.2 atm at 300 K. The molar mass of the solute is ($R=0.082$)",
      "o": [
       "$656\\ \\text{g mol}^{-1}$",
-      "$164\\ \\text{g mol}^{-1}$",
       "$32.8\\ \\text{g mol}^{-1}$",
+      "$164\\ \\text{g mol}^{-1}$",
       "$328\\ \\text{g mol}^{-1}$"
      ],
      "a": 3,
@@ -1257,7 +3305,8 @@
       "concept": "Osmotic pressure is the extra pressure needed to stop solvent flowing into the solution through a semipermeable membrane. It follows an equation like the gas equation. Always use kelvin.",
       "formula": "$M_2=\\dfrac{W_2RT}{\\pi V}$",
       "steps": [
-       "$M_2=\\dfrac{0.8\\times0.082\\times300}{0.2\\times0.3}=328\\ \\text{g mol}^{-1}$"
+       "Put in the values: $M_2=\\dfrac{0.8\\times0.082\\times300}{0.2\\times0.3}$",
+       "Work it out: $M_2=328\\ \\text{g mol}^{-1}$"
       ],
       "trap": "Temperature must be in kelvin and volume in dm³."
      }
@@ -1266,17 +3315,18 @@
      "tag": "MHT-CET 2026 · 18 Apr (E)",
      "q": "6 g of a non-electrolyte in 1 dm³ solution has an osmotic pressure of 2.4 atm at 300 K. Its molar mass is ($R=0.0821$)",
      "o": [
-      "$30.8\\ \\text{g mol}^{-1}$",
+      "$61.6\\ \\text{g mol}^{-1}$",
       "$123\\ \\text{g mol}^{-1}$",
       "$6.16\\ \\text{g mol}^{-1}$",
-      "$61.6\\ \\text{g mol}^{-1}$"
+      "$30.8\\ \\text{g mol}^{-1}$"
      ],
-     "a": 3,
+     "a": 0,
      "exp": {
       "concept": "Osmotic pressure is the extra pressure needed to stop solvent flowing into the solution through a semipermeable membrane. It follows an equation like the gas equation. Always use kelvin.",
       "formula": "$M_2=\\dfrac{W_2RT}{\\pi V}$",
       "steps": [
-       "$M_2=\\dfrac{6\\times0.0821\\times300}{2.4\\times1}=61.6\\ \\text{g mol}^{-1}$"
+       "Put in the values: $M_2=\\dfrac{6\\times0.0821\\times300}{2.4\\times1}$",
+       "Work it out: $M_2=61.6\\ \\text{g mol}^{-1}$"
       ],
       "trap": "Temperature must be in kelvin and volume in dm³."
      }
@@ -1285,17 +3335,18 @@
      "tag": "MHT-CET 2026 · 13 Apr (E)",
      "q": "The molarity of an aqueous solution with osmotic pressure 4.92 atm at 300 K is ($R=0.082$)",
      "o": [
+      "$0.4\\ \\text{M}$",
       "$0.02\\ \\text{M}$",
-      "$0.1\\ \\text{M}$",
       "$0.2\\ \\text{M}$",
-      "$0.4\\ \\text{M}$"
+      "$0.1\\ \\text{M}$"
      ],
      "a": 2,
      "exp": {
       "concept": "Osmotic pressure is the extra pressure needed to stop solvent flowing into the solution through a semipermeable membrane. It follows an equation like the gas equation. Always use kelvin.",
       "formula": "$M=\\dfrac{\\pi}{RT}$",
       "steps": [
-       "$M=\\dfrac{4.92}{0.082\\times300}=0.2$ M"
+       "Put in the values: $M=\\dfrac{4.92}{0.082\\times300}$",
+       "Work it out: $M=0.2$ M"
       ],
       "trap": "Temperature must be in kelvin and volume in dm³."
      }
@@ -1304,17 +3355,18 @@
      "tag": "MHT-CET 2026 · 20 Apr (M)",
      "q": "What mass of a solute (M = 328) in 0.3 dm³ solution gives an osmotic pressure of 0.1 atm at 300 K? ($R=0.082$)",
      "o": [
-      "$4\\ \\text{g}$",
       "$0.4\\ \\text{g}$",
       "$0.8\\ \\text{g}$",
+      "$4\\ \\text{g}$",
       "$0.2\\ \\text{g}$"
      ],
-     "a": 1,
+     "a": 0,
      "exp": {
       "concept": "Osmotic pressure is the extra pressure needed to stop solvent flowing into the solution through a semipermeable membrane. It follows an equation like the gas equation. Always use kelvin.",
       "formula": "$W_2=\\dfrac{\\pi VM_2}{RT}$",
       "steps": [
-       "$W_2=\\dfrac{0.1\\times0.3\\times328}{0.082\\times300}=0.4$ g"
+       "Put in the values: $W_2=\\dfrac{0.1\\times0.3\\times328}{0.082\\times300}$",
+       "Work it out: $W_2=0.4$ g"
       ],
       "trap": "Temperature must be in kelvin and volume in dm³."
      }
@@ -1323,17 +3375,18 @@
      "tag": "MHT-CET 2026 · 18 Apr (M)",
      "q": "40 g of a non-electrolyte (M = 180) gives a solution with osmotic pressure 2 atm at 300 K. The volume of the solution is ($R=0.0821$)",
      "o": [
+      "$5.47\\ \\text{dm}^3$",
       "$1.37\\ \\text{dm}^3$",
       "$2.74\\ \\text{dm}^3$",
-      "$0.912\\ \\text{dm}^3$",
-      "$5.47\\ \\text{dm}^3$"
+      "$0.912\\ \\text{dm}^3$"
      ],
-     "a": 1,
+     "a": 2,
      "exp": {
       "concept": "Osmotic pressure is the extra pressure needed to stop solvent flowing into the solution through a semipermeable membrane. It follows an equation like the gas equation. Always use kelvin.",
       "formula": "$V=\\dfrac{W_2RT}{M_2\\pi}$",
       "steps": [
-       "$V=\\dfrac{40\\times0.0821\\times300}{180\\times2}=2.74\\ \\text{dm}^3$"
+       "Put in the values: $V=\\dfrac{40\\times0.0821\\times300}{180\\times2}$",
+       "Work it out: $V=2.74\\ \\text{dm}^3$"
       ],
       "trap": "Temperature must be in kelvin and volume in dm³."
      }
@@ -1342,17 +3395,18 @@
      "tag": "MHT-CET 2026 · 12 May (M)",
      "q": "10 g of a solute (M = 180) in 0.4 dm³ solution has an osmotic pressure of 3.4 atm. The temperature is ($R=0.082$)",
      "o": [
+      "$299\\ \\text{K}$",
       "$25.5\\ \\text{K}$",
       "$324\\ \\text{K}$",
-      "$299\\ \\text{K}$",
       "$274\\ \\text{K}$"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "Osmotic pressure is the extra pressure needed to stop solvent flowing into the solution through a semipermeable membrane. It follows an equation like the gas equation. Always use kelvin.",
       "formula": "$T=\\dfrac{\\pi VM_2}{W_2R}$",
       "steps": [
-       "$T=\\dfrac{3.4\\times0.4\\times180}{10\\times0.082}=299$ K"
+       "Put in the values: $T=\\dfrac{3.4\\times0.4\\times180}{10\\times0.082}$",
+       "Work it out: $T=299$ K"
       ],
       "trap": "Temperature must be in kelvin and volume in dm³."
      }
@@ -1381,12 +3435,12 @@
      "tag": "MHT-CET 2026 · 19 May (E)",
      "q": "1 L of a glucose solution of osmotic pressure 1.5 atm is mixed with 2 L of another glucose solution of osmotic pressure 2.5 atm at the same temperature. The osmotic pressure of the mixture is",
      "o": [
-      "$2\\ \\text{atm}$",
       "$2.17\\ \\text{atm}$",
-      "$4\\ \\text{atm}$",
-      "$1.83\\ \\text{atm}$"
+      "$2\\ \\text{atm}$",
+      "$1.83\\ \\text{atm}$",
+      "$4\\ \\text{atm}$"
      ],
-     "a": 1,
+     "a": 0,
      "exp": {
       "concept": "Moles of solute add up when solutions are mixed. Since $\\pi V=nRT$, the products $\\pi V$ also add up.",
       "formula": "$\\pi=\\dfrac{\\pi_1V_1+\\pi_2V_2}{V_1+V_2}$",
@@ -1402,12 +3456,12 @@
      "tag": "MHT-CET 2026 · 12 May (E)",
      "q": "A 0.1 M solution of solute A is isotonic with a solution containing 1.5 g of solute B in 100 cm³. The molar mass of B is",
      "o": [
-      "$150\\ \\text{g mol}^{-1}$",
-      "$15\\ \\text{g mol}^{-1}$",
       "$300\\ \\text{g mol}^{-1}$",
-      "$75\\ \\text{g mol}^{-1}$"
+      "$15\\ \\text{g mol}^{-1}$",
+      "$75\\ \\text{g mol}^{-1}$",
+      "$150\\ \\text{g mol}^{-1}$"
      ],
-     "a": 0,
+     "a": 3,
      "exp": {
       "concept": "Isotonic solutions have equal osmotic pressure. At the same temperature this means equal molar concentration of particles.",
       "formula": "$M_A=M_B$",
@@ -1423,12 +3477,12 @@
      "tag": "MHT-CET 2026 · 14 May (M)",
      "q": "A 5% (w/v) solution of a non-volatile solute is isotonic with a urea solution (M = 60) of 10 g dm⁻³. The molar mass of the solute is",
      "o": [
-      "$150\\ \\text{g mol}^{-1}$",
-      "$30\\ \\text{g mol}^{-1}$",
       "$300\\ \\text{g mol}^{-1}$",
-      "$180\\ \\text{g mol}^{-1}$"
+      "$150\\ \\text{g mol}^{-1}$",
+      "$180\\ \\text{g mol}^{-1}$",
+      "$30\\ \\text{g mol}^{-1}$"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "Isotonic solutions have equal osmotic pressure. At the same temperature this means equal molar concentration of particles.",
       "formula": "$\\dfrac{W_A}{M_A}=\\dfrac{W_B}{M_B}$ (per dm³)",
@@ -1444,12 +3498,12 @@
      "tag": "MHT-CET 2026 · 15 Apr (E)",
      "q": "Which of the following colligative properties is useful to determine the molar masses of proteins, polymers or colloids, with the greatest precision?",
      "o": [
+      "Osmotic pressure",
       "Elevation in boiling point",
       "Relative lowering of vapour pressure",
-      "Depression in freezing point",
-      "Osmotic pressure"
+      "Depression in freezing point"
      ],
-     "a": 3,
+     "a": 0,
      "exp": {
       "concept": "Osmotic pressure is the extra pressure needed to stop solvent flowing into the solution through a semipermeable membrane. It follows an equation like the gas equation. Always use kelvin.",
       "formula": "",
@@ -1461,15 +3515,436 @@
      }
     },
     {
+     "tag": "MHT-CET 2025 · 20 Apr (M)",
+     "q": "A solution contains 0.03 mol of a non-electrolyte in 0.1 dm³ at 300 K. Its osmotic pressure is ($R=0.082$)",
+     "o": [
+      "$0.664\\ \\text{atm}$",
+      "$14.8\\ \\text{atm}$",
+      "$7.38\\ \\text{atm}$",
+      "$0.738\\ \\text{atm}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Osmotic pressure is the extra pressure needed to stop solvent flowing into the solution through a semipermeable membrane. It follows an equation like the gas equation. Always use kelvin.",
+      "formula": "$\\pi=MRT$",
+      "steps": [
+       "Molarity $=\\dfrac{0.03}{0.1}=0.3$ M",
+       "$\\pi=0.3\\times0.082\\times300=7.38$ atm"
+      ],
+      "trap": "Temperature must be in kelvin and volume in dm³."
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (E)",
+     "q": "The osmotic pressure of a non-electrolyte solution is 12 atm at 300 K. Its concentration is ($R=0.0821$)",
+     "o": [
+      "$0.974\\ \\text{M}$",
+      "$0.0487\\ \\text{M}$",
+      "$0.244\\ \\text{M}$",
+      "$0.487\\ \\text{M}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Osmotic pressure is the extra pressure needed to stop solvent flowing into the solution through a semipermeable membrane. It follows an equation like the gas equation. Always use kelvin.",
+      "formula": "$M=\\dfrac{\\pi}{RT}$",
+      "steps": [
+       "Put in the values: $M=\\dfrac{12}{0.0821\\times300}$",
+       "Work it out: $M=0.487$ M"
+      ],
+      "trap": "Temperature must be in kelvin and volume in dm³."
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (M)",
+     "q": "The osmotic pressure of 0.05 M sucrose is 1.5 atm at what temperature? ($R=0.0821$)",
+     "o": [
+      "$92.4\\ \\text{K}$",
+      "$298\\ \\text{K}$",
+      "$365\\ \\text{K}$",
+      "$300\\ \\text{K}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Osmotic pressure is the extra pressure needed to stop solvent flowing into the solution through a semipermeable membrane. It follows an equation like the gas equation. Always use kelvin.",
+      "formula": "$T=\\dfrac{\\pi}{MR}$",
+      "steps": [
+       "$T=\\dfrac{1.5}{0.05\\times0.0821}$",
+       "$T=365$ K"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (M)",
+     "q": "3 g of a solute (M = 60) is present in 2 dm³ solution at 300 K. The osmotic pressure is ($R=0.0821$)",
+     "o": [
+      "$0.616\\ \\text{atm}$",
+      "$0.0554\\ \\text{atm}$",
+      "$1.23\\ \\text{atm}$",
+      "$0.0616\\ \\text{atm}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Osmotic pressure is the extra pressure needed to stop solvent flowing into the solution through a semipermeable membrane. It follows an equation like the gas equation. Always use kelvin.",
+      "formula": "$\\pi=MRT$",
+      "steps": [
+       "Molarity $=\\dfrac{W_2}{M_2V}=\\dfrac{3}{60\\times2}=0.025$ M",
+       "$\\pi=0.025\\times0.0821\\times300=0.616$ atm"
+      ],
+      "trap": "Temperature must be in kelvin and volume in dm³."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (E)",
+     "q": "0.4 g of a non-volatile solute in 0.3 dm³ solution has an osmotic pressure of 0.2 atm at 300 K. Its molar mass is ($R=0.0821$)",
+     "o": [
+      "$82.1\\ \\text{g mol}^{-1}$",
+      "$16.4\\ \\text{g mol}^{-1}$",
+      "$328\\ \\text{g mol}^{-1}$",
+      "$164\\ \\text{g mol}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Osmotic pressure is the extra pressure needed to stop solvent flowing into the solution through a semipermeable membrane. It follows an equation like the gas equation. Always use kelvin.",
+      "formula": "$M_2=\\dfrac{W_2RT}{\\pi V}$",
+      "steps": [
+       "Put in the values: $M_2=\\dfrac{0.4\\times0.0821\\times300}{0.2\\times0.3}$",
+       "Work it out: $M_2=164\\ \\text{g mol}^{-1}$"
+      ],
+      "trap": "Temperature must be in kelvin and volume in dm³."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (M)",
+     "q": "0.8 g of a non-volatile solute in 0.3 dm³ solution has an osmotic pressure of 0.2 atm at 300 K. Its molar mass is ($R=0.082$)",
+     "o": [
+      "$328\\ \\text{g mol}^{-1}$",
+      "$164\\ \\text{g mol}^{-1}$",
+      "$656\\ \\text{g mol}^{-1}$",
+      "$32.8\\ \\text{g mol}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Osmotic pressure is the extra pressure needed to stop solvent flowing into the solution through a semipermeable membrane. It follows an equation like the gas equation. Always use kelvin.",
+      "formula": "$M_2=\\dfrac{W_2RT}{\\pi V}$",
+      "steps": [
+       "Put in the values: $M_2=\\dfrac{0.8\\times0.082\\times300}{0.2\\times0.3}$",
+       "Work it out: $M_2=328\\ \\text{g mol}^{-1}$"
+      ],
+      "trap": "Temperature must be in kelvin and volume in dm³."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (E)",
+     "q": "1 g of a non-volatile solute in 0.3 dm³ solution has an osmotic pressure of 0.2 atm at 300 K. Its molar mass is ($R=0.082$)",
+     "o": [
+      "$410\\ \\text{g mol}^{-1}$",
+      "$820\\ \\text{g mol}^{-1}$",
+      "$41\\ \\text{g mol}^{-1}$",
+      "$205\\ \\text{g mol}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Osmotic pressure is the extra pressure needed to stop solvent flowing into the solution through a semipermeable membrane. It follows an equation like the gas equation. Always use kelvin.",
+      "formula": "$M_2=\\dfrac{W_2RT}{\\pi V}$",
+      "steps": [
+       "Put in the values: $M_2=\\dfrac{1\\times0.082\\times300}{0.2\\times0.3}$",
+       "Work it out: $M_2=410\\ \\text{g mol}^{-1}$"
+      ],
+      "trap": "Temperature must be in kelvin and volume in dm³."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (E)",
+     "q": "4 g of a non-volatile solute in 1 dm³ solution has an osmotic pressure of 2 atm at 300 K. Its molar mass is ($R=0.082$)",
+     "o": [
+      "$98.4\\ \\text{g mol}^{-1}$",
+      "$4.92\\ \\text{g mol}^{-1}$",
+      "$24.6\\ \\text{g mol}^{-1}$",
+      "$49.2\\ \\text{g mol}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Osmotic pressure is the extra pressure needed to stop solvent flowing into the solution through a semipermeable membrane. It follows an equation like the gas equation. Always use kelvin.",
+      "formula": "$M_2=\\dfrac{W_2RT}{\\pi V}$",
+      "steps": [
+       "Put in the values: $M_2=\\dfrac{4\\times0.082\\times300}{2\\times1}$",
+       "Work it out: $M_2=49.2\\ \\text{g mol}^{-1}$"
+      ],
+      "trap": "Temperature must be in kelvin and volume in dm³."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 03 May (E)",
+     "q": "What mass of a solute (M = 58) in 2.5 dm³ solution gives an osmotic pressure of 0.245 atm at 300 K? ($R=0.0821$)",
+     "o": [
+      "$14.4\\ \\text{g}$",
+      "$2.88\\ \\text{g}$",
+      "$1.44\\ \\text{g}$",
+      "$0.721\\ \\text{g}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Osmotic pressure is the extra pressure needed to stop solvent flowing into the solution through a semipermeable membrane. It follows an equation like the gas equation. Always use kelvin.",
+      "formula": "$W_2=\\dfrac{\\pi VM_2}{RT}$",
+      "steps": [
+       "Put in the values: $W_2=\\dfrac{0.245\\times2.5\\times58}{0.0821\\times300}$",
+       "Work it out: $W_2=1.44$ g"
+      ],
+      "trap": "Temperature must be in kelvin and volume in dm³."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 03 May (M)",
+     "q": "Solution X has 6 g urea (M = 60) per litre and solution Y has 17.12 g sucrose (M = 342) per litre. Which statement is correct at the same temperature?",
+     "o": [
+      "X and Y are isotonic",
+      "Y has a higher osmotic pressure than X",
+      "X has a higher osmotic pressure than Y",
+      "Neither has an osmotic pressure"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Isotonic solutions have equal osmotic pressure. At the same temperature this means equal molar concentration of particles.",
+      "formula": "$\\pi=MRT$",
+      "steps": [
+       "X: $\\dfrac{6}{60}=0.1$ M",
+       "Y: $\\dfrac{17.12}{342}=0.05$ M",
+       "X has twice the concentration, so its osmotic pressure is twice."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The osmotic pressure of a 0.2 M solution of a non-electrolyte at 300 K is ($R=0.0821$)",
+     "o": [
+      "$9.85\\ \\text{atm}$",
+      "$0.443\\ \\text{atm}$",
+      "$0.493\\ \\text{atm}$",
+      "$4.93\\ \\text{atm}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Osmotic pressure is the extra pressure needed to stop solvent flowing into the solution through a semipermeable membrane. It follows an equation like the gas equation. Always use kelvin.",
+      "formula": "$\\pi=MRT$",
+      "steps": [
+       "Put in the values: $\\pi=0.2\\times0.0821\\times300$",
+       "Work it out: $\\pi=4.93$ atm"
+      ],
+      "trap": "Temperature must be in kelvin and volume in dm³."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The osmotic pressure of a 0.05 M solution of a non-electrolyte at 298 K is ($R=0.0821$)",
+     "o": [
+      "$0.103\\ \\text{atm}$",
+      "$1.22\\ \\text{atm}$",
+      "$2.45\\ \\text{atm}$",
+      "$0.122\\ \\text{atm}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Osmotic pressure is the extra pressure needed to stop solvent flowing into the solution through a semipermeable membrane. It follows an equation like the gas equation. Always use kelvin.",
+      "formula": "$\\pi=MRT$",
+      "steps": [
+       "Put in the values: $\\pi=0.05\\times0.0821\\times298$",
+       "Work it out: $\\pi=1.22$ atm"
+      ],
+      "trap": "Temperature must be in kelvin and volume in dm³."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The osmotic pressure of a 0.5 M solution of a non-electrolyte at 310 K is ($R=0.0821$)",
+     "o": [
+      "$12.7\\ \\text{atm}$",
+      "$25.5\\ \\text{atm}$",
+      "$1.52\\ \\text{atm}$",
+      "$1.27\\ \\text{atm}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Osmotic pressure is the extra pressure needed to stop solvent flowing into the solution through a semipermeable membrane. It follows an equation like the gas equation. Always use kelvin.",
+      "formula": "$\\pi=MRT$",
+      "steps": [
+       "Put in the values: $\\pi=0.5\\times0.0821\\times310$",
+       "Work it out: $\\pi=12.7$ atm"
+      ],
+      "trap": "Temperature must be in kelvin and volume in dm³."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The osmotic pressure of a 0.15 M solution of a non-electrolyte at 293 K is ($R=0.0821$)",
+     "o": [
+      "$7.22\\ \\text{atm}$",
+      "$3.61\\ \\text{atm}$",
+      "$0.246\\ \\text{atm}$",
+      "$0.361\\ \\text{atm}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Osmotic pressure is the extra pressure needed to stop solvent flowing into the solution through a semipermeable membrane. It follows an equation like the gas equation. Always use kelvin.",
+      "formula": "$\\pi=MRT$",
+      "steps": [
+       "Put in the values: $\\pi=0.15\\times0.0821\\times293$",
+       "Work it out: $\\pi=3.61$ atm"
+      ],
+      "trap": "Temperature must be in kelvin and volume in dm³."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "3 g of a non-volatile solute in 0.5 dm³ solution has an osmotic pressure of 2.46 atm at 300 K. Its molar mass is ($R=0.082$)",
+     "o": [
+      "$120\\ \\text{g mol}^{-1}$",
+      "$30\\ \\text{g mol}^{-1}$",
+      "$6\\ \\text{g mol}^{-1}$",
+      "$60\\ \\text{g mol}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Osmotic pressure is the extra pressure needed to stop solvent flowing into the solution through a semipermeable membrane. It follows an equation like the gas equation. Always use kelvin.",
+      "formula": "$M_2=\\dfrac{W_2RT}{\\pi V}$",
+      "steps": [
+       "Put in the values: $M_2=\\dfrac{3\\times0.082\\times300}{2.46\\times0.5}$",
+       "Work it out: $M_2=60\\ \\text{g mol}^{-1}$"
+      ],
+      "trap": "Temperature must be in kelvin and volume in dm³."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "5 g of a non-volatile solute in 1 dm³ solution has an osmotic pressure of 0.82 atm at 300 K. Its molar mass is ($R=0.082$)",
+     "o": [
+      "$300\\ \\text{g mol}^{-1}$",
+      "$75\\ \\text{g mol}^{-1}$",
+      "$15\\ \\text{g mol}^{-1}$",
+      "$150\\ \\text{g mol}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Osmotic pressure is the extra pressure needed to stop solvent flowing into the solution through a semipermeable membrane. It follows an equation like the gas equation. Always use kelvin.",
+      "formula": "$M_2=\\dfrac{W_2RT}{\\pi V}$",
+      "steps": [
+       "Put in the values: $M_2=\\dfrac{5\\times0.082\\times300}{0.82\\times1}$",
+       "Work it out: $M_2=150\\ \\text{g mol}^{-1}$"
+      ],
+      "trap": "Temperature must be in kelvin and volume in dm³."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "2 g of a non-volatile solute in 0.25 dm³ solution has an osmotic pressure of 1.2 atm at 298 K. Its molar mass is ($R=0.0821$)",
+     "o": [
+      "$326\\ \\text{g mol}^{-1}$",
+      "$81.6\\ \\text{g mol}^{-1}$",
+      "$163\\ \\text{g mol}^{-1}$",
+      "$16.3\\ \\text{g mol}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Osmotic pressure is the extra pressure needed to stop solvent flowing into the solution through a semipermeable membrane. It follows an equation like the gas equation. Always use kelvin.",
+      "formula": "$M_2=\\dfrac{W_2RT}{\\pi V}$",
+      "steps": [
+       "Put in the values: $M_2=\\dfrac{2\\times0.0821\\times298}{1.2\\times0.25}$",
+       "Work it out: $M_2=163\\ \\text{g mol}^{-1}$"
+      ],
+      "trap": "Temperature must be in kelvin and volume in dm³."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "10 g of a non-volatile solute in 2 dm³ solution has an osmotic pressure of 0.7 atm at 298 K. Its molar mass is ($R=0.0821$)",
+     "o": [
+      "$87.4\\ \\text{g mol}^{-1}$",
+      "$17.5\\ \\text{g mol}^{-1}$",
+      "$350\\ \\text{g mol}^{-1}$",
+      "$175\\ \\text{g mol}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Osmotic pressure is the extra pressure needed to stop solvent flowing into the solution through a semipermeable membrane. It follows an equation like the gas equation. Always use kelvin.",
+      "formula": "$M_2=\\dfrac{W_2RT}{\\pi V}$",
+      "steps": [
+       "Put in the values: $M_2=\\dfrac{10\\times0.0821\\times298}{0.7\\times2}$",
+       "Work it out: $M_2=175\\ \\text{g mol}^{-1}$"
+      ],
+      "trap": "Temperature must be in kelvin and volume in dm³."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The osmotic pressure of a non-electrolyte solution is 2.46 atm at 300 K. Its concentration is ($R=0.0821$)",
+     "o": [
+      "$0.00999\\ \\text{M}$",
+      "$0.0999\\ \\text{M}$",
+      "$0.2\\ \\text{M}$",
+      "$0.0499\\ \\text{M}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Osmotic pressure is the extra pressure needed to stop solvent flowing into the solution through a semipermeable membrane. It follows an equation like the gas equation. Always use kelvin.",
+      "formula": "$M=\\dfrac{\\pi}{RT}$",
+      "steps": [
+       "Put in the values: $M=\\dfrac{2.46}{0.0821\\times300}$",
+       "Work it out: $M=0.0999$ M"
+      ],
+      "trap": "Temperature must be in kelvin and volume in dm³."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The osmotic pressure of a non-electrolyte solution is 7.4 atm at 310 K. Its concentration is ($R=0.0821$)",
+     "o": [
+      "$0.145\\ \\text{M}$",
+      "$0.0291\\ \\text{M}$",
+      "$0.582\\ \\text{M}$",
+      "$0.291\\ \\text{M}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Osmotic pressure is the extra pressure needed to stop solvent flowing into the solution through a semipermeable membrane. It follows an equation like the gas equation. Always use kelvin.",
+      "formula": "$M=\\dfrac{\\pi}{RT}$",
+      "steps": [
+       "Put in the values: $M=\\dfrac{7.4}{0.0821\\times310}$",
+       "Work it out: $M=0.291$ M"
+      ],
+      "trap": "Temperature must be in kelvin and volume in dm³."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "What mass of urea (M = 60) in 1 dm³ solution gives an osmotic pressure of 4.92 atm at 300 K? ($R=0.082$)",
+     "o": [
+      "$12\\ \\text{g}$",
+      "$24\\ \\text{g}$",
+      "$120\\ \\text{g}$",
+      "$6\\ \\text{g}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Osmotic pressure is the extra pressure needed to stop solvent flowing into the solution through a semipermeable membrane. It follows an equation like the gas equation. Always use kelvin.",
+      "formula": "$W_2=\\dfrac{\\pi VM_2}{RT}$",
+      "steps": [
+       "Put in the values: $W_2=\\dfrac{4.92\\times1\\times60}{0.082\\times300}$",
+       "Work it out: $W_2=12$ g"
+      ],
+      "trap": "Temperature must be in kelvin and volume in dm³."
+     }
+    },
+    {
      "tag": "Practice (CET pattern)",
      "q": "The osmotic pressure of a 0.1 M glucose solution at 300 K is ($R = 0.0821$ L atm K<sup>−1</sup> mol<sup>−1</sup>)",
      "o": [
-      "4.93 atm",
-      "2.46 atm",
       "0.246 atm",
-      "24.6 atm"
+      "4.93 atm",
+      "24.6 atm",
+      "2.46 atm"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "Osmotic pressure is the extra pressure needed to stop solvent flowing into the solution through a semipermeable membrane. It follows an equation like the gas equation. Always use kelvin.",
       "formula": "",
@@ -1511,10 +3986,10 @@
      "tag": "MHT-CET 2026 · 19 May (M)",
      "q": "Equimolar aqueous solutions of the following are prepared (complete dissociation). Which one shows the maximum elevation in boiling point?",
      "o": [
-      "$\\ce{MgCl2}$",
-      "$\\ce{AlCl3}$",
       "KCl",
-      "Glucose"
+      "$\\ce{AlCl3}$",
+      "Glucose",
+      "$\\ce{MgCl2}$"
      ],
      "a": 1,
      "exp": {
@@ -1533,11 +4008,11 @@
      "q": "Which 0.1 M aqueous solution has the highest vapour pressure at 300 K?",
      "o": [
       "$\\ce{Na2SO4}$",
-      "Urea",
       "$\\ce{K3[Fe(CN)6]}$",
-      "NaCl"
+      "NaCl",
+      "Urea"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "For the same molality, the solution with more particles ($i\\times m$ larger) has higher $\\Delta T_b$, $\\Delta T_f$ and $\\pi$, and lower vapour pressure and freezing point.",
       "formula": "",
@@ -1553,8 +4028,8 @@
      "tag": "MHT-CET 2026 · 19 Apr (E)",
      "q": "Which 0.1 m aqueous solution shows the least depression in freezing point (complete dissociation)?",
      "o": [
-      "KCl",
       "$\\ce{Al2(SO4)3}$",
+      "KCl",
       "Sucrose",
       "$\\ce{CaCl2}$"
      ],
@@ -1574,12 +4049,12 @@
      "tag": "MHT-CET 2026 · 15 Apr (M)",
      "q": "For which solute is the ratio of theoretical molar mass to observed molar mass equal to 3 (complete dissociation)?",
      "o": [
-      "Urea",
-      "KCl",
       "$\\ce{AlCl3}$",
-      "$\\ce{BaCl2}$"
+      "$\\ce{BaCl2}$",
+      "Urea",
+      "KCl"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
       "formula": "$i=\\dfrac{\\text{theoretical molar mass}}{\\text{observed molar mass}}$",
@@ -1594,12 +4069,12 @@
      "tag": "MHT-CET 2026 · 20 May (M)",
      "q": "The observed boiling point elevation of a $\\ce{K2SO4}$ solution is 0.1352 °C. The elevation for a non-electrolyte of the same molality is 0.052 °C. The degree of dissociation of $\\ce{K2SO4}$ is",
      "o": [
-      "$0.8$",
       "$0.7$",
       "$0.6$",
+      "$0.8$",
       "$0.9$"
      ],
-     "a": 0,
+     "a": 2,
      "exp": {
       "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
       "formula": "$i=\\dfrac{\\text{observed}}{\\text{theoretical}},\\quad\\alpha=\\dfrac{i-1}{n-1}$",
@@ -1615,12 +4090,12 @@
      "tag": "MHT-CET 2026 · 15 May (M)",
      "q": "A 0.01 m solution of $\\ce{K3[Fe(CN)6]}$ freezes at −0.062 °C. Its percentage dissociation is ($K_f=1.8$ K kg mol⁻¹)",
      "o": [
-      "$72.2\\ \\%$",
-      "$81.5\\ \\%$",
+      "$90\\ \\%$",
       "$61\\ \\%$",
-      "$90\\ \\%$"
+      "$72.2\\ \\%$",
+      "$81.5\\ \\%$"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
       "formula": "$\\Delta T_f=iK_fm,\\quad\\alpha=\\dfrac{i-1}{n-1}$",
@@ -1636,12 +4111,12 @@
      "tag": "MHT-CET 2026 · 15 May (E)",
      "q": "At the same concentration and temperature, the osmotic pressures of $\\ce{CaCl2}$ and urea solutions are 0.65 atm and 0.27 atm. The van’t Hoff factor of $\\ce{CaCl2}$ is",
      "o": [
-      "$3$",
       "$2.41$",
       "$1.5$",
+      "$3$",
       "$0.415$"
      ],
-     "a": 1,
+     "a": 0,
      "exp": {
       "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
       "formula": "$i=\\dfrac{\\pi_{\\text{CaCl}_2}}{\\pi_{\\text{urea}}}$",
@@ -1657,11 +4132,11 @@
      "q": "A 0.1 molal solution of $\\ce{K3[Fe(CN)6]}$ freezes at −0.85 °C. Its van’t Hoff factor is ($K_f=1.86$ K kg mol⁻¹)",
      "o": [
       "$0.457$",
+      "$3$",
       "$1.86$",
-      "$4.57$",
-      "$3$"
+      "$4.57$"
      ],
-     "a": 2,
+     "a": 3,
      "exp": {
       "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
       "formula": "$i=\\dfrac{\\Delta T_f}{K_fm}$",
@@ -1677,12 +4152,12 @@
      "tag": "MHT-CET 2026 · 17 Apr (M)",
      "q": "A 0.02 m solution of formic acid freezes at −0.045 °C. Its van’t Hoff factor is ($K_f=1.86$ K kg mol⁻¹)",
      "o": [
+      "$2$",
       "$0.827$",
       "$1.21$",
-      "$1.5$",
-      "$2$"
+      "$1.5$"
      ],
-     "a": 1,
+     "a": 2,
      "exp": {
       "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
       "formula": "$i=\\dfrac{\\Delta T_f}{K_fm}$",
@@ -1698,12 +4173,12 @@
      "tag": "MHT-CET 2026 · 19 Apr (M)",
      "q": "The van’t Hoff factor of a $\\ce{BaCl2}$ solution is 2.47. Its percentage dissociation is",
      "o": [
-      "$82.3\\ \\%$",
-      "$147\\ \\%$",
+      "$49\\ \\%$",
       "$73.5\\ \\%$",
-      "$49\\ \\%$"
+      "$82.3\\ \\%$",
+      "$147\\ \\%$"
      ],
-     "a": 2,
+     "a": 1,
      "exp": {
       "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
       "formula": "$\\alpha=\\dfrac{i-1}{n-1}$",
@@ -1719,12 +4194,12 @@
      "tag": "MHT-CET 2026 · 15 Apr (M)",
      "q": "A 0.01 M solution of potassium ferrocyanide, $\\ce{K4[Fe(CN)6]}$, is 60% dissociated at 300 K. Its van’t Hoff factor is",
      "o": [
-      "$2.4$",
-      "$5$",
+      "$3$",
       "$3.4$",
-      "$3$"
+      "$2.4$",
+      "$5$"
      ],
-     "a": 2,
+     "a": 1,
      "exp": {
       "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
       "formula": "$i=1+(n-1)\\alpha$",
@@ -1739,12 +4214,12 @@
      "tag": "MHT-CET 2026 · 15 May (M)",
      "q": "Which of following is the colligative property of a solution?",
      "o": [
+      "Osmotic pressure",
       "Freezing point",
-      "Boiling point",
       "Vapour pressure",
-      "Osmotic pressure"
+      "Boiling point"
      ],
-     "a": 3,
+     "a": 0,
      "exp": {
       "concept": "For the same molality, the solution with more particles ($i\\times m$ larger) has higher $\\Delta T_b$, $\\Delta T_f$ and $\\pi$, and lower vapour pressure and freezing point.",
       "formula": "",
@@ -1756,15 +4231,907 @@
      }
     },
     {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "A 0.02 m solution of an electrolyte AB has a freezing point depression of 0.046 K. Its percentage dissociation is ($K_f=1.86$ K kg mol⁻¹)",
+     "o": [
+      "$11.8\\ \\%$",
+      "$23.7\\ \\%$",
+      "$61.8\\ \\%$",
+      "$76.3\\ \\%$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
+      "formula": "$\\alpha=\\dfrac{i-1}{n-1}$",
+      "steps": [
+       "$i=\\dfrac{0.046}{1.86\\times0.02}=1.237$",
+       "Ions from one unit: $n=2$",
+       "$\\alpha=\\dfrac{1.237-1}{2-1}=0.237$, that is 23.7%"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (E)",
+     "q": "A 1 m solution of a non-electrolyte has a boiling point elevation of x K. For a 1 m $\\ce{AlCl3}$ solution in the same solvent (complete dissociation) it is",
+     "o": [
+      "3x K",
+      "2x K",
+      "4x K",
+      "1.5x K"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "For the same molality, the solution with more particles ($i\\times m$ larger) has higher $\\Delta T_b$, $\\Delta T_f$ and $\\pi$, and lower vapour pressure and freezing point.",
+      "formula": "$\\Delta T=iKm$",
+      "steps": [
+       "K and m are the same for both solutions.",
+       "One unit of $\\ce{AlCl3}$ gives 4 ions, so $i=4$.",
+       "The effect is 4 times: 4x K."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (M)",
+     "q": "0.1 m aqueous solutions of $\\ce{AlCl3}$, $\\ce{BaCl2}$, KCl, Urea are compared (complete dissociation). Which one has the lowest depression in freezing point?",
+     "o": [
+      "$\\ce{AlCl3}$",
+      "KCl",
+      "$\\ce{BaCl2}$",
+      "Urea"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "For the same molality, the solution with more particles ($i\\times m$ larger) has higher $\\Delta T_b$, $\\Delta T_f$ and $\\pi$, and lower vapour pressure and freezing point.",
+      "formula": "",
+      "steps": [
+       "Values of i: $\\ce{AlCl3}$ = 4, $\\ce{BaCl2}$ = 3, KCl = 2, Urea = 1.",
+       "The lowest depression in freezing point needs the smallest number of particles.",
+       "So the answer is Urea ($i=1$)."
+      ],
+      "trap": "More particles: higher boiling point and osmotic pressure, lower freezing point and vapour pressure."
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (M)",
+     "q": "0.1 m aqueous solutions of $\\ce{Al2(SO4)3}$, $\\ce{Na2SO4}$, KBr, Glucose are compared (complete dissociation). Which one has the highest depression in freezing point?",
+     "o": [
+      "Glucose",
+      "$\\ce{Al2(SO4)3}$",
+      "$\\ce{Na2SO4}$",
+      "KBr"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "For the same molality, the solution with more particles ($i\\times m$ larger) has higher $\\Delta T_b$, $\\Delta T_f$ and $\\pi$, and lower vapour pressure and freezing point.",
+      "formula": "",
+      "steps": [
+       "Values of i: $\\ce{Al2(SO4)3}$ = 5, $\\ce{Na2SO4}$ = 3, KBr = 2, Glucose = 1.",
+       "The highest depression in freezing point needs the largest number of particles.",
+       "So the answer is $\\ce{Al2(SO4)3}$ ($i=5$)."
+      ],
+      "trap": "More particles: higher boiling point and osmotic pressure, lower freezing point and vapour pressure."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (M)",
+     "q": "A 0.15 m solution of an electrolyte freezes at −0.5 °C. Its van’t Hoff factor is ($K_f=1.86$ K kg mol⁻¹)",
+     "o": [
+      "$1.79$",
+      "$0.896$",
+      "$0.558$",
+      "$3.58$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
+      "formula": "$i=\\dfrac{\\Delta T_f}{K_f\\,m}$",
+      "steps": [
+       "Theoretical $\\Delta T_f=1.86\\times0.15=0.279$ K",
+       "Observed $\\Delta T_f=0.5$ K",
+       "$i=\\dfrac{0.5}{0.279}=1.79$"
+      ],
+      "trap": "$i$ = observed ÷ theoretical, not the reverse."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (M)",
+     "q": "A 0.2 m solution of an electrolyte freezes at −0.66 °C. Its van’t Hoff factor is ($K_f=1.84$ K kg mol⁻¹)",
+     "o": [
+      "$3.59$",
+      "$0.897$",
+      "$0.558$",
+      "$1.79$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
+      "formula": "$i=\\dfrac{\\Delta T_f}{K_f\\,m}$",
+      "steps": [
+       "Theoretical $\\Delta T_f=1.84\\times0.2=0.368$ K",
+       "Observed $\\Delta T_f=0.66$ K",
+       "$i=\\dfrac{0.66}{0.368}=1.79$"
+      ],
+      "trap": "$i$ = observed ÷ theoretical, not the reverse."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (M)",
+     "q": "A 0.2 m solution of KCl freezes at −0.68 °C. Its van’t Hoff factor is ($K_f=1.86$ K kg mol⁻¹)",
+     "o": [
+      "$0.914$",
+      "$1.83$",
+      "$0.547$",
+      "$3.66$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
+      "formula": "$i=\\dfrac{\\Delta T_f}{K_f\\,m}$",
+      "steps": [
+       "Theoretical $\\Delta T_f=1.86\\times0.2=0.372$ K",
+       "Observed $\\Delta T_f=0.68$ K",
+       "$i=\\dfrac{0.68}{0.372}=1.83$"
+      ],
+      "trap": "$i$ = observed ÷ theoretical, not the reverse."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 02 May (E)",
+     "q": "A 0.2 m solution of an electrolyte freezes at −0.7 °C. Its van’t Hoff factor is ($K_f=1.86$ K kg mol⁻¹)",
+     "o": [
+      "$3.76$",
+      "$1.88$",
+      "$0.531$",
+      "$0.941$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
+      "formula": "$i=\\dfrac{\\Delta T_f}{K_f\\,m}$",
+      "steps": [
+       "Theoretical $\\Delta T_f=1.86\\times0.2=0.372$ K",
+       "Observed $\\Delta T_f=0.7$ K",
+       "$i=\\dfrac{0.7}{0.372}=1.88$"
+      ],
+      "trap": "$i$ = observed ÷ theoretical, not the reverse."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (M)",
+     "q": "A 1.25 m solution of a non-electrolyte has a freezing point depression of x K. For a 1.25 m $\\ce{CaCl2}$ solution in the same solvent (complete dissociation) it is",
+     "o": [
+      "4x K",
+      "2x K",
+      "1.5x K",
+      "3x K"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "For the same molality, the solution with more particles ($i\\times m$ larger) has higher $\\Delta T_b$, $\\Delta T_f$ and $\\pi$, and lower vapour pressure and freezing point.",
+      "formula": "$\\Delta T=iKm$",
+      "steps": [
+       "K and m are the same for both solutions.",
+       "One unit of $\\ce{CaCl2}$ gives 3 ions, so $i=3$.",
+       "The effect is 3 times: 3x K."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (M)",
+     "q": "0.1 m aqueous solutions of $\\ce{K3[Fe(CN)6]}$, $\\ce{MgCl2}$, $\\ce{NaNO3}$, Sucrose are compared (complete dissociation). Which one has the maximum elevation in boiling point?",
+     "o": [
+      "Sucrose",
+      "$\\ce{K3[Fe(CN)6]}$",
+      "$\\ce{NaNO3}$",
+      "$\\ce{MgCl2}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "For the same molality, the solution with more particles ($i\\times m$ larger) has higher $\\Delta T_b$, $\\Delta T_f$ and $\\pi$, and lower vapour pressure and freezing point.",
+      "formula": "",
+      "steps": [
+       "Values of i: $\\ce{K3[Fe(CN)6]}$ = 4, $\\ce{MgCl2}$ = 3, $\\ce{NaNO3}$ = 2, Sucrose = 1.",
+       "The maximum elevation in boiling point needs the largest number of particles.",
+       "So the answer is $\\ce{K3[Fe(CN)6]}$ ($i=4$)."
+      ],
+      "trap": "More particles: higher boiling point and osmotic pressure, lower freezing point and vapour pressure."
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (E)",
+     "q": "A 0.01 m solution of an electrolyte freezes at −0.056 °C. Its van’t Hoff factor is ($K_f=1.86$ K kg mol⁻¹)",
+     "o": [
+      "$6.02$",
+      "$1.51$",
+      "$3.01$",
+      "$0.332$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
+      "formula": "$i=\\dfrac{\\Delta T_f}{K_f\\,m}$",
+      "steps": [
+       "Theoretical $\\Delta T_f=1.86\\times0.01=0.0186$ K",
+       "Observed $\\Delta T_f=0.056$ K",
+       "$i=\\dfrac{0.056}{0.0186}=3.01$"
+      ],
+      "trap": "$i$ = observed ÷ theoretical, not the reverse."
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (M)",
+     "q": "A 0.1 m solution of $\\ce{K2SO4}$ freezes at −0.43 °C. Its van’t Hoff factor is ($K_f=1.86$ K kg mol⁻¹)",
+     "o": [
+      "$2.31$",
+      "$4.62$",
+      "$1.16$",
+      "$0.433$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
+      "formula": "$i=\\dfrac{\\Delta T_f}{K_f\\,m}$",
+      "steps": [
+       "Theoretical $\\Delta T_f=1.86\\times0.1=0.186$ K",
+       "Observed $\\Delta T_f=0.43$ K",
+       "$i=\\dfrac{0.43}{0.186}=2.31$"
+      ],
+      "trap": "$i$ = observed ÷ theoretical, not the reverse."
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (E)",
+     "q": "A 0.15 m solution of KCl freezes at −0.511 °C. Its van’t Hoff factor is ($K_f=1.86$ K kg mol⁻¹)",
+     "o": [
+      "$0.546$",
+      "$1.83$",
+      "$3.66$",
+      "$0.916$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
+      "formula": "$i=\\dfrac{\\Delta T_f}{K_f\\,m}$",
+      "steps": [
+       "Theoretical $\\Delta T_f=1.86\\times0.15=0.279$ K",
+       "Observed $\\Delta T_f=0.511$ K",
+       "$i=\\dfrac{0.511}{0.279}=1.83$"
+      ],
+      "trap": "$i$ = observed ÷ theoretical, not the reverse."
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (M)",
+     "q": "Which of the following is NOT a colligative property?",
+     "o": [
+      "Freezing point",
+      "Elevation of boiling point",
+      "Relative lowering of vapour pressure",
+      "Depression of freezing point"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Colligative properties depend only on the number of solute particles, not on what the particles are.",
+      "formula": "",
+      "steps": [
+       "Elevation of boiling point: colligative.",
+       "Depression of freezing point: colligative.",
+       "Relative lowering of vapour pressure: colligative.",
+       "Freezing point: depends on the nature of the liquid. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "Practice (CET pattern)",
-     "q": "The van't Hoff factor of K<sub>4</sub>[Fe(CN)<sub>6</sub>], assuming complete dissociation, is",
+     "q": "A 0.1 m solution of NaCl freezes at −0.35 °C. Its van’t Hoff factor is ($K_f=1.86$ K kg mol⁻¹)",
+     "o": [
+      "$1.88$",
+      "$0.941$",
+      "$0.531$",
+      "$3.76$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
+      "formula": "$i=\\dfrac{\\Delta T_f}{K_f\\,m}$",
+      "steps": [
+       "Theoretical $\\Delta T_f=1.86\\times0.1=0.186$ K",
+       "Observed $\\Delta T_f=0.35$ K",
+       "$i=\\dfrac{0.35}{0.186}=1.88$"
+      ],
+      "trap": "$i$ = observed ÷ theoretical, not the reverse."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A 0.05 m solution of $\\ce{BaCl2}$ freezes at −0.25 °C. Its van’t Hoff factor is ($K_f=1.86$ K kg mol⁻¹)",
+     "o": [
+      "$0.372$",
+      "$5.38$",
+      "$2.69$",
+      "$1.34$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
+      "formula": "$i=\\dfrac{\\Delta T_f}{K_f\\,m}$",
+      "steps": [
+       "Theoretical $\\Delta T_f=1.86\\times0.05=0.093$ K",
+       "Observed $\\Delta T_f=0.25$ K",
+       "$i=\\dfrac{0.25}{0.093}=2.69$"
+      ],
+      "trap": "$i$ = observed ÷ theoretical, not the reverse."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A 0.1 m solution of $\\ce{MgSO4}$ freezes at −0.28 °C. Its van’t Hoff factor is ($K_f=1.86$ K kg mol⁻¹)",
+     "o": [
+      "$0.664$",
+      "$0.753$",
+      "$1.51$",
+      "$3.01$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
+      "formula": "$i=\\dfrac{\\Delta T_f}{K_f\\,m}$",
+      "steps": [
+       "Theoretical $\\Delta T_f=1.86\\times0.1=0.186$ K",
+       "Observed $\\Delta T_f=0.28$ K",
+       "$i=\\dfrac{0.28}{0.186}=1.51$"
+      ],
+      "trap": "$i$ = observed ÷ theoretical, not the reverse."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The van’t Hoff factor of NaCl, assuming complete dissociation if it is an electrolyte, is",
      "o": [
       "2",
       "4",
-      "10",
+      "1",
       "5"
      ],
+     "a": 0,
+     "exp": {
+      "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
+      "formula": "$i=$ number of particles from one formula unit",
+      "steps": [
+       "NaCl gives $\\ce{Na+ + Cl-}$.",
+       "Number of particles from one unit $=2$, so $i=2$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The van’t Hoff factor of $\\ce{CaCl2}$, assuming complete dissociation if it is an electrolyte, is",
+     "o": [
+      "5",
+      "3",
+      "2",
+      "4"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
+      "formula": "$i=$ number of particles from one formula unit",
+      "steps": [
+       "$\\ce{CaCl2}$ gives $\\ce{Ca^2+ + 2Cl-}$.",
+       "Number of particles from one unit $=3$, so $i=3$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The van’t Hoff factor of $\\ce{AlCl3}$, assuming complete dissociation if it is an electrolyte, is",
+     "o": [
+      "3",
+      "4",
+      "5",
+      "2"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
+      "formula": "$i=$ number of particles from one formula unit",
+      "steps": [
+       "$\\ce{AlCl3}$ gives $\\ce{Al^3+ + 3Cl-}$.",
+       "Number of particles from one unit $=4$, so $i=4$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The van’t Hoff factor of $\\ce{Na2SO4}$, assuming complete dissociation if it is an electrolyte, is",
+     "o": [
+      "2",
+      "5",
+      "3",
+      "1"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
+      "formula": "$i=$ number of particles from one formula unit",
+      "steps": [
+       "$\\ce{Na2SO4}$ gives $\\ce{2Na+ + SO4^2-}$.",
+       "Number of particles from one unit $=3$, so $i=3$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The van’t Hoff factor of $\\ce{K3[Fe(CN)6]}$, assuming complete dissociation if it is an electrolyte, is",
+     "o": [
+      "1",
+      "3",
+      "4",
+      "5"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
+      "formula": "$i=$ number of particles from one formula unit",
+      "steps": [
+       "$\\ce{K3[Fe(CN)6]}$ gives 3 $\\ce{K+}$ + $\\ce{[Fe(CN)6]^3-}$.",
+       "Number of particles from one unit $=4$, so $i=4$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The van’t Hoff factor of $\\ce{Al2(SO4)3}$, assuming complete dissociation if it is an electrolyte, is",
+     "o": [
+      "4",
+      "5",
+      "1",
+      "3"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
+      "formula": "$i=$ number of particles from one formula unit",
+      "steps": [
+       "$\\ce{Al2(SO4)3}$ gives $\\ce{2Al^3+ + 3SO4^2-}$.",
+       "Number of particles from one unit $=5$, so $i=5$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The van’t Hoff factor of $\\ce{Na3PO4}$, assuming complete dissociation if it is an electrolyte, is",
+     "o": [
+      "2",
+      "4",
+      "5",
+      "1"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
+      "formula": "$i=$ number of particles from one formula unit",
+      "steps": [
+       "$\\ce{Na3PO4}$ gives $\\ce{3Na+ + PO4^3-}$.",
+       "Number of particles from one unit $=4$, so $i=4$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The van’t Hoff factor of $\\ce{MgSO4}$, assuming complete dissociation if it is an electrolyte, is",
+     "o": [
+      "2",
+      "5",
+      "1",
+      "3"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
+      "formula": "$i=$ number of particles from one formula unit",
+      "steps": [
+       "$\\ce{MgSO4}$ gives $\\ce{Mg^2+ + SO4^2-}$.",
+       "Number of particles from one unit $=2$, so $i=2$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The van’t Hoff factor of Glucose, assuming complete dissociation if it is an electrolyte, is",
+     "o": [
+      "1",
+      "2",
+      "4",
+      "3"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
+      "formula": "$i=$ number of particles from one formula unit",
+      "steps": [
+       "Glucose gives no ions, it stays as molecules.",
+       "Number of particles from one unit $=1$, so $i=1$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "NaCl is 80% dissociated in a solution. Its van’t Hoff factor is",
+     "o": [
+      "$0.8$",
+      "$1.6$",
+      "$2$",
+      "$1.8$"
+     ],
      "a": 3,
+     "exp": {
+      "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
+      "formula": "$i=1+(n-1)\\alpha$",
+      "steps": [
+       "One unit of NaCl gives $n=2$ particles.",
+       "$i=1+(2-1)\\times0.8=1.8$"
+      ],
+      "trap": "Do not forget to add 1."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\ce{BaCl2}$ is 70% dissociated in a solution. Its van’t Hoff factor is",
+     "o": [
+      "$3$",
+      "$1.4$",
+      "$2.1$",
+      "$2.4$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
+      "formula": "$i=1+(n-1)\\alpha$",
+      "steps": [
+       "One unit of $\\ce{BaCl2}$ gives $n=3$ particles.",
+       "$i=1+(3-1)\\times0.7=2.4$"
+      ],
+      "trap": "Do not forget to add 1."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\ce{AlCl3}$ is 60% dissociated in a solution. Its van’t Hoff factor is",
+     "o": [
+      "$4$",
+      "$2.8$",
+      "$1.8$",
+      "$2.4$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
+      "formula": "$i=1+(n-1)\\alpha$",
+      "steps": [
+       "One unit of $\\ce{AlCl3}$ gives $n=4$ particles.",
+       "$i=1+(4-1)\\times0.6=2.8$"
+      ],
+      "trap": "Do not forget to add 1."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\ce{K4[Fe(CN)6]}$ is 50% dissociated in a solution. Its van’t Hoff factor is",
+     "o": [
+      "$2.5$",
+      "$2$",
+      "$5$",
+      "$3$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
+      "formula": "$i=1+(n-1)\\alpha$",
+      "steps": [
+       "One unit of $\\ce{K4[Fe(CN)6]}$ gives $n=5$ particles.",
+       "$i=1+(5-1)\\times0.5=3$"
+      ],
+      "trap": "Do not forget to add 1."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "$\\ce{Na2SO4}$ is 90% dissociated in a solution. Its van’t Hoff factor is",
+     "o": [
+      "$2.7$",
+      "$2.8$",
+      "$1.8$",
+      "$3$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
+      "formula": "$i=1+(n-1)\\alpha$",
+      "steps": [
+       "One unit of $\\ce{Na2SO4}$ gives $n=3$ particles.",
+       "$i=1+(3-1)\\times0.9=2.8$"
+      ],
+      "trap": "Do not forget to add 1."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A 0.1 m solution of NaCl has a freezing point depression of 0.335 K. Its percentage dissociation is ($K_f=1.86$ K kg mol⁻¹)",
+     "o": [
+      "$40.1\\ \\%$",
+      "$90.1\\ \\%$",
+      "$80.1\\ \\%$",
+      "$19.9\\ \\%$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
+      "formula": "$\\alpha=\\dfrac{i-1}{n-1}$",
+      "steps": [
+       "$i=\\dfrac{0.335}{1.86\\times0.1}=1.801$",
+       "Ions from one unit: $n=2$",
+       "$\\alpha=\\dfrac{1.801-1}{2-1}=0.801$, that is 80.1%"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A 0.1 m solution of $\\ce{CaCl2}$ has a freezing point depression of 0.484 K. Its percentage dissociation is ($K_f=1.86$ K kg mol⁻¹)",
+     "o": [
+      "$86.7\\ \\%$",
+      "$19.9\\ \\%$",
+      "$40.1\\ \\%$",
+      "$80.1\\ \\%$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
+      "formula": "$\\alpha=\\dfrac{i-1}{n-1}$",
+      "steps": [
+       "$i=\\dfrac{0.484}{1.86\\times0.1}=2.602$",
+       "Ions from one unit: $n=3$",
+       "$\\alpha=\\dfrac{2.602-1}{3-1}=0.801$, that is 80.1%"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A 0.05 m solution of $\\ce{K2SO4}$ has a freezing point depression of 0.2418 K. Its percentage dissociation is ($K_f=1.86$ K kg mol⁻¹)",
+     "o": [
+      "$86.7\\ \\%$",
+      "$80\\ \\%$",
+      "$20\\ \\%$",
+      "$40\\ \\%$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
+      "formula": "$\\alpha=\\dfrac{i-1}{n-1}$",
+      "steps": [
+       "$i=\\dfrac{0.2418}{1.86\\times0.05}=2.6$",
+       "Ions from one unit: $n=3$",
+       "$\\alpha=\\dfrac{2.6-1}{3-1}=0.8$, that is 80%"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A 0.5 m solution of a non-electrolyte has a boiling point elevation of x K. For a 0.5 m NaCl solution in the same solvent (complete dissociation) it is",
+     "o": [
+      "2x K",
+      "1.5x K",
+      "3x K",
+      "4x K"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "For the same molality, the solution with more particles ($i\\times m$ larger) has higher $\\Delta T_b$, $\\Delta T_f$ and $\\pi$, and lower vapour pressure and freezing point.",
+      "formula": "$\\Delta T=iKm$",
+      "steps": [
+       "K and m are the same for both solutions.",
+       "One unit of NaCl gives 2 ions, so $i=2$.",
+       "The effect is 2 times: 2x K."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A 0.2 m solution of a non-electrolyte has a freezing point depression of x K. For a 0.2 m $\\ce{Na2SO4}$ solution in the same solvent (complete dissociation) it is",
+     "o": [
+      "2x K",
+      "4x K",
+      "1.5x K",
+      "3x K"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "For the same molality, the solution with more particles ($i\\times m$ larger) has higher $\\Delta T_b$, $\\Delta T_f$ and $\\pi$, and lower vapour pressure and freezing point.",
+      "formula": "$\\Delta T=iKm$",
+      "steps": [
+       "K and m are the same for both solutions.",
+       "One unit of $\\ce{Na2SO4}$ gives 3 ions, so $i=3$.",
+       "The effect is 3 times: 3x K."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "0.1 m aqueous solutions of $\\ce{AlCl3}$, $\\ce{BaCl2}$, KCl, Urea are compared (complete dissociation). Which one has the highest osmotic pressure?",
+     "o": [
+      "$\\ce{BaCl2}$",
+      "KCl",
+      "Urea",
+      "$\\ce{AlCl3}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "For the same molality, the solution with more particles ($i\\times m$ larger) has higher $\\Delta T_b$, $\\Delta T_f$ and $\\pi$, and lower vapour pressure and freezing point.",
+      "formula": "",
+      "steps": [
+       "Values of i: $\\ce{AlCl3}$ = 4, $\\ce{BaCl2}$ = 3, KCl = 2, Urea = 1.",
+       "The highest osmotic pressure needs the largest number of particles.",
+       "So the answer is $\\ce{AlCl3}$ ($i=4$)."
+      ],
+      "trap": "More particles: higher boiling point and osmotic pressure, lower freezing point and vapour pressure."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "0.1 m aqueous solutions of $\\ce{Al2(SO4)3}$, $\\ce{Na2SO4}$, KBr, Glucose are compared (complete dissociation). Which one has the lowest boiling point?",
+     "o": [
+      "KBr",
+      "$\\ce{Al2(SO4)3}$",
+      "$\\ce{Na2SO4}$",
+      "Glucose"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "For the same molality, the solution with more particles ($i\\times m$ larger) has higher $\\Delta T_b$, $\\Delta T_f$ and $\\pi$, and lower vapour pressure and freezing point.",
+      "formula": "",
+      "steps": [
+       "Values of i: $\\ce{Al2(SO4)3}$ = 5, $\\ce{Na2SO4}$ = 3, KBr = 2, Glucose = 1.",
+       "The lowest boiling point needs the smallest number of particles.",
+       "So the answer is Glucose ($i=1$)."
+      ],
+      "trap": "More particles: higher boiling point and osmotic pressure, lower freezing point and vapour pressure."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "0.1 m aqueous solutions of $\\ce{K3[Fe(CN)6]}$, $\\ce{MgCl2}$, $\\ce{NaNO3}$, Sucrose are compared (complete dissociation). Which one has the highest freezing point?",
+     "o": [
+      "$\\ce{NaNO3}$",
+      "$\\ce{MgCl2}$",
+      "$\\ce{K3[Fe(CN)6]}$",
+      "Sucrose"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "For the same molality, the solution with more particles ($i\\times m$ larger) has higher $\\Delta T_b$, $\\Delta T_f$ and $\\pi$, and lower vapour pressure and freezing point.",
+      "formula": "",
+      "steps": [
+       "Values of i: $\\ce{K3[Fe(CN)6]}$ = 4, $\\ce{MgCl2}$ = 3, $\\ce{NaNO3}$ = 2, Sucrose = 1.",
+       "The highest freezing point needs the smallest number of particles.",
+       "So the answer is Sucrose ($i=1$)."
+      ],
+      "trap": "More particles: higher boiling point and osmotic pressure, lower freezing point and vapour pressure."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "0.1 m aqueous solutions of $\\ce{Al2(SO4)3}$, $\\ce{Na2SO4}$, KBr, Glucose are compared (complete dissociation). Which one has the lowest vapour pressure?",
+     "o": [
+      "Glucose",
+      "$\\ce{Al2(SO4)3}$",
+      "$\\ce{Na2SO4}$",
+      "KBr"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "For the same molality, the solution with more particles ($i\\times m$ larger) has higher $\\Delta T_b$, $\\Delta T_f$ and $\\pi$, and lower vapour pressure and freezing point.",
+      "formula": "",
+      "steps": [
+       "Values of i: $\\ce{Al2(SO4)3}$ = 5, $\\ce{Na2SO4}$ = 3, KBr = 2, Glucose = 1.",
+       "The lowest vapour pressure needs the largest number of particles.",
+       "So the answer is $\\ce{Al2(SO4)3}$ ($i=5$)."
+      ],
+      "trap": "More particles: higher boiling point and osmotic pressure, lower freezing point and vapour pressure."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "0.1 m aqueous solutions of $\\ce{AlCl3}$, $\\ce{BaCl2}$, KCl, Urea are compared (complete dissociation). Which one has the highest boiling point?",
+     "o": [
+      "$\\ce{AlCl3}$",
+      "KCl",
+      "$\\ce{BaCl2}$",
+      "Urea"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "For the same molality, the solution with more particles ($i\\times m$ larger) has higher $\\Delta T_b$, $\\Delta T_f$ and $\\pi$, and lower vapour pressure and freezing point.",
+      "formula": "",
+      "steps": [
+       "Values of i: $\\ce{AlCl3}$ = 4, $\\ce{BaCl2}$ = 3, KCl = 2, Urea = 1.",
+       "The highest boiling point needs the largest number of particles.",
+       "So the answer is $\\ce{AlCl3}$ ($i=4$)."
+      ],
+      "trap": "More particles: higher boiling point and osmotic pressure, lower freezing point and vapour pressure."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2023 · 14 May (M)",
+     "q": "Which of the following is NOT a colligative property?",
+     "o": [
+      "Boiling point",
+      "Depression of freezing point",
+      "Relative lowering of vapour pressure",
+      "Elevation of boiling point"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Colligative properties depend only on the number of solute particles, not on what the particles are.",
+      "formula": "",
+      "steps": [
+       "Relative lowering of vapour pressure: colligative.",
+       "Elevation of boiling point: colligative.",
+       "Depression of freezing point: colligative.",
+       "Boiling point: depends on the nature of the liquid. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2023 · 14 May (M)",
+     "q": "Which of the following is NOT a colligative property?",
+     "o": [
+      "Elevation of boiling point",
+      "Osmotic pressure",
+      "Relative lowering of vapour pressure",
+      "Vapour pressure"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Colligative properties depend only on the number of solute particles, not on what the particles are.",
+      "formula": "",
+      "steps": [
+       "Relative lowering of vapour pressure: colligative.",
+       "Elevation of boiling point: colligative.",
+       "Osmotic pressure: colligative.",
+       "Vapour pressure: depends on the nature of the liquid. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The van't Hoff factor of K<sub>4</sub>[Fe(CN)<sub>6</sub>], assuming complete dissociation, is",
+     "o": [
+      "5",
+      "10",
+      "2",
+      "4"
+     ],
+     "a": 0,
      "exp": {
       "concept": "An electrolyte breaks into ions, so there are more particles than you dissolved. The van't Hoff factor $i$ corrects for this: $i$ = particles after dissociation ÷ formula units dissolved.",
       "formula": "",
@@ -1779,12 +5146,12 @@
      "tag": "Practice (CET pattern)",
      "q": "Which 0.1 m aqueous solution shows the highest depression in freezing point?",
      "o": [
-      "NaCl",
-      "K<sub>2</sub>SO<sub>4</sub>",
       "Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>",
-      "Glucose"
+      "Glucose",
+      "NaCl",
+      "K<sub>2</sub>SO<sub>4</sub>"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "For the same molality, the solution with more particles ($i\\times m$ larger) has higher $\\Delta T_b$, $\\Delta T_f$ and $\\pi$, and lower vapour pressure and freezing point.",
       "formula": "",

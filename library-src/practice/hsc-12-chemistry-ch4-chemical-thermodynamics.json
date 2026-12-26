@@ -1,8 +1,8 @@
 {
  "chapter": "Chemical Thermodynamics",
  "math": true,
- "total": 75,
- "pyqs": 68,
+ "total": 217,
+ "pyqs": 117,
  "topics": [
   {
    "id": "basics",
@@ -209,15 +209,37 @@
      }
     },
     {
+     "tag": "MHT-CET 2025 · 21 Apr (E)",
+     "q": "Identify the intensive property.",
+     "o": [
+      "Volume",
+      "Heat capacity",
+      "Internal energy",
+      "Density"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Extensive properties depend on the amount of matter and can be added. Intensive properties do not. The ratio of two extensive properties is intensive.",
+      "formula": "",
+      "steps": [
+       "Heat capacity: doubles when the amount doubles.",
+       "Internal energy: doubles when the amount doubles.",
+       "Volume: doubles when the amount doubles.",
+       "Density: same for any amount. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "MHT-CET 2025 · 05 May (E)",
      "q": "Which from following is an example of an intensive property of the system?",
      "o": [
       "Entropy",
+      "Molar volume",
       "Volume",
-      "Enthalpy",
-      "Molar volume"
+      "Enthalpy"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "Extensive properties depend on the amount of matter and can be added. Intensive properties do not. The ratio of two extensive properties is intensive.",
       "formula": "",
@@ -229,15 +251,56 @@
      }
     },
     {
+     "tag": "MHT-CET 2024 · 02 May (M)",
+     "q": "Identify the extensive property.",
+     "o": [
+      "Surface tension",
+      "Volume",
+      "Molar heat capacity",
+      "Viscosity"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Extensive properties depend on the amount of matter and can be added. Intensive properties do not. The ratio of two extensive properties is intensive.",
+      "formula": "",
+      "steps": [
+       "Surface tension: same for any amount.",
+       "Viscosity: same for any amount.",
+       "Molar heat capacity: per mole, so same for any amount.",
+       "Volume: doubles when the amount doubles. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (E)",
+     "q": "In which process does the volume of the system remain constant?",
+     "o": [
+      "Adiabatic",
+      "Isothermal",
+      "Isochoric",
+      "Isobaric"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Each process is named after the quantity that stays constant.",
+      "formula": "",
+      "steps": [
+       "“chor” means volume. Isochoric: ΔV = 0, so W = 0 and $q_v=\\Delta U$."
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "MHT-CET 2023 · 14 May (E)",
      "q": "Which from following thermodynamic properties is a path function?",
      "o": [
-      "Entropy",
-      "Work",
       "Enthalpy",
-      "Internal energy"
+      "Internal energy",
+      "Entropy",
+      "Work"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "A state function depends only on the initial and final states (P, V, T, U, H, S, G). A path function depends on how the change is done (heat q and work W).",
       "formula": "",
@@ -252,12 +315,12 @@
      "tag": "MHT-CET 2022 · 06 Aug (E)",
      "q": "Which among the following properties is NOT a state function?",
      "o": [
-      "Volume",
       "Work",
+      "Pressure",
       "Enthalpy",
-      "Pressure"
+      "Volume"
      ],
-     "a": 1,
+     "a": 0,
      "exp": {
       "concept": "A state function depends only on the initial and final states (P, V, T, U, H, S, G). A path function depends on how the change is done (heat q and work W).",
       "formula": "",
@@ -272,12 +335,12 @@
      "tag": "MHT-CET 2021 · 21 Sep (M)",
      "q": "Which among the following is NOT an extensive property?",
      "o": [
+      "Internal energy",
       "Volume",
       "Mass",
-      "Pressure",
-      "Internal energy"
+      "Pressure"
      ],
-     "a": 2,
+     "a": 3,
      "exp": {
       "concept": "Extensive properties depend on the amount of matter and can be added. Intensive properties do not. The ratio of two extensive properties is intensive.",
       "formula": "",
@@ -294,16 +357,292 @@
      "o": [
       "Both are intensive properties",
       "Intensive and extensive properties respectively",
-      "Both are extensive properties",
-      "Extensive and intensive properties respectively"
+      "Extensive and intensive properties respectively",
+      "Both are extensive properties"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "Extensive properties depend on the amount of matter and can be added. Intensive properties do not. The ratio of two extensive properties is intensive.",
       "formula": "",
       "steps": [
        "Heat content depends on the amount of substance → extensive.",
        "Temperature is the same for any portion of the system → intensive."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2025 · 21 Apr (E)",
+     "q": "Identify the intensive property.",
+     "o": [
+      "Heat capacity",
+      "Volume",
+      "Entropy",
+      "Temperature"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Extensive properties depend on the amount of matter and can be added. Intensive properties do not. The ratio of two extensive properties is intensive.",
+      "formula": "",
+      "steps": [
+       "Heat capacity: doubles when the amount doubles.",
+       "Entropy: doubles when the amount doubles.",
+       "Volume: doubles when the amount doubles.",
+       "Temperature: same for any amount. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2025 · 21 Apr (E)",
+     "q": "Identify the intensive property.",
+     "o": [
+      "Internal energy",
+      "Entropy",
+      "Gibbs energy",
+      "Surface tension"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Extensive properties depend on the amount of matter and can be added. Intensive properties do not. The ratio of two extensive properties is intensive.",
+      "formula": "",
+      "steps": [
+       "Gibbs energy: doubles when the amount doubles.",
+       "Entropy: doubles when the amount doubles.",
+       "Internal energy: doubles when the amount doubles.",
+       "Surface tension: same for any amount. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2025 · 21 Apr (E)",
+     "q": "Identify the intensive property.",
+     "o": [
+      "Volume",
+      "Gibbs energy",
+      "Molar heat capacity",
+      "Heat capacity"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Extensive properties depend on the amount of matter and can be added. Intensive properties do not. The ratio of two extensive properties is intensive.",
+      "formula": "",
+      "steps": [
+       "Heat capacity: doubles when the amount doubles.",
+       "Volume: doubles when the amount doubles.",
+       "Gibbs energy: doubles when the amount doubles.",
+       "Molar heat capacity: per mole, so same for any amount. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2025 · 21 Apr (E)",
+     "q": "Identify the intensive property.",
+     "o": [
+      "Internal energy",
+      "Volume",
+      "Heat capacity",
+      "Viscosity"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Extensive properties depend on the amount of matter and can be added. Intensive properties do not. The ratio of two extensive properties is intensive.",
+      "formula": "",
+      "steps": [
+       "Internal energy: doubles when the amount doubles.",
+       "Heat capacity: doubles when the amount doubles.",
+       "Volume: doubles when the amount doubles.",
+       "Viscosity: same for any amount. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2024 · 02 May (M)",
+     "q": "Identify the extensive property.",
+     "o": [
+      "Boiling point",
+      "Density",
+      "Heat capacity",
+      "Molar heat capacity"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Extensive properties depend on the amount of matter and can be added. Intensive properties do not. The ratio of two extensive properties is intensive.",
+      "formula": "",
+      "steps": [
+       "Density: same for any amount.",
+       "Molar heat capacity: per mole, so same for any amount.",
+       "Boiling point: same for any amount.",
+       "Heat capacity: doubles when the amount doubles. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2024 · 02 May (M)",
+     "q": "Identify the extensive property.",
+     "o": [
+      "Density",
+      "Temperature",
+      "Internal energy",
+      "Surface tension"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Extensive properties depend on the amount of matter and can be added. Intensive properties do not. The ratio of two extensive properties is intensive.",
+      "formula": "",
+      "steps": [
+       "Density: same for any amount.",
+       "Surface tension: same for any amount.",
+       "Temperature: same for any amount.",
+       "Internal energy: doubles when the amount doubles. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2024 · 02 May (M)",
+     "q": "Identify the extensive property.",
+     "o": [
+      "Molar heat capacity",
+      "Density",
+      "Entropy",
+      "Surface tension"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Extensive properties depend on the amount of matter and can be added. Intensive properties do not. The ratio of two extensive properties is intensive.",
+      "formula": "",
+      "steps": [
+       "Molar heat capacity: per mole, so same for any amount.",
+       "Surface tension: same for any amount.",
+       "Density: same for any amount.",
+       "Entropy: doubles when the amount doubles. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a path function?",
+     "o": [
+      "Heat",
+      "Internal energy",
+      "Entropy",
+      "Pressure"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A state function depends only on the initial and final states (P, V, T, U, H, S, G). A path function depends on how the change is done (heat q and work W).",
+      "formula": "",
+      "steps": [
+       "Entropy: depends only on the state.",
+       "Internal energy: depends only on the state.",
+       "Pressure: depends only on the state.",
+       "Heat: depends on the path. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Isothermal process: which quantity does not change (or is zero)?",
+     "o": [
+      "heat content exchanged (q = 0)",
+      "volume",
+      "temperature",
+      "pressure"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Each process is named after the quantity that stays constant.",
+      "formula": "",
+      "steps": [
+       "Isothermal: the prefix tells the fixed quantity.",
+       "It is temperature."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Isobaric process: which quantity does not change (or is zero)?",
+     "o": [
+      "pressure",
+      "temperature",
+      "volume",
+      "heat content exchanged (q = 0)"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Each process is named after the quantity that stays constant.",
+      "formula": "",
+      "steps": [
+       "Isobaric: the prefix tells the fixed quantity.",
+       "It is pressure."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Isochoric process: which quantity does not change (or is zero)?",
+     "o": [
+      "pressure",
+      "heat content exchanged (q = 0)",
+      "temperature",
+      "volume"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Each process is named after the quantity that stays constant.",
+      "formula": "",
+      "steps": [
+       "Isochoric: the prefix tells the fixed quantity.",
+       "It is volume."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Adiabatic process: which quantity does not change (or is zero)?",
+     "o": [
+      "volume",
+      "pressure",
+      "heat content exchanged (q = 0)",
+      "temperature"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Each process is named after the quantity that stays constant.",
+      "formula": "",
+      "steps": [
+       "Adiabatic: the prefix tells the fixed quantity.",
+       "It is heat content exchanged (q = 0)."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2026 · 13 May (M)",
+     "q": "Which of the following is an extensive property?",
+     "o": [
+      "Pressure",
+      "Enthalpy",
+      "Temperature",
+      "Density"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Extensive properties depend on the amount of matter and can be added. Intensive properties do not. The ratio of two extensive properties is intensive.",
+      "formula": "",
+      "steps": [
+       "Extensive properties depend on the amount of matter (enthalpy, volume, mass).",
+       "Temperature, density and pressure are intensive."
       ],
       "trap": ""
      }
@@ -345,8 +684,8 @@
      "o": [
       "$-7.98\\ \\text{kJ}$",
       "$-3.46\\ \\text{kJ}$",
-      "$-9.97\\ \\text{kJ}$",
-      "$7.98\\ \\text{kJ}$"
+      "$7.98\\ \\text{kJ}$",
+      "$-9.97\\ \\text{kJ}$"
      ],
      "a": 0,
      "exp": {
@@ -365,12 +704,12 @@
      "tag": "MHT-CET 2026 · 15 May (E)",
      "q": "2 moles of an ideal gas expand isothermally and reversibly from 10 dm³ to 20 dm³ at 300 K. The work done is ($R=8.314$)",
      "o": [
-      "$3.46\\ \\text{kJ}$",
-      "$-4.32\\ \\text{kJ}$",
+      "$-3.46\\ \\text{kJ}$",
       "$-1.5\\ \\text{kJ}$",
-      "$-3.46\\ \\text{kJ}$"
+      "$-4.32\\ \\text{kJ}$",
+      "$3.46\\ \\text{kJ}$"
      ],
-     "a": 3,
+     "a": 0,
      "exp": {
       "concept": "In a reversible isothermal change the pressure is adjusted in very tiny steps, so the maximum work is obtained. The gas equation then gives a log formula.",
       "formula": "$W_{max}=-2.303\\,nRT\\log\\dfrac{V_2}{V_1}$",
@@ -387,12 +726,12 @@
      "tag": "MHT-CET 2026 · 13 May (M)",
      "q": "1 mole of an ideal gas expands isothermally and reversibly from 10 L to 20 L at 300 K. The work done is ($R=8.314$)",
      "o": [
+      "$-1.73\\ \\text{kJ}$",
       "$1.73\\ \\text{kJ}$",
       "$-0.751\\ \\text{kJ}$",
-      "$-1.73\\ \\text{kJ}$",
       "$-2.16\\ \\text{kJ}$"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "In a reversible isothermal change the pressure is adjusted in very tiny steps, so the maximum work is obtained. The gas equation then gives a log formula.",
       "formula": "$W_{max}=-2.303\\,nRT\\log\\dfrac{V_2}{V_1}$",
@@ -409,12 +748,12 @@
      "tag": "MHT-CET 2026 · 20 Apr (M)",
      "q": "2 moles of an ideal gas expand isothermally and reversibly from 1 dm³ to 1 m³ at 27 °C. The work done is ($R=8.314$)",
      "o": [
-      "$34.5\\ \\text{kJ}$",
       "$-43.1\\ \\text{kJ}$",
+      "$-34.5\\ \\text{kJ}$",
       "$-15\\ \\text{kJ}$",
-      "$-34.5\\ \\text{kJ}$"
+      "$34.5\\ \\text{kJ}$"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "In a reversible isothermal change the pressure is adjusted in very tiny steps, so the maximum work is obtained. The gas equation then gives a log formula.",
       "formula": "$W_{max}=-2.303\\,nRT\\log\\dfrac{V_2}{V_1}$",
@@ -431,12 +770,12 @@
      "tag": "MHT-CET 2026 · 18 Apr (E)",
      "q": "1 mole of an ideal gas is compressed isothermally and reversibly from x kPa to 2x kPa at 300 K. The work done is ($R=8.314$)",
      "o": [
-      "$2.16\\ \\text{kJ}$",
       "$0.751\\ \\text{kJ}$",
+      "$1.73\\ \\text{kJ}$",
       "$-1.73\\ \\text{kJ}$",
-      "$1.73\\ \\text{kJ}$"
+      "$2.16\\ \\text{kJ}$"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "In a reversible isothermal change the pressure is adjusted in very tiny steps, so the maximum work is obtained. The gas equation then gives a log formula.",
       "formula": "$W=-2.303\\,nRT\\log\\dfrac{P_1}{P_2}$",
@@ -453,10 +792,10 @@
      "tag": "MHT-CET 2026 · 13 May (E)",
      "q": "X moles of $\\ce{O2}$ expand isothermally and reversibly from 2 dm³ to 20 dm³ at 300 K. If the work done is −17.232 kJ, X is ($R=8.314$)",
      "o": [
-      "$4$",
+      "$2$",
       "$1.5$",
       "$3$",
-      "$2$"
+      "$4$"
      ],
      "a": 2,
      "exp": {
@@ -474,12 +813,12 @@
      "tag": "MHT-CET 2026 · 19 May (M)",
      "q": "A gas expands by 2500 cm³ against a constant external pressure of 1.5 atm at 300 K. The work done in kJ is (1 dm³ atm = 101.3 J)",
      "o": [
-      "$0.38\\ \\text{kJ}$",
+      "$-0.38\\ \\text{kJ}$",
       "$-0.76\\ \\text{kJ}$",
-      "$-3.75\\ \\text{kJ}$",
-      "$-0.38\\ \\text{kJ}$"
+      "$0.38\\ \\text{kJ}$",
+      "$-3.75\\ \\text{kJ}$"
      ],
-     "a": 3,
+     "a": 0,
      "exp": {
       "concept": "Chemistry sign rule: work done <b>by</b> the system (expansion) is negative; work done <b>on</b> the system (compression) is positive.",
       "formula": "$W=-P_{ext}(V_2-V_1)$",
@@ -496,9 +835,9 @@
      "q": "An ideal gas expands from 5 dm³ to 15 dm³ against a constant external pressure of 2 atm. The work done is (1 dm³ atm = 101.3 J)",
      "o": [
       "$-4052\\ \\text{J}$",
-      "$2026\\ \\text{J}$",
+      "$-20\\ \\text{J}$",
       "$-2026\\ \\text{J}$",
-      "$-20\\ \\text{J}$"
+      "$2026\\ \\text{J}$"
      ],
      "a": 2,
      "exp": {
@@ -516,12 +855,12 @@
      "tag": "MHT-CET 2026 · 12 May (E)",
      "q": "3 moles of an ideal gas expand isothermally from 16 dm³ to 20 dm³ against a constant external pressure of 1.5 bar. The work done is",
      "o": [
-      "$600\\ \\text{J}$",
-      "$-1200\\ \\text{J}$",
       "$-600\\ \\text{J}$",
-      "$-6\\ \\text{J}$"
+      "$600\\ \\text{J}$",
+      "$-6\\ \\text{J}$",
+      "$-1200\\ \\text{J}$"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "Chemistry sign rule: work done <b>by</b> the system (expansion) is negative; work done <b>on</b> the system (compression) is positive.",
       "formula": "$W=-P_{ext}(V_2-V_1)$",
@@ -538,11 +877,11 @@
      "q": "4053 J of work compresses 4 moles of an ideal gas from 30 dm³ to 20 dm³. The constant external pressure is (1 dm³ atm = 101.3 J)",
      "o": [
       "$405\\ \\text{atm}$",
-      "$40\\ \\text{atm}$",
       "$4\\ \\text{atm}$",
+      "$40\\ \\text{atm}$",
       "$1\\ \\text{atm}$"
      ],
-     "a": 2,
+     "a": 1,
      "exp": {
       "concept": "Chemistry sign rule: work done <b>by</b> the system (expansion) is negative; work done <b>on</b> the system (compression) is positive.",
       "formula": "$P_{ext}=\\dfrac{-W}{\\Delta V}$",
@@ -558,12 +897,12 @@
      "tag": "MHT-CET 2026 · 15 May (M)",
      "q": "The work done in the reaction $\\ce{NH4NO3(s) -> N2O(g) + 2H2O(g)}$ at 300 K for 1 mole of reaction is ($R=8.314$)",
      "o": [
-      "$-7.48\\ \\text{kJ}$",
       "$-2.49\\ \\text{kJ}$",
-      "$7.48\\ \\text{kJ}$",
-      "$-4.99\\ \\text{kJ}$"
+      "$-7.48\\ \\text{kJ}$",
+      "$-4.99\\ \\text{kJ}$",
+      "$7.48\\ \\text{kJ}$"
      ],
-     "a": 0,
+     "a": 1,
      "exp": {
       "concept": "In a reaction at constant T and P, work is done only because the number of moles of <b>gas</b> changes: $W=-\\Delta n_g RT$.",
       "formula": "$W=-\\Delta n_gRT$",
@@ -597,15 +936,99 @@
      }
     },
     {
+     "tag": "MHT-CET 2025 · 20 Apr (E)",
+     "q": "1 mol of an ideal gas is compressed isothermally and reversibly from 12 dm³ to 6 dm³ at 300 K. The work done is ($R=8.314$)",
+     "o": [
+      "$-1.73\\ \\text{kJ}$",
+      "$3.46\\ \\text{kJ}$",
+      "$0.751\\ \\text{kJ}$",
+      "$1.73\\ \\text{kJ}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "In a reversible isothermal change the pressure is adjusted in very tiny steps, so the maximum work is obtained. The gas equation then gives a log formula.",
+      "formula": "$W_{max}=-2.303\\,nRT\\log\\dfrac{V_2}{V_1}$",
+      "steps": [
+       "$\\log\\dfrac{6}{12}=-0.301$",
+       "$W=-2.303\\times1\\times8.314\\times300\\times(-0.301)$",
+       "$W=1729\\ \\text{J}=1.73$ kJ"
+      ],
+      "trap": "Compression gives positive W, expansion gives negative W."
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (M)",
+     "q": "A gas expands from 15 L to 20 L against a constant external pressure and does 600 J of work. The external pressure is (1 L bar = 100 J)",
+     "o": [
+      "$120\\ \\text{bar}$",
+      "$2.4\\ \\text{bar}$",
+      "$0.6\\ \\text{bar}$",
+      "$1.2\\ \\text{bar}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Chemistry sign rule: work done <b>by</b> the system (expansion) is negative; work done <b>on</b> the system (compression) is positive.",
+      "formula": "$P_{ext}=\\dfrac{-W}{\\Delta V}$",
+      "steps": [
+       "$\\Delta V=20-15=5$ L",
+       "$W=-600\\ \\text{J}=-6$ L bar",
+       "$P_{ext}=\\dfrac{6}{5}=1.2$ bar"
+      ],
+      "trap": "Convert joule to L bar by dividing by 100."
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (M)",
+     "q": "The work done in the reaction $\\ce{4SO2(g) + 2O2(g) -> 4SO3(g)}$ at 300 K and constant pressure is ($R=8.314$)",
+     "o": [
+      "$4.99\\ \\text{kJ}$",
+      "$2.49\\ \\text{kJ}$",
+      "$9.98\\ \\text{kJ}$",
+      "$-4.99\\ \\text{kJ}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "In a reaction at constant T and P, work is done only because the number of moles of <b>gas</b> changes: $W=-\\Delta n_g RT$.",
+      "formula": "$W=-\\Delta n_gRT$",
+      "steps": [
+       "$\\Delta n_g=4-6=-2$",
+       "$W=-(-2)\\times8.314\\times300=4988$ J $=4.99$ kJ"
+      ],
+      "trap": "Count only gases."
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "Which reaction involves zero pressure–volume work at constant temperature and pressure?",
+     "o": [
+      "$\\ce{2SO2(g) + O2(g) -> 2SO3(g)}$",
+      "$\\ce{N2(g) + 3H2(g) -> 2NH3(g)}$",
+      "$\\ce{CaCO3(s) -> CaO(s) + CO2(g)}$",
+      "$\\ce{H2(g) + Cl2(g) -> 2HCl(g)}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "In a reaction at constant T and P, work is done only because the number of moles of <b>gas</b> changes: $W=-\\Delta n_g RT$.",
+      "formula": "",
+      "steps": [
+       "$\\ce{2SO2(g) + O2(g) -> 2SO3(g)}$: $\\Delta n_g=2-3=-1$.",
+       "$\\ce{N2(g) + 3H2(g) -> 2NH3(g)}$: $\\Delta n_g=2-4=-2$.",
+       "$\\ce{CaCO3(s) -> CaO(s) + CO2(g)}$: $\\Delta n_g=1-0=+1$.",
+       "$\\ce{H2(g) + Cl2(g) -> 2HCl(g)}$: $\\Delta n_g=2-2=0$, no work. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "MHT-CET 2025 · 20 Apr (M)",
      "q": "Which from following process involves zero work done?",
      "o": [
+      "Isothermal expansion of gas.",
       "Free expansion of gas.",
-      "Adiabatic compression of gas.",
       "Isobaric expansion of gas.",
-      "Isothermal expansion of gas."
+      "Adiabatic compression of gas."
      ],
-     "a": 0,
+     "a": 1,
      "exp": {
       "concept": "Chemistry sign rule: work done <b>by</b> the system (expansion) is negative; work done <b>on</b> the system (compression) is positive.",
       "formula": "",
@@ -617,15 +1040,222 @@
      }
     },
     {
+     "tag": "MHT-CET 2024 · 11 May (E)",
+     "q": "2 mol of an ideal gas is compressed isothermally and reversibly from 40 L to 20 L at 300 K. The work done is ($R=8.314$)",
+     "o": [
+      "$1.5\\ \\text{kJ}$",
+      "$6.92\\ \\text{kJ}$",
+      "$-3.46\\ \\text{kJ}$",
+      "$3.46\\ \\text{kJ}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "In a reversible isothermal change the pressure is adjusted in very tiny steps, so the maximum work is obtained. The gas equation then gives a log formula.",
+      "formula": "$W_{max}=-2.303\\,nRT\\log\\dfrac{V_2}{V_1}$",
+      "steps": [
+       "$\\log\\dfrac{20}{40}=-0.301$",
+       "$W=-2.303\\times2\\times8.314\\times300\\times(-0.301)$",
+       "$W=3458\\ \\text{J}=3.46$ kJ"
+      ],
+      "trap": "Compression gives positive W, expansion gives negative W."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (M)",
+     "q": "2 mol of an ideal gas is expanded isothermally and reversibly from 20 L to 40 L at 300 K. The work done is ($R=8.314$)",
+     "o": [
+      "$-1.5\\ \\text{kJ}$",
+      "$3.46\\ \\text{kJ}$",
+      "$-3.46\\ \\text{kJ}$",
+      "$-6.92\\ \\text{kJ}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "In a reversible isothermal change the pressure is adjusted in very tiny steps, so the maximum work is obtained. The gas equation then gives a log formula.",
+      "formula": "$W_{max}=-2.303\\,nRT\\log\\dfrac{V_2}{V_1}$",
+      "steps": [
+       "$\\log\\dfrac{40}{20}=0.301$",
+       "$W=-2.303\\times2\\times8.314\\times300\\times(0.301)$",
+       "$W=-3458\\ \\text{J}=-3.46$ kJ"
+      ],
+      "trap": "Compression gives positive W, expansion gives negative W."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (M)",
+     "q": "An ideal gas expands from 5 dm³ to 10 dm³ against a constant external pressure of 1.5 bar. The work done is (1 dm³ bar = 100 J)",
+     "o": [
+      "$-1500\\ \\text{J}$",
+      "$-7.5\\ \\text{J}$",
+      "$-750\\ \\text{J}$",
+      "$750\\ \\text{J}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Chemistry sign rule: work done <b>by</b> the system (expansion) is negative; work done <b>on</b> the system (compression) is positive.",
+      "formula": "$W=-P_{ext}(V_2-V_1)$",
+      "steps": [
+       "$\\Delta V=10-5=5\\ \\text{dm}^3$",
+       "$W=-1.5\\times(5)=-7.5\\ \\text{dm}^3\\,\\text{bar}$",
+       "$W=-7.5\\times100=-750$ J"
+      ],
+      "trap": "dm³ bar is not joule. Multiply by 100."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (E)",
+     "q": "An ideal gas expands from 3 dm³ to 15 dm³ against a constant external pressure of 1 bar. The work done is (1 dm³ bar = 100 J)",
+     "o": [
+      "$-1200\\ \\text{J}$",
+      "$1200\\ \\text{J}$",
+      "$-12\\ \\text{J}$",
+      "$-2400\\ \\text{J}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Chemistry sign rule: work done <b>by</b> the system (expansion) is negative; work done <b>on</b> the system (compression) is positive.",
+      "formula": "$W=-P_{ext}(V_2-V_1)$",
+      "steps": [
+       "$\\Delta V=15-3=12\\ \\text{dm}^3$",
+       "$W=-1\\times(12)=-12\\ \\text{dm}^3\\,\\text{bar}$",
+       "$W=-12\\times100=-1200$ J"
+      ],
+      "trap": "dm³ bar is not joule. Multiply by 100."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (M)",
+     "q": "An ideal gas expands from 0.3 dm³ to 2.5 dm³ against a constant external pressure of 1.9 bar. The work done is (1 dm³ bar = 100 J)",
+     "o": [
+      "$-4.18\\ \\text{J}$",
+      "$-836\\ \\text{J}$",
+      "$418\\ \\text{J}$",
+      "$-418\\ \\text{J}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Chemistry sign rule: work done <b>by</b> the system (expansion) is negative; work done <b>on</b> the system (compression) is positive.",
+      "formula": "$W=-P_{ext}(V_2-V_1)$",
+      "steps": [
+       "$\\Delta V=2.5-0.3=2.2\\ \\text{dm}^3$",
+       "$W=-1.9\\times(2.2)=-4.18\\ \\text{dm}^3\\,\\text{bar}$",
+       "$W=-4.18\\times100=-418$ J"
+      ],
+      "trap": "dm³ bar is not joule. Multiply by 100."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (E)",
+     "q": "A gas expands from 2.5 L to 4.5 L against a constant external pressure and does 500 J of work. The external pressure is (1 L bar = 100 J)",
+     "o": [
+      "$250\\ \\text{bar}$",
+      "$2.5\\ \\text{bar}$",
+      "$5\\ \\text{bar}$",
+      "$1.25\\ \\text{bar}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Chemistry sign rule: work done <b>by</b> the system (expansion) is negative; work done <b>on</b> the system (compression) is positive.",
+      "formula": "$P_{ext}=\\dfrac{-W}{\\Delta V}$",
+      "steps": [
+       "$\\Delta V=4.5-2.5=2$ L",
+       "$W=-500\\ \\text{J}=-5$ L bar",
+       "$P_{ext}=\\dfrac{5}{2}=2.5$ bar"
+      ],
+      "trap": "Convert joule to L bar by dividing by 100."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 02 May (M)",
+     "q": "A gas expands by 200 cm³ against a constant pressure of $2\\times10^{5}\\ \\text{N m}^{-2}$. The work done is",
+     "o": [
+      "$40\\ \\text{J}$",
+      "$-40\\ \\text{J}$",
+      "$-4\\ \\text{J}$",
+      "$-40000\\ \\text{J}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Chemistry sign rule: work done <b>by</b> the system (expansion) is negative; work done <b>on</b> the system (compression) is positive.",
+      "formula": "$W=-P_{ext}\\Delta V$",
+      "steps": [
+       "$\\Delta V=200\\ \\text{cm}^3=200\\times10^{-6}\\ \\text{m}^3$",
+       "$W=-2\\times10^{5}\\times2\\times10^{-4}=-40$ J"
+      ],
+      "trap": "1 cm³ = $10^{-6}$ m³."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (E)",
+     "q": "10 g each of $\\ce{NH3}$, $\\ce{N2}$, $\\ce{Cl2}$ and $\\ce{H2S}$ expand isothermally and reversibly between the same volumes at the same temperature. Which does the maximum work?",
+     "o": [
+      "$\\ce{H2S}$",
+      "$\\ce{NH3}$",
+      "$\\ce{N2}$",
+      "$\\ce{Cl2}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "In a reversible isothermal change the pressure is adjusted in very tiny steps, so the maximum work is obtained. The gas equation then gives a log formula.",
+      "formula": "$W=-2.303\\,nRT\\log\\dfrac{V_2}{V_1}$",
+      "steps": [
+       "T, $V_1$ and $V_2$ are the same, so work depends only on moles n.",
+       "For equal mass, n is largest for the smallest molar mass.",
+       "M: $\\ce{NH3}$ 17, $\\ce{N2}$ 28, $\\ce{H2S}$ 34, $\\ce{Cl2}$ 71. So $\\ce{NH3}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (M)",
+     "q": "The work done in the reaction $\\ce{4HCl(g) + O2(g) -> 2Cl2(g) + 2H2O(g)}$ at 300 K and constant pressure is ($R=8.314$)",
+     "o": [
+      "$2.49\\ \\text{kJ}$",
+      "$-2.49\\ \\text{kJ}$",
+      "$1.25\\ \\text{kJ}$",
+      "$4.99\\ \\text{kJ}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "In a reaction at constant T and P, work is done only because the number of moles of <b>gas</b> changes: $W=-\\Delta n_g RT$.",
+      "formula": "$W=-\\Delta n_gRT$",
+      "steps": [
+       "$\\Delta n_g=4-5=-1$",
+       "$W=-(-1)\\times8.314\\times300=2494$ J $=2.49$ kJ"
+      ],
+      "trap": "Count only gases."
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (E)",
+     "q": "Equal masses of $\\ce{H2}$, $\\ce{N2}$, $\\ce{Cl2}$ and $\\ce{O2}$ at 300 K expand isothermally and reversibly between the same volumes. Which does the maximum work?",
+     "o": [
+      "$\\ce{Cl2}$",
+      "$\\ce{N2}$",
+      "$\\ce{H2}$",
+      "$\\ce{O2}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "In a reversible isothermal change the pressure is adjusted in very tiny steps, so the maximum work is obtained. The gas equation then gives a log formula.",
+      "formula": "$W=-2.303\\,nRT\\log\\dfrac{V_2}{V_1}$",
+      "steps": [
+       "Work is proportional to the number of moles.",
+       "Equal masses: moles = m/M. $\\ce{H2}$ has M = 2, the smallest, so it has the most moles."
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "Practice (CET pattern)",
      "q": "Which of the following correctly gives the sign of W?",
      "o": [
-      "Positive for expansion, negative for compression",
-      "Negative for both",
       "Positive for both",
-      "Negative for expansion, positive for compression"
+      "Negative for both",
+      "Negative for expansion, positive for compression",
+      "Positive for expansion, negative for compression"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "Chemistry sign rule: work done <b>by</b> the system (expansion) is negative; work done <b>on</b> the system (compression) is positive.",
       "formula": "",
@@ -638,14 +1268,513 @@
     },
     {
      "tag": "Practice (CET pattern)",
-     "q": "1 mol of an ideal gas expands isothermally and reversibly from 10 L to 100 L at 300 K. The work done is ($R = 8.314$ J K<sup>−1</sup> mol<sup>−1</sup>)",
+     "q": "1 mol of an ideal gas is expanded isothermally and reversibly from 5 L to 50 L at 298 K. The work done is ($R=8.314$)",
      "o": [
-      "+5.74 kJ",
-      "−11.49 kJ",
-      "−5.74 kJ",
-      "−2.49 kJ"
+      "$5.71\\ \\text{kJ}$",
+      "$-11.4\\ \\text{kJ}$",
+      "$-5.71\\ \\text{kJ}$",
+      "$-2.48\\ \\text{kJ}$"
      ],
      "a": 2,
+     "exp": {
+      "concept": "In a reversible isothermal change the pressure is adjusted in very tiny steps, so the maximum work is obtained. The gas equation then gives a log formula.",
+      "formula": "$W_{max}=-2.303\\,nRT\\log\\dfrac{V_2}{V_1}$",
+      "steps": [
+       "$\\log\\dfrac{50}{5}=1$",
+       "$W=-2.303\\times1\\times8.314\\times298\\times(1)$",
+       "$W=-5706\\ \\text{J}=-5.71$ kJ"
+      ],
+      "trap": "Compression gives positive W, expansion gives negative W."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "3 mol of an ideal gas is expanded isothermally and reversibly from 10 L to 30 L at 300 K. The work done is ($R=8.314$)",
+     "o": [
+      "$8.22\\ \\text{kJ}$",
+      "$-8.22\\ \\text{kJ}$",
+      "$-16.4\\ \\text{kJ}$",
+      "$-3.57\\ \\text{kJ}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "In a reversible isothermal change the pressure is adjusted in very tiny steps, so the maximum work is obtained. The gas equation then gives a log formula.",
+      "formula": "$W_{max}=-2.303\\,nRT\\log\\dfrac{V_2}{V_1}$",
+      "steps": [
+       "$\\log\\dfrac{30}{10}=0.4771$",
+       "$W=-2.303\\times3\\times8.314\\times300\\times(0.4771)$",
+       "$W=-8222\\ \\text{J}=-8.22$ kJ"
+      ],
+      "trap": "Compression gives positive W, expansion gives negative W."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "0.5 mol of an ideal gas is expanded isothermally and reversibly from 4 L to 20 L at 300 K. The work done is ($R=8.314$)",
+     "o": [
+      "$-2.01\\ \\text{kJ}$",
+      "$2.01\\ \\text{kJ}$",
+      "$-4.01\\ \\text{kJ}$",
+      "$-0.872\\ \\text{kJ}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "In a reversible isothermal change the pressure is adjusted in very tiny steps, so the maximum work is obtained. The gas equation then gives a log formula.",
+      "formula": "$W_{max}=-2.303\\,nRT\\log\\dfrac{V_2}{V_1}$",
+      "steps": [
+       "$\\log\\dfrac{20}{4}=0.699$",
+       "$W=-2.303\\times0.5\\times8.314\\times300\\times(0.699)$",
+       "$W=-2007\\ \\text{J}=-2.01$ kJ"
+      ],
+      "trap": "Compression gives positive W, expansion gives negative W."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "2 mol of an ideal gas is compressed isothermally and reversibly from 30 L to 10 L at 350 K. The work done is ($R=8.314$)",
+     "o": [
+      "$6.39\\ \\text{kJ}$",
+      "$-6.39\\ \\text{kJ}$",
+      "$12.8\\ \\text{kJ}$",
+      "$2.78\\ \\text{kJ}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "In a reversible isothermal change the pressure is adjusted in very tiny steps, so the maximum work is obtained. The gas equation then gives a log formula.",
+      "formula": "$W_{max}=-2.303\\,nRT\\log\\dfrac{V_2}{V_1}$",
+      "steps": [
+       "$\\log\\dfrac{10}{30}=-0.4771$",
+       "$W=-2.303\\times2\\times8.314\\times350\\times(-0.4771)$",
+       "$W=6395\\ \\text{J}=6.39$ kJ"
+      ],
+      "trap": "Compression gives positive W, expansion gives negative W."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "1 mol of an ideal gas is expanded isothermally and reversibly from 2 L to 22.4 L at 273 K. The work done is ($R=8.314$)",
+     "o": [
+      "$-11\\ \\text{kJ}$",
+      "$-2.38\\ \\text{kJ}$",
+      "$5.48\\ \\text{kJ}$",
+      "$-5.48\\ \\text{kJ}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "In a reversible isothermal change the pressure is adjusted in very tiny steps, so the maximum work is obtained. The gas equation then gives a log formula.",
+      "formula": "$W_{max}=-2.303\\,nRT\\log\\dfrac{V_2}{V_1}$",
+      "steps": [
+       "$\\log\\dfrac{22.4}{2}=1.049$",
+       "$W=-2.303\\times1\\times8.314\\times273\\times(1.049)$",
+       "$W=-5484\\ \\text{J}=-5.48$ kJ"
+      ],
+      "trap": "Compression gives positive W, expansion gives negative W."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "4 mol of an ideal gas is expanded isothermally and reversibly from 8 L to 24 L at 298 K. The work done is ($R=8.314$)",
+     "o": [
+      "$10.9\\ \\text{kJ}$",
+      "$-21.8\\ \\text{kJ}$",
+      "$-4.73\\ \\text{kJ}$",
+      "$-10.9\\ \\text{kJ}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "In a reversible isothermal change the pressure is adjusted in very tiny steps, so the maximum work is obtained. The gas equation then gives a log formula.",
+      "formula": "$W_{max}=-2.303\\,nRT\\log\\dfrac{V_2}{V_1}$",
+      "steps": [
+       "$\\log\\dfrac{24}{8}=0.4771$",
+       "$W=-2.303\\times4\\times8.314\\times298\\times(0.4771)$",
+       "$W=-10890\\ \\text{J}=-10.9$ kJ"
+      ],
+      "trap": "Compression gives positive W, expansion gives negative W."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "1.5 mol of an ideal gas is compressed isothermally and reversibly from 25 L to 5 L at 320 K. The work done is ($R=8.314$)",
+     "o": [
+      "$-6.42\\ \\text{kJ}$",
+      "$12.8\\ \\text{kJ}$",
+      "$6.42\\ \\text{kJ}$",
+      "$2.79\\ \\text{kJ}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "In a reversible isothermal change the pressure is adjusted in very tiny steps, so the maximum work is obtained. The gas equation then gives a log formula.",
+      "formula": "$W_{max}=-2.303\\,nRT\\log\\dfrac{V_2}{V_1}$",
+      "steps": [
+       "$\\log\\dfrac{5}{25}=-0.699$",
+       "$W=-2.303\\times1.5\\times8.314\\times320\\times(-0.699)$",
+       "$W=6424\\ \\text{J}=6.42$ kJ"
+      ],
+      "trap": "Compression gives positive W, expansion gives negative W."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "An ideal gas expands from 4 dm³ to 9 dm³ against a constant external pressure of 2 bar. The work done is (1 dm³ bar = 100 J)",
+     "o": [
+      "$-10\\ \\text{J}$",
+      "$-1000\\ \\text{J}$",
+      "$1000\\ \\text{J}$",
+      "$-2000\\ \\text{J}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Chemistry sign rule: work done <b>by</b> the system (expansion) is negative; work done <b>on</b> the system (compression) is positive.",
+      "formula": "$W=-P_{ext}(V_2-V_1)$",
+      "steps": [
+       "$\\Delta V=9-4=5\\ \\text{dm}^3$",
+       "$W=-2\\times(5)=-10\\ \\text{dm}^3\\,\\text{bar}$",
+       "$W=-10\\times100=-1000$ J"
+      ],
+      "trap": "dm³ bar is not joule. Multiply by 100."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "An ideal gas expands from 10 dm³ to 25 dm³ against a constant external pressure of 1 atm. The work done is (1 dm³ atm = 101.3 J)",
+     "o": [
+      "$-1520\\ \\text{J}$",
+      "$1520\\ \\text{J}$",
+      "$-3039\\ \\text{J}$",
+      "$-15\\ \\text{J}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Chemistry sign rule: work done <b>by</b> the system (expansion) is negative; work done <b>on</b> the system (compression) is positive.",
+      "formula": "$W=-P_{ext}(V_2-V_1)$",
+      "steps": [
+       "$\\Delta V=25-10=15\\ \\text{dm}^3$",
+       "$W=-1\\times(15)=-15\\ \\text{dm}^3\\,\\text{atm}$",
+       "$W=-15\\times101.3=-1520$ J"
+      ],
+      "trap": "dm³ atm is not joule. Multiply by 101.3."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "An ideal gas is compressed from 12 dm³ to 7 dm³ against a constant external pressure of 3 bar. The work done is (1 dm³ bar = 100 J)",
+     "o": [
+      "$-1500\\ \\text{J}$",
+      "$1500\\ \\text{J}$",
+      "$3000\\ \\text{J}$",
+      "$15\\ \\text{J}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Chemistry sign rule: work done <b>by</b> the system (expansion) is negative; work done <b>on</b> the system (compression) is positive.",
+      "formula": "$W=-P_{ext}(V_2-V_1)$",
+      "steps": [
+       "$\\Delta V=7-12=-5\\ \\text{dm}^3$",
+       "$W=-3\\times(-5)=15\\ \\text{dm}^3\\,\\text{bar}$",
+       "$W=15\\times100=1500$ J"
+      ],
+      "trap": "dm³ bar is not joule. Multiply by 100."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "An ideal gas expands from 1 dm³ to 5 dm³ against a constant external pressure of 2.5 atm. The work done is (1 dm³ atm = 101.3 J)",
+     "o": [
+      "$-2026\\ \\text{J}$",
+      "$1013\\ \\text{J}$",
+      "$-10\\ \\text{J}$",
+      "$-1013\\ \\text{J}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Chemistry sign rule: work done <b>by</b> the system (expansion) is negative; work done <b>on</b> the system (compression) is positive.",
+      "formula": "$W=-P_{ext}(V_2-V_1)$",
+      "steps": [
+       "$\\Delta V=5-1=4\\ \\text{dm}^3$",
+       "$W=-2.5\\times(4)=-10\\ \\text{dm}^3\\,\\text{atm}$",
+       "$W=-10\\times101.3=-1013$ J"
+      ],
+      "trap": "dm³ atm is not joule. Multiply by 101.3."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "An ideal gas is compressed from 20 dm³ to 14 dm³ against a constant external pressure of 4 bar. The work done is (1 dm³ bar = 100 J)",
+     "o": [
+      "$24\\ \\text{J}$",
+      "$-2400\\ \\text{J}$",
+      "$4800\\ \\text{J}$",
+      "$2400\\ \\text{J}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Chemistry sign rule: work done <b>by</b> the system (expansion) is negative; work done <b>on</b> the system (compression) is positive.",
+      "formula": "$W=-P_{ext}(V_2-V_1)$",
+      "steps": [
+       "$\\Delta V=14-20=-6\\ \\text{dm}^3$",
+       "$W=-4\\times(-6)=24\\ \\text{dm}^3\\,\\text{bar}$",
+       "$W=24\\times100=2400$ J"
+      ],
+      "trap": "dm³ bar is not joule. Multiply by 100."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "An ideal gas expands from 2 dm³ to 22 dm³ against a constant external pressure of 0.5 atm. The work done is (1 dm³ atm = 101.3 J)",
+     "o": [
+      "$-2026\\ \\text{J}$",
+      "$-10\\ \\text{J}$",
+      "$1013\\ \\text{J}$",
+      "$-1013\\ \\text{J}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Chemistry sign rule: work done <b>by</b> the system (expansion) is negative; work done <b>on</b> the system (compression) is positive.",
+      "formula": "$W=-P_{ext}(V_2-V_1)$",
+      "steps": [
+       "$\\Delta V=22-2=20\\ \\text{dm}^3$",
+       "$W=-0.5\\times(20)=-10\\ \\text{dm}^3\\,\\text{atm}$",
+       "$W=-10\\times101.3=-1013$ J"
+      ],
+      "trap": "dm³ atm is not joule. Multiply by 101.3."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A gas expands from 4 L to 10 L against a constant external pressure and does 1200 J of work. The external pressure is (1 L bar = 100 J)",
+     "o": [
+      "$200\\ \\text{bar}$",
+      "$1\\ \\text{bar}$",
+      "$2\\ \\text{bar}$",
+      "$4\\ \\text{bar}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Chemistry sign rule: work done <b>by</b> the system (expansion) is negative; work done <b>on</b> the system (compression) is positive.",
+      "formula": "$P_{ext}=\\dfrac{-W}{\\Delta V}$",
+      "steps": [
+       "$\\Delta V=10-4=6$ L",
+       "$W=-1200\\ \\text{J}=-12$ L bar",
+       "$P_{ext}=\\dfrac{12}{6}=2$ bar"
+      ],
+      "trap": "Convert joule to L bar by dividing by 100."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A gas expands from 1 L to 6 L against a constant external pressure and does 750 J of work. The external pressure is (1 L bar = 100 J)",
+     "o": [
+      "$150\\ \\text{bar}$",
+      "$1.5\\ \\text{bar}$",
+      "$0.75\\ \\text{bar}$",
+      "$3\\ \\text{bar}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Chemistry sign rule: work done <b>by</b> the system (expansion) is negative; work done <b>on</b> the system (compression) is positive.",
+      "formula": "$P_{ext}=\\dfrac{-W}{\\Delta V}$",
+      "steps": [
+       "$\\Delta V=6-1=5$ L",
+       "$W=-750\\ \\text{J}=-7.5$ L bar",
+       "$P_{ext}=\\dfrac{7.5}{5}=1.5$ bar"
+      ],
+      "trap": "Convert joule to L bar by dividing by 100."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A gas expands by 500 cm³ against a constant pressure of $10^{5}\\ \\text{N m}^{-2}$. The work done is",
+     "o": [
+      "$-50\\ \\text{J}$",
+      "$-50000\\ \\text{J}$",
+      "$-5\\ \\text{J}$",
+      "$50\\ \\text{J}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Chemistry sign rule: work done <b>by</b> the system (expansion) is negative; work done <b>on</b> the system (compression) is positive.",
+      "formula": "$W=-P_{ext}\\Delta V$",
+      "steps": [
+       "$\\Delta V=500\\ \\text{cm}^3=500\\times10^{-6}\\ \\text{m}^3$",
+       "$W=-10^{5}\\times5\\times10^{-4}=-50$ J"
+      ],
+      "trap": "1 cm³ = $10^{-6}$ m³."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A gas expands by 50 cm³ against a constant pressure of $4\\times10^{5}\\ \\text{N m}^{-2}$. The work done is",
+     "o": [
+      "$-2\\ \\text{J}$",
+      "$-20000\\ \\text{J}$",
+      "$20\\ \\text{J}$",
+      "$-20\\ \\text{J}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Chemistry sign rule: work done <b>by</b> the system (expansion) is negative; work done <b>on</b> the system (compression) is positive.",
+      "formula": "$W=-P_{ext}\\Delta V$",
+      "steps": [
+       "$\\Delta V=50\\ \\text{cm}^3=50\\times10^{-6}\\ \\text{m}^3$",
+       "$W=-4\\times10^{5}\\times5\\times10^{-5}=-20$ J"
+      ],
+      "trap": "1 cm³ = $10^{-6}$ m³."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The work done in the reaction $\\ce{2CO(g) + O2(g) -> 2CO2(g)}$ at 298 K and constant pressure is ($R=8.314$)",
+     "o": [
+      "$1.24\\ \\text{kJ}$",
+      "$-2.48\\ \\text{kJ}$",
+      "$4.96\\ \\text{kJ}$",
+      "$2.48\\ \\text{kJ}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "In a reaction at constant T and P, work is done only because the number of moles of <b>gas</b> changes: $W=-\\Delta n_g RT$.",
+      "formula": "$W=-\\Delta n_gRT$",
+      "steps": [
+       "$\\Delta n_g=2-3=-1$",
+       "$W=-(-1)\\times8.314\\times298=2478$ J $=2.48$ kJ"
+      ],
+      "trap": "Count only gases."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The work done in the reaction $\\ce{CaCO3(s) -> CaO(s) + CO2(g)}$ at 1000 K and constant pressure is ($R=8.314$)",
+     "o": [
+      "$-8.31\\ \\text{kJ}$",
+      "$8.31\\ \\text{kJ}$",
+      "$-4.16\\ \\text{kJ}$",
+      "$-16.6\\ \\text{kJ}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "In a reaction at constant T and P, work is done only because the number of moles of <b>gas</b> changes: $W=-\\Delta n_g RT$.",
+      "formula": "$W=-\\Delta n_gRT$",
+      "steps": [
+       "$\\Delta n_g=1-0=1$",
+       "$W=-(1)\\times8.314\\times1000=-8314$ J $=-8.31$ kJ"
+      ],
+      "trap": "Count only gases."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The work done in the reaction $\\ce{N2(g) + 3H2(g) -> 2NH3(g)}$ at 300 K and constant pressure is ($R=8.314$)",
+     "o": [
+      "$2.49\\ \\text{kJ}$",
+      "$9.98\\ \\text{kJ}$",
+      "$4.99\\ \\text{kJ}$",
+      "$-4.99\\ \\text{kJ}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "In a reaction at constant T and P, work is done only because the number of moles of <b>gas</b> changes: $W=-\\Delta n_g RT$.",
+      "formula": "$W=-\\Delta n_gRT$",
+      "steps": [
+       "$\\Delta n_g=2-4=-2$",
+       "$W=-(-2)\\times8.314\\times300=4988$ J $=4.99$ kJ"
+      ],
+      "trap": "Count only gases."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The work done in the reaction $\\ce{2H2O2(l) -> 2H2O(l) + O2(g)}$ at 298 K and constant pressure is ($R=8.314$)",
+     "o": [
+      "$-1.24\\ \\text{kJ}$",
+      "$-2.48\\ \\text{kJ}$",
+      "$2.48\\ \\text{kJ}$",
+      "$-4.96\\ \\text{kJ}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "In a reaction at constant T and P, work is done only because the number of moles of <b>gas</b> changes: $W=-\\Delta n_g RT$.",
+      "formula": "$W=-\\Delta n_gRT$",
+      "steps": [
+       "$\\Delta n_g=1-0=1$",
+       "$W=-(1)\\times8.314\\times298=-2478$ J $=-2.48$ kJ"
+      ],
+      "trap": "Count only gases."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The work done in the reaction $\\ce{PCl5(g) -> PCl3(g) + Cl2(g)}$ at 500 K and constant pressure is ($R=8.314$)",
+     "o": [
+      "$4.16\\ \\text{kJ}$",
+      "$-4.16\\ \\text{kJ}$",
+      "$-8.31\\ \\text{kJ}$",
+      "$-2.08\\ \\text{kJ}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "In a reaction at constant T and P, work is done only because the number of moles of <b>gas</b> changes: $W=-\\Delta n_g RT$.",
+      "formula": "$W=-\\Delta n_gRT$",
+      "steps": [
+       "$\\Delta n_g=2-1=1$",
+       "$W=-(1)\\times8.314\\times500=-4157$ J $=-4.16$ kJ"
+      ],
+      "trap": "Count only gases."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2025 · 19 Apr (M)",
+     "q": "Which reaction involves zero pressure–volume work at constant temperature and pressure?",
+     "o": [
+      "$\\ce{H2(g) + I2(g) -> 2HI(g)}$",
+      "$\\ce{2SO2(g) + O2(g) -> 2SO3(g)}$",
+      "$\\ce{PCl5(g) -> PCl3(g) + Cl2(g)}$",
+      "$\\ce{N2(g) + 3H2(g) -> 2NH3(g)}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "In a reaction at constant T and P, work is done only because the number of moles of <b>gas</b> changes: $W=-\\Delta n_g RT$.",
+      "formula": "",
+      "steps": [
+       "$\\ce{PCl5(g) -> PCl3(g) + Cl2(g)}$: $\\Delta n_g=2-1=+1$.",
+       "$\\ce{N2(g) + 3H2(g) -> 2NH3(g)}$: $\\Delta n_g=2-4=-2$.",
+       "$\\ce{2SO2(g) + O2(g) -> 2SO3(g)}$: $\\Delta n_g=2-3=-1$.",
+       "$\\ce{H2(g) + I2(g) -> 2HI(g)}$: $\\Delta n_g=2-2=0$, no work. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2025 · 19 Apr (M)",
+     "q": "Which reaction involves zero pressure–volume work at constant temperature and pressure?",
+     "o": [
+      "$\\ce{N2(g) + O2(g) -> 2NO(g)}$",
+      "$\\ce{N2(g) + 3H2(g) -> 2NH3(g)}$",
+      "$\\ce{CaCO3(s) -> CaO(s) + CO2(g)}$",
+      "$\\ce{PCl5(g) -> PCl3(g) + Cl2(g)}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "In a reaction at constant T and P, work is done only because the number of moles of <b>gas</b> changes: $W=-\\Delta n_g RT$.",
+      "formula": "",
+      "steps": [
+       "$\\ce{N2(g) + 3H2(g) -> 2NH3(g)}$: $\\Delta n_g=2-4=-2$.",
+       "$\\ce{PCl5(g) -> PCl3(g) + Cl2(g)}$: $\\Delta n_g=2-1=+1$.",
+       "$\\ce{CaCO3(s) -> CaO(s) + CO2(g)}$: $\\Delta n_g=1-0=+1$.",
+       "$\\ce{N2(g) + O2(g) -> 2NO(g)}$: $\\Delta n_g=2-2=0$, no work. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "1 mol of an ideal gas expands isothermally and reversibly from 10 L to 100 L at 300 K. The work done is ($R = 8.314$ J K<sup>−1</sup> mol<sup>−1</sup>)",
+     "o": [
+      "−5.74 kJ",
+      "−11.49 kJ",
+      "+5.74 kJ",
+      "−2.49 kJ"
+     ],
+     "a": 0,
      "exp": {
       "concept": "In a reversible isothermal change the pressure is adjusted in very tiny steps, so the maximum work is obtained. The gas equation then gives a log formula.",
       "formula": "",
@@ -707,12 +1836,12 @@
      "tag": "MHT-CET 2026 · 20 Apr (E)",
      "q": "In which case does the internal energy of a system decrease?",
      "o": [
-      "The system releases heat and does work on the surroundings",
       "Work is done on an insulated system",
       "The system absorbs heat at constant volume",
+      "The system releases heat and does work on the surroundings",
       "An ideal gas expands isothermally"
      ],
-     "a": 0,
+     "a": 2,
      "exp": {
       "concept": "First law: energy cannot be created or destroyed. The change in internal energy equals heat plus work: $\\Delta U=q+W$.",
       "formula": "$\\Delta U=q+W$",
@@ -727,12 +1856,12 @@
      "tag": "MHT-CET 2026 · 17 Apr (E)",
      "q": "2 moles of an ideal gas are compressed isothermally from 25 dm³ to 10 dm³ by a constant pressure of 4 bar. The heat released is (1 dm³ bar = 100 J)",
      "o": [
-      "$6\\ \\text{kJ}$",
-      "$3\\ \\text{kJ}$",
+      "$60\\ \\text{kJ}$",
       "$10\\ \\text{kJ}$",
-      "$60\\ \\text{kJ}$"
+      "$3\\ \\text{kJ}$",
+      "$6\\ \\text{kJ}$"
      ],
-     "a": 0,
+     "a": 3,
      "exp": {
       "concept": "First law: energy cannot be created or destroyed. The change in internal energy equals heat plus work: $\\Delta U=q+W$.",
       "formula": "$q=-W,\\quad W=-P_{ext}\\Delta V$",
@@ -749,12 +1878,12 @@
      "tag": "MHT-CET 2026 · 14 May (M)",
      "q": "A system releases 4 kJ of heat while 8 kJ of work is done on it. The change in internal energy is",
      "o": [
-      "$4\\ \\text{kJ}$",
       "$-12\\ \\text{kJ}$",
-      "$-4\\ \\text{kJ}$",
-      "$12\\ \\text{kJ}$"
+      "$12\\ \\text{kJ}$",
+      "$4\\ \\text{kJ}$",
+      "$-4\\ \\text{kJ}$"
      ],
-     "a": 0,
+     "a": 2,
      "exp": {
       "concept": "First law: energy cannot be created or destroyed. The change in internal energy equals heat plus work: $\\Delta U=q+W$.",
       "formula": "$\\Delta U=q+W$",
@@ -770,10 +1899,10 @@
      "tag": "MHT-CET 2026 · 13 May (M)",
      "q": "A system does 40 kJ of work and absorbs 20 kJ of heat. ΔU is",
      "o": [
-      "$-60\\ \\text{kJ}$",
-      "$-20\\ \\text{kJ}$",
       "$20\\ \\text{kJ}$",
-      "$60\\ \\text{kJ}$"
+      "$-20\\ \\text{kJ}$",
+      "$60\\ \\text{kJ}$",
+      "$-60\\ \\text{kJ}$"
      ],
      "a": 1,
      "exp": {
@@ -791,12 +1920,12 @@
      "tag": "MHT-CET 2026 · 17 Apr (M)",
      "q": "A system receives 50 J of heat and 10 J of work is done on it. ΔU is",
      "o": [
-      "$-60\\ \\text{J}$",
-      "$60\\ \\text{J}$",
       "$40\\ \\text{J}$",
-      "$-40\\ \\text{J}$"
+      "$-40\\ \\text{J}$",
+      "$60\\ \\text{J}$",
+      "$-60\\ \\text{J}$"
      ],
-     "a": 1,
+     "a": 2,
      "exp": {
       "concept": "First law: energy cannot be created or destroyed. The change in internal energy equals heat plus work: $\\Delta U=q+W$.",
       "formula": "$\\Delta U=q+W$",
@@ -812,10 +1941,10 @@
      "tag": "MHT-CET 2026 · 20 Apr (E)",
      "q": "An ideal gas expands from 0.5 dm³ to 3.5 dm³ at a constant pressure of 2 bar and absorbs 1800 J of heat. ΔU is (1 dm³ bar = 100 J)",
      "o": [
-      "$2400\\ \\text{J}$",
+      "$1794\\ \\text{J}$",
       "$600\\ \\text{J}$",
       "$1200\\ \\text{J}$",
-      "$1794\\ \\text{J}$"
+      "$2400\\ \\text{J}$"
      ],
      "a": 2,
      "exp": {
@@ -833,12 +1962,12 @@
      "tag": "MHT-CET 2026 · 19 Apr (M)",
      "q": "A gas absorbs 120 J of heat and expands by $300\\times10^{-6}\\ \\text{m}^3$ against $2\\times10^5\\ \\text{N m}^{-2}$. ΔU is",
      "o": [
-      "$60\\ \\text{J}$",
-      "$-60\\ \\text{J}$",
+      "$120\\ \\text{J}$",
       "$180\\ \\text{J}$",
-      "$120\\ \\text{J}$"
+      "$-60\\ \\text{J}$",
+      "$60\\ \\text{J}$"
      ],
-     "a": 0,
+     "a": 3,
      "exp": {
       "concept": "First law: energy cannot be created or destroyed. The change in internal energy equals heat plus work: $\\Delta U=q+W$.",
       "formula": "$\\Delta U=q-P\\Delta V$",
@@ -854,9 +1983,9 @@
      "q": "A system releases 4 kJ of heat at constant pressure while 12 kJ of work is done on it. ΔH and ΔU are respectively",
      "o": [
       "+8 kJ and −4 kJ",
-      "−4 kJ and −16 kJ",
+      "+4 kJ and +16 kJ",
       "−4 kJ and +8 kJ",
-      "+4 kJ and +16 kJ"
+      "−4 kJ and −16 kJ"
      ],
      "a": 2,
      "exp": {
@@ -871,15 +2000,203 @@
      }
     },
     {
+     "tag": "MHT-CET 2025 · 21 Apr (E)",
+     "q": "A system absorbs 10 kJ of heat and does 25 kJ of work. The change in internal energy is",
+     "o": [
+      "$35\\ \\text{kJ}$",
+      "$-15\\ \\text{kJ}$",
+      "$-35\\ \\text{kJ}$",
+      "$15\\ \\text{kJ}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "First law: energy cannot be created or destroyed. The change in internal energy equals heat plus work: $\\Delta U=q+W$.",
+      "formula": "$\\Delta U=q+W$",
+      "steps": [
+       "Heat absorbed: $q=+10$",
+       "Work done by the system: $W=-25$",
+       "$\\Delta U=(+10)+(-25)=-15$ kJ"
+      ],
+      "trap": "Fix both signs before adding."
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "A system releases 10 kJ of heat and has 20 kJ of work done on it. The change in internal energy is",
+     "o": [
+      "$10\\ \\text{kJ}$",
+      "$-30\\ \\text{kJ}$",
+      "$-10\\ \\text{kJ}$",
+      "$30\\ \\text{kJ}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "First law: energy cannot be created or destroyed. The change in internal energy equals heat plus work: $\\Delta U=q+W$.",
+      "formula": "$\\Delta U=q+W$",
+      "steps": [
+       "Heat released: $q=-10$",
+       "Work done on the system: $W=+20$",
+       "$\\Delta U=(-10)+(+20)=10$ kJ"
+      ],
+      "trap": "Fix both signs before adding."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (E)",
+     "q": "A system absorbs 40 J of heat and does 8 J of work. The change in internal energy is",
+     "o": [
+      "$-48\\ \\text{J}$",
+      "$-32\\ \\text{J}$",
+      "$32\\ \\text{J}$",
+      "$48\\ \\text{J}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "First law: energy cannot be created or destroyed. The change in internal energy equals heat plus work: $\\Delta U=q+W$.",
+      "formula": "$\\Delta U=q+W$",
+      "steps": [
+       "Heat absorbed: $q=+40$",
+       "Work done by the system: $W=-8$",
+       "$\\Delta U=(+40)+(-8)=32$ J"
+      ],
+      "trap": "Fix both signs before adding."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (E)",
+     "q": "A system releases 2 kJ of heat and does 15 kJ of work. The change in internal energy is",
+     "o": [
+      "$-17\\ \\text{kJ}$",
+      "$17\\ \\text{kJ}$",
+      "$13\\ \\text{kJ}$",
+      "$-13\\ \\text{kJ}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "First law: energy cannot be created or destroyed. The change in internal energy equals heat plus work: $\\Delta U=q+W$.",
+      "formula": "$\\Delta U=q+W$",
+      "steps": [
+       "Heat released: $q=-2$",
+       "Work done by the system: $W=-15$",
+       "$\\Delta U=(-2)+(-15)=-17$ kJ"
+      ],
+      "trap": "Fix both signs before adding."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (M)",
+     "q": "A system releases 300 J of heat and does 150 J of work. The change in internal energy is",
+     "o": [
+      "$450\\ \\text{J}$",
+      "$150\\ \\text{J}$",
+      "$-150\\ \\text{J}$",
+      "$-450\\ \\text{J}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "First law: energy cannot be created or destroyed. The change in internal energy equals heat plus work: $\\Delta U=q+W$.",
+      "formula": "$\\Delta U=q+W$",
+      "steps": [
+       "Heat released: $q=-300$",
+       "Work done by the system: $W=-150$",
+       "$\\Delta U=(-300)+(-150)=-450$ J"
+      ],
+      "trap": "Fix both signs before adding."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 02 May (M)",
+     "q": "A system absorbs 605 J of heat and does 380 J of work. The change in internal energy is",
+     "o": [
+      "$-985\\ \\text{J}$",
+      "$-225\\ \\text{J}$",
+      "$225\\ \\text{J}$",
+      "$985\\ \\text{J}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "First law: energy cannot be created or destroyed. The change in internal energy equals heat plus work: $\\Delta U=q+W$.",
+      "formula": "$\\Delta U=q+W$",
+      "steps": [
+       "Heat absorbed: $q=+605$",
+       "Work done by the system: $W=-380$",
+       "$\\Delta U=(+605)+(-380)=225$ J"
+      ],
+      "trap": "Fix both signs before adding."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (M)",
+     "q": "An ideal gas absorbs 10000 J of heat and expands from 5 L to 8 L against a constant pressure of 2 bar. ΔU is (1 L bar = 100 J)",
+     "o": [
+      "$10600\\ \\text{J}$",
+      "$-9400\\ \\text{J}$",
+      "$9400\\ \\text{J}$",
+      "$9994\\ \\text{J}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "First law: energy cannot be created or destroyed. The change in internal energy equals heat plus work: $\\Delta U=q+W$.",
+      "formula": "$\\Delta U=q-P_{ext}\\Delta V$",
+      "steps": [
+       "$W=-2\\times(8-5)=-6$ L bar $=-600$ J",
+       "$q=+10000$ J",
+       "$\\Delta U=10000-600=9400$ J"
+      ],
+      "trap": "Change L bar to J before adding."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (E)",
+     "q": "An ideal gas absorbs 800 J of heat and expands from 10 L to 20 L against a constant pressure of 1 bar. ΔU is (1 L bar = 100 J)",
+     "o": [
+      "$200\\ \\text{J}$",
+      "$1800\\ \\text{J}$",
+      "$790\\ \\text{J}$",
+      "$-200\\ \\text{J}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "First law: energy cannot be created or destroyed. The change in internal energy equals heat plus work: $\\Delta U=q+W$.",
+      "formula": "$\\Delta U=q-P_{ext}\\Delta V$",
+      "steps": [
+       "$W=-1\\times(20-10)=-10$ L bar $=-1000$ J",
+       "$q=+800$ J",
+       "$\\Delta U=800-1000=-200$ J"
+      ],
+      "trap": "Change L bar to J before adding."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 02 May (E)",
+     "q": "100 L of a gas absorbs 302.6 J of heat and expands to 200 L against 2 atm. ΔU is (1 L atm = 101.3 J)",
+     "o": [
+      "$20563\\ \\text{J}$",
+      "$-200\\ \\text{J}$",
+      "$102.6\\ \\text{J}$",
+      "$-19957\\ \\text{J}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "First law: energy cannot be created or destroyed. The change in internal energy equals heat plus work: $\\Delta U=q+W$.",
+      "formula": "$\\Delta U=q-P_{ext}\\Delta V$",
+      "steps": [
+       "$W=-2\\times100=-200$ L atm $=-20260$ J",
+       "$\\Delta U=302.6-20260=-19957$ J"
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "MHT-CET 2024 · 10 May (M)",
      "q": "Which from following statements is true about internal energy?",
      "o": [
-      "It increases with increase in temperature.",
       "It is not a state function.",
-      "It decreases with increase in temperature.",
-      "Remain constant on changing temperature."
+      "Remain constant on changing temperature.",
+      "It increases with increase in temperature.",
+      "It decreases with increase in temperature."
      ],
-     "a": 0,
+     "a": 2,
      "exp": {
       "concept": "Internal energy is the total energy stored in a system, including the kinetic energy of its molecules.",
       "formula": "",
@@ -888,6 +2205,236 @@
        "So U increases with temperature; U is a state function."
       ],
       "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (E)",
+     "q": "An ideal gas absorbs 210 J of heat and expands from 3 L to 6 L against a constant pressure of 1 bar. ΔU is (1 L bar = 100 J)",
+     "o": [
+      "$90\\ \\text{J}$",
+      "$510\\ \\text{J}$",
+      "$207\\ \\text{J}$",
+      "$-90\\ \\text{J}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "First law: energy cannot be created or destroyed. The change in internal energy equals heat plus work: $\\Delta U=q+W$.",
+      "formula": "$\\Delta U=q-P_{ext}\\Delta V$",
+      "steps": [
+       "$W=-1\\times(6-3)=-3$ L bar $=-300$ J",
+       "$q=+210$ J",
+       "$\\Delta U=210-300=-90$ J"
+      ],
+      "trap": "Change L bar to J before adding."
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (E)",
+     "q": "A gas absorbs 150 J of heat and expands by 300 cm³ against $2\\times10^5\\ \\text{N m}^{-2}$. ΔU is",
+     "o": [
+      "$90\\ \\text{J}$",
+      "$-90\\ \\text{J}$",
+      "$150\\ \\text{J}$",
+      "$210\\ \\text{J}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "First law: energy cannot be created or destroyed. The change in internal energy equals heat plus work: $\\Delta U=q+W$.",
+      "formula": "$\\Delta U=q-P\\Delta V$",
+      "steps": [
+       "$W=-2\\times10^5\\times300\\times10^{-6}=-60$ J",
+       "$\\Delta U=150-60=90$ J"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A system absorbs 75 kJ of heat and does 30 kJ of work. The change in internal energy is",
+     "o": [
+      "$105\\ \\text{kJ}$",
+      "$45\\ \\text{kJ}$",
+      "$-105\\ \\text{kJ}$",
+      "$-45\\ \\text{kJ}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "First law: energy cannot be created or destroyed. The change in internal energy equals heat plus work: $\\Delta U=q+W$.",
+      "formula": "$\\Delta U=q+W$",
+      "steps": [
+       "Heat absorbed: $q=+75$",
+       "Work done by the system: $W=-30$",
+       "$\\Delta U=(+75)+(-30)=45$ kJ"
+      ],
+      "trap": "Fix both signs before adding."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A system releases 45 kJ of heat and has 60 kJ of work done on it. The change in internal energy is",
+     "o": [
+      "$-105\\ \\text{kJ}$",
+      "$-15\\ \\text{kJ}$",
+      "$105\\ \\text{kJ}$",
+      "$15\\ \\text{kJ}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "First law: energy cannot be created or destroyed. The change in internal energy equals heat plus work: $\\Delta U=q+W$.",
+      "formula": "$\\Delta U=q+W$",
+      "steps": [
+       "Heat released: $q=-45$",
+       "Work done on the system: $W=+60$",
+       "$\\Delta U=(-45)+(+60)=15$ kJ"
+      ],
+      "trap": "Fix both signs before adding."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A system absorbs 120 J of heat and has 35 J of work done on it. The change in internal energy is",
+     "o": [
+      "$85\\ \\text{J}$",
+      "$-155\\ \\text{J}$",
+      "$155\\ \\text{J}$",
+      "$-85\\ \\text{J}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "First law: energy cannot be created or destroyed. The change in internal energy equals heat plus work: $\\Delta U=q+W$.",
+      "formula": "$\\Delta U=q+W$",
+      "steps": [
+       "Heat absorbed: $q=+120$",
+       "Work done on the system: $W=+35$",
+       "$\\Delta U=(+120)+(+35)=155$ J"
+      ],
+      "trap": "Fix both signs before adding."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A system releases 500 J of heat and does 200 J of work. The change in internal energy is",
+     "o": [
+      "$-700\\ \\text{J}$",
+      "$300\\ \\text{J}$",
+      "$700\\ \\text{J}$",
+      "$-300\\ \\text{J}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "First law: energy cannot be created or destroyed. The change in internal energy equals heat plus work: $\\Delta U=q+W$.",
+      "formula": "$\\Delta U=q+W$",
+      "steps": [
+       "Heat released: $q=-500$",
+       "Work done by the system: $W=-200$",
+       "$\\Delta U=(-500)+(-200)=-700$ J"
+      ],
+      "trap": "Fix both signs before adding."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A system absorbs 18 kJ of heat and does 26 kJ of work. The change in internal energy is",
+     "o": [
+      "$8\\ \\text{kJ}$",
+      "$-8\\ \\text{kJ}$",
+      "$-44\\ \\text{kJ}$",
+      "$44\\ \\text{kJ}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "First law: energy cannot be created or destroyed. The change in internal energy equals heat plus work: $\\Delta U=q+W$.",
+      "formula": "$\\Delta U=q+W$",
+      "steps": [
+       "Heat absorbed: $q=+18$",
+       "Work done by the system: $W=-26$",
+       "$\\Delta U=(+18)+(-26)=-8$ kJ"
+      ],
+      "trap": "Fix both signs before adding."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A system releases 12 kJ of heat and has 9 kJ of work done on it. The change in internal energy is",
+     "o": [
+      "$-21\\ \\text{kJ}$",
+      "$3\\ \\text{kJ}$",
+      "$21\\ \\text{kJ}$",
+      "$-3\\ \\text{kJ}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "First law: energy cannot be created or destroyed. The change in internal energy equals heat plus work: $\\Delta U=q+W$.",
+      "formula": "$\\Delta U=q+W$",
+      "steps": [
+       "Heat released: $q=-12$",
+       "Work done on the system: $W=+9$",
+       "$\\Delta U=(-12)+(+9)=-3$ kJ"
+      ],
+      "trap": "Fix both signs before adding."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "An ideal gas absorbs 1500 J of heat and expands from 1 L to 5 L against a constant pressure of 2 bar. ΔU is (1 L bar = 100 J)",
+     "o": [
+      "$2300\\ \\text{J}$",
+      "$700\\ \\text{J}$",
+      "$-700\\ \\text{J}$",
+      "$1492\\ \\text{J}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "First law: energy cannot be created or destroyed. The change in internal energy equals heat plus work: $\\Delta U=q+W$.",
+      "formula": "$\\Delta U=q-P_{ext}\\Delta V$",
+      "steps": [
+       "$W=-2\\times(5-1)=-8$ L bar $=-800$ J",
+       "$q=+1500$ J",
+       "$\\Delta U=1500-800=700$ J"
+      ],
+      "trap": "Change L bar to J before adding."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "An ideal gas absorbs 600 J of heat and expands from 2 L to 10 L against a constant pressure of 1 bar. ΔU is (1 L bar = 100 J)",
+     "o": [
+      "$592\\ \\text{J}$",
+      "$-200\\ \\text{J}$",
+      "$1400\\ \\text{J}$",
+      "$200\\ \\text{J}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "First law: energy cannot be created or destroyed. The change in internal energy equals heat plus work: $\\Delta U=q+W$.",
+      "formula": "$\\Delta U=q-P_{ext}\\Delta V$",
+      "steps": [
+       "$W=-1\\times(10-2)=-8$ L bar $=-800$ J",
+       "$q=+600$ J",
+       "$\\Delta U=600-800=-200$ J"
+      ],
+      "trap": "Change L bar to J before adding."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "An ideal gas absorbs 2400 J of heat and expands from 2 L to 8 L against a constant pressure of 3 bar. ΔU is (1 L bar = 100 J)",
+     "o": [
+      "$-600\\ \\text{J}$",
+      "$4200\\ \\text{J}$",
+      "$600\\ \\text{J}$",
+      "$2382\\ \\text{J}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "First law: energy cannot be created or destroyed. The change in internal energy equals heat plus work: $\\Delta U=q+W$.",
+      "formula": "$\\Delta U=q-P_{ext}\\Delta V$",
+      "steps": [
+       "$W=-3\\times(8-2)=-18$ L bar $=-1800$ J",
+       "$q=+2400$ J",
+       "$\\Delta U=2400-1800=600$ J"
+      ],
+      "trap": "Change L bar to J before adding."
      }
     }
    ]
@@ -926,12 +2473,12 @@
      "tag": "MHT-CET 2026 · 14 May (E)",
      "q": "$\\ce{CH4(g) -> C(g) + 4H(g)}$, ΔH = 1660 kJ mol⁻¹. This enthalpy change is called the enthalpy of",
      "o": [
-      "combustion",
-      "atomisation",
       "sublimation",
-      "formation"
+      "formation",
+      "combustion",
+      "atomisation"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "Enthalpy of atomisation is the heat needed to break one mole of a substance completely into gaseous atoms.",
       "formula": "",
@@ -946,12 +2493,12 @@
      "tag": "MHT-CET 2026 · 12 May (M)",
      "q": "Which of the following enthalpy changes is negative?",
      "o": [
+      "Enthalpy of sublimation",
       "Enthalpy of vaporisation",
       "Enthalpy of freezing",
-      "Enthalpy of sublimation",
       "Enthalpy of fusion"
      ],
-     "a": 1,
+     "a": 2,
      "exp": {
       "concept": "Melting, vaporisation and sublimation absorb heat (positive ΔH). Freezing, condensation and deposition release heat (negative ΔH).",
       "formula": "",
@@ -966,12 +2513,12 @@
      "tag": "MHT-CET 2026 · 17 Apr (E)",
      "q": "Which of the following processes is endothermic?",
      "o": [
-      "Combustion of methane",
       "Condensation of steam",
-      "Sublimation of dry ice",
-      "Freezing of water"
+      "Freezing of water",
+      "Combustion of methane",
+      "Sublimation of dry ice"
      ],
-     "a": 2,
+     "a": 3,
      "exp": {
       "concept": "Melting, vaporisation and sublimation absorb heat (positive ΔH). Freezing, condensation and deposition release heat (negative ΔH).",
       "formula": "",
@@ -987,11 +2534,11 @@
      "q": "For the reaction $\\ce{S(s) + O2(g) -> SO2(g)}$, which relation is correct?",
      "o": [
       "ΔH > ΔU",
-      "ΔH = 0",
+      "ΔH = ΔU",
       "ΔH < ΔU",
-      "ΔH = ΔU"
+      "ΔH = 0"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "Enthalpy and internal energy differ by the pressure–volume work of the gases: $\\Delta H=\\Delta U+\\Delta n_g RT$. Count only gases.",
       "formula": "$\\Delta H=\\Delta U+\\Delta n_gRT$",
@@ -1006,8 +2553,8 @@
      "tag": "MHT-CET 2026 · 14 May (E)",
      "q": "$\\ce{S + 3/2 O2 -> SO3}$, ΔH = −5Y kJ and $\\ce{SO2 + 1/2 O2 -> SO3}$, ΔH = −3Y kJ. The enthalpy of formation of $\\ce{SO2}$ is",
      "o": [
-      "−8Y kJ",
       "2Y kJ",
+      "−8Y kJ",
       "−15Y kJ",
       "−2Y kJ"
      ],
@@ -1029,9 +2576,9 @@
      "q": "1 mole each of $\\ce{NH3(g)}$ and $\\ce{HCl(g)}$ react to form solid $\\ce{NH4Cl}$. The value of $\\Delta n_g$ is",
      "o": [
       "−2",
-      "+1",
+      "−1",
       "0",
-      "−1"
+      "+1"
      ],
      "a": 0,
      "exp": {
@@ -1049,12 +2596,12 @@
      "tag": "MHT-CET 2026 · 19 May (E)",
      "q": "Calculate $\\Delta_fH$ of $\\ce{C2H4(g)}$ from: $\\ce{C2H4 + 3O2 -> 2CO2 + 2H2O}$, ΔH = −1411 kJ; $\\Delta_fH$($\\ce{CO2}$) = −393 and $\\Delta_fH$($\\ce{H2O}$) = −285 kJ mol⁻¹.",
      "o": [
-      "$-55\\ \\text{kJ mol}^{-1}$",
-      "$733\\ \\text{kJ mol}^{-1}$",
+      "$55\\ \\text{kJ mol}^{-1}$",
       "$2767\\ \\text{kJ mol}^{-1}$",
-      "$55\\ \\text{kJ mol}^{-1}$"
+      "$-55\\ \\text{kJ mol}^{-1}$",
+      "$733\\ \\text{kJ mol}^{-1}$"
      ],
-     "a": 3,
+     "a": 0,
      "exp": {
       "concept": "Reaction enthalpy from formation enthalpies: products minus reactants, each multiplied by its coefficient. For an element in its standard state $\\Delta_fH^\\circ=0$.",
       "formula": "$\\Delta_rH=\\sum\\Delta_fH(\\text{products})-\\sum\\Delta_fH(\\text{reactants})$",
@@ -1070,12 +2617,12 @@
      "tag": "MHT-CET 2026 · 15 May (E)",
      "q": "The standard enthalpy of combustion of $\\ce{C2H2(g)}$ is ($\\Delta_fH$ in kJ mol⁻¹: $\\ce{CO2}$ = −390, $\\ce{H2O(l)}$ = −285, $\\ce{C2H2}$ = +225)",
      "o": [
-      "$1290\\ \\text{kJ mol}^{-1}$",
       "$-1290\\ \\text{kJ mol}^{-1}$",
-      "$-900\\ \\text{kJ mol}^{-1}$",
-      "$-840\\ \\text{kJ mol}^{-1}$"
+      "$-840\\ \\text{kJ mol}^{-1}$",
+      "$1290\\ \\text{kJ mol}^{-1}$",
+      "$-900\\ \\text{kJ mol}^{-1}$"
      ],
-     "a": 1,
+     "a": 0,
      "exp": {
       "concept": "Reaction enthalpy from formation enthalpies: products minus reactants, each multiplied by its coefficient. For an element in its standard state $\\Delta_fH^\\circ=0$.",
       "formula": "$\\Delta_rH=\\sum\\Delta_fH(\\text{products})-\\sum\\Delta_fH(\\text{reactants})$",
@@ -1093,8 +2640,8 @@
      "q": "ΔH for $\\ce{2C2H6 + 7O2 -> 4CO2 + 6H2O(l)}$ is ($\\Delta_fH$ in kJ mol⁻¹: $\\ce{C2H6}$ = −85, $\\ce{CO2}$ = −390, $\\ce{H2O}$ = −285)",
      "o": [
       "$-1550\\ \\text{kJ}$",
-      "$-590\\ \\text{kJ}$",
       "$-3440\\ \\text{kJ}$",
+      "$-590\\ \\text{kJ}$",
       "$-3100\\ \\text{kJ}$"
      ],
      "a": 3,
@@ -1113,12 +2660,12 @@
      "tag": "MHT-CET 2026 · 17 Apr (E)",
      "q": "The enthalpy of combustion of CO is ($\\Delta_fH$: CO = −110, $\\ce{CO2}$ = −393 kJ mol⁻¹)",
      "o": [
-      "$283\\ \\text{kJ mol}^{-1}$",
       "$-503\\ \\text{kJ mol}^{-1}$",
       "$-283\\ \\text{kJ mol}^{-1}$",
-      "$-393\\ \\text{kJ mol}^{-1}$"
+      "$-393\\ \\text{kJ mol}^{-1}$",
+      "$283\\ \\text{kJ mol}^{-1}$"
      ],
-     "a": 2,
+     "a": 1,
      "exp": {
       "concept": "Reaction enthalpy from formation enthalpies: products minus reactants, each multiplied by its coefficient. For an element in its standard state $\\Delta_fH^\\circ=0$.",
       "formula": "$\\Delta_rH=\\sum\\Delta_fH(\\text{products})-\\sum\\Delta_fH(\\text{reactants})$",
@@ -1133,12 +2680,12 @@
      "tag": "MHT-CET 2026 · 12 May (M)",
      "q": "The enthalpies of combustion of C, $\\ce{H2}$ and $\\ce{CH4}$ are −393.5, −285.8 and −890.3 kJ mol⁻¹. The enthalpy of formation of methane is",
      "o": [
-      "$-1855\\ \\text{kJ mol}^{-1}$",
+      "$74.8\\ \\text{kJ mol}^{-1}$",
       "$211\\ \\text{kJ mol}^{-1}$",
-      "$-74.8\\ \\text{kJ mol}^{-1}$",
-      "$74.8\\ \\text{kJ mol}^{-1}$"
+      "$-1855\\ \\text{kJ mol}^{-1}$",
+      "$-74.8\\ \\text{kJ mol}^{-1}$"
      ],
-     "a": 2,
+     "a": 3,
      "exp": {
       "concept": "When combustion enthalpies are given, the order is reversed: reactants minus products.",
       "formula": "$\\Delta_rH=\\sum\\Delta_cH(\\text{reactants})-\\sum\\Delta_cH(\\text{products})$",
@@ -1154,12 +2701,12 @@
      "tag": "MHT-CET 2026 · 20 Apr (E)",
      "q": "The enthalpies of combustion of C, $\\ce{H2}$ and $\\ce{CH4}$ are −390, −285 and −890 kJ mol⁻¹. The enthalpy of formation of methane is",
      "o": [
-      "$-70\\ \\text{kJ mol}^{-1}$",
-      "$70\\ \\text{kJ mol}^{-1}$",
       "$215\\ \\text{kJ mol}^{-1}$",
-      "$-1850\\ \\text{kJ mol}^{-1}$"
+      "$-70\\ \\text{kJ mol}^{-1}$",
+      "$-1850\\ \\text{kJ mol}^{-1}$",
+      "$70\\ \\text{kJ mol}^{-1}$"
      ],
-     "a": 0,
+     "a": 1,
      "exp": {
       "concept": "When combustion enthalpies are given, the order is reversed: reactants minus products.",
       "formula": "$\\Delta_rH=\\sum\\Delta_cH(\\text{reactants})-\\sum\\Delta_cH(\\text{products})$",
@@ -1175,12 +2722,12 @@
      "tag": "MHT-CET 2026 · 17 Apr (M)",
      "q": "The enthalpies of combustion of $\\ce{H2}$, cyclohexene and cyclohexane are −241, −3800 and −3920 kJ mol⁻¹. The heat of hydrogenation of cyclohexene is",
      "o": [
-      "$-361\\ \\text{kJ mol}^{-1}$",
+      "$-121\\ \\text{kJ mol}^{-1}$",
       "$120\\ \\text{kJ mol}^{-1}$",
-      "$121\\ \\text{kJ mol}^{-1}$",
-      "$-121\\ \\text{kJ mol}^{-1}$"
+      "$-361\\ \\text{kJ mol}^{-1}$",
+      "$121\\ \\text{kJ mol}^{-1}$"
      ],
-     "a": 3,
+     "a": 0,
      "exp": {
       "concept": "When combustion enthalpies are given, the order is reversed: reactants minus products.",
       "formula": "$\\Delta_rH=\\sum\\Delta_cH(\\text{reactants})-\\sum\\Delta_cH(\\text{products})$",
@@ -1196,12 +2743,12 @@
      "tag": "MHT-CET 2026 · 19 May (E)",
      "q": "If $\\Delta_{fus}H$ and $\\Delta_{vap}H$ of water are 6.0 and 45.0 kJ mol⁻¹, its enthalpy of sublimation is",
      "o": [
-      "$39\\ \\text{kJ mol}^{-1}$",
       "$51\\ \\text{kJ mol}^{-1}$",
+      "$7.5\\ \\text{kJ mol}^{-1}$",
       "$270\\ \\text{kJ mol}^{-1}$",
-      "$7.5\\ \\text{kJ mol}^{-1}$"
+      "$39\\ \\text{kJ mol}^{-1}$"
      ],
-     "a": 1,
+     "a": 0,
      "exp": {
       "concept": "Melting, vaporisation and sublimation absorb heat (positive ΔH). Freezing, condensation and deposition release heat (negative ΔH).",
       "formula": "$\\Delta_{sub}H=\\Delta_{fus}H+\\Delta_{vap}H$",
@@ -1216,12 +2763,12 @@
      "tag": "MHT-CET 2026 · 13 May (E)",
      "q": "17.64 kJ of heat is needed to vaporise 16 g of methanol. The enthalpy of vaporisation of methanol is",
      "o": [
+      "$8.82\\ \\text{kJ mol}^{-1}$",
       "$17.64\\ \\text{kJ mol}^{-1}$",
-      "$35.28\\ \\text{kJ mol}^{-1}$",
       "$70.56\\ \\text{kJ mol}^{-1}$",
-      "$8.82\\ \\text{kJ mol}^{-1}$"
+      "$35.28\\ \\text{kJ mol}^{-1}$"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "Enthalpy of vaporisation is for one mole, so find how many moles were vaporised.",
       "formula": "$\\Delta_{vap}H=\\dfrac{q}{n}$",
@@ -1237,10 +2784,10 @@
      "tag": "MHT-CET 2026 · 20 May (M)",
      "q": "$\\ce{CH2O(g) + O2(g) -> CO2(g) + H2O(g)}$, ΔH = −527 kJ. The heat evolved when 33 g of $\\ce{CO2}$ is formed is",
      "o": [
-      "$263.5\\ \\text{kJ}$",
+      "$702.7\\ \\text{kJ}$",
       "$395.2\\ \\text{kJ}$",
-      "$527\\ \\text{kJ}$",
-      "$702.7\\ \\text{kJ}$"
+      "$263.5\\ \\text{kJ}$",
+      "$527\\ \\text{kJ}$"
      ],
      "a": 1,
      "exp": {
@@ -1258,12 +2805,12 @@
      "tag": "MHT-CET 2026 · 16 Apr (E)",
      "q": "The heat released when 35.2 g of $\\ce{CO2}$ is formed by burning carbon is ($\\Delta_cH$ of carbon = −393.5 kJ mol⁻¹)",
      "o": [
-      "$314.8\\ \\text{kJ}$",
-      "$393.5\\ \\text{kJ}$",
+      "$491.9\\ \\text{kJ}$",
       "$157.4\\ \\text{kJ}$",
-      "$491.9\\ \\text{kJ}$"
+      "$393.5\\ \\text{kJ}$",
+      "$314.8\\ \\text{kJ}$"
      ],
-     "a": 0,
+     "a": 3,
      "exp": {
       "concept": "ΔH in an equation is for the number of moles written. Scale it to the given amount.",
       "formula": "$q=n\\times\\Delta H$",
@@ -1279,10 +2826,10 @@
      "tag": "MHT-CET 2026 · 16 Apr (E)",
      "q": "$\\ce{4CO + 2NO2 -> 4CO2 + N2}$, ΔH = −1200 kJ. The enthalpy change when 6 g of CO reacts is",
      "o": [
-      "$-300\\ \\text{kJ}$",
+      "$64.3\\ \\text{kJ}$",
       "$-257\\ \\text{kJ}$",
       "$-64.3\\ \\text{kJ}$",
-      "$64.3\\ \\text{kJ}$"
+      "$-300\\ \\text{kJ}$"
      ],
      "a": 2,
      "exp": {
@@ -1301,11 +2848,11 @@
      "q": "$\\ce{2C(s) + 3H2(g) -> C2H6(g)}$. If ΔU = −80 kJ at 300 K, ΔH is ($R=8.314$)",
      "o": [
       "$-80\\ \\text{kJ}$",
-      "$-92.47\\ \\text{kJ}$",
       "$-84.99\\ \\text{kJ}$",
+      "$-92.47\\ \\text{kJ}$",
       "$-75.01\\ \\text{kJ}$"
      ],
-     "a": 2,
+     "a": 1,
      "exp": {
       "concept": "Enthalpy and internal energy differ by the pressure–volume work of the gases: $\\Delta H=\\Delta U+\\Delta n_g RT$. Count only gases.",
       "formula": "$\\Delta H=\\Delta U+\\Delta n_gRT$",
@@ -1321,12 +2868,12 @@
      "tag": "MHT-CET 2026 · 15 Apr (M)",
      "q": "The enthalpy of combustion of liquid ethanol at 27 °C is −1366.5 kJ mol⁻¹. ΔU is ($R=8.314$)",
      "o": [
-      "$-1369\\ \\text{kJ mol}^{-1}$",
-      "$-1361.5\\ \\text{kJ mol}^{-1}$",
       "$-1364\\ \\text{kJ mol}^{-1}$",
-      "$-1371.5\\ \\text{kJ mol}^{-1}$"
+      "$-1371.5\\ \\text{kJ mol}^{-1}$",
+      "$-1369\\ \\text{kJ mol}^{-1}$",
+      "$-1361.5\\ \\text{kJ mol}^{-1}$"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "Enthalpy and internal energy differ by the pressure–volume work of the gases: $\\Delta H=\\Delta U+\\Delta n_g RT$. Count only gases.",
       "formula": "$\\Delta U=\\Delta H-\\Delta n_gRT$",
@@ -1343,12 +2890,12 @@
      "tag": "MHT-CET 2026 · 20 Apr (M)",
      "q": "Identify the law for the statement \"Overall the enthalpy change for a reaction is equal to sum of enthalpy changes of individual steps in the reaction\"",
      "o": [
-      "Second law of thermodynamics",
       "Hess's law",
-      "Avogadro's law",
-      "First law of thermodynamics"
+      "First law of thermodynamics",
+      "Second law of thermodynamics",
+      "Avogadro's law"
      ],
-     "a": 1,
+     "a": 0,
      "exp": {
       "concept": "Hess's law: enthalpy change is the same whether the reaction happens in one step or many. So equations and their ΔH values can be added, subtracted and multiplied.",
       "formula": "",
@@ -1359,15 +2906,625 @@
      }
     },
     {
+     "tag": "MHT-CET 2025 · 20 Apr (E)",
+     "q": "ΔH for $\\ce{C2H4 + 3O2 -> 2CO2 + 2H2O(l)}$ is ($\\Delta_fH$ in kJ mol⁻¹: $\\ce{C2H4}$ = −52, $\\ce{CO2}$ = −390, $\\ce{H2O}$ = −286)",
+     "o": [
+      "$-1404\\ \\text{kJ mol}^{-1}$",
+      "$1300\\ \\text{kJ mol}^{-1}$",
+      "$-1300\\ \\text{kJ mol}^{-1}$",
+      "$-650\\ \\text{kJ mol}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Reaction enthalpy from formation enthalpies: products minus reactants, each multiplied by its coefficient. For an element in its standard state $\\Delta_fH^\\circ=0$.",
+      "formula": "$\\Delta_rH=\\sum\\Delta_fH(\\text{products})-\\sum\\Delta_fH(\\text{reactants})$",
+      "steps": [
+       "Products: $2(-390)+2(-286)=-1352$",
+       "Reactants: $1(-52)+3(0)=-52$",
+       "$\\Delta_rH=-1352-(-52)=-1300$ kJ"
+      ],
+      "trap": "Products minus reactants, with each value multiplied by its coefficient."
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (M)",
+     "q": "$\\ce{N2 + 3H2 -> 2NH3}$, $\\Delta_rH^\\circ=-92.0$ kJ. The standard enthalpy of formation of $\\ce{NH3}$ is",
+     "o": [
+      "$46\\ \\text{kJ mol}^{-1}$",
+      "$-46\\ \\text{kJ mol}^{-1}$",
+      "$-184\\ \\text{kJ mol}^{-1}$",
+      "$-92\\ \\text{kJ mol}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Enthalpy of formation is for <b>one</b> mole of the compound.",
+      "formula": "$\\Delta_fH=\\dfrac{\\Delta_rH}{\\text{moles formed}}$",
+      "steps": [
+       "The equation forms 2 moles of $\\ce{NH3}$.",
+       "$\\Delta_fH=\\dfrac{-92.0}{2}=-46.0\\ \\text{kJ mol}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (M)",
+     "q": "11.8 kJ of heat vaporises 11.5 g of ethanol (M = 46). Its molar enthalpy of vaporisation is",
+     "o": [
+      "$47.2\\ \\text{kJ mol}^{-1}$",
+      "$94.4\\ \\text{kJ mol}^{-1}$",
+      "$11.8\\ \\text{kJ mol}^{-1}$",
+      "$23.6\\ \\text{kJ mol}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Enthalpy of vaporisation is for one mole, so find the moles vaporised.",
+      "formula": "$\\Delta_{vap}H=\\dfrac qn$",
+      "steps": [
+       "$n=\\dfrac{11.5}{46}=0.25$ mol",
+       "$\\Delta_{vap}H=\\dfrac{11.8}{0.25}=47.2\\ \\text{kJ mol}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (E)",
+     "q": "5.1 kJ of heat vaporises 13 g of benzene (M = 78). Its molar enthalpy of vaporisation is",
+     "o": [
+      "$30.6\\ \\text{kJ mol}^{-1}$",
+      "$5.1\\ \\text{kJ mol}^{-1}$",
+      "$61.2\\ \\text{kJ mol}^{-1}$",
+      "$15.3\\ \\text{kJ mol}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Enthalpy of vaporisation is for one mole, so find the moles vaporised.",
+      "formula": "$\\Delta_{vap}H=\\dfrac qn$",
+      "steps": [
+       "$n=\\dfrac{13}{78}=0.167$ mol",
+       "$\\Delta_{vap}H=\\dfrac{5.1}{0.167}=30.6\\ \\text{kJ mol}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (E)",
+     "q": "$\\ce{2H2(g) + O2(g) -> 2H2O(g)}$, ΔH° = −573.2 kJ. The heat of decomposition of water per mole is",
+     "o": [
+      "$286.6\\ \\text{kJ mol}^{-1}$",
+      "$-573.2\\ \\text{kJ mol}^{-1}$",
+      "$-286.6\\ \\text{kJ mol}^{-1}$",
+      "$573.2\\ \\text{kJ mol}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Reversing an equation changes the sign of ΔH. Dividing the equation by 2 halves ΔH.",
+      "formula": "",
+      "steps": [
+       "Reverse: $\\ce{2H2O -> 2H2 + O2}$, ΔH = +573.2 kJ",
+       "Per mole: $\\dfrac{573.2}{2}=+286.6\\ \\text{kJ mol}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 03 May (E)",
+     "q": "$\\ce{C(g) + 4H(g) -> CH4(g)}$, ΔH° = −1665 kJ. The C–H bond energy is",
+     "o": [
+      "$416.25\\ \\text{kJ mol}^{-1}$",
+      "$832.5\\ \\text{kJ mol}^{-1}$",
+      "$1665\\ \\text{kJ mol}^{-1}$",
+      "$333\\ \\text{kJ mol}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Bond energy is the energy needed to break one mole of bonds. Making bonds releases the same energy.",
+      "formula": "$\\dfrac{1665}{4}$",
+      "steps": [
+       "4 C–H bonds are formed and release 1665 kJ.",
+       "One mole of bonds: $\\dfrac{1665}{4}=416.25\\ \\text{kJ mol}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 02 May (E)",
+     "q": "$\\ce{CH2=CH2 + H2 -> CH3-CH3}$. Bond energies in kJ mol⁻¹: C–H 414, C–C 347, C=C 615, H–H 435. ΔH is",
+     "o": [
+      "$-289\\ \\text{kJ}$",
+      "$-125\\ \\text{kJ}$",
+      "$125\\ \\text{kJ}$",
+      "$-539\\ \\text{kJ}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Energy is absorbed to break bonds and released when bonds form.",
+      "formula": "$\\Delta H=\\sum\\text{bonds broken}-\\sum\\text{bonds formed}$",
+      "steps": [
+       "Broken: C=C + H–H $=615+435=1050$",
+       "Formed: C–C + 2 C–H $=347+828=1175$",
+       "$\\Delta H=1050-1175=-125$ kJ"
+      ],
+      "trap": "It is broken − formed, the opposite order to formation enthalpies."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 03 May (E)",
+     "q": "$\\ce{C + O2 -> CO2}$, ΔH = Q; $\\ce{C + 1/2 O2 -> CO}$, ΔH = −x; $\\ce{CO + 1/2 O2 -> CO2}$, ΔH = −y. The value of Q is",
+     "o": [
+      "x + y",
+      "−(x + y)",
+      "y − x",
+      "x − y"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Hess's law: enthalpy change is the same whether the reaction happens in one step or many. So equations and their ΔH values can be added, subtracted and multiplied.",
+      "formula": "",
+      "steps": [
+       "Add the second and third equations: CO cancels.",
+       "The sum is $\\ce{C + O2 -> CO2}$, the first equation.",
+       "$Q=-x-y=-(x+y)$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (M)",
+     "q": "For $\\ce{C3H8(g) + 5O2(g) -> 3CO2(g) + 4H2O(l)}$ at constant temperature, ΔH − ΔU is",
+     "o": [
+      "+3RT",
+      "−3RT",
+      "−RT",
+      "+RT"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Enthalpy and internal energy differ by the pressure–volume work of the gases: $\\Delta H=\\Delta U+\\Delta n_g RT$. Count only gases.",
+      "formula": "$\\Delta H-\\Delta U=\\Delta n_gRT$",
+      "steps": [
+       "Gaseous products: 3 ($\\ce{CO2}$). Water is a liquid.",
+       "Gaseous reactants: 1 + 5 = 6",
+       "$\\Delta n_g=3-6=-3$, so the difference is −3RT."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (M)",
+     "q": "For $\\ce{NH2CN(s) + 3/2 O2(g) -> N2(g) + CO2(g) + H2O(l)}$ at 298 K, ΔU = -740.5 kJ. ΔH is ($R=8.314$)",
+     "o": [
+      "$-736.784\\ \\text{kJ}$",
+      "$-739.261\\ \\text{kJ}$",
+      "$-741.739\\ \\text{kJ}$",
+      "$-740.5\\ \\text{kJ}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Enthalpy and internal energy differ by the pressure–volume work of the gases: $\\Delta H=\\Delta U+\\Delta n_g RT$. Count only gases.",
+      "formula": "$\\Delta H=\\Delta U+\\Delta n_gRT$",
+      "steps": [
+       "$\\Delta n_g=2-1.5=0.5$ (gases only)",
+       "$\\Delta n_gRT=0.5\\times8.314\\times10^{-3}\\times298=1.24$ kJ",
+       "ΔH $=-739.261$ kJ"
+      ],
+      "trap": "Use R in kJ: $8.314\\times10^{-3}$."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "ΔH for $\\ce{CH4 + 2O2 -> CO2 + 2H2O(l)}$ is ($\\Delta_fH$ in kJ mol⁻¹: $\\ce{CH4}$ = −75, $\\ce{CO2}$ = −394, $\\ce{H2O}$ = −286)",
+     "o": [
+      "$891\\ \\text{kJ mol}^{-1}$",
+      "$-445.5\\ \\text{kJ mol}^{-1}$",
+      "$-1041\\ \\text{kJ mol}^{-1}$",
+      "$-891\\ \\text{kJ mol}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Reaction enthalpy from formation enthalpies: products minus reactants, each multiplied by its coefficient. For an element in its standard state $\\Delta_fH^\\circ=0$.",
+      "formula": "$\\Delta_rH=\\sum\\Delta_fH(\\text{products})-\\sum\\Delta_fH(\\text{reactants})$",
+      "steps": [
+       "Products: $1(-394)+2(-286)=-966$",
+       "Reactants: $1(-75)+2(0)=-75$",
+       "$\\Delta_rH=-966-(-75)=-891$ kJ"
+      ],
+      "trap": "Products minus reactants, with each value multiplied by its coefficient."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "ΔH for $\\ce{4NH3 + 5O2 -> 4NO + 6H2O(g)}$ is ($\\Delta_fH$ in kJ mol⁻¹: $\\ce{NH3}$ = −46, NO = +90, $\\ce{H2O}$ = −242)",
+     "o": [
+      "$908\\ \\text{kJ mol}^{-1}$",
+      "$-908\\ \\text{kJ mol}^{-1}$",
+      "$-454\\ \\text{kJ mol}^{-1}$",
+      "$-1276\\ \\text{kJ mol}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Reaction enthalpy from formation enthalpies: products minus reactants, each multiplied by its coefficient. For an element in its standard state $\\Delta_fH^\\circ=0$.",
+      "formula": "$\\Delta_rH=\\sum\\Delta_fH(\\text{products})-\\sum\\Delta_fH(\\text{reactants})$",
+      "steps": [
+       "Products: $4(90)+6(-242)=-1092$",
+       "Reactants: $4(-46)+5(0)=-184$",
+       "$\\Delta_rH=-1092-(-184)=-908$ kJ"
+      ],
+      "trap": "Products minus reactants, with each value multiplied by its coefficient."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "ΔH for $\\ce{Fe2O3 + 3CO -> 2Fe + 3CO2}$ is ($\\Delta_fH$ in kJ mol⁻¹: $\\ce{Fe2O3}$ = −824, CO = −110, $\\ce{CO2}$ = −394)",
+     "o": [
+      "$-2336\\ \\text{kJ mol}^{-1}$",
+      "$28\\ \\text{kJ mol}^{-1}$",
+      "$-28\\ \\text{kJ mol}^{-1}$",
+      "$-14\\ \\text{kJ mol}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Reaction enthalpy from formation enthalpies: products minus reactants, each multiplied by its coefficient. For an element in its standard state $\\Delta_fH^\\circ=0$.",
+      "formula": "$\\Delta_rH=\\sum\\Delta_fH(\\text{products})-\\sum\\Delta_fH(\\text{reactants})$",
+      "steps": [
+       "Products: $2(0)+3(-394)=-1182$",
+       "Reactants: $1(-824)+3(-110)=-1154$",
+       "$\\Delta_rH=-1182-(-1154)=-28$ kJ"
+      ],
+      "trap": "Products minus reactants, with each value multiplied by its coefficient."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "ΔH for $\\ce{CaCO3 -> CaO + CO2}$ is ($\\Delta_fH$ in kJ mol⁻¹: $\\ce{CaCO3}$ = −1207, CaO = −635, $\\ce{CO2}$ = −394)",
+     "o": [
+      "$-2236\\ \\text{kJ mol}^{-1}$",
+      "$89\\ \\text{kJ mol}^{-1}$",
+      "$178\\ \\text{kJ mol}^{-1}$",
+      "$-178\\ \\text{kJ mol}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Reaction enthalpy from formation enthalpies: products minus reactants, each multiplied by its coefficient. For an element in its standard state $\\Delta_fH^\\circ=0$.",
+      "formula": "$\\Delta_rH=\\sum\\Delta_fH(\\text{products})-\\sum\\Delta_fH(\\text{reactants})$",
+      "steps": [
+       "Products: $1(-635)+1(-394)=-1029$",
+       "Reactants: $1(-1207)=-1207$",
+       "$\\Delta_rH=-1029-(-1207)=178$ kJ"
+      ],
+      "trap": "Products minus reactants, with each value multiplied by its coefficient."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "ΔH for $\\ce{C2H5OH(l) + 3O2 -> 2CO2 + 3H2O(l)}$ is ($\\Delta_fH$ in kJ mol⁻¹: $\\ce{C2H5OH}$ = −278, $\\ce{CO2}$ = −394, $\\ce{H2O}$ = −286)",
+     "o": [
+      "$-1368\\ \\text{kJ mol}^{-1}$",
+      "$-684\\ \\text{kJ mol}^{-1}$",
+      "$1368\\ \\text{kJ mol}^{-1}$",
+      "$-1924\\ \\text{kJ mol}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Reaction enthalpy from formation enthalpies: products minus reactants, each multiplied by its coefficient. For an element in its standard state $\\Delta_fH^\\circ=0$.",
+      "formula": "$\\Delta_rH=\\sum\\Delta_fH(\\text{products})-\\sum\\Delta_fH(\\text{reactants})$",
+      "steps": [
+       "Products: $2(-394)+3(-286)=-1646$",
+       "Reactants: $1(-278)+3(0)=-278$",
+       "$\\Delta_rH=-1646-(-278)=-1368$ kJ"
+      ],
+      "trap": "Products minus reactants, with each value multiplied by its coefficient."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "20.35 kJ of heat vaporises 9 g of water (M = 18). Its molar enthalpy of vaporisation is",
+     "o": [
+      "$40.7\\ \\text{kJ mol}^{-1}$",
+      "$20.4\\ \\text{kJ mol}^{-1}$",
+      "$81.4\\ \\text{kJ mol}^{-1}$",
+      "$61.1\\ \\text{kJ mol}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Enthalpy of vaporisation is for one mole, so find the moles vaporised.",
+      "formula": "$\\Delta_{vap}H=\\dfrac qn$",
+      "steps": [
+       "$n=\\dfrac{9}{18}=0.5$ mol",
+       "$\\Delta_{vap}H=\\dfrac{20.35}{0.5}=40.7\\ \\text{kJ mol}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "7.5 kJ of heat vaporises 14.5 g of acetone (M = 58). Its molar enthalpy of vaporisation is",
+     "o": [
+      "$30\\ \\text{kJ mol}^{-1}$",
+      "$15\\ \\text{kJ mol}^{-1}$",
+      "$7.5\\ \\text{kJ mol}^{-1}$",
+      "$60\\ \\text{kJ mol}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Enthalpy of vaporisation is for one mole, so find the moles vaporised.",
+      "formula": "$\\Delta_{vap}H=\\dfrac qn$",
+      "steps": [
+       "$n=\\dfrac{14.5}{58}=0.25$ mol",
+       "$\\Delta_{vap}H=\\dfrac{7.5}{0.25}=30\\ \\text{kJ mol}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For $\\ce{N2(g) + 3H2(g) -> 2NH3(g)}$ at 298 K, ΔH = -92.4 kJ. ΔU is ($R=8.314$)",
+     "o": [
+      "$-92.4\\ \\text{kJ}$",
+      "$-87.4449\\ \\text{kJ}$",
+      "$-97.3551\\ \\text{kJ}$",
+      "$-174.89\\ \\text{kJ}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Enthalpy and internal energy differ by the pressure–volume work of the gases: $\\Delta H=\\Delta U+\\Delta n_g RT$. Count only gases.",
+      "formula": "$\\Delta H=\\Delta U+\\Delta n_gRT$",
+      "steps": [
+       "$\\Delta n_g=2-4=-2$ (gases only)",
+       "$\\Delta n_gRT=-2\\times8.314\\times10^{-3}\\times298=-4.96$ kJ",
+       "ΔU $=-87.4449$ kJ"
+      ],
+      "trap": "Use R in kJ: $8.314\\times10^{-3}$."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For $\\ce{C(s) + 1/2 O2(g) -> CO(g)}$ at 298 K, ΔH = -110.5 kJ. ΔU is ($R=8.314$)",
+     "o": [
+      "$-109.261\\ \\text{kJ}$",
+      "$-223.478\\ \\text{kJ}$",
+      "$-111.739\\ \\text{kJ}$",
+      "$-110.5\\ \\text{kJ}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Enthalpy and internal energy differ by the pressure–volume work of the gases: $\\Delta H=\\Delta U+\\Delta n_g RT$. Count only gases.",
+      "formula": "$\\Delta H=\\Delta U+\\Delta n_gRT$",
+      "steps": [
+       "$\\Delta n_g=1-0.5=0.5$ (gases only)",
+       "$\\Delta n_gRT=0.5\\times8.314\\times10^{-3}\\times298=1.24$ kJ",
+       "ΔU $=-111.739$ kJ"
+      ],
+      "trap": "Use R in kJ: $8.314\\times10^{-3}$."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For $\\ce{2SO2(g) + O2(g) -> 2SO3(g)}$ at 300 K, ΔU = -195 kJ. ΔH is ($R=8.314$)",
+     "o": [
+      "$-192.506\\ \\text{kJ}$",
+      "$-197.494\\ \\text{kJ}$",
+      "$-195\\ \\text{kJ}$",
+      "$-202.483\\ \\text{kJ}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Enthalpy and internal energy differ by the pressure–volume work of the gases: $\\Delta H=\\Delta U+\\Delta n_g RT$. Count only gases.",
+      "formula": "$\\Delta H=\\Delta U+\\Delta n_gRT$",
+      "steps": [
+       "$\\Delta n_g=2-3=-1$ (gases only)",
+       "$\\Delta n_gRT=-1\\times8.314\\times10^{-3}\\times300=-2.49$ kJ",
+       "ΔH $=-197.494$ kJ"
+      ],
+      "trap": "Use R in kJ: $8.314\\times10^{-3}$."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For $\\ce{CH4(g) + 2O2(g) -> CO2(g) + 2H2O(l)}$ at 298 K, ΔH = -890.3 kJ. ΔU is ($R=8.314$)",
+     "o": [
+      "$-1770.69\\ \\text{kJ}$",
+      "$-890.3\\ \\text{kJ}$",
+      "$-895.255\\ \\text{kJ}$",
+      "$-885.345\\ \\text{kJ}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Enthalpy and internal energy differ by the pressure–volume work of the gases: $\\Delta H=\\Delta U+\\Delta n_g RT$. Count only gases.",
+      "formula": "$\\Delta H=\\Delta U+\\Delta n_gRT$",
+      "steps": [
+       "$\\Delta n_g=1-3=-2$ (gases only)",
+       "$\\Delta n_gRT=-2\\times8.314\\times10^{-3}\\times298=-4.96$ kJ",
+       "ΔU $=-885.345$ kJ"
+      ],
+      "trap": "Use R in kJ: $8.314\\times10^{-3}$."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is an endothermic process?",
+     "o": [
+      "Melting of ice",
+      "Combustion of petrol",
+      "Condensation of steam",
+      "Freezing of water"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Melting, vaporisation and sublimation absorb heat (positive ΔH). Freezing, condensation and deposition release heat (negative ΔH).",
+      "formula": "",
+      "steps": [
+       "Freezing of water: releases heat.",
+       "Condensation of steam: releases heat.",
+       "Combustion of petrol: releases heat.",
+       "Melting of ice: absorbs heat. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is an endothermic process?",
+     "o": [
+      "Condensation of steam",
+      "Freezing of water",
+      "Combustion of petrol",
+      "Boiling of water"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Melting, vaporisation and sublimation absorb heat (positive ΔH). Freezing, condensation and deposition release heat (negative ΔH).",
+      "formula": "",
+      "steps": [
+       "Combustion of petrol: releases heat.",
+       "Freezing of water: releases heat.",
+       "Condensation of steam: releases heat.",
+       "Boiling of water: absorbs heat. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is an endothermic process?",
+     "o": [
+      "Combustion of petrol",
+      "Decomposition of $\\ce{CaCO3}$",
+      "Neutralisation of HCl by NaOH",
+      "Condensation of steam"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Melting, vaporisation and sublimation absorb heat (positive ΔH). Freezing, condensation and deposition release heat (negative ΔH).",
+      "formula": "",
+      "steps": [
+       "Condensation of steam: releases heat.",
+       "Neutralisation of HCl by NaOH: releases heat.",
+       "Combustion of petrol: releases heat.",
+       "Decomposition of $\\ce{CaCO3}$: absorbs heat. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is an endothermic process?",
+     "o": [
+      "Sublimation of iodine",
+      "Neutralisation of HCl by NaOH",
+      "Freezing of water",
+      "Combustion of petrol"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Melting, vaporisation and sublimation absorb heat (positive ΔH). Freezing, condensation and deposition release heat (negative ΔH).",
+      "formula": "",
+      "steps": [
+       "Freezing of water: releases heat.",
+       "Neutralisation of HCl by NaOH: releases heat.",
+       "Combustion of petrol: releases heat.",
+       "Sublimation of iodine: absorbs heat. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is an exothermic process?",
+     "o": [
+      "Decomposition of $\\ce{CaCO3}$",
+      "Condensation of steam",
+      "Melting of ice",
+      "Boiling of water"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Melting, vaporisation and sublimation absorb heat (positive ΔH). Freezing, condensation and deposition release heat (negative ΔH).",
+      "formula": "",
+      "steps": [
+       "Boiling of water: absorbs heat.",
+       "Decomposition of $\\ce{CaCO3}$: absorbs heat.",
+       "Melting of ice: absorbs heat.",
+       "Condensation of steam: releases heat. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is an exothermic process?",
+     "o": [
+      "Combustion of petrol",
+      "Boiling of water",
+      "Melting of ice",
+      "Decomposition of $\\ce{CaCO3}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Melting, vaporisation and sublimation absorb heat (positive ΔH). Freezing, condensation and deposition release heat (negative ΔH).",
+      "formula": "",
+      "steps": [
+       "Decomposition of $\\ce{CaCO3}$: absorbs heat.",
+       "Boiling of water: absorbs heat.",
+       "Melting of ice: absorbs heat.",
+       "Combustion of petrol: releases heat. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is an exothermic process?",
+     "o": [
+      "Neutralisation of HCl by NaOH",
+      "Decomposition of $\\ce{CaCO3}$",
+      "Melting of ice",
+      "Sublimation of iodine"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Melting, vaporisation and sublimation absorb heat (positive ΔH). Freezing, condensation and deposition release heat (negative ΔH).",
+      "formula": "",
+      "steps": [
+       "Sublimation of iodine: absorbs heat.",
+       "Decomposition of $\\ce{CaCO3}$: absorbs heat.",
+       "Melting of ice: absorbs heat.",
+       "Neutralisation of HCl by NaOH: releases heat. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is an exothermic process?",
+     "o": [
+      "Boiling of water",
+      "Sublimation of iodine",
+      "Decomposition of $\\ce{CaCO3}$",
+      "Freezing of water"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Melting, vaporisation and sublimation absorb heat (positive ΔH). Freezing, condensation and deposition release heat (negative ΔH).",
+      "formula": "",
+      "steps": [
+       "Sublimation of iodine: absorbs heat.",
+       "Boiling of water: absorbs heat.",
+       "Decomposition of $\\ce{CaCO3}$: absorbs heat.",
+       "Freezing of water: releases heat. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "Practice (CET pattern)",
      "q": "For N<sub>2</sub>(g) + 3H<sub>2</sub>(g) → 2NH<sub>3</sub>(g) at 298 K, $\\Delta H - \\Delta U$ is ($R = 8.314$ J K<sup>−1</sup> mol<sup>−1</sup>)",
      "o": [
-      "−4.96 kJ",
       "zero",
       "+4.96 kJ",
-      "−2.48 kJ"
+      "−2.48 kJ",
+      "−4.96 kJ"
      ],
-     "a": 0,
+     "a": 3,
      "exp": {
       "concept": "Enthalpy and internal energy differ by the pressure–volume work of the gases: $\\Delta H=\\Delta U+\\Delta n_g RT$. Count only gases.",
       "formula": "",
@@ -1410,9 +3567,9 @@
      "q": "In which of the following processes is ΔS negative?",
      "o": [
       "$\\ce{N2(g) + 3H2(g) -> 2NH3(g)}$",
+      "$\\ce{CaCO3(s) -> CaO(s) + CO2(g)}$",
       "Melting of ice",
-      "Evaporation of water",
-      "$\\ce{CaCO3(s) -> CaO(s) + CO2(g)}$"
+      "Evaporation of water"
      ],
      "a": 0,
      "exp": {
@@ -1431,10 +3588,10 @@
      "o": [
       "Entropy is an intensive property",
       "Entropy is a path function",
-      "Entropy decreases when ice melts",
-      "Entropy of a substance is highest in the gaseous state"
+      "Entropy of a substance is highest in the gaseous state",
+      "Entropy decreases when ice melts"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "Entropy S measures disorder. Solid → liquid → gas raises S. More moles of gas means more entropy.",
       "formula": "",
@@ -1450,11 +3607,11 @@
      "q": "The standard enthalpy of formation of a substance is −447 kJ mol⁻¹. The entropy change of the surroundings when 1 mole is formed at 298 K is",
      "o": [
       "$-1500\\ \\text{J K}^{-1}$",
-      "$1.5\\ \\text{J K}^{-1}$",
       "$150\\ \\text{J K}^{-1}$",
-      "$1500\\ \\text{J K}^{-1}$"
+      "$1500\\ \\text{J K}^{-1}$",
+      "$1.5\\ \\text{J K}^{-1}$"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "Heat lost by the system is gained by the surroundings: $\\Delta S_{surr}=-\\Delta H/T$. A process is spontaneous when $\\Delta S_{total}>0$.",
       "formula": "$\\Delta S_{surr}=-\\dfrac{\\Delta H}{T}$",
@@ -1469,10 +3626,10 @@
      "tag": "MHT-CET 2026 · 16 Apr (M)",
      "q": "For $\\ce{H2(g) + 1/2 O2(g) -> H2O(l)}$, $\\Delta_fH=-286$ kJ at 298 K. The entropy change of the surroundings is",
      "o": [
+      "$95.97\\ \\text{J K}^{-1}$",
       "$-959.7\\ \\text{J K}^{-1}$",
-      "$0.9597\\ \\text{J K}^{-1}$",
       "$959.7\\ \\text{J K}^{-1}$",
-      "$95.97\\ \\text{J K}^{-1}$"
+      "$0.9597\\ \\text{J K}^{-1}$"
      ],
      "a": 2,
      "exp": {
@@ -1490,11 +3647,11 @@
      "q": "For $\\ce{CH3OH(l) + 3/2 O2(g) -> CO2(g) + 2H2O(l)}$, ΔH = −726 kJ and ΔS(system) = 42 J K⁻¹ at 298 K. ΔS(total) is",
      "o": [
       "$2436\\ \\text{J K}^{-1}$",
-      "$2478\\ \\text{J K}^{-1}$",
       "$-2478\\ \\text{J K}^{-1}$",
+      "$2478\\ \\text{J K}^{-1}$",
       "$2.478\\ \\text{J K}^{-1}$"
      ],
-     "a": 1,
+     "a": 2,
      "exp": {
       "concept": "Heat lost by the system is gained by the surroundings: $\\Delta S_{surr}=-\\Delta H/T$. A process is spontaneous when $\\Delta S_{total}>0$.",
       "formula": "$\\Delta S_{surr}=-\\dfrac{\\Delta H}{T}$$,\\ \\Delta S_{total}=\\Delta S_{sys}+\\Delta S_{surr}$",
@@ -1507,13 +3664,456 @@
      }
     },
     {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "For a reaction at 298 K, ΔH = -208.6 kJ and ΔS = -36 J K⁻¹. $\\Delta S_{total}$ is",
+     "o": [
+      "$664\\ \\text{J K}^{-1}$",
+      "$700\\ \\text{J K}^{-1}$",
+      "$-664\\ \\text{J K}^{-1}$",
+      "$736\\ \\text{J K}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Heat lost by the system is gained by the surroundings: $\\Delta S_{surr}=-\\Delta H/T$. A process is spontaneous when $\\Delta S_{total}>0$.",
+      "formula": "$\\Delta S_{total}=\\Delta S_{sys}-\\dfrac{\\Delta H}{T}$",
+      "steps": [
+       "$\\Delta S_{surr}=-\\dfrac{(-2.086\\times10^{5})}{298}=700\\ \\text{J K}^{-1}$",
+       "$\\Delta S_{total}=-36+(700)=664\\ \\text{J K}^{-1}$",
+       "Positive: spontaneous."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (E)",
+     "q": "2 mol of $\\ce{H2}$ and 1 mol of $\\ce{O2}$ form 2 mol of $\\ce{H2O(l)}$ and release 525 kJ at 300 K. The entropy change of the surroundings is",
+     "o": [
+      "$1750\\ \\text{J K}^{-1}$",
+      "$1.75\\ \\text{J K}^{-1}$",
+      "$-1750\\ \\text{J K}^{-1}$",
+      "$3500\\ \\text{J K}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Heat lost by the system is gained by the surroundings: $\\Delta S_{surr}=-\\Delta H/T$. A process is spontaneous when $\\Delta S_{total}>0$.",
+      "formula": "$\\Delta S_{surr}=-\\dfrac{\\Delta H}{T}$",
+      "steps": [
+       "ΔH $=-5.25\\times10^{5}$ J",
+       "$\\Delta S_{surr}=-\\dfrac{(-5.25\\times10^{5})}{300}=1750\\ \\text{J K}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (E) | MHT-CET 2025 · 19 Apr (E)",
+     "q": "In which process does the entropy of the system decrease?",
+     "o": [
+      "Melting of ice",
+      "Dissolving sugar in water",
+      "Condensation of steam",
+      "$\\ce{N2O4(g) -> 2NO2(g)}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Entropy S measures disorder. Solid → liquid → gas raises S. More moles of gas means more entropy.",
+      "formula": "",
+      "steps": [
+       "Melting of ice: solid to liquid, S increases.",
+       "Dissolving sugar in water: particles spread out, S increases.",
+       "$\\ce{N2O4(g) -> 2NO2(g)}$: 1 mole gas to 2 moles, S increases.",
+       "Condensation of steam: gas to liquid, S decreases. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (E) | MHT-CET 2025 · 20 Apr (E)",
+     "q": "In which process does the entropy of the system decrease?",
+     "o": [
+      "$\\ce{2H2O2(l) -> 2H2O(l) + O2(g)}$",
+      "$\\ce{N2(g) + 3H2(g) -> 2NH3(g)}$",
+      "Dissolving sugar in water",
+      "Melting of ice"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Entropy S measures disorder. Solid → liquid → gas raises S. More moles of gas means more entropy.",
+      "formula": "",
+      "steps": [
+       "Dissolving sugar in water: particles spread out, S increases.",
+       "Melting of ice: solid to liquid, S increases.",
+       "$\\ce{2H2O2(l) -> 2H2O(l) + O2(g)}$: gas is formed, S increases.",
+       "$\\ce{N2(g) + 3H2(g) -> 2NH3(g)}$: 4 moles gas to 2 moles, S decreases. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (M)",
+     "q": "For a liquid, $\\Delta_{vap}H=30$ kJ mol⁻¹ and $\\Delta_{vap}S=75$ J K⁻¹ mol⁻¹. Its boiling point at 1 atm is",
+     "o": [
+      "$427\\ \\text{K}$",
+      "$200\\ \\text{K}$",
+      "$400\\ \\text{K}$",
+      "$127\\ \\text{K}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "At the boiling point liquid and vapour are in equilibrium, so ΔG = 0.",
+      "formula": "$T_b=\\dfrac{\\Delta_{vap}H}{\\Delta_{vap}S}$",
+      "steps": [
+       "Put in the values: $T_b=\\dfrac{30000}{75}$",
+       "Work it out: $T_b=400$ K"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (M)",
+     "q": "In which process does the entropy of the system increase?",
+     "o": [
+      "$\\ce{2H2O2(l) -> 2H2O(l) + O2(g)}$",
+      "Freezing of water",
+      "$\\ce{N2(g) + 3H2(g) -> 2NH3(g)}$",
+      "Condensation of steam"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Entropy S measures disorder. Solid → liquid → gas raises S. More moles of gas means more entropy.",
+      "formula": "",
+      "steps": [
+       "$\\ce{N2(g) + 3H2(g) -> 2NH3(g)}$: 4 moles gas to 2 moles, S decreases.",
+       "Condensation of steam: gas to liquid, S decreases.",
+       "Freezing of water: liquid to solid, S decreases.",
+       "$\\ce{2H2O2(l) -> 2H2O(l) + O2(g)}$: gas is formed, S increases. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (M)",
+     "q": "For $\\ce{H2O(s) -> H2O(l)}$, ΔH = +7 kJ mol⁻¹ at 300 K. The entropy change of the surroundings is",
+     "o": [
+      "$-23.33\\ \\text{J K}^{-1}$",
+      "$-0.02333\\ \\text{J K}^{-1}$",
+      "$23.33\\ \\text{J K}^{-1}$",
+      "$-46.67\\ \\text{J K}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Heat lost by the system is gained by the surroundings: $\\Delta S_{surr}=-\\Delta H/T$. A process is spontaneous when $\\Delta S_{total}>0$.",
+      "formula": "$\\Delta S_{surr}=-\\dfrac{\\Delta H}{T}$",
+      "steps": [
+       "ΔH $=7000$ J",
+       "$\\Delta S_{surr}=-\\dfrac{(7000)}{300}=-23.33\\ \\text{J K}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For a reaction at 298 K, ΔH = -100 kJ and ΔS = -150 J K⁻¹. $\\Delta S_{total}$ is",
+     "o": [
+      "$-185.6\\ \\text{J K}^{-1}$",
+      "$485.6\\ \\text{J K}^{-1}$",
+      "$185.6\\ \\text{J K}^{-1}$",
+      "$335.6\\ \\text{J K}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Heat lost by the system is gained by the surroundings: $\\Delta S_{surr}=-\\Delta H/T$. A process is spontaneous when $\\Delta S_{total}>0$.",
+      "formula": "$\\Delta S_{total}=\\Delta S_{sys}-\\dfrac{\\Delta H}{T}$",
+      "steps": [
+       "$\\Delta S_{surr}=-\\dfrac{(-1\\times10^{5})}{298}=335.6\\ \\text{J K}^{-1}$",
+       "$\\Delta S_{total}=-150+(335.6)=185.6\\ \\text{J K}^{-1}$",
+       "Positive: spontaneous."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For a reaction at 298 K, ΔH = 50 kJ and ΔS = 120 J K⁻¹. $\\Delta S_{total}$ is",
+     "o": [
+      "$47.79\\ \\text{J K}^{-1}$",
+      "$-47.79\\ \\text{J K}^{-1}$",
+      "$-167.8\\ \\text{J K}^{-1}$",
+      "$-287.8\\ \\text{J K}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Heat lost by the system is gained by the surroundings: $\\Delta S_{surr}=-\\Delta H/T$. A process is spontaneous when $\\Delta S_{total}>0$.",
+      "formula": "$\\Delta S_{total}=\\Delta S_{sys}-\\dfrac{\\Delta H}{T}$",
+      "steps": [
+       "$\\Delta S_{surr}=-\\dfrac{(50000)}{298}=-167.8\\ \\text{J K}^{-1}$",
+       "$\\Delta S_{total}=120+(-167.8)=-47.79\\ \\text{J K}^{-1}$",
+       "Negative: non-spontaneous."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For a reaction at 298 K, ΔH = -286 kJ and ΔS = -163 J K⁻¹. $\\Delta S_{total}$ is",
+     "o": [
+      "$959.7\\ \\text{J K}^{-1}$",
+      "$796.7\\ \\text{J K}^{-1}$",
+      "$-796.7\\ \\text{J K}^{-1}$",
+      "$1123\\ \\text{J K}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Heat lost by the system is gained by the surroundings: $\\Delta S_{surr}=-\\Delta H/T$. A process is spontaneous when $\\Delta S_{total}>0$.",
+      "formula": "$\\Delta S_{total}=\\Delta S_{sys}-\\dfrac{\\Delta H}{T}$",
+      "steps": [
+       "$\\Delta S_{surr}=-\\dfrac{(-2.86\\times10^{5})}{298}=959.7\\ \\text{J K}^{-1}$",
+       "$\\Delta S_{total}=-163+(959.7)=796.7\\ \\text{J K}^{-1}$",
+       "Positive: spontaneous."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For a reaction at 298 K, ΔH = 30 kJ and ΔS = 200 J K⁻¹. $\\Delta S_{total}$ is",
+     "o": [
+      "$-100.7\\ \\text{J K}^{-1}$",
+      "$-300.7\\ \\text{J K}^{-1}$",
+      "$-99.33\\ \\text{J K}^{-1}$",
+      "$99.33\\ \\text{J K}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Heat lost by the system is gained by the surroundings: $\\Delta S_{surr}=-\\Delta H/T$. A process is spontaneous when $\\Delta S_{total}>0$.",
+      "formula": "$\\Delta S_{total}=\\Delta S_{sys}-\\dfrac{\\Delta H}{T}$",
+      "steps": [
+       "$\\Delta S_{surr}=-\\dfrac{(30000)}{298}=-100.7\\ \\text{J K}^{-1}$",
+       "$\\Delta S_{total}=200+(-100.7)=99.33\\ \\text{J K}^{-1}$",
+       "Positive: spontaneous."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A reaction releases 89.4 kJ of heat at 298 K. The entropy change of the surroundings is",
+     "o": [
+      "$600\\ \\text{J K}^{-1}$",
+      "$300\\ \\text{J K}^{-1}$",
+      "$0.3\\ \\text{J K}^{-1}$",
+      "$-300\\ \\text{J K}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Heat lost by the system is gained by the surroundings: $\\Delta S_{surr}=-\\Delta H/T$. A process is spontaneous when $\\Delta S_{total}>0$.",
+      "formula": "$\\Delta S_{surr}=-\\dfrac{\\Delta H}{T}$",
+      "steps": [
+       "ΔH $=-89400$ J",
+       "$\\Delta S_{surr}=-\\dfrac{(-89400)}{298}=300\\ \\text{J K}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For water, $\\Delta_{vap}H=40.8$ kJ mol⁻¹ and $\\Delta_{vap}S=109.4$ J K⁻¹ mol⁻¹. Its boiling point at 1 atm is",
+     "o": [
+      "$99.9\\ \\text{K}$",
+      "$373\\ \\text{K}$",
+      "$400\\ \\text{K}$",
+      "$186\\ \\text{K}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "At the boiling point liquid and vapour are in equilibrium, so ΔG = 0.",
+      "formula": "$T_b=\\dfrac{\\Delta_{vap}H}{\\Delta_{vap}S}$",
+      "steps": [
+       "Put in the values: $T_b=\\dfrac{40800}{109.4}$",
+       "Work it out: $T_b=373$ K"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For a solvent, $\\Delta_{vap}H=29$ kJ mol⁻¹ and $\\Delta_{vap}S=85$ J K⁻¹ mol⁻¹. Its boiling point at 1 atm is",
+     "o": [
+      "$341\\ \\text{K}$",
+      "$68.2\\ \\text{K}$",
+      "$171\\ \\text{K}$",
+      "$368\\ \\text{K}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "At the boiling point liquid and vapour are in equilibrium, so ΔG = 0.",
+      "formula": "$T_b=\\dfrac{\\Delta_{vap}H}{\\Delta_{vap}S}$",
+      "steps": [
+       "Put in the values: $T_b=\\dfrac{29000}{85}$",
+       "Work it out: $T_b=341$ K"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The heat of fusion of ice is 80 cal g⁻¹. The entropy change when 1 g of ice melts at 0 °C is",
+     "o": [
+      "$0.586\\ \\text{cal K}^{-1}\\text{g}^{-1}$",
+      "$0.293\\ \\text{cal K}^{-1}\\text{g}^{-1}$",
+      "$80\\ \\text{cal K}^{-1}\\text{g}^{-1}$",
+      "$3.41\\ \\text{cal K}^{-1}\\text{g}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "At a phase change the system is at equilibrium, so entropy change = heat ÷ kelvin temperature.",
+      "formula": "$\\Delta S=\\dfrac{q}{T}$",
+      "steps": [
+       "$T=0+273=273$ K",
+       "$\\Delta S=\\dfrac{80}{273}=0.293$ (per kelvin per gram)"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2025 · 20 Apr (E) | MHT-CET 2025 · 19 Apr (E)",
+     "q": "In which process does the entropy of the system decrease?",
+     "o": [
+      "Dissolving sugar in water",
+      "$\\ce{N2O4(g) -> 2NO2(g)}$",
+      "$\\ce{2H2O2(l) -> 2H2O(l) + O2(g)}$",
+      "$\\ce{2H2(g) + O2(g) -> 2H2O(l)}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Entropy S measures disorder. Solid → liquid → gas raises S. More moles of gas means more entropy.",
+      "formula": "",
+      "steps": [
+       "$\\ce{N2O4(g) -> 2NO2(g)}$: 1 mole gas to 2 moles, S increases.",
+       "$\\ce{2H2O2(l) -> 2H2O(l) + O2(g)}$: gas is formed, S increases.",
+       "Dissolving sugar in water: particles spread out, S increases.",
+       "$\\ce{2H2(g) + O2(g) -> 2H2O(l)}$: gas is used up, S decreases. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2025 · 20 Apr (E) | MHT-CET 2025 · 19 Apr (E)",
+     "q": "In which process does the entropy of the system decrease?",
+     "o": [
+      "Melting of ice",
+      "$\\ce{N2O4(g) -> 2NO2(g)}$",
+      "$\\ce{2H2O2(l) -> 2H2O(l) + O2(g)}$",
+      "$\\ce{NH3(g) + HCl(g) -> NH4Cl(s)}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Entropy S measures disorder. Solid → liquid → gas raises S. More moles of gas means more entropy.",
+      "formula": "",
+      "steps": [
+       "Melting of ice: solid to liquid, S increases.",
+       "$\\ce{2H2O2(l) -> 2H2O(l) + O2(g)}$: gas is formed, S increases.",
+       "$\\ce{N2O4(g) -> 2NO2(g)}$: 1 mole gas to 2 moles, S increases.",
+       "$\\ce{NH3(g) + HCl(g) -> NH4Cl(s)}$: gases to solid, S decreases. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2025 · 20 Apr (E) | MHT-CET 2025 · 19 Apr (E)",
+     "q": "In which process does the entropy of the system decrease?",
+     "o": [
+      "$\\ce{2H2O2(l) -> 2H2O(l) + O2(g)}$",
+      "Dissolving sugar in water",
+      "Melting of ice",
+      "Freezing of water"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Entropy S measures disorder. Solid → liquid → gas raises S. More moles of gas means more entropy.",
+      "formula": "",
+      "steps": [
+       "Dissolving sugar in water: particles spread out, S increases.",
+       "Melting of ice: solid to liquid, S increases.",
+       "$\\ce{2H2O2(l) -> 2H2O(l) + O2(g)}$: gas is formed, S increases.",
+       "Freezing of water: liquid to solid, S decreases. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2024 · 10 May (M)",
+     "q": "In which process does the entropy of the system increase?",
+     "o": [
+      "Melting of ice",
+      "$\\ce{N2(g) + 3H2(g) -> 2NH3(g)}$",
+      "Freezing of water",
+      "Condensation of steam"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Entropy S measures disorder. Solid → liquid → gas raises S. More moles of gas means more entropy.",
+      "formula": "",
+      "steps": [
+       "$\\ce{N2(g) + 3H2(g) -> 2NH3(g)}$: 4 moles gas to 2 moles, S decreases.",
+       "Freezing of water: liquid to solid, S decreases.",
+       "Condensation of steam: gas to liquid, S decreases.",
+       "Melting of ice: solid to liquid, S increases. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2024 · 10 May (M)",
+     "q": "In which process does the entropy of the system increase?",
+     "o": [
+      "Condensation of steam",
+      "Dissolving sugar in water",
+      "$\\ce{N2(g) + 3H2(g) -> 2NH3(g)}$",
+      "$\\ce{NH3(g) + HCl(g) -> NH4Cl(s)}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Entropy S measures disorder. Solid → liquid → gas raises S. More moles of gas means more entropy.",
+      "formula": "",
+      "steps": [
+       "$\\ce{N2(g) + 3H2(g) -> 2NH3(g)}$: 4 moles gas to 2 moles, S decreases.",
+       "Condensation of steam: gas to liquid, S decreases.",
+       "$\\ce{NH3(g) + HCl(g) -> NH4Cl(s)}$: gases to solid, S decreases.",
+       "Dissolving sugar in water: particles spread out, S increases. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2024 · 10 May (M)",
+     "q": "In which process does the entropy of the system increase?",
+     "o": [
+      "$\\ce{N2O4(g) -> 2NO2(g)}$",
+      "$\\ce{2H2(g) + O2(g) -> 2H2O(l)}$",
+      "Freezing of water",
+      "$\\ce{N2(g) + 3H2(g) -> 2NH3(g)}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Entropy S measures disorder. Solid → liquid → gas raises S. More moles of gas means more entropy.",
+      "formula": "",
+      "steps": [
+       "$\\ce{2H2(g) + O2(g) -> 2H2O(l)}$: gas is used up, S decreases.",
+       "Freezing of water: liquid to solid, S decreases.",
+       "$\\ce{N2(g) + 3H2(g) -> 2NH3(g)}$: 4 moles gas to 2 moles, S decreases.",
+       "$\\ce{N2O4(g) -> 2NO2(g)}$: 1 mole gas to 2 moles, S increases. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "Practice (CET pattern)",
      "q": "The enthalpy of vaporisation of water at 373 K is 40.8 kJ mol<sup>−1</sup>. The entropy of vaporisation is",
      "o": [
       "109.4 J K<sup>−1</sup> mol<sup>−1</sup>",
-      "218.8 J K<sup>−1</sup> mol<sup>−1</sup>",
+      "0.109 J K<sup>−1</sup> mol<sup>−1</sup>",
       "40.8 J K<sup>−1</sup> mol<sup>−1</sup>",
-      "0.109 J K<sup>−1</sup> mol<sup>−1</sup>"
+      "218.8 J K<sup>−1</sup> mol<sup>−1</sup>"
      ],
      "a": 0,
      "exp": {
@@ -1557,12 +4157,12 @@
      "tag": "MHT-CET 2026 · 14 May (M)",
      "q": "ΔG at 300 K for a reaction with ΔH = 60 kJ and ΔS = −120 J K⁻¹ is",
      "o": [
-      "$24\\ \\text{kJ}$",
       "$96\\ \\text{kJ}$",
       "$180\\ \\text{kJ}$",
-      "$-36\\ \\text{kJ}$"
+      "$-36\\ \\text{kJ}$",
+      "$24\\ \\text{kJ}$"
      ],
-     "a": 1,
+     "a": 0,
      "exp": {
       "concept": "Gibbs energy combines enthalpy and entropy: $\\Delta G=\\Delta H-T\\Delta S$. Negative ΔG → spontaneous, zero → equilibrium, positive → non-spontaneous.",
       "formula": "$\\Delta G=\\Delta H-T\\Delta S$",
@@ -1578,12 +4178,12 @@
      "tag": "MHT-CET 2026 · 18 Apr (M)",
      "q": "If ΔH° = 40 kJ and ΔS° = 80 J K⁻¹, ΔG° becomes zero at",
      "o": [
-      "$200\\ \\text{K}$",
       "$320\\ \\text{K}$",
-      "$50\\ \\text{K}$",
-      "$500\\ \\text{K}$"
+      "$500\\ \\text{K}$",
+      "$200\\ \\text{K}$",
+      "$50\\ \\text{K}$"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "Gibbs energy combines enthalpy and entropy: $\\Delta G=\\Delta H-T\\Delta S$. Negative ΔG → spontaneous, zero → equilibrium, positive → non-spontaneous.",
       "formula": "$T=\\dfrac{\\Delta H}{\\Delta S}$",
@@ -1599,11 +4199,11 @@
      "q": "A reaction has ΔH° = −345 kJ and ΔS° = −123 J K⁻¹. It stops being spontaneous above",
      "o": [
       "$356\\ \\text{K}$",
+      "$2805\\ \\text{K}$",
       "$280\\ \\text{K}$",
-      "$1000\\ \\text{K}$",
-      "$2805\\ \\text{K}$"
+      "$1000\\ \\text{K}$"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "Gibbs energy combines enthalpy and entropy: $\\Delta G=\\Delta H-T\\Delta S$. Negative ΔG → spontaneous, zero → equilibrium, positive → non-spontaneous.",
       "formula": "$T=\\dfrac{\\Delta H}{\\Delta S}$",
@@ -1619,12 +4219,12 @@
      "tag": "MHT-CET 2026 · 19 Apr (E)",
      "q": "The equilibrium constant $K_p$ of a reaction is $3.5\\times10^{17}$ at 298 K. ΔG° is ($R=8.314$)",
      "o": [
-      "$-200\\ \\text{kJ}$",
-      "$-43.5\\ \\text{kJ}$",
       "$100\\ \\text{kJ}$",
-      "$-100\\ \\text{kJ}$"
+      "$-200\\ \\text{kJ}$",
+      "$-100\\ \\text{kJ}$",
+      "$-43.5\\ \\text{kJ}$"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "Standard Gibbs energy and the equilibrium constant are related. Large K means a large negative $\\Delta G^\\circ$.",
       "formula": "$\\Delta G^\\circ=-2.303RT\\log K_p$",
@@ -1641,11 +4241,11 @@
      "q": "$K_p$ of a reaction at 298 K is $2\\times10^{17}$. The standard Gibbs energy change is ($R=8.314$)",
      "o": [
       "$98.7\\ \\text{kJ}$",
+      "$-42.9\\ \\text{kJ}$",
       "$-9.87\\ \\text{kJ}$",
-      "$-98.7\\ \\text{kJ}$",
-      "$-42.9\\ \\text{kJ}$"
+      "$-98.7\\ \\text{kJ}$"
      ],
-     "a": 2,
+     "a": 3,
      "exp": {
       "concept": "Standard Gibbs energy and the equilibrium constant are related. Large K means a large negative $\\Delta G^\\circ$.",
       "formula": "$\\Delta G^\\circ=-2.303RT\\log K_p$",
@@ -1655,6 +4255,89 @@
        "$\\Delta G^\\circ=-98719\\ \\text{J}\\approx-98.7$ kJ"
       ],
       "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (M)",
+     "q": "ΔH = 57.44 kJ and ΔS = 176 J K⁻¹ for a reaction. ΔG at 300 K is",
+     "o": [
+      "$4.64\\ \\text{kJ}$",
+      "$110\\ \\text{kJ}$",
+      "$-52743\\ \\text{kJ}$",
+      "$-4.64\\ \\text{kJ}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Gibbs energy combines enthalpy and entropy: $\\Delta G=\\Delta H-T\\Delta S$. Negative ΔG → spontaneous, zero → equilibrium, positive → non-spontaneous.",
+      "formula": "$\\Delta G=\\Delta H-T\\Delta S$",
+      "steps": [
+       "$\\Delta S=0.176\\ \\text{kJ K}^{-1}$",
+       "$T\\Delta S=300\\times(0.176)=52.8$ kJ",
+       "$\\Delta G=57.44-(52.8)=4.64$ kJ. Non-spontaneous."
+      ],
+      "trap": "Change ΔS to kJ first."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 03 May (M)",
+     "q": "ΔH = 31.4 kJ and ΔS = 32 J K⁻¹ for a reaction. ΔG at 1273 K is",
+     "o": [
+      "$9.34\\ \\text{kJ}$",
+      "$72.1\\ \\text{kJ}$",
+      "$-40705\\ \\text{kJ}$",
+      "$-9.34\\ \\text{kJ}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Gibbs energy combines enthalpy and entropy: $\\Delta G=\\Delta H-T\\Delta S$. Negative ΔG → spontaneous, zero → equilibrium, positive → non-spontaneous.",
+      "formula": "$\\Delta G=\\Delta H-T\\Delta S$",
+      "steps": [
+       "$\\Delta S=0.032\\ \\text{kJ K}^{-1}$",
+       "$T\\Delta S=1273\\times(0.032)=40.7$ kJ",
+       "$\\Delta G=31.4-(40.7)=-9.34$ kJ. Spontaneous."
+      ],
+      "trap": "Change ΔS to kJ first."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (E)",
+     "q": "The equilibrium constant of a reaction at 298 K is $3.356\\times10^{17}$. ΔG° is ($R=8.314$)",
+     "o": [
+      "$-10\\ \\text{kJ}$",
+      "$-100\\ \\text{kJ}$",
+      "$-43.4\\ \\text{kJ}$",
+      "$100\\ \\text{kJ}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Standard Gibbs energy and the equilibrium constant are related. Large K means a large negative $\\Delta G^\\circ$.",
+      "formula": "$\\Delta G^\\circ=-2.303RT\\log K$",
+      "steps": [
+       "$2.303RT=2.303\\times8.314\\times298=5706$ J",
+       "$\\log(3.356\\times10^{17})=17.53$",
+       "$\\Delta G^\\circ=-5.706\\times17.53=-100$ kJ"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (E)",
+     "q": "A reaction has ΔH = -84.2 kJ and ΔS = -200 J K⁻¹. The temperature at which it reaches equilibrium (highest temperature for spontaneity) is",
+     "o": [
+      "$521\\ \\text{K}$",
+      "$148\\ \\text{K}$",
+      "$210\\ \\text{K}$",
+      "$421\\ \\text{K}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Gibbs energy combines enthalpy and entropy: $\\Delta G=\\Delta H-T\\Delta S$. Negative ΔG → spontaneous, zero → equilibrium, positive → non-spontaneous.",
+      "formula": "$T=\\dfrac{\\Delta H}{\\Delta S}$",
+      "steps": [
+       "At equilibrium ΔG = 0, so ΔH = TΔS.",
+       "$T=\\dfrac{-84200}{-200}=421$ K"
+      ],
+      "trap": "Both must be in joule."
      }
     },
     {
@@ -1680,12 +4363,302 @@
     },
     {
      "tag": "Practice (CET pattern)",
+     "q": "ΔH = -92 kJ and ΔS = -199 J K⁻¹ for a reaction. ΔG at 298 K is",
+     "o": [
+      "$-32.7\\ \\text{kJ}$",
+      "$-151\\ \\text{kJ}$",
+      "$59210\\ \\text{kJ}$",
+      "$32.7\\ \\text{kJ}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Gibbs energy combines enthalpy and entropy: $\\Delta G=\\Delta H-T\\Delta S$. Negative ΔG → spontaneous, zero → equilibrium, positive → non-spontaneous.",
+      "formula": "$\\Delta G=\\Delta H-T\\Delta S$",
+      "steps": [
+       "$\\Delta S=-0.199\\ \\text{kJ K}^{-1}$",
+       "$T\\Delta S=298\\times(-0.199)=-59.3$ kJ",
+       "$\\Delta G=-92-(-59.3)=-32.7$ kJ. Spontaneous."
+      ],
+      "trap": "Change ΔS to kJ first."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "ΔH = 178 kJ and ΔS = 161 J K⁻¹ for a reaction. ΔG at 298 K is",
+     "o": [
+      "$130\\ \\text{kJ}$",
+      "$226\\ \\text{kJ}$",
+      "$-47800\\ \\text{kJ}$",
+      "$-130\\ \\text{kJ}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Gibbs energy combines enthalpy and entropy: $\\Delta G=\\Delta H-T\\Delta S$. Negative ΔG → spontaneous, zero → equilibrium, positive → non-spontaneous.",
+      "formula": "$\\Delta G=\\Delta H-T\\Delta S$",
+      "steps": [
+       "$\\Delta S=0.161\\ \\text{kJ K}^{-1}$",
+       "$T\\Delta S=298\\times(0.161)=48$ kJ",
+       "$\\Delta G=178-(48)=130$ kJ. Non-spontaneous."
+      ],
+      "trap": "Change ΔS to kJ first."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "ΔH = 178 kJ and ΔS = 161 J K⁻¹ for a reaction. ΔG at 1200 K is",
+     "o": [
+      "$371\\ \\text{kJ}$",
+      "$15.2\\ \\text{kJ}$",
+      "$-1.93\\times10^{5}\\ \\text{kJ}$",
+      "$-15.2\\ \\text{kJ}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Gibbs energy combines enthalpy and entropy: $\\Delta G=\\Delta H-T\\Delta S$. Negative ΔG → spontaneous, zero → equilibrium, positive → non-spontaneous.",
+      "formula": "$\\Delta G=\\Delta H-T\\Delta S$",
+      "steps": [
+       "$\\Delta S=0.161\\ \\text{kJ K}^{-1}$",
+       "$T\\Delta S=1200\\times(0.161)=193$ kJ",
+       "$\\Delta G=178-(193)=-15.2$ kJ. Spontaneous."
+      ],
+      "trap": "Change ΔS to kJ first."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "ΔH = -40 kJ and ΔS = 85 J K⁻¹ for a reaction. ΔG at 300 K is",
+     "o": [
+      "$-14.5\\ \\text{kJ}$",
+      "$-65.5\\ \\text{kJ}$",
+      "$-25540\\ \\text{kJ}$",
+      "$65.5\\ \\text{kJ}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Gibbs energy combines enthalpy and entropy: $\\Delta G=\\Delta H-T\\Delta S$. Negative ΔG → spontaneous, zero → equilibrium, positive → non-spontaneous.",
+      "formula": "$\\Delta G=\\Delta H-T\\Delta S$",
+      "steps": [
+       "$\\Delta S=0.085\\ \\text{kJ K}^{-1}$",
+       "$T\\Delta S=300\\times(0.085)=25.5$ kJ",
+       "$\\Delta G=-40-(25.5)=-65.5$ kJ. Spontaneous."
+      ],
+      "trap": "Change ΔS to kJ first."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "ΔH = 25 kJ and ΔS = 100 J K⁻¹ for a reaction. ΔG at 200 K is",
+     "o": [
+      "$45\\ \\text{kJ}$",
+      "$5\\ \\text{kJ}$",
+      "$-5\\ \\text{kJ}$",
+      "$-19975\\ \\text{kJ}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Gibbs energy combines enthalpy and entropy: $\\Delta G=\\Delta H-T\\Delta S$. Negative ΔG → spontaneous, zero → equilibrium, positive → non-spontaneous.",
+      "formula": "$\\Delta G=\\Delta H-T\\Delta S$",
+      "steps": [
+       "$\\Delta S=0.1\\ \\text{kJ K}^{-1}$",
+       "$T\\Delta S=200\\times(0.1)=20$ kJ",
+       "$\\Delta G=25-(20)=5$ kJ. Non-spontaneous."
+      ],
+      "trap": "Change ΔS to kJ first."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A reaction has ΔH = 178 kJ and ΔS = 161 J K⁻¹. The temperature at which it reaches equilibrium (above which it is spontaneous) is",
+     "o": [
+      "$1106\\ \\text{K}$",
+      "$1206\\ \\text{K}$",
+      "$553\\ \\text{K}$",
+      "$833\\ \\text{K}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Gibbs energy combines enthalpy and entropy: $\\Delta G=\\Delta H-T\\Delta S$. Negative ΔG → spontaneous, zero → equilibrium, positive → non-spontaneous.",
+      "formula": "$T=\\dfrac{\\Delta H}{\\Delta S}$",
+      "steps": [
+       "At equilibrium ΔG = 0, so ΔH = TΔS.",
+       "$T=\\dfrac{1.78\\times10^{5}}{161}=1106$ K"
+      ],
+      "trap": "Both must be in joule."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A reaction has ΔH = -92 kJ and ΔS = -199 J K⁻¹. The temperature at which it reaches equilibrium (highest temperature for spontaneity) is",
+     "o": [
+      "$189\\ \\text{K}$",
+      "$231\\ \\text{K}$",
+      "$462\\ \\text{K}$",
+      "$562\\ \\text{K}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Gibbs energy combines enthalpy and entropy: $\\Delta G=\\Delta H-T\\Delta S$. Negative ΔG → spontaneous, zero → equilibrium, positive → non-spontaneous.",
+      "formula": "$T=\\dfrac{\\Delta H}{\\Delta S}$",
+      "steps": [
+       "At equilibrium ΔG = 0, so ΔH = TΔS.",
+       "$T=\\dfrac{-92000}{-199}=462$ K"
+      ],
+      "trap": "Both must be in joule."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A reaction has ΔH = 30 kJ and ΔS = 105 J K⁻¹. The temperature at which it reaches equilibrium (above which it is spontaneous) is",
+     "o": [
+      "$386\\ \\text{K}$",
+      "$143\\ \\text{K}$",
+      "$286\\ \\text{K}$",
+      "$12.7\\ \\text{K}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Gibbs energy combines enthalpy and entropy: $\\Delta G=\\Delta H-T\\Delta S$. Negative ΔG → spontaneous, zero → equilibrium, positive → non-spontaneous.",
+      "formula": "$T=\\dfrac{\\Delta H}{\\Delta S}$",
+      "steps": [
+       "At equilibrium ΔG = 0, so ΔH = TΔS.",
+       "$T=\\dfrac{30000}{105}=286$ K"
+      ],
+      "trap": "Both must be in joule."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A reaction has ΔH = 57.4 kJ and ΔS = 176 J K⁻¹. The temperature at which it reaches equilibrium (above which it is spontaneous) is",
+     "o": [
+      "$53.1\\ \\text{K}$",
+      "$326\\ \\text{K}$",
+      "$426\\ \\text{K}$",
+      "$163\\ \\text{K}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Gibbs energy combines enthalpy and entropy: $\\Delta G=\\Delta H-T\\Delta S$. Negative ΔG → spontaneous, zero → equilibrium, positive → non-spontaneous.",
+      "formula": "$T=\\dfrac{\\Delta H}{\\Delta S}$",
+      "steps": [
+       "At equilibrium ΔG = 0, so ΔH = TΔS.",
+       "$T=\\dfrac{57400}{176}=326$ K"
+      ],
+      "trap": "Both must be in joule."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The equilibrium constant of a reaction at 298 K is $100$. ΔG° is ($R=8.314$)",
+     "o": [
+      "$11.4\\ \\text{kJ}$",
+      "$-4.96\\ \\text{kJ}$",
+      "$-1.14\\ \\text{kJ}$",
+      "$-11.4\\ \\text{kJ}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Standard Gibbs energy and the equilibrium constant are related. Large K means a large negative $\\Delta G^\\circ$.",
+      "formula": "$\\Delta G^\\circ=-2.303RT\\log K$",
+      "steps": [
+       "$2.303RT=2.303\\times8.314\\times298=5706$ J",
+       "$\\log(100)=2$",
+       "$\\Delta G^\\circ=-5.706\\times2=-11.4$ kJ"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The equilibrium constant of a reaction at 298 K is $10^{5}$. ΔG° is ($R=8.314$)",
+     "o": [
+      "$-12.4\\ \\text{kJ}$",
+      "$-28.5\\ \\text{kJ}$",
+      "$28.5\\ \\text{kJ}$",
+      "$-2.85\\ \\text{kJ}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Standard Gibbs energy and the equilibrium constant are related. Large K means a large negative $\\Delta G^\\circ$.",
+      "formula": "$\\Delta G^\\circ=-2.303RT\\log K$",
+      "steps": [
+       "$2.303RT=2.303\\times8.314\\times298=5706$ J",
+       "$\\log(10^{5})=5$",
+       "$\\Delta G^\\circ=-5.706\\times5=-28.5$ kJ"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The equilibrium constant of a reaction at 298 K is $2000$. ΔG° is ($R=8.314$)",
+     "o": [
+      "$-18.8\\ \\text{kJ}$",
+      "$-8.18\\ \\text{kJ}$",
+      "$18.8\\ \\text{kJ}$",
+      "$-1.88\\ \\text{kJ}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Standard Gibbs energy and the equilibrium constant are related. Large K means a large negative $\\Delta G^\\circ$.",
+      "formula": "$\\Delta G^\\circ=-2.303RT\\log K$",
+      "steps": [
+       "$2.303RT=2.303\\times8.314\\times298=5706$ J",
+       "$\\log(2000)=3.301$",
+       "$\\Delta G^\\circ=-5.706\\times3.301=-18.8$ kJ"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The equilibrium constant of a reaction at 298 K is $10^{-4}$. ΔG° is ($R=8.314$)",
+     "o": [
+      "$9.91\\ \\text{kJ}$",
+      "$22.8\\ \\text{kJ}$",
+      "$-22.8\\ \\text{kJ}$",
+      "$2.28\\ \\text{kJ}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Standard Gibbs energy and the equilibrium constant are related. Large K means a large negative $\\Delta G^\\circ$.",
+      "formula": "$\\Delta G^\\circ=-2.303RT\\log K$",
+      "steps": [
+       "$2.303RT=2.303\\times8.314\\times298=5706$ J",
+       "$\\log(10^{-4})=-4$",
+       "$\\Delta G^\\circ=-5.706\\times-4=22.8$ kJ"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The equilibrium constant of a reaction at 298 K is $5\\times10^{8}$. ΔG° is ($R=8.314$)",
+     "o": [
+      "$-21.6\\ \\text{kJ}$",
+      "$49.6\\ \\text{kJ}$",
+      "$-4.96\\ \\text{kJ}$",
+      "$-49.6\\ \\text{kJ}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Standard Gibbs energy and the equilibrium constant are related. Large K means a large negative $\\Delta G^\\circ$.",
+      "formula": "$\\Delta G^\\circ=-2.303RT\\log K$",
+      "steps": [
+       "$2.303RT=2.303\\times8.314\\times298=5706$ J",
+       "$\\log(5\\times10^{8})=8.699$",
+       "$\\Delta G^\\circ=-5.706\\times8.699=-49.6$ kJ"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
      "q": "A reaction is spontaneous at all temperatures when",
      "o": [
       "$\\Delta H < 0$ and $\\Delta S > 0$",
-      "$\\Delta H < 0$ and $\\Delta S < 0$",
       "$\\Delta H > 0$ and $\\Delta S < 0$",
-      "$\\Delta H > 0$ and $\\Delta S > 0$"
+      "$\\Delta H > 0$ and $\\Delta S > 0$",
+      "$\\Delta H < 0$ and $\\Delta S < 0$"
      ],
      "a": 0,
      "exp": {
@@ -1702,12 +4675,12 @@
      "tag": "Practice (CET pattern)",
      "q": "If $\\Delta G^\\circ$ for a reaction is zero, its equilibrium constant $K$ is",
      "o": [
-      "10",
+      "1",
       "0",
-      "infinity",
-      "1"
+      "10",
+      "infinity"
      ],
-     "a": 3,
+     "a": 0,
      "exp": {
       "concept": "Standard Gibbs energy and the equilibrium constant are related. Large K means a large negative $\\Delta G^\\circ$.",
       "formula": "",

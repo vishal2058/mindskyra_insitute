@@ -1,8 +1,8 @@
 {
  "chapter": "Chemical Kinetics",
  "math": true,
- "total": 70,
- "pyqs": 65,
+ "total": 195,
+ "pyqs": 120,
  "topics": [
   {
    "id": "rate",
@@ -170,15 +170,175 @@
      }
     },
     {
+     "tag": "MHT-CET 2024 · 15 May (E)",
+     "q": "For $\\ce{2NH3 -> N2 + 3H2}$, $\\ce{NH3}$ is consumed at $2.5\\times10^{-6}$ mol dm⁻³ s⁻¹. The rate of formation of $\\ce{H2}$ is",
+     "o": [
+      "$1.5\\times10^{-5}\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$1.67\\times10^{-6}\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$3.75\\times10^{-6}\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$2.5\\times10^{-6}\\ \\text{mol dm}^{-3}\\text{s}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Rate is the change in concentration per unit time. To get one single rate for the reaction, divide the rate of each substance by its coefficient. Reactants get a minus sign because they are used up.",
+      "formula": "$\\dfrac{\\text{rate of NH3}}{2}=\\dfrac{\\text{rate of H2}}{3}$",
+      "steps": [
+       "Coefficients: $\\ce{NH3}$ 2, $\\ce{H2}$ 3.",
+       "Rate $=\\dfrac{3}{2}\\times2.5\\times10^{-6}=3.75\\times10^{-6}\\ \\text{mol dm}^{-3}\\text{s}^{-1}$"
+      ],
+      "trap": "Bigger coefficient, bigger rate."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 03 May (M)",
+     "q": "For $\\ce{2N2O5 -> 4NO2 + O2}$, $\\ce{N2O5}$ is consumed at 0.06 mol dm⁻³ s⁻¹. The rate of formation of $\\ce{NO2}$ is",
+     "o": [
+      "$0.12\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.48\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.06\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.03\\ \\text{mol dm}^{-3}\\text{s}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Rate is the change in concentration per unit time. To get one single rate for the reaction, divide the rate of each substance by its coefficient. Reactants get a minus sign because they are used up.",
+      "formula": "$\\dfrac{\\text{rate of N2O5}}{2}=\\dfrac{\\text{rate of NO2}}{4}$",
+      "steps": [
+       "Coefficients: $\\ce{N2O5}$ 2, $\\ce{NO2}$ 4.",
+       "Rate $=\\dfrac{4}{2}\\times0.06=0.12\\ \\text{mol dm}^{-3}\\text{s}^{-1}$"
+      ],
+      "trap": "Bigger coefficient, bigger rate."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 02 May (E)",
+     "q": "For $\\ce{A + 3B -> 2C}$, A is consumed at 1.4 mol dm⁻³ s⁻¹. The rate of formation of C is",
+     "o": [
+      "$4.2\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$2.8\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.7\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$1.4\\ \\text{mol dm}^{-3}\\text{s}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Rate is the change in concentration per unit time. To get one single rate for the reaction, divide the rate of each substance by its coefficient. Reactants get a minus sign because they are used up.",
+      "formula": "$\\dfrac{\\text{rate of A}}{1}=\\dfrac{\\text{rate of C}}{2}$",
+      "steps": [
+       "Coefficients: A 1, C 2.",
+       "Rate $=\\dfrac{2}{1}\\times1.4=2.8\\ \\text{mol dm}^{-3}\\text{s}^{-1}$"
+      ],
+      "trap": "Bigger coefficient, bigger rate."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 02 May (M)",
+     "q": "For $\\ce{2N2O5 -> 4NO2 + O2}$, $\\ce{N2O5}$ is consumed at 0.02 mol dm⁻³ s⁻¹. The rate of formation of $\\ce{O2}$ is",
+     "o": [
+      "$0.02\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.01\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.04\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.005\\ \\text{mol dm}^{-3}\\text{s}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Rate is the change in concentration per unit time. To get one single rate for the reaction, divide the rate of each substance by its coefficient. Reactants get a minus sign because they are used up.",
+      "formula": "$\\dfrac{\\text{rate of N2O5}}{2}=\\dfrac{\\text{rate of O2}}{1}$",
+      "steps": [
+       "Coefficients: $\\ce{N2O5}$ 2, $\\ce{O2}$ 1.",
+       "Rate $=\\dfrac{1}{2}\\times0.02=0.01\\ \\text{mol dm}^{-3}\\text{s}^{-1}$"
+      ],
+      "trap": "Bigger coefficient, bigger rate."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (E)",
+     "q": "For $\\ce{N2 + 3H2 -> 2NH3}$, $\\ce{NH3}$ is formed at 0.088 mol dm⁻³ s⁻¹. The rate of consumption of $\\ce{N2}$ is",
+     "o": [
+      "$0.044\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.022\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.176\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.088\\ \\text{mol dm}^{-3}\\text{s}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Rate is the change in concentration per unit time. To get one single rate for the reaction, divide the rate of each substance by its coefficient. Reactants get a minus sign because they are used up.",
+      "formula": "$\\dfrac{\\text{rate of NH3}}{2}=\\dfrac{\\text{rate of N2}}{1}$",
+      "steps": [
+       "Coefficients: $\\ce{NH3}$ 2, $\\ce{N2}$ 1.",
+       "Rate $=\\dfrac{1}{2}\\times0.088=0.044\\ \\text{mol dm}^{-3}\\text{s}^{-1}$"
+      ],
+      "trap": "Bigger coefficient, bigger rate."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (M)",
+     "q": "For $\\ce{3I- + S2O8^2- -> I3- + 2SO4^2-}$, sulphate is formed at 0.044 mol dm⁻³ s⁻¹. The rate of consumption of iodide is",
+     "o": [
+      "$0.044\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.022\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.066\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.0293\\ \\text{mol dm}^{-3}\\text{s}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Rate is the change in concentration per unit time. To get one single rate for the reaction, divide the rate of each substance by its coefficient. Reactants get a minus sign because they are used up.",
+      "formula": "",
+      "steps": [
+       "Coefficients: iodide 3, sulphate 2.",
+       "$\\dfrac32\\times0.044=0.066$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (M)",
+     "q": "For $\\ce{3I- + S2O8^2- -> I3- + 2SO4^2-}$, sulphate is formed at $2.2\\times10^{-2}$ mol dm⁻³ s⁻¹. The rate of consumption of $\\ce{S2O8^2-}$ is",
+     "o": [
+      "$0.011\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.033\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.044\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.022\\ \\text{mol dm}^{-3}\\text{s}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Rate is the change in concentration per unit time. To get one single rate for the reaction, divide the rate of each substance by its coefficient. Reactants get a minus sign because they are used up.",
+      "formula": "",
+      "steps": [
+       "Coefficients: $\\ce{S2O8^2-}$ 1, sulphate 2.",
+       "$\\dfrac12\\times2.2\\times10^{-2}=1.1\\times10^{-2}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (M)",
+     "q": "For $\\ce{2N2O5 -> 4NO2 + O2}$, $\\ce{N2O5}$ is consumed at 0.02 mol dm⁻³ s⁻¹. The rate of formation of $\\ce{NO2}$ is",
+     "o": [
+      "$0.02\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.16\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.01\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.04\\ \\text{mol dm}^{-3}\\text{s}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Rate is the change in concentration per unit time. To get one single rate for the reaction, divide the rate of each substance by its coefficient. Reactants get a minus sign because they are used up.",
+      "formula": "$\\dfrac{\\text{rate of N2O5}}{2}=\\dfrac{\\text{rate of NO2}}{4}$",
+      "steps": [
+       "Coefficients: $\\ce{N2O5}$ 2, $\\ce{NO2}$ 4.",
+       "Rate $=\\dfrac{4}{2}\\times0.02=0.04\\ \\text{mol dm}^{-3}\\text{s}^{-1}$"
+      ],
+      "trap": "Bigger coefficient, bigger rate."
+     }
+    },
+    {
      "tag": "MHT-CET 2022 · 10 Aug (M)",
      "q": "Rate of a chemical reaction can be expressed in terms of",
      "o": [
-      "rate of consumption of reactant only.",
-      "rate of formation of products only.",
+      "rate of consumption of catalyst.",
       "rate of consumption of reactant and formation of product.",
-      "rate of consumption of catalyst."
+      "rate of formation of products only.",
+      "rate of consumption of reactant only."
      ],
-     "a": 2,
+     "a": 1,
      "exp": {
       "concept": "Rate is the change in concentration per unit time. To get one single rate for the reaction, divide the rate of each substance by its coefficient. Reactants get a minus sign because they are used up.",
       "formula": "",
@@ -187,6 +347,86 @@
        "So either reactants or products can be used; a catalyst is not consumed."
       ],
       "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For $\\ce{4NH3 + 5O2 -> 4NO + 6H2O}$, $\\ce{NH3}$ is consumed at 0.08 mol dm⁻³ s⁻¹. The rate of formation of $\\ce{H2O}$ is",
+     "o": [
+      "$0.08\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$1.92\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.12\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.0533\\ \\text{mol dm}^{-3}\\text{s}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Rate is the change in concentration per unit time. To get one single rate for the reaction, divide the rate of each substance by its coefficient. Reactants get a minus sign because they are used up.",
+      "formula": "$\\dfrac{\\text{rate of NH3}}{4}=\\dfrac{\\text{rate of H2O}}{6}$",
+      "steps": [
+       "Coefficients: $\\ce{NH3}$ 4, $\\ce{H2O}$ 6.",
+       "Rate $=\\dfrac{6}{4}\\times0.08=0.12\\ \\text{mol dm}^{-3}\\text{s}^{-1}$"
+      ],
+      "trap": "Bigger coefficient, bigger rate."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For $\\ce{2SO2 + O2 -> 2SO3}$, $\\ce{SO2}$ is consumed at 0.05 mol dm⁻³ s⁻¹. The rate of formation of $\\ce{SO3}$ is",
+     "o": [
+      "$0.2\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.05\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.1\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.025\\ \\text{mol dm}^{-3}\\text{s}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Rate is the change in concentration per unit time. To get one single rate for the reaction, divide the rate of each substance by its coefficient. Reactants get a minus sign because they are used up.",
+      "formula": "$\\dfrac{\\text{rate of SO2}}{2}=\\dfrac{\\text{rate of SO3}}{2}$",
+      "steps": [
+       "Coefficients: $\\ce{SO2}$ 2, $\\ce{SO3}$ 2.",
+       "Rate $=\\dfrac{2}{2}\\times0.05=0.05\\ \\text{mol dm}^{-3}\\text{s}^{-1}$"
+      ],
+      "trap": "Bigger coefficient, bigger rate."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For $\\ce{H2 + I2 -> 2HI}$, $\\ce{H2}$ is consumed at 0.015 mol dm⁻³ s⁻¹. The rate of formation of HI is",
+     "o": [
+      "$0.015\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.03\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.0075\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.045\\ \\text{mol dm}^{-3}\\text{s}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Rate is the change in concentration per unit time. To get one single rate for the reaction, divide the rate of each substance by its coefficient. Reactants get a minus sign because they are used up.",
+      "formula": "$\\dfrac{\\text{rate of H2}}{1}=\\dfrac{\\text{rate of HI}}{2}$",
+      "steps": [
+       "Coefficients: $\\ce{H2}$ 1, HI 2.",
+       "Rate $=\\dfrac{2}{1}\\times0.015=0.03\\ \\text{mol dm}^{-3}\\text{s}^{-1}$"
+      ],
+      "trap": "Bigger coefficient, bigger rate."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For $\\ce{4PH3 -> P4 + 6H2}$, $\\ce{PH3}$ is consumed at 0.002 mol dm⁻³ s⁻¹. The rate of formation of $\\ce{H2}$ is",
+     "o": [
+      "$0.002\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.048\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.00133\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.003\\ \\text{mol dm}^{-3}\\text{s}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Rate is the change in concentration per unit time. To get one single rate for the reaction, divide the rate of each substance by its coefficient. Reactants get a minus sign because they are used up.",
+      "formula": "$\\dfrac{\\text{rate of PH3}}{4}=\\dfrac{\\text{rate of H2}}{6}$",
+      "steps": [
+       "Coefficients: $\\ce{PH3}$ 4, $\\ce{H2}$ 6.",
+       "Rate $=\\dfrac{6}{4}\\times0.002=0.003\\ \\text{mol dm}^{-3}\\text{s}^{-1}$"
+      ],
+      "trap": "Bigger coefficient, bigger rate."
      }
     }
    ]
@@ -225,9 +465,9 @@
      "q": "The rate law of a reaction is rate $=k[\\text{A}]^2[\\text{B}]^0$. The overall order is",
      "o": [
       "2",
-      "3",
       "1",
-      "0"
+      "0",
+      "3"
      ],
      "a": 0,
      "exp": {
@@ -244,17 +484,19 @@
      "tag": "MHT-CET 2026 · 15 May (E)",
      "q": "A reaction is second order in a reactant. If the concentration of the reactant is doubled, the rate becomes",
      "o": [
-      "half",
-      "4 times",
+      "8 times",
       "2 times",
-      "8 times"
+      "half",
+      "4 times"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
       "formula": "$r=k[\\text{A}]^2$",
       "steps": [
-       "$\\dfrac{r_2}{r_1}=\\left(\\dfrac{2[\\text{A}]}{[\\text{A}]}\\right)^2=2^2=4$"
+       "Write the formula: $\\dfrac{r_2}{r_1}=\\left(\\dfrac{2[\\text{A}]}{[\\text{A}]}\\right)^2$",
+       "Put in the values: $\\dfrac{r_2}{r_1}=2^2$",
+       "Work it out: $\\dfrac{r_2}{r_1}=4$"
       ],
       "trap": ""
      }
@@ -263,12 +505,12 @@
      "tag": "MHT-CET 2026 · 15 May (E)",
      "q": "For $\\ce{A + B -> 2AB}$ the rate law is rate $=k[\\text{A}][\\text{B}]^{1/2}$. Which statement is true?",
      "o": [
-      "The overall order is 2",
       "The overall order is 1.5",
+      "The overall order is 2",
       "The order in B is 1",
       "Making [B] four times makes the rate four times"
      ],
-     "a": 1,
+     "a": 0,
      "exp": {
       "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
       "formula": "",
@@ -283,12 +525,12 @@
      "tag": "MHT-CET 2026 · 14 May (M)",
      "q": "For $\\ce{A + B -> C + D}$, doubling [A] doubles the rate and making [B] nine times triples the rate. The overall order is",
      "o": [
-      "1.5",
-      "3",
       "1",
+      "3",
+      "1.5",
       "2"
      ],
-     "a": 0,
+     "a": 2,
      "exp": {
       "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
       "formula": "$\\left(\\text{change in conc.}\\right)^x=\\text{change in rate}$",
@@ -304,12 +546,12 @@
      "tag": "MHT-CET 2026 · 13 May (E)",
      "q": "For the reaction A → products, $k=6.09\\times10^{-3}\\ \\text{h}^{-1}$. The order of the reaction is",
      "o": [
-      "2",
+      "0",
       "3",
-      "1",
-      "0"
+      "2",
+      "1"
      ],
-     "a": 2,
+     "a": 3,
      "exp": {
       "concept": "The unit of k tells the order: $(\\text{mol dm}^{-3})^{1-n}\\,\\text{s}^{-1}$. Only first order has no concentration unit in k.",
       "formula": "",
@@ -324,12 +566,12 @@
      "tag": "MHT-CET 2026 · 20 Apr (E)",
      "q": "For the elementary reaction $\\ce{2NO2 -> 2NO + O2}$, rate $=k[\\text{NO}_2]^2$. Its order and molecularity are respectively",
      "o": [
-      "2 and 2",
       "2 and 3",
-      "2 and 1",
-      "1 and 2"
+      "1 and 2",
+      "2 and 2",
+      "2 and 1"
      ],
-     "a": 0,
+     "a": 2,
      "exp": {
       "concept": "Molecularity is the number of molecules that take part in one elementary step. It is a whole number and is only for a single step. Order is experimental and may be zero or a fraction.",
       "formula": "",
@@ -344,12 +586,12 @@
      "tag": "MHT-CET 2026 · 13 May (M)",
      "q": "The rate of $\\ce{A + B ->}$ products is $3.6\\times10^{-2}\\ \\text{mol dm}^{-3}\\text{s}^{-1}$ when [A] = [B] = 0.2 M. It is first order in A and second order in B. The rate constant is",
      "o": [
-      "$0.18\\ \\text{mol}^{-2}\\text{dm}^6\\text{s}^{-1}$",
-      "$9.0\\ \\text{mol}^{-2}\\text{dm}^6\\text{s}^{-1}$",
       "$0.9\\ \\text{mol}^{-2}\\text{dm}^6\\text{s}^{-1}$",
-      "$4.5\\ \\text{mol}^{-2}\\text{dm}^6\\text{s}^{-1}$"
+      "$4.5\\ \\text{mol}^{-2}\\text{dm}^6\\text{s}^{-1}$",
+      "$9.0\\ \\text{mol}^{-2}\\text{dm}^6\\text{s}^{-1}$",
+      "$0.18\\ \\text{mol}^{-2}\\text{dm}^6\\text{s}^{-1}$"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
       "formula": "$k=\\dfrac{\\text{rate}}{[\\text{A}][\\text{B}]^2}$",
@@ -365,10 +607,10 @@
      "tag": "MHT-CET 2026 · 15 Apr (E)",
      "q": "For $\\ce{A + B -> P}$, the rate is $4\\times10^{-2}\\ \\text{mol dm}^{-3}\\text{s}^{-1}$ at [A] = 0.2 M and [B] = 0.1 M. It is first order in A and second order in B. The value of k (in mol⁻² dm⁶ s⁻¹) is",
      "o": [
-      "10",
+      "200",
       "20",
       "2",
-      "200"
+      "10"
      ],
      "a": 1,
      "exp": {
@@ -385,12 +627,12 @@
      "tag": "MHT-CET 2026 · 15 May (E)",
      "q": "$\\ce{2NO + Br2 -> 2NOBr}$ takes place as: $\\ce{NO + Br2 <=> NOBr2}$ (fast), $\\ce{NOBr2 + NO -> 2NOBr}$ (slow). The rate law is",
      "o": [
-      "rate $=k[\\text{NOBr}_2][\\text{NO}]^2$",
       "rate $=k[\\text{NO}][\\text{Br}_2]^2$",
-      "rate $=k[\\text{NO}]^2[\\text{Br}_2]$",
-      "rate $=k[\\text{NO}][\\text{Br}_2]$"
+      "rate $=k[\\text{NOBr}_2][\\text{NO}]^2$",
+      "rate $=k[\\text{NO}][\\text{Br}_2]$",
+      "rate $=k[\\text{NO}]^2[\\text{Br}_2]$"
      ],
-     "a": 2,
+     "a": 3,
      "exp": {
       "concept": "In a reaction of several steps, the slowest step decides the rate. An intermediate must not appear in the final rate law; replace it using the fast equilibrium step.",
       "formula": "",
@@ -406,12 +648,12 @@
      "tag": "MHT-CET 2026 · 12 May (E)",
      "q": "Which of the following is a pseudo-first-order reaction?",
      "o": [
+      "Decomposition of $\\ce{H2O2}$",
       "$\\ce{2HI -> H2 + I2}$",
-      "Acid hydrolysis of methyl acetate in excess water",
       "Decomposition of $\\ce{N2O5}$",
-      "Decomposition of $\\ce{H2O2}$"
+      "Acid hydrolysis of methyl acetate in excess water"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "A reaction is pseudo-first-order when its true order is higher but one reactant is in such large excess that its concentration stays constant.",
       "formula": "",
@@ -428,11 +670,11 @@
      "q": "Which of the following is an elementary reaction?",
      "o": [
       "$\\ce{2N2O5 -> 4NO2 + O2}$",
+      "$\\ce{2NO2Cl -> 2NO2 + Cl2}$",
       "$\\ce{O3 -> O2 + O}$",
-      "$\\ce{2H2O2 -> 2H2O + O2}$",
-      "$\\ce{2NO2Cl -> 2NO2 + Cl2}$"
+      "$\\ce{2H2O2 -> 2H2O + O2}$"
      ],
-     "a": 1,
+     "a": 2,
      "exp": {
       "concept": "An elementary reaction takes place in a single step and cannot be broken into simpler steps.",
       "formula": "",
@@ -447,12 +689,12 @@
      "tag": "MHT-CET 2026 · 18 Apr (E)",
      "q": "Which of the following is an example of a fractional-order reaction?",
      "o": [
-      "$\\ce{2H2O2 -> 2H2O + O2}$",
       "$\\ce{2NO2 -> 2NO + O2}$",
-      "$\\ce{2N2O5 -> 4NO2 + O2}$",
-      "$\\ce{CH3CHO -> CH4 + CO}$"
+      "$\\ce{CH3CHO -> CH4 + CO}$",
+      "$\\ce{2H2O2 -> 2H2O + O2}$",
+      "$\\ce{2N2O5 -> 4NO2 + O2}$"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
       "formula": "",
@@ -469,8 +711,8 @@
      "o": [
       "$1.625\\ \\text{L mol}^{-1}\\text{s}^{-1}$",
       "$13\\ \\text{L mol}^{-1}\\text{s}^{-1}$",
-      "$0.00325\\ \\text{L mol}^{-1}\\text{s}^{-1}$",
-      "$0.8125\\ \\text{L mol}^{-1}\\text{s}^{-1}$"
+      "$0.8125\\ \\text{L mol}^{-1}\\text{s}^{-1}$",
+      "$0.00325\\ \\text{L mol}^{-1}\\text{s}^{-1}$"
      ],
      "a": 0,
      "exp": {
@@ -488,11 +730,11 @@
      "q": "For $\\ce{2NOBr -> 2NO + Br2}$, rate $=k[\\text{NOBr}]^2$ and $k=1.62$ M⁻¹ s⁻¹. The rate when [NOBr] $=5\\times10^{-3}$ M is",
      "o": [
       "$0.0162\\ \\text{M s}^{-1}$",
-      "$0.0081\\ \\text{M s}^{-1}$",
+      "$4.05\\times10^{-5}\\ \\text{M s}^{-1}$",
       "$8.1\\times10^{-5}\\ \\text{M s}^{-1}$",
-      "$4.05\\times10^{-5}\\ \\text{M s}^{-1}$"
+      "$0.0081\\ \\text{M s}^{-1}$"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
       "formula": "$\\text{rate}=k[\\text{NOBr}]^2$",
@@ -507,12 +749,12 @@
      "tag": "MHT-CET 2026 · 17 Apr (E)",
      "q": "For $\\ce{2NOBr -> 2NO + Br2}$, rate $=k[\\text{NOBr}]^2$ and $k=1.62$ M⁻¹ s⁻¹. The rate when [NOBr] $=2\\times10^{-3}$ M is",
      "o": [
-      "$6.48\\times10^{-6}\\ \\text{M s}^{-1}$",
-      "$0.00648\\ \\text{M s}^{-1}$",
       "$0.00324\\ \\text{M s}^{-1}$",
-      "$1.3\\times10^{-5}\\ \\text{M s}^{-1}$"
+      "$6.48\\times10^{-6}\\ \\text{M s}^{-1}$",
+      "$1.3\\times10^{-5}\\ \\text{M s}^{-1}$",
+      "$0.00648\\ \\text{M s}^{-1}$"
      ],
-     "a": 0,
+     "a": 1,
      "exp": {
       "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
       "formula": "$\\text{rate}=k[\\text{NOBr}]^2$",
@@ -528,11 +770,11 @@
      "q": "For a reaction rate $=k[\\text{A}]^2[\\text{B}]$ with $k=6.0$ M⁻² s⁻¹ at 300 K. The rate when [A] = 1 M and [B] = 0.2 M is",
      "o": [
       "$0.24\\ \\text{M s}^{-1}$",
+      "$6\\ \\text{M s}^{-1}$",
       "$2.4\\ \\text{M s}^{-1}$",
-      "$1.2\\ \\text{M s}^{-1}$",
-      "$6\\ \\text{M s}^{-1}$"
+      "$1.2\\ \\text{M s}^{-1}$"
      ],
-     "a": 2,
+     "a": 3,
      "exp": {
       "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
       "formula": "$\\text{rate}=k[\\text{A}]^2[\\text{B}]$",
@@ -548,8 +790,8 @@
      "q": "For the first-order reaction $\\ce{A -> B}$ the rate is $5.4\\times10^{-6}$ mol dm⁻³ s⁻¹ when [A] = 0.3 M. The rate constant is",
      "o": [
       "$1.62\\times10^{-6}\\ \\text{s}^{-1}$",
-      "$5.4\\times10^{-6}\\ \\text{s}^{-1}$",
       "$6\\times10^{-5}\\ \\text{s}^{-1}$",
+      "$5.4\\times10^{-6}\\ \\text{s}^{-1}$",
       "$1.8\\times10^{-5}\\ \\text{s}^{-1}$"
      ],
      "a": 3,
@@ -567,12 +809,12 @@
      "tag": "MHT-CET 2026 · 16 Apr (M)",
      "q": "For $\\ce{2N2O5 -> 4NO2 + O2}$ (first order), $k=3.0\\times10^{-5}$ s⁻¹ and the rate is $2.4\\times10^{-5}$ mol L⁻¹ s⁻¹. The concentration of $\\ce{N2O5}$ is",
      "o": [
-      "$7.2\\times10^{-10}\\ \\text{mol L}^{-1}$",
-      "$0.4\\ \\text{mol L}^{-1}$",
       "$0.8\\ \\text{mol L}^{-1}$",
+      "$0.4\\ \\text{mol L}^{-1}$",
+      "$7.2\\times10^{-10}\\ \\text{mol L}^{-1}$",
       "$1.25\\ \\text{mol L}^{-1}$"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "In a first-order reaction the concentration falls by the same fraction in equal times. Rate is directly proportional to the concentration left.",
       "formula": "$[\\text{N}_2\\text{O}_5]=\\dfrac{\\text{rate}}{k}$",
@@ -584,13 +826,33 @@
      }
     },
     {
+     "tag": "MHT-CET 2025 · 20 Apr (E)",
+     "q": "When the concentration of a reactant is made 10 times, the rate becomes 100 times. The order in this reactant is",
+     "o": [
+      "$1$",
+      "$3$",
+      "$2$",
+      "$0$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
+      "formula": "$a^x=b$",
+      "steps": [
+       "$10^x=100$",
+       "So $x=2$."
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "MHT-CET 2025 · 05 May (E)",
      "q": "Which of the following statements is NOT correct regarding order of reaction?",
      "o": [
-      "It is determined experimentally.",
+      "It is not influenced by stoichiometric coefficient of reactants.",
       "It is always whole number.",
-      "It is sum of power to the concentration terms of reactants in rate law equation.",
-      "It is not influenced by stoichiometric coefficient of reactants."
+      "It is determined experimentally.",
+      "It is sum of power to the concentration terms of reactants in rate law equation."
      ],
      "a": 1,
      "exp": {
@@ -604,15 +866,214 @@
      }
     },
     {
+     "tag": "MHT-CET 2024 · 16 May (M)",
+     "q": "A reaction is of order 1 in A and 2 in B. The rate is 0.072 mol dm⁻³ s⁻¹ when [A] = 0.4 M and [B] = 0.1 M. The rate constant is",
+     "o": [
+      "$18\\ \\text{mol}^{-2}\\text{dm}^6\\text{s}^{-1}$",
+      "$1.8\\ \\text{mol}^{-2}\\text{dm}^6\\text{s}^{-1}$",
+      "$2.88\\times10^{-4}\\ \\text{mol}^{-2}\\text{dm}^6\\text{s}^{-1}$",
+      "$9\\ \\text{mol}^{-2}\\text{dm}^6\\text{s}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
+      "formula": "$k=\\dfrac{\\text{rate}}{[A]^1[B]^2}$",
+      "steps": [
+       "$[A]^1[B]^2=(0.4)^1(0.1)^2=0.004$",
+       "$k=\\dfrac{0.072}{0.004}=18$"
+      ],
+      "trap": "Raise each concentration to its order first."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (E)",
+     "q": "A reaction is of order 1 in A and 2 in B. The rate is 0.036 mol dm⁻³ s⁻¹ when [A] = 0.2 M and [B] = 0.1 M. The rate constant is",
+     "o": [
+      "$18\\ \\text{mol}^{-2}\\text{dm}^6\\text{s}^{-1}$",
+      "$9\\ \\text{mol}^{-2}\\text{dm}^6\\text{s}^{-1}$",
+      "$7.2\\times10^{-5}\\ \\text{mol}^{-2}\\text{dm}^6\\text{s}^{-1}$",
+      "$1.8\\ \\text{mol}^{-2}\\text{dm}^6\\text{s}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
+      "formula": "$k=\\dfrac{\\text{rate}}{[A]^1[B]^2}$",
+      "steps": [
+       "$[A]^1[B]^2=(0.2)^1(0.1)^2=0.002$",
+       "$k=\\dfrac{0.036}{0.002}=18$"
+      ],
+      "trap": "Raise each concentration to its order first."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (E)",
+     "q": "A reaction is of order 2 in A and 1 in B. The rate is 0.22 mol dm⁻³ s⁻¹ when [A] = 1 M and [B] = 0.25 M. The rate constant is",
+     "o": [
+      "$0.88\\ \\text{mol}^{-2}\\text{dm}^6\\text{s}^{-1}$",
+      "$0.44\\ \\text{mol}^{-2}\\text{dm}^6\\text{s}^{-1}$",
+      "$1.76\\ \\text{mol}^{-2}\\text{dm}^6\\text{s}^{-1}$",
+      "$0.055\\ \\text{mol}^{-2}\\text{dm}^6\\text{s}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
+      "formula": "$k=\\dfrac{\\text{rate}}{[A]^2[B]^1}$",
+      "steps": [
+       "$[A]^2[B]^1=(1)^2(0.25)^1=0.25$",
+       "$k=\\dfrac{0.22}{0.25}=0.88$"
+      ],
+      "trap": "Raise each concentration to its order first."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (E)",
+     "q": "For a reaction rate $=k[A]^2[B]^1$ with k = 6.25 (in mol, dm³, s). The rate at [A] = 1 M and [B] = 0.2 M is",
+     "o": [
+      "$0.625\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$1.25\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$6.25\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$2.5\\ \\text{mol dm}^{-3}\\text{s}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
+      "formula": "",
+      "steps": [
+       "$\\text{rate}=6.25\\times(1)^2\\times(0.2)^1$",
+       "$=1.25\\ \\text{mol dm}^{-3}\\text{s}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (E)",
+     "q": "For $\\ce{2N2O5 -> 4NO2 + O2}$ (first order), rate $=1.02\\times10^{-4}$ mol L⁻¹ s⁻¹ and $k=3.4\\times10^{-5}$ s⁻¹. The concentration of $\\ce{N2O5}$ is",
+     "o": [
+      "$3\\ \\text{mol L}^{-1}$",
+      "$1.5\\ \\text{mol L}^{-1}$",
+      "$6\\ \\text{mol L}^{-1}$",
+      "$0.333\\ \\text{mol L}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "In a first-order reaction the concentration falls by the same fraction in equal times. Rate is directly proportional to the concentration left.",
+      "formula": "$[\\text{N}_2\\text{O}_5]=\\dfrac{\\text{rate}}{k}$",
+      "steps": [
+       "$\\dfrac{1.02\\times10^{-4}}{3.4\\times10^{-5}}=3.0$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (E)",
+     "q": "For a reaction rate $=k[A][B]^2$. If [A] is made 2 times and [B] 1 times, the rate becomes",
+     "o": [
+      "$3\\ \\text{times}$",
+      "$1\\ \\text{times}$",
+      "$4\\ \\text{times}$",
+      "$2\\ \\text{times}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
+      "formula": "",
+      "steps": [
+       "New rate ÷ old rate $=(2)^1\\times(1)^2$",
+       "$=2$ times"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (E)",
+     "q": "For a reaction rate $=k[A][B]^2$. If [A] is made 2 times and [B] 2 times, the rate becomes",
+     "o": [
+      "$8\\ \\text{times}$",
+      "$4\\ \\text{times}$",
+      "$6\\ \\text{times}$",
+      "$16\\ \\text{times}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
+      "formula": "",
+      "steps": [
+       "New rate ÷ old rate $=(2)^1\\times(2)^2$",
+       "$=8$ times"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (E) | MHT-CET 2024 · 04 May (E)",
+     "q": "The overall order of the reaction $\\ce{2H2O2 -> 2H2O + O2}$ is",
+     "o": [
+      "1",
+      "3/2",
+      "3",
+      "2"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
+      "formula": "",
+      "steps": [
+       "By experiment rate $=k[\\text{H}_2\\text{O}_2]$.",
+       "The power is 1."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (E) | MHT-CET 2024 · 09 May (E)",
+     "q": "The overall order of the reaction $\\ce{2H2O2 -> 2H2O + O2}$ is",
+     "o": [
+      "3",
+      "2",
+      "1",
+      "3/2"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
+      "formula": "",
+      "steps": [
+       "By experiment rate $=k[\\text{H}_2\\text{O}_2]$.",
+       "The power is 1."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (M)",
+     "q": "The overall order of the reaction $\\ce{2NO + 2H2 -> N2 + 2H2O}$ is",
+     "o": [
+      "0",
+      "3/2",
+      "1",
+      "3"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
+      "formula": "",
+      "steps": [
+       "Rate $=k[\\text{NO}]^2[\\text{H}_2]$.",
+       "Order $=2+1=3$."
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "MHT-CET 2024 · 15 May (M)",
      "q": "Which among the following statements is NOT true about rate constant?",
      "o": [
       "It is independent of concentration.",
-      "It is directly proportional to the product of concentrations of reacting species.",
       "For unit concentration it is equal to rate of reaction.",
-      "It varies with temperature."
+      "It varies with temperature.",
+      "It is directly proportional to the product of concentrations of reacting species."
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
       "formula": "",
@@ -627,12 +1088,12 @@
      "tag": "MHT-CET 2024 · 10 May (E)",
      "q": "Which from following decides the rate of multistep reaction?",
      "o": [
-      "instantaneous rate of fast step.",
+      "rate of slowest step.",
       "rate of fastest step.",
       "average rate of various steps.",
-      "rate of slowest step."
+      "instantaneous rate of fast step."
      ],
-     "a": 3,
+     "a": 0,
      "exp": {
       "concept": "In a reaction of several steps, the slowest step decides the rate. An intermediate must not appear in the final rate law; replace it using the fast equilibrium step.",
       "formula": "",
@@ -644,15 +1105,115 @@
      }
     },
     {
+     "tag": "MHT-CET 2023 · 13 May (E)",
+     "q": "A reaction is of order 2 in A and 1 in B. The rate is 0.24 mol dm⁻³ s⁻¹ when [A] = 0.5 M and [B] = 0.2 M. The rate constant is",
+     "o": [
+      "$0.012\\ \\text{mol}^{-2}\\text{dm}^6\\text{s}^{-1}$",
+      "$9.6\\ \\text{mol}^{-2}\\text{dm}^6\\text{s}^{-1}$",
+      "$2.4\\ \\text{mol}^{-2}\\text{dm}^6\\text{s}^{-1}$",
+      "$4.8\\ \\text{mol}^{-2}\\text{dm}^6\\text{s}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
+      "formula": "$k=\\dfrac{\\text{rate}}{[A]^2[B]^1}$",
+      "steps": [
+       "$[A]^2[B]^1=(0.5)^2(0.2)^1=0.05$",
+       "$k=\\dfrac{0.24}{0.05}=4.8$"
+      ],
+      "trap": "Raise each concentration to its order first."
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (E)",
+     "q": "For a reaction rate $=k[A]^1[B]^2$ with k = 6.25 (in mol, dm³, s). The rate at [A] = 1 M and [B] = 0.2 M is",
+     "o": [
+      "$0.125\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.25\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$1.25\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$6.25\\ \\text{mol dm}^{-3}\\text{s}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
+      "formula": "",
+      "steps": [
+       "$\\text{rate}=6.25\\times(1)^1\\times(0.2)^2$",
+       "$=0.25\\ \\text{mol dm}^{-3}\\text{s}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (M)",
+     "q": "$\\ce{2A + B -> P}$ is first order in A and zero order in B. The rate is $6\\times10^{-4}$ mol dm⁻³ s⁻¹ when [A] = [B] = 0.3 M. The rate constant is",
+     "o": [
+      "$0.00667\\ \\text{s}^{-1}$",
+      "$0.002\\ \\text{s}^{-1}$",
+      "$1.8\\times10^{-4}\\ \\text{s}^{-1}$",
+      "$0.001\\ \\text{s}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
+      "formula": "$k=\\dfrac{\\text{rate}}{[A]}$",
+      "steps": [
+       "Zero order in B: [B] has no effect.",
+       "$k=\\dfrac{6\\times10^{-4}}{0.3}=2\\times10^{-3}\\ \\text{s}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 11 May (E)",
+     "q": "When the concentration of a reactant is made 2 times, the rate becomes 2 times. The order in this reactant is",
+     "o": [
+      "$2$",
+      "$0$",
+      "$3$",
+      "$1$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
+      "formula": "$a^x=b$",
+      "steps": [
+       "$2^x=2$",
+       "So $x=1$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (E)",
+     "q": "For a reaction rate $=k[A][B]$. If [A] is made 2 times and [B] 2 times, the rate becomes",
+     "o": [
+      "$8\\ \\text{times}$",
+      "$2\\ \\text{times}$",
+      "$6\\ \\text{times}$",
+      "$4\\ \\text{times}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
+      "formula": "",
+      "steps": [
+       "New rate ÷ old rate $=(2)^1\\times(2)^1$",
+       "$=4$ times"
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "MHT-CET 2021 · 20 Sep (E)",
      "q": "Which type of reaction order is followed by radioactive processes?",
      "o": [
-      "1.5",
       "2",
       "0",
-      "1"
+      "1",
+      "1.5"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
       "formula": "",
@@ -667,12 +1228,12 @@
      "tag": "MHT-CET 2020 · 15 Oct (E)",
      "q": "What is the order of reaction for decomposition of gaseous acetaldehyde?",
      "o": [
-      "2",
-      "0",
       "$\\dfrac{3}{2}$",
+      "0",
+      "2",
       "1"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
       "formula": "",
@@ -685,14 +1246,494 @@
     },
     {
      "tag": "Practice (CET pattern)",
-     "q": "The unit of the rate constant of a zero-order reaction is",
+     "q": "A reaction is of order 1 in A and 1 in B. The rate is 0.03 mol dm⁻³ s⁻¹ when [A] = 0.5 M and [B] = 0.2 M. The rate constant is",
      "o": [
-      "s<sup>−1</sup>",
-      "mol L<sup>−1</sup> s<sup>−1</sup>",
-      "L<sup>2</sup> mol<sup>−2</sup> s<sup>−1</sup>",
-      "L mol<sup>−1</sup> s<sup>−1</sup>"
+      "$0.003\\ \\text{mol}^{-1}\\text{dm}^3\\text{s}^{-1}$",
+      "$0.6\\ \\text{mol}^{-1}\\text{dm}^3\\text{s}^{-1}$",
+      "$0.15\\ \\text{mol}^{-1}\\text{dm}^3\\text{s}^{-1}$",
+      "$0.3\\ \\text{mol}^{-1}\\text{dm}^3\\text{s}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
+      "formula": "$k=\\dfrac{\\text{rate}}{[A]^1[B]^1}$",
+      "steps": [
+       "$[A]^1[B]^1=(0.5)^1(0.2)^1=0.1$",
+       "$k=\\dfrac{0.03}{0.1}=0.3$"
+      ],
+      "trap": "Raise each concentration to its order first."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A reaction is of order 2 in A and 1 in B. The rate is 0.0048 mol dm⁻³ s⁻¹ when [A] = 0.2 M and [B] = 0.3 M. The rate constant is",
+     "o": [
+      "$0.2\\ \\text{mol}^{-2}\\text{dm}^6\\text{s}^{-1}$",
+      "$5.76\\times10^{-5}\\ \\text{mol}^{-2}\\text{dm}^6\\text{s}^{-1}$",
+      "$0.08\\ \\text{mol}^{-2}\\text{dm}^6\\text{s}^{-1}$",
+      "$0.4\\ \\text{mol}^{-2}\\text{dm}^6\\text{s}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
+      "formula": "$k=\\dfrac{\\text{rate}}{[A]^2[B]^1}$",
+      "steps": [
+       "$[A]^2[B]^1=(0.2)^2(0.3)^1=0.012$",
+       "$k=\\dfrac{0.0048}{0.012}=0.4$"
+      ],
+      "trap": "Raise each concentration to its order first."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A reaction is of order 1 in A and 1 in B. The rate is 0.002 mol dm⁻³ s⁻¹ when [A] = 0.1 M and [B] = 0.4 M. The rate constant is",
+     "o": [
+      "$0.025\\ \\text{mol}^{-1}\\text{dm}^3\\text{s}^{-1}$",
+      "$0.1\\ \\text{mol}^{-1}\\text{dm}^3\\text{s}^{-1}$",
+      "$8\\times10^{-5}\\ \\text{mol}^{-1}\\text{dm}^3\\text{s}^{-1}$",
+      "$0.05\\ \\text{mol}^{-1}\\text{dm}^3\\text{s}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
+      "formula": "$k=\\dfrac{\\text{rate}}{[A]^1[B]^1}$",
+      "steps": [
+       "$[A]^1[B]^1=(0.1)^1(0.4)^1=0.04$",
+       "$k=\\dfrac{0.002}{0.04}=0.05$"
+      ],
+      "trap": "Raise each concentration to its order first."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For a reaction rate $=k[A]^1[B]^1$ with k = 0.4 (in mol, dm³, s). The rate at [A] = 0.5 M and [B] = 0.3 M is",
+     "o": [
+      "$0.12\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.06\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.4\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.03\\ \\text{mol dm}^{-3}\\text{s}^{-1}$"
      ],
      "a": 1,
+     "exp": {
+      "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
+      "formula": "",
+      "steps": [
+       "$\\text{rate}=0.4\\times(0.5)^1\\times(0.3)^1$",
+       "$=0.06\\ \\text{mol dm}^{-3}\\text{s}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For a reaction rate $=k[A]^2[B]^1$ with k = 2 (in mol, dm³, s). The rate at [A] = 0.3 M and [B] = 0.1 M is",
+     "o": [
+      "$0.009\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.018\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$2\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.06\\ \\text{mol dm}^{-3}\\text{s}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
+      "formula": "",
+      "steps": [
+       "$\\text{rate}=2\\times(0.3)^2\\times(0.1)^1$",
+       "$=0.018\\ \\text{mol dm}^{-3}\\text{s}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "When the concentration of a reactant is made 2 times, the rate becomes 8 times. The order in this reactant is",
+     "o": [
+      "$0$",
+      "$3$",
+      "$1$",
+      "$4$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
+      "formula": "$a^x=b$",
+      "steps": [
+       "$2^x=8$",
+       "So $x=3$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "When the concentration of a reactant is made 4 times, the rate becomes 2 times. The order in this reactant is",
+     "o": [
+      "$0$",
+      "$1$",
+      "$0.5$",
+      "$3$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
+      "formula": "$a^x=b$",
+      "steps": [
+       "$4^x=2$",
+       "So $x=0.5$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "When the concentration of a reactant is made 3 times, the rate becomes 9 times. The order in this reactant is",
+     "o": [
+      "$1$",
+      "$3$",
+      "$2$",
+      "$0$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
+      "formula": "$a^x=b$",
+      "steps": [
+       "$3^x=9$",
+       "So $x=2$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "When the concentration of a reactant is made 3 times, the rate becomes 1 times. The order in this reactant is",
+     "o": [
+      "$0$",
+      "$2$",
+      "$1$",
+      "$3$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
+      "formula": "$a^x=b$",
+      "steps": [
+       "$3^x=1$",
+       "So $x=0$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "When the concentration of a reactant is made 9 times, the rate becomes 3 times. The order in this reactant is",
+     "o": [
+      "$0$",
+      "$1$",
+      "$0.5$",
+      "$3$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
+      "formula": "$a^x=b$",
+      "steps": [
+       "$9^x=3$",
+       "So $x=0.5$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "When the concentration of a reactant is made 2 times, the rate becomes 4 times. The order in this reactant is",
+     "o": [
+      "$2$",
+      "$1$",
+      "$0$",
+      "$3$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
+      "formula": "$a^x=b$",
+      "steps": [
+       "$2^x=4$",
+       "So $x=2$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For a reaction rate $=k[A]^2[B]$. If [A] is made 3 times and [B] 2 times, the rate becomes",
+     "o": [
+      "$36\\ \\text{times}$",
+      "$18\\ \\text{times}$",
+      "$6\\ \\text{times}$",
+      "$8\\ \\text{times}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
+      "formula": "",
+      "steps": [
+       "New rate ÷ old rate $=(3)^2\\times(2)^1$",
+       "$=18$ times"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For a reaction rate $=k[A]^2[B]^0$. If [A] is made 4 times and [B] 5 times, the rate becomes",
+     "o": [
+      "$32\\ \\text{times}$",
+      "$20\\ \\text{times}$",
+      "$8\\ \\text{times}$",
+      "$16\\ \\text{times}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
+      "formula": "",
+      "steps": [
+       "New rate ÷ old rate $=(4)^2\\times(5)^0$",
+       "$=16$ times"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For a reaction rate $=k[A][B]^2$. If [A] is made 3 times and [B] 2 times, the rate becomes",
+     "o": [
+      "$12\\ \\text{times}$",
+      "$6\\ \\text{times}$",
+      "$24\\ \\text{times}$",
+      "$7\\ \\text{times}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
+      "formula": "",
+      "steps": [
+       "New rate ÷ old rate $=(3)^1\\times(2)^2$",
+       "$=12$ times"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The overall order of the reaction $\\ce{2N2O5 -> 4NO2 + O2}$ is",
+     "o": [
+      "2",
+      "3",
+      "1",
+      "3/2"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
+      "formula": "",
+      "steps": [
+       "By experiment rate $=k[\\text{N}_2\\text{O}_5]$.",
+       "The power is 1."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The overall order of the reaction $\\ce{CH3CHO -> CH4 + CO}$ is",
+     "o": [
+      "2",
+      "3/2",
+      "3",
+      "1"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
+      "formula": "",
+      "steps": [
+       "By experiment rate $=k[\\text{CH}_3\\text{CHO}]^{3/2}$.",
+       "The power is 3/2."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The overall order of the reaction $\\ce{H2 + Br2 -> 2HBr}$ is",
+     "o": [
+      "2",
+      "3",
+      "3/2",
+      "0"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
+      "formula": "",
+      "steps": [
+       "Rate $=k[\\text{H}_2][\\text{Br}_2]^{1/2}$.",
+       "Order $=1+\\frac12$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The overall order of the reaction $\\ce{2NH3 -> N2 + 3H2}$ on hot platinum is",
+     "o": [
+      "3/2",
+      "0",
+      "2",
+      "3"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
+      "formula": "",
+      "steps": [
+       "The platinum surface is fully covered, so concentration has no effect.",
+       "Order 0."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The overall order of the reaction $\\ce{2NO2 -> 2NO + O2}$ is",
+     "o": [
+      "1",
+      "2",
+      "3/2",
+      "3"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
+      "formula": "",
+      "steps": [
+       "Rate $=k[\\text{NO}_2]^2$.",
+       "The power is 2."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The overall order of the reaction $\\ce{2NO + Cl2 -> 2NOCl}$ is",
+     "o": [
+      "3",
+      "2",
+      "0",
+      "3/2"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "The rate law shows how rate depends on concentration: rate $=k[\\text{A}]^x[\\text{B}]^y$. The powers x and y come from experiment, not from the balanced equation. Order = x + y.",
+      "formula": "",
+      "steps": [
+       "Rate $=k[\\text{NO}]^2[\\text{Cl}_2]$.",
+       "Order $=2+1=3$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The unit of the rate constant of a zero-order reaction is",
+     "o": [
+      "$\\text{mol dm}^{-3}\\,\\text{s}^{-1}$",
+      "$\\text{mol}^{-2}\\,\\text{dm}^6\\,\\text{s}^{-1}$",
+      "$\\text{mol}^{-1}\\,\\text{dm}^3\\,\\text{s}^{-1}$",
+      "$\\text{s}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "The unit of k tells the order: $(\\text{mol dm}^{-3})^{1-n}\\,\\text{s}^{-1}$. Only first order has no concentration unit in k.",
+      "formula": "",
+      "steps": [
+       "Put n = 0 in the general unit.",
+       "It is the same as the unit of rate."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The unit of the rate constant of a first-order reaction is",
+     "o": [
+      "$\\text{s}^{-1}$",
+      "$\\text{mol}^{-1}\\,\\text{dm}^3\\,\\text{s}^{-1}$",
+      "$\\text{mol}^{-2}\\,\\text{dm}^6\\,\\text{s}^{-1}$",
+      "$\\text{mol dm}^{-3}\\,\\text{s}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "The unit of k tells the order: $(\\text{mol dm}^{-3})^{1-n}\\,\\text{s}^{-1}$. Only first order has no concentration unit in k.",
+      "formula": "",
+      "steps": [
+       "Put n = 1: the concentration unit cancels.",
+       "Only s⁻¹ is left."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The unit of the rate constant of a second-order reaction is",
+     "o": [
+      "$\\text{s}^{-1}$",
+      "$\\text{mol}^{-1}\\,\\text{dm}^3\\,\\text{s}^{-1}$",
+      "$\\text{mol}^{-2}\\,\\text{dm}^6\\,\\text{s}^{-1}$",
+      "$\\text{mol dm}^{-3}\\,\\text{s}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "The unit of k tells the order: $(\\text{mol dm}^{-3})^{1-n}\\,\\text{s}^{-1}$. Only first order has no concentration unit in k.",
+      "formula": "",
+      "steps": [
+       "Put n = 2: $(\\text{mol dm}^{-3})^{-1}\\text{s}^{-1}$.",
+       "That is mol⁻¹ dm³ s⁻¹."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The unit of the rate constant of a third-order reaction is",
+     "o": [
+      "$\\text{mol dm}^{-3}\\,\\text{s}^{-1}$",
+      "$\\text{mol}^{-2}\\,\\text{dm}^6\\,\\text{s}^{-1}$",
+      "$\\text{s}^{-1}$",
+      "$\\text{mol}^{-1}\\,\\text{dm}^3\\,\\text{s}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "The unit of k tells the order: $(\\text{mol dm}^{-3})^{1-n}\\,\\text{s}^{-1}$. Only first order has no concentration unit in k.",
+      "formula": "",
+      "steps": [
+       "Put n = 3: $(\\text{mol dm}^{-3})^{-2}\\text{s}^{-1}$.",
+       "That is mol⁻² dm⁶ s⁻¹."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The unit of the rate constant of a zero-order reaction is",
+     "o": [
+      "L<sup>2</sup> mol<sup>−2</sup> s<sup>−1</sup>",
+      "L mol<sup>−1</sup> s<sup>−1</sup>",
+      "mol L<sup>−1</sup> s<sup>−1</sup>",
+      "s<sup>−1</sup>"
+     ],
+     "a": 2,
      "exp": {
       "concept": "The unit of k tells the order: $(\\text{mol dm}^{-3})^{1-n}\\,\\text{s}^{-1}$. Only first order has no concentration unit in k.",
       "formula": "",
@@ -740,9 +1781,9 @@
      "q": "For a first-order reaction, the graph of rate against concentration of reactant is",
      "o": [
       "a straight line passing through the origin",
-      "a curve rising steeply",
+      "a straight line parallel to the concentration axis",
       "a straight line with negative slope",
-      "a straight line parallel to the concentration axis"
+      "a curve rising steeply"
      ],
      "a": 0,
      "exp": {
@@ -759,12 +1800,12 @@
      "tag": "MHT-CET 2026 · 14 May (E)",
      "q": "For a first-order reaction, the slope of the graph of $\\log\\dfrac{[A]_0}{[A]_t}$ against t is",
      "o": [
+      "$2.303\\,k$",
       "$-\\dfrac{k}{2.303}$",
       "$\\dfrac{k}{2.303}$",
-      "$2.303\\,k$",
       "$k$"
      ],
-     "a": 1,
+     "a": 2,
      "exp": {
       "concept": "Compare the integrated equation with the straight-line form y = mx + c to read the slope.",
       "formula": "$\\log\\dfrac{[A]_0}{[A]_t}=\\dfrac{k}{2.303}\\,t$",
@@ -779,12 +1820,12 @@
      "tag": "MHT-CET 2026 · 12 May (M)",
      "q": "The rate constant of a first-order reaction is $3.0\\times10^{-2}$ s⁻¹. Its half-life is",
      "o": [
-      "$33.3\\ \\text{s}$",
-      "$23.1\\ \\text{s}$",
+      "$0.0208\\ \\text{s}$",
       "$76.8\\ \\text{s}$",
-      "$0.0208\\ \\text{s}$"
+      "$33.3\\ \\text{s}$",
+      "$23.1\\ \\text{s}$"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "The half-life of a first-order reaction does not depend on the starting amount. After n half-lives, $(1/2)^n$ of the reactant is left.",
       "formula": "$t_{1/2}=\\dfrac{0.693}{k}$",
@@ -800,8 +1841,8 @@
      "q": "The decomposition of $\\ce{H2O2}$ is first order with $k=0.0204$ min⁻¹. Its half-life is",
      "o": [
       "$49\\ \\text{min}$",
-      "$14.1\\ \\text{min}$",
       "$113\\ \\text{min}$",
+      "$14.1\\ \\text{min}$",
       "$34\\ \\text{min}$"
      ],
      "a": 3,
@@ -819,12 +1860,12 @@
      "tag": "MHT-CET 2026 · 20 Apr (M)",
      "q": "The half-life of a first-order reaction is 1 min 40 s. Its rate constant is",
      "o": [
-      "$0.495\\ \\text{s}^{-1}$",
-      "$0.01\\ \\text{s}^{-1}$",
+      "$0.00693\\ \\text{s}^{-1}$",
       "$0.0693\\ \\text{s}^{-1}$",
-      "$0.00693\\ \\text{s}^{-1}$"
+      "$0.01\\ \\text{s}^{-1}$",
+      "$0.495\\ \\text{s}^{-1}$"
      ],
-     "a": 3,
+     "a": 0,
      "exp": {
       "concept": "The half-life of a first-order reaction does not depend on the starting amount. After n half-lives, $(1/2)^n$ of the reactant is left.",
       "formula": "$k=\\dfrac{0.693}{t_{1/2}}$",
@@ -839,12 +1880,12 @@
      "tag": "MHT-CET 2026 · 14 May (E)",
      "q": "A first-order reaction has half-life 69.3 s. Its rate when [A] = 0.1 M is",
      "o": [
-      "$0.001\\ \\text{M s}^{-1}$",
       "$6.93\\ \\text{M s}^{-1}$",
-      "$10^{-4}\\ \\text{M s}^{-1}$",
-      "$0.01\\ \\text{M s}^{-1}$"
+      "$0.001\\ \\text{M s}^{-1}$",
+      "$0.01\\ \\text{M s}^{-1}$",
+      "$10^{-4}\\ \\text{M s}^{-1}$"
      ],
-     "a": 0,
+     "a": 1,
      "exp": {
       "concept": "The half-life of a first-order reaction does not depend on the starting amount. After n half-lives, $(1/2)^n$ of the reactant is left.",
       "formula": "$k=\\dfrac{0.693}{t_{1/2}},\\quad\\text{rate}=k[\\text{A}]$",
@@ -859,10 +1900,10 @@
      "tag": "MHT-CET 2026 · 20 May (M)",
      "q": "A first-order reaction has $t_{1/2}=13.86$ min. The time for the reactant to fall to 20% of its initial concentration is",
      "o": [
+      "$4.46\\ \\text{min}$",
       "$27.7\\ \\text{min}$",
-      "$20\\ \\text{min}$",
       "$32.2\\ \\text{min}$",
-      "$4.46\\ \\text{min}$"
+      "$20\\ \\text{min}$"
      ],
      "a": 2,
      "exp": {
@@ -880,10 +1921,10 @@
      "tag": "MHT-CET 2026 · 19 May (E)",
      "q": "A first-order reaction has $k=2.2\\times10^{-5}$ s⁻¹ at 320 °C. The time for 15% completion is",
      "o": [
-      "$31500\\ \\text{s}$",
+      "$3694\\ \\text{s}$",
       "$7389\\ \\text{s}$",
       "$86248\\ \\text{s}$",
-      "$3694\\ \\text{s}$"
+      "$31500\\ \\text{s}$"
      ],
      "a": 1,
      "exp": {
@@ -901,12 +1942,12 @@
      "tag": "MHT-CET 2026 · 14 May (M)",
      "q": "A first-order reaction is 15% complete in 20 minutes. Its rate constant is",
      "o": [
-      "$0.00813\\ \\text{min}^{-1}$",
       "$0.0949\\ \\text{min}^{-1}$",
-      "$0.0347\\ \\text{min}^{-1}$",
-      "$8.13\\times10^{-4}\\ \\text{min}^{-1}$"
+      "$0.00813\\ \\text{min}^{-1}$",
+      "$8.13\\times10^{-4}\\ \\text{min}^{-1}$",
+      "$0.0347\\ \\text{min}^{-1}$"
      ],
-     "a": 0,
+     "a": 1,
      "exp": {
       "concept": "In a first-order reaction the concentration falls by the same fraction in equal times. Rate is directly proportional to the concentration left.",
       "formula": "$k=\\dfrac{2.303}{t}\\log\\dfrac{[A]_0}{[A]_t}$",
@@ -922,12 +1963,12 @@
      "tag": "MHT-CET 2026 · 14 May (M)",
      "q": "The half-life of a first-order reaction is 600 s. The time for 20% of the reaction is",
      "o": [
-      "$193\\ \\text{s}$",
       "$120\\ \\text{s}$",
+      "$1393\\ \\text{s}$",
       "$240\\ \\text{s}$",
-      "$1393\\ \\text{s}$"
+      "$193\\ \\text{s}$"
      ],
-     "a": 0,
+     "a": 3,
      "exp": {
       "concept": "In a first-order reaction the concentration falls by the same fraction in equal times. Rate is directly proportional to the concentration left.",
       "formula": "$t=\\dfrac{2.303}{k}\\log\\dfrac{[A]_0}{[A]_t}$",
@@ -943,12 +1984,12 @@
      "tag": "MHT-CET 2026 · 15 May (M)",
      "q": "1 g of a reactant decomposes by a first-order reaction of half-life 10 min. The amount left after 30 min is",
      "o": [
-      "$0.125\\ \\text{g}$",
       "$0.333\\ \\text{g}$",
       "$0.0625\\ \\text{g}$",
+      "$0.125\\ \\text{g}$",
       "$0.25\\ \\text{g}$"
      ],
-     "a": 0,
+     "a": 2,
      "exp": {
       "concept": "The half-life of a first-order reaction does not depend on the starting amount. After n half-lives, $(1/2)^n$ of the reactant is left.",
       "formula": "$[A]_t=\\dfrac{[A]_0}{2^n}$",
@@ -963,12 +2004,12 @@
      "tag": "MHT-CET 2026 · 15 May (M)",
      "q": "The time for 99% completion of a first-order reaction is t. The time for 99.9% completion is",
      "o": [
-      "10t",
-      "1.5t",
       "3t",
-      "2t"
+      "10t",
+      "2t",
+      "1.5t"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "In a first-order reaction the concentration falls by the same fraction in equal times. Rate is directly proportional to the concentration left.",
       "formula": "$t=\\dfrac{2.303}{k}\\log\\dfrac{[A]_0}{[A]_t}$",
@@ -984,12 +2025,12 @@
      "tag": "MHT-CET 2026 · 17 Apr (M)",
      "q": "The time for 90% completion of a first-order reaction is t. The time for 99.9% completion is",
      "o": [
-      "3t",
-      "1.5t",
+      "2t",
       "9t",
-      "2t"
+      "1.5t",
+      "3t"
      ],
-     "a": 0,
+     "a": 3,
      "exp": {
       "concept": "In a first-order reaction the concentration falls by the same fraction in equal times. Rate is directly proportional to the concentration left.",
       "formula": "$t=\\dfrac{2.303}{k}\\log\\dfrac{[A]_0}{[A]_t}$",
@@ -1005,8 +2046,8 @@
      "tag": "MHT-CET 2026 · 13 May (M)",
      "q": "A first-order reaction has $k=4.606\\times10^{-3}$ s⁻¹. The time to reduce 2.0 g of reactant to 0.2 g is",
      "o": [
-      "$150\\ \\text{s}$",
       "$1000\\ \\text{s}$",
+      "$150\\ \\text{s}$",
       "$217\\ \\text{s}$",
       "$500\\ \\text{s}$"
      ],
@@ -1025,12 +2066,12 @@
      "tag": "MHT-CET 2026 · 12 May (E)",
      "q": "A first-order reaction has $k=40$ s⁻¹. The time to reduce the concentration to $\\dfrac1{20}$ of its initial value is",
      "o": [
-      "$0.0749\\ \\text{s}$",
-      "$0.5\\ \\text{s}$",
       "$0.0326\\ \\text{s}$",
-      "$0.0173\\ \\text{s}$"
+      "$0.0173\\ \\text{s}$",
+      "$0.0749\\ \\text{s}$",
+      "$0.5\\ \\text{s}$"
      ],
-     "a": 0,
+     "a": 2,
      "exp": {
       "concept": "In a first-order reaction the concentration falls by the same fraction in equal times. Rate is directly proportional to the concentration left.",
       "formula": "$t=\\dfrac{2.303}{k}\\log\\dfrac{[A]_0}{[A]_t}$",
@@ -1045,12 +2086,12 @@
      "tag": "MHT-CET 2026 · 13 May (E)",
      "q": "For a first-order reaction the slope of $\\log\\dfrac{[A]_0}{[A]_t}$ against t is $8.5\\times10^{-3}$ s⁻¹. The rate constant is",
      "o": [
-      "$0.0196\\ \\text{s}^{-1}$",
-      "$0.00369\\ \\text{s}^{-1}$",
       "$0.0123\\ \\text{s}^{-1}$",
-      "$0.0085\\ \\text{s}^{-1}$"
+      "$0.0085\\ \\text{s}^{-1}$",
+      "$0.00369\\ \\text{s}^{-1}$",
+      "$0.0196\\ \\text{s}^{-1}$"
      ],
-     "a": 0,
+     "a": 3,
      "exp": {
       "concept": "Compare the integrated equation with the straight-line form y = mx + c to read the slope.",
       "formula": "$\\text{slope}=\\dfrac{k}{2.303}$",
@@ -1065,10 +2106,10 @@
      "tag": "MHT-CET 2026 · 19 Apr (E)",
      "q": "A first-order reaction has half-life 900 s and initial concentration 0.08 mol dm⁻³. The concentration after 35 min is",
      "o": [
+      "$0.02\\ \\text{mol dm}^{-3}$",
       "$0.0133\\ \\text{mol dm}^{-3}$",
-      "$0.04\\ \\text{mol dm}^{-3}$",
       "$0.0159\\ \\text{mol dm}^{-3}$",
-      "$0.02\\ \\text{mol dm}^{-3}$"
+      "$0.04\\ \\text{mol dm}^{-3}$"
      ],
      "a": 2,
      "exp": {
@@ -1087,12 +2128,12 @@
      "tag": "MHT-CET 2026 · 19 Apr (E)",
      "q": "The half-life of a first-order reaction is 5 h. The time to reduce 10 g of reactant to 2.5 g is",
      "o": [
-      "$20\\ \\text{h}$",
       "$15\\ \\text{h}$",
+      "$10\\ \\text{h}$",
       "$5\\ \\text{h}$",
-      "$10\\ \\text{h}$"
+      "$20\\ \\text{h}$"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "The half-life of a first-order reaction does not depend on the starting amount. After n half-lives, $(1/2)^n$ of the reactant is left.",
       "formula": "$t=n\\times t_{1/2}$",
@@ -1109,10 +2150,10 @@
      "o": [
       "$0.0924\\ \\text{min}^{-1}$",
       "$0.0231\\ \\text{min}^{-1}$",
-      "$0.00959\\ \\text{min}^{-1}$",
-      "$0.0462\\ \\text{min}^{-1}$"
+      "$0.0462\\ \\text{min}^{-1}$",
+      "$0.00959\\ \\text{min}^{-1}$"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "The half-life of a first-order reaction does not depend on the starting amount. After n half-lives, $(1/2)^n$ of the reactant is left.",
       "formula": "$t_{1/2}=\\dfrac{0.693}{k}$",
@@ -1128,12 +2169,12 @@
      "tag": "MHT-CET 2026 · 18 Apr (E)",
      "q": "A first-order reaction has $k=23.03$ min⁻¹. The time for 75% completion is",
      "o": [
-      "$0.0602\\ \\text{min}$",
       "$0.0125\\ \\text{min}$",
       "$0.0301\\ \\text{min}$",
-      "$0.1\\ \\text{min}$"
+      "$0.1\\ \\text{min}$",
+      "$0.0602\\ \\text{min}$"
      ],
-     "a": 0,
+     "a": 3,
      "exp": {
       "concept": "The half-life of a first-order reaction does not depend on the starting amount. After n half-lives, $(1/2)^n$ of the reactant is left.",
       "formula": "$t=2\\,t_{1/2}$",
@@ -1149,12 +2190,12 @@
      "tag": "MHT-CET 2026 · 18 Apr (E)",
      "q": "For $\\ce{A ->}$ product, $k=2\\times10^{-2}$ s⁻¹ and $[A]_0=1.0$ mol dm⁻³. The value of $\\log\\dfrac{1}{[A]_t}$ after 100 s is",
      "o": [
-      "$0.301$",
-      "$1.3$",
       "$2$",
-      "$0.868$"
+      "$0.868$",
+      "$0.301$",
+      "$1.3$"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "The unit of k tells the order: $(\\text{mol dm}^{-3})^{1-n}\\,\\text{s}^{-1}$. Only first order has no concentration unit in k.",
       "formula": "$\\log\\dfrac{[A]_0}{[A]_t}=\\dfrac{kt}{2.303}$",
@@ -1170,12 +2211,12 @@
      "tag": "MHT-CET 2026 · 18 Apr (M)",
      "q": "In a first-order reaction 20 mmol of reactant falls to 10 mmol in 0.301 min. The rate constant is",
      "o": [
-      "$0.434\\ \\text{min}^{-1}$",
       "$2.3\\ \\text{min}^{-1}$",
+      "$1\\ \\text{min}^{-1}$",
       "$7.65\\ \\text{min}^{-1}$",
-      "$1\\ \\text{min}^{-1}$"
+      "$0.434\\ \\text{min}^{-1}$"
      ],
-     "a": 1,
+     "a": 0,
      "exp": {
       "concept": "The half-life of a first-order reaction does not depend on the starting amount. After n half-lives, $(1/2)^n$ of the reactant is left.",
       "formula": "$k=\\dfrac{0.693}{t_{1/2}}$",
@@ -1190,12 +2231,12 @@
      "tag": "MHT-CET 2026 · 17 Apr (E)",
      "q": "In a first-order reaction 20 mmol of reactant falls to 10 mmol in 1.151 min. The rate constant is",
      "o": [
-      "$2\\ \\text{min}^{-1}$",
       "$0.602\\ \\text{min}^{-1}$",
       "$0.262\\ \\text{min}^{-1}$",
-      "$1.66\\ \\text{min}^{-1}$"
+      "$1.66\\ \\text{min}^{-1}$",
+      "$2\\ \\text{min}^{-1}$"
      ],
-     "a": 1,
+     "a": 0,
      "exp": {
       "concept": "The half-life of a first-order reaction does not depend on the starting amount. After n half-lives, $(1/2)^n$ of the reactant is left.",
       "formula": "$k=\\dfrac{0.693}{t_{1/2}}$",
@@ -1210,12 +2251,12 @@
      "tag": "MHT-CET 2026 · 16 Apr (E)",
      "q": "In a first-order reaction the concentration falls from 1.0 M to 0.25 M in 276 s. The rate constant is",
      "o": [
-      "$0.00272\\ \\text{s}^{-1}$",
-      "$0.00251\\ \\text{s}^{-1}$",
       "$0.01\\ \\text{s}^{-1}$",
-      "$0.00502\\ \\text{s}^{-1}$"
+      "$0.00272\\ \\text{s}^{-1}$",
+      "$0.00502\\ \\text{s}^{-1}$",
+      "$0.00251\\ \\text{s}^{-1}$"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "The half-life of a first-order reaction does not depend on the starting amount. After n half-lives, $(1/2)^n$ of the reactant is left.",
       "formula": "$t_{1/2}=\\dfrac{0.693}{k}$",
@@ -1228,15 +2269,1013 @@
      }
     },
     {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "In a first-order reaction the concentration falls from 20 to 8 mmol dm⁻³ in 40 min. The rate constant is",
+     "o": [
+      "$0.3\\ \\text{min}^{-1}$",
+      "$0.229\\ \\text{min}^{-1}$",
+      "$0.01\\ \\text{min}^{-1}$",
+      "$0.0229\\ \\text{min}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "In a first-order reaction the concentration falls by the same fraction in equal times. Rate is directly proportional to the concentration left.",
+      "formula": "$k=\\dfrac{2.303}{t}\\log\\dfrac{[A]_0}{[A]_t}$",
+      "steps": [
+       "$\\dfrac{20}{8}=2.5$, $\\log2.5=0.398$",
+       "$k=\\dfrac{2.303}{40}\\times0.398=0.0229\\ \\text{min}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (E)",
+     "q": "The half-life of a first-order reaction is 3 min. The time for the reactant to be reduced by 90% is",
+     "o": [
+      "$9.97\\ \\text{min}$",
+      "$15\\ \\text{min}$",
+      "$0.456\\ \\text{min}$",
+      "$4.98\\ \\text{min}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "In a first-order reaction the concentration falls by the same fraction in equal times. Rate is directly proportional to the concentration left.",
+      "formula": "$t=\\dfrac{2.303}{k}\\log\\dfrac{[A]_0}{[A]_t}$",
+      "steps": [
+       "$k=\\dfrac{0.693}{3}=0.231\\ \\text{min}^{-1}$",
+       "Left = 10%: $\\log\\dfrac{100}{10}=1$",
+       "$t=\\dfrac{2.303}{0.231}\\times1=9.97$ min"
+      ],
+      "trap": "“Reduced to” gives what is left. “Reduced by” gives what has reacted."
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "If the initial concentration of a first-order reactant is doubled, its half-life",
+     "o": [
+      "is halved",
+      "remains the same",
+      "becomes four times",
+      "is doubled"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "The half-life of a first-order reaction does not depend on the starting amount. After n half-lives, $(1/2)^n$ of the reactant is left.",
+      "formula": "",
+      "steps": [
+       "$t_{1/2}=\\dfrac{0.693}{k}$ has no concentration term."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (E) | MHT-CET 2024 · 03 May (E)",
+     "q": "A first-order reaction is 60% complete in 45 min. Its rate constant is",
+     "o": [
+      "$0.0154\\ \\text{min}^{-1}$",
+      "$0.0114\\ \\text{min}^{-1}$",
+      "$0.204\\ \\text{min}^{-1}$",
+      "$0.0204\\ \\text{min}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "In a first-order reaction the concentration falls by the same fraction in equal times. Rate is directly proportional to the concentration left.",
+      "formula": "$k=\\dfrac{2.303}{t}\\log\\dfrac{[A]_0}{[A]_t}$",
+      "steps": [
+       "60% complete means 40% is left.",
+       "$\\log\\dfrac{100}{40}=0.398$",
+       "$k=\\dfrac{2.303}{45}\\times0.398=0.0204\\ \\text{min}^{-1}$"
+      ],
+      "trap": "Use the percentage <b>left</b> in the denominator."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 03 May (E) | MHT-CET 2024 · 16 May (E)",
+     "q": "A first-order reaction is 60% complete in 45 min. Its rate constant is",
+     "o": [
+      "$0.0154\\ \\text{min}^{-1}$",
+      "$0.0204\\ \\text{min}^{-1}$",
+      "$0.204\\ \\text{min}^{-1}$",
+      "$0.0114\\ \\text{min}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "In a first-order reaction the concentration falls by the same fraction in equal times. Rate is directly proportional to the concentration left.",
+      "formula": "$k=\\dfrac{2.303}{t}\\log\\dfrac{[A]_0}{[A]_t}$",
+      "steps": [
+       "60% complete means 40% is left.",
+       "$\\log\\dfrac{100}{40}=0.398$",
+       "$k=\\dfrac{2.303}{45}\\times0.398=0.0204\\ \\text{min}^{-1}$"
+      ],
+      "trap": "Use the percentage <b>left</b> in the denominator."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (M)",
+     "q": "A first-order reaction is 20% complete in 40 min. Its rate constant is",
+     "o": [
+      "$0.0173\\ \\text{min}^{-1}$",
+      "$0.0558\\ \\text{min}^{-1}$",
+      "$0.00558\\ \\text{min}^{-1}$",
+      "$0.0402\\ \\text{min}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "In a first-order reaction the concentration falls by the same fraction in equal times. Rate is directly proportional to the concentration left.",
+      "formula": "$k=\\dfrac{2.303}{t}\\log\\dfrac{[A]_0}{[A]_t}$",
+      "steps": [
+       "20% complete means 80% is left.",
+       "$\\log\\dfrac{100}{80}=0.0969$",
+       "$k=\\dfrac{2.303}{40}\\times0.0969=0.00558\\ \\text{min}^{-1}$"
+      ],
+      "trap": "Use the percentage <b>left</b> in the denominator."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (M)",
+     "q": "A first-order reaction is 90% complete in 30 min. Its rate constant is",
+     "o": [
+      "$0.0768\\ \\text{min}^{-1}$",
+      "$0.00351\\ \\text{min}^{-1}$",
+      "$0.0231\\ \\text{min}^{-1}$",
+      "$0.768\\ \\text{min}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "In a first-order reaction the concentration falls by the same fraction in equal times. Rate is directly proportional to the concentration left.",
+      "formula": "$k=\\dfrac{2.303}{t}\\log\\dfrac{[A]_0}{[A]_t}$",
+      "steps": [
+       "90% complete means 10% is left.",
+       "$\\log\\dfrac{100}{10}=1$",
+       "$k=\\dfrac{2.303}{30}\\times1=0.0768\\ \\text{min}^{-1}$"
+      ],
+      "trap": "Use the percentage <b>left</b> in the denominator."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (M)",
+     "q": "The rate constant of a first-order reaction is $4.7672$ min⁻¹. Its half-life is",
+     "o": [
+      "$0.0145\\ \\text{min}$",
+      "$0.145\\ \\text{min}$",
+      "$0.483\\ \\text{min}$",
+      "$0.21\\ \\text{min}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "The half-life of a first-order reaction does not depend on the starting amount. After n half-lives, $(1/2)^n$ of the reactant is left.",
+      "formula": "$t_{1/2}=\\dfrac{0.693}{k}$",
+      "steps": [
+       "Put in the values: $t_{1/2}=\\dfrac{0.693}{4.7672}$",
+       "Work it out: $t_{1/2}=0.145$ min"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (E)",
+     "q": "The half-life of a first-order reaction is 10 min. The time for the reactant to be reduced to 10% is",
+     "o": [
+      "$50\\ \\text{min}$",
+      "$33.2\\ \\text{min}$",
+      "$1.52\\ \\text{min}$",
+      "$16.6\\ \\text{min}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "In a first-order reaction the concentration falls by the same fraction in equal times. Rate is directly proportional to the concentration left.",
+      "formula": "$t=\\dfrac{2.303}{k}\\log\\dfrac{[A]_0}{[A]_t}$",
+      "steps": [
+       "$k=\\dfrac{0.693}{10}=0.0693\\ \\text{min}^{-1}$",
+       "Left = 10%: $\\log\\dfrac{100}{10}=1$",
+       "$t=\\dfrac{2.303}{0.0693}\\times1=33.2$ min"
+      ],
+      "trap": "“Reduced to” gives what is left. “Reduced by” gives what has reacted."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 02 May (M)",
+     "q": "A first-order reaction has $k=0.02303$ h⁻¹. The time for 80% completion is",
+     "o": [
+      "$30.1\\ \\text{h}$",
+      "$105\\ \\text{h}$",
+      "$69.9\\ \\text{h}$",
+      "$100\\ \\text{h}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "In a first-order reaction the concentration falls by the same fraction in equal times. Rate is directly proportional to the concentration left.",
+      "formula": "$t=\\dfrac{2.303}{k}\\log\\dfrac{[A]_0}{[A]_t}$",
+      "steps": [
+       "Left = 20%, ratio $=5$, log $=0.699$",
+       "$t=\\dfrac{2.303}{0.02303}\\times0.699=69.9$ h"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (E)",
+     "q": "In a first-order reaction the concentration falls from 0.8 M to 0.2 M in 12 h. The half-life is",
+     "o": [
+      "$9\\ \\text{h}$",
+      "$3\\ \\text{h}$",
+      "$12\\ \\text{h}$",
+      "$6\\ \\text{h}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "The half-life of a first-order reaction does not depend on the starting amount. After n half-lives, $(1/2)^n$ of the reactant is left.",
+      "formula": "$t_{1/2}=\\dfrac{t}{n},\\quad\\dfrac{[A]_0}{[A]_t}=2^n$",
+      "steps": [
+       "$\\dfrac{0.8}{0.2}=4=2^2$, so 2 half-lives",
+       "$t_{1/2}=\\dfrac{12}{2}=6$ h"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 02 May (E)",
+     "q": "A first-order reaction takes 15 min for the concentration to fall from 0.8 M to 0.4 M. The time to fall from 0.1 M to 0.025 M is",
+     "o": [
+      "$7.5\\ \\text{min}$",
+      "$30\\ \\text{min}$",
+      "$15\\ \\text{min}$",
+      "$60\\ \\text{min}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "The half-life of a first-order reaction does not depend on the starting amount. After n half-lives, $(1/2)^n$ of the reactant is left.",
+      "formula": "$t=n\\,t_{1/2}$",
+      "steps": [
+       "0.8 → 0.4 is one half-life: 15 min.",
+       "$\\dfrac{0.1}{0.025}=4=2^2$: 2 half-lives",
+       "$t=2\\times15=30$ min"
+      ],
+      "trap": "Half-life does not depend on the starting concentration."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 03 May (M)",
+     "q": "The half-life of a first-order decay is 5760 years. The time for 100 g to become 25 g is",
+     "o": [
+      "$5760\\ \\text{years}$",
+      "$17280\\ \\text{years}$",
+      "$11520\\ \\text{years}$",
+      "$23040\\ \\text{years}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "The half-life of a first-order reaction does not depend on the starting amount. After n half-lives, $(1/2)^n$ of the reactant is left.",
+      "formula": "$t=n\\,t_{1/2}$",
+      "steps": [
+       "$\\dfrac{100}{25}=4=2^2$: 2 half-lives",
+       "$t=2\\times5760=11520$ years"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (M)",
+     "q": "The half-life of a first-order reaction is 1 h. The fraction of reactant left after 3 h is",
+     "o": [
+      "1/6",
+      "1/3",
+      "1/4",
+      "1/8"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "The half-life of a first-order reaction does not depend on the starting amount. After n half-lives, $(1/2)^n$ of the reactant is left.",
+      "formula": "$\\text{fraction}=\\left(\\dfrac12\\right)^n$",
+      "steps": [
+       "Number of half-lives = 3.",
+       "$\\left(\\dfrac12\\right)^3=\\dfrac18$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (M)",
+     "q": "In a first-order reaction $[A]_0=0.08$ M and $[A]_0/[A]_t=5.00$ after 40 min. $[A]_t$ is",
+     "o": [
+      "$0.0032\\ \\text{mol dm}^{-3}$",
+      "$0.04\\ \\text{mol dm}^{-3}$",
+      "$0.016\\ \\text{mol dm}^{-3}$",
+      "$0.4\\ \\text{mol dm}^{-3}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "In a first-order reaction the concentration falls by the same fraction in equal times. Rate is directly proportional to the concentration left.",
+      "formula": "",
+      "steps": [
+       "$[A]_t=\\dfrac{[A]_0}{5.00}$",
+       "$=\\dfrac{0.08}{5}=0.016$ M"
+      ],
+      "trap": "The time is not needed."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (E)",
+     "q": "A first-order reaction has rate $1.5\\times10^{-2}\\ \\text{mol L}^{-1}\\text{min}^{-1}$ at 0.5 M reactant. Its half-life is",
+     "o": [
+      "$0.03\\ \\text{min}$",
+      "$8.73\\ \\text{min}$",
+      "$46.2\\ \\text{min}$",
+      "$23.1\\ \\text{min}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "In a first-order reaction the concentration falls by the same fraction in equal times. Rate is directly proportional to the concentration left.",
+      "formula": "$k=\\dfrac{\\text{rate}}{[A]},\\ t_{1/2}=\\dfrac{0.693}{k}$",
+      "steps": [
+       "$k=\\dfrac{1.5\\times10^{-2}}{0.5}=0.03\\ \\text{min}^{-1}$",
+       "$t_{1/2}=\\dfrac{0.693}{0.03}=23.1$ min"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (E)",
+     "q": "A first-order reaction is 80% complete in 60 min. Its rate constant is",
+     "o": [
+      "$0.00372\\ \\text{min}^{-1}$",
+      "$0.268\\ \\text{min}^{-1}$",
+      "$0.0268\\ \\text{min}^{-1}$",
+      "$0.0115\\ \\text{min}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "In a first-order reaction the concentration falls by the same fraction in equal times. Rate is directly proportional to the concentration left.",
+      "formula": "$k=\\dfrac{2.303}{t}\\log\\dfrac{[A]_0}{[A]_t}$",
+      "steps": [
+       "80% complete means 20% is left.",
+       "$\\log\\dfrac{100}{20}=0.699$",
+       "$k=\\dfrac{2.303}{60}\\times0.699=0.0268\\ \\text{min}^{-1}$"
+      ],
+      "trap": "Use the percentage <b>left</b> in the denominator."
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (M)",
+     "q": "A first-order reaction is 20% complete in 15 min. Its rate constant is",
+     "o": [
+      "$0.149\\ \\text{min}^{-1}$",
+      "$0.107\\ \\text{min}^{-1}$",
+      "$0.0149\\ \\text{min}^{-1}$",
+      "$0.0462\\ \\text{min}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "In a first-order reaction the concentration falls by the same fraction in equal times. Rate is directly proportional to the concentration left.",
+      "formula": "$k=\\dfrac{2.303}{t}\\log\\dfrac{[A]_0}{[A]_t}$",
+      "steps": [
+       "20% complete means 80% is left.",
+       "$\\log\\dfrac{100}{80}=0.0969$",
+       "$k=\\dfrac{2.303}{15}\\times0.0969=0.0149\\ \\text{min}^{-1}$"
+      ],
+      "trap": "Use the percentage <b>left</b> in the denominator."
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (E)",
+     "q": "A first-order reaction is 20% complete in 23.03 min. Its rate constant is",
+     "o": [
+      "$0.0699\\ \\text{min}^{-1}$",
+      "$0.0969\\ \\text{min}^{-1}$",
+      "$0.0301\\ \\text{min}^{-1}$",
+      "$0.00969\\ \\text{min}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "In a first-order reaction the concentration falls by the same fraction in equal times. Rate is directly proportional to the concentration left.",
+      "formula": "$k=\\dfrac{2.303}{t}\\log\\dfrac{[A]_0}{[A]_t}$",
+      "steps": [
+       "20% complete means 80% is left.",
+       "$\\log\\dfrac{100}{80}=0.0969$",
+       "$k=\\dfrac{2.303}{23.03}\\times0.0969=0.00969\\ \\text{min}^{-1}$"
+      ],
+      "trap": "Use the percentage <b>left</b> in the denominator."
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 11 May (E)",
+     "q": "A first-order reaction is 80% complete in 15 min. Its rate constant is",
+     "o": [
+      "$0.0462\\ \\text{min}^{-1}$",
+      "$1.07\\ \\text{min}^{-1}$",
+      "$0.107\\ \\text{min}^{-1}$",
+      "$0.0149\\ \\text{min}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "In a first-order reaction the concentration falls by the same fraction in equal times. Rate is directly proportional to the concentration left.",
+      "formula": "$k=\\dfrac{2.303}{t}\\log\\dfrac{[A]_0}{[A]_t}$",
+      "steps": [
+       "80% complete means 20% is left.",
+       "$\\log\\dfrac{100}{20}=0.699$",
+       "$k=\\dfrac{2.303}{15}\\times0.699=0.107\\ \\text{min}^{-1}$"
+      ],
+      "trap": "Use the percentage <b>left</b> in the denominator."
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (M)",
+     "q": "The rate constant of a first-order reaction is $0.002772$ s⁻¹. Its half-life is",
+     "o": [
+      "$250\\ \\text{s}$",
+      "$361\\ \\text{s}$",
+      "$831\\ \\text{s}$",
+      "$25\\ \\text{s}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "The half-life of a first-order reaction does not depend on the starting amount. After n half-lives, $(1/2)^n$ of the reactant is left.",
+      "formula": "$t_{1/2}=\\dfrac{0.693}{k}$",
+      "steps": [
+       "Put in the values: $t_{1/2}=\\dfrac{0.693}{0.002772}$",
+       "Work it out: $t_{1/2}=250$ s"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (M)",
+     "q": "The half-life of a first-order reaction is 40 min. Its rate constant is",
+     "o": [
+      "$0.173\\ \\text{min}^{-1}$",
+      "$0.0576\\ \\text{min}^{-1}$",
+      "$0.025\\ \\text{min}^{-1}$",
+      "$0.0173\\ \\text{min}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "The half-life of a first-order reaction does not depend on the starting amount. After n half-lives, $(1/2)^n$ of the reactant is left.",
+      "formula": "$k=\\dfrac{0.693}{t_{1/2}}$",
+      "steps": [
+       "Put in the values: $k=\\dfrac{0.693}{40}$",
+       "Work it out: $k=0.0173\\ \\text{min}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (M)",
+     "q": "A first-order reaction has $k=0.576$ min⁻¹. The time for 99.9% completion is",
+     "o": [
+      "$1.2\\ \\text{min}$",
+      "$4\\ \\text{min}$",
+      "$18\\ \\text{min}$",
+      "$12\\ \\text{min}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "In a first-order reaction the concentration falls by the same fraction in equal times. Rate is directly proportional to the concentration left.",
+      "formula": "$t=\\dfrac{2.303}{k}\\log\\dfrac{[A]_0}{[A]_t}$",
+      "steps": [
+       "Left = 0.1%, ratio $=1000$, log $=3$",
+       "$t=\\dfrac{2.303}{0.576}\\times3=12$ min"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (E)",
+     "q": "For a first-order reaction the slope of the graph of rate against concentration is $2.5\\times10^{-3}\\ \\text{s}^{-1}$. The rate constant is",
+     "o": [
+      "$2.5\\times10^{-3}\\ \\text{s}^{-1}$",
+      "$2.5\\times10^{3}\\ \\text{s}^{-1}$",
+      "$5.76\\times10^{-3}\\ \\text{s}^{-1}$",
+      "$1.09\\times10^{-3}\\ \\text{s}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Compare the integrated equation with the straight-line form y = mx + c to read the slope.",
+      "formula": "$\\text{rate}=k[A]$",
+      "steps": [
+       "Compare rate = k[A] with y = mx: slope = k directly."
+      ],
+      "trap": "The factor 2.303 comes only in log graphs."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A first-order reaction is 30% complete in 25 min. Its rate constant is",
+     "o": [
+      "$0.0482\\ \\text{min}^{-1}$",
+      "$0.0143\\ \\text{min}^{-1}$",
+      "$0.0277\\ \\text{min}^{-1}$",
+      "$0.143\\ \\text{min}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "In a first-order reaction the concentration falls by the same fraction in equal times. Rate is directly proportional to the concentration left.",
+      "formula": "$k=\\dfrac{2.303}{t}\\log\\dfrac{[A]_0}{[A]_t}$",
+      "steps": [
+       "30% complete means 70% is left.",
+       "$\\log\\dfrac{100}{70}=0.155$",
+       "$k=\\dfrac{2.303}{25}\\times0.155=0.0143\\ \\text{min}^{-1}$"
+      ],
+      "trap": "Use the percentage <b>left</b> in the denominator."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A first-order reaction is 40% complete in 50 s. Its rate constant is",
+     "o": [
+      "$0.0183\\ \\text{s}^{-1}$",
+      "$0.0102\\ \\text{s}^{-1}$",
+      "$0.102\\ \\text{s}^{-1}$",
+      "$0.0139\\ \\text{s}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "In a first-order reaction the concentration falls by the same fraction in equal times. Rate is directly proportional to the concentration left.",
+      "formula": "$k=\\dfrac{2.303}{t}\\log\\dfrac{[A]_0}{[A]_t}$",
+      "steps": [
+       "40% complete means 60% is left.",
+       "$\\log\\dfrac{100}{60}=0.222$",
+       "$k=\\dfrac{2.303}{50}\\times0.222=0.0102\\ \\text{s}^{-1}$"
+      ],
+      "trap": "Use the percentage <b>left</b> in the denominator."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A first-order reaction is 99% complete in 46.06 min. Its rate constant is",
+     "o": [
+      "$0.015\\ \\text{min}^{-1}$",
+      "$1\\ \\text{min}^{-1}$",
+      "$0.1\\ \\text{min}^{-1}$",
+      "$2.18\\times10^{-4}\\ \\text{min}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "In a first-order reaction the concentration falls by the same fraction in equal times. Rate is directly proportional to the concentration left.",
+      "formula": "$k=\\dfrac{2.303}{t}\\log\\dfrac{[A]_0}{[A]_t}$",
+      "steps": [
+       "99% complete means 1% is left.",
+       "$\\log\\dfrac{100}{1}=2$",
+       "$k=\\dfrac{2.303}{46.06}\\times2=0.1\\ \\text{min}^{-1}$"
+      ],
+      "trap": "Use the percentage <b>left</b> in the denominator."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A first-order reaction is 10% complete in 12 h. Its rate constant is",
+     "o": [
+      "$0.192\\ \\text{h}^{-1}$",
+      "$0.0577\\ \\text{h}^{-1}$",
+      "$0.00878\\ \\text{h}^{-1}$",
+      "$0.0878\\ \\text{h}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "In a first-order reaction the concentration falls by the same fraction in equal times. Rate is directly proportional to the concentration left.",
+      "formula": "$k=\\dfrac{2.303}{t}\\log\\dfrac{[A]_0}{[A]_t}$",
+      "steps": [
+       "10% complete means 90% is left.",
+       "$\\log\\dfrac{100}{90}=0.0458$",
+       "$k=\\dfrac{2.303}{12}\\times0.0458=0.00878\\ \\text{h}^{-1}$"
+      ],
+      "trap": "Use the percentage <b>left</b> in the denominator."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A first-order reaction is 70% complete in 100 s. Its rate constant is",
+     "o": [
+      "$0.00693\\ \\text{s}^{-1}$",
+      "$0.12\\ \\text{s}^{-1}$",
+      "$0.012\\ \\text{s}^{-1}$",
+      "$0.00357\\ \\text{s}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "In a first-order reaction the concentration falls by the same fraction in equal times. Rate is directly proportional to the concentration left.",
+      "formula": "$k=\\dfrac{2.303}{t}\\log\\dfrac{[A]_0}{[A]_t}$",
+      "steps": [
+       "70% complete means 30% is left.",
+       "$\\log\\dfrac{100}{30}=0.523$",
+       "$k=\\dfrac{2.303}{100}\\times0.523=0.012\\ \\text{s}^{-1}$"
+      ],
+      "trap": "Use the percentage <b>left</b> in the denominator."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The rate constant of a first-order reaction is $0.0231$ min⁻¹. Its half-life is",
+     "o": [
+      "$3\\ \\text{min}$",
+      "$43.3\\ \\text{min}$",
+      "$30\\ \\text{min}$",
+      "$99.7\\ \\text{min}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "The half-life of a first-order reaction does not depend on the starting amount. After n half-lives, $(1/2)^n$ of the reactant is left.",
+      "formula": "$t_{1/2}=\\dfrac{0.693}{k}$",
+      "steps": [
+       "Put in the values: $t_{1/2}=\\dfrac{0.693}{0.0231}$",
+       "Work it out: $t_{1/2}=30$ min"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The rate constant of a first-order reaction is $0.01386$ s⁻¹. Its half-life is",
+     "o": [
+      "$72.2\\ \\text{s}$",
+      "$50\\ \\text{s}$",
+      "$166\\ \\text{s}$",
+      "$5\\ \\text{s}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "The half-life of a first-order reaction does not depend on the starting amount. After n half-lives, $(1/2)^n$ of the reactant is left.",
+      "formula": "$t_{1/2}=\\dfrac{0.693}{k}$",
+      "steps": [
+       "Put in the values: $t_{1/2}=\\dfrac{0.693}{0.01386}$",
+       "Work it out: $t_{1/2}=50$ s"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The rate constant of a first-order reaction is $3.465\\times10^{-4}$ s⁻¹. Its half-life is",
+     "o": [
+      "$2000\\ \\text{s}$",
+      "$6646\\ \\text{s}$",
+      "$2886\\ \\text{s}$",
+      "$200\\ \\text{s}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "The half-life of a first-order reaction does not depend on the starting amount. After n half-lives, $(1/2)^n$ of the reactant is left.",
+      "formula": "$t_{1/2}=\\dfrac{0.693}{k}$",
+      "steps": [
+       "Put in the values: $t_{1/2}=\\dfrac{0.693}{3.465\\times10^{-4}}$",
+       "Work it out: $t_{1/2}=2000$ s"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The rate constant of a first-order reaction is $0.35$ h⁻¹. Its half-life is",
+     "o": [
+      "$2.86\\ \\text{h}$",
+      "$1.98\\ \\text{h}$",
+      "$0.198\\ \\text{h}$",
+      "$6.58\\ \\text{h}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "The half-life of a first-order reaction does not depend on the starting amount. After n half-lives, $(1/2)^n$ of the reactant is left.",
+      "formula": "$t_{1/2}=\\dfrac{0.693}{k}$",
+      "steps": [
+       "Put in the values: $t_{1/2}=\\dfrac{0.693}{0.35}$",
+       "Work it out: $t_{1/2}=1.98$ h"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The rate constant of a first-order reaction is $0.00693$ min⁻¹. Its half-life is",
+     "o": [
+      "$144\\ \\text{min}$",
+      "$100\\ \\text{min}$",
+      "$10\\ \\text{min}$",
+      "$332\\ \\text{min}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "The half-life of a first-order reaction does not depend on the starting amount. After n half-lives, $(1/2)^n$ of the reactant is left.",
+      "formula": "$t_{1/2}=\\dfrac{0.693}{k}$",
+      "steps": [
+       "Put in the values: $t_{1/2}=\\dfrac{0.693}{0.00693}$",
+       "Work it out: $t_{1/2}=100$ min"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The half-life of a first-order reaction is 20 min. Its rate constant is",
+     "o": [
+      "$0.0347\\ \\text{min}^{-1}$",
+      "$0.115\\ \\text{min}^{-1}$",
+      "$0.347\\ \\text{min}^{-1}$",
+      "$0.05\\ \\text{min}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "The half-life of a first-order reaction does not depend on the starting amount. After n half-lives, $(1/2)^n$ of the reactant is left.",
+      "formula": "$k=\\dfrac{0.693}{t_{1/2}}$",
+      "steps": [
+       "Put in the values: $k=\\dfrac{0.693}{20}$",
+       "Work it out: $k=0.0347\\ \\text{min}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The half-life of a first-order reaction is 138.6 s. Its rate constant is",
+     "o": [
+      "$0.05\\ \\text{s}^{-1}$",
+      "$0.00722\\ \\text{s}^{-1}$",
+      "$0.0166\\ \\text{s}^{-1}$",
+      "$0.005\\ \\text{s}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "The half-life of a first-order reaction does not depend on the starting amount. After n half-lives, $(1/2)^n$ of the reactant is left.",
+      "formula": "$k=\\dfrac{0.693}{t_{1/2}}$",
+      "steps": [
+       "Put in the values: $k=\\dfrac{0.693}{138.6}$",
+       "Work it out: $k=0.005\\ \\text{s}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The half-life of a first-order reaction is 5730 yr. Its rate constant is",
+     "o": [
+      "$4.02\\times10^{-4}\\ \\text{yr}^{-1}$",
+      "$0.00121\\ \\text{yr}^{-1}$",
+      "$1.21\\times10^{-4}\\ \\text{yr}^{-1}$",
+      "$1.75\\times10^{-4}\\ \\text{yr}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "The half-life of a first-order reaction does not depend on the starting amount. After n half-lives, $(1/2)^n$ of the reactant is left.",
+      "formula": "$k=\\dfrac{0.693}{t_{1/2}}$",
+      "steps": [
+       "Put in the values: $k=\\dfrac{0.693}{5730}$",
+       "Work it out: $k=1.21\\times10^{-4}\\ \\text{yr}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The half-life of a first-order reaction is 3 h. Its rate constant is",
+     "o": [
+      "$0.333\\ \\text{h}^{-1}$",
+      "$0.231\\ \\text{h}^{-1}$",
+      "$2.31\\ \\text{h}^{-1}$",
+      "$0.768\\ \\text{h}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "The half-life of a first-order reaction does not depend on the starting amount. After n half-lives, $(1/2)^n$ of the reactant is left.",
+      "formula": "$k=\\dfrac{0.693}{t_{1/2}}$",
+      "steps": [
+       "Put in the values: $k=\\dfrac{0.693}{3}$",
+       "Work it out: $k=0.231\\ \\text{h}^{-1}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The half-life of a first-order reaction is 30 min. The time for the reactant to be reduced by 75% is",
+     "o": [
+      "$30\\ \\text{min}$",
+      "$60\\ \\text{min}$",
+      "$12.5\\ \\text{min}$",
+      "$120\\ \\text{min}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "In a first-order reaction the concentration falls by the same fraction in equal times. Rate is directly proportional to the concentration left.",
+      "formula": "$t=\\dfrac{2.303}{k}\\log\\dfrac{[A]_0}{[A]_t}$",
+      "steps": [
+       "$k=\\dfrac{0.693}{30}=0.0231\\ \\text{min}^{-1}$",
+       "Left = 25%: $\\log\\dfrac{100}{25}=0.602$",
+       "$t=\\dfrac{2.303}{0.0231}\\times0.602=60$ min"
+      ],
+      "trap": "“Reduced to” gives what is left. “Reduced by” gives what has reacted."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The half-life of a first-order reaction is 20 s. The time for the reactant to be reduced to 5% is",
+     "o": [
+      "$86.5\\ \\text{s}$",
+      "$200\\ \\text{s}$",
+      "$1.48\\ \\text{s}$",
+      "$43.2\\ \\text{s}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "In a first-order reaction the concentration falls by the same fraction in equal times. Rate is directly proportional to the concentration left.",
+      "formula": "$t=\\dfrac{2.303}{k}\\log\\dfrac{[A]_0}{[A]_t}$",
+      "steps": [
+       "$k=\\dfrac{0.693}{20}=0.0347\\ \\text{s}^{-1}$",
+       "Left = 5%: $\\log\\dfrac{100}{5}=1.3$",
+       "$t=\\dfrac{2.303}{0.0347}\\times1.3=86.5$ s"
+      ],
+      "trap": "“Reduced to” gives what is left. “Reduced by” gives what has reacted."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The half-life of a first-order reaction is 2 h. The time for the reactant to be reduced by 99% is",
+     "o": [
+      "$13.3\\ \\text{h}$",
+      "$0.029\\ \\text{h}$",
+      "$6.65\\ \\text{h}$",
+      "$100\\ \\text{h}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "In a first-order reaction the concentration falls by the same fraction in equal times. Rate is directly proportional to the concentration left.",
+      "formula": "$t=\\dfrac{2.303}{k}\\log\\dfrac{[A]_0}{[A]_t}$",
+      "steps": [
+       "$k=\\dfrac{0.693}{2}=0.346\\ \\text{h}^{-1}$",
+       "Left = 1%: $\\log\\dfrac{100}{1}=2$",
+       "$t=\\dfrac{2.303}{0.346}\\times2=13.3$ h"
+      ],
+      "trap": "“Reduced to” gives what is left. “Reduced by” gives what has reacted."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The half-life of a first-order reaction is 50 min. The time for the reactant to be reduced by 30% is",
+     "o": [
+      "$25.7\\ \\text{min}$",
+      "$86.9\\ \\text{min}$",
+      "$12.9\\ \\text{min}$",
+      "$35.7\\ \\text{min}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "In a first-order reaction the concentration falls by the same fraction in equal times. Rate is directly proportional to the concentration left.",
+      "formula": "$t=\\dfrac{2.303}{k}\\log\\dfrac{[A]_0}{[A]_t}$",
+      "steps": [
+       "$k=\\dfrac{0.693}{50}=0.0139\\ \\text{min}^{-1}$",
+       "Left = 70%: $\\log\\dfrac{100}{70}=0.155$",
+       "$t=\\dfrac{2.303}{0.0139}\\times0.155=25.7$ min"
+      ],
+      "trap": "“Reduced to” gives what is left. “Reduced by” gives what has reacted."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A first-order reaction has $k=0.0693$ min⁻¹. The time for 60% completion is",
+     "o": [
+      "$19.8\\ \\text{min}$",
+      "$13.2\\ \\text{min}$",
+      "$10\\ \\text{min}$",
+      "$33.2\\ \\text{min}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "In a first-order reaction the concentration falls by the same fraction in equal times. Rate is directly proportional to the concentration left.",
+      "formula": "$t=\\dfrac{2.303}{k}\\log\\dfrac{[A]_0}{[A]_t}$",
+      "steps": [
+       "Left = 40%, ratio $=2.5$, log $=0.398$",
+       "$t=\\dfrac{2.303}{0.0693}\\times0.398=13.2$ min"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A first-order reaction has $k=0.004606$ s⁻¹. The time for 99% completion is",
+     "o": [
+      "$1500\\ \\text{s}$",
+      "$1000\\ \\text{s}$",
+      "$150\\ \\text{s}$",
+      "$500\\ \\text{s}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "In a first-order reaction the concentration falls by the same fraction in equal times. Rate is directly proportional to the concentration left.",
+      "formula": "$t=\\dfrac{2.303}{k}\\log\\dfrac{[A]_0}{[A]_t}$",
+      "steps": [
+       "Left = 1%, ratio $=100$, log $=2$",
+       "$t=\\dfrac{2.303}{0.004606}\\times2=1000$ s"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A first-order reaction has $k=0.02303$ min⁻¹. The time for 90% completion is",
+     "o": [
+      "$100\\ \\text{min}$",
+      "$150\\ \\text{min}$",
+      "$200\\ \\text{min}$",
+      "$30.1\\ \\text{min}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "In a first-order reaction the concentration falls by the same fraction in equal times. Rate is directly proportional to the concentration left.",
+      "formula": "$t=\\dfrac{2.303}{k}\\log\\dfrac{[A]_0}{[A]_t}$",
+      "steps": [
+       "Left = 10%, ratio $=10$, log $=1$",
+       "$t=\\dfrac{2.303}{0.02303}\\times1=100$ min"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A first-order reaction has $k=5\\times10^{-4}$ s⁻¹. The time for 50% completion is",
+     "o": [
+      "$4606\\ \\text{s}$",
+      "$1387\\ \\text{s}$",
+      "$1386\\ \\text{s}$",
+      "$2080\\ \\text{s}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "In a first-order reaction the concentration falls by the same fraction in equal times. Rate is directly proportional to the concentration left.",
+      "formula": "$t=\\dfrac{2.303}{k}\\log\\dfrac{[A]_0}{[A]_t}$",
+      "steps": [
+       "Left = 50%, ratio $=2$, log $=0.301$",
+       "$t=\\dfrac{2.303}{5\\times10^{-4}}\\times0.301=1387$ s"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "In a first-order reaction the concentration falls from 0.4 M to 0.05 M in 30 min. The half-life is",
+     "o": [
+      "$10\\ \\text{min}$",
+      "$3.75\\ \\text{min}$",
+      "$20\\ \\text{min}$",
+      "$15\\ \\text{min}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "The half-life of a first-order reaction does not depend on the starting amount. After n half-lives, $(1/2)^n$ of the reactant is left.",
+      "formula": "$t_{1/2}=\\dfrac{t}{n},\\quad\\dfrac{[A]_0}{[A]_t}=2^n$",
+      "steps": [
+       "$\\dfrac{0.4}{0.05}=8=2^3$, so 3 half-lives",
+       "$t_{1/2}=\\dfrac{30}{3}=10$ min"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "In a first-order reaction the concentration falls from 1.6 M to 0.1 M in 80 s. The half-life is",
+     "o": [
+      "$20\\ \\text{s}$",
+      "$5\\ \\text{s}$",
+      "$30\\ \\text{s}$",
+      "$40\\ \\text{s}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "The half-life of a first-order reaction does not depend on the starting amount. After n half-lives, $(1/2)^n$ of the reactant is left.",
+      "formula": "$t_{1/2}=\\dfrac{t}{n},\\quad\\dfrac{[A]_0}{[A]_t}=2^n$",
+      "steps": [
+       "$\\dfrac{1.6}{0.1}=16=2^4$, so 4 half-lives",
+       "$t_{1/2}=\\dfrac{80}{4}=20$ s"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "In a first-order reaction the concentration falls from 2 M to 0.5 M in 40 min. The half-life is",
+     "o": [
+      "$20\\ \\text{min}$",
+      "$10\\ \\text{min}$",
+      "$40\\ \\text{min}$",
+      "$30\\ \\text{min}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "The half-life of a first-order reaction does not depend on the starting amount. After n half-lives, $(1/2)^n$ of the reactant is left.",
+      "formula": "$t_{1/2}=\\dfrac{t}{n},\\quad\\dfrac{[A]_0}{[A]_t}=2^n$",
+      "steps": [
+       "$\\dfrac{2}{0.5}=4=2^2$, so 2 half-lives",
+       "$t_{1/2}=\\dfrac{40}{2}=20$ min"
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "Practice (CET pattern)",
      "q": "The rate constant of a first-order reaction is 0.0693 min<sup>−1</sup>. Its half-life is",
      "o": [
-      "100 min",
       "0.1 min",
+      "10 min",
       "1 min",
-      "10 min"
+      "100 min"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "The half-life of a first-order reaction does not depend on the starting amount. After n half-lives, $(1/2)^n$ of the reactant is left.",
       "formula": "",
@@ -1251,12 +3290,12 @@
      "tag": "Practice (CET pattern)",
      "q": "For a first-order reaction, the ratio of the time for 99% completion to the time for 90% completion is",
      "o": [
-      "3",
-      "10",
       "2",
+      "10",
+      "3",
       "1.1"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "In a first-order reaction the concentration falls by the same fraction in equal times. Rate is directly proportional to the concentration left.",
       "formula": "",
@@ -1297,12 +3336,12 @@
      "tag": "MHT-CET 2026 · 14 May (E)",
      "q": "The correct half-life relation for a zero-order reaction is",
      "o": [
-      "$t_{1/2}=\\dfrac{[A]_0}{2k}$",
       "$t_{1/2}=\\dfrac{2k}{[A]_0}$",
+      "$t_{1/2}=\\dfrac{[A]_0}{2k}$",
       "$t_{1/2}=\\dfrac{1}{k[A]_0}$",
       "$t_{1/2}=\\dfrac{0.693}{k}$"
      ],
-     "a": 0,
+     "a": 1,
      "exp": {
       "concept": "In a zero-order reaction the rate does not depend on concentration. Equal amounts react in equal times, and half-life is proportional to the starting concentration.",
       "formula": "$[A]_t=[A]_0-kt$",
@@ -1318,12 +3357,12 @@
      "tag": "MHT-CET 2026 · 17 Apr (M)",
      "q": "A zero-order reaction has $t_{1/2}=1$ h when $[A]_0=2.0$ mol L⁻¹. The time for the concentration to fall from 0.50 to 0.25 mol L⁻¹ is",
      "o": [
-      "$1\\ \\text{h}$",
+      "$0.25\\ \\text{h}$",
       "$0.125\\ \\text{h}$",
-      "$0.5\\ \\text{h}$",
-      "$0.25\\ \\text{h}$"
+      "$1\\ \\text{h}$",
+      "$0.5\\ \\text{h}$"
      ],
-     "a": 3,
+     "a": 0,
      "exp": {
       "concept": "In a zero-order reaction the rate does not depend on concentration. Equal amounts react in equal times, and half-life is proportional to the starting concentration.",
       "formula": "$k=\\dfrac{[A]_0}{2t_{1/2}},\\quad t=\\dfrac{[A]_0-[A]_t}{k}$",
@@ -1335,12 +3374,91 @@
      }
     },
     {
+     "tag": "MHT-CET 2024 · 03 May (E)",
+     "q": "The half-life of a zero-order reaction is directly proportional to",
+     "o": [
+      "the square of the initial concentration",
+      "the initial concentration of the reactant",
+      "the reciprocal of the initial concentration",
+      "the rate constant"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "In a zero-order reaction the rate does not depend on concentration. Equal amounts react in equal times, and half-life is proportional to the starting concentration.",
+      "formula": "",
+      "steps": [
+       "$t_{1/2}=\\dfrac{[A]_0}{2k}$, so it is proportional to $[A]_0$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (M)",
+     "q": "In a zero-order reaction the concentration falls from 1.2 to 0.4 mol dm⁻³ in 240 s. The rate constant is",
+     "o": [
+      "$0.00458\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$3.33\\times10^{-4}\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.00333\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.00667\\ \\text{mol dm}^{-3}\\text{s}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "In a zero-order reaction the rate does not depend on concentration. Equal amounts react in equal times, and half-life is proportional to the starting concentration.",
+      "formula": "$k=\\dfrac{[A]_0-[A]_t}{t}$",
+      "steps": [
+       "Put in the values: $k=\\dfrac{1.2-0.4}{240}$",
+       "Work it out: $k=0.00333$"
+      ],
+      "trap": "No log is used in zero order."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 03 May (E)",
+     "q": "In a zero-order reaction the concentration falls from 0.8 to 0.2 mol dm⁻³ in 6 min. The rate constant is",
+     "o": [
+      "$0.231\\ \\text{mol dm}^{-3}\\text{min}^{-1}$",
+      "$0.2\\ \\text{mol dm}^{-3}\\text{min}^{-1}$",
+      "$0.1\\ \\text{mol dm}^{-3}\\text{min}^{-1}$",
+      "$0.01\\ \\text{mol dm}^{-3}\\text{min}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "In a zero-order reaction the rate does not depend on concentration. Equal amounts react in equal times, and half-life is proportional to the starting concentration.",
+      "formula": "$k=\\dfrac{[A]_0-[A]_t}{t}$",
+      "steps": [
+       "Put in the values: $k=\\dfrac{0.8-0.2}{6}$",
+       "Work it out: $k=0.1$"
+      ],
+      "trap": "No log is used in zero order."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (M)",
+     "q": "A zero-order reaction has half-life 0.2 min when the initial concentration is 0.2 mol dm⁻³. The rate constant is",
+     "o": [
+      "$0.25\\ \\text{mol dm}^{-3}\\text{min}^{-1}$",
+      "$1\\ \\text{mol dm}^{-3}\\text{min}^{-1}$",
+      "$3.46\\ \\text{mol dm}^{-3}\\text{min}^{-1}$",
+      "$0.5\\ \\text{mol dm}^{-3}\\text{min}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "In a zero-order reaction the rate does not depend on concentration. Equal amounts react in equal times, and half-life is proportional to the starting concentration.",
+      "formula": "$k=\\dfrac{[A]_0}{2t_{1/2}}$",
+      "steps": [
+       "Put in the values: $k=\\dfrac{0.2}{2\\times0.2}$",
+       "Work it out: $k=0.5$"
+      ],
+      "trap": "0.693 belongs to first order."
+     }
+    },
+    {
      "tag": "Practice (CET pattern)",
      "q": "A zero-order reaction has $k=2\\times10^{-2}$ mol dm⁻³ s⁻¹. If the initial concentration is 1.0 mol dm⁻³, the concentration after 25 s is",
      "o": [
       "$0.95\\ \\text{mol dm}^{-3}$",
-      "$0.05\\ \\text{mol dm}^{-3}$",
       "$0.606\\ \\text{mol dm}^{-3}$",
+      "$0.05\\ \\text{mol dm}^{-3}$",
       "$0.5\\ \\text{mol dm}^{-3}$"
      ],
      "a": 3,
@@ -1352,6 +3470,106 @@
        "$[A]_t=1.0-0.5=0.5\\ \\text{mol dm}^{-3}$"
       ],
       "trap": "0.606 comes from using the first-order formula."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "In a zero-order reaction the concentration falls from 2 to 0.5 mol dm⁻³ in 30 s. The rate constant is",
+     "o": [
+      "$0.0462\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.1\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.05\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.005\\ \\text{mol dm}^{-3}\\text{s}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "In a zero-order reaction the rate does not depend on concentration. Equal amounts react in equal times, and half-life is proportional to the starting concentration.",
+      "formula": "$k=\\dfrac{[A]_0-[A]_t}{t}$",
+      "steps": [
+       "Put in the values: $k=\\dfrac{2-0.5}{30}$",
+       "Work it out: $k=0.05$"
+      ],
+      "trap": "No log is used in zero order."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "In a zero-order reaction the concentration falls from 0.6 to 0.1 mol dm⁻³ in 25 min. The rate constant is",
+     "o": [
+      "$0.0717\\ \\text{mol dm}^{-3}\\text{min}^{-1}$",
+      "$0.02\\ \\text{mol dm}^{-3}\\text{min}^{-1}$",
+      "$0.04\\ \\text{mol dm}^{-3}\\text{min}^{-1}$",
+      "$0.002\\ \\text{mol dm}^{-3}\\text{min}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "In a zero-order reaction the rate does not depend on concentration. Equal amounts react in equal times, and half-life is proportional to the starting concentration.",
+      "formula": "$k=\\dfrac{[A]_0-[A]_t}{t}$",
+      "steps": [
+       "Put in the values: $k=\\dfrac{0.6-0.1}{25}$",
+       "Work it out: $k=0.02$"
+      ],
+      "trap": "No log is used in zero order."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "In a zero-order reaction the concentration falls from 1.5 to 1.2 mol dm⁻³ in 60 s. The rate constant is",
+     "o": [
+      "$5\\times10^{-4}\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.01\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.005\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.00372\\ \\text{mol dm}^{-3}\\text{s}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "In a zero-order reaction the rate does not depend on concentration. Equal amounts react in equal times, and half-life is proportional to the starting concentration.",
+      "formula": "$k=\\dfrac{[A]_0-[A]_t}{t}$",
+      "steps": [
+       "Put in the values: $k=\\dfrac{1.5-1.2}{60}$",
+       "Work it out: $k=0.005$"
+      ],
+      "trap": "No log is used in zero order."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A zero-order reaction has half-life 25 s when the initial concentration is 1 mol dm⁻³. The rate constant is",
+     "o": [
+      "$0.0277\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.01\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.04\\ \\text{mol dm}^{-3}\\text{s}^{-1}$",
+      "$0.02\\ \\text{mol dm}^{-3}\\text{s}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "In a zero-order reaction the rate does not depend on concentration. Equal amounts react in equal times, and half-life is proportional to the starting concentration.",
+      "formula": "$k=\\dfrac{[A]_0}{2t_{1/2}}$",
+      "steps": [
+       "Put in the values: $k=\\dfrac{1}{2\\times25}$",
+       "Work it out: $k=0.02$"
+      ],
+      "trap": "0.693 belongs to first order."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A zero-order reaction has half-life 10 min when the initial concentration is 0.4 mol dm⁻³. The rate constant is",
+     "o": [
+      "$0.01\\ \\text{mol dm}^{-3}\\text{min}^{-1}$",
+      "$0.04\\ \\text{mol dm}^{-3}\\text{min}^{-1}$",
+      "$0.02\\ \\text{mol dm}^{-3}\\text{min}^{-1}$",
+      "$0.0693\\ \\text{mol dm}^{-3}\\text{min}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "In a zero-order reaction the rate does not depend on concentration. Equal amounts react in equal times, and half-life is proportional to the starting concentration.",
+      "formula": "$k=\\dfrac{[A]_0}{2t_{1/2}}$",
+      "steps": [
+       "Put in the values: $k=\\dfrac{0.4}{2\\times10}$",
+       "Work it out: $k=0.02$"
+      ],
+      "trap": "0.693 belongs to first order."
      }
     }
    ]
@@ -1390,11 +3608,11 @@
      "q": "Which of the following is the correct Arrhenius equation?",
      "o": [
       "$k=Ae^{-RT/E_a}$",
+      "$k=Ae^{-E_a/RT}$",
       "$A=ke^{-E_a/RT}$",
-      "$k=Ae^{E_a/RT}$",
-      "$k=Ae^{-E_a/RT}$"
+      "$k=Ae^{E_a/RT}$"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "Arrhenius: $k=Ae^{-E_a/RT}$. A higher temperature or a lower activation energy makes k larger, because more molecules have enough energy to react.",
       "formula": "",
@@ -1409,12 +3627,12 @@
      "tag": "MHT-CET 2026 · 16 Apr (E)",
      "q": "In $k=Ae^{-E_a/RT}$, the rate of reaction increases if which quantity decreases?",
      "o": [
-      "T",
       "$E_a$",
       "A",
+      "T",
       "both T and A"
      ],
-     "a": 1,
+     "a": 0,
      "exp": {
       "concept": "Arrhenius: $k=Ae^{-E_a/RT}$. A higher temperature or a lower activation energy makes k larger, because more molecules have enough energy to react.",
       "formula": "",
@@ -1429,12 +3647,12 @@
      "tag": "MHT-CET 2026 · 20 May (M)",
      "q": "The role of $\\ce{MnO2}$ in the thermal decomposition of $\\ce{KClO3}$ is that it",
      "o": [
-      "increases the activation energy",
-      "acts as a catalyst and lowers the activation energy",
       "shifts the equilibrium to the product side",
-      "acts as an oxidising agent"
+      "increases the activation energy",
+      "acts as an oxidising agent",
+      "acts as a catalyst and lowers the activation energy"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "A catalyst gives a new path with lower activation energy. It speeds up the forward and reverse reactions equally and does not change ΔH or K.",
       "formula": "",
@@ -1449,12 +3667,12 @@
      "tag": "MHT-CET 2026 · 19 May (E)",
      "q": "The rate constant of a first-order reaction is x s⁻¹ at 300 K and y s⁻¹ at 320 K, and y/x = 4. The activation energy is ($2.303R=19.15$ J K⁻¹ mol⁻¹)",
      "o": [
+      "$27.7\\ \\text{kJ mol}^{-1}$",
       "$24\\ \\text{kJ mol}^{-1}$",
-      "$55.3\\ \\text{kJ mol}^{-1}$",
       "$127\\ \\text{kJ mol}^{-1}$",
-      "$27.7\\ \\text{kJ mol}^{-1}$"
+      "$55.3\\ \\text{kJ mol}^{-1}$"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "Arrhenius: $k=Ae^{-E_a/RT}$. A higher temperature or a lower activation energy makes k larger, because more molecules have enough energy to react.",
       "formula": "$\\log\\dfrac{k_2}{k_1}=\\dfrac{E_a}{2.303R}\\left(\\dfrac{T_2-T_1}{T_1T_2}\\right)$",
@@ -1471,12 +3689,12 @@
      "tag": "MHT-CET 2026 · 19 May (M)",
      "q": "The rate of a reaction doubles when temperature rises by 10 K from 298 K. The activation energy is ($2.303R=19.15$ J K⁻¹ mol⁻¹)",
      "o": [
-      "$23\\ \\text{kJ mol}^{-1}$",
-      "$122\\ \\text{kJ mol}^{-1}$",
       "$52.9\\ \\text{kJ mol}^{-1}$",
-      "$26.5\\ \\text{kJ mol}^{-1}$"
+      "$26.5\\ \\text{kJ mol}^{-1}$",
+      "$23\\ \\text{kJ mol}^{-1}$",
+      "$122\\ \\text{kJ mol}^{-1}$"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "Arrhenius: $k=Ae^{-E_a/RT}$. A higher temperature or a lower activation energy makes k larger, because more molecules have enough energy to react.",
       "formula": "$\\log\\dfrac{k_2}{k_1}=\\dfrac{E_a}{2.303R}\\left(\\dfrac{T_2-T_1}{T_1T_2}\\right)$",
@@ -1493,8 +3711,8 @@
      "tag": "MHT-CET 2026 · 16 Apr (M)",
      "q": "$k=1.5\\times10^7$ s⁻¹ at 300 K and $3.0\\times10^7$ s⁻¹ at 330 K. The activation energy is ($2.303R=19.15$ J K⁻¹ mol⁻¹)",
      "o": [
-      "$43.8\\ \\text{kJ mol}^{-1}$",
       "$9.51\\ \\text{kJ mol}^{-1}$",
+      "$43.8\\ \\text{kJ mol}^{-1}$",
       "$19\\ \\text{kJ mol}^{-1}$",
       "$8.26\\ \\text{kJ mol}^{-1}$"
      ],
@@ -1515,12 +3733,12 @@
      "tag": "MHT-CET 2026 · 20 Apr (E)",
      "q": "What is the role of catalyst in reaction?",
      "o": [
-      "To decrease activation energy of a reaction",
+      "To increase activation energy of a reaction",
       "To decrease the equilibrium constant of the reaction",
       "To supply energy to the reactants",
-      "To increase activation energy of a reaction"
+      "To decrease activation energy of a reaction"
      ],
-     "a": 0,
+     "a": 3,
      "exp": {
       "concept": "A catalyst gives a new path with lower activation energy. It speeds up the forward and reverse reactions equally and does not change ΔH or K.",
       "formula": "",
@@ -1535,12 +3753,12 @@
      "tag": "MHT-CET 2026 · 17 Apr (M)",
      "q": "What is the term used for the minimum kinetic energy required for the reactant molecules to undergo reaction?",
      "o": [
-      "Potential energy",
-      "Bond energy",
+      "Thermal energy",
       "Activation energy",
-      "Thermal energy"
+      "Bond energy",
+      "Potential energy"
      ],
-     "a": 2,
+     "a": 1,
      "exp": {
       "concept": "Molecules must have a minimum energy to cross the energy barrier between reactants and products.",
       "formula": "",
@@ -1552,13 +3770,322 @@
      }
     },
     {
+     "tag": "MHT-CET 2025 · 20 Apr (M)",
+     "q": "k = 0.58 s⁻¹ at 300 K and 0.026 s⁻¹ at 290 K. The activation energy is ($2.303R=19.15$)",
+     "o": [
+      "$449\\ \\text{kJ mol}^{-1}$",
+      "$225\\ \\text{kJ mol}^{-1}$",
+      "$22.5\\ \\text{kJ mol}^{-1}$",
+      "$97.6\\ \\text{kJ mol}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Arrhenius: $k=Ae^{-E_a/RT}$. A higher temperature or a lower activation energy makes k larger, because more molecules have enough energy to react.",
+      "formula": "$\\log\\dfrac{k_2}{k_1}=\\dfrac{E_a}{2.303R}\\left(\\dfrac{T_2-T_1}{T_1T_2}\\right)$",
+      "steps": [
+       "$\\log\\dfrac{0.58}{0.026}=\\log22.3=1.348$",
+       "$\\dfrac{T_1T_2}{T_2-T_1}=\\dfrac{290\\times300}{10}=8700$",
+       "$E_a=19.15\\times1.348\\times8700=2.25\\times10^{5}$ J $=225$ kJ"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 02 May (E)",
+     "q": "The slope of the graph of $\\log_{10}k$ against $1/T$ is",
+     "o": [
+      "$\\dfrac{E_a}{2.303R}$",
+      "$-\\dfrac{E_a}{2.303R}$",
+      "$-\\dfrac{E_a}{R}$",
+      "$\\log A$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Arrhenius: $k=Ae^{-E_a/RT}$. A higher temperature or a lower activation energy makes k larger, because more molecules have enough energy to react.",
+      "formula": "$\\log k=\\log A-\\dfrac{E_a}{2.303R}\\cdot\\dfrac1T$",
+      "steps": [
+       "Compare with $y=c+mx$, where $x=1/T$.",
+       "Slope $m=-\\dfrac{E_a}{2.303R}$, intercept $=\\log A$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (M)",
+     "q": "In the graph of $\\log k$ against $1/T$, the intercept on the y-axis is",
+     "o": [
+      "$\\ln E_a$",
+      "$\\log A$",
+      "$A$",
+      "$-\\dfrac{E_a}{2.303R}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Arrhenius: $k=Ae^{-E_a/RT}$. A higher temperature or a lower activation energy makes k larger, because more molecules have enough energy to react.",
+      "formula": "$\\log k=\\log A-\\dfrac{E_a}{2.303R}\\cdot\\dfrac1T$",
+      "steps": [
+       "At $1/T=0$ the second term vanishes.",
+       "So $\\log k=\\log A$ is the intercept."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The rate constant doubles when temperature rises from 300 K to 310 K. The activation energy is ($2.303R=19.15$ J K⁻¹ mol⁻¹)",
+     "o": [
+      "$123\\ \\text{kJ mol}^{-1}$",
+      "$53.6\\ \\text{kJ mol}^{-1}$",
+      "$23.3\\ \\text{kJ mol}^{-1}$",
+      "$26.8\\ \\text{kJ mol}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Arrhenius: $k=Ae^{-E_a/RT}$. A higher temperature or a lower activation energy makes k larger, because more molecules have enough energy to react.",
+      "formula": "$\\log\\dfrac{k_2}{k_1}=\\dfrac{E_a}{2.303R}\\left(\\dfrac{T_2-T_1}{T_1T_2}\\right)$",
+      "steps": [
+       "$\\log\\dfrac{k_2}{k_1}=\\log2=0.301$",
+       "$\\dfrac{T_1T_2}{T_2-T_1}=\\dfrac{300\\times310}{10}=9300$ K",
+       "$E_a=19.15\\times0.301\\times9300=53612$ J",
+       "$E_a=53.6\\ \\text{kJ mol}^{-1}$"
+      ],
+      "trap": "$2.303R$ is already 19.15. Do not multiply by 2.303 again."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The rate constant becomes 3 times when temperature rises from 300 K to 320 K. The activation energy is ($2.303R=19.15$ J K⁻¹ mol⁻¹)",
+     "o": [
+      "$19\\ \\text{kJ mol}^{-1}$",
+      "$43.9\\ \\text{kJ mol}^{-1}$",
+      "$21.9\\ \\text{kJ mol}^{-1}$",
+      "$101\\ \\text{kJ mol}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Arrhenius: $k=Ae^{-E_a/RT}$. A higher temperature or a lower activation energy makes k larger, because more molecules have enough energy to react.",
+      "formula": "$\\log\\dfrac{k_2}{k_1}=\\dfrac{E_a}{2.303R}\\left(\\dfrac{T_2-T_1}{T_1T_2}\\right)$",
+      "steps": [
+       "$\\log\\dfrac{k_2}{k_1}=\\log3=0.477$",
+       "$\\dfrac{T_1T_2}{T_2-T_1}=\\dfrac{300\\times320}{20}=4800$ K",
+       "$E_a=19.15\\times0.477\\times4800=43857$ J",
+       "$E_a=43.9\\ \\text{kJ mol}^{-1}$"
+      ],
+      "trap": "$2.303R$ is already 19.15. Do not multiply by 2.303 again."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The rate constant becomes 10 times when temperature rises from 290 K to 320 K. The activation energy is ($2.303R=19.15$ J K⁻¹ mol⁻¹)",
+     "o": [
+      "$25.7\\ \\text{kJ mol}^{-1}$",
+      "$29.6\\ \\text{kJ mol}^{-1}$",
+      "$136\\ \\text{kJ mol}^{-1}$",
+      "$59.2\\ \\text{kJ mol}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Arrhenius: $k=Ae^{-E_a/RT}$. A higher temperature or a lower activation energy makes k larger, because more molecules have enough energy to react.",
+      "formula": "$\\log\\dfrac{k_2}{k_1}=\\dfrac{E_a}{2.303R}\\left(\\dfrac{T_2-T_1}{T_1T_2}\\right)$",
+      "steps": [
+       "$\\log\\dfrac{k_2}{k_1}=\\log10=1$",
+       "$\\dfrac{T_1T_2}{T_2-T_1}=\\dfrac{290\\times320}{30}=3093$ K",
+       "$E_a=19.15\\times1\\times3093=59237$ J",
+       "$E_a=59.2\\ \\text{kJ mol}^{-1}$"
+      ],
+      "trap": "$2.303R$ is already 19.15. Do not multiply by 2.303 again."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The rate constant becomes 5 times when temperature rises from 400 K to 450 K. The activation energy is ($2.303R=19.15$ J K⁻¹ mol⁻¹)",
+     "o": [
+      "$24.1\\ \\text{kJ mol}^{-1}$",
+      "$111\\ \\text{kJ mol}^{-1}$",
+      "$20.9\\ \\text{kJ mol}^{-1}$",
+      "$48.2\\ \\text{kJ mol}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Arrhenius: $k=Ae^{-E_a/RT}$. A higher temperature or a lower activation energy makes k larger, because more molecules have enough energy to react.",
+      "formula": "$\\log\\dfrac{k_2}{k_1}=\\dfrac{E_a}{2.303R}\\left(\\dfrac{T_2-T_1}{T_1T_2}\\right)$",
+      "steps": [
+       "$\\log\\dfrac{k_2}{k_1}=\\log5=0.699$",
+       "$\\dfrac{T_1T_2}{T_2-T_1}=\\dfrac{400\\times450}{50}=3600$ K",
+       "$E_a=19.15\\times0.699\\times3600=48187$ J",
+       "$E_a=48.2\\ \\text{kJ mol}^{-1}$"
+      ],
+      "trap": "$2.303R$ is already 19.15. Do not multiply by 2.303 again."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The activation energies of the forward and reverse reactions are 60 and 95 kJ mol⁻¹. ΔH of the forward reaction is",
+     "o": [
+      "$35\\ \\text{kJ mol}^{-1}$",
+      "$-70\\ \\text{kJ mol}^{-1}$",
+      "$-35\\ \\text{kJ mol}^{-1}$",
+      "$155\\ \\text{kJ mol}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "The energy barrier is measured from the reactants for the forward reaction and from the products for the reverse reaction.",
+      "formula": "$\\Delta H=E_a(f)-E_a(r)$",
+      "steps": [
+       "$\\Delta H=60-95=-35\\ \\text{kJ mol}^{-1}$",
+       "Negative: exothermic."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The activation energies of the forward and reverse reactions are 120 and 80 kJ mol⁻¹. ΔH of the forward reaction is",
+     "o": [
+      "$80\\ \\text{kJ mol}^{-1}$",
+      "$40\\ \\text{kJ mol}^{-1}$",
+      "$-40\\ \\text{kJ mol}^{-1}$",
+      "$200\\ \\text{kJ mol}^{-1}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "The energy barrier is measured from the reactants for the forward reaction and from the products for the reverse reaction.",
+      "formula": "$\\Delta H=E_a(f)-E_a(r)$",
+      "steps": [
+       "$\\Delta H=120-80=40\\ \\text{kJ mol}^{-1}$",
+       "Positive: endothermic."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The activation energies of the forward and reverse reactions are 45 and 75 kJ mol⁻¹. ΔH of the forward reaction is",
+     "o": [
+      "$120\\ \\text{kJ mol}^{-1}$",
+      "$30\\ \\text{kJ mol}^{-1}$",
+      "$-60\\ \\text{kJ mol}^{-1}$",
+      "$-30\\ \\text{kJ mol}^{-1}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "The energy barrier is measured from the reactants for the forward reaction and from the products for the reverse reaction.",
+      "formula": "$\\Delta H=E_a(f)-E_a(r)$",
+      "steps": [
+       "$\\Delta H=45-75=-30\\ \\text{kJ mol}^{-1}$",
+       "Negative: exothermic."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The activation energies of the forward and reverse reactions are 200 and 150 kJ mol⁻¹. ΔH of the forward reaction is",
+     "o": [
+      "$50\\ \\text{kJ mol}^{-1}$",
+      "$-50\\ \\text{kJ mol}^{-1}$",
+      "$350\\ \\text{kJ mol}^{-1}$",
+      "$100\\ \\text{kJ mol}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "The energy barrier is measured from the reactants for the forward reaction and from the products for the reverse reaction.",
+      "formula": "$\\Delta H=E_a(f)-E_a(r)$",
+      "steps": [
+       "$\\Delta H=200-150=50\\ \\text{kJ mol}^{-1}$",
+       "Positive: endothermic."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The rate of a reaction becomes 2 times for every 10 °C rise. If the temperature is raised by 20 °C, the rate becomes how many times?",
+     "o": [
+      "$4\\ \\text{times}$",
+      "$8\\ \\text{times}$",
+      "$2\\ \\text{times}$",
+      "$6\\ \\text{times}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Each 10 °C step multiplies the rate again by the same number.",
+      "formula": "$\\text{factor}=2^{\\Delta T/10}$",
+      "steps": [
+       "Number of steps $=20/10=2$",
+       "Rate becomes $2^2=4$ times"
+      ],
+      "trap": "Multiply step by step, do not add."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The rate of a reaction becomes 2 times for every 10 °C rise. If the temperature is raised by 30 °C, the rate becomes how many times?",
+     "o": [
+      "$6\\ \\text{times}$",
+      "$16\\ \\text{times}$",
+      "$8\\ \\text{times}$",
+      "$4\\ \\text{times}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Each 10 °C step multiplies the rate again by the same number.",
+      "formula": "$\\text{factor}=2^{\\Delta T/10}$",
+      "steps": [
+       "Number of steps $=30/10=3$",
+       "Rate becomes $2^3=8$ times"
+      ],
+      "trap": "Multiply step by step, do not add."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The rate of a reaction becomes 2 times for every 10 °C rise. If the temperature is raised by 50 °C, the rate becomes how many times?",
+     "o": [
+      "$10\\ \\text{times}$",
+      "$32\\ \\text{times}$",
+      "$64\\ \\text{times}$",
+      "$16\\ \\text{times}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Each 10 °C step multiplies the rate again by the same number.",
+      "formula": "$\\text{factor}=2^{\\Delta T/10}$",
+      "steps": [
+       "Number of steps $=50/10=5$",
+       "Rate becomes $2^5=32$ times"
+      ],
+      "trap": "Multiply step by step, do not add."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The rate of a reaction becomes 3 times for every 10 °C rise. If the temperature is raised by 20 °C, the rate becomes how many times?",
+     "o": [
+      "$27\\ \\text{times}$",
+      "$3\\ \\text{times}$",
+      "$9\\ \\text{times}$",
+      "$6\\ \\text{times}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Each 10 °C step multiplies the rate again by the same number.",
+      "formula": "$\\text{factor}=3^{\\Delta T/10}$",
+      "steps": [
+       "Number of steps $=20/10=2$",
+       "Rate becomes $3^2=9$ times"
+      ],
+      "trap": "Multiply step by step, do not add."
+     }
+    },
+    {
      "tag": "Practice (CET pattern)",
      "q": "The rate of a reaction doubles for every 10 °C rise. If the temperature is raised by 40 °C, the rate becomes",
      "o": [
       "16 times",
+      "8 times",
       "4 times",
-      "32 times",
-      "8 times"
+      "32 times"
      ],
      "a": 0,
      "exp": {

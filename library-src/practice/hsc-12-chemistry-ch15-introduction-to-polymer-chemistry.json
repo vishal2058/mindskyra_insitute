@@ -1,8 +1,8 @@
 {
  "chapter": "Introduction to Polymer Chemistry",
  "math": true,
- "total": 23,
- "pyqs": 6,
+ "total": 140,
+ "pyqs": 81,
  "topics": [
   {
    "id": "classify",
@@ -22,13 +22,312 @@
    "tip": "Thermo<b>plastic</b> softens on heating again and again. Thermo<b>setting</b> sets once and for ever.",
    "qs": [
     {
+     "tag": "MHT-CET 2026 · 20 Apr (M) | MHT-CET 2026 · 19 Apr (E) | MHT-CET 2025 · 19 Apr (E)",
+     "q": "Which of the following is a condensation polymer?",
+     "o": [
+      "Neoprene",
+      "Nylon 6,6",
+      "Teflon",
+      "Buna-S"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Condensation polymers form when monomers with two functional groups join and lose small molecules such as water.",
+      "formula": "",
+      "steps": [
+       "Neoprene: addition.",
+       "Buna-S: addition (copolymer).",
+       "Teflon: addition.",
+       "Nylon 6,6: water is lost: condensation. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (E) | MHT-CET 2026 · 20 Apr (M) | MHT-CET 2025 · 19 Apr (E)",
+     "q": "Which of the following is a condensation polymer?",
+     "o": [
+      "Polyacrylonitrile",
+      "Glyptal",
+      "Buna-S",
+      "Teflon"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Condensation polymers form when monomers with two functional groups join and lose small molecules such as water.",
+      "formula": "",
+      "steps": [
+       "Polyacrylonitrile: addition.",
+       "Buna-S: addition (copolymer).",
+       "Teflon: addition.",
+       "Glyptal: water is lost: condensation. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (E) | MHT-CET 2026 · 13 Apr (E) | MHT-CET 2025 · 19 Apr (M)",
+     "q": "Which of the following is an addition polymer?",
+     "o": [
+      "Nylon 6,6",
+      "Neoprene",
+      "Glyptal",
+      "Terylene"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Addition polymers form when monomers with C=C join without losing any molecule. The polymer has the same empirical formula as the monomer.",
+      "formula": "",
+      "steps": [
+       "Glyptal: water is lost: condensation.",
+       "Terylene: water is lost: condensation.",
+       "Nylon 6,6: water is lost: condensation.",
+       "Neoprene: addition. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (E) | MHT-CET 2026 · 17 Apr (E) | MHT-CET 2025 · 19 Apr (M)",
+     "q": "Which of the following is an addition polymer?",
+     "o": [
+      "Glyptal",
+      "Terylene",
+      "Buna-S",
+      "PHBV"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Addition polymers form when monomers with C=C join without losing any molecule. The polymer has the same empirical formula as the monomer.",
+      "formula": "",
+      "steps": [
+       "Glyptal: water is lost: condensation.",
+       "PHBV: water is lost: condensation.",
+       "Terylene: water is lost: condensation.",
+       "Buna-S: addition (copolymer). This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M)",
+     "q": "Which of the following is NOT an addition polymer?",
+     "o": [
+      "Buna-S",
+      "PVC",
+      "PHBV",
+      "Polythene"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Condensation polymers form when monomers with two functional groups join and lose small molecules such as water.",
+      "formula": "",
+      "steps": [
+       "PVC: addition.",
+       "Buna-S: addition (copolymer).",
+       "Polythene: addition, no small molecule lost.",
+       "PHBV: water is lost: condensation. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (M) | MHT-CET 2025 · 21 Apr (M) | MHT-CET 2026 · 20 Apr (E)",
+     "q": "Which of the following is a thermosetting polymer?",
+     "o": [
+      "Polyacrylonitrile",
+      "Buna-N",
+      "Vulcanised rubber",
+      "Urea-formaldehyde resin"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "By intermolecular forces: elastomers (weakest) < thermoplastics < fibres (strongest). Thermosetting polymers have cross-links (covalent bonds) and do not soften again.",
+      "formula": "",
+      "steps": [
+       "Polyacrylonitrile: strong dipole forces: fibre.",
+       "Buna-N: weak forces, stretches: elastomer.",
+       "Vulcanised rubber: weak forces, stretches: elastomer.",
+       "Urea-formaldehyde resin: cross-linked: thermosetting. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E) | MHT-CET 2026 · 19 Apr (M) | MHT-CET 2025 · 21 Apr (M)",
+     "q": "Which of the following is a thermosetting polymer?",
+     "o": [
+      "Nylon 6,6",
+      "Polyacrylonitrile",
+      "Polythene",
+      "Urea-formaldehyde resin"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "By intermolecular forces: elastomers (weakest) < thermoplastics < fibres (strongest). Thermosetting polymers have cross-links (covalent bonds) and do not soften again.",
+      "formula": "",
+      "steps": [
+       "Nylon 6,6: strong H-bonds: fibre.",
+       "Polythene: softens on heating: thermoplastic.",
+       "Polyacrylonitrile: strong dipole forces: fibre.",
+       "Urea-formaldehyde resin: cross-linked: thermosetting. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (E)",
+     "q": "Which of the following is NOT a semisynthetic polymer?",
+     "o": [
+      "Cellulose nitrate",
+      "Terylene",
+      "Viscose rayon",
+      "Cellulose acetate"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "By source: natural (cellulose, rubber, silk), semisynthetic (viscose rayon, cellulose nitrate) and synthetic (nylon, polythene).",
+      "formula": "",
+      "steps": [
+       "Cellulose acetate: made from cellulose: semisynthetic.",
+       "Viscose rayon: made from cellulose: semisynthetic.",
+       "Cellulose nitrate: made from cellulose: semisynthetic.",
+       "Terylene: man-made: synthetic. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M)",
+     "q": "Which of the following is a homopolymer?",
+     "o": [
+      "Buna-N",
+      "Buna-S",
+      "Nylon 6",
+      "Terylene"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Homopolymer: one kind of monomer unit. Copolymer: two or more kinds.",
+      "formula": "",
+      "steps": [
+       "Terylene: two monomers.",
+       "Buna-N: two monomers.",
+       "Buna-S: two monomers.",
+       "Nylon 6: only caprolactam. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (E)",
+     "q": "Which of the following is a branched-chain polymer?",
+     "o": [
+      "Bakelite",
+      "PVC",
+      "Low density polythene",
+      "Nylon 6,6"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "By structure: linear chains pack closely (HDPE), branched chains pack poorly (LDPE), cross-linked chains form a hard network (Bakelite).",
+      "formula": "",
+      "steps": [
+       "Bakelite: chains joined in a 3-D network.",
+       "Nylon 6,6: straight chains.",
+       "PVC: straight chains.",
+       "Low density polythene: chains with branches. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (M)",
+     "q": "Which polymer has no cross-links between its chains?",
+     "o": [
+      "Urea-formaldehyde",
+      "Bakelite",
+      "Vulcanised rubber",
+      "PVC"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "By structure: linear chains pack closely (HDPE), branched chains pack poorly (LDPE), cross-linked chains form a hard network (Bakelite).",
+      "formula": "",
+      "steps": [
+       "Vulcanised rubber: sulphur cross-links.",
+       "Bakelite: chains joined in a 3-D network.",
+       "Urea-formaldehyde: 3-D network.",
+       "PVC: straight chains. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E)",
+     "q": "The starting material for viscose rayon is",
+     "o": [
+      "starch",
+      "silk",
+      "caprolactam",
+      "cellulose"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "By source: natural (cellulose, rubber, silk), semisynthetic (viscose rayon, cellulose nitrate) and synthetic (nylon, polythene).",
+      "formula": "",
+      "steps": [
+       "Wood pulp cellulose is treated with NaOH and $\\ce{CS2}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "Which is NOT a basis for classifying polymers?",
+     "o": [
+      "Structure",
+      "Intermolecular forces",
+      "Source",
+      "Colour of the polymer"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Polymers are classified by source, structure, mode of polymerisation, forces, number of monomers and biodegradability.",
+      "formula": "",
+      "steps": [
+       "Colour is not used."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "Which polymer contains nitrogen?",
+     "o": [
+      "Teflon",
+      "Neoprene",
+      "Polyacrylonitrile",
+      "Polystyrene"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "Its unit is –$\\ce{CH2}$–CH(CN)–."
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "MHT-CET 2026 · 19 May (E)",
      "q": "Which of the following polymers belongs elastomers?",
      "o": [
       "Polythene",
       "Neoprene",
-      "Polystyrene",
-      "Polyvinyls"
+      "Polyvinyls",
+      "Polystyrene"
      ],
      "a": 1,
      "exp": {
@@ -46,11 +345,11 @@
      "q": "What type of polymer is the polystyrene?",
      "o": [
       "a cross-linked polymer",
-      "a thermoplastic polymer",
       "an elastomer",
-      "a thermosetting polymer"
+      "a thermosetting polymer",
+      "a thermoplastic polymer"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "By intermolecular forces: elastomers (weakest) < thermoplastics < fibres (strongest). Thermosetting polymers have cross-links (covalent bonds) and do not soften again.",
       "formula": "",
@@ -62,15 +361,169 @@
      }
     },
     {
+     "tag": "MHT-CET 2025 · 19 Apr (E) | MHT-CET 2026 · 20 Apr (M) | MHT-CET 2026 · 19 Apr (E)",
+     "q": "Which of the following is a condensation polymer?",
+     "o": [
+      "Teflon",
+      "Neoprene",
+      "Polystyrene",
+      "Bakelite"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Condensation polymers form when monomers with two functional groups join and lose small molecules such as water.",
+      "formula": "",
+      "steps": [
+       "Neoprene: addition.",
+       "Teflon: addition.",
+       "Polystyrene: addition.",
+       "Bakelite: water is lost: condensation. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M) | MHT-CET 2026 · 17 Apr (E) | MHT-CET 2026 · 13 Apr (E)",
+     "q": "Which of the following is an addition polymer?",
+     "o": [
+      "Nylon 6,6",
+      "Terylene",
+      "PHBV",
+      "PVC"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Addition polymers form when monomers with C=C join without losing any molecule. The polymer has the same empirical formula as the monomer.",
+      "formula": "",
+      "steps": [
+       "Nylon 6,6: water is lost: condensation.",
+       "PHBV: water is lost: condensation.",
+       "Terylene: water is lost: condensation.",
+       "PVC: addition. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (M) | MHT-CET 2026 · 19 Apr (M) | MHT-CET 2026 · 20 Apr (E)",
+     "q": "Which of the following is a thermosetting polymer?",
+     "o": [
+      "Bakelite",
+      "Terylene",
+      "PVC",
+      "Polythene"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "By intermolecular forces: elastomers (weakest) < thermoplastics < fibres (strongest). Thermosetting polymers have cross-links (covalent bonds) and do not soften again.",
+      "formula": "",
+      "steps": [
+       "Polythene: softens on heating: thermoplastic.",
+       "Terylene: strong dipole forces: fibre.",
+       "PVC: softens on heating: thermoplastic.",
+       "Bakelite: cross-linked, does not soften: thermosetting. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (M)",
+     "q": "Which of the following is a thermoplastic polymer?",
+     "o": [
+      "Nylon 6",
+      "Polythene",
+      "Buna-S",
+      "Urea-formaldehyde resin"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "By intermolecular forces: elastomers (weakest) < thermoplastics < fibres (strongest). Thermosetting polymers have cross-links (covalent bonds) and do not soften again.",
+      "formula": "",
+      "steps": [
+       "Buna-S: weak forces, stretches: elastomer.",
+       "Nylon 6: strong H-bonds: fibre.",
+       "Urea-formaldehyde resin: cross-linked: thermosetting.",
+       "Polythene: softens on heating: thermoplastic. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (E)",
+     "q": "Which of the following is a fibre?",
+     "o": [
+      "Polythene",
+      "Buna-S",
+      "PVC",
+      "Nylon 6"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "By intermolecular forces: elastomers (weakest) < thermoplastics < fibres (strongest). Thermosetting polymers have cross-links (covalent bonds) and do not soften again.",
+      "formula": "",
+      "steps": [
+       "Buna-S: weak forces, stretches: elastomer.",
+       "Polythene: softens on heating: thermoplastic.",
+       "PVC: softens on heating: thermoplastic.",
+       "Nylon 6: strong H-bonds: fibre. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (E)",
+     "q": "Which of the following is a copolymer?",
+     "o": [
+      "Buna-N",
+      "Polystyrene",
+      "Polythene",
+      "Nylon 6"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Homopolymer: one kind of monomer unit. Copolymer: two or more kinds.",
+      "formula": "",
+      "steps": [
+       "Nylon 6: only caprolactam.",
+       "Polythene: only ethene.",
+       "Polystyrene: only styrene.",
+       "Buna-N: two monomers. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 05 May (E)",
+     "q": "Which of the following is a cross-linked polymer?",
+     "o": [
+      "Bakelite",
+      "Nylon 6,6",
+      "PVC",
+      "High density polythene"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "By structure: linear chains pack closely (HDPE), branched chains pack poorly (LDPE), cross-linked chains form a hard network (Bakelite).",
+      "formula": "",
+      "steps": [
+       "High density polythene: straight chains.",
+       "Nylon 6,6: straight chains.",
+       "PVC: straight chains.",
+       "Bakelite: chains joined in a 3-D network. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "MHT-CET 2025 · 27 Apr (E)",
      "q": "Which from following is a thermosetting polymer?",
      "o": [
-      "Buna-S",
-      "Bakelite",
+      "Polyvinyls",
       "Dacron",
-      "Polyvinyls"
+      "Bakelite",
+      "Buna-S"
      ],
-     "a": 1,
+     "a": 2,
      "exp": {
       "concept": "By intermolecular forces: elastomers (weakest) < thermoplastics < fibres (strongest). Thermosetting polymers have cross-links (covalent bonds) and do not soften again.",
       "formula": "",
@@ -85,12 +538,12 @@
      "tag": "Practice (CET pattern)",
      "q": "Which type of polymer has the strongest intermolecular forces?",
      "o": [
-      "Elastomers",
-      "Rubbers",
       "Fibres",
-      "Thermoplastic polymers"
+      "Rubbers",
+      "Thermoplastic polymers",
+      "Elastomers"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "By intermolecular forces: elastomers (weakest) < thermoplastics < fibres (strongest). Thermosetting polymers have cross-links (covalent bonds) and do not soften again.",
       "formula": "",
@@ -102,15 +555,15 @@
      }
     },
     {
-     "tag": "Practice (CET pattern)",
+     "tag": "Practice (CET pattern) | MHT-CET 2025 · 05 May (E)",
      "q": "Which of the following is a cross-linked polymer?",
      "o": [
-      "LDPE",
-      "HDPE",
+      "PVC",
       "Bakelite",
-      "PVC"
+      "HDPE",
+      "LDPE"
      ],
-     "a": 2,
+     "a": 1,
      "exp": {
       "concept": "By structure: linear chains pack closely (HDPE), branched chains pack poorly (LDPE), cross-linked chains form a hard network (Bakelite).",
       "formula": "",
@@ -125,18 +578,568 @@
      "tag": "Practice (CET pattern)",
      "q": "A polymer sample has molar mass 56000 g mol⁻¹. If the monomer is ethene, its degree of polymerisation is",
      "o": [
-      "1000",
-      "4000",
       "560",
-      "2000"
+      "2000",
+      "1000",
+      "4000"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "The degree of polymerisation is the number of monomer units in one chain.",
       "formula": "$n=\\dfrac{M(\\text{polymer})}{M(\\text{monomer unit})}$",
       "steps": [
        "Ethene $\\ce{C2H4}$: $2(12)+4(1)=28\\ \\text{g mol}^{-1}$",
        "$n=\\dfrac{56000}{28}=2000$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2026 · 20 Apr (M) | MHT-CET 2026 · 19 Apr (E) | MHT-CET 2025 · 19 Apr (E)",
+     "q": "Which of the following is a condensation polymer?",
+     "o": [
+      "Polythene",
+      "Polystyrene",
+      "Neoprene",
+      "PHBV"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Condensation polymers form when monomers with two functional groups join and lose small molecules such as water.",
+      "formula": "",
+      "steps": [
+       "Polythene: addition, no small molecule lost.",
+       "Polystyrene: addition.",
+       "Neoprene: addition.",
+       "PHBV: water is lost: condensation. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2026 · 20 Apr (M) | MHT-CET 2026 · 19 Apr (E) | MHT-CET 2025 · 19 Apr (E)",
+     "q": "Which of the following is a condensation polymer?",
+     "o": [
+      "Neoprene",
+      "Terylene",
+      "Polythene",
+      "Polyacrylonitrile"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Condensation polymers form when monomers with two functional groups join and lose small molecules such as water.",
+      "formula": "",
+      "steps": [
+       "Polythene: addition, no small molecule lost.",
+       "Polyacrylonitrile: addition.",
+       "Neoprene: addition.",
+       "Terylene: water is lost: condensation. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2026 · 17 Apr (E) | MHT-CET 2026 · 13 Apr (E) | MHT-CET 2025 · 19 Apr (M)",
+     "q": "Which of the following is an addition polymer?",
+     "o": [
+      "PHBV",
+      "Nylon 6,6",
+      "Polythene",
+      "Glyptal"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Addition polymers form when monomers with C=C join without losing any molecule. The polymer has the same empirical formula as the monomer.",
+      "formula": "",
+      "steps": [
+       "Glyptal: water is lost: condensation.",
+       "PHBV: water is lost: condensation.",
+       "Nylon 6,6: water is lost: condensation.",
+       "Polythene: addition, no small molecule lost. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2026 · 17 Apr (E) | MHT-CET 2026 · 13 Apr (E) | MHT-CET 2025 · 19 Apr (M)",
+     "q": "Which of the following is an addition polymer?",
+     "o": [
+      "Nylon 6,6",
+      "Polystyrene",
+      "PHBV",
+      "Glyptal"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Addition polymers form when monomers with C=C join without losing any molecule. The polymer has the same empirical formula as the monomer.",
+      "formula": "",
+      "steps": [
+       "Glyptal: water is lost: condensation.",
+       "PHBV: water is lost: condensation.",
+       "Nylon 6,6: water is lost: condensation.",
+       "Polystyrene: addition. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2026 · 18 Apr (M)",
+     "q": "Which of the following is NOT an addition polymer?",
+     "o": [
+      "Glyptal",
+      "Polystyrene",
+      "PVC",
+      "Polyacrylonitrile"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Condensation polymers form when monomers with two functional groups join and lose small molecules such as water.",
+      "formula": "",
+      "steps": [
+       "Polystyrene: addition.",
+       "Polyacrylonitrile: addition.",
+       "PVC: addition.",
+       "Glyptal: water is lost: condensation. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2026 · 19 Apr (M) | MHT-CET 2025 · 21 Apr (M) | MHT-CET 2026 · 20 Apr (E)",
+     "q": "Which of the following is a thermosetting polymer?",
+     "o": [
+      "Neoprene",
+      "Vulcanised rubber",
+      "Melamine-formaldehyde resin",
+      "Nylon 6"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "By intermolecular forces: elastomers (weakest) < thermoplastics < fibres (strongest). Thermosetting polymers have cross-links (covalent bonds) and do not soften again.",
+      "formula": "",
+      "steps": [
+       "Nylon 6: strong H-bonds: fibre.",
+       "Vulcanised rubber: weak forces, stretches: elastomer.",
+       "Neoprene: weak forces, stretches: elastomer.",
+       "Melamine-formaldehyde resin: cross-linked: thermosetting. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2025 · 20 Apr (M)",
+     "q": "Which of the following is a thermoplastic polymer?",
+     "o": [
+      "Buna-S",
+      "Melamine-formaldehyde resin",
+      "Teflon",
+      "Vulcanised rubber"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "By intermolecular forces: elastomers (weakest) < thermoplastics < fibres (strongest). Thermosetting polymers have cross-links (covalent bonds) and do not soften again.",
+      "formula": "",
+      "steps": [
+       "Melamine-formaldehyde resin: cross-linked: thermosetting.",
+       "Vulcanised rubber: weak forces, stretches: elastomer.",
+       "Buna-S: weak forces, stretches: elastomer.",
+       "Teflon: softens on heating: thermoplastic. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2025 · 20 Apr (M)",
+     "q": "Which of the following is a thermoplastic polymer?",
+     "o": [
+      "Urea-formaldehyde resin",
+      "Bakelite",
+      "Polyacrylonitrile",
+      "Polystyrene"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "By intermolecular forces: elastomers (weakest) < thermoplastics < fibres (strongest). Thermosetting polymers have cross-links (covalent bonds) and do not soften again.",
+      "formula": "",
+      "steps": [
+       "Bakelite: cross-linked, does not soften: thermosetting.",
+       "Polyacrylonitrile: strong dipole forces: fibre.",
+       "Urea-formaldehyde resin: cross-linked: thermosetting.",
+       "Polystyrene: softens on heating: thermoplastic. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is an elastomer?",
+     "o": [
+      "Terylene",
+      "Vulcanised rubber",
+      "PVC",
+      "Teflon"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "By intermolecular forces: elastomers (weakest) < thermoplastics < fibres (strongest). Thermosetting polymers have cross-links (covalent bonds) and do not soften again.",
+      "formula": "",
+      "steps": [
+       "PVC: softens on heating: thermoplastic.",
+       "Teflon: softens on heating: thermoplastic.",
+       "Terylene: strong dipole forces: fibre.",
+       "Vulcanised rubber: weak forces, stretches: elastomer. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is an elastomer?",
+     "o": [
+      "Buna-N",
+      "Bakelite",
+      "Urea-formaldehyde resin",
+      "PVC"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "By intermolecular forces: elastomers (weakest) < thermoplastics < fibres (strongest). Thermosetting polymers have cross-links (covalent bonds) and do not soften again.",
+      "formula": "",
+      "steps": [
+       "Bakelite: cross-linked, does not soften: thermosetting.",
+       "PVC: softens on heating: thermoplastic.",
+       "Urea-formaldehyde resin: cross-linked: thermosetting.",
+       "Buna-N: weak forces, stretches: elastomer. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2025 · 19 Apr (E)",
+     "q": "Which of the following is a fibre?",
+     "o": [
+      "Polyacrylonitrile",
+      "Melamine-formaldehyde resin",
+      "Vulcanised rubber",
+      "Polythene"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "By intermolecular forces: elastomers (weakest) < thermoplastics < fibres (strongest). Thermosetting polymers have cross-links (covalent bonds) and do not soften again.",
+      "formula": "",
+      "steps": [
+       "Vulcanised rubber: weak forces, stretches: elastomer.",
+       "Melamine-formaldehyde resin: cross-linked: thermosetting.",
+       "Polythene: softens on heating: thermoplastic.",
+       "Polyacrylonitrile: strong dipole forces: fibre. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2025 · 19 Apr (E)",
+     "q": "Which of the following is a fibre?",
+     "o": [
+      "Buna-N",
+      "Vulcanised rubber",
+      "Nylon 6,6",
+      "Polystyrene"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "By intermolecular forces: elastomers (weakest) < thermoplastics < fibres (strongest). Thermosetting polymers have cross-links (covalent bonds) and do not soften again.",
+      "formula": "",
+      "steps": [
+       "Vulcanised rubber: weak forces, stretches: elastomer.",
+       "Polystyrene: softens on heating: thermoplastic.",
+       "Buna-N: weak forces, stretches: elastomer.",
+       "Nylon 6,6: strong H-bonds: fibre. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a natural polymer?",
+     "o": [
+      "Cellulose nitrate",
+      "Terylene",
+      "Nylon 6",
+      "Silk"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "By source: natural (cellulose, rubber, silk), semisynthetic (viscose rayon, cellulose nitrate) and synthetic (nylon, polythene).",
+      "formula": "",
+      "steps": [
+       "Cellulose nitrate: made from cellulose: semisynthetic.",
+       "Terylene: man-made: synthetic.",
+       "Nylon 6: man-made: synthetic.",
+       "Silk: from silkworm: natural. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a natural polymer?",
+     "o": [
+      "Cellulose nitrate",
+      "Terylene",
+      "Teflon",
+      "Wool"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "By source: natural (cellulose, rubber, silk), semisynthetic (viscose rayon, cellulose nitrate) and synthetic (nylon, polythene).",
+      "formula": "",
+      "steps": [
+       "Teflon: man-made: synthetic.",
+       "Terylene: man-made: synthetic.",
+       "Cellulose nitrate: made from cellulose: semisynthetic.",
+       "Wool: from sheep: natural. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a semisynthetic polymer?",
+     "o": [
+      "Natural rubber",
+      "Cellulose acetate",
+      "Terylene",
+      "Nylon 6"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "By source: natural (cellulose, rubber, silk), semisynthetic (viscose rayon, cellulose nitrate) and synthetic (nylon, polythene).",
+      "formula": "",
+      "steps": [
+       "Terylene: man-made: synthetic.",
+       "Natural rubber: from latex: natural.",
+       "Nylon 6: man-made: synthetic.",
+       "Cellulose acetate: made from cellulose: semisynthetic. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a semisynthetic polymer?",
+     "o": [
+      "Cellulose",
+      "Natural rubber",
+      "Cellulose nitrate",
+      "Terylene"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "By source: natural (cellulose, rubber, silk), semisynthetic (viscose rayon, cellulose nitrate) and synthetic (nylon, polythene).",
+      "formula": "",
+      "steps": [
+       "Terylene: man-made: synthetic.",
+       "Natural rubber: from latex: natural.",
+       "Cellulose: from plants: natural.",
+       "Cellulose nitrate: made from cellulose: semisynthetic. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a synthetic polymer?",
+     "o": [
+      "Nylon 6",
+      "Viscose rayon",
+      "Cellulose nitrate",
+      "Starch"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "By source: natural (cellulose, rubber, silk), semisynthetic (viscose rayon, cellulose nitrate) and synthetic (nylon, polythene).",
+      "formula": "",
+      "steps": [
+       "Viscose rayon: made from cellulose: semisynthetic.",
+       "Cellulose nitrate: made from cellulose: semisynthetic.",
+       "Starch: from plants: natural.",
+       "Nylon 6: man-made: synthetic. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a synthetic polymer?",
+     "o": [
+      "Cellulose nitrate",
+      "Polythene",
+      "Cellulose",
+      "Viscose rayon"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "By source: natural (cellulose, rubber, silk), semisynthetic (viscose rayon, cellulose nitrate) and synthetic (nylon, polythene).",
+      "formula": "",
+      "steps": [
+       "Cellulose: from plants: natural.",
+       "Viscose rayon: made from cellulose: semisynthetic.",
+       "Cellulose nitrate: made from cellulose: semisynthetic.",
+       "Polythene: man-made: synthetic. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2026 · 14 May (E)",
+     "q": "Which of the following is NOT a semisynthetic polymer?",
+     "o": [
+      "Natural rubber",
+      "Viscose rayon",
+      "Cellulose acetate",
+      "Cellulose nitrate"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "By source: natural (cellulose, rubber, silk), semisynthetic (viscose rayon, cellulose nitrate) and synthetic (nylon, polythene).",
+      "formula": "",
+      "steps": [
+       "Viscose rayon: made from cellulose: semisynthetic.",
+       "Cellulose nitrate: made from cellulose: semisynthetic.",
+       "Cellulose acetate: made from cellulose: semisynthetic.",
+       "Natural rubber: from latex: natural. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2026 · 17 Apr (M)",
+     "q": "Which of the following is a homopolymer?",
+     "o": [
+      "Nylon 6,6",
+      "PHBV",
+      "Terylene",
+      "Teflon"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Homopolymer: one kind of monomer unit. Copolymer: two or more kinds.",
+      "formula": "",
+      "steps": [
+       "PHBV: two monomers.",
+       "Nylon 6,6: two monomers.",
+       "Terylene: two monomers.",
+       "Teflon: only tetrafluoroethene. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2026 · 17 Apr (M)",
+     "q": "Which of the following is a homopolymer?",
+     "o": [
+      "Terylene",
+      "Buna-N",
+      "PVC",
+      "PHBV"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Homopolymer: one kind of monomer unit. Copolymer: two or more kinds.",
+      "formula": "",
+      "steps": [
+       "PHBV: two monomers.",
+       "Terylene: two monomers.",
+       "Buna-N: two monomers.",
+       "PVC: only vinyl chloride. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2025 · 21 Apr (E)",
+     "q": "Which of the following is a copolymer?",
+     "o": [
+      "Polythene",
+      "Nylon 6",
+      "Nylon 6,6",
+      "Teflon"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Homopolymer: one kind of monomer unit. Copolymer: two or more kinds.",
+      "formula": "",
+      "steps": [
+       "Nylon 6: only caprolactam.",
+       "Polythene: only ethene.",
+       "Teflon: only tetrafluoroethene.",
+       "Nylon 6,6: two monomers. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2025 · 21 Apr (E)",
+     "q": "Which of the following is a copolymer?",
+     "o": [
+      "Teflon",
+      "PHBV",
+      "PVC",
+      "Neoprene"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Homopolymer: one kind of monomer unit. Copolymer: two or more kinds.",
+      "formula": "",
+      "steps": [
+       "Teflon: only tetrafluoroethene.",
+       "Neoprene: only chloroprene.",
+       "PVC: only vinyl chloride.",
+       "PHBV: two monomers. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2025 · 05 May (E)",
+     "q": "Which of the following is a cross-linked polymer?",
+     "o": [
+      "High density polythene",
+      "Nylon 6,6",
+      "Low density polythene",
+      "Melamine-formaldehyde"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "By structure: linear chains pack closely (HDPE), branched chains pack poorly (LDPE), cross-linked chains form a hard network (Bakelite).",
+      "formula": "",
+      "steps": [
+       "Low density polythene: chains with branches.",
+       "Nylon 6,6: straight chains.",
+       "High density polythene: straight chains.",
+       "Melamine-formaldehyde: chains joined in a 3-D network. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2026 · 14 May (M)",
+     "q": "Which polymer has no cross-links between its chains?",
+     "o": [
+      "Vulcanised rubber",
+      "Bakelite",
+      "Nylon 6,6",
+      "Melamine-formaldehyde"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "By structure: linear chains pack closely (HDPE), branched chains pack poorly (LDPE), cross-linked chains form a hard network (Bakelite).",
+      "formula": "",
+      "steps": [
+       "Bakelite: chains joined in a 3-D network.",
+       "Vulcanised rubber: sulphur cross-links.",
+       "Melamine-formaldehyde: chains joined in a 3-D network.",
+       "Nylon 6,6: straight chains. This is the answer."
       ],
       "trap": ""
      }
@@ -161,15 +1164,232 @@
    "tip": "To find the monomer of an addition polymer take two chain carbons and put a double bond between them.",
    "qs": [
     {
-     "tag": "Practice (CET pattern)",
+     "tag": "MHT-CET 2026 · 11 Apr (E)",
      "q": "The monomer of Teflon is",
      "o": [
+      "3-hydroxybutanoic acid and 3-hydroxypentanoic acid",
       "vinyl chloride",
-      "chlorotrifluoroethene",
-      "acrylonitrile",
+      "ethylene glycol and terephthalic acid",
       "tetrafluoroethene"
      ],
      "a": 3,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "Teflon: $\\ce{CF2=CF2}$.",
+       "So the answer is tetrafluoroethene."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (E) | MHT-CET 2026 · 13 Apr (M) | MHT-CET 2025 · 20 Apr (E)",
+     "q": "The monomer of Polyacrylonitrile (Orlon) is",
+     "o": [
+      "ethylene glycol and terephthalic acid",
+      "vinyl chloride",
+      "acrylonitrile",
+      "3-hydroxybutanoic acid and 3-hydroxypentanoic acid"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "Polyacrylonitrile (Orlon): $\\ce{CH2=CH-CN}$.",
+       "So the answer is acrylonitrile."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (M) | MHT-CET 2026 · 14 May (E) | MHT-CET 2025 · 20 Apr (E)",
+     "q": "The monomer of Polyacrylonitrile (Orlon) is",
+     "o": [
+      "ethylene glycol and terephthalic acid",
+      "3-hydroxybutanoic acid and 3-hydroxypentanoic acid",
+      "vinyl chloride",
+      "acrylonitrile"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "Polyacrylonitrile (Orlon): $\\ce{CH2=CH-CN}$.",
+       "So the answer is acrylonitrile."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (M) | MHT-CET 2025 · 22 Apr (M)",
+     "q": "The monomer of Natural rubber is",
+     "o": [
+      "isoprene",
+      "acrylonitrile",
+      "ethylene glycol and terephthalic acid",
+      "3-hydroxybutanoic acid and 3-hydroxypentanoic acid"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "Natural rubber: 2-methylbuta-1,3-diene.",
+       "So the answer is isoprene."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (E)",
+     "q": "The monomer(s) of Buna-S are",
+     "o": [
+      "urea and formaldehyde",
+      "styrene",
+      "3-hydroxybutanoic acid and 3-hydroxypentanoic acid",
+      "buta-1,3-diene and styrene"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "Buna-S: Bu = butadiene, S = styrene.",
+       "So the answer is buta-1,3-diene and styrene."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (E)",
+     "q": "Which catalyst is used to make high density polythene?",
+     "o": [
+      "Finely divided nickel",
+      "Ziegler–Natta catalyst",
+      "Benzoyl peroxide",
+      "Zinc oxide"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Addition polymers form when monomers with C=C join without losing any molecule. The polymer has the same empirical formula as the monomer.",
+      "formula": "",
+      "steps": [
+       "$\\ce{TiCl4}$ with $\\ce{Al(C2H5)3}$ gives straight chains that pack closely."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E)",
+     "q": "Which polymer is fully fluorinated?",
+     "o": [
+      "PVC",
+      "Orlon",
+      "Neoprene",
+      "Teflon"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "(–$\\ce{CF2}$–$\\ce{CF2}$–)ₙ has only C and F."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (E) | MHT-CET 2026 · 14 May (E) | MHT-CET 2026 · 13 Apr (M)",
+     "q": "The monomer of Polyacrylonitrile (Orlon) is",
+     "o": [
+      "acrylonitrile",
+      "ethylene glycol and terephthalic acid",
+      "3-hydroxybutanoic acid and 3-hydroxypentanoic acid",
+      "vinyl chloride"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "Polyacrylonitrile (Orlon): $\\ce{CH2=CH-CN}$.",
+       "So the answer is acrylonitrile."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (E)",
+     "q": "The monomer of Neoprene is",
+     "o": [
+      "chloroprene",
+      "acrylonitrile",
+      "ethylene glycol and terephthalic acid",
+      "3-hydroxybutanoic acid and 3-hydroxypentanoic acid"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "Neoprene: 2-chlorobuta-1,3-diene.",
+       "So the answer is chloroprene."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (M) | MHT-CET 2026 · 19 May (M)",
+     "q": "The monomer of Natural rubber is",
+     "o": [
+      "acrylonitrile",
+      "3-hydroxybutanoic acid and 3-hydroxypentanoic acid",
+      "isoprene",
+      "ethylene glycol and terephthalic acid"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "Natural rubber: 2-methylbuta-1,3-diene.",
+       "So the answer is isoprene."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "The compound used as a free radical initiator is",
+     "o": [
+      "zinc oxide",
+      "sulphur",
+      "sodium chloride",
+      "benzoyl peroxide"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Addition polymers form when monomers with C=C join without losing any molecule. The polymer has the same empirical formula as the monomer.",
+      "formula": "",
+      "steps": [
+       "The weak O–O bond breaks on heating and gives free radicals."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2026 · 11 Apr (E)",
+     "q": "The monomer of Teflon is",
+     "o": [
+      "tetrafluoroethene",
+      "vinyl chloride",
+      "acrylonitrile",
+      "chlorotrifluoroethene"
+     ],
+     "a": 0,
      "exp": {
       "concept": "Addition polymers form when monomers with C=C join without losing any molecule. The polymer has the same empirical formula as the monomer.",
       "formula": "",
@@ -186,8 +1406,8 @@
      "o": [
       "conc. $\\ce{H2SO4}$",
       "Ziegler–Natta catalyst",
-      "benzoyl peroxide only",
-      "traces of oxygen at high pressure"
+      "traces of oxygen at high pressure",
+      "benzoyl peroxide only"
      ],
      "a": 1,
      "exp": {
@@ -204,18 +1424,98 @@
      "tag": "Practice (CET pattern)",
      "q": "Polyacrylonitrile (PAN) is used as a substitute for",
      "o": [
+      "glass",
       "rubber",
       "cotton",
-      "wool",
-      "glass"
+      "wool"
      ],
-     "a": 2,
+     "a": 3,
      "exp": {
       "concept": "Learn each polymer with its monomer and use.",
       "formula": "",
       "steps": [
        "PAN, known as Orlon or Acrilan, is made from $\\ce{CH2=CH-CN}$.",
        "Its fibres are soft and warm, so it replaces wool in blankets and sweaters."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The monomer of Polythene is",
+     "o": [
+      "vinyl chloride",
+      "ethylene glycol and terephthalic acid",
+      "ethene",
+      "3-hydroxybutanoic acid and 3-hydroxypentanoic acid"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "Polythene: many ethene units add.",
+       "So the answer is ethene."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The monomer of PVC is",
+     "o": [
+      "3-hydroxybutanoic acid and 3-hydroxypentanoic acid",
+      "acrylonitrile",
+      "ethylene glycol and terephthalic acid",
+      "vinyl chloride"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "PVC: $\\ce{CH2=CH-Cl}$.",
+       "So the answer is vinyl chloride."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The monomer of Polystyrene is",
+     "o": [
+      "3-hydroxybutanoic acid and 3-hydroxypentanoic acid",
+      "styrene",
+      "ethylene glycol and terephthalic acid",
+      "acrylonitrile"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "Polystyrene: $\\ce{C6H5-CH=CH2}$.",
+       "So the answer is styrene."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The monomer(s) of Buna-N are",
+     "o": [
+      "3-hydroxybutanoic acid and 3-hydroxypentanoic acid",
+      "buta-1,3-diene and acrylonitrile",
+      "urea and formaldehyde",
+      "styrene"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "Buna-N: Bu = butadiene, N = nitrile.",
+       "So the answer is buta-1,3-diene and acrylonitrile."
       ],
       "trap": ""
      }
@@ -240,6 +1540,412 @@
    "tip": "The numbers in nylon count carbons: 6,6 = 6 C from the diamine and 6 C from the acid. Nylon 6 = one monomer with 6 C.",
    "qs": [
     {
+     "tag": "MHT-CET 2026 · 11 Apr (M) | MHT-CET 2025 · 26 Apr (E)",
+     "q": "The monomer(s) of Terylene (dacron) are",
+     "o": [
+      "urea and formaldehyde",
+      "3-hydroxybutanoic acid and 3-hydroxypentanoic acid",
+      "styrene",
+      "ethylene glycol and terephthalic acid"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "Terylene (dacron): forms ester links.",
+       "So the answer is ethylene glycol and terephthalic acid."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (M) | MHT-CET 2025 · 20 Apr (M)",
+     "q": "The monomer(s) of Glyptal are",
+     "o": [
+      "3-hydroxybutanoic acid and 3-hydroxypentanoic acid",
+      "urea and formaldehyde",
+      "styrene",
+      "ethylene glycol and phthalic acid"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "Glyptal: forms ester links.",
+       "So the answer is ethylene glycol and phthalic acid."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (M) | MHT-CET 2026 · 15 May (E) | MHT-CET 2025 · 23 Apr (M)",
+     "q": "The monomer(s) of PHBV are",
+     "o": [
+      "styrene",
+      "3-hydroxybutanoic acid and 3-hydroxypentanoic acid",
+      "urea and formaldehyde",
+      "phenol and formaldehyde"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "PHBV: a biodegradable polyester.",
+       "So the answer is 3-hydroxybutanoic acid and 3-hydroxypentanoic acid."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (E) | MHT-CET 2026 · 15 May (M) | MHT-CET 2025 · 23 Apr (M)",
+     "q": "The monomer(s) of PHBV are",
+     "o": [
+      "phenol and formaldehyde",
+      "styrene",
+      "urea and formaldehyde",
+      "3-hydroxybutanoic acid and 3-hydroxypentanoic acid"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "PHBV: a biodegradable polyester.",
+       "So the answer is 3-hydroxybutanoic acid and 3-hydroxypentanoic acid."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (M) | MHT-CET 2025 · 23 Apr (E)",
+     "q": "Which polymer contains ester linkages?",
+     "o": [
+      "Teflon",
+      "Polystyrene",
+      "PHBV",
+      "Neoprene"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Condensation polymers form when monomers with two functional groups join and lose small molecules such as water.",
+      "formula": "",
+      "steps": [
+       "Neoprene: only C–C links.",
+       "Teflon: only C–C links.",
+       "Polystyrene: only C–C links.",
+       "PHBV: ester links. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (E)",
+     "q": "Which of the following is NOT a polyester?",
+     "o": [
+      "Terylene",
+      "Bakelite",
+      "Glyptal",
+      "PHBV"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Condensation polymers form when monomers with two functional groups join and lose small molecules such as water.",
+      "formula": "",
+      "steps": [
+       "Glyptal: ester links.",
+       "PHBV: ester links.",
+       "Terylene: ester links.",
+       "Bakelite: only $\\ce{CH2}$ bridges between rings. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "The polymer obtained by heating nylon salt is",
+     "o": [
+      "nylon 2-nylon 6",
+      "nylon 6",
+      "nylon 6,6",
+      "terylene"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Condensation polymers form when monomers with two functional groups join and lose small molecules such as water.",
+      "formula": "",
+      "steps": [
+       "Nylon salt = salt of hexamethylenediamine and adipic acid.",
+       "At 553 K it loses water and gives nylon 6,6."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (M)",
+     "q": "Which polymer is made by ring-opening polymerisation?",
+     "o": [
+      "Terylene",
+      "Bakelite",
+      "Nylon 6",
+      "Nylon 6,6"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Condensation polymers form when monomers with two functional groups join and lose small molecules such as water.",
+      "formula": "",
+      "steps": [
+       "The ring of ε-caprolactam opens with a trace of water at 533 K."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M)",
+     "q": "Which polymer is a polyamide used for making fishing nets and ropes?",
+     "o": [
+      "Nylon 6,6",
+      "Bakelite",
+      "Teflon",
+      "Terylene"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "Hydrogen bonds between –CONH– groups make nylon strong."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (M)",
+     "q": "Which polymer is made from formaldehyde and urea?",
+     "o": [
+      "Melamine plastic",
+      "Urea-formaldehyde resin",
+      "Bakelite",
+      "Glyptal"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "Bakelite needs phenol, melamine plastic needs melamine."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M) | MHT-CET 2026 · 15 Apr (E)",
+     "q": "Phenol and formaldehyde give the thermosetting polymer",
+     "o": [
+      "terylene",
+      "melamine",
+      "glyptal",
+      "bakelite"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "Novolac forms first. More formaldehyde and heat give cross-linked bakelite."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (E) | MHT-CET 2026 · 12 May (M)",
+     "q": "Phenol and formaldehyde give the thermosetting polymer",
+     "o": [
+      "glyptal",
+      "bakelite",
+      "melamine",
+      "terylene"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "Novolac forms first. More formaldehyde and heat give cross-linked bakelite."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (E) | MHT-CET 2026 · 11 Apr (M)",
+     "q": "The monomer(s) of Terylene (dacron) are",
+     "o": [
+      "urea and formaldehyde",
+      "3-hydroxybutanoic acid and 3-hydroxypentanoic acid",
+      "styrene",
+      "ethylene glycol and terephthalic acid"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "Terylene (dacron): forms ester links.",
+       "So the answer is ethylene glycol and terephthalic acid."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (M) | MHT-CET 2026 · 20 Apr (M)",
+     "q": "The monomer(s) of Glyptal are",
+     "o": [
+      "styrene",
+      "ethylene glycol and phthalic acid",
+      "3-hydroxybutanoic acid and 3-hydroxypentanoic acid",
+      "urea and formaldehyde"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "Glyptal: forms ester links.",
+       "So the answer is ethylene glycol and phthalic acid."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (M) | MHT-CET 2026 · 15 May (M) | MHT-CET 2026 · 15 May (E)",
+     "q": "The monomer(s) of PHBV are",
+     "o": [
+      "styrene",
+      "urea and formaldehyde",
+      "phenol and formaldehyde",
+      "3-hydroxybutanoic acid and 3-hydroxypentanoic acid"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "PHBV: a biodegradable polyester.",
+       "So the answer is 3-hydroxybutanoic acid and 3-hydroxypentanoic acid."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (E) | MHT-CET 2026 · 15 Apr (M)",
+     "q": "Which polymer contains ester linkages?",
+     "o": [
+      "Terylene",
+      "Polystyrene",
+      "Nylon 6",
+      "Teflon"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Condensation polymers form when monomers with two functional groups join and lose small molecules such as water.",
+      "formula": "",
+      "steps": [
+       "Teflon: only C–C links.",
+       "Nylon 6: amide links.",
+       "Polystyrene: only C–C links.",
+       "Terylene: ester links. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M) | MHT-CET 2025 · 22 Apr (E)",
+     "q": "Which polymer contains –CONH– linkages?",
+     "o": [
+      "Nylon 2-nylon 6",
+      "Neoprene",
+      "Terylene",
+      "Teflon"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Condensation polymers form when monomers with two functional groups join and lose small molecules such as water.",
+      "formula": "",
+      "steps": [
+       "Terylene: ester links.",
+       "Teflon: only C–C links.",
+       "Neoprene: only C–C links.",
+       "Nylon 2-nylon 6: amide links. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (E) | MHT-CET 2025 · 25 Apr (M)",
+     "q": "Which polymer contains –CONH– linkages?",
+     "o": [
+      "Nylon 6,6",
+      "Glyptal",
+      "Bakelite",
+      "Polystyrene"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Condensation polymers form when monomers with two functional groups join and lose small molecules such as water.",
+      "formula": "",
+      "steps": [
+       "Glyptal: ester links.",
+       "Bakelite: only $\\ce{CH2}$ bridges between rings.",
+       "Polystyrene: only C–C links.",
+       "Nylon 6,6: amide links. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (M)",
+     "q": "Which polymer contains neither –COO– nor –CONH– linkages?",
+     "o": [
+      "Nylon 6,6",
+      "Glyptal",
+      "Bakelite",
+      "Nylon 2-nylon 6"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Condensation polymers form when monomers with two functional groups join and lose small molecules such as water.",
+      "formula": "",
+      "steps": [
+       "Nylon 6,6: amide links.",
+       "Nylon 2-nylon 6: amide links.",
+       "Glyptal: ester links.",
+       "Bakelite: only $\\ce{CH2}$ bridges between rings. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (M)",
+     "q": "Nylon salt is formed from",
+     "o": [
+      "urea and formaldehyde",
+      "ethylene glycol and terephthalic acid",
+      "hexamethylenediamine and adipic acid",
+      "caprolactam and water"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Condensation polymers form when monomers with two functional groups join and lose small molecules such as water.",
+      "formula": "",
+      "steps": [
+       "A diamine and a dicarboxylic acid in equal moles form the salt."
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "MHT-CET 2025 · 25 Apr (M)",
      "q": "Identify polyamide polymer from following.",
      "o": [
@@ -263,12 +1969,12 @@
      "tag": "MHT-CET 2024 · 09 May (E)",
      "q": "Identify the polymer used to obtain LCD screen from following.",
      "o": [
-      "Perspex",
       "Polyacrylamide",
-      "Buna-N",
-      "Polycarbonate"
+      "Perspex",
+      "Polycarbonate",
+      "Buna-N"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "Learn each polymer with its monomer and use.",
       "formula": "",
@@ -283,12 +1989,12 @@
      "tag": "Practice (CET pattern)",
      "q": "Terylene is formed from",
      "o": [
-      "phenol and formaldehyde",
-      "ethylene glycol and phthalic acid",
       "adipic acid and hexamethylenediamine",
-      "ethylene glycol and terephthalic acid"
+      "ethylene glycol and phthalic acid",
+      "ethylene glycol and terephthalic acid",
+      "phenol and formaldehyde"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "Condensation polymers form when monomers with two functional groups join and lose small molecules such as water.",
       "formula": "",
@@ -303,12 +2009,12 @@
      "tag": "Practice (CET pattern)",
      "q": "The monomer of nylon 6 is",
      "o": [
-      "hexamethylenediamine",
-      "caprolactone",
       "adipic acid",
-      "ε-caprolactam"
+      "caprolactone",
+      "ε-caprolactam",
+      "hexamethylenediamine"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "Condensation polymers form when monomers with two functional groups join and lose small molecules such as water.",
       "formula": "",
@@ -323,12 +2029,12 @@
      "tag": "Practice (CET pattern)",
      "q": "Which pair of monomers gives Bakelite?",
      "o": [
-      "Urea and formaldehyde",
-      "Melamine and formaldehyde",
       "Phenol and formaldehyde",
+      "Melamine and formaldehyde",
+      "Urea and formaldehyde",
       "Phenol and acetaldehyde"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "Condensation polymers form when monomers with two functional groups join and lose small molecules such as water.",
       "formula": "",
@@ -341,12 +2047,242 @@
     },
     {
      "tag": "Practice (CET pattern)",
+     "q": "The monomer of Nylon 6 is",
+     "o": [
+      "ethylene glycol and terephthalic acid",
+      "acrylonitrile",
+      "3-hydroxybutanoic acid and 3-hydroxypentanoic acid",
+      "ε-caprolactam"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "Nylon 6: the ring opens and joins.",
+       "So the answer is ε-caprolactam."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The monomer(s) of Nylon 6,6 are",
+     "o": [
+      "styrene",
+      "urea and formaldehyde",
+      "hexamethylenediamine and adipic acid",
+      "3-hydroxybutanoic acid and 3-hydroxypentanoic acid"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "Nylon 6,6: 6 C in each monomer.",
+       "So the answer is hexamethylenediamine and adipic acid."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The monomer(s) of Bakelite are",
+     "o": [
+      "phenol and formaldehyde",
+      "3-hydroxybutanoic acid and 3-hydroxypentanoic acid",
+      "styrene",
+      "urea and formaldehyde"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "Bakelite: forms cross-links with $\\ce{CH2}$ bridges.",
+       "So the answer is phenol and formaldehyde."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The monomer(s) of Nylon 2-nylon 6 are",
+     "o": [
+      "glycine and ε-aminocaproic acid",
+      "phenol and formaldehyde",
+      "styrene",
+      "urea and formaldehyde"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "Nylon 2-nylon 6: 2 C and 6 C amino acids.",
+       "So the answer is glycine and ε-aminocaproic acid."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The monomer(s) of Melamine plastic are",
+     "o": [
+      "urea and formaldehyde",
+      "phenol and formaldehyde",
+      "melamine and formaldehyde",
+      "styrene"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "Melamine plastic: used in crockery.",
+       "So the answer is melamine and formaldehyde."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The monomer(s) of Urea-formaldehyde resin are",
+     "o": [
+      "phenol and formaldehyde",
+      "melamine and formaldehyde",
+      "urea and formaldehyde",
+      "styrene"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "Urea-formaldehyde resin: a thermosetting resin.",
+       "So the answer is urea and formaldehyde."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2026 · 15 Apr (M) | MHT-CET 2025 · 23 Apr (E)",
+     "q": "Which polymer contains ester linkages?",
+     "o": [
+      "Bakelite",
+      "Neoprene",
+      "Glyptal",
+      "Nylon 6,6"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Condensation polymers form when monomers with two functional groups join and lose small molecules such as water.",
+      "formula": "",
+      "steps": [
+       "Nylon 6,6: amide links.",
+       "Bakelite: only $\\ce{CH2}$ bridges between rings.",
+       "Neoprene: only C–C links.",
+       "Glyptal: ester links. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2025 · 25 Apr (M) | MHT-CET 2025 · 22 Apr (E)",
+     "q": "Which polymer contains –CONH– linkages?",
+     "o": [
+      "Polystyrene",
+      "Terylene",
+      "Bakelite",
+      "Nylon 6"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Condensation polymers form when monomers with two functional groups join and lose small molecules such as water.",
+      "formula": "",
+      "steps": [
+       "Bakelite: only $\\ce{CH2}$ bridges between rings.",
+       "Terylene: ester links.",
+       "Polystyrene: only C–C links.",
+       "Nylon 6: amide links. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2025 · 26 Apr (M)",
+     "q": "Which polymer contains neither –COO– nor –CONH– linkages?",
+     "o": [
+      "Terylene",
+      "Glyptal",
+      "PHBV",
+      "Polystyrene"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Condensation polymers form when monomers with two functional groups join and lose small molecules such as water.",
+      "formula": "",
+      "steps": [
+       "Glyptal: ester links.",
+       "PHBV: ester links.",
+       "Terylene: ester links.",
+       "Polystyrene: only C–C links. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2025 · 26 Apr (M)",
+     "q": "Which polymer contains neither –COO– nor –CONH– linkages?",
+     "o": [
+      "Nylon 6",
+      "Teflon",
+      "Terylene",
+      "Nylon 6,6"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Condensation polymers form when monomers with two functional groups join and lose small molecules such as water.",
+      "formula": "",
+      "steps": [
+       "Nylon 6,6: amide links.",
+       "Nylon 6: amide links.",
+       "Terylene: ester links.",
+       "Teflon: only C–C links. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2026 · 15 Apr (E)",
+     "q": "Which of the following is NOT a polyester?",
+     "o": [
+      "Terylene",
+      "Nylon 2-nylon 6",
+      "Glyptal",
+      "PHBV"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Condensation polymers form when monomers with two functional groups join and lose small molecules such as water.",
+      "formula": "",
+      "steps": [
+       "PHBV: ester links.",
+       "Glyptal: ester links.",
+       "Terylene: ester links.",
+       "Nylon 2-nylon 6: amide links. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
      "q": "The monomers of nylon-6,6 are",
      "o": [
-      "caprolactam",
+      "phenol and formaldehyde",
       "hexamethylenediamine and adipic acid",
-      "ethylene glycol and terephthalic acid",
-      "phenol and formaldehyde"
+      "caprolactam",
+      "ethylene glycol and terephthalic acid"
      ],
      "a": 1,
      "exp": {
@@ -382,15 +2318,253 @@
    "tip": "Buna-<b>S</b> has styrene, Buna-<b>N</b> has acrylo<b>n</b>itrile. “Bu” = butadiene, “na” = sodium catalyst.",
    "qs": [
     {
-     "tag": "MHT-CET 2026 · 13 May (E)",
-     "q": "Which of the following is a biodegradable polymer?",
+     "tag": "MHT-CET 2026 · 16 Apr (E)",
+     "q": "Teflon is used for making",
      "o": [
-      "Nylon 6,6",
-      "Both Nylon 6 and Nylon 6,6",
-      "Nylon 6",
-      "Viscose rayon"
+      "Oil seals",
+      "Raincoats",
+      "Non-stick cookware",
+      "Electric switches"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "It is inert and heat resistant.",
+       "So it is used for: non-stick cookware."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "Polycarbonate is used for making",
+     "o": [
+      "Conveyor belts and hoses",
+      "Electric switches",
+      "Helmets",
+      "Non-stick cookware"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "It is clear and very tough.",
+       "So it is used for: helmets."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M)",
+     "q": "PVC is used for making",
+     "o": [
+      "Raincoats",
+      "Substitute for wool",
+      "Disposable cups and thermocol",
+      "Terycot cloth"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "It is waterproof when plasticiser is added.",
+       "So it is used for: raincoats."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (E) | MHT-CET 2025 · 21 Apr (M)",
+     "q": "Polystyrene is used for making",
+     "o": [
+      "Squeeze bottles and wire insulation",
+      "Paints and lacquers",
+      "Buckets and water pipes",
+      "Disposable cups and thermocol"
      ],
      "a": 3,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "It is light and a good insulator.",
+       "So it is used for: disposable cups and thermocol."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M) | MHT-CET 2025 · 21 Apr (E)",
+     "q": "Glyptal is used for making",
+     "o": [
+      "Substitute for wool",
+      "Paints and lacquers",
+      "Conveyor belts and hoses",
+      "Non-stick cookware"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "It dissolves in solvents and leaves a hard film.",
+       "So it is used for: paints and lacquers."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E)",
+     "q": "High density polythene is used for making",
+     "o": [
+      "Shoe soles and tyres",
+      "Squeeze bottles and wire insulation",
+      "Terycot cloth",
+      "Buckets and water pipes"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "It is hard and strong.",
+       "So it is used for: buckets and water pipes."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E)",
+     "q": "Low density polythene is used for making",
+     "o": [
+      "Non-stick cookware",
+      "Squeeze bottles and wire insulation",
+      "Disposable cups and thermocol",
+      "Surgical sutures"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "It is flexible.",
+       "So it is used for: squeeze bottles and wire insulation."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (E)",
+     "q": "Which substance acts as an accelerator in vulcanisation?",
+     "o": [
+      "Benzoyl peroxide",
+      "Sulphur",
+      "Zinc oxide",
+      "Carbon black"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Natural rubber is cis-1,4-polyisoprene. Heating with sulphur (vulcanisation) makes cross-links, so it becomes stronger and more elastic.",
+      "formula": "",
+      "steps": [
+       "Sulphur makes the cross-links.",
+       "ZnO makes the process faster."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "The process in which rubber chains are cross-linked with sulphur is",
+     "o": [
+      "condensation",
+      "saponification",
+      "hydrogenation",
+      "vulcanisation"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Natural rubber is cis-1,4-polyisoprene. Heating with sulphur (vulcanisation) makes cross-links, so it becomes stronger and more elastic.",
+      "formula": "",
+      "steps": [
+       "Rubber is heated with sulphur; –S–S– bridges form."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (M)",
+     "q": "Vulcanisation of rubber improves its",
+     "o": [
+      "water absorption",
+      "stickiness",
+      "solubility in petrol",
+      "strength and elasticity"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Natural rubber is cis-1,4-polyisoprene. Heating with sulphur (vulcanisation) makes cross-links, so it becomes stronger and more elastic.",
+      "formula": "",
+      "steps": [
+       "Cross-links stop the chains from slipping.",
+       "Rubber becomes stronger, more elastic and less sticky."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (M)",
+     "q": "Natural rubber is",
+     "o": [
+      "cis-1,4-polybutadiene",
+      "cis-1,4-polyisoprene",
+      "trans-1,4-polyisoprene",
+      "polychloroprene"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Natural rubber is cis-1,4-polyisoprene. Heating with sulphur (vulcanisation) makes cross-links, so it becomes stronger and more elastic.",
+      "formula": "",
+      "steps": [
+       "The cis form is coiled, so it stretches.",
+       "The trans form is gutta-percha, which is hard."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "Acrylonitrile and buta-1,3-diene give",
+     "o": [
+      "Buna-N",
+      "Buna-S",
+      "Neoprene",
+      "Orlon"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "Bu = butadiene, Na = sodium, N = nitrile."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (E) | MHT-CET 2025 · 23 Apr (E)",
+     "q": "Which of the following is a biodegradable polymer?",
+     "o": [
+      "Nylon 6",
+      "Viscose rayon",
+      "Nylon 6,6",
+      "Both Nylon 6 and Nylon 6,6"
+     ],
+     "a": 1,
      "exp": {
       "concept": "Biodegradable polymers have links such as ester or amide that microorganisms can break.",
       "formula": "",
@@ -402,15 +2576,237 @@
      }
     },
     {
+     "tag": "MHT-CET 2025 · 21 Apr (M) | MHT-CET 2026 · 17 Apr (E)",
+     "q": "Polystyrene is used for making",
+     "o": [
+      "Disposable cups and thermocol",
+      "Buckets and water pipes",
+      "Squeeze bottles and wire insulation",
+      "Paints and lacquers"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "It is light and a good insulator.",
+       "So it is used for: disposable cups and thermocol."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (E) | MHT-CET 2026 · 13 May (M)",
+     "q": "Glyptal is used for making",
+     "o": [
+      "Non-stick cookware",
+      "Substitute for wool",
+      "Paints and lacquers",
+      "Conveyor belts and hoses"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "It dissolves in solvents and leaves a hard film.",
+       "So it is used for: paints and lacquers."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (M)",
+     "q": "Buna-S is used for making",
+     "o": [
+      "Oil seals",
+      "Shoe soles and tyres",
+      "Squeeze bottles and wire insulation",
+      "Non-stick cookware"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "It resists wear.",
+       "So it is used for: shoe soles and tyres."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (M)",
+     "q": "Buna-N is used for making",
+     "o": [
+      "Oil seals",
+      "Disposable cups and thermocol",
+      "Raincoats",
+      "Shoe soles and tyres"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "It resists oil and petrol.",
+       "So it is used for: oil seals."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (E)",
+     "q": "Polyacrylonitrile is used for making",
+     "o": [
+      "Surgical sutures",
+      "Substitute for wool",
+      "Terycot cloth",
+      "Raincoats"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "Its fibre is soft and warm.",
+       "So it is used for: substitute for wool."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M)",
+     "q": "Neoprene is used for making",
+     "o": [
+      "Electric switches",
+      "Buckets and water pipes",
+      "Conveyor belts and hoses",
+      "Shoe soles and tyres"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "It resists oil and heat.",
+       "So it is used for: conveyor belts and hoses."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (E)",
+     "q": "Polypropylene is used for making",
+     "o": [
+      "Paints and lacquers",
+      "Drinking straws and ropes",
+      "Terycot cloth",
+      "Buckets and water pipes"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "It is light and strong.",
+       "So it is used for: drinking straws and ropes."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 27 Apr (E) | MHT-CET 2025 · 26 Apr (E)",
+     "q": "Polyglycolic acid–polylactic acid is used for making",
+     "o": [
+      "Squeeze bottles and wire insulation",
+      "Electric switches",
+      "Substitute for wool",
+      "Surgical sutures"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "It breaks down in the body.",
+       "So it is used for: surgical sutures."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (E) | MHT-CET 2025 · 27 Apr (E)",
+     "q": "Polyglycolic acid–polylactic acid is used for making",
+     "o": [
+      "Squeeze bottles and wire insulation",
+      "Surgical sutures",
+      "Substitute for wool",
+      "Electric switches"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "It breaks down in the body.",
+       "So it is used for: surgical sutures."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (E)",
+     "q": "Terylene with cotton is used for making",
+     "o": [
+      "Surgical sutures",
+      "Terycot cloth",
+      "Drinking straws and ropes",
+      "Conveyor belts and hoses"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "It is crease resistant.",
+       "So it is used for: terycot cloth."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (E) | MHT-CET 2026 · 13 May (E)",
+     "q": "Which of the following is a biodegradable polymer?",
+     "o": [
+      "Polylactic acid",
+      "Teflon",
+      "PVC",
+      "Bakelite"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Biodegradable polymers have links such as ester or amide that microorganisms can break.",
+      "formula": "",
+      "steps": [
+       "PVC: C–C chain, not broken down.",
+       "Teflon: very inert.",
+       "Bakelite: cross-linked, not broken down.",
+       "Polylactic acid: broken down in the body. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
      "tag": "Practice (CET pattern)",
      "q": "The monomer of neoprene is",
      "o": [
-      "buta-1,3-diene",
       "2-methylbuta-1,3-diene",
       "vinyl chloride",
-      "2-chlorobuta-1,3-diene"
+      "2-chlorobuta-1,3-diene",
+      "buta-1,3-diene"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "Natural rubber is cis-1,4-polyisoprene. Heating with sulphur (vulcanisation) makes cross-links, so it becomes stronger and more elastic.",
       "formula": "",
@@ -427,10 +2823,10 @@
      "o": [
       "sodium",
       "phosphorus",
-      "carbon black only",
-      "sulphur"
+      "sulphur",
+      "carbon black only"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "Natural rubber is cis-1,4-polyisoprene. Heating with sulphur (vulcanisation) makes cross-links, so it becomes stronger and more elastic.",
       "formula": "",
@@ -465,12 +2861,12 @@
      "tag": "Practice (CET pattern)",
      "q": "Buna-N is a copolymer of buta-1,3-diene and",
      "o": [
-      "chloroprene",
       "acrylonitrile",
       "styrene",
+      "chloroprene",
       "isobutylene"
      ],
-     "a": 1,
+     "a": 0,
      "exp": {
       "concept": "Homopolymer: one kind of monomer unit. Copolymer: two or more kinds.",
       "formula": "",
@@ -485,12 +2881,12 @@
      "tag": "Practice (CET pattern)",
      "q": "A polymer sample has 10 chains of molar mass 10000 and 10 chains of molar mass 30000. Its number-average molar mass is",
      "o": [
-      "40000",
       "25000",
-      "15000",
-      "20000"
+      "20000",
+      "40000",
+      "15000"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "Average molar mass: number-average divides total mass by number of chains. Weight-average gives more importance to heavy chains, so $M_w\\ge M_n$.",
       "formula": "$M_n=\\dfrac{\\sum N_iM_i}{\\sum N_i}$",
@@ -504,14 +2900,56 @@
     },
     {
      "tag": "Practice (CET pattern)",
+     "q": "Bakelite is used for making",
+     "o": [
+      "Surgical sutures",
+      "Electric switches",
+      "Drinking straws and ropes",
+      "Disposable cups and thermocol"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Learn each polymer with three facts: monomer, type and use.",
+      "formula": "",
+      "steps": [
+       "It is hard and does not conduct.",
+       "So it is used for: electric switches."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern) | MHT-CET 2025 · 23 Apr (E) | MHT-CET 2026 · 13 May (E)",
+     "q": "Which of the following is a biodegradable polymer?",
+     "o": [
+      "Polystyrene",
+      "PHBV",
+      "PVC",
+      "Bakelite"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Biodegradable polymers have links such as ester or amide that microorganisms can break.",
+      "formula": "",
+      "steps": [
+       "PVC: C–C chain, not broken down.",
+       "Polystyrene: not broken down.",
+       "Bakelite: cross-linked, not broken down.",
+       "PHBV: broken down by bacteria. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
      "q": "Natural rubber is a polymer of",
      "o": [
-      "isoprene (cis-1,4)",
       "1,3-butadiene and styrene",
       "chloroprene",
-      "ethene"
+      "ethene",
+      "isoprene (cis-1,4)"
      ],
-     "a": 0,
+     "a": 3,
      "exp": {
       "concept": "Natural rubber is cis-1,4-polyisoprene. Heating with sulphur (vulcanisation) makes cross-links, so it becomes stronger and more elastic.",
       "formula": "",
@@ -525,12 +2963,12 @@
      "tag": "Practice (CET pattern)",
      "q": "Buna-S is a copolymer of",
      "o": [
-      "1,3-butadiene and styrene",
       "isoprene and styrene",
+      "1,3-butadiene and acrylonitrile",
       "chloroprene and styrene",
-      "1,3-butadiene and acrylonitrile"
+      "1,3-butadiene and styrene"
      ],
-     "a": 0,
+     "a": 3,
      "exp": {
       "concept": "Homopolymer: one kind of monomer unit. Copolymer: two or more kinds.",
       "formula": "",

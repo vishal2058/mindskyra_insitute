@@ -1,7 +1,7 @@
 {
  "chapter": "Elements of Groups 16, 17 and 18",
  "math": true,
- "total": 76,
+ "total": 163,
  "pyqs": 70,
  "topics": [
   {
@@ -301,6 +301,112 @@
       ],
       "trap": ""
      }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a chalcogen?",
+     "o": [
+      "Oxygen",
+      "Neon",
+      "Fluorine",
+      "Iodine"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Valence shell configuration: group 16 $ns^2np^4$ (needs 2 electrons), group 17 $ns^2np^5$ (needs 1), group 18 $ns^2np^6$ (full, He is $1s^2$).",
+      "formula": "",
+      "steps": [
+       "Neon: group 18.",
+       "Iodine: group 17.",
+       "Fluorine: group 17.",
+       "Oxygen: group 16. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a chalcogen?",
+     "o": [
+      "Neon",
+      "Tellurium",
+      "Argon",
+      "Bromine"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Valence shell configuration: group 16 $ns^2np^4$ (needs 2 electrons), group 17 $ns^2np^5$ (needs 1), group 18 $ns^2np^6$ (full, He is $1s^2$).",
+      "formula": "",
+      "steps": [
+       "Neon: group 18.",
+       "Bromine: group 17.",
+       "Argon: group 18.",
+       "Tellurium: group 16. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a chalcogen?",
+     "o": [
+      "Sulphur",
+      "Argon",
+      "Krypton",
+      "Radon"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Valence shell configuration: group 16 $ns^2np^4$ (needs 2 electrons), group 17 $ns^2np^5$ (needs 1), group 18 $ns^2np^6$ (full, He is $1s^2$).",
+      "formula": "",
+      "steps": [
+       "Krypton: group 18.",
+       "Radon: group 18.",
+       "Argon: group 18.",
+       "Sulphur: group 16. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The hydride of group 16 with the highest boiling point is",
+     "o": [
+      "$\\ce{H2Se}$",
+      "$\\ce{H2Te}$",
+      "$\\ce{H2S}$",
+      "$\\ce{H2O}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Trends in a group follow from atomic size and bond strength. Learn the exceptions separately.",
+      "formula": "",
+      "steps": [
+       "$\\ce{H2O}$ molecules form strong hydrogen bonds because O is small and highly electronegative.",
+       "So the answer is $\\ce{H2O}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The weakest acid among the hydrides of group 16 is",
+     "o": [
+      "$\\ce{H2Se}$",
+      "$\\ce{H2O}$",
+      "$\\ce{H2S}$",
+      "$\\ce{H2Te}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Trends in a group follow from atomic size and bond strength. Learn the exceptions separately.",
+      "formula": "",
+      "steps": [
+       "O–H is the strongest bond of the four, so $\\ce{H+}$ leaves least easily.",
+       "So the answer is $\\ce{H2O}$."
+      ],
+      "trap": ""
+     }
     }
    ]
   },
@@ -329,12 +435,12 @@
      "tag": "MHT-CET 2026 · 20 May (M)",
      "q": "The black mass of carbon left when concentrated $\\ce{H2SO4}$ dehydrates sugar is called",
      "o": [
-      "sugar charcoal",
       "coke",
+      "sugar charcoal",
       "graphite",
       "lampblack"
      ],
-     "a": 0,
+     "a": 1,
      "exp": {
       "concept": "$\\ce{SO2}$ is a reducing agent in moist conditions: sulphur goes from +4 to +6. Concentrated $\\ce{H2SO4}$ is a dehydrating and oxidising agent.",
       "formula": "",
@@ -349,12 +455,12 @@
      "tag": "MHT-CET 2026 · 13 Apr (M)",
      "q": "In the charring of sugar, concentrated $\\ce{H2SO4}$ acts as",
      "o": [
-      "an oxidising agent",
       "a dehydrating agent",
       "a catalyst",
+      "an oxidising agent",
       "a reducing agent"
      ],
-     "a": 1,
+     "a": 0,
      "exp": {
       "concept": "$\\ce{SO2}$ is a reducing agent in moist conditions: sulphur goes from +4 to +6. Concentrated $\\ce{H2SO4}$ is a dehydrating and oxidising agent.",
       "formula": "",
@@ -370,9 +476,9 @@
      "q": "The catalyst used for $\\ce{2SO2 + O2 <=> 2SO3}$ in the contact process is",
      "o": [
       "$\\ce{V2O5}$",
-      "Pt–Rh gauze",
+      "Ni",
       "Fe",
-      "Ni"
+      "Pt–Rh gauze"
      ],
      "a": 0,
      "exp": {
@@ -389,12 +495,12 @@
      "tag": "MHT-CET 2026 · 12 May (E)",
      "q": "The formula of peroxydisulphuric acid is",
      "o": [
-      "$\\ce{H2SO5}$",
-      "$\\ce{H2S2O3}$",
+      "$\\ce{H2S2O8}$",
       "$\\ce{H2S2O7}$",
-      "$\\ce{H2S2O8}$"
+      "$\\ce{H2SO5}$",
+      "$\\ce{H2S2O3}$"
      ],
-     "a": 3,
+     "a": 0,
      "exp": {
       "concept": "“Disulphuric” means two S atoms. “Peroxy” means an O–O link.",
       "formula": "",
@@ -409,12 +515,12 @@
      "tag": "MHT-CET 2026 · 13 Apr (E)",
      "q": "The O–O bond length in ozone is",
      "o": [
-      "121 pm",
-      "128 pm",
+      "110 pm",
       "148 pm",
-      "110 pm"
+      "128 pm",
+      "121 pm"
      ],
-     "a": 1,
+     "a": 2,
      "exp": {
       "concept": "Ozone is a resonance hybrid of two structures, so both its O–O bonds are equal and lie between a single and a double bond.",
       "formula": "",
@@ -429,12 +535,12 @@
      "tag": "MHT-CET 2026 · 18 Apr (E)",
      "q": "In which reaction does ozone act as a reducing agent?",
      "o": [
-      "$\\ce{PbS + 4O3 -> PbSO4 + 4O2}$",
       "$\\ce{H2O2 + O3 -> H2O + 2O2}$",
       "$\\ce{NO + O3 -> NO2 + O2}$",
+      "$\\ce{PbS + 4O3 -> PbSO4 + 4O2}$",
       "$\\ce{2KI + H2O + O3 -> 2KOH + I2 + O2}$"
      ],
-     "a": 1,
+     "a": 0,
      "exp": {
       "concept": "A reducing agent removes oxygen from the other substance (or gives electrons to it).",
       "formula": "",
@@ -450,9 +556,9 @@
      "q": "The molecular formula of oleum is",
      "o": [
       "$\\ce{H2S2O7}$",
-      "$\\ce{H2SO5}$",
+      "$\\ce{H2S2O3}$",
       "$\\ce{H2S2O8}$",
-      "$\\ce{H2S2O3}$"
+      "$\\ce{H2SO5}$"
      ],
      "a": 0,
      "exp": {
@@ -469,12 +575,12 @@
      "tag": "MHT-CET 2025 · 22 Apr (M)",
      "q": "In thiosulphuric acid, $\\ce{H2S2O3}$, the bonds between sulphur and oxygen are",
      "o": [
-      "two S–O single and one S=O double",
       "one S–O single and two S=O double",
       "three S=O double",
-      "three S–O single"
+      "three S–O single",
+      "two S–O single and one S=O double"
      ],
-     "a": 0,
+     "a": 3,
      "exp": {
       "concept": "“Thio” acid: one =O of the parent acid is replaced by =S.",
       "formula": "",
@@ -489,12 +595,12 @@
      "tag": "MHT-CET 2025 · 25 Apr (M)",
      "q": "Which statement about ozone is INCORRECT?",
      "o": [
-      "It is a linear molecule",
       "It is a powerful oxidising agent",
+      "It is a linear molecule",
       "Both its O–O bonds are equal",
       "It protects the earth from UV rays"
      ],
-     "a": 0,
+     "a": 1,
      "exp": {
       "concept": "Ozone is a resonance hybrid of two structures, so both its O–O bonds are equal and lie between a single and a double bond.",
       "formula": "",
@@ -509,12 +615,12 @@
      "tag": "MHT-CET 2025 · 19 Apr (E)",
      "q": "Which statement about $\\ce{O2}$ and $\\ce{O3}$ is correct?",
      "o": [
-      "Both are diamagnetic",
-      "$\\ce{O2}$ is diamagnetic and $\\ce{O3}$ is paramagnetic",
       "$\\ce{O2}$ is paramagnetic and $\\ce{O3}$ is diamagnetic",
-      "Both are paramagnetic"
+      "$\\ce{O2}$ is diamagnetic and $\\ce{O3}$ is paramagnetic",
+      "Both are paramagnetic",
+      "Both are diamagnetic"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "A molecule with unpaired electrons is paramagnetic. If all electrons are paired it is diamagnetic.",
       "formula": "",
@@ -529,12 +635,12 @@
      "tag": "MHT-CET 2022 · 11 Aug (M)",
      "q": "In the contact process, oleum is formed by",
      "o": [
-      "absorbing $\\ce{SO3}$ in 98% $\\ce{H2SO4}$",
       "burning sulphur in air",
+      "absorbing $\\ce{SO3}$ in 98% $\\ce{H2SO4}$",
       "dissolving $\\ce{SO3}$ in water",
       "oxidising $\\ce{SO2}$ with air"
      ],
-     "a": 0,
+     "a": 1,
      "exp": {
       "concept": "Oleum is formed when $\\ce{SO3}$ is absorbed in concentrated sulphuric acid.",
       "formula": "",
@@ -549,12 +655,12 @@
      "tag": "MHT-CET 2020 · 12 Oct (M)",
      "q": "Which oxoacid of sulphur contains an S=S linkage?",
      "o": [
-      "$\\ce{H2S2O3}$",
-      "$\\ce{H2S2O8}$",
+      "$\\ce{H2SO3}$",
       "$\\ce{H2S2O7}$",
-      "$\\ce{H2SO3}$"
+      "$\\ce{H2S2O3}$",
+      "$\\ce{H2S2O8}$"
      ],
-     "a": 0,
+     "a": 2,
      "exp": {
       "concept": "“Thio” acid: one =O of the parent acid is replaced by =S.",
       "formula": "",
@@ -569,12 +675,12 @@
      "tag": "MHT-CET 2020 · 20 Oct (M)",
      "q": "When $\\ce{SO2}$ is passed through acidified $\\ce{K2Cr2O7}$, the green product formed is",
      "o": [
-      "$\\ce{K2CrO4}$",
-      "$\\ce{CrO3}$",
+      "$\\ce{Cr2(SO4)3}$",
       "$\\ce{CrO2Cl2}$",
-      "$\\ce{Cr2(SO4)3}$"
+      "$\\ce{K2CrO4}$",
+      "$\\ce{CrO3}$"
      ],
-     "a": 3,
+     "a": 0,
      "exp": {
       "concept": "$\\ce{SO2}$ is a reducing agent in moist conditions: sulphur goes from +4 to +6. Concentrated $\\ce{H2SO4}$ is a dehydrating and oxidising agent.",
       "formula": "",
@@ -587,14 +693,334 @@
     },
     {
      "tag": "Practice (CET pattern)",
+     "q": "The oxidation state of sulphur in $\\ce{H2SO4}$ is",
+     "o": [
+      "+6",
+      "−2",
+      "0",
+      "+2"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
+      "formula": "",
+      "steps": [
+       "$2(+1)+x+4(-2)=0$",
+       "$x=+6$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The oxidation state of sulphur in $\\ce{H2SO3}$ is",
+     "o": [
+      "−2",
+      "+4",
+      "+1",
+      "0"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
+      "formula": "",
+      "steps": [
+       "$2(+1)+x+3(-2)=0$",
+       "$x=+4$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The oxidation state of sulphur in $\\ce{H2S}$ is",
+     "o": [
+      "+6",
+      "−2",
+      "+2",
+      "+1"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
+      "formula": "",
+      "steps": [
+       "$2(+1)+x=0$",
+       "$x=-2$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The oxidation state of sulphur in $\\ce{SF6}$ is",
+     "o": [
+      "+6",
+      "+2",
+      "+4",
+      "+1"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
+      "formula": "",
+      "steps": [
+       "$x+6(-1)=0$",
+       "$x=+6$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The oxidation state of sulphur in $\\ce{S2Cl2}$ is",
+     "o": [
+      "0",
+      "+2",
+      "+6",
+      "+1"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
+      "formula": "",
+      "steps": [
+       "$2x+2(-1)=0$",
+       "$x=+1$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The oxidation state of sulphur in $\\ce{S8}$ is",
+     "o": [
+      "+2",
+      "+1",
+      "+6",
+      "0"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
+      "formula": "",
+      "steps": [
+       "It is the free element.",
+       "So the oxidation state is 0."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The oxidation state of sulphur in $\\ce{H2S2O7}$ is",
+     "o": [
+      "+6",
+      "+4",
+      "0",
+      "−2"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
+      "formula": "",
+      "steps": [
+       "$2(+1)+2x+7(-2)=0$",
+       "$x=+6$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The oxidation state of sulphur in $\\ce{SO2}$ is",
+     "o": [
+      "+6",
+      "+4",
+      "−2",
+      "+2"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
+      "formula": "",
+      "steps": [
+       "$x+2(-2)=0$",
+       "$x=+4$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The oxidation state of sulphur in $\\ce{SCl2}$ is",
+     "o": [
+      "+1",
+      "+2",
+      "−2",
+      "+6"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
+      "formula": "",
+      "steps": [
+       "$x+2(-1)=0$",
+       "$x=+2$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The molecular formula of sulphurous acid is",
+     "o": [
+      "$\\ce{H2S2O7}$",
+      "$\\ce{H2S2O3}$",
+      "$\\ce{H2S2O8}$",
+      "$\\ce{H2SO3}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "The name of an oxoacid of sulphur shows its structure.",
+      "formula": "",
+      "steps": [
+       "Sulphurous acid is $\\ce{H2SO3}$.",
+       "“Thio” adds S, “peroxy” adds O–O and “pyro” joins two molecules with loss of water."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The molecular formula of sulphuric acid is",
+     "o": [
+      "$\\ce{H2S2O7}$",
+      "$\\ce{H2S2O8}$",
+      "$\\ce{H2SO4}$",
+      "$\\ce{H2SO5}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "The name of an oxoacid of sulphur shows its structure.",
+      "formula": "",
+      "steps": [
+       "Sulphuric acid is $\\ce{H2SO4}$.",
+       "“Thio” adds S, “peroxy” adds O–O and “pyro” joins two molecules with loss of water."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The molecular formula of thiosulphuric acid is",
+     "o": [
+      "$\\ce{H2SO3}$",
+      "$\\ce{H2SO4}$",
+      "$\\ce{H2S2O3}$",
+      "$\\ce{H2SO5}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "The name of an oxoacid of sulphur shows its structure.",
+      "formula": "",
+      "steps": [
+       "Thiosulphuric acid is $\\ce{H2S2O3}$.",
+       "“Thio” adds S, “peroxy” adds O–O and “pyro” joins two molecules with loss of water."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The molecular formula of pyrosulphuric acid is",
+     "o": [
+      "$\\ce{H2S2O8}$",
+      "$\\ce{H2SO5}$",
+      "$\\ce{H2S2O7}$",
+      "$\\ce{H2S2O3}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "The name of an oxoacid of sulphur shows its structure.",
+      "formula": "",
+      "steps": [
+       "Pyrosulphuric acid is $\\ce{H2S2O7}$.",
+       "“Thio” adds S, “peroxy” adds O–O and “pyro” joins two molecules with loss of water."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The molecular formula of peroxydisulphuric acid is",
+     "o": [
+      "$\\ce{H2S2O8}$",
+      "$\\ce{H2S2O7}$",
+      "$\\ce{H2SO3}$",
+      "$\\ce{H2SO5}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "The name of an oxoacid of sulphur shows its structure.",
+      "formula": "",
+      "steps": [
+       "Peroxydisulphuric acid is $\\ce{H2S2O8}$.",
+       "“Thio” adds S, “peroxy” adds O–O and “pyro” joins two molecules with loss of water."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The molecular formula of peroxymonosulphuric acid is",
+     "o": [
+      "$\\ce{H2SO5}$",
+      "$\\ce{H2SO4}$",
+      "$\\ce{H2S2O7}$",
+      "$\\ce{H2S2O8}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "The name of an oxoacid of sulphur shows its structure.",
+      "formula": "",
+      "steps": [
+       "Peroxymonosulphuric acid is $\\ce{H2SO5}$.",
+       "“Thio” adds S, “peroxy” adds O–O and “pyro” joins two molecules with loss of water."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The bond angle in ozone is",
+     "o": [
+      "180°",
+      "117°",
+      "90°",
+      "104.5°"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Trends in a group follow from atomic size and bond strength. Learn the exceptions separately.",
+      "formula": "",
+      "steps": [
+       "The lone pair on the central O bends the molecule to 117°.",
+       "So the answer is 117°."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
      "q": "The oxidation state of sulfur in peroxodisulfuric acid (H<sub>2</sub>S<sub>2</sub>O<sub>8</sub>) is",
      "o": [
       "+5",
-      "+6",
+      "+7",
       "+8",
-      "+7"
+      "+6"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
       "formula": "",
@@ -628,12 +1054,12 @@
      "tag": "MHT-CET 2026 · 14 May (E)",
      "q": "The correct order of bond dissociation enthalpy of halogens is",
      "o": [
-      "$\\ce{Cl2}$ > $\\ce{Br2}$ > $\\ce{F2}$ > $\\ce{I2}$",
-      "$\\ce{F2}$ > $\\ce{Cl2}$ > $\\ce{Br2}$ > $\\ce{I2}$",
       "$\\ce{I2}$ > $\\ce{Br2}$ > $\\ce{Cl2}$ > $\\ce{F2}$",
-      "$\\ce{Cl2}$ > $\\ce{F2}$ > $\\ce{Br2}$ > $\\ce{I2}$"
+      "$\\ce{Cl2}$ > $\\ce{F2}$ > $\\ce{Br2}$ > $\\ce{I2}$",
+      "$\\ce{F2}$ > $\\ce{Cl2}$ > $\\ce{Br2}$ > $\\ce{I2}$",
+      "$\\ce{Cl2}$ > $\\ce{Br2}$ > $\\ce{F2}$ > $\\ce{I2}$"
      ],
-     "a": 0,
+     "a": 3,
      "exp": {
       "concept": "Bond dissociation enthalpy normally falls down the group as atoms get bigger. $\\ce{F2}$ is an exception: its small atoms bring lone pairs very close and they repel.",
       "formula": "",
@@ -648,9 +1074,9 @@
      "tag": "MHT-CET 2026 · 15 May (M)",
      "q": "Which halogen molecule has the highest bond dissociation enthalpy?",
      "o": [
-      "$\\ce{I2}$",
-      "$\\ce{Cl2}$",
       "$\\ce{F2}$",
+      "$\\ce{Cl2}$",
+      "$\\ce{I2}$",
       "$\\ce{Br2}$"
      ],
      "a": 1,
@@ -689,9 +1115,9 @@
      "q": "Which element from following exhibits anomalous behavior with remaining three members?",
      "o": [
       "F",
-      "Cl",
+      "I",
       "Br",
-      "I"
+      "Cl"
      ],
      "a": 0,
      "exp": {
@@ -708,12 +1134,12 @@
      "tag": "MHT-CET 2025 · 05 May (E)",
      "q": "Which halogen always shows the oxidation state −1 in its compounds?",
      "o": [
-      "F",
       "I",
+      "Cl",
       "Br",
-      "Cl"
+      "F"
      ],
-     "a": 0,
+     "a": 3,
      "exp": {
       "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
       "formula": "",
@@ -728,9 +1154,9 @@
      "tag": "MHT-CET 2025 · 20 Apr (M)",
      "q": "Which statement about fluorine is FALSE?",
      "o": [
-      "Its hydride is a liquid because of hydrogen bonding",
-      "It forms several oxoacids",
       "It has no d orbitals in its valence shell",
+      "It forms several oxoacids",
+      "Its hydride is a liquid because of hydrogen bonding",
       "It has the highest electronegativity"
      ],
      "a": 1,
@@ -748,12 +1174,12 @@
      "tag": "MHT-CET 2024 · 02 May (M)",
      "q": "Which element has the outer electronic configuration $ns^2np^5$?",
      "o": [
-      "Phosphorus",
-      "Chlorine",
+      "Sulphur",
       "Argon",
-      "Sulphur"
+      "Phosphorus",
+      "Chlorine"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "Valence shell configuration: group 16 $ns^2np^4$ (needs 2 electrons), group 17 $ns^2np^5$ (needs 1), group 18 $ns^2np^6$ (full, He is $1s^2$).",
       "formula": "",
@@ -768,12 +1194,12 @@
      "tag": "MHT-CET 2023 · 14 May (E)",
      "q": "Which element is a liquid at room temperature?",
      "o": [
+      "Chlorine",
       "Bromine",
       "Fluorine",
-      "Iodine",
-      "Chlorine"
+      "Iodine"
      ],
-     "a": 0,
+     "a": 1,
      "exp": {
       "concept": "van der Waals forces increase with molecular size, so the halogens change from gas to liquid to solid down the group.",
       "formula": "",
@@ -787,12 +1213,12 @@
      "tag": "MHT-CET 2023 · 11 May (E)",
      "q": "Which of the following is the weakest acid?",
      "o": [
+      "HF",
       "HBr",
-      "HI",
       "HCl",
-      "HF"
+      "HI"
      ],
-     "a": 3,
+     "a": 0,
      "exp": {
       "concept": "Down the group the atom gets bigger, so the bond with hydrogen gets longer and weaker. A weaker bond means less thermal stability, more acidity and more reducing power.",
       "formula": "",
@@ -807,12 +1233,12 @@
      "tag": "MHT-CET 2022 · 07 Aug (M)",
      "q": "Which hydrogen halide is thermally the least stable?",
      "o": [
-      "HCl",
       "HBr",
       "HF",
-      "HI"
+      "HI",
+      "HCl"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "Down the group the atom gets bigger, so the bond with hydrogen gets longer and weaker. A weaker bond means less thermal stability, more acidity and more reducing power.",
       "formula": "",
@@ -827,12 +1253,12 @@
      "tag": "MHT-CET 2022 · 10 Aug (E)",
      "q": "The products of the reaction of chlorine with hot concentrated NaOH are",
      "o": [
+      "$\\ce{NaClO4}$ and $\\ce{H2O}$",
       "$\\ce{NaCl}$, $\\ce{NaClO3}$ and $\\ce{H2O}$",
       "NaCl, NaOCl and $\\ce{H2O}$",
-      "$\\ce{NaOCl}$ and $\\ce{H2}$",
-      "$\\ce{NaClO4}$ and $\\ce{H2O}$"
+      "$\\ce{NaOCl}$ and $\\ce{H2}$"
      ],
-     "a": 0,
+     "a": 1,
      "exp": {
       "concept": "Chlorine disproportionates in alkali: part of it is oxidised and part reduced. Cold dilute alkali gives hypochlorite, hot concentrated alkali gives chlorate.",
       "formula": "",
@@ -847,10 +1273,10 @@
      "tag": "MHT-CET 2021 · 21 Sep (E)",
      "q": "The average oxidation state of iodine in $\\ce{I3-}$ is",
      "o": [
-      "0",
+      "−3",
       "$-\\dfrac13$",
       "−1",
-      "−3"
+      "0"
      ],
      "a": 1,
      "exp": {
@@ -867,10 +1293,10 @@
      "tag": "MHT-CET 2020 · 14 Oct (M)",
      "q": "Which of the following halogens combine with dihydrogen at lowest temperature?",
      "o": [
-      "Iodine",
+      "Bromine",
       "Fluorine",
-      "Chlorine",
-      "Bromine"
+      "Iodine",
+      "Chlorine"
      ],
      "a": 1,
      "exp": {
@@ -885,14 +1311,280 @@
     },
     {
      "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a halogen?",
+     "o": [
+      "Polonium",
+      "Radon",
+      "Tellurium",
+      "Fluorine"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Valence shell configuration: group 16 $ns^2np^4$ (needs 2 electrons), group 17 $ns^2np^5$ (needs 1), group 18 $ns^2np^6$ (full, He is $1s^2$).",
+      "formula": "",
+      "steps": [
+       "Tellurium: group 16.",
+       "Radon: group 18.",
+       "Polonium: group 16.",
+       "Fluorine: group 17. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a halogen?",
+     "o": [
+      "Neon",
+      "Iodine",
+      "Krypton",
+      "Polonium"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Valence shell configuration: group 16 $ns^2np^4$ (needs 2 electrons), group 17 $ns^2np^5$ (needs 1), group 18 $ns^2np^6$ (full, He is $1s^2$).",
+      "formula": "",
+      "steps": [
+       "Krypton: group 18.",
+       "Polonium: group 16.",
+       "Neon: group 18.",
+       "Iodine: group 17. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a halogen?",
+     "o": [
+      "Argon",
+      "Sulphur",
+      "Bromine",
+      "Polonium"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Valence shell configuration: group 16 $ns^2np^4$ (needs 2 electrons), group 17 $ns^2np^5$ (needs 1), group 18 $ns^2np^6$ (full, He is $1s^2$).",
+      "formula": "",
+      "steps": [
+       "Sulphur: group 16.",
+       "Argon: group 18.",
+       "Polonium: group 16.",
+       "Bromine: group 17. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The products of the reaction “Chlorine + cold dilute NaOH” are",
+     "o": [
+      "$\\ce{NCl3 + HCl}$",
+      "$\\ce{NaCl + NaOCl + H2O}$",
+      "$\\ce{Ca(OCl)2 + CaCl2 + H2O}$",
+      "$\\ce{NaCl + NaClO3 + H2O}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "The products of chlorine depend on the temperature, the concentration and which reactant is in excess.",
+      "formula": "",
+      "steps": [
+       "$\\ce{2NaOH + Cl2 -> NaCl + NaOCl + H2O}$",
+       "Cl goes from 0 to −1 and +1."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The products of the reaction “Chlorine + hot concentrated NaOH” are",
+     "o": [
+      "$\\ce{Ca(OCl)2 + CaCl2 + H2O}$",
+      "$\\ce{NCl3 + HCl}$",
+      "$\\ce{NaCl + NaOCl + H2O}$",
+      "$\\ce{NaCl + NaClO3 + H2O}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "The products of chlorine depend on the temperature, the concentration and which reactant is in excess.",
+      "formula": "",
+      "steps": [
+       "$\\ce{6NaOH + 3Cl2 -> 5NaCl + NaClO3 + 3H2O}$",
+       "Cl goes from 0 to −1 and +5."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The products of the reaction “Chlorine + excess ammonia” are",
+     "o": [
+      "$\\ce{NH4Cl + N2}$",
+      "$\\ce{NaCl + NaClO3 + H2O}$",
+      "$\\ce{NCl3 + HCl}$",
+      "$\\ce{NaCl + NaOCl + H2O}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "The products of chlorine depend on the temperature, the concentration and which reactant is in excess.",
+      "formula": "",
+      "steps": [
+       "$\\ce{8NH3 + 3Cl2 -> 6NH4Cl + N2}$",
+       "Ammonia is in excess, so $\\ce{NH4Cl}$ forms."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The products of the reaction “Excess chlorine + ammonia” are",
+     "o": [
+      "$\\ce{NCl3 + HCl}$",
+      "$\\ce{NaCl + NaOCl + H2O}$",
+      "$\\ce{NaCl + NaClO3 + H2O}$",
+      "$\\ce{Ca(OCl)2 + CaCl2 + H2O}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "The products of chlorine depend on the temperature, the concentration and which reactant is in excess.",
+      "formula": "",
+      "steps": [
+       "$\\ce{NH3 + 3Cl2 -> NCl3 + 3HCl}$",
+       "$\\ce{NCl3}$ is explosive."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The products of the reaction “Chlorine + dry slaked lime” are",
+     "o": [
+      "$\\ce{NCl3 + HCl}$",
+      "$\\ce{NH4Cl + N2}$",
+      "$\\ce{Ca(OCl)2 + CaCl2 + H2O}$",
+      "$\\ce{NaCl + NaClO3 + H2O}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "The products of chlorine depend on the temperature, the concentration and which reactant is in excess.",
+      "formula": "",
+      "steps": [
+       "$\\ce{2Ca(OH)2 + 2Cl2 -> Ca(OCl)2 + CaCl2 + 2H2O}$",
+       "This gives bleaching powder."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The strongest oxidising agent among the halogens is",
+     "o": [
+      "$\\ce{Cl2}$",
+      "$\\ce{I2}$",
+      "$\\ce{F2}$",
+      "$\\ce{Br2}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Trends in a group follow from atomic size and bond strength. Learn the exceptions separately.",
+      "formula": "",
+      "steps": [
+       "The F–F bond is weak and $\\ce{F-}$ is strongly hydrated, so $\\ce{F2}$ accepts electrons most easily.",
+       "So the answer is $\\ce{F2}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The halogen with the most negative electron gain enthalpy is",
+     "o": [
+      "Chlorine",
+      "Iodine",
+      "Bromine",
+      "Fluorine"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Trends in a group follow from atomic size and bond strength. Learn the exceptions separately.",
+      "formula": "",
+      "steps": [
+       "Fluorine should be first, but its very small 2p shell repels the new electron. So chlorine is highest.",
+       "So the answer is Chlorine."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The strongest reducing agent among the hydrogen halides is",
+     "o": [
+      "HCl",
+      "HI",
+      "HF",
+      "HBr"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Trends in a group follow from atomic size and bond strength. Learn the exceptions separately.",
+      "formula": "",
+      "steps": [
+       "H–I is the weakest bond, so HI gives hydrogen most easily.",
+       "So the answer is HI."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The hydrogen halide with the highest thermal stability is",
+     "o": [
+      "HF",
+      "HBr",
+      "HI",
+      "HCl"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Trends in a group follow from atomic size and bond strength. Learn the exceptions separately.",
+      "formula": "",
+      "steps": [
+       "H–F is the shortest and strongest bond.",
+       "So the answer is HF."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The hydrogen halide that is a liquid near room temperature because of hydrogen bonds is",
+     "o": [
+      "HF",
+      "HCl",
+      "HI",
+      "HBr"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Trends in a group follow from atomic size and bond strength. Learn the exceptions separately.",
+      "formula": "",
+      "steps": [
+       "Only F is small and electronegative enough to form strong H-bonds. HF boils at 293 K.",
+       "So the answer is HF."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
      "q": "The strongest acid among the hydrogen halides is",
      "o": [
       "HCl",
       "HF",
-      "HBr",
-      "HI"
+      "HI",
+      "HBr"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "Down the group the atom gets bigger, so the bond with hydrogen gets longer and weaker. A weaker bond means less thermal stability, more acidity and more reducing power.",
       "formula": "",
@@ -906,12 +1598,12 @@
      "tag": "Practice (CET pattern)",
      "q": "The bleaching action of moist chlorine is due to",
      "o": [
-      "acidic nature of chlorine",
-      "reduction",
       "oxidation",
-      "hydrolysis of the dye"
+      "reduction",
+      "hydrolysis of the dye",
+      "acidic nature of chlorine"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "Moist chlorine gives nascent oxygen: $\\ce{Cl2 + H2O -> 2HCl + [O]}$. The nascent oxygen bleaches coloured matter.",
       "formula": "",
@@ -949,12 +1641,12 @@
      "tag": "MHT-CET 2026 · 15 May (E)",
      "q": "Which halogen never acts as the central atom in interhalogen compounds?",
      "o": [
-      "I",
-      "Cl",
       "F",
-      "Br"
+      "Br",
+      "Cl",
+      "I"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "Interhalogens are compounds of two halogens, XX′, XX′₃, XX′₅, XX′₇. The bigger, less electronegative halogen X is the central atom. Fluorine is the smallest and most electronegative, so it is never central.",
       "formula": "",
@@ -969,12 +1661,12 @@
      "tag": "MHT-CET 2026 · 13 May (M)",
      "q": "Which of the following is chlorous acid?",
      "o": [
-      "$\\ce{HClO3}$",
-      "HOCl",
       "$\\ce{HClO2}$",
+      "HOCl",
+      "$\\ce{HClO3}$",
       "$\\ce{HClO4}$"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "Names of oxoacids: hypo…ous (+1), …ous (+3), …ic (+5), per…ic (+7).",
       "formula": "",
@@ -989,12 +1681,12 @@
      "tag": "MHT-CET 2026 · 19 Apr (M)",
      "q": "In which oxoacid does chlorine show the +3 state?",
      "o": [
-      "$\\ce{HClO2}$",
       "$\\ce{HClO4}$",
       "HOCl",
-      "$\\ce{HClO3}$"
+      "$\\ce{HClO3}$",
+      "$\\ce{HClO2}$"
      ],
-     "a": 0,
+     "a": 3,
      "exp": {
       "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
       "formula": "$x=2n-1$ for $\\ce{HClO_n}$",
@@ -1008,12 +1700,12 @@
      "tag": "MHT-CET 2026 · 18 Apr (E)",
      "q": "The oxidation state of chlorine in its weakest oxoacid is",
      "o": [
-      "+1",
-      "+5",
       "+7",
-      "+3"
+      "+1",
+      "+3",
+      "+5"
      ],
-     "a": 0,
+     "a": 1,
      "exp": {
       "concept": "Acid strength of chlorine oxoacids rises with the oxidation state of Cl, that is, with the number of O atoms without H: HOCl < $\\ce{HClO2}$ < $\\ce{HClO3}$ < $\\ce{HClO4}$.",
       "formula": "",
@@ -1028,12 +1720,12 @@
      "tag": "MHT-CET 2026 · 13 Apr (M)",
      "q": "The decreasing order of oxidising power of perhalate ions is",
      "o": [
-      "$\\ce{ClO4-}$ > $\\ce{BrO4-}$ > $\\ce{IO4-}$",
       "$\\ce{BrO4-}$ > $\\ce{IO4-}$ > $\\ce{ClO4-}$",
       "$\\ce{BrO4-}$ > $\\ce{ClO4-}$ > $\\ce{IO4-}$",
+      "$\\ce{ClO4-}$ > $\\ce{BrO4-}$ > $\\ce{IO4-}$",
       "$\\ce{IO4-}$ > $\\ce{BrO4-}$ > $\\ce{ClO4-}$"
      ],
-     "a": 1,
+     "a": 0,
      "exp": {
       "concept": "Oxidising power is compared with standard reduction potentials. A higher value means a stronger oxidising agent.",
       "formula": "",
@@ -1048,12 +1740,12 @@
      "tag": "MHT-CET 2026 · 18 Apr (M)",
      "q": "Which of the following has a square pyramidal structure?",
      "o": [
-      "$\\ce{ClF3}$",
       "ICl",
       "$\\ce{IF7}$",
-      "$\\ce{BrF5}$"
+      "$\\ce{BrF5}$",
+      "$\\ce{ClF3}$"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "Shape = (bond pairs + lone pairs) arranged as far apart as possible (VSEPR). Count the valence electrons of the central atom, subtract those used in bonds, and the rest are lone pairs.",
       "formula": "",
@@ -1069,12 +1761,12 @@
      "tag": "MHT-CET 2026 · 11 Apr (M)",
      "q": "Which of the following is NOT a characteristic of interhalogen compounds?",
      "o": [
+      "They are paramagnetic",
       "They are more reactive than halogens (except $\\ce{F2}$)",
-      "They are strong oxidising agents",
       "They are covalent",
-      "They are paramagnetic"
+      "They are strong oxidising agents"
      ],
-     "a": 3,
+     "a": 0,
      "exp": {
       "concept": "Interhalogens are compounds of two halogens, XX′, XX′₃, XX′₅, XX′₇. The bigger, less electronegative halogen X is the central atom. Fluorine is the smallest and most electronegative, so it is never central.",
       "formula": "",
@@ -1089,12 +1781,12 @@
      "tag": "MHT-CET 2026 · 14 May (M)",
      "q": "Identify the halogen that forms only one type of oxoacid.",
      "o": [
-      "I",
-      "F",
       "Br",
-      "Cl"
+      "Cl",
+      "I",
+      "F"
      ],
-     "a": 1,
+     "a": 3,
      "exp": {
       "concept": "The first member of a group (O, F) behaves differently because of its small size, high electronegativity and absence of d orbitals.",
       "formula": "",
@@ -1110,11 +1802,11 @@
      "q": "The molecular formula of the halous acid of chlorine is",
      "o": [
       "$\\ce{HClO4}$",
+      "$\\ce{HClO3}$",
       "HOCl",
-      "$\\ce{HClO2}$",
-      "$\\ce{HClO3}$"
+      "$\\ce{HClO2}$"
      ],
-     "a": 2,
+     "a": 3,
      "exp": {
       "concept": "Names of oxoacids: hypo…ous (+1), …ous (+3), …ic (+5), per…ic (+7).",
       "formula": "",
@@ -1130,8 +1822,8 @@
      "q": "How many oxygen atoms are bonded to chlorine in its strongest oxoacid?",
      "o": [
       "4",
-      "1",
       "2",
+      "1",
       "3"
      ],
      "a": 0,
@@ -1149,12 +1841,12 @@
      "tag": "MHT-CET 2025 · 22 Apr (E)",
      "q": "Which halogen forms the maximum number of oxoacids?",
      "o": [
-      "I",
+      "Cl",
       "F",
       "Br",
-      "Cl"
+      "I"
      ],
-     "a": 3,
+     "a": 0,
      "exp": {
       "concept": "Acid strength of chlorine oxoacids rises with the oxidation state of Cl, that is, with the number of O atoms without H: HOCl < $\\ce{HClO2}$ < $\\ce{HClO3}$ < $\\ce{HClO4}$.",
       "formula": "",
@@ -1169,12 +1861,12 @@
      "tag": "MHT-CET 2025 · 25 Apr (M)",
      "q": "Which of the following oxoacids of fluorine exists?",
      "o": [
-      "$\\ce{HFO3}$",
       "HOF",
       "$\\ce{HFO4}$",
-      "$\\ce{HFO2}$"
+      "$\\ce{HFO2}$",
+      "$\\ce{HFO3}$"
      ],
-     "a": 1,
+     "a": 0,
      "exp": {
       "concept": "The first member of a group (O, F) behaves differently because of its small size, high electronegativity and absence of d orbitals.",
       "formula": "",
@@ -1189,12 +1881,12 @@
      "tag": "MHT-CET 2025 · 23 Apr (E)",
      "q": "Which interhalogen compound is a liquid at room temperature?",
      "o": [
-      "ClF",
       "$\\ce{ICl3}$",
+      "$\\ce{BrF3}$",
       "IBr",
-      "$\\ce{BrF3}$"
+      "ClF"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "The physical state of an interhalogen depends on its molar mass: light ones are gases, heavy ones are solids.",
       "formula": "",
@@ -1209,12 +1901,12 @@
      "tag": "MHT-CET 2024 · 02 May (E)",
      "q": "In which compound does chlorine show the +5 oxidation state?",
      "o": [
-      "$\\ce{KClO4}$",
       "$\\ce{KClO3}$",
       "$\\ce{NaClO2}$",
-      "NaOCl"
+      "NaOCl",
+      "$\\ce{KClO4}$"
      ],
-     "a": 1,
+     "a": 0,
      "exp": {
       "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
       "formula": "",
@@ -1229,12 +1921,12 @@
      "tag": "MHT-CET 2023 · 10 May (M)",
      "q": "Which of the following is the strongest oxoacid?",
      "o": [
-      "$\\ce{HClO4}$",
       "$\\ce{HClO2}$",
-      "HOCl",
-      "$\\ce{HClO3}$"
+      "$\\ce{HClO4}$",
+      "$\\ce{HClO3}$",
+      "HOCl"
      ],
-     "a": 0,
+     "a": 1,
      "exp": {
       "concept": "Acid strength of chlorine oxoacids rises with the oxidation state of Cl, that is, with the number of O atoms without H: HOCl < $\\ce{HClO2}$ < $\\ce{HClO3}$ < $\\ce{HClO4}$.",
       "formula": "",
@@ -1249,10 +1941,10 @@
      "tag": "MHT-CET 2021 · 24 Sep (E)",
      "q": "In which compound does chlorine show its highest oxidation state?",
      "o": [
-      "$\\ce{Cl2O}$",
       "$\\ce{ClO2}$",
+      "$\\ce{HClO3}$",
       "$\\ce{Cl2O7}$",
-      "$\\ce{HClO3}$"
+      "$\\ce{Cl2O}$"
      ],
      "a": 2,
      "exp": {
@@ -1271,8 +1963,8 @@
      "o": [
       "$\\ce{HClO2}$",
       "$\\ce{HClO4}$",
-      "HOCl",
-      "$\\ce{HClO3}$"
+      "$\\ce{HClO3}$",
+      "HOCl"
      ],
      "a": 1,
      "exp": {
@@ -1289,12 +1981,12 @@
      "tag": "MHT-CET 2020 · 15 Oct (M)",
      "q": "Which oxoacid of chlorine has no lone pair of electrons on the chlorine atom?",
      "o": [
-      "$\\ce{HClO3}$",
-      "$\\ce{HClO4}$",
+      "$\\ce{HClO2}$",
       "HOCl",
-      "$\\ce{HClO2}$"
+      "$\\ce{HClO4}$",
+      "$\\ce{HClO3}$"
      ],
-     "a": 1,
+     "a": 2,
      "exp": {
       "concept": "Shape = (bond pairs + lone pairs) arranged as far apart as possible (VSEPR). Count the valence electrons of the central atom, subtract those used in bonds, and the rest are lone pairs.",
       "formula": "",
@@ -1309,10 +2001,10 @@
      "tag": "MHT-CET 2020 · 12 Oct (E)",
      "q": "The number of lone pairs on chlorine in chlorous acid is",
      "o": [
-      "3",
-      "2",
       "0",
-      "1"
+      "2",
+      "1",
+      "3"
      ],
      "a": 1,
      "exp": {
@@ -1330,12 +2022,12 @@
      "tag": "MHT-CET 2020 · 16 Oct (M)",
      "q": "Which pair of halogens forms an interhalogen of the type XX′₇?",
      "o": [
-      "I and Cl",
-      "Cl and F",
       "Br and F",
-      "I and F"
+      "I and F",
+      "I and Cl",
+      "Cl and F"
      ],
-     "a": 3,
+     "a": 1,
      "exp": {
       "concept": "Interhalogens are compounds of two halogens, XX′, XX′₃, XX′₅, XX′₇. The bigger, less electronegative halogen X is the central atom. Fluorine is the smallest and most electronegative, so it is never central.",
       "formula": "",
@@ -1348,14 +2040,414 @@
     },
     {
      "tag": "Practice (CET pattern)",
-     "q": "The shape of ClF<sub>3</sub> is",
+     "q": "The oxidation state of chlorine in HOCl is",
      "o": [
-      "see-saw",
-      "T-shaped",
-      "trigonal pyramidal",
-      "trigonal planar"
+      "+4",
+      "−1",
+      "+5",
+      "+1"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
+      "formula": "",
+      "steps": [
+       "Take H or Na = +1, O = −2, F = −1.",
+       "The sum must be zero, so Cl = +1."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The oxidation state of chlorine in $\\ce{HClO2}$ is",
+     "o": [
+      "+7",
+      "+4",
+      "+1",
+      "+3"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
+      "formula": "",
+      "steps": [
+       "Take H or Na = +1, O = −2, F = −1.",
+       "The sum must be zero, so Cl = +3."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The oxidation state of chlorine in $\\ce{HClO3}$ is",
+     "o": [
+      "+1",
+      "−1",
+      "+3",
+      "+5"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
+      "formula": "",
+      "steps": [
+       "Take H or Na = +1, O = −2, F = −1.",
+       "The sum must be zero, so Cl = +5."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The oxidation state of chlorine in $\\ce{HClO4}$ is",
+     "o": [
+      "+7",
+      "−1",
+      "+3",
+      "+1"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
+      "formula": "",
+      "steps": [
+       "Take H or Na = +1, O = −2, F = −1.",
+       "The sum must be zero, so Cl = +7."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The oxidation state of chlorine in $\\ce{ClO2}$ is",
+     "o": [
+      "+1",
+      "+3",
+      "+4",
+      "−1"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
+      "formula": "",
+      "steps": [
+       "Take H or Na = +1, O = −2, F = −1.",
+       "The sum must be zero, so Cl = +4."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The oxidation state of chlorine in $\\ce{Cl2O}$ is",
+     "o": [
+      "+5",
+      "+4",
+      "−1",
+      "+1"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
+      "formula": "",
+      "steps": [
+       "Take H or Na = +1, O = −2, F = −1.",
+       "The sum must be zero, so Cl = +1."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The oxidation state of chlorine in $\\ce{Cl2O7}$ is",
+     "o": [
+      "−1",
+      "+3",
+      "+7",
+      "+4"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
+      "formula": "",
+      "steps": [
+       "Take H or Na = +1, O = −2, F = −1.",
+       "The sum must be zero, so Cl = +7."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The oxidation state of chlorine in $\\ce{ClF3}$ is",
+     "o": [
+      "+5",
+      "+7",
+      "+3",
+      "+1"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
+      "formula": "",
+      "steps": [
+       "Take H or Na = +1, O = −2, F = −1.",
+       "The sum must be zero, so Cl = +3."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The oxidation state of chlorine in HCl is",
+     "o": [
+      "+7",
+      "−1",
+      "+3",
+      "+5"
      ],
      "a": 1,
+     "exp": {
+      "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
+      "formula": "",
+      "steps": [
+       "Take H or Na = +1, O = −2, F = −1.",
+       "The sum must be zero, so Cl = −1."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The oxidation state of chlorine in $\\ce{NaClO3}$ is",
+     "o": [
+      "−1",
+      "+4",
+      "+1",
+      "+5"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
+      "formula": "",
+      "steps": [
+       "Take H or Na = +1, O = −2, F = −1.",
+       "The sum must be zero, so Cl = +5."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The oxidation state of chlorine in $\\ce{ClF5}$ is",
+     "o": [
+      "+3",
+      "+5",
+      "−1",
+      "+4"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
+      "formula": "",
+      "steps": [
+       "Take H or Na = +1, O = −2, F = −1.",
+       "The sum must be zero, so Cl = +5."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The shape of the interhalogen compound ClF is",
+     "o": [
+      "Pentagonal bipyramidal",
+      "Bent T-shape",
+      "Square pyramidal",
+      "Linear"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Shape = (bond pairs + lone pairs) arranged as far apart as possible (VSEPR). Count the valence electrons of the central atom, subtract those used in bonds, and the rest are lone pairs.",
+      "formula": "",
+      "steps": [
+       "1 bond pair and 3 lone pairs on Cl.",
+       "Two atoms always lie on a line."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The shape of the interhalogen compound $\\ce{BrF3}$ is",
+     "o": [
+      "Square pyramidal",
+      "Pentagonal bipyramidal",
+      "Linear",
+      "Bent T-shape"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Shape = (bond pairs + lone pairs) arranged as far apart as possible (VSEPR). Count the valence electrons of the central atom, subtract those used in bonds, and the rest are lone pairs.",
+      "formula": "",
+      "steps": [
+       "3 bond pairs + 2 lone pairs.",
+       "Lone pairs push the bonds into a bent T."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The shape of the interhalogen compound $\\ce{IF5}$ is",
+     "o": [
+      "Linear",
+      "Square pyramidal",
+      "Bent T-shape",
+      "Pentagonal bipyramidal"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Shape = (bond pairs + lone pairs) arranged as far apart as possible (VSEPR). Count the valence electrons of the central atom, subtract those used in bonds, and the rest are lone pairs.",
+      "formula": "",
+      "steps": [
+       "5 bond pairs + 1 lone pair.",
+       "One corner of the octahedron is a lone pair."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The shape of the interhalogen compound $\\ce{IF7}$ is",
+     "o": [
+      "Linear",
+      "Square pyramidal",
+      "Bent T-shape",
+      "Pentagonal bipyramidal"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Shape = (bond pairs + lone pairs) arranged as far apart as possible (VSEPR). Count the valence electrons of the central atom, subtract those used in bonds, and the rest are lone pairs.",
+      "formula": "",
+      "steps": [
+       "7 bond pairs, no lone pair.",
+       "5 in a plane, 1 above and 1 below."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The shape of the interhalogen compound $\\ce{ClF5}$ is",
+     "o": [
+      "Linear",
+      "Bent T-shape",
+      "Pentagonal bipyramidal",
+      "Square pyramidal"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Shape = (bond pairs + lone pairs) arranged as far apart as possible (VSEPR). Count the valence electrons of the central atom, subtract those used in bonds, and the rest are lone pairs.",
+      "formula": "",
+      "steps": [
+       "5 bond pairs + 1 lone pair.",
+       "One corner of the octahedron is a lone pair."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The formula of hypochlorous acid is",
+     "o": [
+      "$\\ce{HClO4}$",
+      "$\\ce{HClO3}$",
+      "HOCl",
+      "$\\ce{HClO2}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Names of oxoacids follow the oxidation state of the halogen.",
+      "formula": "",
+      "steps": [
+       "hypo…ous = +1, …ous = +3, …ic = +5, per…ic = +7.",
+       "So hypochlorous acid is HOCl."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The formula of chlorous acid is",
+     "o": [
+      "$\\ce{HClO2}$",
+      "$\\ce{HClO3}$",
+      "$\\ce{HClO4}$",
+      "HOCl"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Names of oxoacids follow the oxidation state of the halogen.",
+      "formula": "",
+      "steps": [
+       "hypo…ous = +1, …ous = +3, …ic = +5, per…ic = +7.",
+       "So chlorous acid is $\\ce{HClO2}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The formula of chloric acid is",
+     "o": [
+      "$\\ce{HClO4}$",
+      "$\\ce{HClO3}$",
+      "$\\ce{HClO2}$",
+      "HOCl"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Names of oxoacids follow the oxidation state of the halogen.",
+      "formula": "",
+      "steps": [
+       "hypo…ous = +1, …ous = +3, …ic = +5, per…ic = +7.",
+       "So chloric acid is $\\ce{HClO3}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The formula of perchloric acid is",
+     "o": [
+      "$\\ce{HClO3}$",
+      "$\\ce{HClO4}$",
+      "HOCl",
+      "$\\ce{HClO2}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Names of oxoacids follow the oxidation state of the halogen.",
+      "formula": "",
+      "steps": [
+       "hypo…ous = +1, …ous = +3, …ic = +5, per…ic = +7.",
+       "So perchloric acid is $\\ce{HClO4}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The shape of ClF<sub>3</sub> is",
+     "o": [
+      "T-shaped",
+      "trigonal pyramidal",
+      "trigonal planar",
+      "see-saw"
+     ],
+     "a": 0,
      "exp": {
       "concept": "Shape = (bond pairs + lone pairs) arranged as far apart as possible (VSEPR). Count the valence electrons of the central atom, subtract those used in bonds, and the rest are lone pairs.",
       "formula": "",
@@ -1397,10 +2489,10 @@
      "tag": "MHT-CET 2026 · 11 Apr (E)",
      "q": "The structures of $\\ce{XeF4}$, $\\ce{XeF6}$, $\\ce{XeOF4}$ and $\\ce{XeO3}$ are respectively",
      "o": [
-      "square planar, octahedral, trigonal bipyramidal, trigonal planar",
       "tetrahedral, octahedral, square pyramidal, planar",
+      "square pyramidal, distorted octahedral, square planar, trigonal pyramidal",
       "square planar, distorted octahedral, square pyramidal, trigonal pyramidal",
-      "square pyramidal, distorted octahedral, square planar, trigonal pyramidal"
+      "square planar, octahedral, trigonal bipyramidal, trigonal planar"
      ],
      "a": 2,
      "exp": {
@@ -1419,12 +2511,12 @@
      "tag": "MHT-CET 2026 · 14 May (E)",
      "q": "Which of the following inert gases is used in supersonic wind tunnels?",
      "o": [
-      "Neon",
       "Helium",
+      "Argon",
       "Xenon",
-      "Argon"
+      "Neon"
      ],
-     "a": 1,
+     "a": 0,
      "exp": {
       "concept": "Match the property with the use: He is light and has the lowest boiling point, Ne gives a red-orange glow, Ar is cheap and inert.",
       "formula": "",
@@ -1439,12 +2531,12 @@
      "tag": "MHT-CET 2026 · 17 Apr (E)",
      "q": "Which of the following noble gases exhibits higher oxidation states?",
      "o": [
-      "Kr",
       "Ne",
-      "Ar",
-      "Xe"
+      "Kr",
+      "Xe",
+      "Ar"
      ],
-     "a": 3,
+     "a": 2,
      "exp": {
       "concept": "Xenon is large, so its outer electrons are held loosely (low ionisation enthalpy). Only Xe forms many compounds, mainly with the most electronegative elements F and O.",
       "formula": "",
@@ -1459,12 +2551,12 @@
      "tag": "MHT-CET 2025 · 26 Apr (E)",
      "q": "The oxidation state of Xe in $\\ce{XeOF4}$ is",
      "o": [
-      "+6",
+      "+2",
       "+4",
       "+8",
-      "+2"
+      "+6"
      ],
-     "a": 0,
+     "a": 3,
      "exp": {
       "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
       "formula": "",
@@ -1479,12 +2571,12 @@
      "tag": "MHT-CET 2025 · 23 Apr (M)",
      "q": "Which of the following inert gases is used for magnetic resonance imaging?",
      "o": [
-      "He",
       "Ar",
+      "Ne",
       "Xe",
-      "Ne"
+      "He"
      ],
-     "a": 0,
+     "a": 3,
      "exp": {
       "concept": "Match the property with the use: He is light and has the lowest boiling point, Ne gives a red-orange glow, Ar is cheap and inert.",
       "formula": "",
@@ -1499,12 +2591,12 @@
      "tag": "MHT-CET 2022 · 08 Aug (M)",
      "q": "Which gases are used to fill electric bulbs?",
      "o": [
+      "Argon and nitrogen",
       "Neon and hydrogen",
       "Radon and nitrogen",
-      "Argon and nitrogen",
       "Helium and oxygen"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "Match the property with the use: He is light and has the lowest boiling point, Ne gives a red-orange glow, Ar is cheap and inert.",
       "formula": "",
@@ -1539,12 +2631,12 @@
      "tag": "MHT-CET 2021 · 21 Sep (E)",
      "q": "Which among the following noble gases reacts with fluorine to give crystalline fluorides?",
      "o": [
-      "Xe",
+      "Ne",
       "He",
       "Ar",
-      "Ne"
+      "Xe"
      ],
-     "a": 0,
+     "a": 3,
      "exp": {
       "concept": "Xenon is large, so its outer electrons are held loosely (low ionisation enthalpy). Only Xe forms many compounds, mainly with the most electronegative elements F and O.",
       "formula": "",
@@ -1559,12 +2651,12 @@
      "tag": "MHT-CET 2020 · 20 Oct (E)",
      "q": "Which inert gas is used for filling balloons?",
      "o": [
+      "Argon",
       "Krypton",
       "Helium",
-      "Argon",
       "Neon"
      ],
-     "a": 1,
+     "a": 2,
      "exp": {
       "concept": "Match the property with the use: He is light and has the lowest boiling point, Ne gives a red-orange glow, Ar is cheap and inert.",
       "formula": "",
@@ -1596,14 +2688,680 @@
     },
     {
      "tag": "Practice (CET pattern)",
-     "q": "The shape of XeF<sub>4</sub> is",
+     "q": "The oxidation state of xenon in $\\ce{XeF2}$ is",
      "o": [
-      "square planar",
-      "tetrahedral",
-      "see-saw",
-      "octahedral"
+      "+8",
+      "+6",
+      "+2",
+      "+4"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
+      "formula": "",
+      "steps": [
+       "$x+2(-1)=0$",
+       "$x=+2$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The oxidation state of xenon in $\\ce{XeF4}$ is",
+     "o": [
+      "+6",
+      "+8",
+      "+2",
+      "+4"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
+      "formula": "",
+      "steps": [
+       "$x+4(-1)=0$",
+       "$x=+4$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The oxidation state of xenon in $\\ce{XeF6}$ is",
+     "o": [
+      "+6",
+      "+2",
+      "+8",
+      "+4"
      ],
      "a": 0,
+     "exp": {
+      "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
+      "formula": "",
+      "steps": [
+       "$x+6(-1)=0$",
+       "$x=+6$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The oxidation state of xenon in $\\ce{XeO3}$ is",
+     "o": [
+      "+2",
+      "+4",
+      "+6",
+      "+8"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
+      "formula": "",
+      "steps": [
+       "$x+3(-2)=0$",
+       "$x=+6$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The oxidation state of xenon in $\\ce{XeO4}$ is",
+     "o": [
+      "+8",
+      "+6",
+      "+2",
+      "+4"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
+      "formula": "",
+      "steps": [
+       "$x+4(-2)=0$",
+       "$x=+8$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The oxidation state of xenon in $\\ce{XeO2F2}$ is",
+     "o": [
+      "+4",
+      "+8",
+      "+2",
+      "+6"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
+      "formula": "",
+      "steps": [
+       "$x+2(-2)+2(-1)=0$",
+       "$x=+6$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The oxidation state of xenon in $\\ce{XeOF2}$ is",
+     "o": [
+      "+2",
+      "+6",
+      "+4",
+      "+8"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Oxidation state: H = +1, O = −2 (except in peroxides and with F), F = −1. The sum equals the charge on the species.",
+      "formula": "",
+      "steps": [
+       "$x+(-2)+2(-1)=0$",
+       "$x=+4$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The shape of $\\ce{XeF2}$ is",
+     "o": [
+      "Square planar",
+      "Trigonal pyramidal",
+      "Linear",
+      "Square pyramidal"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Shape = (bond pairs + lone pairs) arranged as far apart as possible (VSEPR). Count the valence electrons of the central atom, subtract those used in bonds, and the rest are lone pairs.",
+      "formula": "",
+      "steps": [
+       "2 bond pairs + 3 lone pairs.",
+       "The three lone pairs take the middle positions, so F–Xe–F is a straight line."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The shape of $\\ce{XeF4}$ is",
+     "o": [
+      "Square planar",
+      "Square pyramidal",
+      "Distorted octahedral",
+      "Trigonal pyramidal"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Shape = (bond pairs + lone pairs) arranged as far apart as possible (VSEPR). Count the valence electrons of the central atom, subtract those used in bonds, and the rest are lone pairs.",
+      "formula": "",
+      "steps": [
+       "4 bond pairs + 2 lone pairs.",
+       "The lone pairs are above and below the plane."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The shape of $\\ce{XeF6}$ is",
+     "o": [
+      "Square planar",
+      "Square pyramidal",
+      "Linear",
+      "Distorted octahedral"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Shape = (bond pairs + lone pairs) arranged as far apart as possible (VSEPR). Count the valence electrons of the central atom, subtract those used in bonds, and the rest are lone pairs.",
+      "formula": "",
+      "steps": [
+       "6 bond pairs + 1 lone pair.",
+       "The lone pair distorts the octahedron."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The shape of $\\ce{XeO3}$ is",
+     "o": [
+      "Square planar",
+      "Trigonal pyramidal",
+      "Linear",
+      "Square pyramidal"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Shape = (bond pairs + lone pairs) arranged as far apart as possible (VSEPR). Count the valence electrons of the central atom, subtract those used in bonds, and the rest are lone pairs.",
+      "formula": "",
+      "steps": [
+       "3 bonded atoms + 1 lone pair.",
+       "Shape like ammonia."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The shape of $\\ce{XeOF4}$ is",
+     "o": [
+      "Linear",
+      "Distorted octahedral",
+      "Square planar",
+      "Square pyramidal"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Shape = (bond pairs + lone pairs) arranged as far apart as possible (VSEPR). Count the valence electrons of the central atom, subtract those used in bonds, and the rest are lone pairs.",
+      "formula": "",
+      "steps": [
+       "5 bonded atoms + 1 lone pair.",
+       "One corner of the octahedron is a lone pair."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The number of lone pairs of electrons on xenon in $\\ce{XeF2}$ is",
+     "o": [
+      "1",
+      "2",
+      "0",
+      "3"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Shape = (bond pairs + lone pairs) arranged as far apart as possible (VSEPR). Count the valence electrons of the central atom, subtract those used in bonds, and the rest are lone pairs.",
+      "formula": "$\\dfrac{8-\\text{electrons used in bonds}}{2}$",
+      "steps": [
+       "Xe has 8 valence electrons. F uses 1, O uses 2.",
+       "$(8-2)/2=3$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The number of lone pairs of electrons on xenon in $\\ce{XeF4}$ is",
+     "o": [
+      "3",
+      "2",
+      "0",
+      "1"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Shape = (bond pairs + lone pairs) arranged as far apart as possible (VSEPR). Count the valence electrons of the central atom, subtract those used in bonds, and the rest are lone pairs.",
+      "formula": "$\\dfrac{8-\\text{electrons used in bonds}}{2}$",
+      "steps": [
+       "Xe has 8 valence electrons. F uses 1, O uses 2.",
+       "$(8-4)/2=2$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The number of lone pairs of electrons on xenon in $\\ce{XeF6}$ is",
+     "o": [
+      "3",
+      "1",
+      "0",
+      "2"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Shape = (bond pairs + lone pairs) arranged as far apart as possible (VSEPR). Count the valence electrons of the central atom, subtract those used in bonds, and the rest are lone pairs.",
+      "formula": "$\\dfrac{8-\\text{electrons used in bonds}}{2}$",
+      "steps": [
+       "Xe has 8 valence electrons. F uses 1, O uses 2.",
+       "$(8-6)/2=1$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The number of lone pairs of electrons on xenon in $\\ce{XeO3}$ is",
+     "o": [
+      "2",
+      "3",
+      "0",
+      "1"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Shape = (bond pairs + lone pairs) arranged as far apart as possible (VSEPR). Count the valence electrons of the central atom, subtract those used in bonds, and the rest are lone pairs.",
+      "formula": "$\\dfrac{8-\\text{electrons used in bonds}}{2}$",
+      "steps": [
+       "Xe has 8 valence electrons. F uses 1, O uses 2.",
+       "$(8-6)/2=1$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The number of lone pairs of electrons on xenon in $\\ce{XeO4}$ is",
+     "o": [
+      "3",
+      "1",
+      "2",
+      "0"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Shape = (bond pairs + lone pairs) arranged as far apart as possible (VSEPR). Count the valence electrons of the central atom, subtract those used in bonds, and the rest are lone pairs.",
+      "formula": "$\\dfrac{8-\\text{electrons used in bonds}}{2}$",
+      "steps": [
+       "Xe has 8 valence electrons. F uses 1, O uses 2.",
+       "$(8-8)/2=0$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The number of lone pairs of electrons on xenon in $\\ce{XeOF4}$ is",
+     "o": [
+      "2",
+      "0",
+      "1",
+      "3"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Shape = (bond pairs + lone pairs) arranged as far apart as possible (VSEPR). Count the valence electrons of the central atom, subtract those used in bonds, and the rest are lone pairs.",
+      "formula": "$\\dfrac{8-\\text{electrons used in bonds}}{2}$",
+      "steps": [
+       "Xe has 8 valence electrons. F uses 1, O uses 2.",
+       "$(8-2-4)/2=1$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a use of Helium?",
+     "o": [
+      "Treatment of cancer",
+      "Inert atmosphere in arc welding",
+      "Filling balloons and cooling MRI magnets",
+      "Miner’s cap lamps"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Match the property with the use: He is light and has the lowest boiling point, Ne gives a red-orange glow, Ar is cheap and inert.",
+      "formula": "",
+      "steps": [
+       "It is light, does not burn and has the lowest boiling point.",
+       "Why not the others: Inert atmosphere in arc welding goes with Argon; Miner’s cap lamps goes with Krypton; Treatment of cancer goes with Radon."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a use of Neon?",
+     "o": [
+      "Advertising signs",
+      "Treatment of cancer",
+      "Miner’s cap lamps",
+      "Filling balloons and cooling MRI magnets"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Match the property with the use: He is light and has the lowest boiling point, Ne gives a red-orange glow, Ar is cheap and inert.",
+      "formula": "",
+      "steps": [
+       "It gives a red-orange glow in a discharge tube.",
+       "Why not the others: Treatment of cancer goes with Radon; Filling balloons and cooling MRI magnets goes with Helium; Miner’s cap lamps goes with Krypton."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a use of Argon?",
+     "o": [
+      "Miner’s cap lamps",
+      "Filling balloons and cooling MRI magnets",
+      "Advertising signs",
+      "Inert atmosphere in arc welding"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Match the property with the use: He is light and has the lowest boiling point, Ne gives a red-orange glow, Ar is cheap and inert.",
+      "formula": "",
+      "steps": [
+       "It is cheap and does not react with hot metal.",
+       "Why not the others: Filling balloons and cooling MRI magnets goes with Helium; Advertising signs goes with Neon; Miner’s cap lamps goes with Krypton."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a use of Krypton?",
+     "o": [
+      "Treatment of cancer",
+      "Inert atmosphere in arc welding",
+      "Miner’s cap lamps",
+      "Advertising signs"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Match the property with the use: He is light and has the lowest boiling point, Ne gives a red-orange glow, Ar is cheap and inert.",
+      "formula": "",
+      "steps": [
+       "It gives a bright white light.",
+       "Why not the others: Inert atmosphere in arc welding goes with Argon; Advertising signs goes with Neon; Treatment of cancer goes with Radon."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a use of Radon?",
+     "o": [
+      "Advertising signs",
+      "Treatment of cancer",
+      "Miner’s cap lamps",
+      "Filling balloons and cooling MRI magnets"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Match the property with the use: He is light and has the lowest boiling point, Ne gives a red-orange glow, Ar is cheap and inert.",
+      "formula": "",
+      "steps": [
+       "It is radioactive.",
+       "Why not the others: Miner’s cap lamps goes with Krypton; Filling balloons and cooling MRI magnets goes with Helium; Advertising signs goes with Neon."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a noble gas?",
+     "o": [
+      "Astatine",
+      "Tellurium",
+      "Sulphur",
+      "Argon"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Valence shell configuration: group 16 $ns^2np^4$ (needs 2 electrons), group 17 $ns^2np^5$ (needs 1), group 18 $ns^2np^6$ (full, He is $1s^2$).",
+      "formula": "",
+      "steps": [
+       "Sulphur: group 16.",
+       "Tellurium: group 16.",
+       "Astatine: group 17.",
+       "Argon: group 18. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a noble gas?",
+     "o": [
+      "Krypton",
+      "Oxygen",
+      "Iodine",
+      "Sulphur"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Valence shell configuration: group 16 $ns^2np^4$ (needs 2 electrons), group 17 $ns^2np^5$ (needs 1), group 18 $ns^2np^6$ (full, He is $1s^2$).",
+      "formula": "",
+      "steps": [
+       "Sulphur: group 16.",
+       "Oxygen: group 16.",
+       "Iodine: group 17.",
+       "Krypton: group 18. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a noble gas?",
+     "o": [
+      "Sulphur",
+      "Iodine",
+      "Radon",
+      "Astatine"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Valence shell configuration: group 16 $ns^2np^4$ (needs 2 electrons), group 17 $ns^2np^5$ (needs 1), group 18 $ns^2np^6$ (full, He is $1s^2$).",
+      "formula": "",
+      "steps": [
+       "Sulphur: group 16.",
+       "Iodine: group 17.",
+       "Astatine: group 17.",
+       "Radon: group 18. This is the answer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The xenon compound formed from $\\ce{Xe + F2}$ (excess Xe, 673 K, 1 bar) is",
+     "o": [
+      "$\\ce{XeF4}$",
+      "$\\ce{XeF6}$",
+      "$\\ce{XeOF4}$",
+      "$\\ce{XeF2}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "The amount of fluorine or water decides which xenon compound is formed.",
+      "formula": "",
+      "steps": [
+       "Excess xenon gives the lowest fluoride.",
+       "Why not the others: $\\ce{XeOF4}$ goes with $\\ce{XeF6 + H2O}$ (partial hydrolysis); $\\ce{XeF6}$ goes with $\\ce{Xe + F2}$ (1 : 20, 573 K, 60–70 bar); $\\ce{XeF4}$ goes with $\\ce{Xe + F2}$ (1 : 5, 873 K, 7 bar)."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The xenon compound formed from $\\ce{Xe + F2}$ (1 : 5, 873 K, 7 bar) is",
+     "o": [
+      "$\\ce{XeF6}$",
+      "$\\ce{XeF4}$",
+      "$\\ce{XeO3}$",
+      "$\\ce{XeOF4}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "The amount of fluorine or water decides which xenon compound is formed.",
+      "formula": "",
+      "steps": [
+       "A 1 : 5 ratio gives the tetrafluoride.",
+       "Why not the others: $\\ce{XeOF4}$ goes with $\\ce{XeF6 + H2O}$ (partial hydrolysis); $\\ce{XeO3}$ goes with $\\ce{XeF6 + 3H2O}$; $\\ce{XeF6}$ goes with $\\ce{Xe + F2}$ (1 : 20, 573 K, 60–70 bar)."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The xenon compound formed from $\\ce{Xe + F2}$ (1 : 20, 573 K, 60–70 bar) is",
+     "o": [
+      "$\\ce{XeF2}$",
+      "$\\ce{XeO3}$",
+      "$\\ce{XeF6}$",
+      "$\\ce{XeF4}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "The amount of fluorine or water decides which xenon compound is formed.",
+      "formula": "",
+      "steps": [
+       "A large excess of fluorine and high pressure give the hexafluoride.",
+       "Why not the others: $\\ce{XeO3}$ goes with $\\ce{XeF6 + 3H2O}$; $\\ce{XeF2}$ goes with $\\ce{Xe + F2}$ (excess Xe, 673 K, 1 bar); $\\ce{XeF4}$ goes with $\\ce{Xe + F2}$ (1 : 5, 873 K, 7 bar)."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The xenon compound formed from $\\ce{XeF6 + 3H2O}$ is",
+     "o": [
+      "$\\ce{XeOF4}$",
+      "$\\ce{XeF2}$",
+      "$\\ce{XeO3}$",
+      "$\\ce{XeF4}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "The amount of fluorine or water decides which xenon compound is formed.",
+      "formula": "",
+      "steps": [
+       "$\\ce{XeF6 + 3H2O -> XeO3 + 6HF}$",
+       "Complete hydrolysis gives the oxide."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The xenon compound formed from $\\ce{XeF6 + H2O}$ (partial hydrolysis) is",
+     "o": [
+      "$\\ce{XeO3}$",
+      "$\\ce{XeOF4}$",
+      "$\\ce{XeF6}$",
+      "$\\ce{XeF4}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "The amount of fluorine or water decides which xenon compound is formed.",
+      "formula": "",
+      "steps": [
+       "$\\ce{XeF6 + H2O -> XeOF4 + 2HF}$",
+       "Why not the others: $\\ce{XeO3}$ goes with $\\ce{XeF6 + 3H2O}$; $\\ce{XeF6}$ goes with $\\ce{Xe + F2}$ (1 : 20, 573 K, 60–70 bar); $\\ce{XeF4}$ goes with $\\ce{Xe + F2}$ (1 : 5, 873 K, 7 bar)."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The noble gas with the lowest boiling point is",
+     "o": [
+      "Argon",
+      "Krypton",
+      "Neon",
+      "Helium"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Trends in a group follow from atomic size and bond strength. Learn the exceptions separately.",
+      "formula": "",
+      "steps": [
+       "Helium is the smallest, so its van der Waals forces are the weakest (4.2 K).",
+       "So the answer is Helium."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The most abundant noble gas in dry air is",
+     "o": [
+      "Krypton",
+      "Helium",
+      "Neon",
+      "Argon"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Trends in a group follow from atomic size and bond strength. Learn the exceptions separately.",
+      "formula": "",
+      "steps": [
+       "Argon is about 0.93% of air by volume.",
+       "So the answer is Argon."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The shape of XeF<sub>4</sub> is",
+     "o": [
+      "octahedral",
+      "tetrahedral",
+      "see-saw",
+      "square planar"
+     ],
+     "a": 3,
      "exp": {
       "concept": "Shape = (bond pairs + lone pairs) arranged as far apart as possible (VSEPR). Count the valence electrons of the central atom, subtract those used in bonds, and the rest are lone pairs.",
       "formula": "",
@@ -1618,12 +3376,12 @@
      "tag": "Practice (CET pattern)",
      "q": "The first noble gas compound, prepared by Neil Bartlett, was",
      "o": [
-      "KrF<sub>2</sub>",
-      "XeF<sub>2</sub>",
       "Xe<sup>+</sup>[PtF<sub>6</sub>]<sup>−</sup>",
+      "XeF<sub>2</sub>",
+      "KrF<sub>2</sub>",
       "XeO<sub>3</sub>"
      ],
-     "a": 2,
+     "a": 0,
      "exp": {
       "concept": "Xenon is large, so its outer electrons are held loosely (low ionisation enthalpy). Only Xe forms many compounds, mainly with the most electronegative elements F and O.",
       "formula": "",
