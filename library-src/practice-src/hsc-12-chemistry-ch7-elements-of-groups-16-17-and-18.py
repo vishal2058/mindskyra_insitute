@@ -40,7 +40,7 @@ Q 260512M | The number of metallic allotropes of polonium is
 c Allotropes are different forms of the same element. Metallic character rises down group 16.
 > Polonium, the last member, is a metal and has two forms, α and β.
 > Both are metallic, so the number is 2.
-Q 200920M | How many allotropes of selenium are commonly known?
+Q Y2021 | How many allotropes of selenium are commonly known?
 = 2
 - 1 || 3 || 5
 c Allotropes are different forms of the same element.

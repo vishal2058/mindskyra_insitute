@@ -221,6 +221,11 @@ def build_practice(c, s, ch, ready, idx):
     lvl = c.get('level', 'Class 12')
     url = chapter_url(c, s, ch)
     total = data['total']; topics = data['topics']
+    pyqs = data.get('pyqs')          # dated PYQs counted apart from practice cards (Class 12 Chemistry)
+    extra = total - pyqs if pyqs is not None else 0
+    q_lead = f'{pyqs} MHT-CET previous year questions' + (f' plus {extra} practice questions' if extra else '') + ', each solved step by step' if pyqs is not None else f'{total} MHT-CET previous year questions'
+    q_chip = f'{pyqs} PYQs' + (f' + {extra} practice' if extra else '') if pyqs is not None else f'{total} PYQs'
+    n_pyq = pyqs if pyqs is not None else total
     asked = sum(len([t for t in q['tag'].split(' | ') if not t.startswith('Practice')]) for t_ in data['topics'] for q in t_['qs'])
     asked_chip = f'<span>{asked} exam appearances covered</span>' if asked > total else ''
     items = [('Home', SITE + '/'), ('Free Library', SITE + '/free-library.html'), (c['name'], SITE + f'/free-library/{c["slug"]}.html'),
@@ -260,7 +265,7 @@ def build_practice(c, s, ch, ready, idx):
         secs += (f'<section class="topic" id="{t["id"]}" data-title="{E(t["title"])}"><div class="thead"><span class="tn">Topic {ti + 1}</span><h2>{E(t["title"])}</h2><span class="cnt">{len(t["qs"])} questions</span></div>'
                  f'<h3 class="sub-h">Concept in short</h3><div class="notes">{fm(t["notes"], raw=True)}</div>'
                  f'<h3 class="sub-h">Formulas to remember</h3><div class="fgrid">{fc}</div>{how}{tip}'
-                 f'<h3 class="sub-h">MHT-CET previous year questions</h3>{qh}<div class="tscore" role="status"></div></section>')
+                 f'<h3 class="sub-h">{"Solved questions, step by step" if pyqs is not None else "MHT-CET previous year questions"}</h3>{qh}<div class="tscore" role="status"></div></section>')
     prev_ = ready[idx - 1] if idx > 0 else None
     next_ = ready[idx + 1] if idx + 1 < len(ready) else None
     pager = '<div class="pager">'
@@ -269,13 +274,13 @@ def build_practice(c, s, ch, ready, idx):
     pager += (f'<a href="{chapter_url(c, s, next_, False)}" style="text-align:right"><small>Next chapter →</small><b>{E(next_["title"])}</b></a>' if next_ else '')
     pager += '</div>'
     og = f'{SITE}/free-library/og/{c["slug"]}-{s["slug"]}-{ch["slug"]}.jpg'
-    make_og(ch['title'], f'{lvl} {s["short"]} · Ch {ch["n"]} · {total} MHT-CET PYQs with solutions', os.path.join(ROOT, og.replace(SITE + '/', '')), 'FREE PYQs')
+    make_og(ch['title'], f'{lvl} {s["short"]} · Ch {ch["n"]} · {n_pyq} MHT-CET PYQs with solutions', os.path.join(ROOT, og.replace(SITE + '/', '')), 'FREE PYQs')
     # chapter at a glance (weightage, size, time, topic jump-links)
     wt = ch.get('weightage')
     mins = max(10, round(total * 1.5 / 5) * 5)
     glance = ('<div class="glance"><div class="g-head"><b>Chapter at a glance</b>' +
               (f'<span class="wt wt-{wt.lower().replace(" ", "-")}">MHT-CET weightage: {E(wt)}</span>' if wt else '') + '</div>'
-              f'<div class="g-stats"><div><b>{len(topics)}</b><span>topics</span></div><div><b>{total}</b><span>PYQs</span></div>'
+              f'<div class="g-stats"><div><b>{len(topics)}</b><span>topics</span></div><div><b>{n_pyq}</b><span>PYQs</span></div>'
               f'<div><b>{sum(len(t["formulas"]) for t in topics)}</b><span>formulas</span></div><div><b>~{mins}</b><span>minutes</span></div></div>'
               '<div class="g-topics">' + ''.join(f'<a href="#{t["id"]}"><i>{i + 1:02d}</i>{E(t["title"])}</a>' for i, t in enumerate(topics)) + '</div></div>')
     # related chapters (internal links help students and search engines)
@@ -286,13 +291,13 @@ def build_practice(c, s, ch, ready, idx):
                    ''.join(f'<a class="card" href="{chapter_url(c, s, x, False)}"><div class="n">Chapter {x["n"]}' +
                            (f' · {E(x["weightage"])}' if x.get('weightage') else '') + f'</div><h3>{E(x["title"])}</h3><p>MHT-CET PYQs · formulas · solutions</p></a>'
                            for _, x in others) + '</div></section>')
-    share_msg = f'🎯 *{ch["title"]} – {total} MHT-CET PYQs with solutions*\n{lvl} {s["short"]} Chapter {ch["n"]} · formulas + topic-wise practice\n\nFree from MindSkyra Institute 👇'
+    share_msg = f'🎯 *{ch["title"]} – {n_pyq} MHT-CET PYQs with solutions*\n{lvl} {s["short"]} Chapter {ch["n"]} · formulas + topic-wise practice\n\nFree from MindSkyra Institute 👇'
     body = f'''
 <section class="hero"><div class="wrap">
   {crumbs_html(items)}
   <h1>{E(ch["title"])} – MHT-CET PYQs, Formulas &amp; Topic-wise Practice</h1>
-  <p class="lead">{E(c["board"])} · {E(s["name"])} · Chapter {ch["n"]}. Every topic explained in short, the formulas you need, and {total} MHT-CET previous year questions — tap an option to check it instantly.</p>
-  <div class="chips"><span>{E(lvl)} · PCM</span><span>{E(s["short"])} · Ch {ch["n"]}</span><span>{total} PYQs · {len(topics)} topics</span>{asked_chip}<span>100% Free</span></div>
+  <p class="lead">{E(c["board"])} · {E(s["name"])} · Chapter {ch["n"]}. Every topic explained in short, the formulas you need, and {q_lead} — tap an option to check it instantly.</p>
+  <div class="chips"><span>{E(lvl)} · PCM</span><span>{E(s["short"])} · Ch {ch["n"]}</span><span>{q_chip} · {len(topics)} topics</span>{asked_chip}<span>100% Free</span></div>
   <div class="trust"><span><i>✓</i>No login needed</span><span><i>✓</i>No marks recorded — practise freely</span><span><i>✓</i>Progress saved on your device</span><span><i>✓</i>Simple explanation for every answer</span></div>
   <div class="acts">
     <a class="btn b1" href="#{topics[0]["id"]}">Start practising →</a>
@@ -469,7 +474,7 @@ def subj_icon(s):
     return ICON['science']
 def pyq_count(ch):
     if not ch.get('practice'): return 0
-    try: return json.load(open(os.path.join(SRC, 'practice', ch['practice']), encoding='utf-8')).get('total', 0)
+    try: d = json.load(open(os.path.join(SRC, 'practice', ch['practice']), encoding='utf-8')); return d.get('pyqs', d.get('total', 0))
     except Exception: return 0
 def wt_badge(w):
     if not w: return ''

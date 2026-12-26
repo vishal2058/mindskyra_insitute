@@ -1,0 +1,1839 @@
+{
+ "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+ "math": true,
+ "total": 85,
+ "pyqs": 75,
+ "topics": [
+  {
+   "id": "names",
+   "title": "Classification, Names & Physical Properties",
+   "notes": "<ul><li>General formula of aldehydes and ketones: C<sub>n</sub>H<sub>2n</sub>O. Carboxylic acids: C<sub>n</sub>H<sub>2n</sub>O<sub>2</sub>.</li><li>Acetone, benzophenone, pentan-3-one: simple ketones. Butan-2-one, acetophenone: mixed ketones.</li><li>Aromatic aldehyde: –CHO directly on the ring (benzaldehyde, salicylaldehyde).</li></ul><table><tr><th>Common name</th><th>Structure</th></tr><tr><td>Oxalic acid</td><td>HOOC–COOH</td></tr><tr><td>Malonic acid</td><td>$\\ce{HOOC-CH2-COOH}$</td></tr><tr><td>Succinic acid</td><td>HOOC–($\\ce{CH2}$)<sub>2</sub>–COOH</td></tr><tr><td>Glutaric acid</td><td>HOOC–($\\ce{CH2}$)<sub>3</sub>–COOH</td></tr><tr><td>Adipic acid</td><td>HOOC–($\\ce{CH2}$)<sub>4</sub>–COOH</td></tr></table>",
+   "formulas": [
+    [
+     "Aldehyde, ketone",
+     "\\ce{C_{n}H_{2n}O}"
+    ],
+    [
+     "Boiling point",
+     "\\text{acid}>\\text{alcohol}>\\text{ketone}>\\text{aldehyde}>\\text{ether}"
+    ]
+   ],
+   "method": [],
+   "tip": "Dicarboxylic acids in order: Oxalic, Malonic, Succinic, Glutaric, Adipic = “Oh My Such Good Apples” for 0, 1, 2, 3, 4 $\\ce{CH2}$ groups.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "In which pair are both compounds mixed ketones?",
+     "o": [
+      "Benzophenone and acetophenone",
+      "Propanone and butan-2-one",
+      "Butan-2-one and acetophenone",
+      "Propanone and pentan-3-one"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Aldehyde: –CHO at the end of a chain or on a ring. Ketone: C=O between two carbons. Simple (symmetrical) ketone: both groups same. Mixed: groups different.",
+      "formula": "",
+      "steps": [
+       "Butan-2-one: $\\ce{CH3}$ and $\\ce{C2H5}$, different. Acetophenone: $\\ce{CH3}$ and $\\ce{C6H5}$, different. Both mixed.",
+       "Propanone ($\\ce{CH3}$, $\\ce{CH3}$), benzophenone ($\\ce{C6H5}$, $\\ce{C6H5}$) and pentan-3-one ($\\ce{C2H5}$, $\\ce{C2H5}$) are simple."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (M)",
+     "q": "Benzaldehyde is",
+     "o": [
+      "an aromatic aldehyde",
+      "an aromatic ketone",
+      "a mixed ketone",
+      "an aliphatic aldehyde"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Aldehyde: –CHO at the end of a chain or on a ring. Ketone: C=O between two carbons. Simple (symmetrical) ketone: both groups same. Mixed: groups different.",
+      "formula": "",
+      "steps": [
+       "$\\ce{C6H5-CHO}$ has –CHO directly on the benzene ring, so it is an aromatic aldehyde."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (E)",
+     "q": "Which of the following is an aromatic aldehyde?",
+     "o": [
+      "Salicylaldehyde",
+      "Crotonaldehyde",
+      "Valeraldehyde",
+      "Phenylethanal"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "In an aromatic aldehyde the –CHO group is joined directly to the ring.",
+      "formula": "",
+      "steps": [
+       "Salicylaldehyde is 2-hydroxybenzaldehyde: –CHO on the ring.",
+       "Phenylethanal $\\ce{C6H5CH2CHO}$ has –CHO on the side chain, so it is treated as aliphatic. The other two have no ring."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (M)",
+     "q": "In which aldehyde is the –CHO group NOT attached to an $sp^3$ carbon?",
+     "o": [
+      "Propanal",
+      "Ethanal",
+      "Phenylethanal",
+      "Benzaldehyde"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Find the carbon next to –CHO and count its bonds: 4 single bonds means $sp^3$, a double or aromatic bond means $sp^2$.",
+      "formula": "",
+      "steps": [
+       "Benzaldehyde: –CHO is on a ring carbon, $sp^2$.",
+       "Ethanal ($\\ce{CH3}$), propanal ($\\ce{CH2}$) and phenylethanal ($\\ce{CH2}$): $sp^3$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (M)",
+     "q": "Which aldehyde contains two –CHO groups?",
+     "o": [
+      "Glyoxal",
+      "Acrolein",
+      "Formaldehyde",
+      "Crotonaldehyde"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Common names of aldehydes must be linked with their structures.",
+      "formula": "",
+      "steps": [
+       "Glyoxal is ethanedial, OHC–CHO: two –CHO groups.",
+       "Acrolein $\\ce{CH2=CH-CHO}$ and crotonaldehyde $\\ce{CH3-CH=CH-CHO}$ have one each."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (E)",
+     "q": "Formalin (40% aqueous formaldehyde) is used",
+     "o": [
+      "as an artificial sweetener",
+      "as an anaesthetic",
+      "as a fuel",
+      "to preserve biological specimens"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Formaldehyde hardens proteins and kills microorganisms.",
+      "formula": "",
+      "steps": [
+       "So its aqueous solution, formalin, is used as a preservative and disinfectant. It is also used to make Bakelite."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "What type of compound the benzophenone is?",
+     "o": [
+      "aromatic aldehyde",
+      "aliphatic aldehyde",
+      "aliphatic ketone",
+      "aromatic ketone"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Aldehyde: –CHO at the end of a chain or on a ring. Ketone: C=O between two carbons. Simple (symmetrical) ketone: both groups same. Mixed: groups different.",
+      "formula": "",
+      "steps": [
+       "Benzophenone is C<sub>6</sub>H<sub>5</sub>–CO–C<sub>6</sub>H<sub>5</sub> (diphenyl ketone).",
+       "The C=O carbon is bonded to two aryl groups, so it is an aromatic ketone."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 27 Apr (E)",
+     "q": "Which compound has the higher boiling point than the others?",
+     "o": [
+      "Propanone",
+      "Methoxyethane",
+      "Propan-1-ol",
+      "Propanal"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Boiling points (similar mass): carboxylic acid > alcohol > ketone > aldehyde > ether > hydrocarbon. Acids form dimers through two hydrogen bonds.",
+      "formula": "",
+      "steps": [
+       "All have nearly the same molar mass (58–60).",
+       "Only propan-1-ol has an O–H group, so it forms hydrogen bonds between molecules: 370 K. Propanone 329 K, propanal 322 K."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (M)",
+     "q": "Which of the following has the highest boiling point?",
+     "o": [
+      "Butane",
+      "Propan-1-ol",
+      "Ethanoic acid",
+      "Propanal"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Boiling points (similar mass): carboxylic acid > alcohol > ketone > aldehyde > ether > hydrocarbon. Acids form dimers through two hydrogen bonds.",
+      "formula": "",
+      "steps": [
+       "All have molar mass near 60.",
+       "Ethanoic acid forms dimers with two hydrogen bonds: 391 K. Propan-1-ol 370 K, propanal 322 K, butane 273 K."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (E)",
+     "q": "Which of the following has the lowest boiling point?",
+     "o": [
+      "Propanal",
+      "Propanone",
+      "Butane",
+      "Propan-1-ol"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Boiling points (similar mass): carboxylic acid > alcohol > ketone > aldehyde > ether > hydrocarbon. Acids form dimers through two hydrogen bonds.",
+      "formula": "",
+      "steps": [
+       "Butane is non-polar: only weak van der Waals forces.",
+       "Propanal and propanone are polar, propan-1-ol has hydrogen bonds. So butane is lowest."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (E) | MHT-CET 2022 · 11 Aug (M)",
+     "q": "Which of the following is a simple (symmetrical) ketone?",
+     "o": [
+      "Pentan-2-one",
+      "Butan-2-one",
+      "Acetophenone",
+      "Pentan-3-one"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Aldehyde: –CHO at the end of a chain or on a ring. Ketone: C=O between two carbons. Simple (symmetrical) ketone: both groups same. Mixed: groups different.",
+      "formula": "",
+      "steps": [
+       "Pentan-3-one is $\\ce{C2H5-CO-C2H5}$: same group on both sides.",
+       "The others have different groups on the two sides."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (E)",
+     "q": "The general molecular formula of saturated aliphatic aldehydes is",
+     "o": [
+      "C<sub>n</sub>H<sub>2n</sub>O<sub>2</sub>",
+      "C<sub>n</sub>H<sub>2n+2</sub>O",
+      "C<sub>n</sub>H<sub>2n</sub>O",
+      "C<sub>n</sub>H<sub>2n−2</sub>O"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A saturated alcohol is C<sub>n</sub>H<sub>2n+2</sub>O. An aldehyde has 2 H less because of the C=O bond.",
+      "formula": "",
+      "steps": [
+       "Check with ethanal $\\ce{CH3CHO}$: $\\ce{C2H4O}$, n = 2 and H = 4 = 2n."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (E)",
+     "q": "Which aldehyde gives a buttery odour to margarine?",
+     "o": [
+      "Ethanal",
+      "Butanal",
+      "Methanal",
+      "Benzaldehyde"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Many aldehydes have a smell and are used in food and perfumes.",
+      "formula": "",
+      "steps": [
+       "Butyraldehyde (butanal) is used in margarine for its buttery odour.",
+       "Benzaldehyde smells of bitter almonds, methanal is used in formalin."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "preparation",
+   "title": "Preparation of Aldehydes & Ketones",
+   "notes": "<table><tr><th>Name</th><th>Change</th><th>Reagent</th></tr><tr><td>Rosenmund</td><td>RCOCl → RCHO</td><td>$\\ce{H2}$, Pd–$\\ce{BaSO4}$</td></tr><tr><td>Stephen</td><td>RCN → RCHO</td><td>$\\ce{SnCl2}$/HCl, then $\\ce{H3O+}$</td></tr><tr><td>DIBAL-H</td><td>RCN → RCHO (C=C safe)</td><td>DIBAL-H, then $\\ce{H3O+}$</td></tr><tr><td>Etard</td><td>$\\ce{C6H5CH3}$ → $\\ce{C6H5CHO}$</td><td>$\\ce{CrO2Cl2}$ in $\\ce{CS2}$, then $\\ce{H3O+}$</td></tr><tr><td>Gattermann–Koch</td><td>$\\ce{C6H6}$ → $\\ce{C6H5CHO}$</td><td>CO + HCl, $\\ce{AlCl3}$/CuCl</td></tr><tr><td>Friedel–Crafts</td><td>$\\ce{C6H6}$ → ketone</td><td>RCOCl, $\\ce{AlCl3}$</td></tr><tr><td>Grignard + nitrile</td><td>RCN → RCOR′</td><td>R′MgX, then $\\ce{H3O+}$</td></tr><tr><td>Dialkyl cadmium</td><td>RCOCl → RCOR′</td><td>$\\ce{R'2Cd}$</td></tr></table>",
+   "formulas": [
+    [
+     "Rosenmund",
+     "\\ce{RCOCl + H2 ->[Pd-BaSO4] RCHO + HCl}"
+    ],
+    [
+     "Stephen",
+     "\\ce{R-C#N ->[SnCl2/HCl][H3O+] R-CHO}"
+    ],
+    [
+     "Ketone from nitrile",
+     "\\ce{R-C#N ->[R'MgX][H3O+] R-CO-R'}"
+    ]
+   ],
+   "method": [
+    "Count carbons: nitrile carbon becomes the C=O carbon.",
+    "Nitrile + reducing agent → aldehyde. Nitrile + Grignard → ketone.",
+    "Acyl chloride + $\\ce{H2}$ → aldehyde. Acyl chloride + $\\ce{R2Cd}$ → ketone."
+   ],
+   "tip": "Same start, different reagent: from R–C≡N, $\\ce{SnCl2}$/HCl gives an aldehyde, R′MgX gives a ketone, Na/$\\ce{C2H5OH}$ gives an amine.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "The conversion of toluene to benzaldehyde with chromyl chloride is called",
+     "o": [
+      "Etard reaction",
+      "Rosenmund reduction",
+      "Stephen reaction",
+      "Gattermann–Koch reaction"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Toluene is oxidised to benzaldehyde by chromyl chloride (Etard reaction): the $\\ce{CH3}$ group first forms a chromium complex, which stops further oxidation. Water then gives the aldehyde.",
+      "formula": "",
+      "steps": [
+       "$\\ce{C6H5CH3 ->[CrO2Cl2/CS2][H3O+] C6H5CHO}$",
+       "Chromyl chloride is the mark of the Etard reaction."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "The reagent used in the Etard reaction is",
+     "o": [
+      "$\\ce{CrO3}$ in acetic anhydride",
+      "$\\ce{SnCl2}$/HCl",
+      "$\\ce{CrO2Cl2}$ in $\\ce{CS2}$",
+      "CO/HCl with $\\ce{AlCl3}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Toluene is oxidised to benzaldehyde by chromyl chloride (Etard reaction): the $\\ce{CH3}$ group first forms a chromium complex, which stops further oxidation. Water then gives the aldehyde.",
+      "formula": "",
+      "steps": [
+       "Etard: chromyl chloride, $\\ce{CrO2Cl2}$, dissolved in $\\ce{CS2}$ (or $\\ce{CCl4}$).",
+       "$\\ce{SnCl2}$/HCl is Stephen, CO/HCl is Gattermann–Koch."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (E) | MHT-CET 2025 · 19 Apr (M)",
+     "q": "Toluene is treated with $\\ce{CrO2Cl2}$ in $\\ce{CS2}$ and the complex formed is hydrolysed. The product is",
+     "o": [
+      "benzyl alcohol",
+      "benzyl chloride",
+      "benzoic acid",
+      "benzaldehyde"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Toluene is oxidised to benzaldehyde by chromyl chloride (Etard reaction): the $\\ce{CH3}$ group first forms a chromium complex, which stops further oxidation. Water then gives the aldehyde.",
+      "formula": "",
+      "steps": [
+       "Step 1: $\\ce{CH3}$ group forms a brown chromium complex.",
+       "Step 2: acid hydrolysis breaks it to $\\ce{C6H5CHO}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "Which compound is used to prepare aliphatic aldehydes by Rosenmund reduction?",
+     "o": [
+      "Alkyl cyanide",
+      "Carboxylic acid",
+      "Acyl chloride",
+      "Alkyl chloride"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Partial reduction must stop at the aldehyde. Rosenmund uses $\\ce{H2}$ with Pd on $\\ce{BaSO4}$ (poisoned catalyst); Stephen uses $\\ce{SnCl2}$/HCl; DIBAL-H reduces nitriles and esters without touching C=C.",
+      "formula": "",
+      "steps": [
+       "$\\ce{R-CO-Cl + H2 ->[Pd-BaSO4] R-CHO + HCl}$",
+       "So the starting compound is an acyl chloride."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M) | MHT-CET 2025 · 05 May (E)",
+     "q": "Benzoyl chloride is converted to benzaldehyde using",
+     "o": [
+      "$\\ce{LiAlH4}$",
+      "$\\ce{CrO2Cl2}$",
+      "$\\ce{SnCl2}$/HCl",
+      "$\\ce{H2}$ with Pd–$\\ce{BaSO4}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Partial reduction must stop at the aldehyde. Rosenmund uses $\\ce{H2}$ with Pd on $\\ce{BaSO4}$ (poisoned catalyst); Stephen uses $\\ce{SnCl2}$/HCl; DIBAL-H reduces nitriles and esters without touching C=C.",
+      "formula": "",
+      "steps": [
+       "$\\ce{C6H5COCl + H2 ->[Pd-BaSO4] C6H5CHO + HCl}$",
+       "$\\ce{BaSO4}$ partly poisons the palladium, so the aldehyde is not reduced further to alcohol. $\\ce{LiAlH4}$ would give benzyl alcohol."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E)",
+     "q": "Pent-3-enenitrile is treated with DIBAL-H followed by $\\ce{H3O+}$. The product is",
+     "o": [
+      "pentanal",
+      "pent-3-enal",
+      "but-2-enal",
+      "pent-3-en-1-ol"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Partial reduction must stop at the aldehyde. Rosenmund uses $\\ce{H2}$ with Pd on $\\ce{BaSO4}$ (poisoned catalyst); Stephen uses $\\ce{SnCl2}$/HCl; DIBAL-H reduces nitriles and esters without touching C=C.",
+      "formula": "",
+      "steps": [
+       "$\\ce{CH3-CH=CH-CH2-C#N ->[DIBAL-H][H3O+] CH3-CH=CH-CH2-CHO}$",
+       "Only the –C≡N group changes. The C=C bond and the 5 carbons remain."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M)",
+     "q": "Isopropyl cyanide is treated with $\\ce{SnCl2}$/HCl and then hydrolysed. The product is",
+     "o": [
+      "2-methylpropanal",
+      "butanal",
+      "2-methylpropan-1-amine",
+      "propanone"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Partial reduction must stop at the aldehyde. Rosenmund uses $\\ce{H2}$ with Pd on $\\ce{BaSO4}$ (poisoned catalyst); Stephen uses $\\ce{SnCl2}$/HCl; DIBAL-H reduces nitriles and esters without touching C=C.",
+      "formula": "",
+      "steps": [
+       "Isopropyl cyanide: $\\ce{(CH3)2CH-C#N}$.",
+       "Stephen reaction changes –C≡N to –CHO: $\\ce{(CH3)2CH-CHO}$, 2-methylpropanal."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M) | MHT-CET 2026 · 17 Apr (E)",
+     "q": "Benzonitrile gives benzophenone when treated (followed by hydrolysis) with",
+     "o": [
+      "DIBAL-H",
+      "$\\ce{SnCl2}$/HCl",
+      "$\\ce{CH3MgBr}$",
+      "$\\ce{C6H5MgBr}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A Grignard reagent adds to R–C≡N to form an imine salt. Acid hydrolysis changes it to a ketone.",
+      "formula": "",
+      "steps": [
+       "Benzophenone is $\\ce{C6H5-CO-C6H5}$. The nitrile supplies $\\ce{C6H5-C}$, so the second $\\ce{C6H5}$ must come from the Grignard reagent.",
+       "$\\ce{C6H5CN ->[C6H5MgBr][H3O+] C6H5-CO-C6H5}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "Acetonitrile is treated with $\\ce{CH3MgCl}$ in ether and then hydrolysed with acid. The product is",
+     "o": [
+      "2-methylpropan-2-ol",
+      "propan-2-ol",
+      "ethanal",
+      "propanone"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A Grignard reagent adds to R–C≡N to form an imine salt. Acid hydrolysis changes it to a ketone.",
+      "formula": "",
+      "steps": [
+       "$\\ce{CH3-C#N + CH3MgCl -> (CH3)2C=N-MgCl}$",
+       "$\\ce{(CH3)2C=N-MgCl ->[H3O+] CH3-CO-CH3 + NH3}$: propanone."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (M)",
+     "q": "A Grignard reagent reacts with an alkyl cyanide followed by acid hydrolysis to give",
+     "o": [
+      "a tertiary alcohol",
+      "an aldehyde",
+      "a ketone",
+      "a carboxylic acid"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A Grignard reagent adds to R–C≡N to form an imine salt. Acid hydrolysis changes it to a ketone.",
+      "formula": "",
+      "steps": [
+       "The nitrile carbon becomes C=O, with one alkyl group on each side: a ketone."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (E)",
+     "q": "Hex-3-enenitrile is treated with DIBAL-H and then with $\\ce{H3O+}$. The product is",
+     "o": [
+      "hex-3-enal",
+      "hexanal",
+      "hex-3-en-1-ol",
+      "hex-3-en-1-amine"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Partial reduction must stop at the aldehyde. Rosenmund uses $\\ce{H2}$ with Pd on $\\ce{BaSO4}$ (poisoned catalyst); Stephen uses $\\ce{SnCl2}$/HCl; DIBAL-H reduces nitriles and esters without touching C=C.",
+      "formula": "",
+      "steps": [
+       "DIBAL-H reduces –C≡N to –CH=N–, and acid changes it to –CHO.",
+       "The C=C bond is not affected and the number of carbons stays the same: hex-3-enal."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 22 Apr (E)",
+     "q": "A substrate A gives pent-3-enal with DIBAL-H followed by hydrolysis. A is",
+     "o": [
+      "pentanenitrile",
+      "but-2-enenitrile",
+      "pent-3-en-1-ol",
+      "pent-3-enenitrile"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Partial reduction must stop at the aldehyde. Rosenmund uses $\\ce{H2}$ with Pd on $\\ce{BaSO4}$ (poisoned catalyst); Stephen uses $\\ce{SnCl2}$/HCl; DIBAL-H reduces nitriles and esters without touching C=C.",
+      "formula": "",
+      "steps": [
+       "–CHO comes from –C≡N with the same number of carbons, and C=C stays at C3.",
+       "So A = $\\ce{CH3-CH=CH-CH2-C#N}$, pent-3-enenitrile."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (E)",
+     "q": "Ethanenitrile is treated with $\\ce{SnCl2}$/HCl followed by hydrolysis. The product is",
+     "o": [
+      "ethanamine",
+      "ethanoic acid",
+      "propanone",
+      "ethanal"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Partial reduction must stop at the aldehyde. Rosenmund uses $\\ce{H2}$ with Pd on $\\ce{BaSO4}$ (poisoned catalyst); Stephen uses $\\ce{SnCl2}$/HCl; DIBAL-H reduces nitriles and esters without touching C=C.",
+      "formula": "",
+      "steps": [
+       "$\\ce{CH3-C#N ->[SnCl2/HCl] CH3-CH=NH.HCl ->[H3O+] CH3-CHO}$",
+       "The nitrile has 2 carbons, so ethanal is formed."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (E)",
+     "q": "Benzonitrile is treated with $\\ce{SnCl2}$/HCl and then hydrolysed to give",
+     "o": [
+      "benzoic acid",
+      "benzaldehyde",
+      "benzylamine",
+      "benzophenone"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Partial reduction must stop at the aldehyde. Rosenmund uses $\\ce{H2}$ with Pd on $\\ce{BaSO4}$ (poisoned catalyst); Stephen uses $\\ce{SnCl2}$/HCl; DIBAL-H reduces nitriles and esters without touching C=C.",
+      "formula": "",
+      "steps": [
+       "Stephen reaction: $\\ce{C6H5CN ->[SnCl2/HCl][H3O+] C6H5CHO}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (E)",
+     "q": "$\\ce{CH3MgBr ->[CdCl2] A ->[CH3COCl] B}$. The product B is",
+     "o": [
+      "2-methylpropan-2-ol",
+      "ethanal",
+      "butanone",
+      "propanone"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Dialkyl cadmium changes an acyl chloride to a ketone. It is not reactive enough to attack the ketone further.",
+      "formula": "",
+      "steps": [
+       "$\\ce{2CH3MgBr + CdCl2 -> (CH3)2Cd + 2MgBrCl}$: A = dimethylcadmium.",
+       "$\\ce{2CH3COCl + (CH3)2Cd -> 2CH3COCH3 + CdCl2}$: B = propanone."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (M) | MHT-CET 2024 · 10 May (M)",
+     "q": "Benzene is converted to benzaldehyde by CO and HCl in the presence of anhydrous $\\ce{AlCl3}$. This is",
+     "o": [
+      "Friedel–Crafts alkylation",
+      "Gattermann–Koch formylation",
+      "Rosenmund reduction",
+      "Etard reaction"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Gattermann–Koch: CO + HCl act like formyl chloride and put –CHO on a benzene ring in the presence of anhydrous $\\ce{AlCl3}$/CuCl.",
+      "formula": "",
+      "steps": [
+       "$\\ce{C6H6 + CO ->[HCl, AlCl3/CuCl] C6H5CHO}$",
+       "A formyl (–CHO) group is introduced, so it is called formylation."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (M)",
+     "q": "Excess benzoyl chloride reacts with dimethylcadmium to give",
+     "o": [
+      "benzaldehyde",
+      "propanone",
+      "acetophenone",
+      "benzophenone"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Dialkyl cadmium changes an acyl chloride to a ketone. It is not reactive enough to attack the ketone further.",
+      "formula": "",
+      "steps": [
+       "$\\ce{2C6H5COCl + (CH3)2Cd -> 2C6H5-CO-CH3 + CdCl2}$",
+       "$\\ce{C6H5COCH3}$ is acetophenone."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (E)",
+     "q": "A substrate A reacts with dimethylcadmium to give propanone. A is",
+     "o": [
+      "methanoyl chloride",
+      "ethanoyl chloride",
+      "chloroethane",
+      "propanoyl chloride"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Dialkyl cadmium changes an acyl chloride to a ketone. It is not reactive enough to attack the ketone further.",
+      "formula": "",
+      "steps": [
+       "Propanone = $\\ce{CH3CO-}$ + $\\ce{-CH3}$. Dimethylcadmium supplies one $\\ce{CH3}$.",
+       "So A supplies $\\ce{CH3CO-}$: $\\ce{CH3COCl}$, ethanoyl chloride."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "addition",
+   "title": "Nucleophilic Addition & Reactions with Ammonia Derivatives",
+   "notes": "<h4>Reactivity order</h4><p>HCHO &gt; $\\ce{CH3CHO}$ &gt; $\\ce{C2H5CHO}$ &gt; $\\ce{CH3COCH3}$ &gt; $\\ce{C6H5COCH3}$ &gt; $\\ce{C6H5COC6H5}$</p><table><tr><th>Reagent</th><th>Product</th></tr><tr><td>HCN</td><td>Cyanohydrin</td></tr><tr><td>$\\ce{NaHSO3}$</td><td>Bisulphite adduct (crystals)</td></tr><tr><td>$\\ce{NH2OH}$</td><td>Oxime</td></tr><tr><td>$\\ce{NH2NH2}$</td><td>Hydrazone</td></tr><tr><td>$\\ce{C6H5NHNH2}$</td><td>Phenylhydrazone</td></tr><tr><td>$\\ce{NH2NHCONH2}$</td><td>Semicarbazone</td></tr><tr><td>ROH, dry HCl</td><td>Hemiacetal, acetal</td></tr><tr><td>RMgX, then $\\ce{H3O+}$</td><td>Alcohol</td></tr></table>",
+   "formulas": [
+    [
+     "General addition",
+     "\\ce{R2C=O + H2N-Z -> R2C=N-Z + H2O}"
+    ],
+    [
+     "Grignard",
+     "\\text{HCHO}\\to1^\\circ,\\ \\text{RCHO}\\to2^\\circ,\\ \\text{R}_2\\text{CO}\\to3^\\circ"
+    ]
+   ],
+   "method": [
+    "Compare two things: how many alkyl groups, and how big.",
+    "Fewer and smaller groups = more reactive.",
+    "An aromatic ring reduces reactivity by resonance."
+   ],
+   "tip": "With Grignard, just count: groups on C=O carbon + 1 new group gives the class of alcohol.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 19 May (E) | MHT-CET 2026 · 13 May (M)",
+     "q": "Which compound is the most reactive towards nucleophilic addition?",
+     "o": [
+      "Methanal",
+      "Propanone",
+      "Benzophenone",
+      "Ethanal"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "The carbonyl carbon is partly positive, so nucleophiles attack it. Less crowding and less electron push = more reactive: HCHO > $\\ce{CH3CHO}$ > other aldehydes > ketones > aromatic ketones.",
+      "formula": "",
+      "steps": [
+       "HCHO has two small H atoms and no alkyl group to push electrons.",
+       "Its carbonyl carbon is the most positive and the least crowded, so it reacts fastest."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (M)",
+     "q": "Aldehydes are more reactive than ketones towards nucleophilic attack because",
+     "o": [
+      "aldehydes form hydrogen bonds",
+      "ketones have no carbonyl group",
+      "ketones have two alkyl groups that cause crowding and push electrons",
+      "aldehydes have a larger molar mass"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "The carbonyl carbon is partly positive, so nucleophiles attack it. Less crowding and less electron push = more reactive: HCHO > $\\ce{CH3CHO}$ > other aldehydes > ketones > aromatic ketones.",
+      "formula": "",
+      "steps": [
+       "Steric reason: two alkyl groups block the approach of the nucleophile.",
+       "Electronic reason: two alkyl groups push electrons and reduce the positive charge on carbon."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (E)",
+     "q": "Which reagent forms an oxime with a ketone?",
+     "o": [
+      "HCN",
+      "$\\ce{NH2NH2}$",
+      "$\\ce{NH2CONHNH2}$",
+      "$\\ce{NH2OH}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Ammonia derivatives $\\ce{H2N-Z}$ add to C=O and lose water to form C=N–Z. $\\ce{NH2OH}$ gives oxime, $\\ce{NH2NH2}$ hydrazone, semicarbazide gives semicarbazone.",
+      "formula": "",
+      "steps": [
+       "$\\ce{R2C=O + H2N-OH -> R2C=N-OH + H2O}$",
+       "$\\ce{R2C=NOH}$ is an oxime. $\\ce{NH2NH2}$ gives a hydrazone."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M) | MHT-CET 2026 · 13 Apr (M)",
+     "q": "Which reagent converts a ketone into a semicarbazone?",
+     "o": [
+      "$\\ce{NH2OH}$",
+      "$\\ce{H2N-NH-CO-NH2}$",
+      "$\\ce{C6H5NHNH2}$",
+      "$\\ce{NH2NH2}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Ammonia derivatives $\\ce{H2N-Z}$ add to C=O and lose water to form C=N–Z. $\\ce{NH2OH}$ gives oxime, $\\ce{NH2NH2}$ hydrazone, semicarbazide gives semicarbazone.",
+      "formula": "",
+      "steps": [
+       "$\\ce{H2N-NH-CO-NH2}$ is semicarbazide.",
+       "$\\ce{R2C=O + H2N-NH-CO-NH2 -> R2C=N-NH-CO-NH2 + H2O}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (M) | MHT-CET 2026 · 13 Apr (M) | MHT-CET 2024 · 09 May (E)",
+     "q": "The product of the reaction of a ketone with $\\ce{NH2NH2}$ (first step of Wolff–Kishner reduction) is",
+     "o": [
+      "an oxime",
+      "an amine",
+      "a hydrazone",
+      "a semicarbazone"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Ammonia derivatives $\\ce{H2N-Z}$ add to C=O and lose water to form C=N–Z. $\\ce{NH2OH}$ gives oxime, $\\ce{NH2NH2}$ hydrazone, semicarbazide gives semicarbazone.",
+      "formula": "",
+      "steps": [
+       "$\\ce{R2C=O + H2N-NH2 -> R2C=N-NH2 + H2O}$",
+       "$\\ce{R2C=N-NH2}$ is a hydrazone. On heating with KOH in glycol it loses $\\ce{N2}$ and gives $\\ce{R2CH2}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (M)",
+     "q": "Alkanones react with ethane-1,2-diol in dry HCl to form",
+     "o": [
+      "carboxylic acids",
+      "esters",
+      "cyclic ketals",
+      "hemiacetals"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Alcohols add to aldehydes in dry HCl. One molecule gives a hemiacetal, two give an acetal. Diols give cyclic products.",
+      "formula": "",
+      "steps": [
+       "One diol molecule has two –OH groups. Both join the same carbonyl carbon.",
+       "This closes a five-membered ring: a cyclic ketal (ethylene ketal). It protects the C=O group."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E) | MHT-CET 2026 · 13 Apr (M)",
+     "q": "A Grignard reagent reacts with an aldehyde other than formaldehyde, followed by hydrolysis, to give",
+     "o": [
+      "a ketone",
+      "a secondary alcohol",
+      "a primary alcohol",
+      "a tertiary alcohol"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Grignard reagent + carbonyl compound, then water: HCHO → 1° alcohol, other aldehydes → 2° alcohol, ketones → 3° alcohol.",
+      "formula": "",
+      "steps": [
+       "$\\ce{R-CHO + R'MgX -> R-CH(R')-OMgX ->[H3O+] R-CH(R')-OH}$",
+       "The –OH carbon has two alkyl groups: secondary."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (M)",
+     "q": "Which compound gives a tertiary alcohol with a Grignard reagent followed by hydrolysis?",
+     "o": [
+      "Methanal",
+      "Ethanal",
+      "Propanal",
+      "Butanone"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Grignard reagent + carbonyl compound, then water: HCHO → 1° alcohol, other aldehydes → 2° alcohol, ketones → 3° alcohol.",
+      "formula": "",
+      "steps": [
+       "A ketone already has two alkyl groups on C=O. The Grignard reagent adds the third: tertiary.",
+       "Butanone is the only ketone here."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (M)",
+     "q": "Ethyl methyl ketone reacts with $\\ce{CH3MgBr}$ followed by hydrolysis to give",
+     "o": [
+      "3-methylbutan-2-ol",
+      "2-methylbutan-2-ol",
+      "2-methylpropan-2-ol",
+      "pentan-2-ol"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Grignard reagent + carbonyl compound, then water: HCHO → 1° alcohol, other aldehydes → 2° alcohol, ketones → 3° alcohol.",
+      "formula": "",
+      "steps": [
+       "$\\ce{CH3-CO-C2H5 + CH3MgBr ->[H3O+] (CH3)2C(OH)-C2H5}$",
+       "Longest chain: 4 C, –OH and $\\ce{CH3}$ on C2: 2-methylbutan-2-ol."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (M)",
+     "q": "Which reagent converts acetaldehyde to acetaldehyde cyanohydrin?",
+     "o": [
+      "$\\ce{SnCl2}$/HCl",
+      "$\\ce{NH2OH}$",
+      "HCN",
+      "$\\ce{CH3CN}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Cyanohydrin has –OH and –CN on the same carbon.",
+      "formula": "",
+      "steps": [
+       "$\\ce{CH3CHO + HCN -> CH3-CH(OH)-CN}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 03 May (E)",
+     "q": "Formaldehyde reacts with $\\ce{CH3MgBr}$ in dry ether followed by hydrolysis to give",
+     "o": [
+      "a primary alcohol",
+      "a tertiary alcohol",
+      "a secondary alcohol",
+      "a carboxylic acid"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Grignard reagent + carbonyl compound, then water: HCHO → 1° alcohol, other aldehydes → 2° alcohol, ketones → 3° alcohol.",
+      "formula": "",
+      "steps": [
+       "$\\ce{HCHO + CH3MgBr ->[H3O+] CH3-CH2OH}$: ethanol, a primary alcohol."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 10 May (M)",
+     "q": "Which of the following is a hemiacetal?",
+     "o": [
+      "$\\ce{C2H5-O-C2H5}$",
+      "$\\ce{CH3-CH(OH)-OC2H5}$",
+      "$\\ce{CH3-CO-OC2H5}$",
+      "$\\ce{CH3-CH(OC2H5)2}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Alcohols add to aldehydes in dry HCl. One molecule gives a hemiacetal, two give an acetal. Diols give cyclic products.",
+      "formula": "",
+      "steps": [
+       "A hemiacetal has –OH and –OR on the same carbon.",
+       "Second option has two –OR: an acetal. Third is an ester, fourth an ether."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (E)",
+     "q": "Compound A reacts with $\\ce{C2H5MgBr}$ and then water to give 3-methylpentan-3-ol. A is",
+     "o": [
+      "pentan-3-one",
+      "propanone",
+      "butanal",
+      "butan-2-one"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Grignard reagent + carbonyl compound, then water: HCHO → 1° alcohol, other aldehydes → 2° alcohol, ketones → 3° alcohol.",
+      "formula": "",
+      "steps": [
+       "3-Methylpentan-3-ol: the –OH carbon has $\\ce{CH3}$, $\\ce{C2H5}$ and $\\ce{C2H5}$.",
+       "One $\\ce{C2H5}$ came from the Grignard reagent. Left: $\\ce{CH3-CO-C2H5}$, butan-2-one.",
+       "Pentan-3-one would give 3-ethylpentan-3-ol, so it is not A."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 13 May (E)",
+     "q": "Which alcohol can NOT be prepared by the action of a Grignard reagent on methanal?",
+     "o": [
+      "Propan-1-ol",
+      "Ethanol",
+      "Phenylmethanol",
+      "Propan-2-ol"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Grignard reagent + carbonyl compound, then water: HCHO → 1° alcohol, other aldehydes → 2° alcohol, ketones → 3° alcohol.",
+      "formula": "",
+      "steps": [
+       "Methanal always gives a primary alcohol, $\\ce{R-CH2OH}$.",
+       "Propan-2-ol is secondary, so it cannot be made this way."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2022 · 10 Aug (M)",
+     "q": "When aldehyde is treated with excess of monohydric alcohol in presence of dry HCl, it forms",
+     "o": [
+      "Acetal",
+      "Imine",
+      "Oxime",
+      "Hemiacetal"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Alcohols add to aldehydes in dry HCl. One molecule gives a hemiacetal, two give an acetal. Diols give cyclic products.",
+      "formula": "",
+      "steps": [
+       "One mole of alcohol adds to C=O to give a hemiacetal; with excess alcohol and dry HCl a second –OR replaces –OH.",
+       "RCH(OR′)<sub>2</sub> — an acetal. (Oximes come from NH<sub>2</sub>OH, imines from amines.)"
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "reactions",
+   "title": "Aldol, Cannizzaro, Haloform & Reduction",
+   "notes": "<ul><li><b>Aldol</b> (dilute NaOH, α-H needed): $\\ce{2CH3CHO -> CH3CH(OH)CH2CHO ->[\\Delta] CH3CH=CHCHO + H2O}$</li><li><b>Cross aldol</b> of two aldehydes with α-H gives 4 products.</li><li><b>Cannizzaro</b> (conc. NaOH, no α-H): $\\ce{2HCHO + NaOH -> HCOONa + CH3OH}$</li><li><b>Crossed Cannizzaro:</b> HCHO + $\\ce{C6H5CHO}$: HCHO is oxidised to HCOONa and $\\ce{C6H5CHO}$ is reduced to $\\ce{C6H5CH2OH}$.</li><li><b>Haloform:</b> $\\ce{CH3COR + 3I2 + 4NaOH -> CHI3 + RCOONa + 3NaI + 3H2O}$</li></ul>",
+   "formulas": [
+    [
+     "Clemmensen",
+     "\\ce{R2C=O ->[Zn-Hg][conc. HCl] R2CH2}"
+    ],
+    [
+     "Wolff–Kishner",
+     "\\ce{R2C=O ->[NH2NH2][KOH, glycol, \\Delta] R2CH2}"
+    ],
+    [
+     "Aldol product on heating",
+     "\\text{β-hydroxy}\\to\\text{α,β-unsaturated}"
+    ]
+   ],
+   "method": [
+    "Is there an α-hydrogen? Yes + dilute alkali → aldol.",
+    "No α-hydrogen + concentrated alkali → Cannizzaro.",
+    "$\\ce{CH3CO-}$ group + halogen in alkali → haloform."
+   ],
+   "tip": "$\\ce{H2}$/Ni reduces both C=C and C=O. $\\ce{LiAlH4}$ and $\\ce{NaBH4}$ reduce only C=O.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "In the haloform reaction, which group is converted to haloform?",
+     "o": [
+      "–COOH group",
+      "–CHO group",
+      "–$\\ce{CH2}$– group",
+      "$\\ce{CH3-CO-}$ group"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Haloform reaction is given by compounds with $\\ce{CH3-CO-}$ or $\\ce{CH3-CH(OH)-}$. With $\\ce{I2}$/NaOH they give yellow iodoform $\\ce{CHI3}$.",
+      "formula": "",
+      "steps": [
+       "All three H atoms of $\\ce{CH3}$ next to C=O are replaced by halogen: $\\ce{CX3-CO-R}$.",
+       "Alkali then breaks the C–C bond: $\\ce{CHX3 + R-COONa}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (M)",
+     "q": "Acetaldehyde with iodine and NaOH forms",
+     "o": [
+      "iodoform and sodium formate",
+      "iodoform and sodium acetate",
+      "iodoethane and sodium formate",
+      "acetic acid only"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Haloform reaction is given by compounds with $\\ce{CH3-CO-}$ or $\\ce{CH3-CH(OH)-}$. With $\\ce{I2}$/NaOH they give yellow iodoform $\\ce{CHI3}$.",
+      "formula": "",
+      "steps": [
+       "$\\ce{CH3CHO + 3I2 + 4NaOH -> CHI3 + HCOONa + 3NaI + 3H2O}$",
+       "The $\\ce{CH3}$ carbon becomes $\\ce{CHI3}$ and the –CHO part becomes HCOONa."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (E) | MHT-CET 2025 · 26 Apr (M)",
+     "q": "Which compound does NOT give a positive iodoform test?",
+     "o": [
+      "Propanone",
+      "Butan-2-one",
+      "Ethanal",
+      "Pentan-3-one"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Haloform reaction is given by compounds with $\\ce{CH3-CO-}$ or $\\ce{CH3-CH(OH)-}$. With $\\ce{I2}$/NaOH they give yellow iodoform $\\ce{CHI3}$.",
+      "formula": "",
+      "steps": [
+       "Look for $\\ce{CH3-CO-}$. Ethanal, propanone and butan-2-one have it.",
+       "Pentan-3-one is $\\ce{C2H5-CO-C2H5}$: no $\\ce{CH3-CO-}$ group."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "Which compound gives 4-methylpent-3-en-2-one by aldol condensation followed by dehydration?",
+     "o": [
+      "Propanal",
+      "Butanone",
+      "Propanone",
+      "Ethanal"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Aldol condensation needs at least one α-hydrogen. Dilute NaOH joins two molecules to a β-hydroxy compound, which loses water on heating to give an α,β-unsaturated carbonyl compound.",
+      "formula": "",
+      "steps": [
+       "4-Methylpent-3-en-2-one has 6 carbons, so it is made from two 3-carbon molecules.",
+       "$\\ce{2CH3COCH3 ->[Ba(OH)2] (CH3)2C(OH)CH2COCH3 ->[\\Delta] (CH3)2C=CH-CO-CH3 + H2O}$",
+       "So the starting compound is propanone. Propanal would give an aldehyde."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M)",
+     "q": "Which statement about aldol condensation is true?",
+     "o": [
+      "It needs a carbonyl compound with at least one α-hydrogen",
+      "It needs concentrated NaOH and no α-hydrogen",
+      "It is a reaction of carboxylic acids",
+      "It is given by benzaldehyde alone"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Aldol condensation needs at least one α-hydrogen. Dilute NaOH joins two molecules to a β-hydroxy compound, which loses water on heating to give an α,β-unsaturated carbonyl compound.",
+      "formula": "",
+      "steps": [
+       "Dilute alkali removes an α-hydrogen to form a carbanion, which attacks another C=O. Without α-H this cannot start.",
+       "Benzaldehyde alone has no α-H."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (E)",
+     "q": "A mixture of ethanal and propanal is treated with dilute NaOH. The number of aldol products formed is",
+     "o": [
+      "4",
+      "3",
+      "1",
+      "2"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Aldol condensation needs at least one α-hydrogen. Dilute NaOH joins two molecules to a β-hydroxy compound, which loses water on heating to give an α,β-unsaturated carbonyl compound.",
+      "formula": "",
+      "steps": [
+       "Both aldehydes have α-hydrogen, so each can act as the attacking part or as the part attacked.",
+       "Self aldols: ethanal + ethanal, propanal + propanal (2).",
+       "Cross aldols: ethanal attacks propanal, propanal attacks ethanal (2). Total 4."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (E) | MHT-CET 2026 · 12 May (M)",
+     "q": "Which aldehyde undergoes the Cannizzaro reaction?",
+     "o": [
+      "$\\ce{CH3CHO}$",
+      "$\\ce{C6H5CHO}$",
+      "$\\ce{C6H5CH2CHO}$",
+      "$\\ce{C2H5CHO}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Aldehydes with <b>no</b> α-hydrogen (HCHO, $\\ce{C6H5CHO}$) with conc. NaOH undergo Cannizzaro reaction: one molecule is oxidised to the acid salt, another is reduced to the alcohol.",
+      "formula": "",
+      "steps": [
+       "α-Carbon is the carbon next to –CHO.",
+       "In $\\ce{C6H5CHO}$ the α-carbon is a ring carbon with no H: Cannizzaro is possible.",
+       "The others have α-H and give aldol with alkali."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (M)",
+     "q": "Which statement about the Cannizzaro reaction is true?",
+     "o": [
+      "It needs dilute alkali",
+      "It is given by aldehydes with α-hydrogen",
+      "Only an acid salt is formed",
+      "One molecule of aldehyde is oxidised and another is reduced"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Aldehydes with <b>no</b> α-hydrogen (HCHO, $\\ce{C6H5CHO}$) with conc. NaOH undergo Cannizzaro reaction: one molecule is oxidised to the acid salt, another is reduced to the alcohol.",
+      "formula": "",
+      "steps": [
+       "$\\ce{2C6H5CHO + NaOH -> C6H5COONa + C6H5CH2OH}$",
+       "One molecule goes to the acid salt (oxidation), the other to the alcohol (reduction): disproportionation."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (M)",
+     "q": "Which of the following is a disproportionation reaction?",
+     "o": [
+      "Etard reaction",
+      "Cannizzaro reaction",
+      "Clemmensen reduction",
+      "Aldol condensation"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Aldehydes with <b>no</b> α-hydrogen (HCHO, $\\ce{C6H5CHO}$) with conc. NaOH undergo Cannizzaro reaction: one molecule is oxidised to the acid salt, another is reduced to the alcohol.",
+      "formula": "",
+      "steps": [
+       "In disproportionation the same substance is both oxidised and reduced.",
+       "This happens to the aldehyde in the Cannizzaro reaction."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M)",
+     "q": "Reduction of a carbonyl group to $\\ce{CH2}$ with Zn–Hg and conc. HCl is",
+     "o": [
+      "Clemmensen reduction",
+      "Rosenmund reduction",
+      "Stephen reduction",
+      "Wolff–Kishner reduction"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Reduction of C=O to $\\ce{CH2}$: Clemmensen (Zn–Hg, conc. HCl) or Wolff–Kishner ($\\ce{NH2NH2}$, then KOH in ethylene glycol).",
+      "formula": "",
+      "steps": [
+       "Zinc amalgam with conc. HCl (acidic medium) = Clemmensen.",
+       "Hydrazine with KOH (basic medium) = Wolff–Kishner."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "$\\ce{CH3-CH=CH-CH2-CHO}$ gives P with $\\ce{H2}$/Ni and Q with $\\ce{LiAlH4}$ followed by hydrolysis. P and Q are",
+     "o": [
+      "pentan-1-ol and pent-3-en-1-ol",
+      "pentanal and pent-3-en-1-ol",
+      "pentan-1-ol and pentanal",
+      "pent-3-en-1-ol and pentan-1-ol"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "$\\ce{H2}$/Ni reduces both C=C and C=O. $\\ce{LiAlH4}$ reduces C=O but leaves an isolated C=C.",
+      "formula": "",
+      "steps": [
+       "P: both groups are reduced: $\\ce{CH3CH2CH2CH2CH2OH}$, pentan-1-ol.",
+       "Q: only –CHO is reduced: $\\ce{CH3-CH=CH-CH2-CH2OH}$, pent-3-en-1-ol."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (E)",
+     "q": "Acetone is heated with $\\ce{CrO3}$ (strong oxidation). The main organic product is",
+     "o": [
+      "ethanoic acid",
+      "ethanal",
+      "propanoic acid",
+      "propan-2-ol"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Ketones resist mild oxidation. Strong oxidising agents break the C–C bond next to C=O and give acids with fewer carbons.",
+      "formula": "",
+      "steps": [
+       "$\\ce{CH3-CO-CH3 ->[O] CH3COOH + CO2 + H2O}$",
+       "The main organic product has 2 carbons: ethanoic acid."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "Which reaction is used to synthesize straight-chain alkylbenzenes?",
+     "o": [
+      "Etard",
+      "Wolf kishner reduction",
+      "Rosenmund reduction",
+      "Stephen's reaction"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Reduction of C=O to $\\ce{CH2}$: Clemmensen (Zn–Hg, conc. HCl) or Wolff–Kishner ($\\ce{NH2NH2}$, then KOH in ethylene glycol).",
+      "formula": "",
+      "steps": [
+       "Friedel–Crafts alkylation gives rearranged (branched) products, so straight-chain alkylbenzenes are made by acylation followed by reduction of C=O to CH<sub>2</sub>.",
+       "Wolff–Kishner (NH<sub>2</sub>NH<sub>2</sub>, KOH, ethylene glycol) reduces the aryl ketone to the alkylbenzene; Etard, Rosenmund and Stephen reactions give aldehydes."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (E) | MHT-CET 2024 · 03 May (M)",
+     "q": "Propanone is treated with $\\ce{Ba(OH)2}$ and the product is heated to remove water. The final product (mesityl oxide) is",
+     "o": [
+      "$\\ce{CH3-CH=CH-CO-CH3}$",
+      "$\\ce{(CH3)2C(OH)-CH2-CO-CH3}$",
+      "$\\ce{(CH3)2C=CH-CO-CH3}$",
+      "$\\ce{CH3-CH=CH-CHO}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Aldol condensation needs at least one α-hydrogen. Dilute NaOH joins two molecules to a β-hydroxy compound, which loses water on heating to give an α,β-unsaturated carbonyl compound.",
+      "formula": "",
+      "steps": [
+       "First product: $\\ce{(CH3)2C(OH)-CH2-CO-CH3}$, a β-hydroxy ketone (diacetone alcohol).",
+       "Loss of water gives $\\ce{(CH3)2C=CH-CO-CH3}$: 4-methylpent-3-en-2-one, mesityl oxide."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (E)",
+     "q": "Ethanal is treated with dilute NaOH and the product is heated with loss of water. The final product B is",
+     "o": [
+      "3-hydroxybutanal",
+      "but-2-enal",
+      "butanal",
+      "but-3-enal"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Aldol condensation needs at least one α-hydrogen. Dilute NaOH joins two molecules to a β-hydroxy compound, which loses water on heating to give an α,β-unsaturated carbonyl compound.",
+      "formula": "",
+      "steps": [
+       "A: $\\ce{CH3-CH(OH)-CH2-CHO}$, 3-hydroxybutanal (aldol).",
+       "B: $\\ce{CH3-CH=CH-CHO}$, but-2-enal (crotonaldehyde)."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (M)",
+     "q": "Formaldehyde and benzaldehyde are heated with conc. NaOH. The products are",
+     "o": [
+      "sodium formate and methanol only",
+      "sodium benzoate and methanol",
+      "benzoic acid and formic acid",
+      "sodium formate and benzyl alcohol"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Aldehydes with <b>no</b> α-hydrogen (HCHO, $\\ce{C6H5CHO}$) with conc. NaOH undergo Cannizzaro reaction: one molecule is oxidised to the acid salt, another is reduced to the alcohol.",
+      "formula": "",
+      "steps": [
+       "Both have no α-H: crossed Cannizzaro.",
+       "HCHO is oxidised more easily, so it becomes HCOONa. Benzaldehyde is reduced to $\\ce{C6H5CH2OH}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 27 Apr (E) | MHT-CET 2025 · 25 Apr (M)",
+     "q": "Reduction of a ketone to an alkane using hydrazine, then KOH in ethylene glycol with heat, is",
+     "o": [
+      "Wolff–Kishner reduction",
+      "Etard reaction",
+      "Clemmensen reduction",
+      "Rosenmund reduction"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Reduction of C=O to $\\ce{CH2}$: Clemmensen (Zn–Hg, conc. HCl) or Wolff–Kishner ($\\ce{NH2NH2}$, then KOH in ethylene glycol).",
+      "formula": "",
+      "steps": [
+       "$\\ce{R2C=O ->[NH2NH2] R2C=N-NH2 ->[KOH, glycol] R2CH2 + N2}$",
+       "Hydrazine identifies the Wolff–Kishner reaction."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 02 May (E)",
+     "q": "Ethyl phenyl ketone is treated with $\\ce{NH2NH2}$ and then heated with KOH in ethylene glycol. The product is",
+     "o": [
+      "1-phenylpropan-1-ol",
+      "ethylbenzene",
+      "isopropylbenzene",
+      "n-propylbenzene"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Reduction of C=O to $\\ce{CH2}$: Clemmensen (Zn–Hg, conc. HCl) or Wolff–Kishner ($\\ce{NH2NH2}$, then KOH in ethylene glycol).",
+      "formula": "",
+      "steps": [
+       "$\\ce{C6H5-CO-C2H5}$: the C=O becomes $\\ce{CH2}$.",
+       "$\\ce{C6H5-CH2-CH2-CH3}$: n-propylbenzene, a straight-chain alkylbenzene."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 12 May (M)",
+     "q": "What type of following phenomena does the Cannizzaro reaction exhibit?",
+     "o": [
+      "Disproportionation",
+      "Nucleophilic addition",
+      "Decomposition",
+      "Elimination"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Aldehydes with <b>no</b> α-hydrogen (HCHO, $\\ce{C6H5CHO}$) with conc. NaOH undergo Cannizzaro reaction: one molecule is oxidised to the acid salt, another is reduced to the alcohol.",
+      "formula": "",
+      "steps": [
+       "Aldehydes without α-H (e.g. HCHO, C<sub>6</sub>H<sub>5</sub>CHO) with conc. NaOH: one molecule is oxidised to the acid salt and another reduced to the alcohol.",
+       "Simultaneous oxidation and reduction of the same species = disproportionation."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 09 May (M)",
+     "q": "What type of reaction is the formation of aldol from aldehyde?",
+     "o": [
+      "Addition reaction",
+      "Substitution reaction",
+      "Condensation reaction",
+      "Elimination reaction"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Aldol condensation needs at least one α-hydrogen. Dilute NaOH joins two molecules to a β-hydroxy compound, which loses water on heating to give an α,β-unsaturated carbonyl compound.",
+      "formula": "",
+      "steps": [
+       "Two molecules of an aldehyde with α-H join in presence of dilute alkali to give a β-hydroxy aldehyde (aldol).",
+       "Joining of two molecules into a larger one is called aldol condensation."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which compound undergoes the Cannizzaro reaction?",
+     "o": [
+      "CH<sub>3</sub>CHO",
+      "CH<sub>3</sub>COCH<sub>3</sub>",
+      "CH<sub>3</sub>CH<sub>2</sub>CHO",
+      "HCHO"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Aldehydes with <b>no</b> α-hydrogen (HCHO, $\\ce{C6H5CHO}$) with conc. NaOH undergo Cannizzaro reaction: one molecule is oxidised to the acid salt, another is reduced to the alcohol.",
+      "formula": "",
+      "steps": [
+       "Cannizzaro needs an aldehyde with no α-hydrogen.",
+       "HCHO has none; the others have α-H and undergo aldol instead."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Ethanal on heating with dilute NaOH finally gives",
+     "o": [
+      "butanal",
+      "but-2-enal",
+      "ethanol and ethanoic acid",
+      "3-hydroxybutanoic acid"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Aldol condensation needs at least one α-hydrogen. Dilute NaOH joins two molecules to a β-hydroxy compound, which loses water on heating to give an α,β-unsaturated carbonyl compound.",
+      "formula": "",
+      "steps": [
+       "2CH<sub>3</sub>CHO → CH<sub>3</sub>CH(OH)CH<sub>2</sub>CHO (aldol).",
+       "On heating it loses water → CH<sub>3</sub>CH=CHCHO (but-2-enal, crotonaldehyde)."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Clemmensen reduction converts >C=O to >CH<sub>2</sub> using",
+     "o": [
+      "NH<sub>2</sub>NH<sub>2</sub> and KOH in ethylene glycol",
+      "LiAlH<sub>4</sub>",
+      "Zn–Hg and conc. HCl",
+      "H<sub>2</sub> with Pd–BaSO<sub>4</sub>"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Reduction of C=O to $\\ce{CH2}$: Clemmensen (Zn–Hg, conc. HCl) or Wolff–Kishner ($\\ce{NH2NH2}$, then KOH in ethylene glycol).",
+      "formula": "",
+      "steps": [
+       "Clemmensen: zinc amalgam + conc. HCl. Hydrazine/KOH is the Wolff–Kishner reduction."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "tests",
+   "title": "Tests for Aldehydes & Ketones",
+   "notes": "<table><tr><th>Test</th><th>Observation</th><th>Given by</th></tr><tr><td>Tollens' (ammoniacal $\\ce{AgNO3}$)</td><td>Silver mirror</td><td>All aldehydes</td></tr><tr><td>Fehling's</td><td>Red $\\ce{Cu2O}$</td><td>Aliphatic aldehydes</td></tr><tr><td>Schiff's</td><td>Pink / magenta</td><td>Aldehydes</td></tr><tr><td>Sodium nitroprusside</td><td>Red colour</td><td>Ketones with $\\ce{CH3CO-}$ or α-H</td></tr><tr><td>2,4-DNP</td><td>Orange-yellow ppt</td><td>Both</td></tr></table>",
+   "formulas": [
+    [
+     "Tollens' test",
+     "\\ce{RCHO + 2[Ag(NH3)2]+ + 3OH- -> RCOO- + 2Ag + 4NH3 + 2H2O}"
+    ],
+    [
+     "Fehling's test",
+     "\\ce{RCHO + 2Cu^2+ + 5OH- -> RCOO- + Cu2O + 3H2O}"
+    ]
+   ],
+   "method": [],
+   "tip": "Benzaldehyde gives Tollens' test but <b>not</b> Fehling's test. This difference is a favourite question.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 20 May (M) | MHT-CET 2023 · 09 May (E)",
+     "q": "Which compound gives a silver mirror with ammoniacal silver nitrate?",
+     "o": [
+      "Propan-1-ol",
+      "Propanal",
+      "Acetophenone",
+      "Propanone"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Aldehydes are easily oxidised, ketones are not. So aldehydes reduce Tollens' reagent (silver mirror), Fehling's solution (red $\\ce{Cu2O}$) and turn Schiff's reagent pink.",
+      "formula": "",
+      "steps": [
+       "The reagent is Tollens' reagent. It oxidises aldehydes and is reduced to metallic silver.",
+       "Propanal is the only aldehyde."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "In Tollens' test, an aldehyde gives",
+     "o": [
+      "a shining silver mirror on the test tube",
+      "a yellow precipitate",
+      "a pink colour",
+      "a red precipitate"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Aldehydes are easily oxidised, ketones are not. So aldehydes reduce Tollens' reagent (silver mirror), Fehling's solution (red $\\ce{Cu2O}$) and turn Schiff's reagent pink.",
+      "formula": "",
+      "steps": [
+       "$\\ce{[Ag(NH3)2]+}$ is reduced to Ag, which sticks to the glass.",
+       "Red precipitate = Fehling, pink = Schiff, yellow = iodoform."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (E) | MHT-CET 2026 · 20 Apr (E)",
+     "q": "Which compound gives a pink colour with Schiff's reagent?",
+     "o": [
+      "Ethanoic acid",
+      "Ethanal",
+      "Propanone",
+      "Benzophenone"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Aldehydes are easily oxidised, ketones are not. So aldehydes reduce Tollens' reagent (silver mirror), Fehling's solution (red $\\ce{Cu2O}$) and turn Schiff's reagent pink.",
+      "formula": "",
+      "steps": [
+       "Schiff's reagent is given by aldehydes, not by ketones or acids.",
+       "Ethanal is the only aldehyde here."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M)",
+     "q": "Benzaldehyde on oxidation with $\\ce{KMnO4}$ gives",
+     "o": [
+      "acetophenone",
+      "benzoic acid",
+      "benzyl alcohol",
+      "benzene"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Aldehydes are easily oxidised, ketones are not. So aldehydes reduce Tollens' reagent (silver mirror), Fehling's solution (red $\\ce{Cu2O}$) and turn Schiff's reagent pink.",
+      "formula": "",
+      "steps": [
+       "$\\ce{C6H5CHO ->[KMnO4] C6H5COOH}$. An aldehyde is oxidised to an acid with the same number of carbons."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "Which of the following tests is used to identify ketones ?",
+     "o": [
+      "Sodium nitroprusside test",
+      "Felhing test",
+      "Tollen's test",
+      "Schiff test"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Aldehydes are easily oxidised, ketones are not. So aldehydes reduce Tollens' reagent (silver mirror), Fehling's solution (red $\\ce{Cu2O}$) and turn Schiff's reagent pink.",
+      "formula": "",
+      "steps": [
+       "Tollens’, Schiff’s and Fehling’s tests are given by aldehydes, not ketones.",
+       "Ketones (with α-H) give a red/violet colour with sodium nitroprusside in alkaline solution."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following does NOT give a silver mirror with Tollens’ reagent?",
+     "o": [
+      "Acetone",
+      "Formaldehyde",
+      "Glucose",
+      "Acetaldehyde"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Aldehydes are easily oxidised, ketones are not. So aldehydes reduce Tollens' reagent (silver mirror), Fehling's solution (red $\\ce{Cu2O}$) and turn Schiff's reagent pink.",
+      "formula": "",
+      "steps": [
+       "Tollens’ reagent is reduced by aldehydes (and reducing sugars).",
+       "Ketones such as acetone are not oxidised by it."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "acids",
+   "title": "Carboxylic Acids",
+   "notes": "<h4>Acid strength</h4><p>$\\ce{CF3COOH}$ &gt; $\\ce{CCl3COOH}$ &gt; $\\ce{CHCl2COOH}$ &gt; $\\ce{ClCH2COOH}$ &gt; HCOOH &gt; $\\ce{C6H5COOH}$ &gt; $\\ce{CH3COOH}$</p><table><tr><th>Reagent</th><th>Product from RCOOH</th></tr><tr><td>$\\ce{SOCl2}$, $\\ce{PCl5}$</td><td>RCOCl</td></tr><tr><td>R′OH, conc. $\\ce{H2SO4}$</td><td>Ester (Fischer)</td></tr><tr><td>$\\ce{NH3}$, heat</td><td>Amide</td></tr><tr><td>$\\ce{P2O5}$, heat</td><td>Anhydride</td></tr><tr><td>$\\ce{LiAlH4}$</td><td>$\\ce{RCH2OH}$</td></tr><tr><td>NaOH + CaO, heat (sodium salt)</td><td>RH (decarboxylation)</td></tr><tr><td>$\\ce{Cl2}$, red P</td><td>α-chloro acid (HVZ)</td></tr><tr><td>$\\ce{NaHCO3}$</td><td>$\\ce{CO2}$ gas (test)</td></tr></table>",
+   "formulas": [
+    [
+     "Esterification",
+     "\\ce{RCOOH + R'OH <=>[H+] RCOOR' + H2O}"
+    ],
+    [
+     "Decarboxylation",
+     "\\ce{RCOONa + NaOH ->[CaO, \\Delta] RH + Na2CO3}"
+    ],
+    [
+     "Lower pKa",
+     "\\Rightarrow\\text{stronger acid}"
+    ]
+   ],
+   "method": [],
+   "tip": "Acid strength: more Cl, closer Cl, and more electronegative halogen all make the acid stronger.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "Which of the following compounds reacts with Grignard's reagent and hydrolyzes further to form carboxylic acid?",
+     "o": [
+      "ethanal",
+      "methanal",
+      "methyl cyanide",
+      "carbon dioxide"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A Grignard reagent adds to $\\ce{CO2}$ (dry ice). Hydrolysis then gives an acid with one carbon more.",
+      "formula": "",
+      "steps": [
+       "$\\text{RMgX} + \\text{CO}_2 \\to \\text{RCOOMgX} \\xrightarrow{\\text{H}_3\\text{O}^+} \\text{RCOOH}$",
+       "Methanal gives a 1° alcohol, ethanal a 2° alcohol and methyl cyanide a ketone."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 05 May (E)",
+     "q": "Which among the following is dicarboxylic acid?",
+     "o": [
+      "Butyric acid",
+      "Caproic acid",
+      "Valeric acid",
+      "Glutaric acid"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Count the –COOH groups: mono, di and tricarboxylic acids.",
+      "formula": "",
+      "steps": [
+       "Glutaric acid is HOOC–(CH<sub>2</sub>)<sub>3</sub>–COOH (pentanedioic acid) — two –COOH groups.",
+       "Valeric (pentanoic), caproic (hexanoic) and butyric (butanoic) acids are monocarboxylic."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 02 May (E)",
+     "q": "Which of the following is a tricarboxylic acid?",
+     "o": [
+      "Propionic acid",
+      "Malonic acid",
+      "Oxalic acid",
+      "Citric acid"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Count the –COOH groups: mono, di and tricarboxylic acids.",
+      "formula": "",
+      "steps": [
+       "Citric acid (2-hydroxypropane-1,2,3-tricarboxylic acid) has three –COOH groups.",
+       "Propionic acid is mono-, oxalic and malonic acids are dicarboxylic."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2022 · 08 Aug (E)",
+     "q": "What is the source of L-Lactic acid from the following?",
+     "o": [
+      "Lemon",
+      "Curd",
+      "Tamarind",
+      "Vinegar"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Many carboxylic acids are named after their natural source: formic (ants), acetic (vinegar), lactic (milk), citric (lemon).",
+      "formula": "",
+      "steps": [
+       "Lactic acid is formed by bacterial fermentation of lactose in milk — it gives curd its sour taste.",
+       "Tamarind contains tartaric acid, vinegar acetic acid and lemon citric acid."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which reagent reduces ethanoic acid to ethanol?",
+     "o": [
+      "$\\ce{LiAlH4}$",
+      "$\\ce{SnCl2}$/HCl",
+      "$\\ce{NaBH4}$",
+      "$\\ce{H2}$, Pd–$\\ce{BaSO4}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "–COOH reactions: –OH is replaced (by Cl, OR, $\\ce{NH2}$), or the group is reduced to $\\ce{CH2OH}$, or it is lost as $\\ce{CO2}$.",
+      "formula": "",
+      "steps": [
+       "–COOH is hard to reduce and needs the strong reagent $\\ce{LiAlH4}$.",
+       "$\\ce{NaBH4}$ reduces aldehydes and ketones but not acids."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The correct increasing order of acid strength is",
+     "o": [
+      "$\\ce{Cl3CCOOH}$ < $\\ce{Cl2CHCOOH}$ < $\\ce{ClCH2COOH}$ < $\\ce{CH3COOH}$",
+      "$\\ce{ClCH2COOH}$ < $\\ce{CH3COOH}$ < $\\ce{Cl2CHCOOH}$ < $\\ce{Cl3CCOOH}$",
+      "$\\ce{CH3COOH}$ < $\\ce{Cl3CCOOH}$ < $\\ce{Cl2CHCOOH}$ < $\\ce{ClCH2COOH}$",
+      "$\\ce{CH3COOH}$ < $\\ce{ClCH2COOH}$ < $\\ce{Cl2CHCOOH}$ < $\\ce{Cl3CCOOH}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Carboxylic acids are acidic because the carboxylate ion is stabilised by resonance over two oxygen atoms. Electron-pulling groups (Cl, $\\ce{NO2}$) near –COOH increase acidity; alkyl groups decrease it.",
+      "formula": "",
+      "steps": [
+       "Cl pulls electrons (−I effect) and stabilises the carboxylate ion.",
+       "Each extra Cl makes the acid stronger, so strength rises from 0 to 3 Cl atoms."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Sodium ethanoate heated with soda lime gives",
+     "o": [
+      "ethene",
+      "ethanal",
+      "ethane",
+      "methane"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Decarboxylation removes –COONa as sodium carbonate, so the alkane has one carbon less than the acid.",
+      "formula": "",
+      "steps": [
+       "$\\ce{CH3COONa + NaOH ->[CaO, \\Delta] CH4 + Na2CO3}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which test distinguishes ethanoic acid from phenol?",
+     "o": [
+      "Litmus test",
+      "$\\ce{NaHCO3}$ test",
+      "Reaction with NaOH",
+      "Reaction with sodium"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Carboxylic acids are stronger than carbonic acid; phenol is weaker.",
+      "formula": "",
+      "steps": [
+       "Ethanoic acid with $\\ce{NaHCO3}$ gives brisk effervescence of $\\ce{CO2}$. Phenol does not.",
+       "Both turn blue litmus red, dissolve in NaOH and give $\\ce{H2}$ with Na."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The strongest acid among the following is",
+     "o": [
+      "CH<sub>3</sub>COOH",
+      "Cl<sub>2</sub>CH–COOH",
+      "Cl<sub>3</sub>C–COOH",
+      "ClCH<sub>2</sub>COOH"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Carboxylic acids are acidic because the carboxylate ion is stabilised by resonance over two oxygen atoms. Electron-pulling groups (Cl, $\\ce{NO2}$) near –COOH increase acidity; alkyl groups decrease it.",
+      "formula": "",
+      "steps": [
+       "Each –Cl withdraws electrons (−I) and stabilises the carboxylate ion.",
+       "Three Cl atoms → trichloroacetic acid is strongest."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Carboxylic acids with α-hydrogen react with Cl<sub>2</sub>/red P to give",
+     "o": [
+      "chloroalkanes",
+      "acid chlorides",
+      "β-chloro acids",
+      "α-chloro acids"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "–COOH reactions: –OH is replaced (by Cl, OR, $\\ce{NH2}$), or the group is reduced to $\\ce{CH2OH}$, or it is lost as $\\ce{CO2}$.",
+      "formula": "",
+      "steps": [
+       "HVZ reaction: R–CH<sub>2</sub>–COOH + Cl<sub>2</sub> (red P) → R–CHCl–COOH (α-halogenation)."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  }
+ ]
+}

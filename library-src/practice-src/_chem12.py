@@ -25,7 +25,19 @@ _BANK = json.load(open(os.path.join(HERE, '..', 'mhtcet-src', 'bank', 'chemistry
 _SPLIT = re.compile(r'(\$[^$]+\$)')
 
 
+def txt(t):
+    """plain-text fields are escaped by build.py, so keep real < and > here (notes stay HTML)"""
+    return ce(t).replace('&lt;', '<').replace('&gt;', '>').replace('&amp;', '&')
+
+
 def ce(t):
+    out = _ce(t)
+    bad = [p for p in _SPLIT.split(out) if not p.startswith('$') and re.search(r'[{}\\$]', p)]
+    assert not bad, 'unmatched brace, backslash or $ in: ' + t
+    return out
+
+
+def _ce(t):
     return ''.join(p if p.startswith('$') and len(p) > 1 else re.sub(r'\{([^{}]+)\}', lambda m: r'$\ce{' + m.group(1) + '}$', p)
                    for p in _SPLIT.split(t))
 
@@ -60,8 +72,8 @@ class Chapter:
     def add(self, tid, codes, q, right, wrong, c, f, steps, trap=None):
         assert len(wrong) == 3 and len({right, *wrong}) == 4, (q, right, wrong)
         assert steps, q
-        sol = {'concept': ce(self._c(c)), 'formula': ce(f) if f else '', 'steps': [ce(s) for s in steps], 'trap': ce(trap) if trap else ''}
-        self.topic(tid)['qs'].append((codes if codes.startswith('MHT') else S(codes), ce(q), ce(right), [ce(w) for w in wrong], sol))
+        sol = {'concept': txt(self._c(c)), 'formula': txt(f) if f else '', 'steps': [txt(s) for s in steps], 'trap': txt(trap) if trap else ''}
+        self.topic(tid)['qs'].append((codes if codes.startswith('MHT') else S(codes), txt(q), txt(right), [txt(w) for w in wrong], sol))
 
     def num(self, tid, codes, q, val, unit, cands, c, f, steps, trap=None, sig=3):
         """numerical question: cands = values reached by typical mistakes (extra ones are made up if they coincide)"""
@@ -88,8 +100,8 @@ class Chapter:
                 self.T.append({'id': i, 'title': t, 'notes': '', 'formulas': [], 'method': [], 'tip': None, 'qs': []})
             elif k == 'N': self.T[-1]['notes'] += ce(v)
             elif k == 'F': a, b = v.split(' :: '); self.T[-1]['formulas'].append([a, b])
-            elif k == 'M': self.T[-1]['method'].append(ce(v))
-            elif k == 'T': self.T[-1]['tip'] = ce(v)
+            elif k == 'M': self.T[-1]['method'].append(txt(v))
+            elif k == 'T': self.T[-1]['tip'] = txt(v)
             elif k == 'K': a, b = v.split(' :: ', 1); self.K[a] = b
             elif k == 'Q': flush(); a, b = v.split(' | ', 1); q = {'Q': (a.strip(), b), '>': []}
             elif k == '-': q['-'] = [x.strip() for x in v.split('||')]
@@ -108,7 +120,7 @@ class Chapter:
             if tid is None: continue
             o = list(it['o']); right = o.pop(it['a'])
             self.topic(tid)['qs'].append((it['src'] or 'Practice (CET pattern)', it['q'], right, o,
-                                          {'concept': ce(self._c(c)), 'formula': '', 'steps': list(it['sol']), 'trap': ''}))
+                                          {'concept': txt(self._c(c)), 'formula': '', 'steps': list(it['sol']), 'trap': ''}))
 
     def write(self):
         rng, total, seen = random.Random(self.name), 0, {}
@@ -128,6 +140,6 @@ class Chapter:
             t['qs'] = out; total += len(out)
             assert out and t['formulas'] and t['notes'], t['id']
         path = os.path.join(HERE, '..', 'practice', self.name + '.json')
-        json.dump({'chapter': self.title, 'math': True, 'total': total, 'topics': self.T}, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         dated = sum(not q['tag'].startswith('Practice') for t in self.T for q in t['qs'])
+        json.dump({'chapter': self.title, 'math': True, 'total': total, 'pyqs': dated, 'topics': self.T}, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         print(f'{self.title}: {total} questions ({dated} dated PYQs), {len(self.T)} topics')

@@ -138,7 +138,7 @@ c @sign
 > The factor 2 has no effect on potential.
 
 # nernst | Nernst Equation, ΔG° & Equilibrium Constant
-N <p>For {M^{n+} + n e- -> M} the reduction potential <b>falls</b> when {[M^n+]} falls. For a cell, increasing the cathode ion concentration raises the emf and increasing the anode ion concentration lowers it.</p><p>At equilibrium $E_{cell}=0$, which gives $\log K=nE^\circ/0.0592$.</p>
+N <p>For $\ce{M^{n+} + n e- -> M}$ the reduction potential <b>falls</b> when {[M^n+]} falls. For a cell, increasing the cathode ion concentration raises the emf and increasing the anode ion concentration lowers it.</p><p>At equilibrium $E_{cell}=0$, which gives $\log K=nE^\circ/0.0592$.</p>
 F Electrode :: E=E^\circ+\dfrac{0.0592}{n}\log[\text{M}^{n+}]
 F Cell :: E_{cell}=E^\circ_{cell}-\dfrac{0.0592}{n}\log\dfrac{[\text{anode ion}]}{[\text{cathode ion}]}
 F Equilibrium constant :: \log K=\dfrac{n\,E^\circ_{cell}}{0.0592}

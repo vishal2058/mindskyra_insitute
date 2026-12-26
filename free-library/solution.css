@@ -20,3 +20,7 @@
 [data-theme=dark] .notes th,[data-theme=dark] .notes td{border-color:#2c3068}[data-theme=dark] .notes th{background:#191c47}
 @media(max-width:640px){.sol .sb,.wsteps li{padding:9px 11px!important}}
 @media print{.sol .sb,.wsteps li{break-inside:avoid}}
+/* long equations scroll inside their own box, never the whole page */
+.qt,.notes p,.notes li,.method li,.tip>div,.fb .cat{overflow-x:auto;overflow-y:hidden;min-width:0;max-width:100%}
+.content,.topic,.qc{min-width:0}.also,.fb .ca{overflow-wrap:anywhere}
+.opts,.sol,.wsteps{grid-template-columns:minmax(0,1fr)}.fb .ca{display:flex;flex-wrap:wrap}.fb .ca .cat{max-width:100%;overflow-x:auto}

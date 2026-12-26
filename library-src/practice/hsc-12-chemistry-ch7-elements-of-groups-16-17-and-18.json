@@ -2,6 +2,7 @@
  "chapter": "Elements of Groups 16, 17 and 18",
  "math": true,
  "total": 76,
+ "pyqs": 70,
  "topics": [
   {
    "id": "group16",
@@ -125,10 +126,10 @@
      "tag": "MHT-CET 2025 · 05 May (E)",
      "q": "The correct order of acidity of the hydrides of group 16 is",
      "o": [
-      "$\\ce{H2O}$ &lt; $\\ce{H2Te}$ &lt; $\\ce{H2Se}$ &lt; $\\ce{H2S}$",
-      "$\\ce{H2O}$ &lt; $\\ce{H2S}$ &lt; $\\ce{H2Se}$ &lt; $\\ce{H2Te}$",
-      "$\\ce{H2Te}$ &lt; $\\ce{H2Se}$ &lt; $\\ce{H2S}$ &lt; $\\ce{H2O}$",
-      "$\\ce{H2S}$ &lt; $\\ce{H2O}$ &lt; $\\ce{H2Se}$ &lt; $\\ce{H2Te}$"
+      "$\\ce{H2O}$ < $\\ce{H2Te}$ < $\\ce{H2Se}$ < $\\ce{H2S}$",
+      "$\\ce{H2O}$ < $\\ce{H2S}$ < $\\ce{H2Se}$ < $\\ce{H2Te}$",
+      "$\\ce{H2Te}$ < $\\ce{H2Se}$ < $\\ce{H2S}$ < $\\ce{H2O}$",
+      "$\\ce{H2S}$ < $\\ce{H2O}$ < $\\ce{H2Se}$ < $\\ce{H2Te}$"
      ],
      "a": 1,
      "exp": {
@@ -145,10 +146,10 @@
      "tag": "MHT-CET 2025 · 19 Apr (M)",
      "q": "The correct order of thermal stability of the hydrides of group 16 is",
      "o": [
-      "$\\ce{H2S}$ &gt; $\\ce{H2O}$ &gt; $\\ce{H2Se}$ &gt; $\\ce{H2Te}$",
-      "$\\ce{H2O}$ &gt; $\\ce{H2S}$ &gt; $\\ce{H2Se}$ &gt; $\\ce{H2Te}$",
-      "$\\ce{H2Te}$ &gt; $\\ce{H2Se}$ &gt; $\\ce{H2S}$ &gt; $\\ce{H2O}$",
-      "$\\ce{H2O}$ &gt; $\\ce{H2Te}$ &gt; $\\ce{H2Se}$ &gt; $\\ce{H2S}$"
+      "$\\ce{H2S}$ > $\\ce{H2O}$ > $\\ce{H2Se}$ > $\\ce{H2Te}$",
+      "$\\ce{H2O}$ > $\\ce{H2S}$ > $\\ce{H2Se}$ > $\\ce{H2Te}$",
+      "$\\ce{H2Te}$ > $\\ce{H2Se}$ > $\\ce{H2S}$ > $\\ce{H2O}$",
+      "$\\ce{H2O}$ > $\\ce{H2Te}$ > $\\ce{H2Se}$ > $\\ce{H2S}$"
      ],
      "a": 1,
      "exp": {
@@ -283,7 +284,7 @@
      }
     },
     {
-     "tag": "MHT-CET 2020 · 20 Sep (M)",
+     "tag": "MHT-CET 2021",
      "q": "How many allotropes of selenium are commonly known?",
      "o": [
       "3",
@@ -627,17 +628,17 @@
      "tag": "MHT-CET 2026 · 14 May (E)",
      "q": "The correct order of bond dissociation enthalpy of halogens is",
      "o": [
-      "$\\ce{Cl2}$ &gt; $\\ce{Br2}$ &gt; $\\ce{F2}$ &gt; $\\ce{I2}$",
-      "$\\ce{F2}$ &gt; $\\ce{Cl2}$ &gt; $\\ce{Br2}$ &gt; $\\ce{I2}$",
-      "$\\ce{I2}$ &gt; $\\ce{Br2}$ &gt; $\\ce{Cl2}$ &gt; $\\ce{F2}$",
-      "$\\ce{Cl2}$ &gt; $\\ce{F2}$ &gt; $\\ce{Br2}$ &gt; $\\ce{I2}$"
+      "$\\ce{Cl2}$ > $\\ce{Br2}$ > $\\ce{F2}$ > $\\ce{I2}$",
+      "$\\ce{F2}$ > $\\ce{Cl2}$ > $\\ce{Br2}$ > $\\ce{I2}$",
+      "$\\ce{I2}$ > $\\ce{Br2}$ > $\\ce{Cl2}$ > $\\ce{F2}$",
+      "$\\ce{Cl2}$ > $\\ce{F2}$ > $\\ce{Br2}$ > $\\ce{I2}$"
      ],
      "a": 0,
      "exp": {
       "concept": "Bond dissociation enthalpy normally falls down the group as atoms get bigger. $\\ce{F2}$ is an exception: its small atoms bring lone pairs very close and they repel.",
       "formula": "",
       "steps": [
-       "From Cl to I the bond gets longer and weaker: $\\ce{Cl2}$ (243) &gt; $\\ce{Br2}$ (193) &gt; $\\ce{I2}$ (151 kJ mol⁻¹).",
+       "From Cl to I the bond gets longer and weaker: $\\ce{Cl2}$ (243) > $\\ce{Br2}$ (193) > $\\ce{I2}$ (151 kJ mol⁻¹).",
        "$\\ce{F2}$ (159) is weak because its lone pairs repel. It falls between $\\ce{Br2}$ and $\\ce{I2}$."
       ],
       "trap": ""
@@ -1014,7 +1015,7 @@
      ],
      "a": 0,
      "exp": {
-      "concept": "Acid strength of chlorine oxoacids rises with the oxidation state of Cl, that is, with the number of O atoms without H: HOCl &lt; $\\ce{HClO2}$ &lt; $\\ce{HClO3}$ &lt; $\\ce{HClO4}$.",
+      "concept": "Acid strength of chlorine oxoacids rises with the oxidation state of Cl, that is, with the number of O atoms without H: HOCl < $\\ce{HClO2}$ < $\\ce{HClO3}$ < $\\ce{HClO4}$.",
       "formula": "",
       "steps": [
        "The weakest oxoacid is the one with the fewest oxygen atoms: HOCl.",
@@ -1027,10 +1028,10 @@
      "tag": "MHT-CET 2026 · 13 Apr (M)",
      "q": "The decreasing order of oxidising power of perhalate ions is",
      "o": [
-      "$\\ce{ClO4-}$ &gt; $\\ce{BrO4-}$ &gt; $\\ce{IO4-}$",
-      "$\\ce{BrO4-}$ &gt; $\\ce{IO4-}$ &gt; $\\ce{ClO4-}$",
-      "$\\ce{BrO4-}$ &gt; $\\ce{ClO4-}$ &gt; $\\ce{IO4-}$",
-      "$\\ce{IO4-}$ &gt; $\\ce{BrO4-}$ &gt; $\\ce{ClO4-}$"
+      "$\\ce{ClO4-}$ > $\\ce{BrO4-}$ > $\\ce{IO4-}$",
+      "$\\ce{BrO4-}$ > $\\ce{IO4-}$ > $\\ce{ClO4-}$",
+      "$\\ce{BrO4-}$ > $\\ce{ClO4-}$ > $\\ce{IO4-}$",
+      "$\\ce{IO4-}$ > $\\ce{BrO4-}$ > $\\ce{ClO4-}$"
      ],
      "a": 1,
      "exp": {
@@ -1038,7 +1039,7 @@
       "formula": "",
       "steps": [
        "$E^\\circ$: $\\ce{BrO4-}$ 1.74 V, $\\ce{IO4-}$ 1.65 V, $\\ce{ClO4-}$ 1.19 V.",
-       "So the order is $\\ce{BrO4-}$ &gt; $\\ce{IO4-}$ &gt; $\\ce{ClO4-}$. It is not a regular group trend, so learn it."
+       "So the order is $\\ce{BrO4-}$ > $\\ce{IO4-}$ > $\\ce{ClO4-}$. It is not a regular group trend, so learn it."
       ],
       "trap": ""
      }
@@ -1135,7 +1136,7 @@
      ],
      "a": 0,
      "exp": {
-      "concept": "Acid strength of chlorine oxoacids rises with the oxidation state of Cl, that is, with the number of O atoms without H: HOCl &lt; $\\ce{HClO2}$ &lt; $\\ce{HClO3}$ &lt; $\\ce{HClO4}$.",
+      "concept": "Acid strength of chlorine oxoacids rises with the oxidation state of Cl, that is, with the number of O atoms without H: HOCl < $\\ce{HClO2}$ < $\\ce{HClO3}$ < $\\ce{HClO4}$.",
       "formula": "",
       "steps": [
        "The strongest oxoacid of chlorine is $\\ce{HClO4}$, with Cl = +7.",
@@ -1155,7 +1156,7 @@
      ],
      "a": 3,
      "exp": {
-      "concept": "Acid strength of chlorine oxoacids rises with the oxidation state of Cl, that is, with the number of O atoms without H: HOCl &lt; $\\ce{HClO2}$ &lt; $\\ce{HClO3}$ &lt; $\\ce{HClO4}$.",
+      "concept": "Acid strength of chlorine oxoacids rises with the oxidation state of Cl, that is, with the number of O atoms without H: HOCl < $\\ce{HClO2}$ < $\\ce{HClO3}$ < $\\ce{HClO4}$.",
       "formula": "",
       "steps": [
        "F forms only HOF.",
@@ -1235,7 +1236,7 @@
      ],
      "a": 0,
      "exp": {
-      "concept": "Acid strength of chlorine oxoacids rises with the oxidation state of Cl, that is, with the number of O atoms without H: HOCl &lt; $\\ce{HClO2}$ &lt; $\\ce{HClO3}$ &lt; $\\ce{HClO4}$.",
+      "concept": "Acid strength of chlorine oxoacids rises with the oxidation state of Cl, that is, with the number of O atoms without H: HOCl < $\\ce{HClO2}$ < $\\ce{HClO3}$ < $\\ce{HClO4}$.",
       "formula": "",
       "steps": [
        "More oxygen atoms pull electrons away from the O–H bond, so $\\ce{H+}$ leaves more easily.",

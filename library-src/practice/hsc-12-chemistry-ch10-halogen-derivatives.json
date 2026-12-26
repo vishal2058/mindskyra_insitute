@@ -1,0 +1,1434 @@
+{
+ "chapter": "Halogen Derivatives",
+ "math": true,
+ "total": 65,
+ "pyqs": 61,
+ "topics": [
+  {
+   "id": "types",
+   "title": "Classification, Names & Physical Properties",
+   "notes": "<ul><li>General formula of alkyl halides: C<sub>n</sub>H<sub>2n+1</sub>X.</li><li>Primary, secondary, tertiary: count the carbons joined to the C–X carbon (1, 2, 3).</li><li>Allyl chloride $\\ce{CH2=CH-CH2Cl}$ (allylic); vinyl chloride $\\ce{CH2=CHCl}$ (vinylic); benzyl chloride $\\ce{C6H5CH2Cl}$ (benzylic); chlorobenzene $\\ce{C6H5Cl}$ (aryl).</li><li>Alkyl halides are polar but do not form H-bonds with water, so they are insoluble in water.</li></ul>",
+   "formulas": [
+    [
+     "Alkyl halide",
+     "\\ce{C_{n}H_{2n+1}X}"
+    ],
+    [
+     "Boiling point (same R)",
+     "\\text{RI}>\\text{RBr}>\\text{RCl}>\\text{RF}"
+    ],
+    [
+     "Boiling point (same X, isomers)",
+     "1^\\circ>2^\\circ>3^\\circ"
+    ]
+   ],
+   "method": [],
+   "tip": "“Allylic” = one carbon away from C=C. “Vinylic” = on C=C. Check the position of the halogen carefully.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (M)",
+     "q": "The general molecular formula of alkyl halides is",
+     "o": [
+      "C<sub>n</sub>H<sub>2n</sub>X<sub>2</sub>",
+      "C<sub>n</sub>H<sub>2n−1</sub>X",
+      "C<sub>n</sub>H<sub>2n+1</sub>X",
+      "C<sub>n</sub>H<sub>2n+2</sub>X"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "An alkyl halide is an alkane in which one H is replaced by a halogen.",
+      "formula": "",
+      "steps": [
+       "Alkane: C<sub>n</sub>H<sub>2n+2</sub>.",
+       "Remove one H and put X: C<sub>n</sub>H<sub>2n+1</sub>X. Check with $\\ce{C2H5Br}$: n = 2, H = 5."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (E) | MHT-CET 2026 · 17 Apr (M)",
+     "q": "Which of the following is an allylic halide?",
+     "o": [
+      "1-Chloropropane",
+      "1-Chloropropene",
+      "3-Chloropropene",
+      "Chlorobenzene"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Look at the carbon that holds the halogen. Alkyl: $sp^3$ carbon. Allylic: $sp^3$ carbon next to C=C. Benzylic: $sp^3$ carbon joined to a benzene ring. Vinylic: on the C=C carbon itself. Aryl: on the ring carbon.",
+      "formula": "",
+      "steps": [
+       "3-Chloropropene is $\\ce{CH2=CH-CH2Cl}$. Cl is on the $sp^3$ carbon next to C=C: allylic.",
+       "1-Chloropropene $\\ce{CH3-CH=CHCl}$ has Cl on the C=C: vinylic.",
+       "Chlorobenzene is an aryl halide and 1-chloropropane an alkyl halide."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M)",
+     "q": "Which of the following is a haloalkyne?",
+     "o": [
+      "$\\ce{CH2=CH-CH2Br}$",
+      "$\\ce{CH#C-CH2Br}$",
+      "$\\ce{CH3-CH2Br}$",
+      "$\\ce{C6H5Br}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "A haloalkyne is a compound with a carbon–carbon triple bond and a halogen.",
+      "formula": "",
+      "steps": [
+       "$\\ce{CH#C-CH2Br}$ has a C≡C bond and Br.",
+       "$\\ce{CH2=CH-CH2Br}$ is a haloalkene, $\\ce{C2H5Br}$ a haloalkane and $\\ce{C6H5Br}$ a haloarene."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (E)",
+     "q": "In benzylic halides, the halogen is bonded to",
+     "o": [
+      "an $sp^3$ carbon next to a C=C bond",
+      "an $sp^2$ carbon of the aromatic ring",
+      "an $sp^2$ carbon of a C=C bond",
+      "an $sp^3$ carbon attached to an aromatic ring"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Look at the carbon that holds the halogen. Alkyl: $sp^3$ carbon. Allylic: $sp^3$ carbon next to C=C. Benzylic: $sp^3$ carbon joined to a benzene ring. Vinylic: on the C=C carbon itself. Aryl: on the ring carbon.",
+      "formula": "",
+      "steps": [
+       "Benzyl chloride is $\\ce{C6H5-CH2Cl}$. Cl is on the $\\ce{CH2}$ carbon, which is $sp^3$ and joined to the ring.",
+       "Second option = aryl, third = allylic, fourth = vinylic."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (E)",
+     "q": "The correct decreasing order of boiling points is",
+     "o": [
+      "$\\ce{CH3Cl}$ > $\\ce{CH3Br}$ > $\\ce{CH3I}$ > $\\ce{CH3F}$",
+      "$\\ce{CH3F}$ > $\\ce{CH3Cl}$ > $\\ce{CH3Br}$ > $\\ce{CH3I}$",
+      "$\\ce{CH3Br}$ > $\\ce{CH3I}$ > $\\ce{CH3Cl}$ > $\\ce{CH3F}$",
+      "$\\ce{CH3I}$ > $\\ce{CH3Br}$ > $\\ce{CH3Cl}$ > $\\ce{CH3F}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Boiling point rises with the size of the molecule (van der Waals forces) and falls with branching. For the same alkyl group: RI > RBr > RCl > RF.",
+      "formula": "",
+      "steps": [
+       "The alkyl group is the same, so compare the halogens.",
+       "From F to I the size and number of electrons increase, so van der Waals forces and boiling points increase."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E)",
+     "q": "Which of the following compounds is NOT optically active?",
+     "o": [
+      "2-Chloropropane",
+      "2-Bromopentane",
+      "2-Chlorobutane",
+      "3-Methyl-1-chloropentane"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A carbon with four different groups is chiral. A molecule with one chiral carbon is optically active.",
+      "formula": "",
+      "steps": [
+       "2-Chloropropane $\\ce{CH3-CHCl-CH3}$: C2 has two $\\ce{CH3}$ groups, so it is not chiral.",
+       "2-Chlorobutane C2: H, Cl, $\\ce{CH3}$, $\\ce{C2H5}$. 2-Bromopentane C2: H, Br, $\\ce{CH3}$, $\\ce{C3H7}$. 3-Methyl-1-chloropentane C3: H, $\\ce{CH3}$, $\\ce{C2H5}$, $\\ce{CH2CH2Cl}$. All chiral."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M)",
+     "q": "To detect the halogen in a haloalkane in the laboratory, the compound is",
+     "o": [
+      "shaken directly with cold $\\ce{AgNO3}$",
+      "treated with bromine water",
+      "heated with Tollens' reagent",
+      "boiled with aqueous NaOH, acidified with dilute $\\ce{HNO3}$ and treated with $\\ce{AgNO3}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "The halogen in an alkyl halide is covalently bonded, so it does not give halide ions directly.",
+      "formula": "",
+      "steps": [
+       "NaOH converts it to halide ions: $\\ce{RX + NaOH -> ROH + NaX}$.",
+       "Dilute $\\ce{HNO3}$ removes the extra NaOH, which would also give a precipitate with $\\ce{AgNO3}$.",
+       "$\\ce{Ag+ + X- -> AgX}$: white AgCl, pale yellow AgBr, yellow AgI."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "prepare",
+   "title": "Preparation of Alkyl & Aryl Halides",
+   "notes": "<ul><li>$\\ce{R-OH + HX -> R-X + H2O}$ (HCl needs anhydrous $\\ce{ZnCl2}$: Groves' process)</li><li>$\\ce{R-OH + SOCl2 -> R-Cl + SO2 + HCl}$ (best method: both by-products are gases)</li><li>$\\ce{R-OH + PCl5 -> R-Cl + POCl3 + HCl}$</li><li>Alkene + HX: Markovnikov's rule. With HBr and peroxide: anti-Markovnikov.</li><li>Sandmeyer: $\\ce{C6H5N2+Cl- ->[CuCl/HCl] C6H5Cl + N2}$</li></ul>",
+   "formulas": [
+    [
+     "Finkelstein",
+     "\\ce{R-Cl + NaI ->[acetone] R-I + NaCl}"
+    ],
+    [
+     "Swarts",
+     "\\ce{2R-Cl + Hg2F2 -> 2R-F + Hg2Cl2}"
+    ],
+    [
+     "Thionyl chloride",
+     "\\ce{R-OH + SOCl2 -> R-Cl + SO2 + HCl}"
+    ]
+   ],
+   "method": [],
+   "tip": "Finkelstein → Iodide (NaI). Swarts → Fluoride (metal fluoride). Sandmeyer → from diazonium salt with a copper(I) salt.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "$\\ce{CH3CH2CH2OH + SOCl2 ->}$ P. The product P is",
+     "o": [
+      "1-chloropropane",
+      "2-chloropropane",
+      "1,2-dichloropropane",
+      "propene"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Alkyl halides are made from alcohols (HX, $\\ce{PCl5}$, $\\ce{SOCl2}$), from alkenes (HX addition) and by halogen exchange.",
+      "formula": "",
+      "steps": [
+       "$\\ce{SOCl2}$ replaces –OH by –Cl at the same carbon.",
+       "$\\ce{CH3CH2CH2OH + SOCl2 -> CH3CH2CH2Cl + SO2 + HCl}$",
+       "The –OH was on C1, so the product is 1-chloropropane."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "$\\ce{CH3CH2Cl + NaI ->[acetone] CH3CH2I + NaCl}$ is known as",
+     "o": [
+      "Finkelstein reaction",
+      "Sandmeyer's reaction",
+      "Wurtz reaction",
+      "Swarts reaction"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Halogen exchange: Finkelstein uses NaI in dry acetone to make RI. Swarts uses AgF, $\\ce{Hg2F2}$, $\\ce{CoF2}$ or $\\ce{SbF3}$ to make RF.",
+      "formula": "",
+      "steps": [
+       "Cl is replaced by I using NaI in acetone.",
+       "NaCl does not dissolve in acetone. It separates out, so the reaction goes forward. This is the Finkelstein reaction."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E)",
+     "q": "The reagent used in the Finkelstein reaction is",
+     "o": [
+      "AgF",
+      "Na in dry ether",
+      "$\\ce{SOCl2}$",
+      "NaI in dry acetone"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Halogen exchange: Finkelstein uses NaI in dry acetone to make RI. Swarts uses AgF, $\\ce{Hg2F2}$, $\\ce{CoF2}$ or $\\ce{SbF3}$ to make RF.",
+      "formula": "",
+      "steps": [
+       "Finkelstein reaction makes alkyl iodides: $\\ce{R-X + NaI -> R-I + NaX}$.",
+       "AgF is used in the Swarts reaction and Na in the Wurtz reaction."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "Which of the following is a halogen exchange reaction?",
+     "o": [
+      "$\\ce{C2H4 + HBr -> C2H5Br}$",
+      "$\\ce{C2H5OH + HCl -> C2H5Cl + H2O}$",
+      "$\\ce{C2H6 + Cl2 -> C2H5Cl + HCl}$",
+      "$\\ce{C2H5Cl + NaI -> C2H5I + NaCl}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Halogen exchange: Finkelstein uses NaI in dry acetone to make RI. Swarts uses AgF, $\\ce{Hg2F2}$, $\\ce{CoF2}$ or $\\ce{SbF3}$ to make RF.",
+      "formula": "",
+      "steps": [
+       "In a halogen exchange one halogen is replaced by another.",
+       "Only in the first equation does a C–Cl bond become a C–I bond."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (E)",
+     "q": "$\\ce{2R-Br + Hg2F2 -> 2R-F + Hg2Br2}$ is",
+     "o": [
+      "Wurtz reaction",
+      "Finkelstein reaction",
+      "Fittig reaction",
+      "Swarts reaction"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Halogen exchange: Finkelstein uses NaI in dry acetone to make RI. Swarts uses AgF, $\\ce{Hg2F2}$, $\\ce{CoF2}$ or $\\ce{SbF3}$ to make RF.",
+      "formula": "",
+      "steps": [
+       "A metal fluoride converts an alkyl bromide to an alkyl <b>fluoride</b>: Swarts reaction."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M)",
+     "q": "Which reagent is used to prepare alkyl fluorides from alkyl chlorides?",
+     "o": [
+      "NaI in acetone",
+      "HF gas",
+      "NaF in water",
+      "$\\ce{SbF3}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Halogen exchange: Finkelstein uses NaI in dry acetone to make RI. Swarts uses AgF, $\\ce{Hg2F2}$, $\\ce{CoF2}$ or $\\ce{SbF3}$ to make RF.",
+      "formula": "",
+      "steps": [
+       "Swarts reaction uses heavy metal fluorides: AgF, $\\ce{Hg2F2}$, $\\ce{CoF2}$ or $\\ce{SbF3}$.",
+       "So $\\ce{SbF3}$ is correct."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (E)",
+     "q": "Aromatic electrophilic iodination of an arene is carried out with iodine in the presence of",
+     "o": [
+      "sodium metal",
+      "an oxidising agent such as $\\ce{HNO3}$ or $\\ce{HIO3}$",
+      "anhydrous $\\ce{AlCl3}$ only",
+      "alcoholic KOH"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Iodination of an arene is reversible because the HI formed is a strong reducing agent and takes the product back.",
+      "formula": "",
+      "steps": [
+       "$\\ce{C6H6 + I2 <=> C6H5I + HI}$",
+       "$\\ce{HNO3}$ or $\\ce{HIO3}$ oxidises HI to $\\ce{I2}$, so HI is removed and the reaction goes forward."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M)",
+     "q": "Which reaction is NOT used to prepare alkyl halides?",
+     "o": [
+      "Addition of HBr to an alkene",
+      "Swarts reaction",
+      "Wurtz reaction",
+      "Finkelstein reaction"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Sodium in dry ether joins two groups after removing the halogens. Alkyl + alkyl = Wurtz, aryl + alkyl = Wurtz–Fittig, aryl + aryl = Fittig.",
+      "formula": "",
+      "steps": [
+       "The first option <b>uses up</b> alkyl halides to form alkanes: $\\ce{2RX + 2Na -> R-R + 2NaX}$.",
+       "The other three form RI, RF and RBr."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (E)",
+     "q": "Sandmeyer's reaction is important because it introduces",
+     "o": [
+      "an alkyl group into a benzene ring",
+      "a nitro group into an alkane",
+      "an –OH group into an alkene",
+      "a halogen into a benzene ring from a diazonium salt"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "In Sandmeyer's reaction a diazonium group is replaced using a copper(I) salt.",
+      "formula": "",
+      "steps": [
+       "$\\ce{C6H5N2+Cl- ->[CuCl/HCl] C6H5Cl + N2}$",
+       "It places Cl, Br (or CN) at a definite position on the ring, which direct halogenation cannot always do."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2021 · 22 Sep (M)",
+     "q": "When tert-butyl bromide is heated with silver fluoride, the major product obtained is",
+     "o": [
+      "1-Fluorobutane",
+      "2-Fluoro-2-methylpropane",
+      "2-Fluorobutane",
+      "2-Fluoro-2-methylpropene"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Halogen exchange: Finkelstein uses NaI in dry acetone to make RI. Swarts uses AgF, $\\ce{Hg2F2}$, $\\ce{CoF2}$ or $\\ce{SbF3}$ to make RF.",
+      "formula": "",
+      "steps": [
+       "Heating an alkyl bromide/chloride with a metal fluoride (AgF, Hg<sub>2</sub>F<sub>2</sub>) replaces Br by F — the Swarts reaction; the carbon skeleton is unchanged.",
+       "(CH<sub>3</sub>)<sub>3</sub>C–Br + AgF → (CH<sub>3</sub>)<sub>3</sub>C–F + AgBr, i.e. 2-fluoro-2-methylpropane."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2020 · 19 Oct (E)",
+     "q": "What is the name of reaction involving replacement of diazonium group by chloride using cuprous (I) salt ?",
+     "o": [
+      "Friedel Craft's reaction",
+      "Wolff-Kishner reduction",
+      "Sandmeyer's reaction",
+      "Balz Schiemann reaction"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "In Sandmeyer’s reaction a diazonium group is replaced using a copper(I) salt.",
+      "formula": "",
+      "steps": [
+       "$\\text{C}_6\\text{H}_5\\text{N}_2^+\\text{Cl}^- \\xrightarrow{\\text{CuCl/HCl}} \\text{C}_6\\text{H}_5\\text{Cl} + \\text{N}_2$",
+       "Replacement of –N<sub>2</sub><sup>+</sup> by Cl/Br using Cu(I) salts is the Sandmeyer reaction (Balz–Schiemann gives fluorobenzene)."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The Swarts reaction is used to prepare",
+     "o": [
+      "alkyl iodides",
+      "aryl chlorides",
+      "alkyl fluorides",
+      "alkanes"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Halogen exchange: Finkelstein uses NaI in dry acetone to make RI. Swarts uses AgF, $\\ce{Hg2F2}$, $\\ce{CoF2}$ or $\\ce{SbF3}$ to make RF.",
+      "formula": "",
+      "steps": [
+       "R–Cl/R–Br + AgF (or Hg<sub>2</sub>F<sub>2</sub>, CoF<sub>2</sub>, SbF<sub>3</sub>) → R–F. Alkyl iodides come from the Finkelstein reaction."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "substitution",
+   "title": "Nucleophilic Substitution: SN1 & SN2",
+   "notes": "<table><tr><th></th><th>SN1</th><th>SN2</th></tr><tr><td>Steps</td><td>Two</td><td>One</td></tr><tr><td>Rate</td><td>k[RX]</td><td>k[RX][Nu]</td></tr><tr><td>Middle stage</td><td>Carbocation</td><td>Transition state with 5 groups</td></tr><tr><td>Order of reactivity</td><td>3° &gt; 2° &gt; 1°</td><td>1° &gt; 2° &gt; 3°</td></tr><tr><td>Stereochemistry</td><td>Racemisation (mostly)</td><td>Inversion</td></tr><tr><td>Favoured by</td><td>Polar protic solvent, weak nucleophile</td><td>Polar aprotic solvent, strong nucleophile</td></tr></table><p>For both, the leaving group order is R–I &gt; R–Br &gt; R–Cl &gt; R–F.</p><h4>Products with different reagents</h4><table><tr><th>Reagent</th><th>Product</th></tr><tr><td>aq. KOH</td><td>Alcohol</td></tr><tr><td>NaOR′</td><td>Ether</td></tr><tr><td>alc. KCN</td><td>Alkyl cyanide RCN</td></tr><tr><td>alc. AgCN</td><td>Isocyanide RNC</td></tr><tr><td>$\\ce{KNO2}$</td><td>Alkyl nitrite R–O–N=O</td></tr><tr><td>$\\ce{AgNO2}$</td><td>Nitroalkane $\\ce{RNO2}$</td></tr><tr><td>alc. $\\ce{NH3}$</td><td>Amine</td></tr></table>",
+   "formulas": [
+    [
+     "SN1 rate",
+     "\\text{rate}=k[\\text{RX}]"
+    ],
+    [
+     "SN2 rate",
+     "\\text{rate}=k[\\text{RX}][\\text{Nu}^-]"
+    ],
+    [
+     "SN1 order",
+     "3^\\circ>2^\\circ>1^\\circ>\\text{CH}_3\\text{X}"
+    ],
+    [
+     "SN2 order",
+     "\\text{CH}_3\\text{X}>1^\\circ>2^\\circ>3^\\circ"
+    ]
+   ],
+   "method": [
+    "Mark the α-carbon (holding X) and decide 1°, 2° or 3°.",
+    "3°, allylic or benzylic → think carbocation → SN1.",
+    "Methyl or 1° → little crowding → SN2.",
+    "Same carbon skeleton? Then compare the leaving group: I is best."
+   ],
+   "tip": "KCN gives cyanide, AgCN gives isocyanide. Remember: silver bonds are covalent, so N attacks.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "When an alkyl halide is heated with alcoholic KCN, the major product is formed by attack of",
+     "o": [
+      "the oxygen atom of alcohol",
+      "the nitrogen atom of $\\ce{CN-}$",
+      "the $\\ce{K+}$ ion",
+      "the carbon atom of $\\ce{CN-}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "$\\ce{CN-}$ and $\\ce{NO2-}$ have two donor atoms. The ionic reagent (KCN, $\\ce{KNO2}$) gives RCN and RONO. The covalent silver salt (AgCN, $\\ce{AgNO2}$) gives RNC and $\\ce{RNO2}$.",
+      "formula": "",
+      "steps": [
+       "KCN is ionic, so free $\\ce{CN-}$ ions are present. Both C and N have lone pairs.",
+       "Attack through carbon forms a C–C bond, which is stronger than a C–N bond. So R–CN is the major product."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M)",
+     "q": "The compound obtained when KCN reacts with an alkyl halide is",
+     "o": [
+      "alkyl cyanide (nitrile)",
+      "alkyl isocyanide",
+      "alkyl nitrite",
+      "nitroalkane"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "$\\ce{CN-}$ and $\\ce{NO2-}$ have two donor atoms. The ionic reagent (KCN, $\\ce{KNO2}$) gives RCN and RONO. The covalent silver salt (AgCN, $\\ce{AgNO2}$) gives RNC and $\\ce{RNO2}$.",
+      "formula": "",
+      "steps": [
+       "$\\ce{R-X + KCN -> R-CN + KX}$",
+       "The carbon chain becomes longer by one carbon."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (E)",
+     "q": "$\\ce{CH3CH2Br + AgCN(alc.) ->}$ P. The product P is",
+     "o": [
+      "$\\ce{CH3CH2NC}$",
+      "$\\ce{CH3CH2CN}$",
+      "$\\ce{CH3CN}$",
+      "$\\ce{CH3CH2NH2}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "$\\ce{CN-}$ and $\\ce{NO2-}$ have two donor atoms. The ionic reagent (KCN, $\\ce{KNO2}$) gives RCN and RONO. The covalent silver salt (AgCN, $\\ce{AgNO2}$) gives RNC and $\\ce{RNO2}$.",
+      "formula": "",
+      "steps": [
+       "AgCN is covalent: the C atom is bonded to Ag, so only N is free to attack.",
+       "$\\ce{C2H5Br + AgCN -> C2H5NC + AgBr}$: ethyl isocyanide."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "Ethyl bromide reacts with alcoholic silver nitrite to give",
+     "o": [
+      "nitroethane",
+      "ethyl cyanide",
+      "ethanamine",
+      "ethyl nitrite"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "$\\ce{CN-}$ and $\\ce{NO2-}$ have two donor atoms. The ionic reagent (KCN, $\\ce{KNO2}$) gives RCN and RONO. The covalent silver salt (AgCN, $\\ce{AgNO2}$) gives RNC and $\\ce{RNO2}$.",
+      "formula": "",
+      "steps": [
+       "$\\ce{AgNO2}$ is covalent, so attack is through N, not O.",
+       "$\\ce{C2H5Br + AgNO2 -> C2H5NO2 + AgBr}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (M)",
+     "q": "Which reagent converts an alkyl halide into an alkyl nitrite?",
+     "o": [
+      "KCN",
+      "$\\ce{AgNO2}$",
+      "$\\ce{KNO2}$",
+      "$\\ce{HNO3}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "$\\ce{CN-}$ and $\\ce{NO2-}$ have two donor atoms. The ionic reagent (KCN, $\\ce{KNO2}$) gives RCN and RONO. The covalent silver salt (AgCN, $\\ce{AgNO2}$) gives RNC and $\\ce{RNO2}$.",
+      "formula": "",
+      "steps": [
+       "$\\ce{KNO2}$ is ionic. The negative charge is on O, so O attacks the carbon.",
+       "$\\ce{R-X + KNO2 -> R-O-N=O + KX}$: alkyl nitrite. $\\ce{AgNO2}$ gives the nitroalkane."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (M)",
+     "q": "$\\ce{R-X + B -> R-NO2 + AgX}$. The reagent B is",
+     "o": [
+      "$\\ce{KNO2}$",
+      "$\\ce{NaNO3}$",
+      "$\\ce{HNO2}$",
+      "$\\ce{AgNO2}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "$\\ce{CN-}$ and $\\ce{NO2-}$ have two donor atoms. The ionic reagent (KCN, $\\ce{KNO2}$) gives RCN and RONO. The covalent silver salt (AgCN, $\\ce{AgNO2}$) gives RNC and $\\ce{RNO2}$.",
+      "formula": "",
+      "steps": [
+       "The by-product AgX shows that B is a silver salt.",
+       "The product is a nitroalkane, so B = $\\ce{AgNO2}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "Which statement about alkyl halides is correct?",
+     "o": [
+      "All alkyl halides react only by SN1",
+      "All alkyl halides react only by SN2",
+      "Primary halides mostly react by SN2 and tertiary halides by SN1",
+      "Primary halides mostly react by SN1 and tertiary by SN2"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "SN2 is a single step. The nucleophile attacks from the back while the halide leaves, so crowding slows it: $\\ce{CH3X}$ > 1° > 2° > 3°. The configuration is inverted.",
+      "formula": "",
+      "steps": [
+       "Primary: little crowding, unstable carbocation → SN2.",
+       "Tertiary: very crowded, stable carbocation → SN1. Secondary halides can follow either."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (M)",
+     "q": "Which statement about the SN2 mechanism is NOT correct?",
+     "o": [
+      "Configuration is inverted",
+      "The nucleophile attacks from the back side",
+      "It takes place in two steps through a carbocation",
+      "Its rate depends on both alkyl halide and nucleophile"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "SN2 is a single step. The nucleophile attacks from the back while the halide leaves, so crowding slows it: $\\ce{CH3X}$ > 1° > 2° > 3°. The configuration is inverted.",
+      "formula": "",
+      "steps": [
+       "SN2 is a single step through a transition state. No carbocation is formed.",
+       "A two-step path with a carbocation is SN1."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (E)",
+     "q": "Which is a correct feature of the SN2 mechanism?",
+     "o": [
+      "Bond making and bond breaking take place at the same time",
+      "A carbocation is formed",
+      "The product is a racemic mixture",
+      "Tertiary halides react fastest"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "SN2 is a single step. The nucleophile attacks from the back while the halide leaves, so crowding slows it: $\\ce{CH3X}$ > 1° > 2° > 3°. The configuration is inverted.",
+      "formula": "",
+      "steps": [
+       "The nucleophile starts to bond as the halide starts to leave, in one step.",
+       "The other three describe SN1."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (M)",
+     "q": "Which of the following is NOT a feature of SN2?",
+     "o": [
+      "Single-step mechanism",
+      "Second-order kinetics",
+      "Rate is independent of the concentration of the nucleophile",
+      "Inversion of configuration"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "SN2 is a single step. The nucleophile attacks from the back while the halide leaves, so crowding slows it: $\\ce{CH3X}$ > 1° > 2° > 3°. The configuration is inverted.",
+      "formula": "$\\text{rate}=k[\\text{RX}][\\text{Nu}^-]$",
+      "steps": [
+       "The rate-deciding step involves both RX and the nucleophile, so the rate depends on both.",
+       "Independence from the nucleophile is a feature of SN1."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (M)",
+     "q": "$\\ce{C2H5Br + OH- -> C2H5OH + Br-}$ is an example of",
+     "o": [
+      "nucleophilic addition",
+      "electrophilic substitution",
+      "nucleophilic substitution",
+      "elimination"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "In nucleophilic substitution a nucleophile (electron-rich group) attacks the carbon holding the halogen, and the halide ion leaves.",
+      "formula": "",
+      "steps": [
+       "$\\ce{OH-}$ is electron-rich: a nucleophile.",
+       "It takes the place of $\\ce{Br-}$: substitution."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (M)",
+     "q": "Which alkyl halide undergoes alkaline hydrolysis by the SN1 mechanism most easily?",
+     "o": [
+      "$\\ce{(CH3)2CHBr}$",
+      "$\\ce{CH3Br}$",
+      "$\\ce{C2H5Br}$",
+      "$\\ce{(CH3)3C-Br}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "SN1 has two steps. The slow step forms a carbocation, so the more stable the carbocation, the faster the reaction: 3° > 2° > 1°. Allylic and benzylic halides are also very fast.",
+      "formula": "",
+      "steps": [
+       "Remove $\\ce{Br-}$ from each: $\\ce{(CH3)3C+}$ (3°), $\\ce{CH3+}$, $\\ce{C2H5+}$ (1°), $\\ce{(CH3)2CH+}$ (2°).",
+       "The tertiary carbocation is the most stable, so tert-butyl bromide is fastest."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "Which alkyl halide undergoes SN1 reaction most readily?",
+     "o": [
+      "1-Iodobutane",
+      "2-Iodo-2-methylpropane",
+      "2-Iodobutane",
+      "2-Chloro-2-methylpropane"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "SN1 has two steps. The slow step forms a carbocation, so the more stable the carbocation, the faster the reaction: 3° > 2° > 1°. Allylic and benzylic halides are also very fast.",
+      "formula": "",
+      "steps": [
+       "SN1 needs a stable carbocation: the two tertiary halides are ahead.",
+       "Between them compare the leaving group. C–I is weaker than C–Cl, so the iodide is faster."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "Which alkyl halide is hydrolysed fastest by the SN2 mechanism?",
+     "o": [
+      "$\\ce{CH3Cl}$",
+      "$\\ce{CH3I}$",
+      "$\\ce{(CH3)3CI}$",
+      "$\\ce{C2H5I}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "SN2 is a single step. The nucleophile attacks from the back while the halide leaves, so crowding slows it: $\\ce{CH3X}$ > 1° > 2° > 3°. The configuration is inverted.",
+      "formula": "",
+      "steps": [
+       "Methyl halides have the least crowding, so $\\ce{CH3I}$ and $\\ce{CH3Cl}$ are ahead.",
+       "$\\ce{I-}$ is a better leaving group than $\\ce{Cl-}$, so $\\ce{CH3I}$ is the fastest."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (E)",
+     "q": "Which alkyl halide is the least reactive towards SN2?",
+     "o": [
+      "tert-Butyl bromide",
+      "Ethyl bromide",
+      "Isopropyl bromide",
+      "Methyl bromide"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "SN2 is a single step. The nucleophile attacks from the back while the halide leaves, so crowding slows it: $\\ce{CH3X}$ > 1° > 2° > 3°. The configuration is inverted.",
+      "formula": "",
+      "steps": [
+       "Three $\\ce{CH3}$ groups block the back of the carbon.",
+       "The nucleophile cannot come close, so tertiary halides hardly react by SN2."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "Tertiary alkyl halides are practically inert to SN2 substitution because of",
+     "o": [
+      "hydrogen bonding",
+      "steric hindrance",
+      "resonance",
+      "strong C–X bond"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "SN2 is a single step. The nucleophile attacks from the back while the halide leaves, so crowding slows it: $\\ce{CH3X}$ > 1° > 2° > 3°. The configuration is inverted.",
+      "formula": "",
+      "steps": [
+       "In SN2 the nucleophile must attack from the back of the C–X bond.",
+       "Three bulky alkyl groups block this path: steric hindrance."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (E)",
+     "q": "Which of the following favours the SN1 mechanism?",
+     "o": [
+      "A primary alkyl halide",
+      "A strong nucleophile in high concentration",
+      "A polar aprotic solvent",
+      "A polar protic solvent"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "SN1 has two steps. The slow step forms a carbocation, so the more stable the carbocation, the faster the reaction: 3° > 2° > 1°. Allylic and benzylic halides are also very fast.",
+      "formula": "",
+      "steps": [
+       "Water or alcohol surrounds and stabilises both the carbocation and the halide ion, so ionisation becomes easier.",
+       "The other three conditions favour SN2."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (E)",
+     "q": "2-Chlorobutane is heated with aqueous KOH. The product is",
+     "o": [
+      "but-1-ene",
+      "butan-2-ol",
+      "but-2-ene",
+      "butan-1-ol"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "In nucleophilic substitution a nucleophile (electron-rich group) attacks the carbon holding the halogen, and the halide ion leaves.",
+      "formula": "",
+      "steps": [
+       "<b>Aqueous</b> KOH supplies $\\ce{OH-}$, which substitutes Cl.",
+       "$\\ce{CH3-CHCl-C2H5 + KOH -> CH3-CH(OH)-C2H5 + KCl}$"
+      ],
+      "trap": "<b>Alcoholic</b> KOH gives elimination (but-2-ene). Read this word every time."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "An S<sub>N</sub>2 reaction at a chiral carbon takes place with",
+     "o": [
+      "formation of a carbocation",
+      "retention of configuration",
+      "inversion of configuration",
+      "racemisation"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "SN2 is a single step. The nucleophile attacks from the back while the halide leaves, so crowding slows it: $\\ce{CH3X}$ > 1° > 2° > 3°. The configuration is inverted.",
+      "formula": "",
+      "steps": [
+       "The nucleophile attacks from the side opposite the leaving group in one step.",
+       "The molecule turns “inside out” (Walden inversion). Racemisation and carbocations belong to S<sub>N</sub>1."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which alkyl bromide reacts fastest by the S<sub>N</sub>1 mechanism?",
+     "o": [
+      "(CH<sub>3</sub>)<sub>3</sub>C–Br",
+      "CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>–Br",
+      "CH<sub>3</sub>CH<sub>2</sub>–Br",
+      "CH<sub>3</sub>–Br"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "SN1 has two steps. The slow step forms a carbocation, so the more stable the carbocation, the faster the reaction: 3° > 2° > 1°. Allylic and benzylic halides are also very fast.",
+      "formula": "",
+      "steps": [
+       "S<sub>N</sub>1 rate depends on carbocation stability.",
+       "tert-Butyl bromide gives the most stable 3° carbocation."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "elimination",
+   "title": "Elimination, Wurtz & Grignard Reactions",
+   "notes": "<ul><li><b>Dehydrohalogenation:</b> $\\ce{R-CH2-CH2X + KOH(alc.) -> R-CH=CH2 + KX + H2O}$. Ease: 3° &gt; 2° &gt; 1°.</li><li><b>Wurtz:</b> $\\ce{2R-X + 2Na ->[dry ether] R-R + 2NaX}$. A mixture of two halides RX and R′X gives three alkanes: R–R, R–R′ and R′–R′.</li><li><b>Grignard:</b> $\\ce{R-X + Mg ->[dry ether] R-MgX}$. Water destroys it: $\\ce{RMgX + H2O -> RH + Mg(OH)X}$.</li></ul>",
+   "formulas": [
+    [
+     "Saytzeff's rule",
+     "\\text{more substituted alkene is major}"
+    ],
+    [
+     "Wurtz",
+     "\\ce{2R-X + 2Na ->[dry ether] R-R + 2NaX}"
+    ],
+    [
+     "Grignard + water",
+     "\\ce{RMgX + H2O -> RH + Mg(OH)X}"
+    ]
+   ],
+   "method": [
+    "For elimination mark the β-carbons on both sides of C–X.",
+    "Remove H from the β-carbon that has <b>fewer</b> hydrogens.",
+    "For Wurtz, cut the product in the middle to find the alkyl halide."
+   ],
+   "tip": "Aqueous KOH → alcohol. Alcoholic KOH → alkene.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "The order of reactivity of alkyl halides towards dehydrohalogenation is",
+     "o": [
+      "3° > 2° > 1°",
+      "3° > 1° > 2°",
+      "2° > 3° > 1°",
+      "1° > 2° > 3°"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Alcoholic KOH removes H from the β-carbon and X from the α-carbon to give an alkene. Saytzeff's rule: the more substituted alkene is the major product.",
+      "formula": "",
+      "steps": [
+       "A tertiary halide gives the most substituted alkene, which is the most stable.",
+       "So it loses HX most easily."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (E)",
+     "q": "2-Bromobutane is heated with alcoholic KOH. The major product is",
+     "o": [
+      "but-1-ene",
+      "but-2-ene",
+      "butan-2-ol",
+      "butane"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Alcoholic KOH removes H from the β-carbon and X from the α-carbon to give an alkene. Saytzeff's rule: the more substituted alkene is the major product.",
+      "formula": "",
+      "steps": [
+       "β-carbons: C1 ($\\ce{CH3}$, 3 H) and C3 ($\\ce{CH2}$, 2 H).",
+       "Take H from C3, which has fewer H: $\\ce{CH3-CH=CH-CH3}$.",
+       "But-2-ene has 2 alkyl groups on C=C, but-1-ene only 1. So but-2-ene is major."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E)",
+     "q": "2-Bromopentane is heated with alcoholic KOH. The major product is",
+     "o": [
+      "pent-1-ene",
+      "pent-2-ene",
+      "pentan-2-ol",
+      "pentane"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Alcoholic KOH removes H from the β-carbon and X from the α-carbon to give an alkene. Saytzeff's rule: the more substituted alkene is the major product.",
+      "formula": "",
+      "steps": [
+       "β-carbons: C1 (3 H) and C3 (2 H).",
+       "H is removed from C3 by Saytzeff's rule: $\\ce{CH3-CH=CH-CH2-CH3}$, pent-2-ene."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (M)",
+     "q": "1-Chlorobutane is heated with alcoholic KOH. The product is",
+     "o": [
+      "butan-1-ol",
+      "but-1-ene",
+      "but-2-ene",
+      "2-methylpropene"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Alcoholic KOH removes H from the β-carbon and X from the α-carbon to give an alkene. Saytzeff's rule: the more substituted alkene is the major product.",
+      "formula": "",
+      "steps": [
+       "Cl is on C1, so there is only one β-carbon, C2.",
+       "$\\ce{CH3CH2CH2CH2Cl -> CH3CH2CH=CH2 + HCl}$: but-1-ene."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M)",
+     "q": "$\\ce{(CH3)3C-Br + CH3ONa ->}$ major product",
+     "o": [
+      "tert-butyl methyl ether",
+      "2-methylpropene",
+      "2-methylpropan-2-ol",
+      "2-methylpropane"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "$\\ce{CH3O-}$ is a strong base as well as a nucleophile. With a crowded tertiary halide it removes H instead of attacking carbon.",
+      "formula": "",
+      "steps": [
+       "SN2 is blocked by three methyl groups.",
+       "$\\ce{CH3O-}$ removes a β-hydrogen: $\\ce{(CH3)3CBr + CH3ONa -> (CH3)2C=CH2 + CH3OH + NaBr}$."
+      ],
+      "trap": "To make the ether use $\\ce{(CH3)3CONa}$ and $\\ce{CH3Br}$: the tertiary part must be the alkoxide."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "$\\ce{2CH3I + 2Na ->[dry ether]}$ P. The product P is",
+     "o": [
+      "ethene",
+      "propane",
+      "methane",
+      "ethane"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Sodium in dry ether joins two groups after removing the halogens. Alkyl + alkyl = Wurtz, aryl + alkyl = Wurtz–Fittig, aryl + aryl = Fittig.",
+      "formula": "",
+      "steps": [
+       "The two $\\ce{CH3}$ groups join: $\\ce{CH3-CH3}$.",
+       "$\\ce{2CH3I + 2Na -> C2H6 + 2NaI}$: ethane."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (M)",
+     "q": "Which compound is NOT obtained when a mixture of methyl bromide and ethyl bromide reacts with sodium in dry ether?",
+     "o": [
+      "Ethane",
+      "Propane",
+      "Butane",
+      "Pentane"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Sodium in dry ether joins two groups after removing the halogens. Alkyl + alkyl = Wurtz, aryl + alkyl = Wurtz–Fittig, aryl + aryl = Fittig.",
+      "formula": "",
+      "steps": [
+       "$\\ce{CH3 + CH3}$: ethane. $\\ce{CH3 + C2H5}$: propane. $\\ce{C2H5 + C2H5}$: butane.",
+       "There is no way to get 5 carbons from these groups."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (M)",
+     "q": "A mixture of two different alkyl halides is treated with sodium in dry ether. How many alkanes can form?",
+     "o": [
+      "3",
+      "2",
+      "1",
+      "4"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Sodium in dry ether joins two groups after removing the halogens. Alkyl + alkyl = Wurtz, aryl + alkyl = Wurtz–Fittig, aryl + aryl = Fittig.",
+      "formula": "",
+      "steps": [
+       "Let the groups be R and R′. They can join as R–R, R–R′ and R′–R′.",
+       "So 3 alkanes. That is why the Wurtz reaction is good only for symmetrical alkanes."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (E)",
+     "q": "2-Chloro-2-methylbutane is treated with sodium in dry ether. The product is",
+     "o": [
+      "3,4-dimethylhexane",
+      "3,3,4,4-tetramethylhexane",
+      "2,2,3,3-tetramethylbutane",
+      "2-methylbutane"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Sodium in dry ether joins two groups after removing the halogens. Alkyl + alkyl = Wurtz, aryl + alkyl = Wurtz–Fittig, aryl + aryl = Fittig.",
+      "formula": "",
+      "steps": [
+       "The group is $\\ce{CH3-CH2-C(CH3)2-}$.",
+       "Join two: $\\ce{CH3-CH2-C(CH3)2-C(CH3)2-CH2-CH3}$.",
+       "Longest chain = 6 C, with two methyls on C3 and two on C4: 3,3,4,4-tetramethylhexane."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E)",
+     "q": "A substrate S on treatment with sodium in dry ether gives 3,4-diethyl-3,4-dimethylhexane. S is",
+     "o": [
+      "3-chloro-3-methylpentane",
+      "1-chloro-3-methylpentane",
+      "2-chloro-2-methylpentane",
+      "3-chloropentane"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Sodium in dry ether joins two groups after removing the halogens. Alkyl + alkyl = Wurtz, aryl + alkyl = Wurtz–Fittig, aryl + aryl = Fittig.",
+      "formula": "",
+      "steps": [
+       "Cut the product at the middle bond (C3–C4). Each half is a carbon with $\\ce{CH3}$, $\\ce{C2H5}$ and $\\ce{C2H5}$.",
+       "With Cl on it: $\\ce{(C2H5)2C(CH3)Cl}$, which is 3-chloro-3-methylpentane."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M)",
+     "q": "An alkyl magnesium halide reacts with water to give",
+     "o": [
+      "an alkene",
+      "an alcohol",
+      "an alkane",
+      "an ether"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Grignard reagent RMgX is made from RX and Mg in dry ether. The carbon joined to Mg is strongly negative, so any compound with acidic H (water, alcohol) turns it into an alkane RH.",
+      "formula": "",
+      "steps": [
+       "$\\ce{R-MgX + H2O -> R-H + Mg(OH)X}$",
+       "So the flask must be completely dry when a Grignard reagent is made."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (M)",
+     "q": "2n moles of $\\ce{C6H5Cl}$ react with 2n moles of sodium in dry ether to give n moles of",
+     "o": [
+      "cyclohexane",
+      "toluene",
+      "biphenyl",
+      "benzene"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Sodium in dry ether joins two groups after removing the halogens. Alkyl + alkyl = Wurtz, aryl + alkyl = Wurtz–Fittig, aryl + aryl = Fittig.",
+      "formula": "",
+      "steps": [
+       "$\\ce{2C6H5Cl + 2Na -> C6H5-C6H5 + 2NaCl}$: Fittig reaction.",
+       "2 mol give 1 mol, so 2n mol give n mol of biphenyl."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M)",
+     "q": "The reaction of aryl halide with sodium metal in dry ether to give biphenyl is known as",
+     "o": [
+      "Wurtz reaction",
+      "Fittig reaction",
+      "Wurtz-Fittig reaction",
+      "Swartz reaction"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Sodium in dry ether joins two groups after removing the halogens. Alkyl + alkyl = Wurtz, aryl + alkyl = Wurtz–Fittig, aryl + aryl = Fittig.",
+      "formula": "",
+      "steps": [
+       "$2\\,\\text{C}_6\\text{H}_5\\text{X} + 2\\text{Na} \\xrightarrow{\\text{dry ether}} \\text{C}_6\\text{H}_5\\text{–C}_6\\text{H}_5 + 2\\text{NaX}$",
+       "Coupling of two aryl halides with Na is the Fittig reaction (two alkyl halides: Wurtz; alkyl + aryl halide: Wurtz–Fittig)."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (E)",
+     "q": "Which of the following is used as solvent for Grignard reagent?",
+     "o": [
+      "Phenol",
+      "Alcohol",
+      "Ether",
+      "Ketone"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Grignard reagent RMgX is made from RX and Mg in dry ether. The carbon joined to Mg is strongly negative, so any compound with acidic H (water, alcohol) turns it into an alkane RH.",
+      "formula": "",
+      "steps": [
+       "RMgX is prepared and used in dry ether, whose O atoms coordinate to Mg and stabilise the reagent.",
+       "Alcohols and phenols (acidic H) destroy RMgX, and ketones react with it."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 11 May (E)",
+     "q": "The reaction of aryl halide with alkyl halide and sodium metal in dry ether to form substituted aromatic compounds is known as:",
+     "o": [
+      "Fittig reaction",
+      "Wurtz reaction",
+      "Wurtz Fittig reaction",
+      "Friedel Craft's reaction"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Sodium in dry ether joins two groups after removing the halogens. Alkyl + alkyl = Wurtz, aryl + alkyl = Wurtz–Fittig, aryl + aryl = Fittig.",
+      "formula": "",
+      "steps": [
+       "$\\text{C}_6\\text{H}_5\\text{X} + \\text{RX} + 2\\text{Na} \\xrightarrow{\\text{dry ether}} \\text{C}_6\\text{H}_5\\text{R} + 2\\text{NaX}$",
+       "Aryl halide + alkyl halide + Na → alkylbenzene: the Wurtz–Fittig reaction."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2022 · 10 Aug (E)",
+     "q": "Which among the following metals is involved in preparation of Grignard reagent?",
+     "o": [
+      "Sodium",
+      "Magnesium",
+      "Zinc",
+      "Silver"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Grignard reagent RMgX is made from RX and Mg in dry ether. The carbon joined to Mg is strongly negative, so any compound with acidic H (water, alcohol) turns it into an alkane RH.",
+      "formula": "",
+      "steps": [
+       "$\\text{R–X} + \\text{Mg} \\xrightarrow{\\text{dry ether}} \\text{R–MgX}$ (alkylmagnesium halide).",
+       "So the metal used is magnesium."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Two molecules of an alkyl halide react with sodium in dry ether to give a higher alkane. This is the",
+     "o": [
+      "Swarts reaction",
+      "Wurtz reaction",
+      "Fittig reaction",
+      "Sandmeyer reaction"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Sodium in dry ether joins two groups after removing the halogens. Alkyl + alkyl = Wurtz, aryl + alkyl = Wurtz–Fittig, aryl + aryl = Fittig.",
+      "formula": "",
+      "steps": [
+       "2R–X + 2Na → R–R + 2NaX (dry ether) is the Wurtz reaction. Fittig uses two aryl halides."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "haloarenes",
+   "title": "Haloarenes & Uses of Polyhalogen Compounds",
+   "notes": "<ul><li>Reactions on the ring: halogenation (o, p), nitration, sulphonation, Friedel–Crafts. All are electrophilic substitution.</li><li>Nucleophilic substitution needs 623 K and 300 atm, but becomes easy when –$\\ce{NO2}$ groups are at ortho or para.</li></ul><table><tr><th>Compound</th><th>Use or effect</th></tr><tr><td>$\\ce{CH2Cl2}$</td><td>Paint remover; harms the cornea on contact with eyes</td></tr><tr><td>$\\ce{CHCl3}$</td><td>Solvent; with air and light forms poisonous phosgene $\\ce{COCl2}$</td></tr><tr><td>$\\ce{CCl4}$</td><td>Solvent, cleaning agent; damages the liver</td></tr><tr><td>$\\ce{CHI3}$</td><td>Antiseptic (frees iodine)</td></tr><tr><td>Freons</td><td>Refrigerants; damage the ozone layer</td></tr><tr><td>DDT</td><td>Insecticide; not biodegradable</td></tr><tr><td>γ-BHC (lindane, gammexane)</td><td>Insecticide</td></tr></table>",
+   "formulas": [
+    [
+     "Phosgene",
+     "\\ce{2CHCl3 + O2 ->[light] 2COCl2 + 2HCl}"
+    ],
+    [
+     "Directing effect",
+     "\\text{–X: ortho, para (deactivating)}"
+    ]
+   ],
+   "method": [],
+   "tip": "Halogen on a ring: slows the reaction (−I) but directs to ortho and para (+R). Both statements are true together.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "Chlorobenzene reacts with acetyl chloride in the presence of anhydrous $\\ce{AlCl3}$ to give mainly",
+     "o": [
+      "benzyl chloride",
+      "4-chlorotoluene",
+      "4-chloroacetophenone",
+      "3-chloroacetophenone"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Halogen on a benzene ring is deactivating but ortho–para directing. The para product is usually the major one because of less crowding.",
+      "formula": "",
+      "steps": [
+       "$\\ce{AlCl3}$ makes the electrophile $\\ce{CH3CO+}$ from $\\ce{CH3COCl}$: Friedel–Crafts acylation.",
+       "Cl directs to ortho and para. Para is less crowded, so 4-chloroacetophenone is major."
+      ],
+      "trap": "4-Chlorotoluene forms with $\\ce{CH3Cl}$ (alkylation)."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "Chlorobenzene reacts with $\\ce{Cl2}$ in the presence of anhydrous $\\ce{FeCl3}$. The major product is",
+     "o": [
+      "1,3,5-trichlorobenzene",
+      "1,3-dichlorobenzene",
+      "1,2-dichlorobenzene",
+      "1,4-dichlorobenzene"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Halogen on a benzene ring is deactivating but ortho–para directing. The para product is usually the major one because of less crowding.",
+      "formula": "",
+      "steps": [
+       "$\\ce{FeCl3}$ gives the electrophile $\\ce{Cl+}$.",
+       "The first Cl directs the second to ortho and para. The para isomer is major."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (E)",
+     "q": "Halogenation, sulphonation and Friedel–Crafts reactions of haloarenes are",
+     "o": [
+      "electrophilic substitution reactions",
+      "elimination reactions",
+      "electrophilic addition reactions",
+      "nucleophilic substitution reactions"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Halogen on a benzene ring is deactivating but ortho–para directing. The para product is usually the major one because of less crowding.",
+      "formula": "",
+      "steps": [
+       "The benzene ring is rich in electrons, so it is attacked by electrophiles ($\\ce{Cl+}$, $\\ce{SO3}$, $\\ce{R+}$).",
+       "An H is replaced, so it is substitution and the stable ring is kept."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M)",
+     "q": "Chlorobenzene shows very low reactivity towards nucleophilic substitution because",
+     "o": [
+      "the ring attracts nucleophiles",
+      "the C–Cl bond has partial double-bond character due to resonance",
+      "the C–Cl bond is longer than in alkyl halides",
+      "chlorine is not electronegative"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "In haloarenes a lone pair of X spreads into the ring (resonance), so the C–X bond has partial double-bond character. The bond is short and strong, and nucleophilic substitution is very slow.",
+      "formula": "",
+      "steps": [
+       "A lone pair of Cl spreads into the ring, making the C–Cl bond shorter and stronger.",
+       "The $sp^2$ carbon also holds the bond tightly, and the electron-rich ring repels nucleophiles."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M)",
+     "q": "The γ-isomer of benzene hexachloride (BHC) is known as",
+     "o": [
+      "chloral",
+      "lindane",
+      "freon",
+      "DDT"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Learn each polyhalogen compound with its use and its harm.",
+      "formula": "",
+      "steps": [
+       "$\\ce{C6H6 + 3Cl2 ->[UV] C6H6Cl6}$ gives several isomers.",
+       "The γ-isomer is the active insecticide, called lindane or gammexane."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "Which compound damages the cornea when it comes in direct contact with the eyes?",
+     "o": [
+      "Triiodomethane",
+      "Tetrachloromethane",
+      "Freon-12",
+      "Dichloromethane"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Learn each polyhalogen compound with its use and its harm.",
+      "formula": "",
+      "steps": [
+       "Direct contact of $\\ce{CH2Cl2}$ with the eyes can burn the cornea.",
+       "$\\ce{CCl4}$ mainly harms the liver, $\\ce{CHI3}$ is an antiseptic and freons damage the ozone layer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (M)",
+     "q": "Which halogen derivative forms phosgene in the presence of air and light?",
+     "o": [
+      "Iodoform",
+      "Dichloromethane",
+      "Chloroform",
+      "Carbon tetrachloride"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Learn each polyhalogen compound with its use and its harm.",
+      "formula": "",
+      "steps": [
+       "$\\ce{2CHCl3 + O2 ->[light] 2COCl2 + 2HCl}$",
+       "Phosgene is very poisonous, so chloroform is kept in dark bottles filled to the top."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M)",
+     "q": "Which element is NOT present in mustard gas?",
+     "o": [
+      "Oxygen",
+      "Chlorine",
+      "Sulphur",
+      "Hydrogen"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Mustard gas is a war gas with the formula $\\ce{ClCH2CH2-S-CH2CH2Cl}$.",
+      "formula": "",
+      "steps": [
+       "The elements in the formula are C, H, Cl and S.",
+       "There is no oxygen."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (E)",
+     "q": "Which of the following is the chemical name of Gammexane?",
+     "o": [
+      "Benzene hexachloride",
+      "Benzyl chloride",
+      "Chlorobenzene",
+      "Hexachlorobenzene"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Learn each polyhalogen compound with its use and its harm.",
+      "formula": "",
+      "steps": [
+       "Gammexane (lindane) is the γ-isomer of 1,2,3,4,5,6-hexachlorocyclohexane, C<sub>6</sub>H<sub>6</sub>Cl<sub>6</sub>.",
+       "It is commonly called benzene hexachloride (BHC) and is used as an insecticide. (Hexachlorobenzene is C<sub>6</sub>Cl<sub>6</sub> — a different compound.)"
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  }
+ ]
+}

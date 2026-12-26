@@ -1,0 +1,1307 @@
+{
+ "chapter": "Alcohols, Phenols and Ethers",
+ "math": true,
+ "total": 59,
+ "pyqs": 55,
+ "topics": [
+  {
+   "id": "class",
+   "title": "Classification & Nomenclature",
+   "notes": "<table><tr><th>Common name</th><th>IUPAC name</th></tr><tr><td>Glycerol</td><td>Propane-1,2,3-triol</td></tr><tr><td>Ethylene glycol</td><td>Ethane-1,2-diol</td></tr><tr><td>Catechol</td><td>Benzene-1,2-diol</td></tr><tr><td>Resorcinol</td><td>Benzene-1,3-diol</td></tr><tr><td>Hydroquinone (quinol)</td><td>Benzene-1,4-diol</td></tr><tr><td>Pyrogallol</td><td>Benzene-1,2,3-triol</td></tr><tr><td>Phloroglucinol</td><td>Benzene-1,3,5-triol</td></tr><tr><td>o-Cresol</td><td>2-Methylphenol</td></tr></table><p><b>Simple ether:</b> both groups same ($\\ce{C2H5-O-C2H5}$). <b>Mixed ether:</b> different ($\\ce{CH3-O-C2H5}$, anisole $\\ce{C6H5-O-CH3}$).</p>",
+   "formulas": [
+    [
+     "Alcohols and ethers",
+     "\\ce{C_{n}H_{2n+2}O}"
+    ],
+    [
+     "Benzyl alcohol",
+     "\\ce{C6H5-CH2OH}\\ \\text{(1° aromatic alcohol)}"
+    ]
+   ],
+   "method": [],
+   "tip": "Ring –OH = phenol. Side chain –OH = aromatic alcohol. Benzyl alcohol is an alcohol, not a phenol.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 13 May (E)",
+     "q": "tert-Butyl alcohol in the carbinol system is named",
+     "o": [
+      "triethylcarbinol",
+      "trimethylcarbinol",
+      "dimethylcarbinol",
+      "ethylmethylcarbinol"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Carbinol system: $\\ce{CH3OH}$ is carbinol. Every other alcohol is named as carbinol with groups replacing its H atoms.",
+      "formula": "",
+      "steps": [
+       "tert-Butyl alcohol is $\\ce{(CH3)3C-OH}$.",
+       "The carbon holding –OH has three $\\ce{CH3}$ groups in place of the three H atoms of carbinol: trimethylcarbinol."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M)",
+     "q": "Which of the following is NOT a dihydric phenol?",
+     "o": [
+      "Pyrogallol",
+      "Resorcinol",
+      "Catechol",
+      "Hydroquinone"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "In alcohols –OH is on an $sp^3$ carbon. In phenols –OH is directly on the benzene ring. Count –OH groups: mono, di, trihydric. Aromatic alcohols have –OH on the side chain, not on the ring.",
+      "formula": "",
+      "steps": [
+       "Catechol (1,2), resorcinol (1,3) and hydroquinone (1,4) each have 2 –OH groups.",
+       "Pyrogallol is benzene-1,2,3-triol: 3 –OH groups, trihydric."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M) | MHT-CET 2026 · 17 Apr (M)",
+     "q": "Which of the following is a trihydric phenol?",
+     "o": [
+      "Resorcinol",
+      "Phloroglucinol",
+      "Glycerol",
+      "Quinol"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "In alcohols –OH is on an $sp^3$ carbon. In phenols –OH is directly on the benzene ring. Count –OH groups: mono, di, trihydric. Aromatic alcohols have –OH on the side chain, not on the ring.",
+      "formula": "",
+      "steps": [
+       "Phloroglucinol is benzene-1,3,5-triol: three –OH groups on the ring.",
+       "Resorcinol and quinol have two. Glycerol has three –OH groups but no ring, so it is an alcohol."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E)",
+     "q": "In which alcohol is the –OH group present on the side chain of an aromatic ring?",
+     "o": [
+      "Phenol",
+      "Cyclohexanol",
+      "Benzyl alcohol",
+      "o-Cresol"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "In alcohols –OH is on an $sp^3$ carbon. In phenols –OH is directly on the benzene ring. Count –OH groups: mono, di, trihydric. Aromatic alcohols have –OH on the side chain, not on the ring.",
+      "formula": "",
+      "steps": [
+       "Benzyl alcohol is $\\ce{C6H5-CH2-OH}$: –OH is on the $\\ce{CH2}$ of the side chain.",
+       "Phenol and cresol have –OH on the ring itself. Cyclohexanol has no aromatic ring."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (M)",
+     "q": "Which of the following is a tertiary benzylic alcohol?",
+     "o": [
+      "2-Phenylpropan-2-ol",
+      "1-Phenylethanol",
+      "Phenylmethanol",
+      "2-Phenylethanol"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Benzylic: the –OH carbon is joined to the ring. Tertiary: that carbon is joined to three carbons.",
+      "formula": "",
+      "steps": [
+       "2-Phenylpropan-2-ol is $\\ce{C6H5-C(CH3)2-OH}$: joined to the ring and two $\\ce{CH3}$ = 3 carbons, tertiary.",
+       "Phenylmethanol is 1° and 1-phenylethanol is 2°. In 2-phenylethanol –OH is one carbon further away, not benzylic."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (M)",
+     "q": "Which of the following is a primary benzylic alcohol?",
+     "o": [
+      "4-Methylphenol",
+      "Phenylmethanol",
+      "1-Phenylethanol",
+      "2-Phenylpropan-2-ol"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Benzylic: the –OH carbon is joined to the ring. Primary: that carbon is joined to only one carbon.",
+      "formula": "",
+      "steps": [
+       "Phenylmethanol $\\ce{C6H5-CH2OH}$: the $\\ce{CH2}$ is joined only to the ring carbon. Primary benzylic."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (E)",
+     "q": "The IUPAC name of glycerol is",
+     "o": [
+      "propan-1-ol",
+      "propane-1,3-diol",
+      "propane-1,2-diol",
+      "propane-1,2,3-triol"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "In IUPAC names the –OH groups are shown by -ol, -diol, -triol with their positions.",
+      "formula": "",
+      "steps": [
+       "Glycerol is $\\ce{CH2OH-CHOH-CH2OH}$.",
+       "3 carbons and 3 –OH groups on C1, C2 and C3: propane-1,2,3-triol."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (E)",
+     "q": "Which of the following is NOT a phenol?",
+     "o": [
+      "Catechol",
+      "Benzyl alcohol",
+      "p-Cresol",
+      "Resorcinol"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "In alcohols –OH is on an $sp^3$ carbon. In phenols –OH is directly on the benzene ring. Count –OH groups: mono, di, trihydric. Aromatic alcohols have –OH on the side chain, not on the ring.",
+      "formula": "",
+      "steps": [
+       "Benzyl alcohol has –OH on the side chain: an aromatic alcohol.",
+       "The others have –OH directly on the ring."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "Which of the following is an aromatic alcohol?",
+     "o": [
+      "$\\ce{C6H5-OH}$",
+      "$\\ce{C6H11-OH}$",
+      "$\\ce{C6H5-CH2-CH2-OH}$",
+      "$\\ce{CH3-C6H4-OH}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "In alcohols –OH is on an $sp^3$ carbon. In phenols –OH is directly on the benzene ring. Count –OH groups: mono, di, trihydric. Aromatic alcohols have –OH on the side chain, not on the ring.",
+      "formula": "",
+      "steps": [
+       "$\\ce{C6H5CH2CH2OH}$ (2-phenylethanol) has a ring and –OH on an $sp^3$ side-chain carbon.",
+       "$\\ce{C6H5OH}$ and cresol are phenols. $\\ce{C6H11OH}$ is cyclohexanol, not aromatic."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (M)",
+     "q": "Which hydroxy compound contains only one –OH group?",
+     "o": [
+      "Ethylene glycol",
+      "Resorcinol",
+      "Cresol",
+      "Glycerol"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "In alcohols –OH is on an $sp^3$ carbon. In phenols –OH is directly on the benzene ring. Count –OH groups: mono, di, trihydric. Aromatic alcohols have –OH on the side chain, not on the ring.",
+      "formula": "",
+      "steps": [
+       "Cresol is methylphenol: one –OH.",
+       "Glycerol 3, resorcinol 2, ethylene glycol 2."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (M)",
+     "q": "Which of the following is a dihydric alcohol?",
+     "o": [
+      "Ethylene glycol",
+      "Propan-2-ol",
+      "Catechol",
+      "Glycerol"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "In alcohols –OH is on an $sp^3$ carbon. In phenols –OH is directly on the benzene ring. Count –OH groups: mono, di, trihydric. Aromatic alcohols have –OH on the side chain, not on the ring.",
+      "formula": "",
+      "steps": [
+       "Ethylene glycol $\\ce{HOCH2-CH2OH}$ has 2 –OH groups on $sp^3$ carbons.",
+       "Catechol also has 2, but on a ring: dihydric phenol. Glycerol is trihydric."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "What is IUPAC name of catechol?",
+     "o": [
+      "Benzene-1,2-diol",
+      "4-Hydroxybenzaldehyde",
+      "4-Methylphenol",
+      "Benzene-1,3-diol"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "In alcohols –OH is on an $sp^3$ carbon. In phenols –OH is directly on the benzene ring. Count –OH groups: mono, di, trihydric. Aromatic alcohols have –OH on the side chain, not on the ring.",
+      "formula": "",
+      "steps": [
+       "Catechol is the dihydric phenol with two –OH groups on adjacent (ortho) carbons.",
+       "IUPAC name: benzene-1,2-diol. (Benzene-1,3-diol is resorcinol; 4-methylphenol is p-cresol.)"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (E)",
+     "q": "What is a name of tert. Butyl alcohol according to carbinol systeme?",
+     "o": [
+      "Trimethyl carbinol",
+      "Ethyl carbinol",
+      "Methyl carbinol",
+      "Dimethyl ethyl carbinol"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Carbinol system: $\\ce{CH3OH}$ is carbinol. Every other alcohol is named as carbinol with groups replacing its H atoms.",
+      "formula": "",
+      "steps": [
+       "In the carbinol system, CH<sub>3</sub>OH is “carbinol” and other alcohols are named by the groups attached to the carbinol carbon.",
+       "tert-Butyl alcohol (CH<sub>3</sub>)<sub>3</sub>C–OH has three methyl groups on that carbon → trimethyl carbinol."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (E)",
+     "q": "The common name of Benzene-1,2-diol is",
+     "o": [
+      "Catechol",
+      "Quinol",
+      "Resorcinol",
+      "Pyrogallol"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "In alcohols –OH is on an $sp^3$ carbon. In phenols –OH is directly on the benzene ring. Count –OH groups: mono, di, trihydric. Aromatic alcohols have –OH on the side chain, not on the ring.",
+      "formula": "",
+      "steps": [
+       "1,2-diol (ortho) = catechol; 1,3-diol (meta) = resorcinol; 1,4-diol (para) = quinol (hydroquinone).",
+       "Pyrogallol is benzene-1,2,3-triol."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (M)",
+     "q": "According to carbinol system, name of isopropyl alcohol is",
+     "o": [
+      "Dimethyl carbinol",
+      "Methyl carbinol",
+      "Ethyl carbinol",
+      "Isopropyl carbinol"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Carbinol system: $\\ce{CH3OH}$ is carbinol. Every other alcohol is named as carbinol with groups replacing its H atoms.",
+      "formula": "",
+      "steps": [
+       "Isopropyl alcohol is (CH<sub>3</sub>)<sub>2</sub>CH–OH.",
+       "The carbinol carbon (CH–OH) carries two methyl groups → dimethyl carbinol. (Ethanol is methyl carbinol.)"
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "physical",
+   "title": "Physical Properties & Acidity",
+   "notes": "<ul><li>Boiling point: alcohol &gt; ether ≈ alkane (similar mass), because only alcohols have O–H for hydrogen bonds with each other.</li><li>Isomeric alcohols: 1° &gt; 2° &gt; 3°.</li><li>Gaseous ethers at room temperature: methoxymethane and methoxyethane.</li></ul><h4>Acid strength</h4><p>p-nitrophenol &gt; phenol &gt; p-cresol &gt; water &gt; methanol &gt; 1° &gt; 2° &gt; 3° alcohol</p><p>Alcohols are neutral to litmus. Phenol turns blue litmus red but is weaker than carbonic acid, so it does not give $\\ce{CO2}$ with $\\ce{NaHCO3}$.</p>",
+   "formulas": [
+    [
+     "Acidity of alcohols",
+     "\\text{CH}_3\\text{OH}>1^\\circ>2^\\circ>3^\\circ"
+    ],
+    [
+     "Alcohol + sodium",
+     "\\ce{2ROH + 2Na -> 2RONa + H2}"
+    ]
+   ],
+   "method": [
+    "Put acids in groups first: nitrophenol, phenol, alcohol.",
+    "Inside a group: electron-pulling groups raise acidity, electron-pushing groups lower it."
+   ],
+   "tip": "More –$\\ce{NO2}$ groups at ortho/para = stronger acid. Picric acid (three –$\\ce{NO2}$) is the strongest phenol you will meet.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E)",
+     "q": "Which compound has the lowest boiling point among the isomers of $\\ce{C4H9OH}$?",
+     "o": [
+      "2-Methylpropan-2-ol",
+      "Butan-1-ol",
+      "2-Methylpropan-1-ol",
+      "Butan-2-ol"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Alcohols form hydrogen bonds, so they boil much higher than ethers and alkanes of similar mass. For isomers, more branching means less surface contact and lower boiling point.",
+      "formula": "",
+      "steps": [
+       "All have the same formula and one –OH, so branching decides.",
+       "2-Methylpropan-2-ol (tert-butyl alcohol) is the most compact, with the weakest van der Waals forces. It boils lowest (356 K; butan-1-ol 391 K)."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M)",
+     "q": "Which of the following has the lowest boiling point?",
+     "o": [
+      "Methoxymethane",
+      "Propan-1-ol",
+      "Ethanol",
+      "Methanol"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Alcohols form hydrogen bonds, so they boil much higher than ethers and alkanes of similar mass. For isomers, more branching means less surface contact and lower boiling point.",
+      "formula": "",
+      "steps": [
+       "Methanol, ethanol and propan-1-ol form hydrogen bonds between their molecules.",
+       "Methoxymethane $\\ce{CH3-O-CH3}$ has no O–H bond, so it cannot. It is a gas (248 K)."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M)",
+     "q": "The increasing order of boiling points is",
+     "o": [
+      "isopropyl < isobutyl < n-propyl < n-butyl alcohol",
+      "isopropyl < n-propyl < isobutyl < n-butyl alcohol",
+      "n-propyl < isopropyl < n-butyl < isobutyl alcohol",
+      "n-butyl < isobutyl < n-propyl < isopropyl alcohol"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Alcohols form hydrogen bonds, so they boil much higher than ethers and alkanes of similar mass. For isomers, more branching means less surface contact and lower boiling point.",
+      "formula": "",
+      "steps": [
+       "First compare size: $\\ce{C3}$ alcohols boil lower than $\\ce{C4}$ alcohols.",
+       "Inside each pair the branched one is lower: isopropyl (355 K) < n-propyl (370 K), isobutyl (381 K) < n-butyl (391 K)."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (M)",
+     "q": "Which of the following has the highest solubility in water?",
+     "o": [
+      "Pentan-1-ol",
+      "Phenol",
+      "Propane-1,2,3-triol",
+      "Butan-1-ol"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Lower alcohols dissolve in water by forming hydrogen bonds. A larger hydrocarbon part lowers solubility.",
+      "formula": "",
+      "steps": [
+       "Glycerol has three –OH groups for only three carbons, so it forms many hydrogen bonds with water and mixes in all proportions.",
+       "Butan-1-ol, pentan-1-ol and phenol have one –OH and a larger water-hating part."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (E) | MHT-CET 2026 · 18 Apr (E)",
+     "q": "Which ether is a gas at room temperature?",
+     "o": [
+      "Methoxymethane",
+      "1-Methoxypropane",
+      "Anisole",
+      "Ethoxyethane"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Alcohols form hydrogen bonds, so they boil much higher than ethers and alkanes of similar mass. For isomers, more branching means less surface contact and lower boiling point.",
+      "formula": "",
+      "steps": [
+       "Ethers have only weak forces between molecules, so the smallest ether is a gas.",
+       "$\\ce{CH3-O-CH3}$ boils at 248 K. Ethoxyethane boils at 308 K and is a volatile liquid."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (M)",
+     "q": "Phenol is acidic because",
+     "o": [
+      "the benzene ring is electron-rich",
+      "the –OH group pushes electrons to the ring",
+      "the phenoxide ion is stabilised by resonance",
+      "phenol forms hydrogen bonds"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A stronger acid has a more stable anion. Phenoxide ion is stabilised by resonance, alkoxide is not. Groups that pull electrons (–$\\ce{NO2}$) increase acidity; groups that push electrons (alkyl) decrease it.",
+      "formula": "",
+      "steps": [
+       "$\\ce{C6H5OH <=> C6H5O- + H+}$",
+       "The negative charge of the phenoxide ion spreads over O and the ortho and para carbons. This makes the ion stable, so $\\ce{H+}$ leaves more easily."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (E)",
+     "q": "The correct decreasing order of acidic strength of $\\ce{CH3OH}$, $\\ce{(CH3)3C-OH}$, $\\ce{C6H5OH}$ and p-$\\ce{NO2-C6H4-OH}$ is",
+     "o": [
+      "$\\ce{C6H5OH}$ > p-$\\ce{NO2C6H4OH}$ > $\\ce{CH3OH}$ > $\\ce{(CH3)3COH}$",
+      "p-$\\ce{NO2C6H4OH}$ > $\\ce{C6H5OH}$ > $\\ce{CH3OH}$ > $\\ce{(CH3)3COH}$",
+      "$\\ce{(CH3)3COH}$ > $\\ce{CH3OH}$ > $\\ce{C6H5OH}$ > p-$\\ce{NO2C6H4OH}$",
+      "p-$\\ce{NO2C6H4OH}$ > $\\ce{CH3OH}$ > $\\ce{C6H5OH}$ > $\\ce{(CH3)3COH}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "A stronger acid has a more stable anion. Phenoxide ion is stabilised by resonance, alkoxide is not. Groups that pull electrons (–$\\ce{NO2}$) increase acidity; groups that push electrons (alkyl) decrease it.",
+      "formula": "",
+      "steps": [
+       "Phenols are stronger than alcohols because phenoxide is stabilised by resonance.",
+       "–$\\ce{NO2}$ pulls electrons and spreads the charge further, so p-nitrophenol > phenol.",
+       "Three $\\ce{CH3}$ groups push electrons to O, so tert-butyl alcohol is weaker than methanol."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E)",
+     "q": "The decreasing order of acid strength of ethanol, 2-methylpropan-2-ol, phenol and p-nitrophenol is",
+     "o": [
+      "phenol > p-nitrophenol > ethanol > 2-methylpropan-2-ol",
+      "p-nitrophenol > phenol > ethanol > 2-methylpropan-2-ol",
+      "2-methylpropan-2-ol > ethanol > phenol > p-nitrophenol",
+      "p-nitrophenol > phenol > 2-methylpropan-2-ol > ethanol"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "A stronger acid has a more stable anion. Phenoxide ion is stabilised by resonance, alkoxide is not. Groups that pull electrons (–$\\ce{NO2}$) increase acidity; groups that push electrons (alkyl) decrease it.",
+      "formula": "",
+      "steps": [
+       "Phenols first: p-nitrophenol > phenol (effect of –$\\ce{NO2}$).",
+       "Then alcohols: 1° (ethanol) > 3° (2-methylpropan-2-ol)."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "The nature of alcohols in aqueous medium is",
+     "o": [
+      "neutral",
+      "acidic",
+      "basic",
+      "amphoteric with strong acidity"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Alcohols are even weaker acids than water, so they do not give extra $\\ce{H3O+}$ in water.",
+      "formula": "",
+      "steps": [
+       "$\\text{p}K_a$ of ethanol is about 15.9 and of water 15.7.",
+       "So the $\\ce{H+}$ concentration of water does not change and litmus shows no colour change."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (E)",
+     "q": "How many moles of $\\ce{H2}$ are released when 6 moles of ethanol react completely with sodium?",
+     "o": [
+      "6",
+      "12",
+      "1.5",
+      "3"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Sodium replaces the H of the –OH group. Each –OH gives one H atom, that is half a molecule of $\\ce{H2}$.",
+      "formula": "$\\ce{2C2H5OH + 2Na -> 2C2H5ONa + H2}$",
+      "steps": [
+       "2 moles of ethanol give 1 mole of $\\ce{H2}$.",
+       "6 moles give $\\dfrac62=3$ moles."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The most acidic compound among the following is",
+     "o": [
+      "phenol",
+      "p-nitrophenol",
+      "ethanol",
+      "p-cresol"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "A stronger acid has a more stable anion. Phenoxide ion is stabilised by resonance, alkoxide is not. Groups that pull electrons (–$\\ce{NO2}$) increase acidity; groups that push electrons (alkyl) decrease it.",
+      "formula": "",
+      "steps": [
+       "–NO<sub>2</sub> (−R, −I) stabilises the phenoxide ion, increasing acidity.",
+       "–CH<sub>3</sub> in p-cresol lowers acidity; ethanol is weaker than phenol."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "alcohols",
+   "title": "Preparation & Reactions of Alcohols",
+   "notes": "<h4>Preparation</h4><ul><li>Alkene + $\\ce{H2O}$/$\\ce{H2SO4}$: Markovnikov alcohol.</li><li>Alkene + $\\ce{B2H6}$, then $\\ce{H2O2}$/$\\ce{OH-}$: anti-Markovnikov alcohol.</li><li>Grignard: HCHO → 1°, other aldehydes → 2°, ketones → 3°.</li></ul><h4>Reactions</h4><table><tr><th>Reagent</th><th>1°</th><th>2°</th><th>3°</th></tr><tr><td>Lucas reagent (cold)</td><td>No cloudiness</td><td>Cloudy in 5 min</td><td>Cloudy at once</td></tr><tr><td>Cu, 573 K</td><td>Aldehyde</td><td>Ketone</td><td>Alkene</td></tr><tr><td>PCC</td><td>Aldehyde</td><td>Ketone</td><td>–</td></tr><tr><td>$\\ce{K2Cr2O7/H+}$</td><td>Carboxylic acid</td><td>Ketone</td><td>–</td></tr></table><p>Ethanol + conc. $\\ce{H2SO4}$: at 413 K gives ethoxyethane, at 443 K gives ethene.</p>",
+   "formulas": [
+    [
+     "Hydroboration",
+     "\\ce{R-CH=CH2 ->[1. B2H6][2. H2O2/OH-] R-CH2-CH2OH}"
+    ],
+    [
+     "Oxidation of 1° alcohol",
+     "\\ce{RCH2OH ->[O] RCHO ->[O] RCOOH}"
+    ],
+    [
+     "Dehydration of 3° alcohol",
+     "20\\%\\ \\ce{H2SO4},\\ 363\\ \\text{K}"
+    ]
+   ],
+   "method": [
+    "Mark the –OH carbon as 1°, 2° or 3°.",
+    "Match the reagent with the table.",
+    "For dehydration take H from the neighbouring carbon with fewer H."
+   ],
+   "tip": "PCC = “Primary Carbinol to Carbonyl”: it stops at the aldehyde.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "The vapour of a primary alcohol is passed over heated copper at 573 K. The product is",
+     "o": [
+      "a carboxylic acid",
+      "a ketone",
+      "an alkene",
+      "an aldehyde"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Hot copper at 573 K: 1° → aldehyde, 2° → ketone (both lose $\\ce{H2}$); 3° → alkene (loses $\\ce{H2O}$).",
+      "formula": "",
+      "steps": [
+       "$\\ce{R-CH2-OH ->[Cu, 573 K] R-CHO + H2}$",
+       "Hydrogen is removed (dehydrogenation), so the product is an aldehyde."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "$\\ce{CH3-CH=CH2 ->[1. B2H6][2. H2O2/OH-] A ->[PCl5] B}$. The compound B is",
+     "o": [
+      "2-chloropropane",
+      "1-chloropropane",
+      "1,2-dichloropropane",
+      "propan-1-ol"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Acid hydration of an alkene follows Markovnikov's rule. Hydroboration–oxidation gives the anti-Markovnikov alcohol, with –OH on the carbon that has more H.",
+      "formula": "",
+      "steps": [
+       "Hydroboration–oxidation is anti-Markovnikov: A is propan-1-ol, $\\ce{CH3CH2CH2OH}$.",
+       "$\\ce{PCl5}$ replaces –OH by –Cl: $\\ce{CH3CH2CH2Cl + POCl3 + HCl}$.",
+       "B is 1-chloropropane."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M)",
+     "q": "Hydroboration–oxidation of propene gives",
+     "o": [
+      "propane-1,2-diol",
+      "propan-2-ol",
+      "propanone",
+      "propan-1-ol"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Acid hydration of an alkene follows Markovnikov's rule. Hydroboration–oxidation gives the anti-Markovnikov alcohol, with –OH on the carbon that has more H.",
+      "formula": "",
+      "steps": [
+       "Boron joins the terminal carbon ($\\ce{CH2}$), and $\\ce{H2O2/OH-}$ replaces it by –OH.",
+       "So –OH is on C1: propan-1-ol. (Acid hydration would give propan-2-ol.)"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "A compound gives $\\ce{H2}$ with sodium and forms an aldehyde $\\ce{C2H4O}$ on oxidation with PCC. The compound is",
+     "o": [
+      "methoxymethane",
+      "ethanal",
+      "propan-2-ol",
+      "ethanol"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Oxidation: 1° alcohol → aldehyde → acid; 2° alcohol → ketone; 3° alcohol resists. PCC is mild and stops at the aldehyde. $\\ce{K2Cr2O7}$ goes on to the acid.",
+      "formula": "",
+      "steps": [
+       "$\\ce{H2}$ with Na shows an –OH group.",
+       "PCC changes a 1° alcohol to an aldehyde with the same number of carbons: $\\ce{C2H5OH -> CH3CHO}$.",
+       "So it is ethanol."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (E)",
+     "q": "The final product when a primary alcohol is oxidised by acidified $\\ce{K2Cr2O7}$ is",
+     "o": [
+      "a ketone",
+      "an aldehyde",
+      "a carboxylic acid",
+      "an alkene"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Oxidation: 1° alcohol → aldehyde → acid; 2° alcohol → ketone; 3° alcohol resists. PCC is mild and stops at the aldehyde. $\\ce{K2Cr2O7}$ goes on to the acid.",
+      "formula": "",
+      "steps": [
+       "Strong oxidising agent: $\\ce{RCH2OH -> RCHO -> RCOOH}$.",
+       "The aldehyde is oxidised further, so the final product is the acid."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (E)",
+     "q": "Which reagent oxidises $\\ce{R-CH2OH}$ only to $\\ce{R-CHO}$?",
+     "o": [
+      "Acidified $\\ce{KMnO4}$",
+      "PCC",
+      "Conc. $\\ce{HNO3}$",
+      "Acidified $\\ce{K2Cr2O7}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Oxidation: 1° alcohol → aldehyde → acid; 2° alcohol → ketone; 3° alcohol resists. PCC is mild and stops at the aldehyde. $\\ce{K2Cr2O7}$ goes on to the acid.",
+      "formula": "",
+      "steps": [
+       "The other three are strong and go on to $\\ce{RCOOH}$.",
+       "Pyridinium chlorochromate (PCC) is a mild oxidising agent used without water, so it stops at the aldehyde."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (E)",
+     "q": "Which compound gives propanone on oxidation?",
+     "o": [
+      "Propan-1-ol",
+      "2-Methylpropan-2-ol",
+      "Propan-2-ol",
+      "Propanal"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Oxidation: 1° alcohol → aldehyde → acid; 2° alcohol → ketone; 3° alcohol resists. PCC is mild and stops at the aldehyde. $\\ce{K2Cr2O7}$ goes on to the acid.",
+      "formula": "",
+      "steps": [
+       "A ketone comes from a secondary alcohol with the same number of carbons.",
+       "$\\ce{CH3-CH(OH)-CH3 ->[O] CH3-CO-CH3}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (E)",
+     "q": "Which alcohol reacts fastest with Lucas reagent?",
+     "o": [
+      "Butan-1-ol",
+      "2-Methylpropan-2-ol",
+      "2-Methylpropan-1-ol",
+      "Butan-2-ol"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Lucas reagent (conc. HCl + anhydrous $\\ce{ZnCl2}$) turns alcohols into alkyl chlorides through a carbocation: 3° at once, 2° in about 5 minutes, 1° only on heating.",
+      "formula": "",
+      "steps": [
+       "2-Methylpropan-2-ol is tertiary: it gives the most stable carbocation.",
+       "So cloudiness ($\\ce{(CH3)3CCl}$) appears immediately."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "Which compound gives 2-methylbut-2-ene most readily on heating with conc. $\\ce{H2SO4}$?",
+     "o": [
+      "3-Methylbutan-1-ol",
+      "2-Methylbutan-2-ol",
+      "3-Methylbutan-2-ol",
+      "2-Methylbutan-1-ol"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Conc. $\\ce{H2SO4}$ removes water. The reaction goes through a carbocation, so ease is 3° > 2° > 1°. The more substituted alkene is major (Saytzeff).",
+      "formula": "",
+      "steps": [
+       "2-Methylbutan-2-ol, $\\ce{(CH3)2C(OH)-CH2-CH3}$, is tertiary, so it dehydrates most easily.",
+       "H is lost from the $\\ce{CH2}$ (Saytzeff): $\\ce{(CH3)2C=CH-CH3}$, 2-methylbut-2-ene."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (M)",
+     "q": "2-Methylpropan-2-ol is heated with 20% $\\ce{H2SO4}$ at 363 K to give A. A on treatment with conc. $\\ce{H2SO4}$ followed by water and heat gives B. B is",
+     "o": [
+      "2-methylpropan-1-ol",
+      "2-methylpropene",
+      "2-methylpropan-2-ol",
+      "butan-2-ol"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Acid hydration of an alkene follows Markovnikov's rule. Hydroboration–oxidation gives the anti-Markovnikov alcohol, with –OH on the carbon that has more H.",
+      "formula": "",
+      "steps": [
+       "Step 1, dehydration: A = 2-methylpropene, $\\ce{(CH3)2C=CH2}$.",
+       "Step 2, acid hydration follows Markovnikov's rule: $\\ce{H+}$ adds to $\\ce{CH2}$, –OH goes to the tertiary carbon.",
+       "B = $\\ce{(CH3)3C-OH}$, the starting alcohol."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "Methanol reacts with a Grignard reagent R–MgX to give",
+     "o": [
+      "an ether",
+      "an aldehyde",
+      "an alkane",
+      "a tertiary alcohol"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A Grignard reagent is destroyed by any compound that has an acidic hydrogen.",
+      "formula": "",
+      "steps": [
+       "$\\ce{R-MgX + CH3O-H -> R-H + Mg(OCH3)X}$",
+       "The product R–H is an alkane."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Lucas reagent is",
+     "o": [
+      "NaOH + I<sub>2</sub>",
+      "conc. HCl + anhydrous ZnCl<sub>2</sub>",
+      "conc. H<sub>2</sub>SO<sub>4</sub> + K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>",
+      "ammoniacal AgNO<sub>3</sub>"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Lucas reagent (conc. HCl + anhydrous $\\ce{ZnCl2}$) turns alcohols into alkyl chlorides through a carbocation: 3° at once, 2° in about 5 minutes, 1° only on heating.",
+      "formula": "",
+      "steps": [
+       "Lucas test: 3° alcohols give turbidity at once, 2° in about 5 min, 1° not at room temperature."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "phenols",
+   "title": "Reactions of Phenols",
+   "notes": "<table><tr><th>Reagent</th><th>Product</th></tr><tr><td>Zn dust, heat</td><td>Benzene</td></tr><tr><td>$\\ce{Br2}$ water</td><td>2,4,6-Tribromophenol (white ppt)</td></tr><tr><td>$\\ce{Br2}$ in $\\ce{CS2}$</td><td>p-Bromophenol (major) + o-</td></tr><tr><td>Dil. $\\ce{HNO3}$</td><td>o- and p-Nitrophenol</td></tr><tr><td>Conc. $\\ce{HNO3}$ + $\\ce{H2SO4}$</td><td>Picric acid (2,4,6-trinitrophenol)</td></tr><tr><td>$\\ce{CHCl3}$ + NaOH</td><td>Salicylaldehyde (Reimer–Tiemann)</td></tr><tr><td>$\\ce{CO2}$ + NaOH, pressure</td><td>Salicylic acid (Kolbe)</td></tr><tr><td>$\\ce{Na2Cr2O7}$/$\\ce{H2SO4}$</td><td>p-Benzoquinone</td></tr><tr><td>Neutral $\\ce{FeCl3}$</td><td>Violet, purple or green colour (test)</td></tr></table>",
+   "formulas": [
+    [
+     "Zinc dust",
+     "\\ce{C6H5OH + Zn ->[\\Delta] C6H6 + ZnO}"
+    ],
+    [
+     "Kolbe",
+     "\\ce{C6H5ONa ->[CO2][H3O+]}\\ \\text{salicylic acid}"
+    ],
+    [
+     "Reimer–Tiemann",
+     "\\ce{C6H5OH ->[CHCl3/NaOH][H3O+]}\\ \\text{salicylaldehyde}"
+    ]
+   ],
+   "method": [],
+   "tip": "Water as solvent → three Br. $\\ce{CS2}$ as solvent → one Br. Reimer uses $\\ce{CHCl3}$ and gives –CHO; Kolbe uses $\\ce{CO2}$ and gives –COOH.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "Phenol is heated with zinc dust. The product is",
+     "o": [
+      "cyclohexanol",
+      "p-benzoquinone",
+      "benzene",
+      "cyclohexane"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Zinc dust is a reducing agent that removes the oxygen of phenol.",
+      "formula": "",
+      "steps": [
+       "$\\ce{C6H5OH + Zn -> C6H6 + ZnO}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "Which reagent is used to prepare p-benzoquinone from phenol?",
+     "o": [
+      "$\\ce{Br2}$ in $\\ce{CS2}$",
+      "Zn dust",
+      "$\\ce{Na2Cr2O7}$ + $\\ce{H2SO4}$",
+      "$\\ce{CHCl3}$ + NaOH"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Oxidation of phenol with chromic acid removes the H of –OH and puts a second oxygen at the para position.",
+      "formula": "",
+      "steps": [
+       "$\\ce{C6H5OH ->[Na2Cr2O7/H2SO4]}$ p-benzoquinone",
+       "Zn dust reduces phenol; $\\ce{CHCl3}$/NaOH gives salicylaldehyde."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (M)",
+     "q": "Which substance gives a deep purple, violet or green colour with phenol?",
+     "o": [
+      "Neutral ferric chloride",
+      "Sodium bicarbonate",
+      "Bromine water",
+      "Lucas reagent"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Phenols form coloured complexes with $\\ce{Fe^3+}$ ions. This is a test for phenols.",
+      "formula": "",
+      "steps": [
+       "$\\ce{6C6H5OH + FeCl3 -> H3[Fe(OC6H5)6] + 3HCl}$",
+       "Bromine water gives a <b>white</b> precipitate and $\\ce{NaHCO3}$ gives no reaction."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "Phenol on reaction with conc. $\\ce{HNO3}$ and conc. $\\ce{H2SO4}$ gives",
+     "o": [
+      "m-nitrophenol",
+      "p-nitrophenol only",
+      "o-nitrophenol only",
+      "2,4,6-trinitrophenol"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "–OH pushes electrons into the ring, so phenol reacts very fast with electrophiles at ortho and para positions.",
+      "formula": "",
+      "steps": [
+       "The mixture gives $\\ce{NO2+}$, a strong electrophile.",
+       "–OH activates both ortho positions and the para position, so three –$\\ce{NO2}$ groups enter: picric acid."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (M)",
+     "q": "Phenol reacts with bromine water to give",
+     "o": [
+      "3,5-dibromophenol",
+      "p-bromophenol",
+      "2,4,6-tribromophenol",
+      "o-bromophenol"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "–OH pushes electrons into the ring, so phenol reacts very fast with electrophiles at ortho and para positions.",
+      "formula": "",
+      "steps": [
+       "In water phenol forms some phenoxide ion, which is even more reactive.",
+       "Br enters both ortho positions and the para position: a white precipitate of 2,4,6-tribromophenol."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (E)",
+     "q": "The reaction of phenol with chloroform in aqueous NaOH is called",
+     "o": [
+      "Reimer–Tiemann reaction",
+      "Friedel–Crafts reaction",
+      "Williamson synthesis",
+      "Kolbe reaction"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Reimer–Tiemann puts a –CHO group at the ortho position of phenol.",
+      "formula": "",
+      "steps": [
+       "$\\ce{CHCl3 + NaOH}$ forms $\\ce{CCl2}$ (dichlorocarbene), which attacks the ortho position.",
+       "After acidification salicylaldehyde is obtained."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "Which of the following compounds is obtained when phenol is heated with Zn dust?",
+     "o": [
+      "Zinc phenoxide",
+      "Cyclohexanol",
+      "Benzoic acid",
+      "Benzene"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "–OH pushes electrons into the ring, so phenol reacts very fast with electrophiles at ortho and para positions.",
+      "formula": "",
+      "steps": [
+       "Zinc dust removes the oxygen of phenol: $\\text{C}_6\\text{H}_5\\text{OH} + \\text{Zn} \\xrightarrow{\\Delta} \\text{C}_6\\text{H}_6 + \\text{ZnO}$.",
+       "So benzene is formed."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 10 May (E)",
+     "q": "Identify the solvent used in bromination of phenol to obtain 2,4,6-tribromophenol.",
+     "o": [
+      "Water",
+      "Carbon tetrachloride",
+      "Chloroform",
+      "Carbon disulphide"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "–OH pushes electrons into the ring, so phenol reacts very fast with electrophiles at ortho and para positions.",
+      "formula": "",
+      "steps": [
+       "In water (polar solvent) phenol ionises to phenoxide, which is very strongly activated, so all three o/p positions are brominated → white ppt of 2,4,6-tribromophenol.",
+       "In non-polar solvents (CS<sub>2</sub>, CHCl<sub>3</sub>, CCl<sub>4</sub>) at low temperature, mono-bromophenols form."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Phenol + CHCl<sub>3</sub> + aqueous NaOH, then acidification, gives salicylaldehyde. This is the",
+     "o": [
+      "Reimer–Tiemann reaction",
+      "Williamson synthesis",
+      "Kolbe reaction",
+      "Cannizzaro reaction"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "–OH pushes electrons into the ring, so phenol reacts very fast with electrophiles at ortho and para positions.",
+      "formula": "",
+      "steps": [
+       "Dichlorocarbene attacks the ortho position of the phenoxide ion; hydrolysis gives –CHO (salicylaldehyde). Kolbe gives salicylic acid with CO<sub>2</sub>."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "ethers",
+   "title": "Ethers: Preparation & Reactions",
+   "notes": "<ul><li><b>Williamson:</b> $\\ce{R-ONa + R'-X -> R-O-R' + NaX}$ (R′X should be methyl or 1°).</li><li>Cold HI: smaller alkyl group forms the iodide (SN2). If one group is tertiary, the <b>tertiary</b> group forms the iodide (SN1).</li><li>Anisole: –$\\ce{OCH3}$ is ortho–para directing. Bromine in acetic acid gives p-bromoanisole (major).</li></ul>",
+   "formulas": [
+    [
+     "Williamson",
+     "\\ce{R-ONa + R'-X -> R-O-R' + NaX}"
+    ],
+    [
+     "Hot excess HI",
+     "\\ce{R-O-R' + 2HI -> RI + R'I + H2O}"
+    ],
+    [
+     "Aryl alkyl ether",
+     "\\ce{C6H5-O-R + HI -> C6H5OH + RI}"
+    ]
+   ],
+   "method": [
+    "For HI questions check: is one side a ring? Then phenol + alkyl iodide.",
+    "Is one side tertiary? Then tertiary iodide + the other alcohol.",
+    "Otherwise the smaller group takes I when HI is cold."
+   ],
+   "tip": "To make a tertiary ether, keep the tertiary part in the <b>alkoxide</b>, never in the halide.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "Which reaction is used to prepare diethyl ether from ethyl chloride?",
+     "o": [
+      "Williamson synthesis",
+      "Kolbe reaction",
+      "Finkelstein reaction",
+      "Wurtz reaction"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Williamson synthesis: sodium alkoxide or phenoxide + <b>primary</b> alkyl halide (SN2). Tertiary halides give alkenes and aryl halides do not react.",
+      "formula": "",
+      "steps": [
+       "$\\ce{C2H5ONa + C2H5Cl -> C2H5-O-C2H5 + NaCl}$",
+       "Alkoxide + alkyl halide = Williamson synthesis."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "Bromination of anisole in acetic acid gives mainly",
+     "o": [
+      "o-bromoanisole",
+      "p-bromoanisole",
+      "m-bromoanisole",
+      "2,4,6-tribromoanisole"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "–$\\ce{OCH3}$ pushes electrons into the ring by resonance, so it is ortho–para directing.",
+      "formula": "",
+      "steps": [
+       "Ortho and para products form.",
+       "The bulky –$\\ce{OCH3}$ hinders the ortho position, so the para product is about 90%."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "Ethanol gives ethoxyethane with conc. $\\ce{H2SO4}$ at",
+     "o": [
+      "443 K",
+      "573 K",
+      "413 K",
+      "298 K"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "The temperature decides the product of ethanol and conc. $\\ce{H2SO4}$.",
+      "formula": "",
+      "steps": [
+       "413 K: two ethanol molecules lose one water: $\\ce{2C2H5OH -> C2H5OC2H5 + H2O}$.",
+       "443 K: one ethanol molecule loses water to form ethene."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (M) | MHT-CET 2026 · 17 Apr (E)",
+     "q": "Which compound CANNOT be prepared by Williamson synthesis?",
+     "o": [
+      "Anisole",
+      "Ethoxyethane",
+      "Methoxyethane",
+      "Diphenyl ether"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Williamson synthesis: sodium alkoxide or phenoxide + <b>primary</b> alkyl halide (SN2). Tertiary halides give alkenes and aryl halides do not react.",
+      "formula": "",
+      "steps": [
+       "To make $\\ce{C6H5-O-C6H5}$ we would need sodium phenoxide and chlorobenzene.",
+       "Chlorobenzene does not undergo nucleophilic substitution easily, because its C–Cl bond has partial double-bond character. So the method fails."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (E)",
+     "q": "Which compound can be obtained by Williamson synthesis?",
+     "o": [
+      "Diphenyl ether",
+      "Di-tert-butyl ether",
+      "Methoxyethane",
+      "Ethanol"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Williamson synthesis: sodium alkoxide or phenoxide + <b>primary</b> alkyl halide (SN2). Tertiary halides give alkenes and aryl halides do not react.",
+      "formula": "",
+      "steps": [
+       "$\\ce{CH3ONa + C2H5Br -> CH3-O-C2H5 + NaBr}$: a primary halide is used, so it works well.",
+       "Diphenyl ether needs an unreactive aryl halide. Di-tert-butyl ether needs a tertiary halide, which would give an alkene."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (E)",
+     "q": "$\\ce{CH3ONa + CH3CH2Br ->}$ gives",
+     "o": [
+      "methoxyethane",
+      "ethene",
+      "ethoxyethane",
+      "methoxymethane"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Williamson synthesis: sodium alkoxide or phenoxide + <b>primary</b> alkyl halide (SN2). Tertiary halides give alkenes and aryl halides do not react.",
+      "formula": "",
+      "steps": [
+       "$\\ce{CH3O-}$ attacks the $\\ce{CH2}$ carbon and $\\ce{Br-}$ leaves.",
+       "Product: $\\ce{CH3-O-CH2CH3}$, methoxyethane."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (E)",
+     "q": "$\\ce{C3H7-O-C3H7}$ reacts with excess hot HI. The products are",
+     "o": [
+      "propene and water",
+      "propyl iodide and propanol",
+      "propyl iodide and water",
+      "propanol and water"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "HI breaks ethers. Cold HI: one alcohol + one iodide. Excess hot HI: both parts become iodides. With an aryl ether, the –OH always stays on the ring (phenol).",
+      "formula": "",
+      "steps": [
+       "First: $\\ce{C3H7OC3H7 + HI -> C3H7I + C3H7OH}$",
+       "Excess hot HI also converts the alcohol: $\\ce{C3H7OH + HI -> C3H7I + H2O}$",
+       "Final products: $\\ce{C3H7I}$ and $\\ce{H2O}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "An aryl alkyl ether reacts with cold HI to give",
+     "o": [
+      "phenol and alkyl iodide",
+      "aryl iodide and alkyl iodide",
+      "aryl iodide and alcohol",
+      "phenol and alcohol"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "HI breaks ethers. Cold HI: one alcohol + one iodide. Excess hot HI: both parts become iodides. With an aryl ether, the –OH always stays on the ring (phenol).",
+      "formula": "",
+      "steps": [
+       "The aryl C–O bond has partial double-bond character, so it does not break.",
+       "The alkyl–O bond breaks: $\\ce{C6H5-O-R + HI -> C6H5OH + RI}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "tert-Butyl methyl ether reacts with HI (one mole) to give",
+     "o": [
+      "methyl iodide and tert-butyl alcohol",
+      "methanol and 2-methylpropene",
+      "tert-butyl iodide and methyl iodide",
+      "tert-butyl iodide and methanol"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "HI breaks ethers. Cold HI: one alcohol + one iodide. Excess hot HI: both parts become iodides. With an aryl ether, the –OH always stays on the ring (phenol).",
+      "formula": "",
+      "steps": [
+       "After $\\ce{H+}$ adds to O, the bond to the tertiary carbon breaks, because $\\ce{(CH3)3C+}$ is very stable (SN1).",
+       "$\\ce{I-}$ joins this carbocation: $\\ce{(CH3)3C-I}$. The other part leaves as $\\ce{CH3OH}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (E)",
+     "q": "Which statement about aromatic ethers such as anisole is correct?",
+     "o": [
+      "The –$\\ce{OCH3}$ group is meta directing",
+      "Anisole gives iodobenzene with HI",
+      "The –$\\ce{OCH3}$ group is ortho–para directing",
+      "The –$\\ce{OCH3}$ group deactivates the ring"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A lone pair of oxygen moves into the ring and increases electron density at ortho and para positions.",
+      "formula": "",
+      "steps": [
+       "So electrophiles enter at ortho and para, and the ring is activated.",
+       "With HI it gives phenol and $\\ce{CH3I}$, not iodobenzene."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (M)",
+     "q": "Which statement about ethers is NOT true?",
+     "o": [
+      "Ethers are used as solvents for Grignard reagents",
+      "Ethers have higher boiling points than isomeric alcohols",
+      "Ethers are polar molecules",
+      "Lower ethers are slightly soluble in water"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Alcohols form hydrogen bonds, so they boil much higher than ethers and alkanes of similar mass. For isomers, more branching means less surface contact and lower boiling point.",
+      "formula": "",
+      "steps": [
+       "Alcohols have O–H bonds and form hydrogen bonds with each other; ethers cannot.",
+       "So ethers boil much <b>lower</b> (ethanol 351 K, methoxymethane 248 K). The first statement is not true."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "tert-Butyl methyl ether is best prepared from",
+     "o": [
+      "(CH<sub>3</sub>)<sub>3</sub>C–ONa + CH<sub>3</sub>–Br",
+      "(CH<sub>3</sub>)<sub>3</sub>C–Br + CH<sub>3</sub>–OH",
+      "(CH<sub>3</sub>)<sub>3</sub>C–Br + CH<sub>3</sub>–ONa",
+      "(CH<sub>3</sub>)<sub>3</sub>C–OH + CH<sub>3</sub>–OH with conc. H<sub>2</sub>SO<sub>4</sub> at 413 K"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Williamson synthesis: sodium alkoxide or phenoxide + <b>primary</b> alkyl halide (SN2). Tertiary halides give alkenes and aryl halides do not react.",
+      "formula": "",
+      "steps": [
+       "Williamson synthesis works by S<sub>N</sub>2, so the halide must be primary (here methyl).",
+       "A 3° halide with a strong base (CH<sub>3</sub>O<sup>−</sup>) undergoes elimination and gives an alkene instead."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  }
+ ]
+}

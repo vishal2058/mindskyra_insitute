@@ -1,0 +1,370 @@
+{
+ "chapter": "Green Chemistry and Nanochemistry",
+ "math": true,
+ "total": 16,
+ "pyqs": 3,
+ "topics": [
+  {
+   "id": "green",
+   "title": "Green Chemistry & Atom Economy",
+   "notes": "<h4>The 12 principles in short</h4><ol><li>Prevent waste</li><li>Atom economy</li><li>Less hazardous synthesis</li><li>Safer chemicals</li><li>Safer solvents</li><li>Energy efficiency</li><li>Renewable raw materials</li><li>Fewer derivatives</li><li>Catalysis</li><li>Design for degradation</li><li>Real-time analysis for pollution</li><li>Safer chemistry to prevent accidents</li></ol><p>Paul Anastas and John Warner gave these principles. Paul T. Anastas is called the father of green chemistry.</p>",
+   "formulas": [
+    [
+     "Atom economy",
+     "\\dfrac{\\text{formula mass of desired product}}{\\text{sum of formula masses of all reactants}}\\times100"
+    ],
+    [
+     "Addition, rearrangement",
+     "100\\%\\ \\text{atom economy}"
+    ]
+   ],
+   "method": [
+    "Write the balanced equation.",
+    "Find the mass of the desired product and of all reactants, with coefficients.",
+    "Divide and multiply by 100."
+   ],
+   "tip": "Atom economy is not the same as percentage yield. Yield compares with theory; atom economy looks at waste in the equation itself.",
+   "qs": [
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The atom economy for the formation of 1-bromobutane in $\\ce{C4H9OH + NaBr + H2SO4 -> C4H9Br + NaHSO4 + H2O}$ is about (H 1, C 12, O 16, Na 23, S 32, Br 80)",
+     "o": [
+      "49.8%",
+      "25.0%",
+      "100%",
+      "87.1%"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Atom economy shows how much of the mass of all reactants ends up in the desired product. A high value means less waste.",
+      "formula": "$\\dfrac{M(\\text{product})}{\\sum M(\\text{reactants})}\\times100$",
+      "steps": [
+       "$\\ce{C4H9Br}$: $48+9+80=137$",
+       "Reactants: $\\ce{C4H9OH}$ $=74$, NaBr $=103$, $\\ce{H2SO4}$ $=98$. Sum $=275$.",
+       "Atom economy $=\\dfrac{137}{275}\\times100=49.8\\%$. Half of the mass is waste, even if the yield is 100%."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which type of reaction has 100% atom economy?",
+     "o": [
+      "Substitution reaction",
+      "Elimination reaction",
+      "Addition reaction",
+      "Condensation with loss of water"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "In addition and rearrangement reactions all atoms of the reactants enter the product, so atom economy is 100%. In substitution and elimination some atoms leave as by-products.",
+      "formula": "",
+      "steps": [
+       "In an addition such as $\\ce{C2H4 + H2 -> C2H6}$, every atom goes into the product.",
+       "In the other three a small molecule leaves as by-product."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following follows the principle of using renewable raw materials?",
+     "o": [
+      "Using DDT as an insecticide",
+      "Using benzene as a solvent",
+      "Making polythene from petroleum",
+      "Making plastic (PLA) from corn starch"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Green chemistry means designing products and processes that reduce or remove the use and formation of hazardous substances. It has 12 principles.",
+      "formula": "",
+      "steps": [
+       "Renewable raw materials can be grown again, like corn.",
+       "Petroleum is non-renewable. Benzene and DDT are harmful chemicals."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Who is known as the father of green chemistry?",
+     "o": [
+      "Richard Feynman",
+      "Alfred Werner",
+      "Norio Taniguchi",
+      "Paul T. Anastas"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Green chemistry means designing products and processes that reduce or remove the use and formation of hazardous substances. It has 12 principles.",
+      "formula": "",
+      "steps": [
+       "Paul T. Anastas defined the field and gave its 12 principles with John C. Warner.",
+       "Feynman is linked with nanotechnology and Werner with coordination compounds."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Using supercritical $\\ce{CO2}$ in place of chlorinated solvents is an example of",
+     "o": [
+      "real-time analysis",
+      "use of renewable feedstock",
+      "atom economy",
+      "use of safer solvents"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Green chemistry means designing products and processes that reduce or remove the use and formation of hazardous substances. It has 12 principles.",
+      "formula": "",
+      "steps": [
+       "Chlorinated solvents such as $\\ce{CCl4}$ are poisonous and harm the environment.",
+       "$\\ce{CO2}$ is non-toxic and easy to remove, so it is a safer solvent (principle 5)."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Atom economy of a reaction is",
+     "o": [
+      "(formula mass of desired product ÷ sum of formula masses of all reactants) × 100",
+      "(mass of product ÷ mass of limiting reagent) × 100",
+      "(mass of waste ÷ mass of product) × 100",
+      "(actual yield ÷ theoretical yield) × 100"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Atom economy shows how much of the mass of all reactants ends up in the desired product. A high value means less waste.",
+      "formula": "",
+      "steps": [
+       "Atom economy measures how many reactant atoms end up in the desired product.",
+       "% atom economy $= \\dfrac{\\text{formula mass of desired product}}{\\text{sum of formula masses of reactants}}\\times100$. Actual/theoretical yield is % yield."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "nano",
+   "title": "Nanochemistry",
+   "notes": "<table><tr><th>Type</th><th>Dimensions above 100 nm</th><th>Examples</th></tr><tr><td>0-D</td><td>None</td><td>Nanoparticles, quantum dots, nanoshells</td></tr><tr><td>1-D</td><td>One (length)</td><td>Nanowires, nanotubes, nanorods, fibres</td></tr><tr><td>2-D</td><td>Two (length, breadth)</td><td>Thin films, layers, coatings, graphene</td></tr></table><h4>Instruments</h4><table><tr><th>Instrument</th><th>Gives</th></tr><tr><td>XRD</td><td>Crystal structure, particle size</td></tr><tr><td>SEM</td><td>Structure of the surface</td></tr><tr><td>TEM</td><td>Particle size and shape</td></tr><tr><td>FTIR</td><td>Functional groups, bonds</td></tr><tr><td>UV–visible</td><td>Preliminary confirmation of formation</td></tr></table><h4>Uses</h4><p>$\\ce{TiO2}$ and ZnO in sunscreen; silver nanoparticles in water purifiers (kill bacteria); carbon black in tyres; $\\ce{SiO2}$ nanoparticles for water-repelling surfaces (lotus effect); gold nanoparticles in catalysis and medicine.</p>",
+   "formulas": [
+    [
+     "Nanoscale",
+     "1\\ \\text{to}\\ 100\\ \\text{nm},\\quad1\\ \\text{nm}=10^{-9}\\ \\text{m}"
+    ],
+    [
+     "Surface to volume (sphere)",
+     "\\dfrac{4\\pi r^2}{\\frac43\\pi r^3}=\\dfrac3r"
+    ]
+   ],
+   "method": [],
+   "tip": "Dimension number = number of directions that are <b>not</b> nano. Particle 0, wire 1, film 2.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (M)",
+     "q": "Identify the dimensional nature of nanoparticles by the following.",
+     "o": [
+      "four dimensional",
+      "two dimensional",
+      "one dimensional",
+      "zero dimensional"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A nanomaterial has at least one dimension between 1 and 100 nm. Count how many dimensions are <b>larger</b> than 100 nm to get its type (0-D, 1-D, 2-D, 3-D).",
+      "formula": "",
+      "steps": [
+       "Nanomaterials are classified by how many dimensions lie outside the nanoscale (> 100 nm).",
+       "In nanoparticles all three dimensions are within 1–100 nm, so they are zero-dimensional (0-D)."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M)",
+     "q": "Identify a nanomaterial having all three dimensions less than 100 nm?",
+     "o": [
+      "Quantum dots",
+      "Thin films",
+      "Fibers",
+      "Nanotubes"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A nanomaterial has at least one dimension between 1 and 100 nm. Count how many dimensions are <b>larger</b> than 100 nm to get its type (0-D, 1-D, 2-D, 3-D).",
+      "formula": "",
+      "steps": [
+       "All three dimensions in the nanoscale → zero-dimensional nanostructure, e.g. quantum dots, nanoparticles.",
+       "Nanotubes/fibres are 1-D (two dimensions nanoscale); thin films are 2-D (only thickness nanoscale)."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M)",
+     "q": "Which of the following types of nanostructures, the thin film is?",
+     "o": [
+      "zero dimensional nano structure",
+      "three dimensional nano structure",
+      "two dimensional nano structure",
+      "one dimensional nano structure"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A nanomaterial has at least one dimension between 1 and 100 nm. Count how many dimensions are <b>larger</b> than 100 nm to get its type (0-D, 1-D, 2-D, 3-D).",
+      "formula": "",
+      "steps": [
+       "In a thin film only the thickness is in the nanoscale; length and breadth are large.",
+       "Two dimensions outside the nanoscale → a two-dimensional (2-D) nanostructure."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A carbon nanotube is an example of a",
+     "o": [
+      "three-dimensional nanostructure",
+      "zero-dimensional nanostructure",
+      "one-dimensional nanostructure",
+      "two-dimensional nanostructure"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A nanomaterial has at least one dimension between 1 and 100 nm. Count how many dimensions are <b>larger</b> than 100 nm to get its type (0-D, 1-D, 2-D, 3-D).",
+      "formula": "",
+      "steps": [
+       "Its diameter is in nanometres (two directions are nano), but its length is much larger.",
+       "One direction is larger than 100 nm: 1-D."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which instrument is used to find the particle size of a nanomaterial?",
+     "o": [
+      "Conductometer",
+      "FTIR spectrophotometer",
+      "Polarimeter",
+      "Transmission electron microscope"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Different instruments give different information about nanomaterials: size, shape, crystal structure or bonds.",
+      "formula": "",
+      "steps": [
+       "TEM passes electrons through the sample and gives an image of single particles, so size can be measured.",
+       "FTIR gives the functional groups. The other two do not study particle size."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "If the radius of a spherical particle is reduced from 100 nm to 10 nm, its surface area to volume ratio becomes",
+     "o": [
+      "1/10 times",
+      "100 times",
+      "1000 times",
+      "10 times"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Smaller particles have a much larger surface area for the same mass. More atoms are on the surface, so reactivity, colour, melting point and strength change.",
+      "formula": "$\\dfrac{\\text{surface area}}{\\text{volume}}=\\dfrac3r$",
+      "steps": [
+       "The ratio is inversely proportional to r.",
+       "r becomes $\\dfrac1{10}$, so the ratio becomes 10 times. This explains the high reactivity of nanoparticles."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Silver nanoparticles are used in water purifiers because they",
+     "o": [
+      "absorb UV light",
+      "add minerals",
+      "remove the hardness of water",
+      "kill bacteria"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Smaller particles have a much larger surface area for the same mass. More atoms are on the surface, so reactivity, colour, melting point and strength change.",
+      "formula": "",
+      "steps": [
+       "Silver ions released from the large surface damage bacterial cells.",
+       "So silver nanoparticles are used in filters, bandages and socks."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The sol-gel method of making nanoparticles is an example of",
+     "o": [
+      "the bottom-up approach",
+      "the top-down approach",
+      "mechanical grinding",
+      "laser cutting of bulk metal"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Top-down: break a big piece into nanoparticles. Bottom-up: build nanoparticles from atoms or molecules (sol-gel is an example).",
+      "formula": "",
+      "steps": [
+       "In sol-gel, molecules of a precursor (metal alkoxide) hydrolyse and condense to build up particles.",
+       "Building from small to big is bottom-up. Grinding and cutting go from big to small: top-down."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Nanoparticles used in sunscreen lotions to protect skin from UV rays are",
+     "o": [
+      "ZnO and $\\ce{TiO2}$",
+      "Carbon black and Cu",
+      "$\\ce{SiO2}$ and Fe",
+      "Ag and Au"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Smaller particles have a much larger surface area for the same mass. More atoms are on the surface, so reactivity, colour, melting point and strength change.",
+      "formula": "",
+      "steps": [
+       "Nano-sized ZnO and $\\ce{TiO2}$ absorb and reflect UV light.",
+       "They are so small that they do not leave a white layer on the skin."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Nanoparticles generally have a size in the range",
+     "o": [
+      "100–1000 nm",
+      "0.01–0.1 nm",
+      "1–100 nm",
+      "1–100 μm"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A nanomaterial has at least one dimension between 1 and 100 nm. Count how many dimensions are <b>larger</b> than 100 nm to get its type (0-D, 1-D, 2-D, 3-D).",
+      "formula": "",
+      "steps": [
+       "Materials with at least one dimension between 1 and 100 nm are nanomaterials."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,546 @@
+{
+ "chapter": "Introduction to Polymer Chemistry",
+ "math": true,
+ "total": 23,
+ "pyqs": 6,
+ "topics": [
+  {
+   "id": "classify",
+   "title": "Classification of Polymers",
+   "notes": "<table><tr><th>Basis</th><th>Types with examples</th></tr><tr><td>Source</td><td>Natural: cellulose, silk. Semisynthetic: viscose rayon. Synthetic: nylon</td></tr><tr><td>Structure</td><td>Linear: PVC, HDPE. Branched: LDPE. Cross-linked: Bakelite, melamine</td></tr><tr><td>Polymerisation</td><td>Addition: polythene, PVC. Condensation: nylon, terylene</td></tr><tr><td>Forces</td><td>Elastomers: rubber, neoprene, Buna-S. Fibres: nylon 6,6, terylene. Thermoplastic: polythene, polystyrene. Thermosetting: Bakelite, urea-formaldehyde</td></tr><tr><td>Monomers</td><td>Homopolymer: polythene. Copolymer: Buna-S, nylon 6,6</td></tr></table>",
+   "formulas": [
+    [
+     "Forces",
+     "\\text{elastomer}<\\text{thermoplastic}<\\text{fibre}"
+    ],
+    [
+     "Degree of polymerisation",
+     "n=\\dfrac{\\text{molar mass of polymer}}{\\text{molar mass of repeating unit}}"
+    ]
+   ],
+   "method": [],
+   "tip": "Thermo<b>plastic</b> softens on heating again and again. Thermo<b>setting</b> sets once and for ever.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "Which of the following polymers belongs elastomers?",
+     "o": [
+      "Polythene",
+      "Neoprene",
+      "Polystyrene",
+      "Polyvinyls"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "By intermolecular forces: elastomers (weakest) < thermoplastics < fibres (strongest). Thermosetting polymers have cross-links (covalent bonds) and do not soften again.",
+      "formula": "",
+      "steps": [
+       "Elastomers are rubber-like polymers with weak intermolecular forces and a few cross-links, so they stretch and regain shape.",
+       "Neoprene (polychloroprene) is a synthetic rubber; the others are thermoplastics."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "What type of polymer is the polystyrene?",
+     "o": [
+      "a cross-linked polymer",
+      "a thermoplastic polymer",
+      "an elastomer",
+      "a thermosetting polymer"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "By intermolecular forces: elastomers (weakest) < thermoplastics < fibres (strongest). Thermosetting polymers have cross-links (covalent bonds) and do not soften again.",
+      "formula": "",
+      "steps": [
+       "Polystyrene is a linear addition polymer with intermediate intermolecular forces.",
+       "It softens on heating and can be remoulded — a thermoplastic."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 27 Apr (E)",
+     "q": "Which from following is a thermosetting polymer?",
+     "o": [
+      "Buna-S",
+      "Bakelite",
+      "Dacron",
+      "Polyvinyls"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "By intermolecular forces: elastomers (weakest) < thermoplastics < fibres (strongest). Thermosetting polymers have cross-links (covalent bonds) and do not soften again.",
+      "formula": "",
+      "steps": [
+       "Thermosetting polymers become permanently hard on heating because of extensive cross-linking.",
+       "Bakelite (phenol–formaldehyde resin) is thermosetting; Dacron and polyvinyls are thermoplastics; Buna-S is an elastomer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which type of polymer has the strongest intermolecular forces?",
+     "o": [
+      "Elastomers",
+      "Rubbers",
+      "Fibres",
+      "Thermoplastic polymers"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "By intermolecular forces: elastomers (weakest) < thermoplastics < fibres (strongest). Thermosetting polymers have cross-links (covalent bonds) and do not soften again.",
+      "formula": "",
+      "steps": [
+       "Fibres (nylon, terylene) have hydrogen bonds or dipole forces between straight chains.",
+       "So they have high tensile strength. Elastomers have the weakest forces and can be stretched."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is a cross-linked polymer?",
+     "o": [
+      "LDPE",
+      "HDPE",
+      "Bakelite",
+      "PVC"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "By structure: linear chains pack closely (HDPE), branched chains pack poorly (LDPE), cross-linked chains form a hard network (Bakelite).",
+      "formula": "",
+      "steps": [
+       "Bakelite chains are joined to each other by covalent $\\ce{-CH2-}$ links in a 3-D network.",
+       "HDPE and PVC are linear, LDPE is branched."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A polymer sample has molar mass 56000 g mol⁻¹. If the monomer is ethene, its degree of polymerisation is",
+     "o": [
+      "1000",
+      "4000",
+      "560",
+      "2000"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "The degree of polymerisation is the number of monomer units in one chain.",
+      "formula": "$n=\\dfrac{M(\\text{polymer})}{M(\\text{monomer unit})}$",
+      "steps": [
+       "Ethene $\\ce{C2H4}$: $2(12)+4(1)=28\\ \\text{g mol}^{-1}$",
+       "$n=\\dfrac{56000}{28}=2000$"
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "addition",
+   "title": "Addition Polymers",
+   "notes": "<table><tr><th>Polymer</th><th>Monomer</th><th>Use</th></tr><tr><td>LDP</td><td>Ethene (high pressure, trace $\\ce{O2}$)</td><td>Films, squeeze bottles</td></tr><tr><td>HDP</td><td>Ethene (Ziegler–Natta catalyst)</td><td>Buckets, pipes</td></tr><tr><td>Teflon (PTFE)</td><td>$\\ce{CF2=CF2}$</td><td>Non-stick pans</td></tr><tr><td>PAN (Orlon)</td><td>$\\ce{CH2=CH-CN}$</td><td>Wool substitute</td></tr><tr><td>PVC</td><td>$\\ce{CH2=CHCl}$</td><td>Pipes, raincoats</td></tr><tr><td>Polystyrene</td><td>$\\ce{C6H5CH=CH2}$</td><td>Packing, toys</td></tr></table>",
+   "formulas": [
+    [
+     "General",
+     "n\\,\\ce{CH2=CHX}\\to[-\\text{CH}_2-\\text{CHX}-]_n"
+    ],
+    [
+     "Free radical steps",
+     "\\text{initiation}\\to\\text{propagation}\\to\\text{termination}"
+    ]
+   ],
+   "method": [],
+   "tip": "To find the monomer of an addition polymer take two chain carbons and put a double bond between them.",
+   "qs": [
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The monomer of Teflon is",
+     "o": [
+      "vinyl chloride",
+      "chlorotrifluoroethene",
+      "acrylonitrile",
+      "tetrafluoroethene"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Addition polymers form when monomers with C=C join without losing any molecule. The polymer has the same empirical formula as the monomer.",
+      "formula": "",
+      "steps": [
+       "Teflon is $\\ce{[-CF2-CF2-]_n}$.",
+       "Two chain carbons with a double bond: $\\ce{CF2=CF2}$, tetrafluoroethene."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "High density polythene is prepared using",
+     "o": [
+      "conc. $\\ce{H2SO4}$",
+      "Ziegler–Natta catalyst",
+      "benzoyl peroxide only",
+      "traces of oxygen at high pressure"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Addition polymers form when monomers with C=C join without losing any molecule. The polymer has the same empirical formula as the monomer.",
+      "formula": "",
+      "steps": [
+       "Ziegler–Natta catalyst is triethylaluminium with $\\ce{TiCl4}$. It gives linear chains at low pressure.",
+       "Linear chains pack closely: high density. Oxygen at high pressure gives branched LDP."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Polyacrylonitrile (PAN) is used as a substitute for",
+     "o": [
+      "rubber",
+      "cotton",
+      "wool",
+      "glass"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Learn each polymer with its monomer and use.",
+      "formula": "",
+      "steps": [
+       "PAN, known as Orlon or Acrilan, is made from $\\ce{CH2=CH-CN}$.",
+       "Its fibres are soft and warm, so it replaces wool in blankets and sweaters."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "condensation",
+   "title": "Condensation Polymers",
+   "notes": "<table><tr><th>Polymer</th><th>Monomers</th><th>Link</th></tr><tr><td>Nylon 6,6</td><td>Hexamethylenediamine + adipic acid</td><td>Amide</td></tr><tr><td>Nylon 6</td><td>ε-Caprolactam</td><td>Amide</td></tr><tr><td>Terylene (Dacron)</td><td>Ethylene glycol + terephthalic acid</td><td>Ester</td></tr><tr><td>Bakelite</td><td>Phenol + formaldehyde</td><td>$\\ce{-CH2-}$, cross-linked</td></tr><tr><td>Melamine</td><td>Melamine + formaldehyde</td><td>Cross-linked</td></tr><tr><td>Polycarbonate</td><td>Bisphenol A + phosgene (or diphenyl carbonate)</td><td>Carbonate</td></tr></table>",
+   "formulas": [
+    [
+     "Nylon 6,6",
+     "\\ce{H2N(CH2)6NH2 + HOOC(CH2)4COOH}"
+    ],
+    [
+     "Terylene",
+     "\\ce{HOCH2CH2OH + HOOC-C6H4-COOH}"
+    ]
+   ],
+   "method": [],
+   "tip": "The numbers in nylon count carbons: 6,6 = 6 C from the diamine and 6 C from the acid. Nylon 6 = one monomer with 6 C.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M)",
+     "q": "Identify polyamide polymer from following.",
+     "o": [
+      "Bakelite",
+      "SBR",
+      "Nylon 6,6",
+      "Melamine formaldehyde polymer"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Condensation polymers form when monomers with two functional groups join and lose small molecules such as water.",
+      "formula": "",
+      "steps": [
+       "Nylon 6,6 is formed from hexamethylenediamine and adipic acid; its units are joined by amide (–CO–NH–) links.",
+       "SBR is a rubber; Bakelite and melamine–formaldehyde are formaldehyde resins."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (E)",
+     "q": "Identify the polymer used to obtain LCD screen from following.",
+     "o": [
+      "Perspex",
+      "Polyacrylamide",
+      "Buna-N",
+      "Polycarbonate"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Learn each polymer with its monomer and use.",
+      "formula": "",
+      "steps": [
+       "Polycarbonate is tough, transparent and heat-resistant.",
+       "It is used in LCD screens, CDs/DVDs, safety glasses and bullet-proof panels."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Terylene is formed from",
+     "o": [
+      "phenol and formaldehyde",
+      "ethylene glycol and phthalic acid",
+      "adipic acid and hexamethylenediamine",
+      "ethylene glycol and terephthalic acid"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Condensation polymers form when monomers with two functional groups join and lose small molecules such as water.",
+      "formula": "",
+      "steps": [
+       "Terylene is a polyester: a diol + a dicarboxylic acid, with loss of water.",
+       "The acid is terephthalic acid, benzene-1,4-dicarboxylic acid (para). Phthalic acid is the ortho isomer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The monomer of nylon 6 is",
+     "o": [
+      "hexamethylenediamine",
+      "caprolactone",
+      "adipic acid",
+      "ε-caprolactam"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Condensation polymers form when monomers with two functional groups join and lose small molecules such as water.",
+      "formula": "",
+      "steps": [
+       "Nylon 6 has one kind of unit with 6 carbons: $\\ce{[-NH-(CH2)5-CO-]_n}$.",
+       "It is made by opening the ring of ε-caprolactam with water and heat."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which pair of monomers gives Bakelite?",
+     "o": [
+      "Urea and formaldehyde",
+      "Melamine and formaldehyde",
+      "Phenol and formaldehyde",
+      "Phenol and acetaldehyde"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Condensation polymers form when monomers with two functional groups join and lose small molecules such as water.",
+      "formula": "",
+      "steps": [
+       "Phenol + HCHO first give novolac (linear), used in paints.",
+       "Novolac heated with more HCHO forms cross-links: Bakelite, used for electric switches."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The monomers of nylon-6,6 are",
+     "o": [
+      "caprolactam",
+      "hexamethylenediamine and adipic acid",
+      "ethylene glycol and terephthalic acid",
+      "phenol and formaldehyde"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Condensation polymers form when monomers with two functional groups join and lose small molecules such as water.",
+      "formula": "",
+      "steps": [
+       "n H<sub>2</sub>N(CH<sub>2</sub>)<sub>6</sub>NH<sub>2</sub> + n HOOC(CH<sub>2</sub>)<sub>4</sub>COOH → nylon-6,6. Caprolactam gives nylon-6."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "rubber",
+   "title": "Rubber, Biodegradable Polymers & Molar Mass",
+   "notes": "<table><tr><th>Rubber</th><th>Monomers</th></tr><tr><td>Natural</td><td>Isoprene (2-methylbuta-1,3-diene), cis</td></tr><tr><td>Neoprene</td><td>Chloroprene (2-chlorobuta-1,3-diene)</td></tr><tr><td>Buna-S (SBR)</td><td>Buta-1,3-diene + styrene</td></tr><tr><td>Buna-N</td><td>Buta-1,3-diene + acrylonitrile</td></tr></table><ul><li><b>Gutta-percha</b> is trans-polyisoprene.</li><li>Sulphur: about 5% for tyres, 20–25% gives ebonite (hard).</li><li><b>Biodegradable:</b> PHBV (3-hydroxybutanoic acid + 3-hydroxypentanoic acid), nylon 2-nylon 6 (glycine + ε-aminocaproic acid).</li></ul>",
+   "formulas": [
+    [
+     "Number-average",
+     "M_n=\\dfrac{\\sum N_iM_i}{\\sum N_i}"
+    ],
+    [
+     "Weight-average",
+     "M_w=\\dfrac{\\sum N_iM_i^2}{\\sum N_iM_i}"
+    ],
+    [
+     "Dispersity",
+     "\\text{PDI}=\\dfrac{M_w}{M_n}\\ge1"
+    ]
+   ],
+   "method": [],
+   "tip": "Buna-<b>S</b> has styrene, Buna-<b>N</b> has acrylo<b>n</b>itrile. “Bu” = butadiene, “na” = sodium catalyst.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 13 May (E)",
+     "q": "Which of the following is a biodegradable polymer?",
+     "o": [
+      "Nylon 6,6",
+      "Both Nylon 6 and Nylon 6,6",
+      "Nylon 6",
+      "Viscose rayon"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Biodegradable polymers have links such as ester or amide that microorganisms can break.",
+      "formula": "",
+      "steps": [
+       "Viscose rayon is regenerated cellulose (a semi-synthetic polymer) and is broken down by micro-organisms.",
+       "Nylon 6 and nylon 6,6 are synthetic polyamides that are not biodegradable."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The monomer of neoprene is",
+     "o": [
+      "buta-1,3-diene",
+      "2-methylbuta-1,3-diene",
+      "vinyl chloride",
+      "2-chlorobuta-1,3-diene"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Natural rubber is cis-1,4-polyisoprene. Heating with sulphur (vulcanisation) makes cross-links, so it becomes stronger and more elastic.",
+      "formula": "",
+      "steps": [
+       "Neoprene is a synthetic rubber with chlorine, made from chloroprene.",
+       "Chloroprene = 2-chlorobuta-1,3-diene. Its methyl version (isoprene) is the unit of natural rubber."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Vulcanisation of natural rubber is carried out by heating it with",
+     "o": [
+      "sodium",
+      "phosphorus",
+      "carbon black only",
+      "sulphur"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Natural rubber is cis-1,4-polyisoprene. Heating with sulphur (vulcanisation) makes cross-links, so it becomes stronger and more elastic.",
+      "formula": "",
+      "steps": [
+       "Sulphur atoms form bridges between the chains at the reactive allylic positions.",
+       "The bridges stop the chains from sliding, so rubber becomes strong and returns to its shape."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The monomers of the biodegradable polymer nylon 2-nylon 6 are",
+     "o": [
+      "glycine and ε-aminocaproic acid",
+      "adipic acid and ethylenediamine",
+      "3-hydroxybutanoic acid and glycine",
+      "glycine and alanine"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Biodegradable polymers have links such as ester or amide that microorganisms can break.",
+      "formula": "",
+      "steps": [
+       "“2” means a monomer with 2 carbons: glycine $\\ce{H2N-CH2-COOH}$.",
+       "“6” means a monomer with 6 carbons: ε-aminocaproic acid $\\ce{H2N-(CH2)5-COOH}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Buna-N is a copolymer of buta-1,3-diene and",
+     "o": [
+      "chloroprene",
+      "acrylonitrile",
+      "styrene",
+      "isobutylene"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Homopolymer: one kind of monomer unit. Copolymer: two or more kinds.",
+      "formula": "",
+      "steps": [
+       "N in Buna-N stands for nitrile: $\\ce{CH2=CH-CN}$.",
+       "It resists oil and petrol, so it is used for oil seals."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A polymer sample has 10 chains of molar mass 10000 and 10 chains of molar mass 30000. Its number-average molar mass is",
+     "o": [
+      "40000",
+      "25000",
+      "15000",
+      "20000"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Average molar mass: number-average divides total mass by number of chains. Weight-average gives more importance to heavy chains, so $M_w\\ge M_n$.",
+      "formula": "$M_n=\\dfrac{\\sum N_iM_i}{\\sum N_i}$",
+      "steps": [
+       "$\\sum N_iM_i=10\\times10000+10\\times30000=400000$",
+       "$\\sum N_i=20$",
+       "$M_n=\\dfrac{400000}{20}=20000$. (The weight-average would be 25000.)"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Natural rubber is a polymer of",
+     "o": [
+      "isoprene (cis-1,4)",
+      "1,3-butadiene and styrene",
+      "chloroprene",
+      "ethene"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Natural rubber is cis-1,4-polyisoprene. Heating with sulphur (vulcanisation) makes cross-links, so it becomes stronger and more elastic.",
+      "formula": "",
+      "steps": [
+       "Natural rubber is cis-1,4-polyisoprene (2-methylbuta-1,3-diene). Chloroprene gives neoprene."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Buna-S is a copolymer of",
+     "o": [
+      "1,3-butadiene and styrene",
+      "isoprene and styrene",
+      "chloroprene and styrene",
+      "1,3-butadiene and acrylonitrile"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Homopolymer: one kind of monomer unit. Copolymer: two or more kinds.",
+      "formula": "",
+      "steps": [
+       "Bu = butadiene, Na = sodium (catalyst), S = styrene. Butadiene + acrylonitrile gives Buna-N."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,791 @@
+{
+ "chapter": "Biomolecules",
+ "math": true,
+ "total": 34,
+ "pyqs": 11,
+ "topics": [
+  {
+   "id": "carbs",
+   "title": "Carbohydrates: Types & Glucose",
+   "notes": "<table><tr><th>Class</th><th>Examples</th></tr><tr><td>Monosaccharides</td><td>Glucose, fructose, ribose, galactose</td></tr><tr><td>Disaccharides</td><td>Sucrose, maltose, lactose</td></tr><tr><td>Trisaccharide</td><td>Raffinose</td></tr><tr><td>Polysaccharides</td><td>Starch, cellulose, glycogen</td></tr></table><h4>Reactions of glucose</h4><table><tr><th>Reagent</th><th>Product</th><th>What it proves</th></tr><tr><td>HI, heat</td><td>n-Hexane</td><td>6 carbons in a straight chain</td></tr><tr><td>$\\ce{NH2OH}$</td><td>Oxime</td><td>C=O group</td></tr><tr><td>$\\ce{Br2}$ water</td><td>Gluconic acid</td><td>–CHO group</td></tr><tr><td>Dil. $\\ce{HNO3}$</td><td>Saccharic acid</td><td>–CHO and one –$\\ce{CH2OH}$</td></tr><tr><td>Acetic anhydride</td><td>Pentaacetate</td><td>Five –OH groups</td></tr></table><p>Glucose is an aldohexose (<b>dextrose</b>, dextrorotatory). Fructose is a ketohexose (laevorotatory).</p>",
+   "formulas": [
+    [
+     "Glucose, fructose",
+     "\\ce{C6H12O6}"
+    ],
+    [
+     "Stereoisomers",
+     "2^n\\ (n=\\text{chiral carbons})"
+    ],
+    [
+     "Chiral carbons",
+     "\\text{glucose (open) }4,\\ \\text{fructose (open) }3"
+    ]
+   ],
+   "method": [],
+   "tip": "“Aldo” or “keto” tells the group, “tri, tetr, pent, hex” tells the carbons. Ribose = aldopentose, fructose = ketohexose.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "Which of the following is Polysachharide?",
+     "o": [
+      "Sucrose",
+      "Maltose",
+      "Cellulose",
+      "Galactose"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Carbohydrates are classified by hydrolysis: monosaccharides cannot be hydrolysed, oligosaccharides give 2–10 units, polysaccharides give very many units.",
+      "formula": "",
+      "steps": [
+       "Cellulose is a long chain of β-D-glucose units — a polysaccharide.",
+       "Sucrose and maltose are disaccharides; galactose is a monosaccharide."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Glucose on oxidation with bromine water gives",
+     "o": [
+      "sorbitol",
+      "gluconic acid",
+      "n-hexane",
+      "saccharic acid"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Each reaction of glucose shows one part of its structure: HI → straight chain of 6 C; $\\ce{NH2OH}$ and HCN → C=O; $\\ce{Br2}$ water → –CHO; $\\ce{HNO3}$ → –CHO and primary –OH; acetic anhydride → five –OH.",
+      "formula": "",
+      "steps": [
+       "Bromine water is mild. It oxidises only –CHO to –COOH.",
+       "$\\ce{OHC-(CHOH)4-CH2OH ->[Br2/H2O] HOOC-(CHOH)4-CH2OH}$: gluconic acid."
+      ],
+      "trap": "Saccharic acid forms with dilute $\\ce{HNO3}$, which also oxidises –$\\ce{CH2OH}$."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which reaction shows that glucose has five –OH groups?",
+     "o": [
+      "Formation of pentaacetate with acetic anhydride",
+      "Formation of n-hexane with HI",
+      "Formation of an oxime with hydroxylamine",
+      "Formation of gluconic acid with bromine water"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Each reaction of glucose shows one part of its structure: HI → straight chain of 6 C; $\\ce{NH2OH}$ and HCN → C=O; $\\ce{Br2}$ water → –CHO; $\\ce{HNO3}$ → –CHO and primary –OH; acetic anhydride → five –OH.",
+      "formula": "",
+      "steps": [
+       "Each –OH group takes one acetyl group.",
+       "Five acetyl groups enter, so there are five –OH groups, all on different carbons."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Fructose is",
+     "o": [
+      "an aldopentose",
+      "an aldohexose",
+      "a ketopentose",
+      "a ketohexose"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Carbohydrates are classified by hydrolysis: monosaccharides cannot be hydrolysed, oligosaccharides give 2–10 units, polysaccharides give very many units.",
+      "formula": "",
+      "steps": [
+       "Fructose $\\ce{C6H12O6}$ has 6 carbons: hexose.",
+       "Its C=O is at C2, so it is a ketone: ketohexose."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Glucose reacts with dilute nitric acid to give",
+     "o": [
+      "saccharic acid",
+      "lactic acid",
+      "glucose cyanohydrin",
+      "gluconic acid"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Each reaction of glucose shows one part of its structure: HI → straight chain of 6 C; $\\ce{NH2OH}$ and HCN → C=O; $\\ce{Br2}$ water → –CHO; $\\ce{HNO3}$ → –CHO and primary –OH; acetic anhydride → five –OH.",
+      "formula": "",
+      "steps": [
+       "Dilute $\\ce{HNO3}$ oxidises both ends: –CHO and –$\\ce{CH2OH}$ become –COOH.",
+       "The product is a dicarboxylic acid, saccharic (glucaric) acid."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Prolonged heating of glucose with HI gives",
+     "o": [
+      "cyclohexane",
+      "gluconic acid",
+      "n-pentane",
+      "n-hexane"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Each reaction of glucose shows one part of its structure: HI → straight chain of 6 C; $\\ce{NH2OH}$ and HCN → C=O; $\\ce{Br2}$ water → –CHO; $\\ce{HNO3}$ → –CHO and primary –OH; acetic anhydride → five –OH.",
+      "formula": "",
+      "steps": [
+       "HI reduces glucose completely to n-hexane.",
+       "This shows its six carbons are in a straight chain."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The number of chiral (asymmetric) carbon atoms in the open-chain form of glucose is",
+     "o": [
+      "4",
+      "6",
+      "5",
+      "3"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Each reaction of glucose shows one part of its structure: HI → straight chain of 6 C; $\\ce{NH2OH}$ and HCN → C=O; $\\ce{Br2}$ water → –CHO; $\\ce{HNO3}$ → –CHO and primary –OH; acetic anhydride → five –OH.",
+      "formula": "",
+      "steps": [
+       "Open chain: CHO–(CHOH)<sub>4</sub>–CH<sub>2</sub>OH.",
+       "C-2, C-3, C-4 and C-5 each carry four different groups; C-1 (CHO) and C-6 (CH<sub>2</sub>OH) do not. So 4 chiral carbons."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "disacch",
+   "title": "Disaccharides & Polysaccharides",
+   "notes": "<table><tr><th>Sugar</th><th>Units</th><th>Link</th><th>Reducing?</th></tr><tr><td>Sucrose</td><td>α-D-glucose + β-D-fructose</td><td>α,β-1,2</td><td><b>No</b></td></tr><tr><td>Maltose</td><td>2 α-D-glucose</td><td>α-1,4</td><td>Yes</td></tr><tr><td>Lactose</td><td>β-D-galactose + β-D-glucose</td><td>β-1,4</td><td>Yes</td></tr></table><table><tr><th>Polysaccharide</th><th>Structure</th></tr><tr><td>Amylose (starch, 20%)</td><td>Unbranched, α-1,4; blue with iodine</td></tr><tr><td>Amylopectin (starch, 80%)</td><td>Branched, α-1,4 and α-1,6</td></tr><tr><td>Cellulose</td><td>Straight, β-1,4; plant cell wall</td></tr><tr><td>Glycogen</td><td>Highly branched, α-1,4 and α-1,6; animal storage</td></tr></table>",
+   "formulas": [
+    [
+     "Hydrolysis of sucrose",
+     "\\ce{C12H22O11 + H2O ->}\\ \\text{glucose + fructose}"
+    ],
+    [
+     "Invert sugar",
+     "\\text{rotation changes from }+\\text{ to }-"
+    ]
+   ],
+   "method": [],
+   "tip": "Non-reducing sugar in any CET option list = sucrose.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2023 · 14 May (M)",
+     "q": "Identify non reducing sugar from following.",
+     "o": [
+      "Glucose",
+      "Lactose",
+      "Maltose",
+      "Sucrose"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A sugar is reducing if it has a free anomeric (hemiacetal) –OH, which can open to a free –CHO or C=O group. If both anomeric carbons are locked in the glycosidic bond, it is non-reducing.",
+      "formula": "",
+      "steps": [
+       "In sucrose the glycosidic bond joins C-1 of glucose and C-2 of fructose — both reducing (anomeric) groups are used up.",
+       "So sucrose cannot reduce Tollens’/Fehling’s reagent; maltose, lactose and glucose have a free hemiacetal group."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The glycosidic linkage in maltose is",
+     "o": [
+      "β-1,4",
+      "α-1,6",
+      "α-1,4",
+      "α,β-1,2"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A sugar is reducing if it has a free anomeric (hemiacetal) –OH, which can open to a free –CHO or C=O group. If both anomeric carbons are locked in the glycosidic bond, it is non-reducing.",
+      "formula": "",
+      "steps": [
+       "Maltose is made of two α-D-glucose units.",
+       "C1 of the first is joined to C4 of the second: α-1,4."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Cellulose is a polymer of",
+     "o": [
+      "α-D-glucose with α-1,4 links",
+      "β-D-fructose with β-1,2 links",
+      "β-D-glucose with β-1,4 links",
+      "α-D-glucose with α-1,6 links"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Starch, cellulose and glycogen are all made of glucose. The difference is in the type of glycosidic link (α or β) and branching.",
+      "formula": "",
+      "steps": [
+       "β-1,4 links make long straight chains, held side by side by hydrogen bonds.",
+       "This gives strong fibres for plant cell walls. Humans have no enzyme to break β-links, so we cannot digest it."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Hydrolysis of lactose gives",
+     "o": [
+      "glucose and galactose",
+      "glucose and fructose",
+      "galactose and fructose",
+      "two glucose units"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Carbohydrates are classified by hydrolysis: monosaccharides cannot be hydrolysed, oligosaccharides give 2–10 units, polysaccharides give very many units.",
+      "formula": "",
+      "steps": [
+       "Lactose is milk sugar, a disaccharide.",
+       "$\\ce{C12H22O11 + H2O}$ gives glucose + galactose. (Sucrose gives glucose + fructose, maltose gives 2 glucose.)"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which storage polysaccharide is present in animals?",
+     "o": [
+      "Glycogen",
+      "Amylose",
+      "Cellulose",
+      "Amylopectin"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Starch, cellulose and glycogen are all made of glucose. The difference is in the type of glycosidic link (α or β) and branching.",
+      "formula": "",
+      "steps": [
+       "Animals store glucose as glycogen in the liver and muscles.",
+       "Amylose and amylopectin are parts of plant starch."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Hydrolysis of sucrose gives",
+     "o": [
+      "glucose and galactose",
+      "glucose and fructose",
+      "fructose and galactose",
+      "glucose only"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Carbohydrates are classified by hydrolysis: monosaccharides cannot be hydrolysed, oligosaccharides give 2–10 units, polysaccharides give very many units.",
+      "formula": "",
+      "steps": [
+       "Sucrose → α-D-glucose + β-D-fructose (invert sugar). Lactose gives glucose + galactose."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "proteins",
+   "title": "Amino Acids & Proteins",
+   "notes": "<ul><li><b>Essential amino acids:</b> valine, leucine, isoleucine, lysine, threonine, methionine, phenylalanine, tryptophan, histidine (arginine is semi-essential).</li><li><b>Acidic:</b> aspartic acid, glutamic acid. <b>Basic:</b> lysine, arginine, histidine.</li><li><b>With sulphur:</b> cysteine, methionine. <b>Achiral:</b> glycine.</li></ul><table><tr><th></th><th>Fibrous</th><th>Globular</th></tr><tr><td>Shape</td><td>Thread-like</td><td>Folded, round</td></tr><tr><td>In water</td><td>Insoluble</td><td>Soluble</td></tr><tr><td>Examples</td><td>Keratin (hair, nails), myosin (muscles), collagen</td><td>Insulin, albumin, haemoglobin, enzymes</td></tr></table><p><b>Denaturation</b> (heat, acid) destroys secondary and tertiary structures. The primary structure stays.</p>",
+   "formulas": [
+    [
+     "Peptide bond",
+     "-\\text{CO}-\\text{NH}-"
+    ],
+    [
+     "Bonds in a chain",
+     "n\\ \\text{amino acids}\\to(n-1)\\ \\text{peptide bonds}"
+    ],
+    [
+     "Zwitterion",
+     "\\ce{H3N+-CHR-COO-}"
+    ]
+   ],
+   "method": [],
+   "tip": "Tripeptide = 3 amino acids but only 2 peptide bonds.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "Which of the following forms of proteins is used for transport of cholesterol in our body?",
+     "o": [
+      "Glycoprotein",
+      "Lipoprotein",
+      "Chromoprotein",
+      "Enzymes"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Proteins are chains of amino acids joined by peptide bonds –CO–NH–. Fibrous proteins are thread-like and insoluble in water; globular proteins are folded into balls and soluble.",
+      "formula": "",
+      "steps": [
+       "Cholesterol and other lipids are insoluble in blood, so they travel bound to proteins as lipoproteins (LDL, HDL)."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E)",
+     "q": "Identify a protein present in nails",
+     "o": [
+      "Keratin",
+      "Insulin",
+      "Legumelin",
+      "Myosin"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Proteins are chains of amino acids joined by peptide bonds –CO–NH–. Fibrous proteins are thread-like and insoluble in water; globular proteins are folded into balls and soluble.",
+      "formula": "",
+      "steps": [
+       "Keratin is a fibrous structural protein found in nails, hair, horns and skin.",
+       "Myosin is a muscle protein, legumelin is found in pulses, insulin is a hormone."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M)",
+     "q": "Which from following amino acids does NOT contain chiral carbon?",
+     "o": [
+      "Isoleucine",
+      "Glycine",
+      "Valine",
+      "Alanine"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "α-Amino acids have –$\\ce{NH2}$ and –COOH on the same carbon. All except glycine have a chiral carbon. Essential amino acids cannot be made by the body and must come from food.",
+      "formula": "",
+      "steps": [
+       "Glycine is H<sub>2</sub>N–CH<sub>2</sub>–COOH: its α-carbon carries two H atoms, so it is not chiral.",
+       "All other α-amino acids (R ≠ H) have a chiral α-carbon."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 20 Apr (M)",
+     "q": "Which from following is an essential amino acid?",
+     "o": [
+      "Glycine",
+      "Tyrosine",
+      "Histidine",
+      "Serine"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "α-Amino acids have –$\\ce{NH2}$ and –COOH on the same carbon. All except glycine have a chiral carbon. Essential amino acids cannot be made by the body and must come from food.",
+      "formula": "",
+      "steps": [
+       "Essential amino acids cannot be made in the body and must come from food: valine, leucine, isoleucine, phenylalanine, threonine, methionine, lysine, tryptophan, arginine, histidine.",
+       "Tyrosine, serine and glycine are non-essential."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (E)",
+     "q": "Which from following is NOT a globular protein?",
+     "o": [
+      "Insulin",
+      "Egg albumin",
+      "Legumelin",
+      "Myosin"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Proteins are chains of amino acids joined by peptide bonds –CO–NH–. Fibrous proteins are thread-like and insoluble in water; globular proteins are folded into balls and soluble.",
+      "formula": "",
+      "steps": [
+       "Globular proteins have folded, roughly spherical chains and are water-soluble (insulin, albumin, legumelin).",
+       "Myosin is a fibrous (thread-like) muscle protein."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2022 · 07 Aug (M)",
+     "q": "Which from following amino acids contains sulfur?",
+     "o": [
+      "Tryptophan",
+      "Histidine",
+      "Serine",
+      "Cysteine"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "α-Amino acids have –$\\ce{NH2}$ and –COOH on the same carbon. All except glycine have a chiral carbon. Essential amino acids cannot be made by the body and must come from food.",
+      "formula": "",
+      "steps": [
+       "Cysteine has the side chain –CH<sub>2</sub>–SH (thiol group). (Methionine also contains S.)",
+       "Tryptophan and histidine contain N in rings; serine has –CH<sub>2</sub>OH."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "How many peptide bonds are present in a tetrapeptide?",
+     "o": [
+      "5",
+      "3",
+      "4",
+      "2"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Each peptide bond joins two amino acids and removes one water molecule.",
+      "formula": "$\\text{peptide bonds}=n-1$",
+      "steps": [
+       "Tetra = 4 amino acids, so $n=4$.",
+       "Peptide bonds $=4-1=3$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "During denaturation of a protein, which structure is NOT destroyed?",
+     "o": [
+      "Secondary",
+      "Primary",
+      "Tertiary",
+      "Quaternary"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Primary structure = sequence of amino acids. Secondary = α-helix or β-sheet (hydrogen bonds). Tertiary = overall folding. Quaternary = more than one chain together.",
+      "formula": "",
+      "steps": [
+       "Heat or acid breaks weak forces such as hydrogen bonds, so the folding is lost.",
+       "The strong covalent peptide bonds stay, so the sequence (primary structure) does not change. Example: boiling of an egg."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The α-helix structure of proteins is held by",
+     "o": [
+      "peptide bonds between chains",
+      "glycosidic bonds",
+      "hydrogen bonds between C=O and N–H groups",
+      "ionic bonds with metal ions"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Primary structure = sequence of amino acids. Secondary = α-helix or β-sheet (hydrogen bonds). Tertiary = overall folding. Quaternary = more than one chain together.",
+      "formula": "",
+      "steps": [
+       "The chain turns like a spiral. C=O of one amino acid forms a hydrogen bond with N–H of the fourth amino acid ahead.",
+       "These many hydrogen bonds hold the helix."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "At its isoelectric point, an amino acid",
+     "o": [
+      "breaks into ammonia and an acid",
+      "moves to the anode",
+      "does not move towards any electrode",
+      "moves to the cathode"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "In an amino acid the –COOH gives $\\ce{H+}$ to the –$\\ce{NH2}$, forming a zwitterion $\\ce{H3N+-CHR-COO-}$. At the isoelectric point it has no net charge and does not move in an electric field.",
+      "formula": "",
+      "steps": [
+       "At this pH the molecule is a zwitterion with one + and one − charge.",
+       "Net charge is zero, so an electric field does not move it."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The peptide linkage in proteins is",
+     "o": [
+      "–CO–O–",
+      "–NH–NH–",
+      "–C–O–C–",
+      "–CO–NH–"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Proteins are chains of amino acids joined by peptide bonds –CO–NH–. Fibrous proteins are thread-like and insoluble in water; globular proteins are folded into balls and soluble.",
+      "formula": "",
+      "steps": [
+       "Amino acids join by an amide bond between –COOH of one and –NH<sub>2</sub> of the next: –CO–NH–."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which of the following is an essential amino acid?",
+     "o": [
+      "Valine",
+      "Glycine",
+      "Alanine",
+      "Serine"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "α-Amino acids have –$\\ce{NH2}$ and –COOH on the same carbon. All except glycine have a chiral carbon. Essential amino acids cannot be made by the body and must come from food.",
+      "formula": "",
+      "steps": [
+       "Essential amino acids cannot be made by the body: valine, leucine, isoleucine, lysine, etc. Glycine, alanine and serine are non-essential."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "enzymes",
+   "title": "Enzymes & Lipids",
+   "notes": "<table><tr><th>Enzyme</th><th>Reaction</th></tr><tr><td>Invertase (sucrase)</td><td>Sucrose → glucose + fructose</td></tr><tr><td>Zymase</td><td>Glucose → ethanol + $\\ce{CO2}$</td></tr><tr><td>Maltase</td><td>Maltose → glucose</td></tr><tr><td>Amylase</td><td>Starch → maltose (saliva)</td></tr><tr><td>Glucose isomerase</td><td>Glucose → fructose</td></tr><tr><td>Pepsin, trypsin</td><td>Proteins → peptides, amino acids</td></tr></table>",
+   "formulas": [
+    [
+     "Lock and key",
+     "\\text{E}+\\text{S}\\rightleftharpoons\\text{ES}\\to\\text{E}+\\text{P}"
+    ],
+    [
+     "Enzyme lowers",
+     "E_a\\ (\\text{not }\\Delta H)"
+    ]
+   ],
+   "method": [],
+   "tip": "The first part of the name is the substance acted on: malt-ase on maltose, lact-ase on lactose.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "Which of the following is an Omega-3 fatty acid?",
+     "o": [
+      "Hexadecanoic acid",
+      "Octanoic acid",
+      "Octadecanoic acid",
+      "octadecatrienoic acid"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "In omega-3 fatty acids the first C=C bond is at the third carbon counted from the $\\ce{CH3}$ end.",
+      "formula": "",
+      "steps": [
+       "Omega-3 fatty acids are unsaturated, with a C=C at the third carbon from the methyl (ω) end.",
+       "α-Linolenic acid (octadeca-9,12,15-trienoic acid) is the omega-3 acid; the other three are saturated acids (stearic, palmitic, caprylic)."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 11 May (E)",
+     "q": "Which of the following enzymes is found in saliva?",
+     "o": [
+      "Lipase",
+      "Proteases",
+      "Glucose isomerase",
+      "Amylase"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Enzymes are biological catalysts, nearly all proteins. Each is specific to one reaction, and the name usually ends in -ase.",
+      "formula": "",
+      "steps": [
+       "Salivary amylase (ptyalin) begins the digestion of starch in the mouth."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2022 · 08 Aug (E)",
+     "q": "Which among the following enzymes converts glucose to fructose?",
+     "o": [
+      "Lipase",
+      "Amylase",
+      "Proteases",
+      "Glucose isomerase"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Enzymes are biological catalysts, nearly all proteins. Each is specific to one reaction, and the name usually ends in -ase.",
+      "formula": "",
+      "steps": [
+       "Glucose and fructose are isomers (C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>); the enzyme glucose isomerase interconverts them.",
+       "It is used industrially to make high-fructose syrup."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which enzyme converts glucose into ethanol?",
+     "o": [
+      "Maltase",
+      "Amylase",
+      "Invertase",
+      "Zymase"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Enzymes are biological catalysts, nearly all proteins. Each is specific to one reaction, and the name usually ends in -ase.",
+      "formula": "",
+      "steps": [
+       "$\\ce{C6H12O6 ->[zymase] 2C2H5OH + 2CO2}$: fermentation.",
+       "Invertase acts on sucrose, maltase on maltose and amylase on starch."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "nucleic",
+   "title": "Nucleic Acids: DNA & RNA",
+   "notes": "<table><tr><th></th><th>DNA</th><th>RNA</th></tr><tr><td>Sugar</td><td>2-Deoxyribose</td><td>Ribose</td></tr><tr><td>Bases</td><td>A, G, C, <b>T</b></td><td>A, G, C, <b>U</b></td></tr><tr><td>Strands</td><td>Double helix</td><td>Usually single</td></tr></table><ul><li><b>Purines</b> (two rings): adenine, guanine. <b>Pyrimidines</b> (one ring): cytosine, thymine, uracil.</li><li>Nucleotides are joined by phosphodiester bonds between 3′ and 5′ carbons.</li></ul>",
+   "formulas": [
+    [
+     "Nucleoside",
+     "\\text{base + sugar}"
+    ],
+    [
+     "Nucleotide",
+     "\\text{base + sugar + phosphate}"
+    ],
+    [
+     "Chargaff's rule",
+     "A=T,\\ G=C"
+    ]
+   ],
+   "method": [],
+   "tip": "Purines are AG (“pure silver”, Ag). CUT are pyrimidines (C, U, T).",
+   "qs": [
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The number of hydrogen bonds between guanine and cytosine in DNA is",
+     "o": [
+      "3",
+      "1",
+      "2",
+      "4"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "In DNA, A pairs with T (2 hydrogen bonds) and G pairs with C (3 hydrogen bonds). So A = T and G = C in amount.",
+      "formula": "",
+      "steps": [
+       "A and T are joined by 2 hydrogen bonds.",
+       "G and C are joined by 3, so DNA with more G–C pairs is harder to separate."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A sample of double-stranded DNA has 30% adenine. The percentage of guanine is",
+     "o": [
+      "20%",
+      "70%",
+      "30%",
+      "40%"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "In DNA, A pairs with T (2 hydrogen bonds) and G pairs with C (3 hydrogen bonds). So A = T and G = C in amount.",
+      "formula": "$A=T,\\quad G=C,\\quad A+T+G+C=100\\%$",
+      "steps": [
+       "A = 30%, so T = 30%. Together 60%.",
+       "G + C = 100 − 60 = 40%.",
+       "G = C, so G = 20%."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which base is a purine?",
+     "o": [
+      "Thymine",
+      "Uracil",
+      "Cytosine",
+      "Guanine"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A nucleotide = sugar + base + phosphate. A nucleoside = sugar + base. DNA has deoxyribose with A, G, C, T; RNA has ribose with A, G, C, U.",
+      "formula": "",
+      "steps": [
+       "Purines have two joined rings: adenine and guanine.",
+       "Cytosine, thymine and uracil have one ring: pyrimidines."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "A nucleoside is made of",
+     "o": [
+      "a base, a sugar and a phosphate",
+      "a base and a phosphate",
+      "a base and a sugar",
+      "a sugar and a phosphate"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A nucleotide = sugar + base + phosphate. A nucleoside = sugar + base. DNA has deoxyribose with A, G, C, T; RNA has ribose with A, G, C, U.",
+      "formula": "",
+      "steps": [
+       "Nucleo<b>s</b>ide: base + sugar only.",
+       "Adding phosphate gives a nucleo<b>t</b>ide."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Which base is present in DNA but absent in RNA?",
+     "o": [
+      "Thymine",
+      "Adenine",
+      "Uracil",
+      "Cytosine"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A nucleotide = sugar + base + phosphate. A nucleoside = sugar + base. DNA has deoxyribose with A, G, C, T; RNA has ribose with A, G, C, U.",
+      "formula": "",
+      "steps": [
+       "DNA: A, G, C, T. RNA: A, G, C, U.",
+       "Thymine is replaced by uracil in RNA."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  }
+ ]
+}

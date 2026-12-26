@@ -132,7 +132,7 @@ f $\pi=MRT$
 > The heavier sucrose molecule makes no difference, because only the number of particles counts. No net flow of solvent occurs.
 
 # vanthoff | van't Hoff Factor & Abnormal Molar Mass
-N <h4>Meaning of i</h4><ul><li>No dissociation (urea, glucose, sucrose): $i=1$</li><li>Full dissociation: $i$ = number of ions. NaCl, KCl 2; {BaCl2}, {K2SO4} 3; {AlCl3}, {K3[Fe(CN)6]} 4; {K4[Fe(CN)6]}, {Al2(SO4)3} 5</li><li>Association (benzoic acid or acetic acid in benzene forms dimers): $i&lt;1$, about 0.5</li></ul>
+N <h4>Meaning of i</h4><ul><li>No dissociation (urea, glucose, sucrose): $i=1$</li><li>Full dissociation: $i$ = number of ions. NaCl, KCl 2; {BaCl2}, {K2SO4} 3; {AlCl3}, {K3[Fe(CN)6]} 4; {K4[Fe(CN)6]}, {Al2(SO4)3} 5</li><li>Association (benzoic acid or acetic acid in benzene forms dimers): $i<1$, about 0.5</li></ul>
 N <h4>Partial dissociation</h4><p>If one formula unit gives $n$ ions and the degree of dissociation is $\alpha$, then $i=1+(n-1)\alpha$.</p>
 F Definition :: i=\dfrac{\text{observed colligative property}}{\text{theoretical value}}=\dfrac{\text{theoretical molar mass}}{\text{observed molar mass}}
 F Degree of dissociation :: \alpha=\dfrac{i-1}{n-1}

@@ -1,0 +1,1180 @@
+{
+ "chapter": "Amines",
+ "math": true,
+ "total": 53,
+ "pyqs": 49,
+ "topics": [
+  {
+   "id": "class",
+   "title": "Classification, Names & Physical Properties",
+   "notes": "<ul><li>$\\ce{(CH3)2CH-NH2}$ isopropylamine is <b>1°</b>, although the carbon is secondary.</li><li>Isomers of $\\ce{C3H9N}$: propan-1-amine, propan-2-amine (1°), N-methylethanamine (2°), N,N-dimethylmethanamine (3°).</li><li>Quaternary salts have covalent bonds in the cation and an ionic bond with the anion.</li></ul>",
+   "formulas": [
+    [
+     "Boiling point",
+     "1^\\circ>2^\\circ>3^\\circ\\ \\text{(isomers)}"
+    ],
+    [
+     "Boiling point, solubility",
+     "\\text{alcohol}>\\text{amine}>\\text{alkane}"
+    ],
+    [
+     "Saturated amines",
+     "\\ce{C_{n}H_{2n+3}N}"
+    ]
+   ],
+   "method": [],
+   "tip": "Classify by looking at N only: count how many carbons are joined to it.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "Which compound has the highest boiling point?",
+     "o": [
+      "N-Ethylethanamine",
+      "Butan-1-amine",
+      "N,N-Dimethylethanamine",
+      "Butan-1-ol"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "N–H bonds allow hydrogen bonding. For isomers: 1° (two N–H) > 2° (one) > 3° (none). O–H bonds are more polar than N–H, so alcohols boil higher than amines.",
+      "formula": "",
+      "steps": [
+       "The O–H bond is more polar than N–H, so butan-1-ol has the strongest hydrogen bonds (391 K).",
+       "Among the amines: 1° (351 K) > 2° (329 K) > 3° (311 K)."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (E)",
+     "q": "Tertiary amines have the lowest boiling points among isomeric amines because",
+     "o": [
+      "they have no N–H bond to form hydrogen bonds with each other",
+      "they have two N–H bonds",
+      "they are ionic",
+      "they have the largest molar mass"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "N–H bonds allow hydrogen bonding. For isomers: 1° (two N–H) > 2° (one) > 3° (none). O–H bonds are more polar than N–H, so alcohols boil higher than amines.",
+      "formula": "",
+      "steps": [
+       "Hydrogen bonding needs H joined to N.",
+       "1° has two N–H, 2° has one, 3° has none. So 3° molecules are held only by weak forces."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "The structure of phenylmethanamine is",
+     "o": [
+      "$\\ce{C6H5-NH-CH3}$",
+      "$\\ce{C6H5-NH2}$",
+      "$\\ce{C6H5-CH2-NH2}$",
+      "$\\ce{CH3-C6H4-NH2}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "In the name, “phenyl” is a group on “methanamine” ($\\ce{CH3NH2}$).",
+      "formula": "",
+      "steps": [
+       "Replace one H of the $\\ce{CH3}$ group by phenyl: $\\ce{C6H5-CH2-NH2}$ (benzylamine).",
+       "$\\ce{C6H5NHCH3}$ is N-methylaniline and $\\ce{CH3C6H4NH2}$ is toluidine."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (E)",
+     "q": "How many of these are secondary amines? (a) $\\ce{(CH3)2NH}$ (b) $\\ce{(CH3)2CHNH2}$ (c) $\\ce{C6H5NHCH3}$ (d) $\\ce{(C2H5)3N}$ (e) $\\ce{C2H5NHCH3}$",
+     "o": [
+      "4",
+      "2",
+      "3",
+      "1"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Class of an amine = number of carbon groups on <b>nitrogen</b> (not on carbon): 1° $\\ce{RNH2}$, 2° $\\ce{R2NH}$, 3° $\\ce{R3N}$. Four groups on N give a quaternary ammonium salt.",
+      "formula": "",
+      "steps": [
+       "(a) two C on N: 2°. (b) one C on N: 1°. (c) two C on N: 2°. (d) three: 3°. (e) two: 2°.",
+       "So a, c and e: 3 secondary amines."
+      ],
+      "trap": "(b) looks secondary because its <b>carbon</b> is secondary, but N has only one carbon."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (E)",
+     "q": "How many secondary amines are possible for the formula $\\ce{C4H11N}$?",
+     "o": [
+      "3",
+      "4",
+      "1",
+      "2"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Class of an amine = number of carbon groups on <b>nitrogen</b> (not on carbon): 1° $\\ce{RNH2}$, 2° $\\ce{R2NH}$, 3° $\\ce{R3N}$. Four groups on N give a quaternary ammonium salt.",
+      "formula": "",
+      "steps": [
+       "A 2° amine is R–NH–R′, with 4 carbons shared between R and R′.",
+       "2 + 2: $\\ce{C2H5-NH-C2H5}$.",
+       "1 + 3: $\\ce{CH3-NH-CH2CH2CH3}$ and $\\ce{CH3-NH-CH(CH3)2}$. Total 3."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (E)",
+     "q": "Which amine does NOT have the molecular formula $\\ce{C3H9N}$?",
+     "o": [
+      "N,N-Dimethylmethanamine",
+      "Propan-2-amine",
+      "N-Ethylethanamine",
+      "N-Methylethanamine"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Count the carbon atoms from the name.",
+      "formula": "",
+      "steps": [
+       "Propan-2-amine 3; N-methylethanamine 1 + 2 = 3; N,N-dimethylmethanamine 2 + 1 = 3.",
+       "N-Ethylethanamine 2 + 2 = 4: $\\ce{C4H11N}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (E)",
+     "q": "The bonds present in a quaternary ammonium salt such as $\\ce{(CH3)4N+I-}$ are",
+     "o": [
+      "only covalent",
+      "covalent and hydrogen bonds",
+      "covalent and ionic",
+      "only ionic"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A salt has ions. Inside a complex ion the atoms are joined by covalent bonds.",
+      "formula": "",
+      "steps": [
+       "In $\\ce{(CH3)4N+}$ the N–C bonds are covalent (one is formed by the lone pair of N).",
+       "The cation and $\\ce{I-}$ are held by an ionic bond."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "Water solubility of alcohol, amines and alkanes of comparable molar mass are in order?",
+     "o": [
+      "Amine > Alcohol > alkane",
+      "Alcohol > amines > alkanes",
+      "Alkane > Alcohol > amine",
+      "Alcohol > alkane > amine"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "N–H bonds allow hydrogen bonding. For isomers: 1° (two N–H) > 2° (one) > 3° (none). O–H bonds are more polar than N–H, so alcohols boil higher than amines.",
+      "formula": "",
+      "steps": [
+       "Solubility in water depends on hydrogen bonding with water.",
+       "O is more electronegative than N, so alcohols form stronger H-bonds than amines; alkanes cannot H-bond at all. Order: alcohol > amine > alkane."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (E)",
+     "q": "What type of amine is Iso propyl amine?",
+     "o": [
+      "secondary amine",
+      "quaternary ammonium salt",
+      "tertiary amine",
+      "primary amine"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Class of an amine = number of carbon groups on <b>nitrogen</b> (not on carbon): 1° $\\ce{RNH2}$, 2° $\\ce{R2NH}$, 3° $\\ce{R3N}$. Four groups on N give a quaternary ammonium salt.",
+      "formula": "",
+      "steps": [
+       "Isopropylamine is (CH<sub>3</sub>)<sub>2</sub>CH–NH<sub>2</sub>.",
+       "The N carries only one alkyl group (–NH<sub>2</sub>), so it is a primary amine — even though the carbon attached to N is secondary."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (E)",
+     "q": "Which of the following is a tertiary amine?",
+     "o": [
+      "N-Methylpropan-1-amine",
+      "Butan-2-amine",
+      "N,N-Dimethylethanamine",
+      "2-Methylpropan-2-amine"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Class of an amine = number of carbon groups on <b>nitrogen</b> (not on carbon): 1° $\\ce{RNH2}$, 2° $\\ce{R2NH}$, 3° $\\ce{R3N}$. Four groups on N give a quaternary ammonium salt.",
+      "formula": "",
+      "steps": [
+       "N,N-Dimethylethanamine: $\\ce{(CH3)2N-C2H5}$, three carbons on N: 3°.",
+       "2-Methylpropan-2-amine is $\\ce{(CH3)3C-NH2}$: only one carbon on N, so 1°."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (M)",
+     "q": "Which of the following is a primary amine?",
+     "o": [
+      "2-Methylpropan-2-amine",
+      "N,N-Dimethylmethanamine",
+      "N-Methylaniline",
+      "N-Methylmethanamine"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Class of an amine = number of carbon groups on <b>nitrogen</b> (not on carbon): 1° $\\ce{RNH2}$, 2° $\\ce{R2NH}$, 3° $\\ce{R3N}$. Four groups on N give a quaternary ammonium salt.",
+      "formula": "",
+      "steps": [
+       "$\\ce{(CH3)3C-NH2}$ has one carbon on N: primary.",
+       "An “N-” in the name shows an extra group on nitrogen, so the others are 2°, 3° and 2°."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (E)",
+     "q": "Identify secondary amine from following.",
+     "o": [
+      "N-Methylethanamine",
+      "N,N-Dimethylethanamine",
+      "Phenylmethanamine",
+      "Prop-2-en-1-amine"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Class of an amine = number of carbon groups on <b>nitrogen</b> (not on carbon): 1° $\\ce{RNH2}$, 2° $\\ce{R2NH}$, 3° $\\ce{R3N}$. Four groups on N give a quaternary ammonium salt.",
+      "formula": "",
+      "steps": [
+       "A secondary amine has two carbon groups on N (R<sub>2</sub>NH).",
+       "N-Methylethanamine is CH<sub>3</sub>CH<sub>2</sub>–NH–CH<sub>3</sub> (2°). Phenylmethanamine and prop-2-en-1-amine are 1°; N,N-dimethylethanamine is 3°."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (M)",
+     "q": "Which among the following compounds is NOT a tertiary amine?",
+     "o": [
+      "Butan-1-amine",
+      "N,N-Dimethyl aniline",
+      "N, N-Dimethyl-1-butanamine",
+      "N-Methyl-N-Phenyl aniline"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Class of an amine = number of carbon groups on <b>nitrogen</b> (not on carbon): 1° $\\ce{RNH2}$, 2° $\\ce{R2NH}$, 3° $\\ce{R3N}$. Four groups on N give a quaternary ammonium salt.",
+      "formula": "",
+      "steps": [
+       "In a tertiary amine N has three carbon groups and no H.",
+       "Butan-1-amine, CH<sub>3</sub>(CH<sub>2</sub>)<sub>3</sub>NH<sub>2</sub>, is a primary amine; the other three have N bonded to three carbon groups."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "preparation",
+   "title": "Preparation of Amines",
+   "notes": "<table><tr><th>Method</th><th>Change</th></tr><tr><td>Ammonolysis</td><td>RX + $\\ce{NH3}$ → mixture of 1°, 2°, 3°, 4°</td></tr><tr><td>Reduction of nitro</td><td>$\\ce{RNO2 + 6[H] -> RNH2 + 2H2O}$ (Sn/HCl)</td></tr><tr><td>Mendius reduction</td><td>$\\ce{R-CN + 4[H] -> R-CH2NH2}$ (Na/$\\ce{C2H5OH}$)</td></tr><tr><td>Reduction of amide</td><td>$\\ce{RCONH2 + 4[H] -> RCH2NH2 + H2O}$ ($\\ce{LiAlH4}$)</td></tr><tr><td>Gabriel synthesis</td><td>RX → $\\ce{RNH2}$ (pure 1°)</td></tr><tr><td>Hofmann degradation</td><td>$\\ce{RCONH2 -> RNH2}$ (one C less)</td></tr></table>",
+   "formulas": [
+    [
+     "Mendius",
+     "\\ce{R-C#N + 4[H] ->[Na/C2H5OH] R-CH2-NH2}"
+    ],
+    [
+     "Hofmann degradation",
+     "\\ce{RCONH2 + Br2 + 4KOH -> RNH2 + K2CO3 + 2KBr + 2H2O}"
+    ],
+    [
+     "[H] needed",
+     "\\text{nitro }6,\\ \\text{nitrile }4,\\ \\text{amide }4"
+    ]
+   ],
+   "method": [
+    "Count carbons in the start and in the product.",
+    "One C less → Hofmann degradation. Same number → amide or nitro reduction.",
+    "One C more than RX → through KCN, then reduction."
+   ],
+   "tip": "Amide has two roads: $\\ce{LiAlH4}$ keeps the carbon (ethanamide → ethanamine), $\\ce{Br2}$/KOH drops it (ethanamide → methanamine).",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (M)",
+     "q": "Which reagent converts –CN to –$\\ce{CH2NH2}$?",
+     "o": [
+      "$\\ce{CHCl3}$ and KOH",
+      "$\\ce{SnCl2}$/HCl followed by water",
+      "Na and $\\ce{C2H5OH}$",
+      "$\\ce{Br2}$ and KOH"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Nitriles, amides and nitro compounds are reduced to amines. R–CN gives an amine with one carbon more than RX; $\\ce{RCONH2}$ keeps the number of carbons.",
+      "formula": "",
+      "steps": [
+       "$\\ce{R-CN + 4[H] ->[Na/C2H5OH] R-CH2-NH2}$: Mendius reduction.",
+       "$\\ce{SnCl2}$/HCl followed by water gives an aldehyde."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (E) | MHT-CET 2026 · 11 Apr (M)",
+     "q": "An alkyl cyanide on reduction with sodium and ethanol gives",
+     "o": [
+      "a primary amine",
+      "a secondary amine",
+      "an amide",
+      "an aldehyde"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Nitriles, amides and nitro compounds are reduced to amines. R–CN gives an amine with one carbon more than RX; $\\ce{RCONH2}$ keeps the number of carbons.",
+      "formula": "",
+      "steps": [
+       "$\\ce{R-C#N + 4[H] -> R-CH2-NH2}$",
+       "Only one carbon is joined to N, so the amine is primary."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "The Mendius reaction converts",
+     "o": [
+      "an alkyl cyanide to a primary amine",
+      "an amide to an amine with one carbon less",
+      "a nitroalkane to an amine",
+      "an alkyl halide to an amine"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Nitriles, amides and nitro compounds are reduced to amines. R–CN gives an amine with one carbon more than RX; $\\ce{RCONH2}$ keeps the number of carbons.",
+      "formula": "",
+      "steps": [
+       "Mendius = reduction of nitriles with Na/$\\ce{C2H5OH}$.",
+       "The second option is Hofmann degradation, the third is reduction with Sn/HCl, the fourth is ammonolysis."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (E)",
+     "q": "$\\ce{CH3Br ->[KCN] A ->[Na/C2H5OH] B}$. The product B is",
+     "o": [
+      "acetamide",
+      "propan-1-amine",
+      "methanamine",
+      "ethanamine"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Nitriles, amides and nitro compounds are reduced to amines. R–CN gives an amine with one carbon more than RX; $\\ce{RCONH2}$ keeps the number of carbons.",
+      "formula": "",
+      "steps": [
+       "A: $\\ce{CH3-CN}$ (ethanenitrile), one carbon more than $\\ce{CH3Br}$.",
+       "B: $\\ce{CH3-CH2-NH2}$, ethanamine."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M)",
+     "q": "Which conditions convert acetamide to ethylamine?",
+     "o": [
+      "$\\ce{Br2}$ and aqueous KOH",
+      "Conc. HCl and heat",
+      "$\\ce{LiAlH4}$ in ether, followed by water",
+      "$\\ce{CHCl3}$ and KOH"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Nitriles, amides and nitro compounds are reduced to amines. R–CN gives an amine with one carbon more than RX; $\\ce{RCONH2}$ keeps the number of carbons.",
+      "formula": "",
+      "steps": [
+       "Acetamide has 2 C and ethylamine has 2 C: no carbon is lost, so it is a reduction.",
+       "$\\ce{CH3CONH2 + 4[H] ->[LiAlH4] CH3CH2NH2 + H2O}$",
+       "$\\ce{Br2}$/KOH would give methylamine."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M) | MHT-CET 2026 · 12 May (E)",
+     "q": "Acetamide is converted to methanamine by bromine and aqueous KOH. This is",
+     "o": [
+      "Gabriel synthesis",
+      "Mendius reduction",
+      "Hofmann bromamide degradation",
+      "Hofmann exhaustive alkylation"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Hofmann degradation: amide + $\\ce{Br2}$ + KOH gives a primary amine with <b>one carbon less</b>, because C=O is lost as carbonate.",
+      "formula": "",
+      "steps": [
+       "2 carbons become 1 carbon: a carbon is lost.",
+       "$\\ce{CH3CONH2 + Br2 + 4KOH -> CH3NH2 + K2CO3 + 2KBr + 2H2O}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (E)",
+     "q": "The reaction in which the –CO– group of an amide is lost is",
+     "o": [
+      "Carbylamine reaction",
+      "Ammonolysis",
+      "Mendius reduction",
+      "Hofmann degradation"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Hofmann degradation: amide + $\\ce{Br2}$ + KOH gives a primary amine with <b>one carbon less</b>, because C=O is lost as carbonate.",
+      "formula": "",
+      "steps": [
+       "$\\ce{R-CO-NH2 -> R-NH2}$: the carbonyl carbon leaves as $\\ce{K2CO3}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (M)",
+     "q": "Propionamide is heated with $\\ce{Br2}$ and conc. aqueous KOH. The product is",
+     "o": [
+      "ethanamine",
+      "propan-1-amine",
+      "propanenitrile",
+      "methanamine"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Hofmann degradation: amide + $\\ce{Br2}$ + KOH gives a primary amine with <b>one carbon less</b>, because C=O is lost as carbonate.",
+      "formula": "",
+      "steps": [
+       "Propionamide: $\\ce{CH3CH2-CO-NH2}$, 3 carbons.",
+       "Remove CO: $\\ce{CH3CH2-NH2}$, 2 carbons: ethanamine."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (E)",
+     "q": "Which statement about Hofmann degradation of amides is FALSE?",
+     "o": [
+      "The carbonyl carbon is lost as carbonate",
+      "Bromine and alkali are used",
+      "A primary amine is formed",
+      "The amine has one carbon more than the amide"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Hofmann degradation: amide + $\\ce{Br2}$ + KOH gives a primary amine with <b>one carbon less</b>, because C=O is lost as carbonate.",
+      "formula": "",
+      "steps": [
+       "The amine has one carbon <b>less</b>, so the first statement is false.",
+       "The others describe the reaction correctly."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M) | MHT-CET 2026 · 19 Apr (M)",
+     "q": "Which amine can be obtained by Gabriel phthalimide synthesis?",
+     "o": [
+      "Ethanamine",
+      "Triethylamine",
+      "Aniline",
+      "N-Methylethanamine"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Gabriel phthalimide synthesis makes only pure <b>primary aliphatic</b> amines. Aryl halides do not react with potassium phthalimide.",
+      "formula": "",
+      "steps": [
+       "Only primary aliphatic amines are formed: ethanamine from $\\ce{C2H5Br}$.",
+       "Aniline needs an aryl halide, which does not react. The other two are 2° and 3°."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (E)",
+     "q": "Which amine is NOT obtained by Gabriel phthalimide synthesis?",
+     "o": [
+      "Phenylmethanamine",
+      "Methanamine",
+      "Propan-1-amine",
+      "Aniline"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Gabriel phthalimide synthesis makes only pure <b>primary aliphatic</b> amines. Aryl halides do not react with potassium phthalimide.",
+      "formula": "",
+      "steps": [
+       "The phthalimide ion attacks RX by nucleophilic substitution.",
+       "Chlorobenzene has a strong C–Cl bond (partial double bond), so aniline cannot be made this way.",
+       "Benzyl chloride is reactive, so phenylmethanamine can be made."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E)",
+     "q": "How many moles of H atoms are needed to reduce one mole of acetamide to ethanamine?",
+     "o": [
+      "8",
+      "6",
+      "2",
+      "4"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Nitriles, amides and nitro compounds are reduced to amines. R–CN gives an amine with one carbon more than RX; $\\ce{RCONH2}$ keeps the number of carbons.",
+      "formula": "$\\ce{CH3CONH2 + 4[H] -> CH3CH2NH2 + H2O}$",
+      "steps": [
+       "The O atom leaves as $\\ce{H2O}$, which uses 2 H.",
+       "C=O carbon becomes $\\ce{CH2}$, which uses 2 more H. Total 4."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (E)",
+     "q": "How many moles of H atoms are needed to reduce one mole of acetonitrile completely to ethanamine?",
+     "o": [
+      "6",
+      "2",
+      "3",
+      "4"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Nitriles, amides and nitro compounds are reduced to amines. R–CN gives an amine with one carbon more than RX; $\\ce{RCONH2}$ keeps the number of carbons.",
+      "formula": "$\\ce{CH3CN + 4[H] -> CH3CH2NH2}$",
+      "steps": [
+       "C≡N has two π bonds. Each π bond takes 2 H atoms.",
+       "Total $2\\times2=4$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 05 May (E)",
+     "q": "Nitroethane is reduced with Sn and HCl to give",
+     "o": [
+      "ethanamine",
+      "ethanol",
+      "acetamide",
+      "N-methylmethanamine"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Nitriles, amides and nitro compounds are reduced to amines. R–CN gives an amine with one carbon more than RX; $\\ce{RCONH2}$ keeps the number of carbons.",
+      "formula": "",
+      "steps": [
+       "$\\ce{C2H5NO2 + 6[H] ->[Sn/HCl] C2H5NH2 + 2H2O}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Acetamide on heating with Br<sub>2</sub> and NaOH gives",
+     "o": [
+      "ethanamine",
+      "acetonitrile",
+      "N-methylacetamide",
+      "methanamine"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Hofmann degradation: amide + $\\ce{Br2}$ + KOH gives a primary amine with <b>one carbon less</b>, because C=O is lost as carbonate.",
+      "formula": "",
+      "steps": [
+       "Hofmann bromamide: RCONH<sub>2</sub> → RNH<sub>2</sub> (one carbon less).",
+       "CH<sub>3</sub>CONH<sub>2</sub> → CH<sub>3</sub>NH<sub>2</sub>."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "basicity",
+   "title": "Basic Strength of Amines",
+   "notes": "<h4>Orders to remember</h4><ul><li>Gas phase: 3° &gt; 2° &gt; 1° &gt; $\\ce{NH3}$.</li><li>Water, methyl: $\\ce{(CH3)2NH}$ &gt; $\\ce{CH3NH2}$ &gt; $\\ce{(CH3)3N}$ &gt; $\\ce{NH3}$.</li><li>Water, ethyl: $\\ce{(C2H5)2NH}$ &gt; $\\ce{(C2H5)3N}$ &gt; $\\ce{C2H5NH2}$ &gt; $\\ce{NH3}$.</li><li>Aromatic amines are weaker than $\\ce{NH3}$: $\\ce{NH3}$ &gt; benzene ring amines.</li></ul><p>In water three effects act together: electron push by alkyl groups, hydration of the cation, and crowding.</p>",
+   "formulas": [
+    [
+     "Relation",
+     "\\text{p}K_b=-\\log K_b"
+    ],
+    [
+     "Strong base",
+     "\\text{high }K_b,\\ \\text{low p}K_b"
+    ]
+   ],
+   "method": [],
+   "tip": "Aliphatic 2° amine is the strongest base in water for both methyl and ethyl. Diphenylamine is much weaker than aniline.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "Which of the following has the highest $\\text{p}K_b$ value?",
+     "o": [
+      "$\\ce{CH3NH2}$",
+      "$\\ce{C6H5NH2}$",
+      "$\\ce{NH3}$",
+      "$\\ce{(CH3)2NH}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Basic strength depends on how easily N gives its lone pair. Alkyl groups increase it; an aromatic ring decreases it because the lone pair spreads into the ring. Large $K_b$ = small $\\text{p}K_b$ = strong base.",
+      "formula": "",
+      "steps": [
+       "Highest $\\text{p}K_b$ means the weakest base.",
+       "In aniline the lone pair of N spreads into the ring, so it is less available. $\\text{p}K_b$: aniline 9.38, $\\ce{NH3}$ 4.75, $\\ce{CH3NH2}$ 3.38, $\\ce{(CH3)2NH}$ 3.27."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M)",
+     "q": "The decreasing order of basic strength in aqueous solution is",
+     "o": [
+      "$\\ce{NH3}$ > $\\ce{(C2H5)2NH}$ > $\\ce{C2H5NH2}$ > $\\ce{C6H5NH2}$",
+      "$\\ce{C2H5NH2}$ > $\\ce{(C2H5)2NH}$ > $\\ce{C6H5NH2}$ > $\\ce{NH3}$",
+      "$\\ce{(C2H5)2NH}$ > $\\ce{C2H5NH2}$ > $\\ce{NH3}$ > $\\ce{C6H5NH2}$",
+      "$\\ce{C6H5NH2}$ > $\\ce{NH3}$ > $\\ce{C2H5NH2}$ > $\\ce{(C2H5)2NH}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Basic strength depends on how easily N gives its lone pair. Alkyl groups increase it; an aromatic ring decreases it because the lone pair spreads into the ring. Large $K_b$ = small $\\text{p}K_b$ = strong base.",
+      "formula": "",
+      "steps": [
+       "Ethyl groups push electrons to N: 2° > 1° > $\\ce{NH3}$.",
+       "Aniline is weaker than $\\ce{NH3}$ because its lone pair is shared with the ring."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "Which statement about amides is FALSE?",
+     "o": [
+      "Amides can be hydrolysed to acids",
+      "Amides are stronger bases than amines",
+      "Amides are reduced to amines by $\\ce{LiAlH4}$",
+      "Amides form hydrogen bonds"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "In an amide the lone pair of N is pulled towards the C=O group by resonance.",
+      "formula": "",
+      "steps": [
+       "So the lone pair is not free to accept $\\ce{H+}$: amides are almost neutral, much weaker bases than amines.",
+       "The other statements are true."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M)",
+     "q": "Which amine has the lowest $\\text{p}K_b$ value in aqueous solution?",
+     "o": [
+      "Ethanamine",
+      "N,N-Diethylethanamine",
+      "Aniline",
+      "N-Ethylethanamine"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Basic strength depends on how easily N gives its lone pair. Alkyl groups increase it; an aromatic ring decreases it because the lone pair spreads into the ring. Large $K_b$ = small $\\text{p}K_b$ = strong base.",
+      "formula": "",
+      "steps": [
+       "Lowest $\\text{p}K_b$ means the strongest base.",
+       "For ethyl amines in water: 2° (3.00) < 3° (3.25) < 1° (3.29). Aniline is 9.38."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The most basic compound in aqueous solution is",
+     "o": [
+      "NH<sub>3</sub>",
+      "CH<sub>3</sub>NH<sub>2</sub>",
+      "(CH<sub>3</sub>)<sub>2</sub>NH",
+      "(CH<sub>3</sub>)<sub>3</sub>N"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Basic strength depends on how easily N gives its lone pair. Alkyl groups increase it; an aromatic ring decreases it because the lone pair spreads into the ring. Large $K_b$ = small $\\text{p}K_b$ = strong base.",
+      "formula": "",
+      "steps": [
+       "In water, basicity depends on +I effect, solvation (H-bonding) and steric effects.",
+       "For methylamines: 2° > 1° > 3° > NH<sub>3</sub>."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "reactions",
+   "title": "Reactions & Tests of Amines",
+   "notes": "<table><tr><th>Test</th><th>1°</th><th>2°</th><th>3°</th></tr><tr><td>Carbylamine</td><td>Foul smell</td><td>No</td><td>No</td></tr><tr><td>Hinsberg</td><td>Soluble in KOH</td><td>Insoluble in KOH</td><td>No reaction</td></tr><tr><td>$\\ce{HNO2}$</td><td>$\\ce{N2}$ gas (aliphatic)</td><td>Yellow oil</td><td>Salt</td></tr></table><ul><li>Acylation (with $\\ce{CH3COCl}$): 1° and 2° amines react, 3° do not.</li><li>Aniline + $\\ce{Br2}$ water → 2,4,6-tribromoaniline (white).</li><li>Aniline + conc. $\\ce{H2SO4}$, 453–473 K → sulphanilic acid.</li></ul>",
+   "formulas": [
+    [
+     "Carbylamine",
+     "\\ce{RNH2 + CHCl3 + 3KOH ->[\\Delta] RNC + 3KCl + 3H2O}"
+    ],
+    [
+     "Hofmann elimination",
+     "\\ce{R4N+OH- ->[\\Delta]}\\ \\text{3° amine + alkene}+\\ce{H2O}"
+    ]
+   ],
+   "method": [
+    "For Hofmann elimination list the groups on N that have a β-hydrogen.",
+    "The alkene forms from the group that gives the least substituted alkene (ethene first).",
+    "The other three groups stay on N as a tertiary amine."
+   ],
+   "tip": "Only a primary amine passes the carbylamine test, and it does not matter whether it is aliphatic or aromatic.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "$\\ce{R-NH2 + CHCl3 + 3KOH ->[\\Delta]}$ P. The product P is",
+     "o": [
+      "$\\ce{R-NHCl}$",
+      "$\\ce{R-CHO}$",
+      "R–NC",
+      "R–CN"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Carbylamine test: primary amine (aliphatic or aromatic) + $\\ce{CHCl3}$ + alcoholic KOH gives a foul-smelling isocyanide. 2° and 3° amines do not.",
+      "formula": "",
+      "steps": [
+       "$\\ce{RNH2 + CHCl3 + 3KOH -> R-NC + 3KCl + 3H2O}$",
+       "P is an alkyl isocyanide (carbylamine), which has a very bad smell."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (M) | MHT-CET 2026 · 11 Apr (M) | MHT-CET 2025 · 25 Apr (E)",
+     "q": "Which amine gives the carbylamine test?",
+     "o": [
+      "N,N-Dimethylmethanamine",
+      "N-Methylaniline",
+      "Propan-2-amine",
+      "N-Methylethanamine"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Carbylamine test: primary amine (aliphatic or aromatic) + $\\ce{CHCl3}$ + alcoholic KOH gives a foul-smelling isocyanide. 2° and 3° amines do not.",
+      "formula": "",
+      "steps": [
+       "The test needs an –$\\ce{NH2}$ group.",
+       "Propan-2-amine $\\ce{(CH3)2CH-NH2}$ is primary. The others are 2°, 3° and 2°."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M) | MHT-CET 2026 · 18 Apr (E)",
+     "q": "Which amine does NOT give a foul-smelling product with $\\ce{CHCl3}$ and ethanolic KOH?",
+     "o": [
+      "Isopropylamine",
+      "Diethylamine",
+      "Ethylamine",
+      "Aniline"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Carbylamine test: primary amine (aliphatic or aromatic) + $\\ce{CHCl3}$ + alcoholic KOH gives a foul-smelling isocyanide. 2° and 3° amines do not.",
+      "formula": "",
+      "steps": [
+       "Diethylamine $\\ce{(C2H5)2NH}$ is a secondary amine, so it does not react.",
+       "The others are primary amines. Aniline gives phenyl isocyanide."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (E)",
+     "q": "Which amine forms an aryl isocyanide with $\\ce{CHCl3}$ and alcoholic KOH?",
+     "o": [
+      "N-Methylaniline",
+      "Benzylamine",
+      "Aniline",
+      "Ethylamine"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Carbylamine test: primary amine (aliphatic or aromatic) + $\\ce{CHCl3}$ + alcoholic KOH gives a foul-smelling isocyanide. 2° and 3° amines do not.",
+      "formula": "",
+      "steps": [
+       "An <b>aryl</b> isocyanide has –NC on the ring, so –$\\ce{NH2}$ must be on the ring: aniline.",
+       "$\\ce{C6H5NH2 + CHCl3 + 3KOH -> C6H5NC + 3KCl + 3H2O}$. Benzylamine gives $\\ce{C6H5CH2NC}$, not an aryl isocyanide."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (M)",
+     "q": "Which reaction is given only by primary amines?",
+     "o": [
+      "Acylation",
+      "Alkylation",
+      "Salt formation with HCl",
+      "Carbylamine reaction"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Carbylamine test: primary amine (aliphatic or aromatic) + $\\ce{CHCl3}$ + alcoholic KOH gives a foul-smelling isocyanide. 2° and 3° amines do not.",
+      "formula": "",
+      "steps": [
+       "Acylation is given by 1° and 2° amines. Alkylation and salt formation by all three.",
+       "The carbylamine reaction needs both N–H bonds, so only 1° amines give it."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E) | MHT-CET 2026 · 15 Apr (M)",
+     "q": "Hinsberg's reagent is",
+     "o": [
+      "benzenesulphonic acid",
+      "benzoyl chloride",
+      "acetyl chloride",
+      "benzenesulphonyl chloride"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Hinsberg's reagent is benzenesulphonyl chloride, $\\ce{C6H5SO2Cl}$. 1° amine: product dissolves in KOH. 2°: product does not dissolve in KOH. 3°: no reaction.",
+      "formula": "",
+      "steps": [
+       "Formula: $\\ce{C6H5SO2Cl}$.",
+       "It distinguishes 1°, 2° and 3° amines by the solubility of the product in KOH."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M)",
+     "q": "The major product when ethylamine reacts with excess methyl iodide is",
+     "o": [
+      "N-methylethanamine",
+      "tetramethylammonium iodide",
+      "N,N-dimethylethanamine",
+      "ethyltrimethylammonium iodide"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Exhaustive alkylation: excess RX converts an amine step by step to 2°, 3° and finally a quaternary ammonium salt.",
+      "formula": "",
+      "steps": [
+       "$\\ce{C2H5NH2 -> C2H5NHCH3 -> C2H5N(CH3)2 -> C2H5N(CH3)3+ I-}$",
+       "Excess $\\ce{CH3I}$ takes it to the last stage, the quaternary salt."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (E)",
+     "q": "N,N,N-Triethylpropan-1-ammonium hydroxide is strongly heated. The products are",
+     "o": [
+      "ethene, N,N-diethylpropan-1-amine and water",
+      "ethene, triethylamine and water",
+      "propene, diethylamine and ethanol",
+      "propene, triethylamine and water"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Hofmann elimination: a quaternary ammonium hydroxide on heating gives a tertiary amine and the <b>least substituted</b> alkene (opposite of Saytzeff).",
+      "formula": "",
+      "steps": [
+       "Groups on N: three ethyl and one propyl.",
+       "The least substituted alkene forms most easily: ethene from an ethyl group.",
+       "Left on N: two ethyl + one propyl = N,N-diethylpropan-1-amine."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (M)",
+     "q": "A substrate A on heating gives $\\ce{CH3CH2N(CH3)2}$, ethene and water. A is",
+     "o": [
+      "triethylmethylammonium hydroxide",
+      "ethyltrimethylammonium hydroxide",
+      "tetraethylammonium hydroxide",
+      "diethyldimethylammonium hydroxide"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Hofmann elimination: a quaternary ammonium hydroxide on heating gives a tertiary amine and the <b>least substituted</b> alkene (opposite of Saytzeff).",
+      "formula": "",
+      "steps": [
+       "Ethene came from one ethyl group on N.",
+       "Put it back on the amine: $\\ce{(C2H5)2N(CH3)2+ OH-}$, diethyldimethylammonium hydroxide."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "Which compound gives sulphanilic acid on heating with conc. $\\ce{H2SO4}$ at 453–473 K?",
+     "o": [
+      "Phenol",
+      "Benzylamine",
+      "Aniline",
+      "Nitrobenzene"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Aniline first forms a salt with sulphuric acid, which rearranges on heating to the para sulphonic acid.",
+      "formula": "",
+      "steps": [
+       "$\\ce{C6H5NH2 ->[H2SO4] C6H5NH3+HSO4- ->[453-473 K] H2N-C6H4-SO3H}$",
+       "The product, p-aminobenzenesulphonic acid, exists as a zwitterion."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E)",
+     "q": "Identify the reagent used to distinguish primary and secondary amines by Hinsberg test.",
+     "o": [
+      "C<sub>6</sub>H<sub>5</sub>SO<sub>2</sub>Cl",
+      "FeCl<sub>3</sub> (alc)",
+      "NaNO<sub>2</sub> and HCl",
+      "CHCl<sub>3</sub> and KOH (alc)"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Hinsberg's reagent is benzenesulphonyl chloride, $\\ce{C6H5SO2Cl}$. 1° amine: product dissolves in KOH. 2°: product does not dissolve in KOH. 3°: no reaction.",
+      "formula": "",
+      "steps": [
+       "Hinsberg’s reagent is benzenesulphonyl chloride, C<sub>6</sub>H<sub>5</sub>SO<sub>2</sub>Cl.",
+       "1° amines give a sulphonamide soluble in alkali, 2° amines give one insoluble in alkali, and 3° amines do not react."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (E)",
+     "q": "Which of the following amines on heating with chloroform generate foul smelling product?",
+     "o": [
+      "Ethylmethylamine",
+      "Diethylmethylamine",
+      "Ethanamine",
+      "Ethyldimethylamine"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Carbylamine test: primary amine (aliphatic or aromatic) + $\\ce{CHCl3}$ + alcoholic KOH gives a foul-smelling isocyanide. 2° and 3° amines do not.",
+      "formula": "",
+      "steps": [
+       "Carbylamine test: $\\text{RNH}_2 + \\text{CHCl}_3 + 3\\text{KOH} \\to \\text{RNC} + 3\\text{KCl} + 3\\text{H}_2\\text{O}$; the isocyanide has a foul smell.",
+       "Only primary amines respond — ethanamine is the only 1° amine here."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2022 · 06 Aug (E)",
+     "q": "Which among the following reagents is used to distinguish primary, secondary and tertiary amines according to solubility in alkaline medium?",
+     "o": [
+      "Benzene sulphonyl chloride",
+      "Iodoform",
+      "Acetyl chloride",
+      "Ethylene glycol"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Hinsberg's reagent is benzenesulphonyl chloride, $\\ce{C6H5SO2Cl}$. 1° amine: product dissolves in KOH. 2°: product does not dissolve in KOH. 3°: no reaction.",
+      "formula": "",
+      "steps": [
+       "Hinsberg test uses benzenesulphonyl chloride.",
+       "1°: sulphonamide dissolves in KOH (acidic N–H); 2°: sulphonamide insoluble in KOH; 3°: no reaction."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The carbylamine (isocyanide) test is given by",
+     "o": [
+      "secondary amines only",
+      "primary amines only",
+      "tertiary amines only",
+      "all amines"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Carbylamine test: primary amine (aliphatic or aromatic) + $\\ce{CHCl3}$ + alcoholic KOH gives a foul-smelling isocyanide. 2° and 3° amines do not.",
+      "formula": "",
+      "steps": [
+       "R–NH<sub>2</sub> + CHCl<sub>3</sub> + 3KOH → R–NC (foul smell).",
+       "Only 1° amines (aliphatic and aromatic) give it."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Hinsberg’s reagent, used to distinguish 1°, 2° and 3° amines, is",
+     "o": [
+      "benzenesulfonyl chloride",
+      "nitrous acid",
+      "benzoyl chloride",
+      "acetic anhydride"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Hinsberg's reagent is benzenesulphonyl chloride, $\\ce{C6H5SO2Cl}$. 1° amine: product dissolves in KOH. 2°: product does not dissolve in KOH. 3°: no reaction.",
+      "formula": "",
+      "steps": [
+       "C<sub>6</sub>H<sub>5</sub>SO<sub>2</sub>Cl: the 1° amine product dissolves in alkali, the 2° does not, and 3° amines do not react."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "diazonium",
+   "title": "Diazonium Salts",
+   "notes": "<p>$\\ce{C6H5NH2 + NaNO2 + 2HCl ->[273-278 K] C6H5N2+Cl- + NaCl + 2H2O}$</p><table><tr><th>Reagent</th><th>Product</th></tr><tr><td>CuCl/HCl, CuBr/HBr</td><td>Chlorobenzene, bromobenzene (Sandmeyer)</td></tr><tr><td>CuCN/KCN</td><td>Benzonitrile</td></tr><tr><td>KI</td><td>Iodobenzene</td></tr><tr><td>$\\ce{HBF4}$, heat</td><td>Fluorobenzene</td></tr><tr><td>$\\ce{H3PO2}$ or $\\ce{C2H5OH}$</td><td>Benzene</td></tr><tr><td>$\\ce{H2O}$, 283 K</td><td>Phenol</td></tr><tr><td>Phenol (mild alkali)</td><td>p-Hydroxyazobenzene (orange dye)</td></tr><tr><td>Aniline (mild acid)</td><td>p-Aminoazobenzene (yellow dye)</td></tr></table>",
+   "formulas": [
+    [
+     "Diazotisation",
+     "\\ce{ArNH2 ->[NaNO2/HCl][273-278 K] ArN2+Cl-}"
+    ],
+    [
+     "Coupling with phenol",
+     "\\text{pH }9\\text{–}10,\\ \\text{orange dye}"
+    ]
+   ],
+   "method": [],
+   "tip": "Copper(I) salts are needed for Cl, Br and CN. Iodine needs only KI.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 15 May (M) | MHT-CET 2026 · 14 May (M)",
+     "q": "Which type of amine gives a diazonium salt (and then an orange dye with phenol)?",
+     "o": [
+      "Primary aromatic amine",
+      "Secondary aromatic amine",
+      "Tertiary aliphatic amine",
+      "Primary aliphatic amine"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Primary aromatic amines with $\\ce{HNO2}$ at 273–278 K give diazonium salts, $\\ce{ArN2+Cl-}$. The –$\\ce{N2+}$ group is then replaced or coupled.",
+      "formula": "",
+      "steps": [
+       "Aromatic diazonium salts are stable at 273–278 K because of resonance with the ring.",
+       "Aliphatic diazonium salts break at once to $\\ce{N2}$ and an alcohol. 2° and 3° amines do not form them."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "Benzenediazonium chloride reacts with CuCl/HCl to give",
+     "o": [
+      "aniline and chlorine",
+      "chlorobenzene and nitrogen",
+      "phenol and nitrogen",
+      "benzene and nitrogen"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Primary aromatic amines with $\\ce{HNO2}$ at 273–278 K give diazonium salts, $\\ce{ArN2+Cl-}$. The –$\\ce{N2+}$ group is then replaced or coupled.",
+      "formula": "",
+      "steps": [
+       "$\\ce{C6H5N2+Cl- ->[CuCl/HCl] C6H5Cl + N2}$: Sandmeyer's reaction."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (E)",
+     "q": "Which reagent replaces the diazonium group by iodine?",
+     "o": [
+      "$\\ce{I2}$ in $\\ce{CCl4}$",
+      "CuI/$\\ce{HNO3}$",
+      "$\\ce{HIO3}$",
+      "KI"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Primary aromatic amines with $\\ce{HNO2}$ at 273–278 K give diazonium salts, $\\ce{ArN2+Cl-}$. The –$\\ce{N2+}$ group is then replaced or coupled.",
+      "formula": "",
+      "steps": [
+       "$\\ce{C6H5N2+Cl- + KI -> C6H5I + N2 + KCl}$",
+       "No copper salt is needed, because $\\ce{I-}$ is a good nucleophile."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E)",
+     "q": "Aniline → (i) $\\ce{NaNO2}$/HCl, 273 K → (ii) CuCN/KCN → (iii) $\\ce{H2}$/Ni → (iv) $\\ce{HNO2}$ → D. The structure of D is",
+     "o": [
+      "$\\ce{C6H5OH}$",
+      "$\\ce{C6H5COOH}$",
+      "$\\ce{C6H5CH2NH2}$",
+      "$\\ce{C6H5CH2OH}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Follow the group on the ring step by step.",
+      "formula": "",
+      "steps": [
+       "(i) $\\ce{C6H5N2+Cl-}$ (ii) $\\ce{C6H5CN}$ (iii) $\\ce{C6H5CH2NH2}$, benzylamine.",
+       "(iv) Benzylamine behaves like a 1° aliphatic amine: with $\\ce{HNO2}$ it gives an alcohol and $\\ce{N2}$.",
+       "D = $\\ce{C6H5CH2OH}$, benzyl alcohol."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 25 Apr (M)",
+     "q": "The coupling of benzenediazonium chloride with phenol to form p-hydroxyazobenzene is carried out in",
+     "o": [
+      "neutral ether",
+      "mildly alkaline medium",
+      "strongly acidic medium",
+      "conc. $\\ce{H2SO4}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "The diazonium ion is a weak electrophile, so the ring it attacks must be very electron-rich.",
+      "formula": "",
+      "steps": [
+       "In mild alkali phenol changes to phenoxide ion, which is more reactive than phenol.",
+       "So the medium is kept at pH 9–10. In strong alkali the diazonium ion itself is destroyed."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  }
+ ]
+}

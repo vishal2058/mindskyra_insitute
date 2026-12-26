@@ -2,6 +2,7 @@
  "chapter": "Coordination Compounds",
  "math": true,
  "total": 70,
+ "pyqs": 64,
  "topics": [
   {
    "id": "basics",
@@ -1283,24 +1284,24 @@
     ]
    ],
    "method": [],
-   "tip": "Donor atom shortcut: halogens &lt; O &lt; N &lt; C. Halide ligands are weakest, carbon donors ($\\ce{CN-}$, CO) strongest.",
+   "tip": "Donor atom shortcut: halogens < O < N < C. Halide ligands are weakest, carbon donors ($\\ce{CN-}$, CO) strongest.",
    "qs": [
     {
      "tag": "MHT-CET 2026 · 18 Apr (E)",
      "q": "The correct increasing order of ligand field strength is",
      "o": [
-      "$\\ce{H2O}$ &lt; $\\ce{Cl-}$ &lt; $\\ce{CN-}$ &lt; $\\ce{NH3}$",
-      "$\\ce{CN-}$ &lt; $\\ce{NH3}$ &lt; $\\ce{H2O}$ &lt; $\\ce{Cl-}$",
-      "$\\ce{NH3}$ &lt; $\\ce{Cl-}$ &lt; $\\ce{H2O}$ &lt; $\\ce{CN-}$",
-      "$\\ce{Cl-}$ &lt; $\\ce{H2O}$ &lt; $\\ce{NH3}$ &lt; $\\ce{CN-}$"
+      "$\\ce{H2O}$ < $\\ce{Cl-}$ < $\\ce{CN-}$ < $\\ce{NH3}$",
+      "$\\ce{CN-}$ < $\\ce{NH3}$ < $\\ce{H2O}$ < $\\ce{Cl-}$",
+      "$\\ce{NH3}$ < $\\ce{Cl-}$ < $\\ce{H2O}$ < $\\ce{CN-}$",
+      "$\\ce{Cl-}$ < $\\ce{H2O}$ < $\\ce{NH3}$ < $\\ce{CN-}$"
      ],
      "a": 3,
      "exp": {
-      "concept": "Spectrochemical series: $\\ce{I-}$ &lt; $\\ce{Br-}$ &lt; $\\ce{Cl-}$ &lt; $\\ce{F-}$ &lt; $\\ce{OH-}$ &lt; $\\ce{C2O4^2-}$ &lt; $\\ce{H2O}$ &lt; $\\ce{NCS-}$ &lt; EDTA &lt; $\\ce{NH3}$ &lt; en &lt; $\\ce{CN-}$ &lt; CO.",
+      "concept": "Spectrochemical series: $\\ce{I-}$ < $\\ce{Br-}$ < $\\ce{Cl-}$ < $\\ce{F-}$ < $\\ce{OH-}$ < $\\ce{C2O4^2-}$ < $\\ce{H2O}$ < $\\ce{NCS-}$ < EDTA < $\\ce{NH3}$ < en < $\\ce{CN-}$ < CO.",
       "formula": "",
       "steps": [
        "Donor atoms: Cl (halogen), O, N, C.",
-       "Strength rises as halogen &lt; O &lt; N &lt; C, so $\\ce{Cl-}$ &lt; $\\ce{H2O}$ &lt; $\\ce{NH3}$ &lt; $\\ce{CN-}$."
+       "Strength rises as halogen < O < N < C, so $\\ce{Cl-}$ < $\\ce{H2O}$ < $\\ce{NH3}$ < $\\ce{CN-}$."
       ],
       "trap": ""
      }
@@ -1316,11 +1317,11 @@
      ],
      "a": 0,
      "exp": {
-      "concept": "Spectrochemical series: $\\ce{I-}$ &lt; $\\ce{Br-}$ &lt; $\\ce{Cl-}$ &lt; $\\ce{F-}$ &lt; $\\ce{OH-}$ &lt; $\\ce{C2O4^2-}$ &lt; $\\ce{H2O}$ &lt; $\\ce{NCS-}$ &lt; EDTA &lt; $\\ce{NH3}$ &lt; en &lt; $\\ce{CN-}$ &lt; CO.",
+      "concept": "Spectrochemical series: $\\ce{I-}$ < $\\ce{Br-}$ < $\\ce{Cl-}$ < $\\ce{F-}$ < $\\ce{OH-}$ < $\\ce{C2O4^2-}$ < $\\ce{H2O}$ < $\\ce{NCS-}$ < EDTA < $\\ce{NH3}$ < en < $\\ce{CN-}$ < CO.",
       "formula": "",
       "steps": [
        "CO is at the strong end of the spectrochemical series.",
-       "Order here: $\\ce{F-}$ &lt; $\\ce{H2O}$ &lt; $\\ce{NH3}$ &lt; CO."
+       "Order here: $\\ce{F-}$ < $\\ce{H2O}$ < $\\ce{NH3}$ < CO."
       ],
       "trap": ""
      }
@@ -1336,10 +1337,10 @@
      ],
      "a": 0,
      "exp": {
-      "concept": "Spectrochemical series: $\\ce{I-}$ &lt; $\\ce{Br-}$ &lt; $\\ce{Cl-}$ &lt; $\\ce{F-}$ &lt; $\\ce{OH-}$ &lt; $\\ce{C2O4^2-}$ &lt; $\\ce{H2O}$ &lt; $\\ce{NCS-}$ &lt; EDTA &lt; $\\ce{NH3}$ &lt; en &lt; $\\ce{CN-}$ &lt; CO.",
+      "concept": "Spectrochemical series: $\\ce{I-}$ < $\\ce{Br-}$ < $\\ce{Cl-}$ < $\\ce{F-}$ < $\\ce{OH-}$ < $\\ce{C2O4^2-}$ < $\\ce{H2O}$ < $\\ce{NCS-}$ < EDTA < $\\ce{NH3}$ < en < $\\ce{CN-}$ < CO.",
       "formula": "",
       "steps": [
-       "Among halides the field strength is $\\ce{I-}$ &lt; $\\ce{Br-}$ &lt; $\\ce{Cl-}$ &lt; $\\ce{F-}$.",
+       "Among halides the field strength is $\\ce{I-}$ < $\\ce{Br-}$ < $\\ce{Cl-}$ < $\\ce{F-}$.",
        "$\\ce{F-}$, $\\ce{OH-}$ and $\\ce{NH3}$ are all stronger than $\\ce{Br-}$."
       ],
       "trap": ""
@@ -1356,11 +1357,11 @@
      ],
      "a": 0,
      "exp": {
-      "concept": "Spectrochemical series: $\\ce{I-}$ &lt; $\\ce{Br-}$ &lt; $\\ce{Cl-}$ &lt; $\\ce{F-}$ &lt; $\\ce{OH-}$ &lt; $\\ce{C2O4^2-}$ &lt; $\\ce{H2O}$ &lt; $\\ce{NCS-}$ &lt; EDTA &lt; $\\ce{NH3}$ &lt; en &lt; $\\ce{CN-}$ &lt; CO.",
+      "concept": "Spectrochemical series: $\\ce{I-}$ < $\\ce{Br-}$ < $\\ce{Cl-}$ < $\\ce{F-}$ < $\\ce{OH-}$ < $\\ce{C2O4^2-}$ < $\\ce{H2O}$ < $\\ce{NCS-}$ < EDTA < $\\ce{NH3}$ < en < $\\ce{CN-}$ < CO.",
       "formula": "",
       "steps": [
        "Greatest splitting means strongest field.",
-       "$\\ce{Cl-}$ &lt; $\\ce{H2O}$ &lt; $\\ce{NH3}$ &lt; $\\ce{CN-}$, so $\\ce{CN-}$."
+       "$\\ce{Cl-}$ < $\\ce{H2O}$ < $\\ce{NH3}$ < $\\ce{CN-}$, so $\\ce{CN-}$."
       ],
       "trap": ""
      }
@@ -1389,10 +1390,10 @@
      "tag": "MHT-CET 2026 · 13 Apr (M)",
      "q": "Which comparison of the crystal field splitting $\\Delta_o$ is correct?",
      "o": [
-      "$\\ce{[Co(H2O)6]^2+}$ &gt; $\\ce{[Co(H2O)6]^3+}$ and $\\ce{[Fe(H2O)6]^3+}$ &lt; $\\ce{[Fe(CN)6]^3-}$",
-      "$\\ce{[Co(H2O)6]^2+}$ &lt; $\\ce{[Co(H2O)6]^3+}$ and $\\ce{[Fe(H2O)6]^3+}$ &gt; $\\ce{[Fe(CN)6]^3-}$",
-      "$\\ce{[Co(H2O)6]^2+}$ &lt; $\\ce{[Co(H2O)6]^3+}$ and $\\ce{[Fe(H2O)6]^3+}$ &lt; $\\ce{[Fe(CN)6]^3-}$",
-      "$\\ce{[Co(H2O)6]^2+}$ &gt; $\\ce{[Co(H2O)6]^3+}$ and $\\ce{[Fe(H2O)6]^3+}$ &gt; $\\ce{[Fe(CN)6]^3-}$"
+      "$\\ce{[Co(H2O)6]^2+}$ > $\\ce{[Co(H2O)6]^3+}$ and $\\ce{[Fe(H2O)6]^3+}$ < $\\ce{[Fe(CN)6]^3-}$",
+      "$\\ce{[Co(H2O)6]^2+}$ < $\\ce{[Co(H2O)6]^3+}$ and $\\ce{[Fe(H2O)6]^3+}$ > $\\ce{[Fe(CN)6]^3-}$",
+      "$\\ce{[Co(H2O)6]^2+}$ < $\\ce{[Co(H2O)6]^3+}$ and $\\ce{[Fe(H2O)6]^3+}$ < $\\ce{[Fe(CN)6]^3-}$",
+      "$\\ce{[Co(H2O)6]^2+}$ > $\\ce{[Co(H2O)6]^3+}$ and $\\ce{[Fe(H2O)6]^3+}$ > $\\ce{[Fe(CN)6]^3-}$"
      ],
      "a": 2,
      "exp": {
@@ -1476,7 +1477,7 @@
      ],
      "a": 0,
      "exp": {
-      "concept": "Spectrochemical series: $\\ce{I-}$ &lt; $\\ce{Br-}$ &lt; $\\ce{Cl-}$ &lt; $\\ce{F-}$ &lt; $\\ce{OH-}$ &lt; $\\ce{C2O4^2-}$ &lt; $\\ce{H2O}$ &lt; $\\ce{NCS-}$ &lt; EDTA &lt; $\\ce{NH3}$ &lt; en &lt; $\\ce{CN-}$ &lt; CO.",
+      "concept": "Spectrochemical series: $\\ce{I-}$ < $\\ce{Br-}$ < $\\ce{Cl-}$ < $\\ce{F-}$ < $\\ce{OH-}$ < $\\ce{C2O4^2-}$ < $\\ce{H2O}$ < $\\ce{NCS-}$ < EDTA < $\\ce{NH3}$ < en < $\\ce{CN-}$ < CO.",
       "formula": "",
       "steps": [
        "Spectrochemical series: I<sup>−</sup> < Br<sup>−</sup> < Cl<sup>−</sup> < F<sup>−</sup> < OH<sup>−</sup> < H<sub>2</sub>O < EDTA < NH<sub>3</sub> < en < CN<sup>−</sup> < CO.",
@@ -1496,7 +1497,7 @@
      ],
      "a": 0,
      "exp": {
-      "concept": "Spectrochemical series: $\\ce{I-}$ &lt; $\\ce{Br-}$ &lt; $\\ce{Cl-}$ &lt; $\\ce{F-}$ &lt; $\\ce{OH-}$ &lt; $\\ce{C2O4^2-}$ &lt; $\\ce{H2O}$ &lt; $\\ce{NCS-}$ &lt; EDTA &lt; $\\ce{NH3}$ &lt; en &lt; $\\ce{CN-}$ &lt; CO.",
+      "concept": "Spectrochemical series: $\\ce{I-}$ < $\\ce{Br-}$ < $\\ce{Cl-}$ < $\\ce{F-}$ < $\\ce{OH-}$ < $\\ce{C2O4^2-}$ < $\\ce{H2O}$ < $\\ce{NCS-}$ < EDTA < $\\ce{NH3}$ < en < $\\ce{CN-}$ < CO.",
       "formula": "",
       "steps": [
        "Order of field strength: OH<sup>−</sup> < C<sub>2</sub>O<sub>4</sub><sup>2−</sup> < H<sub>2</sub>O < … < CO.",
@@ -1516,7 +1517,7 @@
      ],
      "a": 0,
      "exp": {
-      "concept": "Spectrochemical series: $\\ce{I-}$ &lt; $\\ce{Br-}$ &lt; $\\ce{Cl-}$ &lt; $\\ce{F-}$ &lt; $\\ce{OH-}$ &lt; $\\ce{C2O4^2-}$ &lt; $\\ce{H2O}$ &lt; $\\ce{NCS-}$ &lt; EDTA &lt; $\\ce{NH3}$ &lt; en &lt; $\\ce{CN-}$ &lt; CO.",
+      "concept": "Spectrochemical series: $\\ce{I-}$ < $\\ce{Br-}$ < $\\ce{Cl-}$ < $\\ce{F-}$ < $\\ce{OH-}$ < $\\ce{C2O4^2-}$ < $\\ce{H2O}$ < $\\ce{NCS-}$ < EDTA < $\\ce{NH3}$ < en < $\\ce{CN-}$ < CO.",
       "formula": "",
       "steps": [
        "Spectrochemical series begins I<sup>−</sup> < Br<sup>−</sup> < S<sup>2−</sup> < … and ends … en < CN<sup>−</sup> < CO.",
