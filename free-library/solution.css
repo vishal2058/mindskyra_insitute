@@ -1,0 +1,22 @@
+/* Fully worked solutions: concept → formula → steps → answer → common mistake */
+.sol{display:grid;gap:10px}
+.sol .sb{border-radius:12px;padding:10px 14px;background:#f6f4ff;border:1px solid #e4defc}
+.sol .sb>b,.wsteps li>b{display:block;font:700 13px/1.4 'Outfit',sans-serif;color:#5b21b6;margin:0 0 2px}
+.sol .sb p{margin:0!important;font-size:16px!important;line-height:1.7;overflow-x:auto;overflow-y:hidden}
+.sol .sb-f{background:#eef5ff;border-color:#d3e4fd}.sol .sb-f>b{color:#1d4ed8}
+.sol .sb-a{background:#ebf9f0;border-color:#c4ebd2}.sol .sb-a>b{color:#15803d}.sol .sb-a p{font-weight:600}
+.sol .sb-t{background:#fff7e6;border-color:#f7e2b4}.sol .sb-t>b{color:#92400e}
+.wsteps{list-style:none;margin:0!important;padding:0!important;display:grid;gap:8px}
+.wsteps li{margin:0!important;padding:10px 14px!important;border:1px solid #e6e2f6;border-radius:12px;background:#fff;font-size:16px!important;line-height:1.75;overflow-x:auto;overflow-y:hidden}
+.method{margin:0 0 14px!important;padding-left:24px!important}.method li{margin:0 0 6px!important;line-height:1.75}
+.notes table{border-collapse:collapse;width:100%;margin:8px 0;font-size:15px;display:block;overflow-x:auto}
+.notes th,.notes td{border:1px solid #e2def4;padding:7px 10px;text-align:left;vertical-align:top}
+.notes th{background:#f6f4ff;font-weight:700}
+[data-theme=dark] .sol .sb{background:#191c47;border-color:#34387a}[data-theme=dark] .sol .sb>b,[data-theme=dark] .wsteps li>b{color:#c4b5fd}
+[data-theme=dark] .sol .sb-f{background:#10244d;border-color:#26457f}[data-theme=dark] .sol .sb-f>b{color:#93c5fd}
+[data-theme=dark] .sol .sb-a{background:#0c2f24;border-color:#1c5a43}[data-theme=dark] .sol .sb-a>b{color:#86efac}
+[data-theme=dark] .sol .sb-t{background:#33260c;border-color:#5e4715}[data-theme=dark] .sol .sb-t>b{color:#fcd34d}
+[data-theme=dark] .wsteps li{background:#11153a;border-color:#2c3068}
+[data-theme=dark] .notes th,[data-theme=dark] .notes td{border-color:#2c3068}[data-theme=dark] .notes th{background:#191c47}
+@media(max-width:640px){.sol .sb,.wsteps li{padding:9px 11px!important}}
+@media print{.sol .sb,.wsteps li{break-inside:avoid}}

@@ -237,7 +237,16 @@ def build_practice(c, s, ch, ready, idx):
             qn += 1
             opts = ''.join(f'<button class="opt" type="button" aria-pressed="false"><span class="l">{"ABCD"[i]}</span><span class="ot">{fm(o)}</span></button>' for i, o in enumerate(q['o']))
             exp = q['exp']
-            exp_html = (f'<p class="exp">{fm(exp)}</p>' if isinstance(exp, str) else
+            full = isinstance(exp, dict)      # fully worked: concept -> formula -> steps -> answer -> common mistake
+            if full:
+                exp_html = ('<div class="exp sol">'
+                            f'<div class="sb sb-c"><b>Concept</b><p>{fm(exp["concept"])}</p></div>'
+                            + (f'<div class="sb sb-f"><b>Formula</b><p>{fm(exp["formula"])}</p></div>' if exp.get('formula') else '')
+                            + '<ol class="wsteps">' + ''.join(f'<li><b>Step {i + 1}</b><span>{fm(x)}</span></li>' for i, x in enumerate(exp['steps'])) + '</ol>'
+                            f'<div class="sb sb-a"><b>Answer</b><p>({"ABCD"[q["a"]]}) {fm(q["o"][q["a"]])}</p></div>'
+                            + (f'<div class="sb sb-t"><b>Common mistake</b><p>{fm(exp["trap"])}</p></div>' if exp.get('trap') else '') + '</div>')
+            else:
+                exp_html = (f'<p class="exp">{fm(exp)}</p>' if isinstance(exp, str) else
                         '<div class="exp"><ol class="steps">' + ''.join(f'<li>{fm(x)}</li>' for x in exp) + '</ol></div>')
             pr = ' pr' if q['tag'].startswith('Practice') else ''
             tags = q['tag'].split(' | ')          # one question asked in several shifts: newest first
@@ -245,11 +254,12 @@ def build_practice(c, s, ch, ready, idx):
             also = (f'<p class="also"><b>Also asked in:</b> {E(" · ".join(t.replace("MHT-CET ", "") for t in tags[1:]))}</p>' if len(tags) > 1 else '')
             qh += (f'<div class="qc" id="q{qn}" data-a="{q["a"]}" data-n="{qn}"><div class="qtop"><span class="qn">Q{qn}</span><span class="src{pr}">{E(tags[0])}</span>{more}</div>{also}'
                    f'<p class="qt">{fm(q["q"])}</p><div class="opts" role="group" aria-label="Options for question {qn}">{opts}</div>'
-                   f'<div class="fb" aria-live="polite"><div class="msg"></div><div class="ca"></div><div class="exl">Explanation</div>{exp_html}<button class="again" type="button">↺ Try this question again</button></div></div>')
+                   f'<div class="fb" aria-live="polite"><div class="msg"></div><div class="ca"></div><div class="exl">{"Full solution" if full else "Explanation"}</div>{exp_html}<button class="again" type="button">↺ Try this question again</button></div></div>')
         tip = f'<div class="tip"><i>💡</i><div><b>CET tip:</b> {fm(t["tip"])}</div></div>' if t.get('tip') else ''
+        how = ('<h3 class="sub-h">How to solve</h3><ol class="method">' + ''.join(f'<li>{fm(x)}</li>' for x in t['method']) + '</ol>') if t.get('method') else ''
         secs += (f'<section class="topic" id="{t["id"]}" data-title="{E(t["title"])}"><div class="thead"><span class="tn">Topic {ti + 1}</span><h2>{E(t["title"])}</h2><span class="cnt">{len(t["qs"])} questions</span></div>'
                  f'<h3 class="sub-h">Concept in short</h3><div class="notes">{fm(t["notes"], raw=True)}</div>'
-                 f'<h3 class="sub-h">Formulas to remember</h3><div class="fgrid">{fc}</div>{tip}'
+                 f'<h3 class="sub-h">Formulas to remember</h3><div class="fgrid">{fc}</div>{how}{tip}'
                  f'<h3 class="sub-h">MHT-CET previous year questions</h3>{qh}<div class="tscore" role="status"></div></section>')
     prev_ = ready[idx - 1] if idx > 0 else None
     next_ = ready[idx + 1] if idx + 1 < len(ready) else None
@@ -329,7 +339,8 @@ def build_practice(c, s, ch, ready, idx):
     body = mb.finish(body)
     katex_css = '<link rel="stylesheet" href="/free-library/katex/katex.min.css">\n' if mb.items else ''
     open(out, 'w', encoding='utf-8').write(page(title, ch['description'], ch['keywords'], url, body, schemas, 'article', og,
-                                                katex_css + '<link rel="stylesheet" href="/free-library/practice.css">\n', ('pq ' + c.get('theme', '')).strip()))
+                                                katex_css + '<link rel="stylesheet" href="/free-library/practice.css">\n'
+                                                + ('<link rel="stylesheet" href="/free-library/solution.css">\n' if 'class="exp sol"' in body else ''), ('pq ' + c.get('theme', '')).strip()))
     urls.append((url, '0.8'))
     print('practice ', out.replace(ROOT, ''))
 

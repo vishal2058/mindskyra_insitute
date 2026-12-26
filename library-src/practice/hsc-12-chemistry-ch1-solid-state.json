@@ -1,0 +1,2113 @@
+{
+ "chapter": "Solid State",
+ "math": true,
+ "total": 93,
+ "topics": [
+  {
+   "id": "types",
+   "title": "Types of Solids, Isomorphism & Polymorphism",
+   "notes": "<h4>Crystalline and amorphous</h4><ul><li><b>Crystalline:</b> regular long-range order, sharp melting point, <b>anisotropic</b> (NaCl, ice, graphite, diamond).</li><li><b>Amorphous:</b> no long-range order, softens gradually, <b>isotropic</b> (glass, rubber, plastic, tar, butter).</li></ul><h4>Four types of crystalline solids</h4><table><tr><th>Type</th><th>Particles and force</th><th>Examples</th></tr><tr><td>Ionic</td><td>Ions; electrostatic</td><td>NaCl, $\\ce{CaF2}$, ZnS</td></tr><tr><td>Covalent network</td><td>Atoms; covalent bonds</td><td>Diamond, $\\ce{SiO2}$, SiC, BN</td></tr><tr><td>Molecular</td><td>Molecules; van der Waals or H-bonds</td><td>$\\ce{I2}$, $\\ce{CO2}$, ice, camphor</td></tr><tr><td>Metallic</td><td>Cations in an electron sea</td><td>Cu, Fe, Na</td></tr></table><h4>Isomorphous pairs to remember</h4><p>NaF and MgO (1 : 1); $\\ce{NaNO3}$ and $\\ce{CaCO3}$ (1 : 1 : 3); $\\ce{K2SO4}$ and $\\ce{K2SeO4}$ (2 : 1 : 4). <b>NaCl and KCl are not isomorphous.</b> Polymorphs: calcite and aragonite ($\\ce{CaCO3}$); quartz, tridymite and cristobalite ($\\ce{SiO2}$).</p>",
+   "formulas": [
+    [
+     "Isomorphism",
+     "\\text{same structure + same atomic ratio}"
+    ],
+    [
+     "Polymorphism",
+     "\\text{one substance, many structures}"
+    ]
+   ],
+   "method": [],
+   "tip": "“Isotropic” in the question means look for the amorphous solid (glass). “Anisotropic” means look for a crystalline solid.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 14 May (E)",
+     "q": "Which of the following substances is anisotropic?",
+     "o": [
+      "Sodium chloride",
+      "Rubber",
+      "Glass",
+      "Plastic"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Crystalline solids have long-range order, a sharp melting point and are anisotropic (properties differ with direction). Amorphous solids have only short-range order, soften over a range and are isotropic.",
+      "formula": "",
+      "steps": [
+       "Glass, rubber and plastic are amorphous: their particles have no long-range order.",
+       "So their properties are the same in every direction, which means they are isotropic.",
+       "Sodium chloride is crystalline. The arrangement of ions differs along different directions, so its properties also differ: it is anisotropic."
+      ],
+      "trap": "Do not mix the words: “iso” = same in all directions, “aniso” = not the same."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (E)",
+     "q": "Which of the following is a covalent (network) crystal?",
+     "o": [
+      "Diamond",
+      "Ice",
+      "Potassium chloride",
+      "Copper"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Look at what holds the particles together: ions → ionic; a giant network of covalent bonds → covalent; positive ions in a sea of electrons → metallic; separate molecules held by weak forces → molecular.",
+      "formula": "",
+      "steps": [
+       "Ice is made of separate $\\ce{H2O}$ molecules joined by hydrogen bonds: molecular.",
+       "KCl is made of $\\ce{K+}$ and $\\ce{Cl-}$ ions: ionic. Copper is metallic.",
+       "In diamond every carbon is covalently bonded to 4 others in a giant network: covalent crystal."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (M)",
+     "q": "Which of the following pairs of compounds is isomorphous?",
+     "o": [
+      "Quartz and cristobalite",
+      "Calcite and aragonite",
+      "NaF and MgO",
+      "NaCl and KCl"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Isomorphism: two different substances with the same crystal structure and the same atomic ratio. Polymorphism: one substance existing in more than one crystal structure.",
+      "formula": "",
+      "steps": [
+       "Check the atomic ratio of NaF (1 : 1) and MgO (1 : 1): same ratio, and both have the same crystal structure. They are isomorphous.",
+       "Calcite/aragonite are both $\\ce{CaCO3}$ and quartz/cristobalite are both $\\ce{SiO2}$. One substance in two forms is polymorphism.",
+       "NaCl and KCl have the same ratio but do not form the same crystal structure according to the State Board textbook."
+      ],
+      "trap": "Same ratio alone is not enough; the crystal structure must match too."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M)",
+     "q": "Which of the following is NOT a polymorphic form of silica?",
+     "o": [
+      "Aragonite",
+      "α-Quartz",
+      "Tridymite",
+      "Cristobalite"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Isomorphism: two different substances with the same crystal structure and the same atomic ratio. Polymorphism: one substance existing in more than one crystal structure.",
+      "formula": "",
+      "steps": [
+       "Silica is $\\ce{SiO2}$. Its common polymorphs are quartz, tridymite and cristobalite.",
+       "Aragonite is a form of calcium carbonate, $\\ce{CaCO3}$, so it is not silica at all."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (M)",
+     "q": "Which of the following pairs exhibits isomorphism?",
+     "o": [
+      "Sodium nitrate and calcium carbonate",
+      "α-Quartz and cristobalite",
+      "Calcite and aragonite",
+      "Diamond and fullerene"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Isomorphism: two different substances with the same crystal structure and the same atomic ratio. Polymorphism: one substance existing in more than one crystal structure.",
+      "formula": "",
+      "steps": [
+       "$\\ce{NaNO3}$ has the ratio 1 : 1 : 3 and $\\ce{CaCO3}$ also has 1 : 1 : 3, with the same crystal structure: isomorphous.",
+       "Calcite/aragonite and quartz/cristobalite are polymorphs of one compound.",
+       "Diamond and fullerene are two forms of one element (carbon): allotropes."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 19 Apr (M)",
+     "q": "Which from following solids is isotropic?",
+     "o": [
+      "Ice",
+      "Glass",
+      "Ceramics",
+      "Graphite"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Look at what holds the particles together: ions → ionic; a giant network of covalent bonds → covalent; positive ions in a sea of electrons → metallic; separate molecules held by weak forces → molecular.",
+      "formula": "",
+      "steps": [
+       "Amorphous solids have no long-range order, so their properties are the same in all directions (isotropic).",
+       "Glass is amorphous; graphite and ice are crystalline (anisotropic)."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (M)",
+     "q": "What type of solid is the silica?",
+     "o": [
+      "Covalent",
+      "Molecular",
+      "Metallic",
+      "Ionic"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Look at what holds the particles together: ions → ionic; a giant network of covalent bonds → covalent; positive ions in a sea of electrons → metallic; separate molecules held by weak forces → molecular.",
+      "formula": "",
+      "steps": [
+       "Silica (SiO<sub>2</sub>, quartz) is a giant 3-D network in which every Si is bonded to 4 O atoms by covalent bonds.",
+       "So it is a covalent network solid — hard and high-melting."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2021 · 20 Sep (E)",
+     "q": "Which from following instruments is used to determine the crystal structure?",
+     "o": [
+      "Transmission electron microscope",
+      "Scanning electron microscope",
+      "FTIR spectrophotometer",
+      "X-ray diffractometer"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "X-rays have wavelengths close to the distance between atoms, so layers of atoms in a crystal diffract them.",
+      "formula": "",
+      "steps": [
+       "Crystal structure is found from the diffraction pattern of X-rays by the planes of the crystal (Bragg’s law).",
+       "So the instrument is an X-ray diffractometer."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2020 · 20 Oct (M)",
+     "q": "Which among the following is NOT an amorphous solid?",
+     "o": [
+      "Rubber",
+      "Butter",
+      "Camphor",
+      "Tar"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Look at what holds the particles together: ions → ionic; a giant network of covalent bonds → covalent; positive ions in a sea of electrons → metallic; separate molecules held by weak forces → molecular.",
+      "formula": "",
+      "steps": [
+       "Rubber, butter and tar have no long-range order: amorphous.",
+       "Camphor is a crystalline molecular solid."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "cells",
+   "title": "Crystal Systems, Unit Cells & Coordination Number",
+   "notes": "<h4>Seven crystal systems, 14 Bravais lattices</h4><table><tr><th>System</th><th>Number of unit cells</th></tr><tr><td>Cubic</td><td>3 (simple, bcc, fcc)</td></tr><tr><td>Orthorhombic</td><td>4 (simple, body, face, base centred)</td></tr><tr><td>Tetragonal</td><td>2 (simple, body centred)</td></tr><tr><td>Monoclinic</td><td>2 (simple, base centred)</td></tr><tr><td>Rhombohedral, triclinic, hexagonal</td><td>1 each</td></tr></table><h4>Counting the particles in one cell</h4><p>Corner = 1/8, face centre = 1/2, body centre = 1. This gives the number that every numerical in this chapter needs:</p><table><tr><th>Cell</th><th>Particles, n</th><th>Coordination no.</th><th>Examples</th></tr><tr><td>Simple cubic</td><td>1</td><td>6</td><td>Polonium</td></tr><tr><td>bcc</td><td>2</td><td>8</td><td>Na, K, Fe, W</td></tr><tr><td>fcc / ccp</td><td>4</td><td>12</td><td>Cu, Ag, Au, Al</td></tr><tr><td>hcp</td><td>6</td><td>12</td><td>Mg, Zn, Cd</td></tr></table>",
+   "formulas": [
+    [
+     "Simple cubic",
+     "n=8\\times\\tfrac18=1"
+    ],
+    [
+     "bcc",
+     "n=8\\times\\tfrac18+1=2"
+    ],
+    [
+     "fcc",
+     "n=8\\times\\tfrac18+6\\times\\tfrac12=4"
+    ],
+    [
+     "Base-centred",
+     "n=8\\times\\tfrac18+2\\times\\tfrac12=2"
+    ]
+   ],
+   "method": [],
+   "tip": "Learn n = 1, 2, 4 for simple, bcc, fcc. Almost half the marks of this chapter start from this one number.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "How many atoms per unit cell are contributed only by the particles at the face centres of an fcc unit cell?",
+     "o": [
+      "3",
+      "4",
+      "1",
+      "6"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A particle at a corner is shared by 8 cells (counts 1/8), on a face by 2 cells (counts 1/2), at the body centre by only 1 cell (counts 1).",
+      "formula": "$\\text{Contribution}=\\text{number of face particles}\\times\\dfrac12$",
+      "steps": [
+       "A cube has 6 faces, and an fcc cell has one particle at the centre of each face, so there are 6 face particles.",
+       "Each face is shared by 2 cells, so each face particle counts 1/2.",
+       "Contribution $=6\\times\\dfrac12=3$ atoms."
+      ],
+      "trap": "4 is the total for the fcc cell (3 from faces + 1 from corners). The question asks for faces only."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (E)",
+     "q": "What is the total contribution of the corner particles to a bcc unit cell?",
+     "o": [
+      "2",
+      "8",
+      "4",
+      "1"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A particle at a corner is shared by 8 cells (counts 1/8), on a face by 2 cells (counts 1/2), at the body centre by only 1 cell (counts 1).",
+      "formula": "$\\text{Contribution}=8\\times\\dfrac18$",
+      "steps": [
+       "A cube has 8 corners, each with one particle.",
+       "Every corner is shared by 8 neighbouring cubes, so each counts 1/8.",
+       "Contribution $=8\\times\\dfrac18=1$."
+      ],
+      "trap": "2 is the total of the bcc cell, which includes the body-centre particle."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E)",
+     "q": "A particle at a face centre of an fcc unit cell is shared by how many unit cells?",
+     "o": [
+      "4",
+      "2",
+      "8",
+      "1"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "A particle at a corner is shared by 8 cells (counts 1/8), on a face by 2 cells (counts 1/2), at the body centre by only 1 cell (counts 1).",
+      "formula": "",
+      "steps": [
+       "A face is the common wall between two cubes that lie next to each other.",
+       "So a particle at the centre of this wall belongs half to each cube: it is shared by 2 cells."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M)",
+     "q": "How many Bravais lattices (types of unit cell) does the orthorhombic system have?",
+     "o": [
+      "3",
+      "1",
+      "4",
+      "2"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "There are 7 crystal systems. Allowing extra particles at the body centre, face centres or base centres gives 14 Bravais lattices in all.",
+      "formula": "",
+      "steps": [
+       "Recall the split: cubic 3, orthorhombic 4, tetragonal 2, monoclinic 2, and rhombohedral, triclinic, hexagonal 1 each. The total is 14.",
+       "The orthorhombic system is the only one that has all four types: simple, body-centred, face-centred and base-centred."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "How many types of unit cell are possible in the tetragonal crystal system?",
+     "o": [
+      "4",
+      "1",
+      "3",
+      "2"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "There are 7 crystal systems. Allowing extra particles at the body centre, face centres or base centres gives 14 Bravais lattices in all.",
+      "formula": "",
+      "steps": [
+       "The tetragonal system has $a=b\\neq c$ with all angles $90^\\circ$.",
+       "Only two arrangements are possible for it: simple and body-centred. So the answer is 2."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M)",
+     "q": "What is the maximum number of nearest neighbours of a particle in a hexagonal close-packed (hcp) structure?",
+     "o": [
+      "8",
+      "6",
+      "12",
+      "4"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "The coordination number is the number of nearest particles that touch a given particle.",
+      "formula": "",
+      "steps": [
+       "In its own layer a sphere touches 6 others.",
+       "It also touches 3 spheres in the layer above and 3 in the layer below.",
+       "Total $=6+3+3=12$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (E)",
+     "q": "What is the coordination number of silver in its crystal?",
+     "o": [
+      "4",
+      "12",
+      "6",
+      "8"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "First recall the unit cell of the metal, then its coordination number. fcc (ccp) and hcp are close packed, with coordination number 12.",
+      "formula": "",
+      "steps": [
+       "Silver, like copper and gold, crystallises in the fcc (ccp) structure.",
+       "In fcc each atom touches 12 nearest atoms, so the coordination number is 12."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "Which of the following metals has simple cubic structure?",
+     "o": [
+      "Magnesium",
+      "Polonium",
+      "Calcium",
+      "Potassium"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "The coordination number is the number of nearest particles touching a given particle: simple cubic 6, bcc 8, fcc and hcp 12.",
+      "formula": "",
+      "steps": [
+       "Polonium (α-Po) is the only element that crystallises in a simple cubic lattice.",
+       "K is bcc, Ca is fcc and Mg is hcp."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (M)",
+     "q": "What is the coordination number of a particle in simple cubic close packed structure?",
+     "o": [
+      "8",
+      "4",
+      "6",
+      "12"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "The coordination number is the number of nearest particles touching a given particle: simple cubic 6, bcc 8, fcc and hcp 12.",
+      "formula": "",
+      "steps": [
+       "In a simple cubic arrangement each particle touches 4 neighbours in its own layer, 1 above and 1 below.",
+       "Coordination number $= 4+1+1 = 6$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (E)",
+     "q": "How many distinct types of unit cell exist for the triclinic system?",
+     "o": [
+      "2",
+      "3",
+      "4",
+      "1"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "There are 7 crystal systems. Allowing extra particles at the body centre, face centres or base centres gives 14 Bravais lattices in all.",
+      "formula": "",
+      "steps": [
+       "The triclinic system is the least symmetrical: $a\\neq b\\neq c$ and $\\alpha\\neq\\beta\\neq\\gamma$.",
+       "It has only the simple (primitive) unit cell, so the number is 1."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (E)",
+     "q": "Which type of unit cell is common to all seven crystal systems?",
+     "o": [
+      "Simple (primitive)",
+      "Body-centred",
+      "Base-centred",
+      "Face-centred"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "There are 7 crystal systems. Allowing extra particles at the body centre, face centres or base centres gives 14 Bravais lattices in all.",
+      "formula": "",
+      "steps": [
+       "Every crystal system must have a unit cell with particles at least at the corners.",
+       "A cell with particles only at the corners is the simple or primitive cell, so all seven systems have it."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (E)",
+     "q": "What is the total number of particles in a base-centred unit cell?",
+     "o": [
+      "2",
+      "3",
+      "1",
+      "4"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A particle at a corner is shared by 8 cells (counts 1/8), on a face by 2 cells (counts 1/2), at the body centre by only 1 cell (counts 1).",
+      "formula": "$n=8\\times\\dfrac18+2\\times\\dfrac12$",
+      "steps": [
+       "Corners: $8\\times\\dfrac18=1$ particle.",
+       "A base-centred cell also has particles at the centres of only two opposite faces: $2\\times\\dfrac12=1$ particle.",
+       "Total $=1+1=2$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (M)",
+     "q": "What is total number of crystal systems associated with 14 Bravais lattices?",
+     "o": [
+      "7",
+      "3",
+      "1",
+      "14"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "There are 7 crystal systems. Allowing extra particles at the body centre, face centres or base centres gives 14 Bravais lattices in all.",
+      "formula": "",
+      "steps": [
+       "The 14 Bravais lattices belong to 7 crystal systems: cubic, tetragonal, orthorhombic, monoclinic, triclinic, hexagonal and rhombohedral."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The number of atoms per unit cell of a face-centred cubic (fcc) lattice is",
+     "o": [
+      "2",
+      "1",
+      "4",
+      "6"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A particle at a corner is shared by 8 cells (counts 1/8), on a face by 2 cells (counts 1/2), at the body centre by only 1 cell (counts 1).",
+      "formula": "",
+      "steps": [
+       "Corners: $8\\times\\frac18 = 1$; face centres: $6\\times\\frac12 = 3$.",
+       "Total $= 4$."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "radius",
+   "title": "Edge Length, Radius, Density & Number of Atoms",
+   "notes": "<h4>Where do the spheres touch?</h4><ul><li><b>Simple cubic:</b> along the edge, so $a=2r$.</li><li><b>bcc:</b> along the body diagonal, whose length is $\\sqrt3a$. It holds $r+2r+r=4r$, so $\\sqrt3a=4r$.</li><li><b>fcc:</b> along the face diagonal, whose length is $\\sqrt2a$. It holds $4r$, so $\\sqrt2a=4r$.</li></ul><h4>Density in one line</h4><p>A cell holds $n$ particles, each of mass $M/N_A$, in a volume $a^3$. Divide mass by volume and you get $\\rho=\\dfrac{nM}{a^3N_A}$. Many CET questions give you $\\rho a^3$ or $a^3N_A$ directly, so do not calculate them again.</p>",
+   "formulas": [
+    [
+     "Simple cubic",
+     "a=2r"
+    ],
+    [
+     "bcc",
+     "r=\\dfrac{\\sqrt3}{4}a=0.433a"
+    ],
+    [
+     "fcc",
+     "r=\\dfrac{a}{2\\sqrt2}=0.3535a"
+    ],
+    [
+     "Density",
+     "\\rho=\\dfrac{nM}{a^3N_A}"
+    ],
+    [
+     "Unit cells in mass x",
+     "\\dfrac{x}{\\rho a^3}"
+    ],
+    [
+     "Atoms in mass x",
+     "\\dfrac{x\\,n}{\\rho a^3}=\\dfrac{x\\,N_A}{M}"
+    ]
+   ],
+   "method": [
+    "Write the type of cell and its n (1, 2 or 4).",
+    "Convert the edge to cm if density is in g cm⁻³: $1\\ \\text{pm}=10^{-10}\\ \\text{cm}$, $1\\ \\text{Å}=10^{-8}\\ \\text{cm}$.",
+    "Write the formula with the unknown alone on the left side.",
+    "Put in the values, handle the powers of 10 separately, and check the unit."
+   ],
+   "tip": "For fcc use $r=0.3535a$, for bcc $r=0.433a$. Two multiplications save a minute each.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "Which relation between the radius r of a particle and the edge length a is correct for a bcc unit cell?",
+     "o": [
+      "$r=\\dfrac{\\sqrt3}{2}a$",
+      "$r=\\dfrac{a}{2\\sqrt2}$",
+      "$r=\\dfrac{a}{2}$",
+      "$r=\\dfrac{\\sqrt3}{4}a$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "In a unit cell the nearest particles touch each other. Find the line along which they touch, write its length in terms of $r$, and link it to the edge $a$ with Pythagoras.",
+      "formula": "$\\text{Body diagonal}=\\sqrt3a=4r$",
+      "steps": [
+       "In bcc the corner particles touch the particle at the body centre, along the body diagonal.",
+       "By Pythagoras the face diagonal is $\\sqrt{a^2+a^2}=\\sqrt2a$, and the body diagonal is $\\sqrt{(\\sqrt2a)^2+a^2}=\\sqrt3a$.",
+       "The diagonal holds radius + diameter + radius $=r+2r+r=4r$.",
+       "So $4r=\\sqrt3a$, which gives $r=\\dfrac{\\sqrt3}{4}a$."
+      ],
+      "trap": "$a/(2\\sqrt2)$ belongs to fcc and $a/2$ to simple cubic."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "A metal forms an fcc unit cell of edge length 200 pm. Calculate the radius of its atom.",
+     "o": [
+      "$70.7\\ \\text{pm}$",
+      "$141\\ \\text{pm}$",
+      "$100\\ \\text{pm}$",
+      "$86.6\\ \\text{pm}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "In a unit cell the nearest particles touch each other. Find the line along which they touch, write its length in terms of $r$, and link it to the edge $a$ with Pythagoras.",
+      "formula": "$r=\\dfrac{a}{2\\sqrt2}=0.3535a$",
+      "steps": [
+       "The cell is fcc, so the particles touch along the face diagonal.",
+       "So use $r=\\dfrac{a}{2\\sqrt2}=0.3535a$ with $a=200$ pm.",
+       "$r=0.3536\\times200=70.71$ pm"
+      ],
+      "trap": "Each cubic cell has its own relation. Using the bcc relation for fcc (or the reverse) gives one of the wrong options."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (E)",
+     "q": "Copper crystallises in an fcc structure with edge length 361 pm. What is the radius of a copper atom?",
+     "o": [
+      "$255\\ \\text{pm}$",
+      "$156\\ \\text{pm}$",
+      "$180\\ \\text{pm}$",
+      "$128\\ \\text{pm}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "In a unit cell the nearest particles touch each other. Find the line along which they touch, write its length in terms of $r$, and link it to the edge $a$ with Pythagoras.",
+      "formula": "$r=\\dfrac{a}{2\\sqrt2}=0.3535a$",
+      "steps": [
+       "The cell is fcc, so the particles touch along the face diagonal.",
+       "So use $r=\\dfrac{a}{2\\sqrt2}=0.3535a$ with $a=361$ pm.",
+       "$r=0.3536\\times361=127.6$ pm"
+      ],
+      "trap": "Each cubic cell has its own relation. Using the bcc relation for fcc (or the reverse) gives one of the wrong options."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (M)",
+     "q": "Gold crystallises in an fcc lattice with edge length 408 pm. Calculate the atomic radius of gold.",
+     "o": [
+      "$288\\ \\text{pm}$",
+      "$144\\ \\text{pm}$",
+      "$204\\ \\text{pm}$",
+      "$177\\ \\text{pm}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "In a unit cell the nearest particles touch each other. Find the line along which they touch, write its length in terms of $r$, and link it to the edge $a$ with Pythagoras.",
+      "formula": "$r=\\dfrac{a}{2\\sqrt2}=0.3535a$",
+      "steps": [
+       "The cell is fcc, so the particles touch along the face diagonal.",
+       "So use $r=\\dfrac{a}{2\\sqrt2}=0.3535a$ with $a=408$ pm.",
+       "$r=0.3536\\times408=144.2$ pm"
+      ],
+      "trap": "Each cubic cell has its own relation. Using the bcc relation for fcc (or the reverse) gives one of the wrong options."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "Calculate the density of a compound of molar mass 58.5 g mol⁻¹ that forms an fcc unit cell of edge length 564 pm. ($N_A=6.022\\times10^{23}$)",
+     "o": [
+      "$2.17\\ \\text{g cm}^{-3}$",
+      "$4.33\\ \\text{g cm}^{-3}$",
+      "$1.08\\ \\text{g cm}^{-3}$",
+      "$0.541\\ \\text{g cm}^{-3}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Density of the crystal = density of one unit cell = (mass of the particles in one cell) ÷ (volume of one cell). The mass of one particle is $M/N_A$.",
+      "formula": "$\\rho=\\dfrac{nM}{a^3N_A}$",
+      "steps": [
+       "fcc unit cell, so $n=4$.",
+       "Edge in cm: $a=564\\ \\text{pm}=5.64\\times10^{-8}$ cm, so $a^3=1.79\\times10^{-22}\\ \\text{cm}^3$.",
+       "$\\rho=\\dfrac{4\\times58.5}{(1.79\\times10^{-22})(6.022\\times10^{23})}$",
+       "$\\rho=2.17\\ \\text{g cm}^{-3}$"
+      ],
+      "trap": "The usual slip is a wrong n: simple cubic 1, bcc 2, fcc 4."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "A metal of density 10 g cm⁻³ forms an fcc structure with edge length 400 pm. Its molar mass is",
+     "o": [
+      "$96.4\\ \\text{g mol}^{-1}$",
+      "$48.2\\ \\text{g mol}^{-1}$",
+      "$193\\ \\text{g mol}^{-1}$",
+      "$385\\ \\text{g mol}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Density of the crystal = density of one unit cell = (mass of the particles in one cell) ÷ (volume of one cell). The mass of one particle is $M/N_A$.",
+      "formula": "$M=\\dfrac{\\rho\\,a^3N_A}{n}$",
+      "steps": [
+       "fcc unit cell, so $n=4$.",
+       "Edge in cm: $a=400\\ \\text{pm}=4\\times10^{-8}$ cm, so $a^3=6.4\\times10^{-23}\\ \\text{cm}^3$.",
+       "Rearrange $\\rho=\\dfrac{nM}{a^3N_A}$ to get $M=\\dfrac{\\rho\\,a^3N_A}{n}$",
+       "$M=\\dfrac{10\\times(6.4\\times10^{-23})(6.022\\times10^{23})}{4}=96.4\\ \\text{g mol}^{-1}$"
+      ],
+      "trap": "The usual slip is a wrong n: simple cubic 1, bcc 2, fcc 4."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (M)",
+     "q": "An element forms an fcc unit cell of edge length $3.608\\times10^{-8}$ cm. If its density is 8.92 g cm⁻³, calculate its atomic mass.",
+     "o": [
+      "$63.1\\ \\text{g mol}^{-1}$",
+      "$31.5\\ \\text{g mol}^{-1}$",
+      "$252\\ \\text{g mol}^{-1}$",
+      "$126\\ \\text{g mol}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Density of the crystal = density of one unit cell = (mass of the particles in one cell) ÷ (volume of one cell). The mass of one particle is $M/N_A$.",
+      "formula": "$M=\\dfrac{\\rho\\,a^3N_A}{n}$",
+      "steps": [
+       "fcc unit cell, so $n=4$.",
+       "Edge in cm: $a=360.8\\ \\text{pm}=3.61\\times10^{-8}$ cm, so $a^3=4.7\\times10^{-23}\\ \\text{cm}^3$.",
+       "Rearrange $\\rho=\\dfrac{nM}{a^3N_A}$ to get $M=\\dfrac{\\rho\\,a^3N_A}{n}$",
+       "$M=\\dfrac{8.92\\times(4.7\\times10^{-23})(6.022\\times10^{23})}{4}=63.1\\ \\text{g mol}^{-1}$"
+      ],
+      "trap": "The usual slip is a wrong n: simple cubic 1, bcc 2, fcc 4."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (M)",
+     "q": "An element of molar mass 225 g mol⁻¹ forms a bcc structure. If $a^3N_A=75\\ \\text{cm}^3\\,\\text{mol}^{-1}$, its density is",
+     "o": [
+      "$9\\ \\text{g cm}^{-3}$",
+      "$6\\ \\text{g cm}^{-3}$",
+      "$3\\ \\text{g cm}^{-3}$",
+      "$12\\ \\text{g cm}^{-3}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Density of the crystal = density of one unit cell = (mass of the particles in one cell) ÷ (volume of one cell). The mass of one particle is $M/N_A$.",
+      "formula": "$\\rho=\\dfrac{nM}{a^3N_A}$",
+      "steps": [
+       "bcc unit cell, so $n=2$.",
+       "The question already gives $a^3N_A=75\\ \\text{cm}^3\\,\\text{mol}^{-1}$, so use it directly.",
+       "$\\rho=\\dfrac{2\\times225}{75}$",
+       "$\\rho=6\\ \\text{g cm}^{-3}$"
+      ],
+      "trap": "The usual slip is a wrong n: simple cubic 1, bcc 2, fcc 4."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (E)",
+     "q": "An element of molar mass 120 g mol⁻¹ and density 6.25 g cm⁻³ has edge length 400 pm. Identify the type of its cubic unit cell.",
+     "o": [
+      "hcp",
+      "simple cubic",
+      "fcc",
+      "bcc"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "The number of particles n found from the density formula tells the type of cubic cell: 1 = simple cubic, 2 = bcc, 4 = fcc.",
+      "formula": "$n=\\dfrac{\\rho\\,a^3N_A}{M}$",
+      "steps": [
+       "Edge in cm: $a=400\\ \\text{pm}=4\\times10^{-8}$ cm, so $a^3=6.4\\times10^{-23}\\ \\text{cm}^3$.",
+       "$n=\\dfrac{6.25\\times(6.4\\times10^{-23})(6.022\\times10^{23})}{120}=2.01\\approx2$",
+       "Two particles per cell means body-centred cubic (bcc)."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E)",
+     "q": "How many unit cells are present in 0.5 g of a metal if $\\rho\\times a^3=6.65\\times10^{-23}$ g?",
+     "o": [
+      "$7.52\\times10^{21}$",
+      "$3.01\\times10^{22}$",
+      "$7.52\\times10^{22}$",
+      "$1.5\\times10^{22}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Mass of one unit cell $=\\rho a^3$. So number of unit cells = given mass ÷ $\\rho a^3$, and number of atoms = $n$ × number of unit cells.",
+      "formula": "$\\text{Unit cells}=\\dfrac{x}{\\rho a^3},\\quad\\text{atoms}=\\dfrac{x\\,n}{\\rho a^3}$",
+      "steps": [
+       "Mass of one unit cell $=\\rho a^3=6.65\\times10^{-23}$ g (given).",
+       "Number of unit cells $=\\dfrac{0.5}{6.65\\times10^{-23}}=7.52\\times10^{21}$"
+      ],
+      "trap": "Read whether the question asks for unit cells or atoms. For atoms you must multiply by n."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M)",
+     "q": "Calculate the number of atoms in 1 g of a metal with a simple cubic structure. ($\\rho a^3=66.5\\times10^{-24}$ g)",
+     "o": [
+      "$1.5\\times10^{22}$",
+      "$1.5\\times10^{23}$",
+      "$3.01\\times10^{22}$",
+      "$6.02\\times10^{22}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Mass of one unit cell $=\\rho a^3$. So number of unit cells = given mass ÷ $\\rho a^3$, and number of atoms = $n$ × number of unit cells.",
+      "formula": "$\\text{Unit cells}=\\dfrac{x}{\\rho a^3},\\quad\\text{atoms}=\\dfrac{x\\,n}{\\rho a^3}$",
+      "steps": [
+       "Mass of one unit cell $=\\rho a^3=6.65\\times10^{-23}$ g (given).",
+       "Number of unit cells $=\\dfrac{1}{6.65\\times10^{-23}}=1.5\\times10^{22}$",
+       "Each cell has $n=1$ atom, so atoms $=1\\times1.5\\times10^{22}=1.5\\times10^{22}$"
+      ],
+      "trap": "Read whether the question asks for unit cells or atoms. For atoms you must multiply by n."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (E)",
+     "q": "How many atoms are present in 1 g of a metal with a bcc structure if $\\rho a^3=6.6\\times10^{-22}$ g?",
+     "o": [
+      "$1.52\\times10^{22}$",
+      "$3.03\\times10^{21}$",
+      "$6.06\\times10^{21}$",
+      "$1.52\\times10^{21}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Mass of one unit cell $=\\rho a^3$. So number of unit cells = given mass ÷ $\\rho a^3$, and number of atoms = $n$ × number of unit cells.",
+      "formula": "$\\text{Unit cells}=\\dfrac{x}{\\rho a^3},\\quad\\text{atoms}=\\dfrac{x\\,n}{\\rho a^3}$",
+      "steps": [
+       "Mass of one unit cell $=\\rho a^3=6.6\\times10^{-22}$ g (given).",
+       "Number of unit cells $=\\dfrac{1}{6.6\\times10^{-22}}=1.52\\times10^{21}$",
+       "Each cell has $n=2$ atoms, so atoms $=2\\times1.52\\times10^{21}=3.03\\times10^{21}$"
+      ],
+      "trap": "Read whether the question asks for unit cells or atoms. For atoms you must multiply by n."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "Calculate the number of atoms in 90 g of a bcc metal. ($\\rho a^3=1.8\\times10^{-22}$ g)",
+     "o": [
+      "$5\\times10^{23}$",
+      "$10^{24}$",
+      "$5\\times10^{24}$",
+      "$2\\times10^{24}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Mass of one unit cell $=\\rho a^3$. So number of unit cells = given mass ÷ $\\rho a^3$, and number of atoms = $n$ × number of unit cells.",
+      "formula": "$\\text{Unit cells}=\\dfrac{x}{\\rho a^3},\\quad\\text{atoms}=\\dfrac{x\\,n}{\\rho a^3}$",
+      "steps": [
+       "Mass of one unit cell $=\\rho a^3=1.8\\times10^{-22}$ g (given).",
+       "Number of unit cells $=\\dfrac{90}{1.8\\times10^{-22}}=5\\times10^{23}$",
+       "Each cell has $n=2$ atoms, so atoms $=2\\times5\\times10^{23}=10^{24}$"
+      ],
+      "trap": "Read whether the question asks for unit cells or atoms. For atoms you must multiply by n."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (E)",
+     "q": "Number of atoms in 1.625 g of a metal with bcc structure is ($\\rho a^3=3.25\\times10^{-22}$ g)",
+     "o": [
+      "$10^{22}$",
+      "$5\\times10^{21}$",
+      "$2\\times10^{22}$",
+      "$5\\times10^{22}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Mass of one unit cell $=\\rho a^3$. So number of unit cells = given mass ÷ $\\rho a^3$, and number of atoms = $n$ × number of unit cells.",
+      "formula": "$\\text{Unit cells}=\\dfrac{x}{\\rho a^3},\\quad\\text{atoms}=\\dfrac{x\\,n}{\\rho a^3}$",
+      "steps": [
+       "Mass of one unit cell $=\\rho a^3=3.25\\times10^{-22}$ g (given).",
+       "Number of unit cells $=\\dfrac{1.625}{3.25\\times10^{-22}}=5\\times10^{21}$",
+       "Each cell has $n=2$ atoms, so atoms $=2\\times5\\times10^{21}=10^{22}$"
+      ],
+      "trap": "Read whether the question asks for unit cells or atoms. For atoms you must multiply by n."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (E)",
+     "q": "How many unit cells are present in 100 g of an element of density 9.0 g cm⁻³ if the volume of its unit cell is $4.445\\times10^{-23}\\ \\text{cm}^3$?",
+     "o": [
+      "$2.25\\times10^{24}$",
+      "$5\\times10^{23}$",
+      "$2.5\\times10^{23}$",
+      "$10^{24}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Mass of one unit cell $=\\rho a^3$. So number of unit cells = given mass ÷ $\\rho a^3$, and number of atoms = $n$ × number of unit cells.",
+      "formula": "$\\text{Unit cells}=\\dfrac{x}{\\rho a^3}$",
+      "steps": [
+       "Mass of one unit cell $=\\rho a^3=9.0\\times4.445\\times10^{-23}=4\\times10^{-22}$ g",
+       "Number of unit cells $=\\dfrac{100}{4\\times10^{-22}}=2.5\\times10^{23}$"
+      ],
+      "trap": "If the question asks only for unit cells, do not multiply by n, even when it mentions bcc."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M)",
+     "q": "Calculate the number of atoms in 0.6 g of a bcc element. (density 8.5 g cm⁻³, volume of unit cell $3.6\\times10^{-23}\\ \\text{cm}^3$)",
+     "o": [
+      "$3.92\\times10^{21}$",
+      "$7.84\\times10^{21}$",
+      "$1.96\\times10^{21}$",
+      "$1.67\\times10^{22}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Mass of one unit cell $=\\rho a^3$. So number of unit cells = given mass ÷ $\\rho a^3$, and number of atoms = $n$ × number of unit cells.",
+      "formula": "$\\text{Unit cells}=\\dfrac{x}{\\rho a^3}$",
+      "steps": [
+       "Mass of one unit cell $=\\rho a^3=8.5\\times3.6\\times10^{-23}=3.06\\times10^{-22}$ g",
+       "Number of unit cells $=\\dfrac{0.6}{3.06\\times10^{-22}}=1.96\\times10^{21}$",
+       "bcc has 2 atoms per cell: atoms $=2\\times1.96\\times10^{21}=3.92\\times10^{21}$"
+      ],
+      "trap": "Do not stop at the number of unit cells; multiply by 2 for bcc."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E)",
+     "q": "Calculate the number of unit cells in 18 g of a bcc metal of density 7.2 g cm⁻³ and unit cell volume $2.5\\times10^{-23}\\ \\text{cm}^3$.",
+     "o": [
+      "$2\\times10^{23}$",
+      "$10^{23}$",
+      "$4\\times10^{23}$",
+      "$7.2\\times10^{23}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Mass of one unit cell $=\\rho a^3$. So number of unit cells = given mass ÷ $\\rho a^3$, and number of atoms = $n$ × number of unit cells.",
+      "formula": "$\\text{Unit cells}=\\dfrac{x}{\\rho a^3}$",
+      "steps": [
+       "Mass of one unit cell $=\\rho a^3=7.2\\times2.5\\times10^{-23}=1.8\\times10^{-22}$ g",
+       "Number of unit cells $=\\dfrac{18}{1.8\\times10^{-22}}=10^{23}$"
+      ],
+      "trap": "If the question asks only for unit cells, do not multiply by n, even when it mentions bcc."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M)",
+     "q": "How many unit cells are present in 1 cm³ of a metal with simple cubic structure and edge length 500 pm?",
+     "o": [
+      "$3.2\\times10^{22}$",
+      "$1.6\\times10^{22}$",
+      "$8\\times10^{21}$",
+      "$4\\times10^{14}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Unit cells fill the crystal completely, so number of cells = total volume ÷ volume of one cell.",
+      "formula": "$N=\\dfrac{V}{a^3}$",
+      "steps": [
+       "$a=500\\ \\text{pm}=5\\times10^{-8}$ cm",
+       "$a^3=(5\\times10^{-8})^3=125\\times10^{-24}=1.25\\times10^{-22}\\ \\text{cm}^3$",
+       "$N=\\dfrac{1}{1.25\\times10^{-22}}=8\\times10^{21}$"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "What is the mass of 5 unit cells of sodium, which has a bcc structure? (molar mass 23 g mol⁻¹)",
+     "o": [
+      "$3.82\\times10^{-22}\\ \\text{g}$",
+      "$7.64\\times10^{-23}\\ \\text{g}$",
+      "$1.91\\times10^{-22}\\ \\text{g}$",
+      "$7.64\\times10^{-22}\\ \\text{g}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Mass of one atom is $M/N_A$. A bcc cell has 2 atoms.",
+      "formula": "$\\text{Mass}=\\text{number of atoms}\\times\\dfrac{M}{N_A}$",
+      "steps": [
+       "Atoms in 5 bcc cells $=5\\times2=10$",
+       "Mass of one Na atom $=\\dfrac{23}{6.022\\times10^{23}}=3.82\\times10^{-23}$ g",
+       "Mass of 10 atoms $=3.82\\times10^{-22}$ g"
+      ],
+      "trap": "Forgetting the 2 atoms per bcc cell gives half the answer."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (E)",
+     "q": "An element with a bcc structure has edge length 287 pm. Its atomic radius is",
+     "o": [
+      "$166\\ \\text{pm}$",
+      "$101\\ \\text{pm}$",
+      "$124\\ \\text{pm}$",
+      "$144\\ \\text{pm}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "In a unit cell the nearest particles touch each other. Find the line along which they touch, write its length in terms of $r$, and link it to the edge $a$ with Pythagoras.",
+      "formula": "$r=\\dfrac{\\sqrt3}{4}a=0.433a$",
+      "steps": [
+       "The cell is bcc, so the particles touch along the body diagonal.",
+       "So use $r=\\dfrac{\\sqrt3}{4}a=0.433a$ with $a=287$ pm.",
+       "$r=0.433\\times287=124.3$ pm"
+      ],
+      "trap": "Each cubic cell has its own relation. Using the bcc relation for fcc (or the reverse) gives one of the wrong options."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 02 May (E)",
+     "q": "A metal crystallises in a simple cubic structure with edge length 380 pm. Its atomic radius is",
+     "o": [
+      "$190\\ \\text{pm}$",
+      "$380\\ \\text{pm}$",
+      "$134\\ \\text{pm}$",
+      "$165\\ \\text{pm}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "In a unit cell the nearest particles touch each other. Find the line along which they touch, write its length in terms of $r$, and link it to the edge $a$ with Pythagoras.",
+      "formula": "$r=\\dfrac a2$",
+      "steps": [
+       "The cell is simple cubic, so the particles touch along the edge.",
+       "So use $r=\\dfrac a2$ with $a=380$ pm.",
+       "$r=0.5\\times380=190$ pm"
+      ],
+      "trap": "Each cubic cell has its own relation. Using the bcc relation for fcc (or the reverse) gives one of the wrong options."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (M)",
+     "q": "Metallic silver has an fcc structure. If the radius of a silver atom is 144 pm, the edge length of the unit cell is",
+     "o": [
+      "$333\\ \\text{pm}$",
+      "$288\\ \\text{pm}$",
+      "$407\\ \\text{pm}$",
+      "$204\\ \\text{pm}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "In a unit cell the nearest particles touch each other. Find the line along which they touch, write its length in terms of $r$, and link it to the edge $a$ with Pythagoras.",
+      "formula": "$a=2\\sqrt2\\,r$",
+      "steps": [
+       "In fcc the particles touch along the face diagonal: $r=\\dfrac{a}{2\\sqrt2}=0.3535a$",
+       "Turn it round to get the edge: $a=2\\sqrt2\\,r$",
+       "$a=2.828\\times144=407.3$ pm"
+      ],
+      "trap": "$a=2r$ is true only for a simple cubic cell."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 02 May (M)",
+     "q": "An fcc metal has atomic radius 139 pm. Calculate the edge length of its unit cell.",
+     "o": [
+      "$197\\ \\text{pm}$",
+      "$393\\ \\text{pm}$",
+      "$321\\ \\text{pm}$",
+      "$278\\ \\text{pm}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "In a unit cell the nearest particles touch each other. Find the line along which they touch, write its length in terms of $r$, and link it to the edge $a$ with Pythagoras.",
+      "formula": "$a=2\\sqrt2\\,r$",
+      "steps": [
+       "In fcc the particles touch along the face diagonal: $r=\\dfrac{a}{2\\sqrt2}=0.3535a$",
+       "Turn it round to get the edge: $a=2\\sqrt2\\,r$",
+       "$a=2.828\\times139=393.2$ pm"
+      ],
+      "trap": "$a=2r$ is true only for a simple cubic cell."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (E)",
+     "q": "A metal has a bcc structure with edge length $4\\times10^{-8}$ cm and density 10 g cm⁻³. What is its molar mass?",
+     "o": [
+      "$193\\ \\text{g mol}^{-1}$",
+      "$385\\ \\text{g mol}^{-1}$",
+      "$289\\ \\text{g mol}^{-1}$",
+      "$96.4\\ \\text{g mol}^{-1}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Density of the crystal = density of one unit cell = (mass of the particles in one cell) ÷ (volume of one cell). The mass of one particle is $M/N_A$.",
+      "formula": "$M=\\dfrac{\\rho\\,a^3N_A}{n}$",
+      "steps": [
+       "bcc unit cell, so $n=2$.",
+       "Edge in cm: $a=400\\ \\text{pm}=4\\times10^{-8}$ cm, so $a^3=6.4\\times10^{-23}\\ \\text{cm}^3$.",
+       "Rearrange $\\rho=\\dfrac{nM}{a^3N_A}$ to get $M=\\dfrac{\\rho\\,a^3N_A}{n}$",
+       "$M=\\dfrac{10\\times(6.4\\times10^{-23})(6.022\\times10^{23})}{2}=193\\ \\text{g mol}^{-1}$"
+      ],
+      "trap": "The usual slip is a wrong n: simple cubic 1, bcc 2, fcc 4."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (E)",
+     "q": "A metal of molar mass 197 g mol⁻¹ forms an fcc unit cell with $a^3N_A=40\\ \\text{cm}^3\\,\\text{mol}^{-1}$. Calculate its density.",
+     "o": [
+      "$4.92\\ \\text{g cm}^{-3}$",
+      "$19.7\\ \\text{g cm}^{-3}$",
+      "$9.85\\ \\text{g cm}^{-3}$",
+      "$39.4\\ \\text{g cm}^{-3}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Density of the crystal = density of one unit cell = (mass of the particles in one cell) ÷ (volume of one cell). The mass of one particle is $M/N_A$.",
+      "formula": "$\\rho=\\dfrac{nM}{a^3N_A}$",
+      "steps": [
+       "fcc unit cell, so $n=4$.",
+       "The question already gives $a^3N_A=40\\ \\text{cm}^3\\,\\text{mol}^{-1}$, so use it directly.",
+       "$\\rho=\\dfrac{4\\times197}{40}$",
+       "$\\rho=19.7\\ \\text{g cm}^{-3}$"
+      ],
+      "trap": "The usual slip is a wrong n: simple cubic 1, bcc 2, fcc 4."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 09 May (E)",
+     "q": "An element with a bcc structure has density 5.6 g cm⁻³ and $a^3N_A=75\\ \\text{cm}^3\\,\\text{mol}^{-1}$. Its molar mass is",
+     "o": [
+      "$105\\ \\text{g mol}^{-1}$",
+      "$315\\ \\text{g mol}^{-1}$",
+      "$210\\ \\text{g mol}^{-1}$",
+      "$420\\ \\text{g mol}^{-1}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Density of the crystal = density of one unit cell = (mass of the particles in one cell) ÷ (volume of one cell). The mass of one particle is $M/N_A$.",
+      "formula": "$M=\\dfrac{\\rho\\,a^3N_A}{n}$",
+      "steps": [
+       "bcc unit cell, so $n=2$.",
+       "The question already gives $a^3N_A=75\\ \\text{cm}^3\\,\\text{mol}^{-1}$, so use it directly.",
+       "Rearrange $\\rho=\\dfrac{nM}{a^3N_A}$ to get $M=\\dfrac{\\rho\\,a^3N_A}{n}$",
+       "$M=\\dfrac{5.6\\times75}{2}=210\\ \\text{g mol}^{-1}$"
+      ],
+      "trap": "The usual slip is a wrong n: simple cubic 1, bcc 2, fcc 4."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 10 May (M)",
+     "q": "Calculate the volume of a bcc unit cell of an element with molar mass 92 g mol⁻¹. ($\\rho N_A=5.0\\times10^{24}\\ \\text{g cm}^{-3}\\,\\text{mol}^{-1}$)",
+     "o": [
+      "$5.52\\times10^{-23}\\ \\text{cm}^3$",
+      "$1.84\\times10^{-23}\\ \\text{cm}^3$",
+      "$7.36\\times10^{-23}\\ \\text{cm}^3$",
+      "$3.68\\times10^{-23}\\ \\text{cm}^3$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Density of the crystal = density of one unit cell = (mass of the particles in one cell) ÷ (volume of one cell). The mass of one particle is $M/N_A$.",
+      "formula": "$a^3=\\dfrac{nM}{\\rho N_A}$",
+      "steps": [
+       "bcc unit cell, so $n=2$.",
+       "$\\rho N_A=5\\times10^{24}\\ \\text{g cm}^{-3}\\,\\text{mol}^{-1}$ is given.",
+       "$a^3=\\dfrac{2\\times92}{5\\times10^{24}}=3.68\\times10^{-23}\\ \\text{cm}^3$"
+      ],
+      "trap": "The usual slip is a wrong n: simple cubic 1, bcc 2, fcc 4."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 03 May (E)",
+     "q": "An fcc metal has molar mass 63.5 g mol⁻¹ and $\\rho N_A=5.5\\times10^{24}\\ \\text{g cm}^{-3}\\,\\text{mol}^{-1}$. The volume of its unit cell is",
+     "o": [
+      "$4.62\\times10^{-23}\\ \\text{cm}^3$",
+      "$9.24\\times10^{-23}\\ \\text{cm}^3$",
+      "$2.31\\times10^{-23}\\ \\text{cm}^3$",
+      "$1.15\\times10^{-23}\\ \\text{cm}^3$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Density of the crystal = density of one unit cell = (mass of the particles in one cell) ÷ (volume of one cell). The mass of one particle is $M/N_A$.",
+      "formula": "$a^3=\\dfrac{nM}{\\rho N_A}$",
+      "steps": [
+       "fcc unit cell, so $n=4$.",
+       "$\\rho N_A=5.5\\times10^{24}\\ \\text{g cm}^{-3}\\,\\text{mol}^{-1}$ is given.",
+       "$a^3=\\dfrac{4\\times63.5}{5.5\\times10^{24}}=4.62\\times10^{-23}\\ \\text{cm}^3$"
+      ],
+      "trap": "The usual slip is a wrong n: simple cubic 1, bcc 2, fcc 4."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (E)",
+     "q": "An element of molar mass 149 g mol⁻¹ and density 4 g cm⁻³ has edge length 5 Å. Its crystal structure is",
+     "o": [
+      "hcp",
+      "fcc",
+      "bcc",
+      "simple cubic"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "The number of particles n found from the density formula tells the type of cubic cell: 1 = simple cubic, 2 = bcc, 4 = fcc.",
+      "formula": "$n=\\dfrac{\\rho\\,a^3N_A}{M}$",
+      "steps": [
+       "Edge in cm: $a=500\\ \\text{pm}=5\\times10^{-8}$ cm, so $a^3=1.25\\times10^{-22}\\ \\text{cm}^3$.",
+       "$n=\\dfrac{4\\times(1.25\\times10^{-22})(6.022\\times10^{23})}{149}=2.02\\approx2$",
+       "Two particles per cell means body-centred cubic (bcc)."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 16 May (E)",
+     "q": "Calculate the number of unit cells in 0.4 g of a metal if (density × volume of unit cell) is $1.2\\times10^{-22}$ g.",
+     "o": [
+      "$3.33\\times10^{22}$",
+      "$6.67\\times10^{21}$",
+      "$1.33\\times10^{22}$",
+      "$3.33\\times10^{21}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Mass of one unit cell $=\\rho a^3$. So number of unit cells = given mass ÷ $\\rho a^3$, and number of atoms = $n$ × number of unit cells.",
+      "formula": "$\\text{Unit cells}=\\dfrac{x}{\\rho a^3},\\quad\\text{atoms}=\\dfrac{x\\,n}{\\rho a^3}$",
+      "steps": [
+       "Mass of one unit cell $=\\rho a^3=1.2\\times10^{-22}$ g (given).",
+       "Number of unit cells $=\\dfrac{0.4}{1.2\\times10^{-22}}=3.33\\times10^{21}$"
+      ],
+      "trap": "Read whether the question asks for unit cells or atoms. For atoms you must multiply by n."
+     }
+    },
+    {
+     "tag": "MHT-CET 2023 · 14 May (E)",
+     "q": "An element with a bcc structure has atomic radius 227 pm. Its edge length is",
+     "o": [
+      "$393\\ \\text{pm}$",
+      "$454\\ \\text{pm}$",
+      "$642\\ \\text{pm}$",
+      "$524\\ \\text{pm}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "In a unit cell the nearest particles touch each other. Find the line along which they touch, write its length in terms of $r$, and link it to the edge $a$ with Pythagoras.",
+      "formula": "$a=\\dfrac{4r}{\\sqrt3}$",
+      "steps": [
+       "In bcc the particles touch along the body diagonal: $r=\\dfrac{\\sqrt3}{4}a=0.433a$",
+       "Turn it round to get the edge: $a=\\dfrac{4r}{\\sqrt3}$",
+       "$a=2.309\\times227=524.2$ pm"
+      ],
+      "trap": "$a=2r$ is true only for a simple cubic cell."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "For an fcc unit cell of edge length $a$, the atomic radius $r$ is",
+     "o": [
+      "$\\dfrac{\\sqrt3\\,a}{4}$",
+      "$\\dfrac{a}{2}$",
+      "$\\dfrac{a}{2\\sqrt2}$",
+      "$\\dfrac{a}{\\sqrt2}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "In a unit cell the nearest particles touch each other. Find the line along which they touch, write its length in terms of $r$, and link it to the edge $a$ with Pythagoras.",
+      "formula": "",
+      "steps": [
+       "In fcc, atoms touch along the face diagonal: $4r = \\sqrt2\\,a$.",
+       "$r = \\sqrt2 a/4 = a/(2\\sqrt2)$. ($\\sqrt3a/4$ is for bcc.)"
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "An element (molar mass 50 g mol<sup>−1</sup>) forms a bcc lattice with edge length 300 pm. Its density is about ($N_A = 6.022\\times10^{23}$)",
+     "o": [
+      "9.22 g cm<sup>−3</sup>",
+      "12.3 g cm<sup>−3</sup>",
+      "3.08 g cm<sup>−3</sup>",
+      "6.15 g cm<sup>−3</sup>"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Density of the crystal = density of one unit cell = (mass of the particles in one cell) ÷ (volume of one cell). The mass of one particle is $M/N_A$.",
+      "formula": "",
+      "steps": [
+       "$\\rho = \\dfrac{zM}{a^3N_A}$ with $z = 2$, $a = 3\\times10^{-8}$ cm, $a^3 = 2.7\\times10^{-23}$ cm<sup>3</sup>.",
+       "$\\rho = \\dfrac{2\\times50}{2.7\\times10^{-23}\\times6.022\\times10^{23}} = \\dfrac{100}{16.26} \\approx 6.15$ g cm<sup>−3</sup>."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "packing",
+   "title": "Packing Efficiency, Particle Volume & Void Volume",
+   "notes": "<p>Particles are spheres of volume $\\dfrac43\\pi r^3$. Put $r$ in terms of $a$ and you get the volume of the particles in terms of the cell volume. Divide by the cell volume and you get the <b>packing efficiency</b>.</p><table><tr><th>Cell</th><th>Volume of one particle</th><th>Total filled</th><th>Void</th></tr><tr><td>Simple cubic</td><td>$\\pi a^3/6$</td><td>52.36%</td><td>47.64%</td></tr><tr><td>bcc</td><td>$\\sqrt3\\pi a^3/16$</td><td>68%</td><td>32%</td></tr><tr><td>fcc</td><td>$\\sqrt2\\pi a^3/24$</td><td>74%</td><td>26%</td></tr></table>",
+   "formulas": [
+    [
+     "Packing efficiency",
+     "\\dfrac{n\\times\\frac43\\pi r^3}{a^3}\\times100"
+    ],
+    [
+     "Void volume",
+     "V_{\\text{void}}=a^3\\times(1-\\text{packing fraction})"
+    ],
+    [
+     "Simple / bcc / fcc void",
+     "47.64\\%\\ /\\ 32\\%\\ /\\ 26\\%"
+    ]
+   ],
+   "method": [
+    "Get the cell volume $a^3$ first (from the edge, or from the radius).",
+    "Multiply by the filled fraction for “occupied volume”, or by the void fraction for “empty volume”.",
+    "For the volume of <b>one</b> particle divide the occupied volume by n, or use $\\frac43\\pi r^3$."
+   ],
+   "tip": "Read the last words of the question: total volume, occupied volume, volume of one particle and void volume are four different answers.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "Calculate the void volume of a unit cell of polonium metal if the radius of a polonium atom is 190 pm.",
+     "o": [
+      "$1.43\\times10^{-23}\\ \\text{cm}^3$",
+      "$1.76\\times10^{-23}\\ \\text{cm}^3$",
+      "$2.87\\times10^{-23}\\ \\text{cm}^3$",
+      "$2.61\\times10^{-23}\\ \\text{cm}^3$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Particles are spheres, so they cannot fill the whole cell. Filled part: simple cubic 52.36%, bcc 68%, fcc/hcp 74%. The empty rest is the void volume.",
+      "formula": "$V_{\\text{void}}=0.4764\\,a^3$",
+      "steps": [
+       "For simple cubic, $a=2r=380$ pm",
+       "Volume of the unit cell $=a^3=(3.8\\times10^{-8})^3=5.49\\times10^{-23}\\ \\text{cm}^3$",
+       "In simple cubic the particles fill 52.36% of the cell, so 47.64% is empty.",
+       "Void volume $=0.4764\\times5.49\\times10^{-23}=2.61\\times10^{-23}\\ \\text{cm}^3$"
+      ],
+      "trap": "The first big wrong option is the occupied volume. The question asks for the empty part."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "The radius of an atom of an fcc metal is 127.3 pm. Calculate the void volume of its unit cell.",
+     "o": [
+      "$3.45\\times10^{-23}\\ \\text{cm}^3$",
+      "$1.21\\times10^{-23}\\ \\text{cm}^3$",
+      "$2.22\\times10^{-23}\\ \\text{cm}^3$",
+      "$1.49\\times10^{-23}\\ \\text{cm}^3$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Particles are spheres, so they cannot fill the whole cell. Filled part: simple cubic 52.36%, bcc 68%, fcc/hcp 74%. The empty rest is the void volume.",
+      "formula": "$V_{\\text{void}}=0.26\\,a^3$",
+      "steps": [
+       "For fcc, $a=2\\sqrt2\\,r=360.1$ pm",
+       "Volume of the unit cell $=a^3=(3.601\\times10^{-8})^3=4.67\\times10^{-23}\\ \\text{cm}^3$",
+       "In fcc the particles fill 74% of the cell, so 26% is empty.",
+       "Void volume $=0.26\\times4.67\\times10^{-23}=1.21\\times10^{-23}\\ \\text{cm}^3$"
+      ],
+      "trap": "The first big wrong option is the occupied volume. The question asks for the empty part."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (E)",
+     "q": "Calculate the void volume in an fcc unit cell of edge length 390 pm.",
+     "o": [
+      "$2.83\\times10^{-23}\\ \\text{cm}^3$",
+      "$1.9\\times10^{-23}\\ \\text{cm}^3$",
+      "$1.54\\times10^{-23}\\ \\text{cm}^3$",
+      "$4.39\\times10^{-23}\\ \\text{cm}^3$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Particles are spheres, so they cannot fill the whole cell. Filled part: simple cubic 52.36%, bcc 68%, fcc/hcp 74%. The empty rest is the void volume.",
+      "formula": "$V_{\\text{void}}=0.26\\,a^3$",
+      "steps": [
+       "Volume of the unit cell $=a^3=(3.9\\times10^{-8})^3=5.93\\times10^{-23}\\ \\text{cm}^3$",
+       "In fcc the particles fill 74% of the cell, so 26% is empty.",
+       "Void volume $=0.26\\times5.93\\times10^{-23}=1.54\\times10^{-23}\\ \\text{cm}^3$"
+      ],
+      "trap": "The first big wrong option is the occupied volume. The question asks for the empty part."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M)",
+     "q": "The volume of an fcc unit cell is $6.4\\times10^{-23}\\ \\text{cm}^3$. Its void volume is",
+     "o": [
+      "$1.66\\times10^{-23}\\ \\text{cm}^3$",
+      "$2.05\\times10^{-23}\\ \\text{cm}^3$",
+      "$3.05\\times10^{-23}\\ \\text{cm}^3$",
+      "$4.74\\times10^{-23}\\ \\text{cm}^3$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Particles are spheres, so they cannot fill the whole cell. Filled part: simple cubic 52.36%, bcc 68%, fcc/hcp 74%. The empty rest is the void volume.",
+      "formula": "$V_{\\text{void}}=0.26\\,a^3$",
+      "steps": [
+       "Volume of the unit cell $=6.4\\times10^{-23}\\ \\text{cm}^3$ (given)",
+       "In fcc the particles fill 74% of the cell, so 26% is empty.",
+       "Void volume $=0.26\\times6.4\\times10^{-23}=1.66\\times10^{-23}\\ \\text{cm}^3$"
+      ],
+      "trap": "The first big wrong option is the occupied volume. The question asks for the empty part."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (E)",
+     "q": "A bcc unit cell has volume $8.0\\times10^{-23}\\ \\text{cm}^3$. The void volume in it is",
+     "o": [
+      "$2.56\\times10^{-23}\\ \\text{cm}^3$",
+      "$5.44\\times10^{-23}\\ \\text{cm}^3$",
+      "$3.81\\times10^{-23}\\ \\text{cm}^3$",
+      "$2.08\\times10^{-23}\\ \\text{cm}^3$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Particles are spheres, so they cannot fill the whole cell. Filled part: simple cubic 52.36%, bcc 68%, fcc/hcp 74%. The empty rest is the void volume.",
+      "formula": "$V_{\\text{void}}=0.32\\,a^3$",
+      "steps": [
+       "Volume of the unit cell $=8\\times10^{-23}\\ \\text{cm}^3$ (given)",
+       "In bcc the particles fill 68% of the cell, so 32% is empty.",
+       "Void volume $=0.32\\times8\\times10^{-23}=2.56\\times10^{-23}\\ \\text{cm}^3$"
+      ],
+      "trap": "The first big wrong option is the occupied volume. The question asks for the empty part."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (E)",
+     "q": "The void volume of a simple cubic unit cell is $2.0\\times10^{-23}\\ \\text{cm}^3$. The total volume of the unit cell is",
+     "o": [
+      "$9.53\\times10^{-24}\\ \\text{cm}^3$",
+      "$4.2\\times10^{-23}\\ \\text{cm}^3$",
+      "$3.82\\times10^{-23}\\ \\text{cm}^3$",
+      "$7.69\\times10^{-23}\\ \\text{cm}^3$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Particles are spheres, so they cannot fill the whole cell. Filled part: simple cubic 52.36%, bcc 68%, fcc/hcp 74%. The empty rest is the void volume.",
+      "formula": "$a^3=\\dfrac{V_{\\text{void}}}{\\text{void fraction}}$",
+      "steps": [
+       "simple cubic: void fraction is 0.4764.",
+       "$V_{\\text{void}}=0.4764\\,a^3$, so $a^3=\\dfrac{2\\times10^{-23}}{0.4764}$",
+       "$a^3=4.2\\times10^{-23}\\ \\text{cm}^3$"
+      ],
+      "trap": "Divide by the void fraction. The whole cell must be bigger than its empty part."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E)",
+     "q": "If the void volume of an fcc unit cell is $1.66\\times10^{-23}\\ \\text{cm}^3$, calculate the volume of the unit cell.",
+     "o": [
+      "$2.24\\times10^{-23}\\ \\text{cm}^3$",
+      "$6.38\\times10^{-23}\\ \\text{cm}^3$",
+      "$5.19\\times10^{-23}\\ \\text{cm}^3$",
+      "$4.32\\times10^{-24}\\ \\text{cm}^3$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Particles are spheres, so they cannot fill the whole cell. Filled part: simple cubic 52.36%, bcc 68%, fcc/hcp 74%. The empty rest is the void volume.",
+      "formula": "$a^3=\\dfrac{V_{\\text{void}}}{\\text{void fraction}}$",
+      "steps": [
+       "fcc: void fraction is 0.26.",
+       "$V_{\\text{void}}=0.26\\,a^3$, so $a^3=\\dfrac{1.66\\times10^{-23}}{0.26}$",
+       "$a^3=6.38\\times10^{-23}\\ \\text{cm}^3$"
+      ],
+      "trap": "Divide by the void fraction. The whole cell must be bigger than its empty part."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (M)",
+     "q": "Calculate the volume of one particle in an fcc unit cell if the radius of the particle is 100 pm.",
+     "o": [
+      "$8\\times10^{-24}\\ \\text{cm}^3$",
+      "$3.14\\times10^{-24}\\ \\text{cm}^3$",
+      "$1.68\\times10^{-23}\\ \\text{cm}^3$",
+      "$4.19\\times10^{-24}\\ \\text{cm}^3$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A particle is a sphere. Its volume depends only on its radius, not on the type of unit cell.",
+      "formula": "$V=\\dfrac43\\pi r^3$",
+      "steps": [
+       "$r=100\\ \\text{pm}=10^{-8}$ cm",
+       "$r^3=10^{-24}\\ \\text{cm}^3$",
+       "$V=\\dfrac43\\times3.142\\times10^{-24}=4.19\\times10^{-24}\\ \\text{cm}^3$"
+      ],
+      "trap": "The words “fcc” or “simple cubic” are extra here because the radius is already given."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M)",
+     "q": "The radius of a particle in a simple cubic structure is 190 pm. The volume of one particle is",
+     "o": [
+      "$2.87\\times10^{-23}\\ \\text{cm}^3$",
+      "$5.49\\times10^{-23}\\ \\text{cm}^3$",
+      "$2.15\\times10^{-23}\\ \\text{cm}^3$",
+      "$1.15\\times10^{-22}\\ \\text{cm}^3$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A particle is a sphere. Its volume depends only on its radius, not on the type of unit cell.",
+      "formula": "$V=\\dfrac43\\pi r^3$",
+      "steps": [
+       "$r=190\\ \\text{pm}=1.9\\times10^{-8}$ cm",
+       "$r^3=6.86\\times10^{-24}\\ \\text{cm}^3$",
+       "$V=\\dfrac43\\times3.142\\times6.86\\times10^{-24}=2.87\\times10^{-23}\\ \\text{cm}^3$"
+      ],
+      "trap": "The words “fcc” or “simple cubic” are extra here because the radius is already given."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E)",
+     "q": "Calculate the volume occupied by one particle in an fcc unit cell of edge length 200 pm.",
+     "o": [
+      "$8\\times10^{-24}\\ \\text{cm}^3$",
+      "$5.92\\times10^{-24}\\ \\text{cm}^3$",
+      "$4.19\\times10^{-24}\\ \\text{cm}^3$",
+      "$1.48\\times10^{-24}\\ \\text{cm}^3$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "In fcc $r=\\dfrac{a}{2\\sqrt2}$. Put it in the volume of a sphere.",
+      "formula": "$V=\\dfrac43\\pi r^3=\\dfrac{\\sqrt2\\pi a^3}{24}$",
+      "steps": [
+       "$a=200\\ \\text{pm}=2\\times10^{-8}$ cm, so $a^3=8\\times10^{-24}\\ \\text{cm}^3$",
+       "$V=\\dfrac{1.414\\times3.142}{24}\\times8\\times10^{-24}=0.185\\times8\\times10^{-24}$",
+       "$V=1.48\\times10^{-24}\\ \\text{cm}^3$"
+      ],
+      "trap": "$0.74a^3$ is the volume of all 4 particles together. Divide it by 4 for one particle."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "Calculate the volume of an fcc unit cell if the radius of the particle is 180 pm.",
+     "o": [
+      "$4.67\\times10^{-23}\\ \\text{cm}^3$",
+      "$7.18\\times10^{-23}\\ \\text{cm}^3$",
+      "$1.32\\times10^{-22}\\ \\text{cm}^3$",
+      "$9.77\\times10^{-23}\\ \\text{cm}^3$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "In a unit cell the nearest particles touch each other. Find the line along which they touch, write its length in terms of $r$, and link it to the edge $a$ with Pythagoras.",
+      "formula": "$a=2\\sqrt2\\,r,\\quad V=a^3$",
+      "steps": [
+       "$a=2.828\\times180=509.1$ pm $=5.091\\times10^{-8}$ cm",
+       "$V=a^3=(5.091\\times10^{-8})^3=1.32\\times10^{-22}\\ \\text{cm}^3$"
+      ],
+      "trap": "Using $a=2r$ (simple cubic) is the common slip."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 15 May (E)",
+     "q": "What is the volume of one particle in a bcc unit cell of edge a?",
+     "o": [
+      "$\\dfrac{\\sqrt3\\pi a^3}{16}$",
+      "$\\dfrac{\\sqrt2\\pi a^3}{24}$",
+      "$\\dfrac{\\sqrt3\\pi a^3}{8}$",
+      "$\\dfrac{\\pi a^3}{6}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A particle is a sphere. In bcc its radius is $r=\\dfrac{\\sqrt3}{4}a$ because spheres touch along the body diagonal.",
+      "formula": "$V=\\dfrac43\\pi r^3$",
+      "steps": [
+       "Put $r=\\dfrac{\\sqrt3}{4}a$: $V=\\dfrac43\\pi\\left(\\dfrac{\\sqrt3a}{4}\\right)^3$",
+       "Cube the bracket: $\\left(\\dfrac{\\sqrt3a}{4}\\right)^3=\\dfrac{3\\sqrt3a^3}{64}$",
+       "$V=\\dfrac43\\pi\\times\\dfrac{3\\sqrt3a^3}{64}=\\dfrac{\\sqrt3\\pi a^3}{16}$"
+      ],
+      "trap": "$\\sqrt3\\pi a^3/8$ is the volume of <b>both</b> particles of the bcc cell."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (E)",
+     "q": "The volume of a simple cubic unit cell is $5.5\\times10^{-22}\\ \\text{cm}^3$. Calculate its void volume.",
+     "o": [
+      "$2.88\\times10^{-22}\\ \\text{cm}^3$",
+      "$1.76\\times10^{-22}\\ \\text{cm}^3$",
+      "$2.62\\times10^{-22}\\ \\text{cm}^3$",
+      "$1.43\\times10^{-22}\\ \\text{cm}^3$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Particles are spheres, so they cannot fill the whole cell. Filled part: simple cubic 52.36%, bcc 68%, fcc/hcp 74%. The empty rest is the void volume.",
+      "formula": "$V_{\\text{void}}=0.4764\\,a^3$",
+      "steps": [
+       "Volume of the unit cell $=5.5\\times10^{-22}\\ \\text{cm}^3$ (given)",
+       "In simple cubic the particles fill 52.36% of the cell, so 47.64% is empty.",
+       "Void volume $=0.4764\\times5.5\\times10^{-22}=2.62\\times10^{-22}\\ \\text{cm}^3$"
+      ],
+      "trap": "The first big wrong option is the occupied volume. The question asks for the empty part."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The packing efficiency of a body-centred cubic (bcc) unit cell is",
+     "o": [
+      "74%",
+      "52.4%",
+      "68%",
+      "60%"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Particles are spheres, so they cannot fill the whole cell. Filled part: simple cubic 52.36%, bcc 68%, fcc/hcp 74%. The empty rest is the void volume.",
+      "formula": "",
+      "steps": [
+       "bcc: 2 atoms, $4r = \\sqrt3 a$.",
+       "Efficiency $= \\frac{2\\cdot\\frac43\\pi r^3}{a^3}\\times100 = 68\\%$ (fcc 74%, simple cubic 52.4%)."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "voids",
+   "title": "Voids & Formula of Ionic Compounds",
+   "notes": "<p>When spheres are close packed, small gaps are left between them.</p><ul><li><b>Tetrahedral void:</b> gap between 4 spheres. Number = 2N.</li><li><b>Octahedral void:</b> gap between 6 spheres. Number = N.</li></ul><p>In an ionic solid the bigger ions (usually anions) form the ccp or hcp lattice and the smaller ions sit in some of the voids. The fraction filled gives the formula.</p>",
+   "formulas": [
+    [
+     "Octahedral voids",
+     "N"
+    ],
+    [
+     "Tetrahedral voids",
+     "2N"
+    ],
+    [
+     "In 1 mole of hcp/ccp solid",
+     "\\text{octahedral}=N_A,\\quad\\text{tetrahedral}=2N_A"
+    ]
+   ],
+   "method": [
+    "Let the lattice-forming atoms be N.",
+    "Atoms in tetrahedral voids = fraction × 2N. Atoms in octahedral voids = fraction × N.",
+    "Write the ratio, cancel N, and multiply up to whole numbers."
+   ],
+   "tip": "Tetrahedral = Two N. Octahedral = One N.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (E)",
+     "q": "Anions form an hcp lattice and cations occupy half of the tetrahedral voids. What is the formula of the compound? (cation = M, anion = X)",
+     "o": [
+      "$\\ce{MX2}$",
+      "$\\ce{M2X}$",
+      "MX",
+      "$\\ce{M2X3}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Take N particles forming the ccp/hcp lattice. Count the other atoms from the fraction of voids they fill (tetrahedral = 2N, octahedral = N) and simplify the ratio.",
+      "formula": "$\\text{Tetrahedral voids}=2N$",
+      "steps": [
+       "Let the number of anions X be N.",
+       "Tetrahedral voids $=2N$. Half are filled, so cations M $=\\dfrac12\\times2N=N$.",
+       "Ratio M : X = N : N = 1 : 1, so the formula is MX."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (E)",
+     "q": "Element Y forms an fcc lattice and element X occupies one-third of the tetrahedral voids. What is the formula of the compound?",
+     "o": [
+      "$\\ce{X3Y2}$",
+      "$\\ce{X2Y3}$",
+      "XY",
+      "$\\ce{XY3}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Take N particles forming the ccp/hcp lattice. Count the other atoms from the fraction of voids they fill (tetrahedral = 2N, octahedral = N) and simplify the ratio.",
+      "formula": "$\\text{Tetrahedral voids}=2N$",
+      "steps": [
+       "Let atoms of Y = N.",
+       "Atoms of X $=\\dfrac13\\times2N=\\dfrac{2N}{3}$.",
+       "X : Y $=\\dfrac23:1=2:3$ (multiply both sides by 3).",
+       "Formula: $\\ce{X2Y3}$."
+      ],
+      "trap": "Using N instead of 2N for tetrahedral voids gives $\\ce{XY3}$, which is the wrong option waiting for you."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M)",
+     "q": "In a compound $\\ce{A_xB_y}$, B forms a ccp lattice and A occupies one-third of the tetrahedral voids. The value of x + y is",
+     "o": [
+      "2",
+      "4",
+      "5",
+      "3"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Take N particles forming the ccp/hcp lattice. Count the other atoms from the fraction of voids they fill (tetrahedral = 2N, octahedral = N) and simplify the ratio.",
+      "formula": "$\\text{Tetrahedral voids}=2N$",
+      "steps": [
+       "Let B = N, so tetrahedral voids = 2N.",
+       "A $=\\dfrac13\\times2N=\\dfrac{2N}{3}$, so A : B = 2 : 3 and the formula is $\\ce{A2B3}$.",
+       "$x+y=2+3=5$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (E)",
+     "q": "In a crystal, B atoms form an hcp lattice and A atoms occupy two-thirds of the octahedral voids. The formula is",
+     "o": [
+      "$\\ce{A2B3}$",
+      "$\\ce{AB2}$",
+      "$\\ce{A4B3}$",
+      "$\\ce{A3B2}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Take N particles forming the ccp/hcp lattice. Count the other atoms from the fraction of voids they fill (tetrahedral = 2N, octahedral = N) and simplify the ratio.",
+      "formula": "$\\text{Octahedral voids}=N$",
+      "steps": [
+       "Let B = N. Octahedral voids = N.",
+       "A $=\\dfrac23N$, so A : B $=\\dfrac23:1=2:3$.",
+       "Formula: $\\ce{A2B3}$."
+      ],
+      "trap": "$\\ce{A4B3}$ comes from using 2N. That is for tetrahedral voids."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "In a ccp arrangement of oxide ions, A occupies 1/8 of the tetrahedral voids and B occupies 1/4 of the octahedral voids. The formula of the oxide is",
+     "o": [
+      "$\\ce{A2BO4}$",
+      "$\\ce{AB2O4}$",
+      "$\\ce{ABO4}$",
+      "$\\ce{ABO2}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Take N particles forming the ccp/hcp lattice. Count the other atoms from the fraction of voids they fill (tetrahedral = 2N, octahedral = N) and simplify the ratio.",
+      "formula": "$\\text{Tetrahedral}=2N,\\quad\\text{octahedral}=N$",
+      "steps": [
+       "Let $\\ce{O^2-}$ = N.",
+       "A $=\\dfrac18\\times2N=\\dfrac N4$.",
+       "B $=\\dfrac14\\times N=\\dfrac N4$.",
+       "A : B : O $=\\dfrac14:\\dfrac14:1=1:1:4$, so the formula is $\\ce{ABO4}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M)",
+     "q": "Cations X occupy all the octahedral voids of a ccp lattice of anions Y. The formula of the compound is",
+     "o": [
+      "$\\ce{XY2}$",
+      "XY",
+      "$\\ce{X2Y3}$",
+      "$\\ce{X2Y}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Take N particles forming the ccp/hcp lattice. Count the other atoms from the fraction of voids they fill (tetrahedral = 2N, octahedral = N) and simplify the ratio.",
+      "formula": "$\\text{Octahedral voids}=N$",
+      "steps": [
+       "Let Y = N. Octahedral voids = N and all are filled, so X = N.",
+       "X : Y = 1 : 1, so the formula is XY. Sodium chloride has this structure."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "How many tetrahedral holes are present per sphere in an fcc (ccp) structure?",
+     "o": [
+      "4",
+      "2",
+      "8",
+      "1"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "For N close-packed particles there are N octahedral voids and 2N tetrahedral voids. A tetrahedral void is surrounded by 4 spheres, an octahedral void by 6.",
+      "formula": "",
+      "steps": [
+       "N close-packed spheres have 2N tetrahedral voids.",
+       "Per sphere: $\\dfrac{2N}{N}=2$."
+      ],
+      "trap": "8 is the number of tetrahedral voids per fcc unit cell (4 spheres × 2)."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (M)",
+     "q": "Calculate the number of tetrahedral voids in 0.5 mol of a compound that forms an hcp structure.",
+     "o": [
+      "$6.022\\times10^{23}$",
+      "$1.204\\times10^{24}$",
+      "$1.506\\times10^{23}$",
+      "$3.011\\times10^{23}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "For N close-packed particles there are N octahedral voids and 2N tetrahedral voids. A tetrahedral void is surrounded by 4 spheres, an octahedral void by 6.",
+      "formula": "$\\text{Tetrahedral voids}=2N$",
+      "steps": [
+       "Number of particles $N=0.5\\times6.022\\times10^{23}=3.011\\times10^{23}$",
+       "Tetrahedral voids $=2N=6.022\\times10^{23}$"
+      ],
+      "trap": "Tetrahedral voids are twice the particles; octahedral voids are equal to the particles."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "Calculate the number of tetrahedral voids in 0.8 mol of a compound that forms an hcp structure.",
+     "o": [
+      "$4.818\\times10^{23}$",
+      "$9.635\\times10^{23}$",
+      "$2.409\\times10^{23}$",
+      "$1.927\\times10^{24}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "For N close-packed particles there are N octahedral voids and 2N tetrahedral voids. A tetrahedral void is surrounded by 4 spheres, an octahedral void by 6.",
+      "formula": "$\\text{Tetrahedral voids}=2N$",
+      "steps": [
+       "Number of particles $N=0.8\\times6.022\\times10^{23}=4.818\\times10^{23}$",
+       "Tetrahedral voids $=2N=9.635\\times10^{23}$"
+      ],
+      "trap": "Tetrahedral voids are twice the particles; octahedral voids are equal to the particles."
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (M)",
+     "q": "Calculate the number of octahedral voids in 0.2 mol of a compound that forms an hcp structure.",
+     "o": [
+      "$2.409\\times10^{23}$",
+      "$6.022\\times10^{22}$",
+      "$4.818\\times10^{23}$",
+      "$1.204\\times10^{23}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "For N close-packed particles there are N octahedral voids and 2N tetrahedral voids. A tetrahedral void is surrounded by 4 spheres, an octahedral void by 6.",
+      "formula": "$\\text{Octahedral voids}=N$",
+      "steps": [
+       "Number of particles $N=0.2\\times6.022\\times10^{23}=1.204\\times10^{23}$",
+       "Octahedral voids $=N=1.204\\times10^{23}$"
+      ],
+      "trap": "Tetrahedral voids are twice the particles; octahedral voids are equal to the particles."
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "In a cubic close packing of N atoms, the number of tetrahedral voids is",
+     "o": [
+      "N/2",
+      "4N",
+      "2N",
+      "N"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "For N close-packed particles there are N octahedral voids and 2N tetrahedral voids. A tetrahedral void is surrounded by 4 spheres, an octahedral void by 6.",
+      "formula": "",
+      "steps": [
+       "Every close-packed sphere has 2 tetrahedral voids and 1 octahedral void associated with it.",
+       "So N atoms → 2N tetrahedral voids, N octahedral voids."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "defects",
+   "title": "Crystal Defects",
+   "notes": "<h4>Point defects</h4><ul><li><b>Schottky:</b> equal cations and anions missing. Density decreases. Seen when ions have nearly equal size and high coordination number: NaCl, KCl, AgBr, CsCl.</li><li><b>Frenkel:</b> the smaller ion leaves its place and sits in an interstitial site. Density unchanged. Seen when ions differ a lot in size: ZnS, AgCl, AgBr, AgI, $\\ce{CaF2}$.</li><li><b>Impurity:</b> foreign atoms. Brass (Zn replaces Cu) is <b>substitutional</b>; steel (small C atoms in the gaps of Fe) is <b>interstitial</b>.</li></ul><p><b>AgBr shows both</b> Schottky and Frenkel defects.</p>",
+   "formulas": [
+    [
+     "Schottky",
+     "\\text{ions missing}\\Rightarrow\\rho\\ \\text{decreases}"
+    ],
+    [
+     "Frenkel",
+     "\\text{ion shifted}\\Rightarrow\\rho\\ \\text{unchanged}"
+    ]
+   ],
+   "method": [],
+   "tip": "Schottky = Sent out (density falls). Frenkel = Found nearby (density same).",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E)",
+     "q": "Which of the following defects is observed in steel?",
+     "o": [
+      "Substitutional impurity defect",
+      "Interstitial impurity defect",
+      "Schottky defect",
+      "Frenkel defect"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Impurity atoms can either replace the host atoms (substitutional, needs similar size) or fit in the gaps between them (interstitial, needs a very small atom).",
+      "formula": "",
+      "steps": [
+       "Steel is iron with a little carbon.",
+       "A carbon atom is much smaller than an iron atom, so it fits into the gaps of the iron lattice.",
+       "So the defect is interstitial impurity defect."
+      ],
+      "trap": "Brass is the example of substitutional impurity: Zn and Cu atoms have similar sizes."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (E)",
+     "q": "Which statement about the Schottky defect is true?",
+     "o": [
+      "The crystal loses its electrical neutrality",
+      "Ions move to interstitial positions",
+      "It decreases the density of the crystal",
+      "It is seen when cation and anion differ greatly in size"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Schottky: equal numbers of cations and anions are missing, so density falls. Frenkel: the smaller ion shifts to an interstitial site, so density stays the same. Both keep the crystal electrically neutral.",
+      "formula": "",
+      "steps": [
+       "In a Schottky defect ions leave the crystal in pairs, so mass falls but volume stays almost the same. Density decreases: true.",
+       "It needs ions of nearly <b>equal</b> size, so the first wrong option describes Frenkel. Moving to interstitial positions is also Frenkel.",
+       "Equal positive and negative charges leave together, so neutrality is kept."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "Which of the following salts does NOT show Frenkel defect?",
+     "o": [
+      "AgCl",
+      "AgI",
+      "ZnS",
+      "KCl"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Schottky: equal numbers of cations and anions are missing, so density falls. Frenkel: the smaller ion shifts to an interstitial site, so density stays the same. Both keep the crystal electrically neutral.",
+      "formula": "",
+      "steps": [
+       "A Frenkel defect needs a small cation and a much larger anion, so that the cation can slip into a gap. $\\ce{Ag+}$ and $\\ce{Zn^2+}$ are small, so AgCl, AgI and ZnS show it.",
+       "$\\ce{K+}$ and $\\ce{Cl-}$ are of nearly equal size and $\\ce{K+}$ is too big for the gaps, so KCl shows the Schottky defect."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "Which statement about the Frenkel defect is correct?",
+     "o": [
+      "It is shown by NaCl and KCl",
+      "The larger anion usually leaves its place in AgCl",
+      "Equal numbers of cations and anions are missing",
+      "The density of the crystal does not change"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Schottky: equal numbers of cations and anions are missing, so density falls. Frenkel: the smaller ion shifts to an interstitial site, so density stays the same. Both keep the crystal electrically neutral.",
+      "formula": "",
+      "steps": [
+       "The ion only shifts from its lattice site to an interstitial site inside the same crystal.",
+       "Mass and volume stay the same, so density does not change.",
+       "Missing pairs (NaCl, KCl) is the Schottky defect. In AgCl it is the smaller $\\ce{Ag+}$ ion that shifts."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "Which of the following statement is correct in the context of defects in a crystal?",
+     "o": [
+      "AgCl as well as CaF<sub>2</sub> have anion Frenkel defect.",
+      "AgCl as well as CaF<sub>2</sub> has a Schottky defect.",
+      "AgCl has cation Frenkel defect and CaF<sub>2</sub> has Schottky defect.",
+      "AgCl has cation Frenkel defect and CaF<sub>2</sub> has anion Frenkel defect."
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Schottky: equal numbers of cations and anions are missing, so density falls. Frenkel: the smaller ion shifts to an interstitial site, so density stays the same. Both keep the crystal electrically neutral.",
+      "formula": "",
+      "steps": [
+       "In AgCl the small Ag<sup>+</sup> ion leaves its site and sits in an interstitial void: cation Frenkel defect.",
+       "In CaF<sub>2</sub> the F<sup>−</sup> ion moves into an interstitial site (Ca<sup>2+</sup> is large and highly charged): anion Frenkel defect."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 21 Apr (E)",
+     "q": "Identify the defect developed when an ion of an ionic compound is missing from its regular site and occupies interstitial position between lattice points.",
+     "o": [
+      "Frenkel defect",
+      "Schottky defect",
+      "Interstitial impurity defect",
+      "Substitutional impurity defect"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Schottky: equal numbers of cations and anions are missing, so density falls. Frenkel: the smaller ion shifts to an interstitial site, so density stays the same. Both keep the crystal electrically neutral.",
+      "formula": "",
+      "steps": [
+       "An ion leaving its lattice site and occupying an interstitial site creates a vacancy plus an interstitial ion.",
+       "This is the Frenkel (dislocation) defect; density does not change."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2022 · 11 Aug (M)",
+     "q": "Which of the following statements is NOT true about Schottky defect?",
+     "o": [
+      "The electrical neutrality of the compound is not preserved.",
+      "The density of substance decrease.",
+      "The ions of ionic compound must have high co-ordination number.",
+      "It occurs in ionic compound with sizes of cation and anion almost equal."
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Schottky: equal numbers of cations and anions are missing, so density falls. Frenkel: the smaller ion shifts to an interstitial site, so density stays the same. Both keep the crystal electrically neutral.",
+      "formula": "",
+      "steps": [
+       "In a Schottky defect equal numbers of cations and anions are missing, so the crystal stays electrically neutral.",
+       "It is seen in ionic solids with similar-sized ions and high coordination number (e.g. NaCl), and it lowers the density."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "Schottky defect in an ionic crystal",
+     "o": [
+      "lowers the density of the crystal",
+      "does not change the density",
+      "moves a cation into an interstitial site",
+      "raises the density of the crystal"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Schottky: equal numbers of cations and anions are missing, so density falls. Frenkel: the smaller ion shifts to an interstitial site, so density stays the same. Both keep the crystal electrically neutral.",
+      "formula": "",
+      "steps": [
+       "In a Schottky defect equal numbers of cations and anions are missing from their sites.",
+       "Mass per volume falls, so density decreases. (A cation in an interstitial site is a Frenkel defect, density unchanged.)"
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "electric",
+   "title": "Magnetic & Electrical Properties",
+   "notes": "<ul><li><b>Diamagnetic:</b> all electrons paired; weakly repelled ($\\ce{N2}$, $\\ce{F2}$, NaCl, $\\ce{H2O}$, benzene).</li><li><b>Paramagnetic:</b> unpaired electrons; weakly attracted ($\\ce{O2}$, $\\ce{Cu^2+}$, $\\ce{Fe^3+}$).</li><li><b>Ferromagnetic:</b> strongly attracted, can become permanent magnets (Fe, Co, Ni, Gd, $\\ce{CrO2}$).</li></ul><h4>Semiconductors</h4><p><b>n-type:</b> Si or Ge + group 15 (P, As, Sb). <b>p-type:</b> Si or Ge + group 13 (B, Al, Ga, In). Conductivity of a semiconductor <b>increases</b> with temperature; that of a metal decreases.</p>",
+   "formulas": [
+    [
+     "n-type",
+     "\\text{group 14 + group 15 dopant}\\Rightarrow\\text{extra }e^-"
+    ],
+    [
+     "p-type",
+     "\\text{group 14 + group 13 dopant}\\Rightarrow\\text{hole}"
+    ]
+   ],
+   "method": [],
+   "tip": "n for negative (extra electron, group 15). p for positive (hole, group 13).",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "Which of the following is diamagnetic?",
+     "o": [
+      "$\\ce{O2}$",
+      "$\\ce{N2}$",
+      "$\\ce{Cu^2+}$",
+      "$\\ce{Fe^3+}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Unpaired electrons make a substance magnetic. All paired → diamagnetic (weakly repelled). Some unpaired → paramagnetic (weakly attracted). Domains all aligned → ferromagnetic (strongly attracted).",
+      "formula": "",
+      "steps": [
+       "$\\ce{O2}$ has 2 unpaired electrons in its antibonding π* orbitals: paramagnetic.",
+       "$\\ce{Fe^3+}$ is $3d^5$ (5 unpaired) and $\\ce{Cu^2+}$ is $3d^9$ (1 unpaired): paramagnetic.",
+       "$\\ce{N2}$ has all its electrons paired, so it is diamagnetic."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "Which of the following is a ferromagnetic substance?",
+     "o": [
+      "NaCl",
+      "$\\ce{CrO2}$",
+      "$\\ce{H2O}$",
+      "$\\ce{O2}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Unpaired electrons make a substance magnetic. All paired → diamagnetic (weakly repelled). Some unpaired → paramagnetic (weakly attracted). Domains all aligned → ferromagnetic (strongly attracted).",
+      "formula": "",
+      "steps": [
+       "$\\ce{O2}$ is only paramagnetic. NaCl and $\\ce{H2O}$ have all electrons paired: diamagnetic.",
+       "$\\ce{CrO2}$ has domains that stay aligned even after the field is removed: ferromagnetic. That is why it was used in recording tapes."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (E)",
+     "q": "Which element should be added to germanium to get an n-type semiconductor?",
+     "o": [
+      "Arsenic",
+      "Aluminium",
+      "Indium",
+      "Gallium"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Group 14 elements (Si, Ge) have 4 valence electrons. A group 15 dopant adds an extra electron (n-type); a group 13 dopant leaves a hole (p-type).",
+      "formula": "",
+      "steps": [
+       "Germanium has 4 valence electrons.",
+       "Gallium, indium and aluminium are in group 13 (3 valence electrons), so they create holes: p-type.",
+       "Arsenic is in group 15 (5 valence electrons). Four are used in bonding and the fifth is free to move: n-type."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 11 May (M)",
+     "q": "An n-type semiconductor is formed when",
+     "o": [
+      "germanium is doped with boron",
+      "silicon is doped with boron",
+      "silicon is doped with phosphorus",
+      "germanium is doped with aluminium"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Group 14 elements (Si, Ge) have 4 valence electrons. A group 15 dopant adds an extra electron (n-type); a group 13 dopant leaves a hole (p-type).",
+      "formula": "",
+      "steps": [
+       "Boron and aluminium are group 13 elements: they give p-type.",
+       "Phosphorus is a group 15 element. It has one electron more than silicon, and this extra electron carries the current: n-type."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  }
+ ]
+}
