@@ -5,7 +5,8 @@ Expected 2027 board papers — PDF generator
 
 Physics / Chemistry: questions are picked from board-src/<subject>/*.txt (most repeated first, balanced by chapter weightage), MCQs from the site's reviewed bank.
 Mathematics: mocks/maths-1.txt … maths-5.txt, with MCQs from the reviewed bank.
-Run:  python3 library-src/board-src/build_mocks.py      (needs: pip install playwright, and Google Chrome)
+Run:  python3 library-src/board-src/build_mocks.py --hub   to rebuild only the web page
+      python3 library-src/board-src/build_mocks.py      (needs: pip install playwright, and Google Chrome)
 """
 import glob, json, os, re, sys
 import build_board as bb
@@ -202,27 +203,32 @@ def main():
 
 def hub(files):
     url = '/12th/mock-tests/'; items = [('Home', '/'), ('Class 12', '/12th/'), ('Mock papers 2027', url)]; kb = lambda f: f'{f[1]/1024:.0f} KB' if f[1] < 1e6 else f'{f[1]/1048576:.1f} MB'
-    DL = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/></svg>'
-    secs = ''
+    I = bb.I; secs = ''
     for sub, (nm, mk, _) in INFO.items():
-        rows = ''.join(f'<li><div><b>{nm} Set {i}</b><small>{mk} marks · 3 hours · {"44" if sub == "maths" else "47"} questions</small></div><span><a class="dl p" href="{url}pdf/{files[(sub, i, 0)][0]}" download>{DL}Question paper<small>PDF · {kb(files[(sub, i, 0)])}</small></a><a class="dl" href="{url}pdf/{files[(sub, i, 1)][0]}" download>{DL}Solutions<small>PDF · {kb(files[(sub, i, 1)])}</small></a></span></li>' for i in range(1, SETS+1))
-        secs += f'<section class="bq-sec" id="{sub}"><h2>{nm}: 5 expected papers for 2027</h2><p>{"Section A 20, B 16, C 24 and D 20 marks, with choice in B, C and D." if sub == "maths" else "Section A 18, B 16, C 24 and D 12 marks, with choice in B, C and D."}</p><ol class="mk">{rows}</ol></section>'
-    css = '''<style>.mk{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:12px;background:var(--bg)}.mk li{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:15px 18px;border-bottom:1px solid var(--line)}.mk li:last-child{border:0}.mk b{font:700 18px/1.3 'Outfit',sans-serif;display:block}.mk small{color:var(--muted);font-size:14px}.mk span{display:flex;gap:10px}
-.dl{display:grid;grid-template-columns:18px auto;gap:0 9px;align-items:center;min-height:48px;padding:7px 16px;border:1.5px solid var(--c);border-radius:10px;color:var(--c);font-weight:700;font-size:15px;text-decoration:none}.dl svg{grid-row:1/3}.dl small{grid-column:2;color:inherit;font-weight:500;font-size:12.5px;opacity:.85}.dl.p{background:#0b1045;border-color:#0b1045;color:#fff}.dl:hover{background:var(--bg2)}.dl.p:hover{background:#1b2270}[data-theme=dark] .dl.p{background:var(--c);border-color:var(--c);color:#0a0d24}.dl:focus-visible{outline:3px solid #f5b301;outline-offset:2px}
-.jump{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.jump a{padding:10px 18px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:inherit;font-weight:600;text-decoration:none}.jump a:hover{border-color:var(--c)}.how{margin:0;padding-left:20px;line-height:1.75;font-size:16.5px;max-width:70ch}
-@media(max-width:640px){.mk li{display:block}.mk span{display:grid;grid-template-columns:1fr 1fr;margin-top:12px}.dl{padding:8px 11px;font-size:14.5px}}</style>'''
-    main = f'''{css}<main><section class="bq-hero"><div class="wrap">{bb.crumb_html(items)}
-<h1>Class 12 expected question papers 2027: Physics, Chemistry and Maths</h1>
-<p>15 full mock papers for the Maharashtra HSC board exam, 5 for each subject, with solutions. They follow the board pattern and focus on questions the board has repeated. Free PDF download, no login.</p>
-<div class="jump"><a href="#physics">Physics</a><a href="#chemistry">Chemistry</a><a href="#maths">Mathematics</a></div></div></section>
-<div class="wrap">{secs}
-<section class="bq-sec"><h2>How to use these papers</h2><ol class="how"><li>Print a paper, or keep it open on another screen. Sit for the full 3 hours without breaks.</li><li>Use the choice in Sections B, C and D as you will in the exam.</li><li>Check your answers with the solutions PDF, and mark each step.</li><li>Revise weak chapters from <a href="/12th/physics/">Physics</a> and <a href="/12th/chemistry/">Chemistry</a> board questions, then try the next set.</li></ol></section>
-<p class="bq-note">These are MindSkyra practice papers, not official board papers. “Expected” is based on the pattern and repeated questions of the 2022 to 2026 HSC papers. It does not mean that these questions will come in the 2027 exam. The multiple choice questions come from MindSkyra’s reviewed MHT-CET question bank. Found a mistake? <a href="https://wa.me/917058623898">Tell us on WhatsApp</a>.</p></div></main>'''
-    t = 'HSC Class 12 Expected Question Papers 2027 PDF with Solutions: Physics, Chemistry, Maths | MindSkyra'
-    d = 'Download 15 free expected question papers for Maharashtra HSC Class 12 board exam 2027: 5 each for Physics, Chemistry and Maths, with step-by-step solutions in PDF. No login.'
+        rows = ''.join(f'<li class="g"><b>{nm} set {i}</b><small>{mk} marks, 3 hours, {"44" if sub == "maths" else "47"} questions</small><span><a class="dl p g" href="{url}pdf/{files[(sub, i, 0)][0]}" download>{I["dl"]}Paper<small>PDF, {kb(files[(sub, i, 0)])}</small></a><a class="dl g" href="{url}pdf/{files[(sub, i, 1)][0]}" download>{I["dl"]}Solutions<small>PDF, {kb(files[(sub, i, 1)])}</small></a></span></li>' for i in range(1, SETS+1))
+        secs += f'<section class="sec" id="{sub}"><h2>{nm}: 5 expected papers</h2><p>{"Section A 20, B 16, C 24 and D 20 marks, with choice in B, C and D." if sub == "maths" else "Section A 18, B 16, C 24 and D 12 marks, with choice in B, C and D."}</p><ol class="mk">{rows}</ol></section>'
+    tiles = ''.join(f'<a class="tile g" href="#{k}"><img src="/assets/board/{k}.svg" alt="" width="58" height="58"><b>{n}</b><small>5 papers</small></a>' for k, n in (('physics', 'Physics'), ('chemistry', 'Chemistry'), ('maths', 'Maths')))
+    main = f'''<main><div class="wrap">{bb.crumb_html(items)}
+<div class="head"><div class="hi"><h1>Expected question papers 2027<small>Class 12 HSC Physics, Chemistry and Maths, with solutions</small></h1><img src="/assets/board/papers.svg" alt="" width="76" height="76"></div>
+<p>15 full mock papers in PDF. They follow the board pattern and focus on questions the board has repeated. Free, no login.</p></div>
+<nav class="tiles" style="grid-template-columns:repeat(3,minmax(0,1fr));margin:0 0 18px" aria-label="Subjects">{tiles}</nav>
+{bb.acts(url, "15 expected Class 12 HSC papers for 2027 with solutions: Physics, Chemistry and Maths. Free PDF.", "/12th/share/class-12-story.jpg")}
+{secs}
+<section class="sec"><h2>How to use these papers</h2><ol class="how"><li>Print a paper, or keep it open on another screen. Sit for the full 3 hours without breaks.</li><li>Use the choice in Sections B, C and D as you will in the exam.</li><li>Check your answers with the solutions PDF, and mark each step.</li><li>Revise weak chapters from <a href="/12th/physics/">Physics</a> and <a href="/12th/chemistry/">Chemistry</a>, then try the next set.</li></ol></section>
+<nav class="nx" aria-label="More"><a class="n g" href="/12th/physics/{bb.EXP}.html"><span class="ic">{I["star"]}</span><span><small>Before you start</small><b>Most expected questions 2027</b></span>{I["arrow"]}</a><a class="g solo" href="/12th/"><small>Back to dashboard</small><b>Class 12 Board Hacks</b></a></nav>
+<p class="note">These are MindSkyra practice papers, not official board papers. “Expected” is based on the pattern and repeated questions of the 2022 to 2026 HSC papers. It does not mean that these questions will come in the 2027 exam. The multiple choice questions come from MindSkyra’s reviewed MHT-CET question bank. Found a mistake? <a href="https://wa.me/917058623898">Tell us on WhatsApp</a>.</p></div></main>'''
+    t = 'HSC Class 12 Expected Question Papers 2027 PDF with Solutions'
+    d = '15 free expected question papers for the Maharashtra HSC Class 12 exam 2027: 5 each for Physics, Chemistry and Maths, with solutions in PDF.'
     sch = [bb.crumbs(items), {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': t, 'description': d, 'url': SITE + url, 'publisher': bb.ORG, 'mainEntity': {'@type': 'ItemList', 'itemListElement': [{'@type': 'ListItem', 'position': n+1, 'name': f'{INFO[s][0]} Expected Paper 2027 Set {i}', 'url': f'{SITE}{url}pdf/{files[(s, i, 0)][0]}'} for n, (s, i) in enumerate((s, i) for s in INFO for i in range(1, SETS+1))]}}]
     open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8').write(bb.page(t, d, SITE + url, main, sch))
     sm = os.path.join(ROOT, 'sitemap.xml'); x = open(sm, encoding='utf-8').read(); x = re.sub(r'  <url><loc>[^<]*/12th/mock-tests/[^\n]*\n', '', x)
     us = [(url, '0.95')] + [(f'{url}pdf/{v[0]}', '0.8') for k, v in files.items()]
     open(sm, 'w', encoding='utf-8').write(x.replace('</urlset>', ''.join(f'  <url><loc>{SITE}{u}</loc><lastmod>{bb.TODAY}</lastmod><priority>{p}</priority></url>\n' for u, p in us) + '</urlset>'))
-if __name__ == '__main__': main()
+def hub_only():
+    files = {}
+    for sub in INFO:
+        for i in range(1, SETS+1):
+            for sol in (0, 1):
+                n = f'mindskyra-class-12-{sub}-expected-2027-paper-{i}{"-solutions" if sol else ""}.pdf'; files[(sub, i, sol)] = (n, os.path.getsize(os.path.join(PDF, n)))
+    hub(files)
+if __name__ == '__main__': hub_only() if '--hub' in sys.argv else main()

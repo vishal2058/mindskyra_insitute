@@ -1,0 +1,33 @@
+<style>
+/* full-screen reader */
+.rd{position:fixed;inset:0;z-index:1000;display:flex;flex-direction:column;background:#0a0d24}
+.rd[hidden]{display:none}
+.rd-bar{flex:none;display:flex;align-items:center;gap:8px;padding:8px 10px;padding-top:max(8px,env(safe-area-inset-top));background:#090c38;color:#fff;border-bottom:1px solid #1d2150}
+.rd-b{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);color:#fff;cursor:pointer}
+.rd-b:hover{background:rgba(255,255,255,.16)}.rd-b[disabled]{opacity:.3;pointer-events:none}
+.rd-b svg{width:22px;height:22px}
+.rd-t{flex:1;min-width:0;line-height:1.2;padding:0 4px}
+.rd-t b{display:block;font-weight:700;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rd-t small{color:#b9d6ff;font-size:12px;font-weight:600}
+.rd-st{position:relative;flex:1;background:#1f2430}
+.rd-st iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.rd-guard{position:absolute;top:0;right:0;width:64px;height:60px;z-index:2}
+.rd-ld{position:absolute;inset:0;z-index:3;display:grid;place-items:center;align-content:center;gap:14px;background:#0a0d24;color:#c8cbe8;transition:opacity .3s}
+.rd-ld.done{opacity:0;pointer-events:none}
+.rd-sp{width:40px;height:40px;border-radius:50%;border:4px solid rgba(255,255,255,.15);border-top-color:#f5b301;animation:rdsp .8s linear infinite}
+@keyframes rdsp{to{transform:rotate(360deg)}}
+.rd.focus .rd-bar{display:none}
+.rd-exit{display:none;position:absolute;top:max(10px,env(safe-area-inset-top));left:10px;z-index:4;background:rgba(9,12,56,.9);color:#fff;border:1px solid #2b2f6b;border-radius:999px;padding:0 16px;min-height:42px;font-weight:600;align-items:center;cursor:pointer}
+.rd.focus .rd-exit{display:inline-flex}
+@media(max-width:560px){.rd-hide-s{display:none}}
+</style>
+<div class="rd" id="rd" hidden role="dialog" aria-modal="true" aria-labelledby="rdT">
+  <div class="rd-bar">
+    <button class="rd-b" id="rdClose" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M15 18l-6-6 6-6"/></svg></button>
+    <div class="rd-t"><b id="rdT"></b><small id="rdS"></small></div>
+    <button class="rd-b rd-hide-s" id="rdPrev" aria-label="Previous chapter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M11 17 6 12l5-5M18 17l-5-5 5-5"/></svg></button>
+    <button class="rd-b rd-hide-s" id="rdNext" aria-label="Next chapter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m13 17 5-5-5-5M6 17l5-5-5-5"/></svg></button>
+    <button class="rd-b" id="rdFs" aria-label="Full screen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+  </div>
+  <div class="rd-st" id="rdSt"><div class="rd-ld" id="rdLd"><div class="rd-sp"></div><span>Opening your PDF…</span></div><div class="rd-guard" aria-hidden="true"></div><button class="rd-exit" id="rdExit">Exit full screen</button></div>
+</div>

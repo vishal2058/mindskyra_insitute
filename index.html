@@ -1366,65 +1366,39 @@ footer a:hover{color:#fff}
   </div>
 </section>
 
-<!-- ═════ BOARD HACKS (Class 12 + Class 10) ═════ -->
+<!-- ═════ BOARD HACKS (Class 12 + Class 10) — same blue glass look as the /12th/ dashboard ═════ -->
 <style>
-.bhx-list{max-width:920px;margin:0 auto;display:grid;gap:16px}
-details.bhx,details.bhx[open]{padding:0;margin:0;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff;box-shadow:var(--shadow)}
-.bhx summary{align-items:center;justify-content:flex-start;gap:18px;padding:18px 24px;background:var(--navy);color:#fff}
-.bhx summary::after,.bhx[open] summary::after{content:none}
-.bhx summary:hover{background:var(--navy2)}
-.bhx summary:focus-visible{outline:3px solid var(--gold);outline-offset:-5px;border-radius:18px}
-.bhx-n{flex:none;min-width:58px;padding-right:18px;border-right:1px solid rgba(255,255,255,.22);font-size:38px;font-weight:800;line-height:1.1;color:var(--gold)}
-.bhx-t{flex:1;min-width:0}
-.bhx-t b{display:block;font-size:21px;font-weight:700;line-height:1.25}
-.bhx-t small{display:block;margin-top:3px;font-family:'Plus Jakarta Sans',sans-serif;font-size:14px;font-weight:500;color:#c9cdf0}
-.bhx-c{flex:none;width:24px;height:24px;color:#fff;transition:transform .25s}
-.bhx[open] .bhx-c{transform:rotate(180deg)}
-.bhx-b{padding:24px}
-.bhx-b p{margin:0 0 18px;font-size:16px;max-width:64ch}
-.bhx-b ul{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:22px}
-.bhx-b li a{display:block;height:100%;padding:14px 16px;border:1px solid var(--line);border-radius:12px;transition:border-color .2s,background .2s}
-.bhx-b li a:hover{border-color:var(--violet);background:var(--bg2)}
-.bhx-b li b{display:block;font-family:'Outfit',sans-serif;font-size:17px;font-weight:700;color:var(--ink)}
-.bhx-b li span{font-size:13.5px;color:var(--muted)}
-@media(max-width:760px){.bhx summary{padding:16px;gap:14px}.bhx-n{min-width:48px;padding-right:14px;font-size:32px}.bhx-t b{font-size:18px}.bhx-t small{font-size:13px}.bhx-b{padding:18px 16px}.bhx-b ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.bhx-b li a{padding:12px}.bhx-b .btn{width:100%}}
+.bhx{max-width:1040px;margin:0 auto;padding:clamp(16px,3.4vw,34px);border-radius:34px;color:#25306b;border:1.5px solid #fff;background:radial-gradient(560px 380px at 100% 0,#8fc1ff,transparent 70%),radial-gradient(520px 340px at 0 40%,#fff,transparent 70%),radial-gradient(620px 420px at 100% 100%,#8dbaff,transparent 70%),#d6e7ff;box-shadow:0 26px 60px -28px rgba(10,70,210,.55)}
+.bhx a{color:inherit}
+.bhx-g{border:1.5px solid rgba(255,255,255,.95);background:linear-gradient(155deg,rgba(255,255,255,.9),rgba(255,255,255,.52) 55%,rgba(222,236,255,.7));box-shadow:inset 0 1.5px 0 #fff,inset 0 -7px 14px -6px rgba(94,155,255,.38),0 10px 24px -10px rgba(20,80,210,.34)}
+.bhx-m{position:relative;display:block;border-radius:28px;padding:24px 24px 26px;color:#fff!important;border:1.5px solid rgba(255,255,255,.55);background:radial-gradient(70% 120% at 96% 10%,#5cc3ff 0,transparent 60%),linear-gradient(135deg,#0a48dc,#1674ff 55%,#35a4ff);box-shadow:inset 0 1.5px 0 rgba(255,255,255,.55),inset 0 -8px 16px -8px rgba(0,20,130,.6),0 14px 28px -12px rgba(10,80,230,.7)}
+.bhx-m>img{position:absolute;right:10px;top:-22px;width:clamp(124px,25vw,210px);height:auto}
+.bhx-m b{display:block;max-width:62%;font-family:'Outfit',sans-serif;font-size:clamp(25px,4.6vw,38px);font-weight:800;line-height:1.12}
+.bhx-m span{display:block;max-width:60%;margin:8px 0 18px;font-size:15.5px;line-height:1.5}
+.bhx-m i{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:99px;background:#fff;color:#0a3fc4;font-style:normal;font-weight:700}.bhx-m i svg{width:18px;height:18px}
+.bhx-t{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:14px 0}
+.bhx-t a{display:flex;flex-direction:column;align-items:center;gap:6px;padding:18px 8px 16px;border-radius:22px;text-align:center}
+.bhx-t b,.bhx-x b{font-family:'Outfit',sans-serif;font-size:18px;font-weight:700;line-height:1.25;color:#0a1464}.bhx-t span,.bhx-x span{font-size:14px;line-height:1.4;color:#43518a}
+.bhx-x{display:grid;grid-template-columns:54px minmax(0,1fr) 22px;gap:14px;align-items:center;padding:14px 18px;border-radius:22px}.bhx-x>i{display:grid;place-items:center;height:54px;border-radius:17px;background:linear-gradient(135deg,#0a48dc,#35a4ff);color:#fff;font:800 24px 'Outfit',sans-serif}.bhx-x b,.bhx-x span span{display:block}.bhx-x>svg{width:22px;height:22px;color:#0b57e3}
+.bhx a:focus-visible{outline:3px solid #ffb400;outline-offset:3px}.bhx-t a:hover,.bhx-x:hover{border-color:#1f86ff}
+@media(max-width:680px){.bhx{border-radius:28px;padding:34px 12px 12px}.bhx-t{grid-template-columns:1fr 1fr}.bhx-m{padding:22px 18px}}
 </style>
 <section id="board-hack">
   <div class="wrap">
     <div class="sec-head center rv">
       <span class="eyebrow">Free for every student</span>
       <h2>Board <span class="u">Hacks</span></h2>
-      <p>Choose your class and start revising for the Maharashtra Board exam. No login needed.</p>
+      <p>Open the dashboard, tap your subject, and revise chapter by chapter for the 2027 board exam. No login needed.</p>
     </div>
-    <div class="bhx-list rv">
-      <details class="bhx" open>
-        <summary><span class="bhx-n" aria-hidden="true">12</span><span class="bhx-t"><b>Board Hacks for Class 12</b><small>HSC Science · Maharashtra Board</small></span><svg class="bhx-c" aria-hidden="true"><use href="#i-chev"/></svg></summary>
-        <div class="bhx-b">
-          <p>768 Physics and Chemistry board questions with answers, chapter by chapter from the 2022–2026 HSC papers. Maths has all 15 chapters with formulas and 349 solved MHT-CET questions.</p>
-          <ul>
-          <li><a href="/12th/physics/"><b>Physics</b><span>Board questions · 16 chapters</span></a></li>
-          <li><a href="/12th/chemistry/"><b>Chemistry</b><span>Board questions · 16 chapters</span></a></li>
-          <li><a href="/12th/mock-tests/"><b>Expected Papers 2027</b><span>15 papers with solutions · PDF</span></a></li>
-          <li><a href="/12th/#math"><b>Mathematics</b><span>15 chapters</span></a></li>
-          </ul>
-          <a class="btn btn-primary" href="/12th/">Open Class 12 Board Hacks <svg><use href="#i-arrow"/></svg></a>
-        </div>
-      </details>
-      <details class="bhx">
-        <summary><span class="bhx-n" aria-hidden="true">10</span><span class="bhx-t"><b>Board Hacks for Class 10</b><small>SSC · Maharashtra Board</small></span><svg class="bhx-c" aria-hidden="true"><use href="#i-chev"/></svg></summary>
-        <div class="bhx-b">
-          <p>Chapter-wise PDF notes for every subject. Open any chapter and read it full screen on your phone or laptop.</p>
-          <ul>
-          <li><a href="/10th/#math"><b>Mathematics</b><span>Algebra · Geometry</span></a></li>
-          <li><a href="/10th/#science"><b>Science</b><span>Part 1 &amp; 2</span></a></li>
-          <li><a href="/10th/#english"><b>English</b><span>Kumarbharati</span></a></li>
-          <li><a href="/10th/#marathi"><b>Marathi</b><span>Aksharbharati</span></a></li>
-          <li><a href="/10th/#hindi"><b>Hindi</b><span>Lokbharati</span></a></li>
-          <li><a href="/10th/#sst"><b>Social Science</b><span>History · Geography</span></a></li>
-          </ul>
-          <a class="btn btn-primary" href="/10th/">Open Class 10 Board Hacks <svg><use href="#i-arrow"/></svg></a>
-        </div>
-      </details>
+    <div class="bhx rv">
+      <a class="bhx-m" href="/12th/"><img src="/assets/board/cap.svg" alt="" width="200" height="200" loading="lazy"><b>Class 12 Board Hacks</b><span>768 Physics and Chemistry questions with point-wise answers and free PDFs.</span><i>Open dashboard <svg aria-hidden="true"><use href="#i-arrow"/></svg></i></a>
+      <div class="bhx-t">
+        <a class="bhx-g" href="/12th/physics/"><img src="/assets/board/physics.svg" alt="" width="60" height="60" loading="lazy"><b>Physics</b><span>All 16 chapters</span></a>
+        <a class="bhx-g" href="/12th/chemistry/"><img src="/assets/board/chemistry.svg" alt="" width="60" height="60" loading="lazy"><b>Chemistry</b><span>All 16 chapters</span></a>
+        <a class="bhx-g" href="/12th/physics/most-expected-questions-2027.html"><img src="/assets/board/expected.svg" alt="" width="60" height="60" loading="lazy"><b>Most expected 2027</b><span>Repeated questions</span></a>
+        <a class="bhx-g" href="/12th/mock-tests/"><img src="/assets/board/papers.svg" alt="" width="60" height="60" loading="lazy"><b>Expected papers</b><span>15 with solutions</span></a>
+      </div>
+      <a class="bhx-x bhx-g" href="/10th/"><i aria-hidden="true">10</i><span><b>Class 10 Board Hacks</b><span>SSC notes for Maths, Science, languages and Social Science</span></span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </div>
   </div>
 </section>
