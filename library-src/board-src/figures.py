@@ -309,3 +309,45 @@ def area(a):
             if len(g) > 1: s += '<path style="fill:none;stroke:currentColor;stroke-width:2" d="M' + 'L'.join(f'{i:.1f} {j:.1f}' for i, j in g) + '"/>'
     return small(round(W + 44), round(H + 34), s + T(round(X(x1)+16, 1), round(Y(0)+5, 1), 'X') + T(round(X(0)-10, 1), 16, 'Y') + T(round(X(0)-8, 1), round(Y(0)+15, 1), 'O', c='sm'), 'Sketch of the shaded region')
 CALL.update(ckt=ckt, area=area)
+
+
+# ───────── Physics: expected papers 6 to 10 ─────────
+def _cv(pts, c=''): return P('M' + 'L'.join(f'{x:.1f} {y:.1f}' for x, y in pts), c)
+def _sig(x0, top, base, xs, w): return [(x0, base)] + [(x, base - (base-top)*(1-2.718281828**(-(x-x0)/w))) for x in range(int(x0)+2, xs, 4)]
+F['pcfreq'] = svg(420, 270, 'Photocurrent against potential for three frequencies (same intensity)',
+    L(30, 220, 405, 220, '', 1) + L(200, 235, 200, 20, '', 1) + ''.join(_cv(_sig(x, 80, 220, 385, w), 'c') + T(x, 238, n, c='sm') + dot(x, 220) for x, w, n in ((70, 48, '−V₃'), (110, 38, '−V₂'), (150, 28, '−V₁')))
+    + T(108, 122, 'ν₃', c='sm') + T(128, 160, 'ν₂', c='sm') + T(182, 176, 'ν₁', c='sm') + T(300, 68, 'Saturation current', c='sm') + T(300, 108, 'ν₃ > ν₂ > ν₁', c='sm') + T(210, 26, 'Photocurrent', 'start', 'sm') + T(400, 258, 'Accelerating potential', 'end', 'sm') + T(40, 258, 'Retarding', 'start', 'sm'))
+F['outchar'] = svg(420, 280, 'Output characteristics in common emitter mode',
+    ''.join(_cv([(50, 230)] + [(50+k, 230 - (h + k*.03)*(1-2.718281828**(-k/14))) for k in range(3, 300, 4)], 'c') + T(356, 226-h, n, 'start', 'sm') for h, n in ((36, '20 μA'), (72, '40 μA'), (108, '60 μA'), (144, '80 μA')))
+    + L(50, 224, 350, 222, 'd') + T(356, 218, 'I_B = 0'.replace('_B', '<tspan dy="4" font-size="10">B</tspan>').replace(' = 0', '<tspan dy="-4"> = 0</tspan>'), 'start', 'sm') + L(50, 230, 385, 230, '', 1) + L(50, 230, 50, 30, '', 1) + L(96, 60, 96, 230, 'd') + T(92, 52, 'Saturation', c='sm') + T(220, 52, 'Active region', c='sm') + T(220, 252, 'Cut-off region (below I = 0 line)'.replace(' (below I = 0 line)', ''), c='sm') + T(385, 252, 'V (CE), volt', 'end', 'sm') + T(14, 24, 'I (C), mA', 'start', 'sm'))
+F['divider'] = svg(420, 250, 'Potentiometer as a voltage divider',
+    cell(200, 40) + L(40, 40, 200, 40) + L(208, 40, 380, 40) + L(40, 40, 40, 120) + L(380, 40, 380, 120) + P('M40 120H380', 'b') + dot(40, 120) + dot(380, 120) + T(28, 124, 'A') + T(394, 124, 'B') + L(240, 176, 240, 124, 'c', 1) + T(254, 146, 'Jockey C', 'start', 'sm') + L(40, 120, 40, 200) + L(240, 176, 240, 200)
+    + dot(40, 200) + dot(240, 200) + T(140, 205, 'Output V') + L(108, 200, 52, 200, 'd') + L(172, 200, 228, 200, 'd') + T(204, 22, 'V₀') + T(140, 110, 'l') + T(310, 110, 'Wire AB, length L', c='sm') + T(140, 236, 'V = (l / L) × V₀'))
+F['conical'] = svg(340, 280, 'Conical pendulum: forces on the bob',
+    L(110, 24, 230, 24, 'b') + L(170, 24, 170, 210, 'd') + L(170, 24, 262, 210, 'c') + '<ellipse class="s d" cx="170" cy="210" rx="92" ry="22"/>' + C(262, 210, 9, 't') + L(262, 219, 262, 264, '', 1) + T(274, 262, 'mg', 'start') + L(258, 202, 226, 137, '', 1) + T(238, 134, 'T₀', 'start') + P('M170 64A40 40 0 0 1 187.7 59.9') + T(184, 84, 'θ') + T(160, 118, 'h', 'end') + T(212, 206, 'r') + T(212, 84, 'L', 'start') + T(158, 20, 'S', 'end') + dot(170, 24))
+F['banking'] = svg(420, 260, 'Forces on a vehicle on a banked road (maximum speed: friction acts down the slope)',
+    P('M40 220H380L380 84z', 't') + P('M96 220A56 56 0 0 0 92 199') + T(112, 212, 'θ') + '<g transform="translate(225 146) rotate(-21.8)"><rect class="s w" x="-34" y="-30" width="68" height="24"/><circle class="s w" cx="-20" cy="-5" r="6"/><circle class="s w" cx="20" cy="-5" r="6"/></g>'
+    + L(216, 126, 182, 41, 'c', 1) + T(172, 40, 'N', 'end') + L(216, 126, 216, 206, '', 1) + T(224, 200, 'mg', 'start') + L(190, 142, 120, 170, 'c', 1) + T(112, 160, 'fₛ', 'end') + T(300, 246, 'Horizontal', c='sm') + T(60, 60, 'Centre of the', 'start', 'sm') + T(60, 76, 'circle is this way', 'start', 'sm') + L(100, 92, 50, 92, '', 1))
+def _pv(pts): return [(x, y) for x, y in pts]
+def _carnot():
+    g = 1.4; X = lambda v: 50 + v*62; Y = lambda p: 240 - p*33; iso = lambda K, a, b: [(X(a+(b-a)*i/30), Y(K/(a+(b-a)*i/30))) for i in range(31)]; adi = lambda K, a, b: [(X(a+(b-a)*i/30), Y(K/(a+(b-a)*i/30)**g)) for i in range(31)]
+    VA, VB, KH = .95, 2.0, 5.9; TH, TC = KH, KH/1.45; f = (TH/TC)**(1/(g-1)); VC, VD = VB*f, VA*f
+    ab = iso(TH, VA, VB); bc = adi(TH*VB**(g-1), VB, VC); cd = iso(TC, VC, VD); da = adi(TH*VA**(g-1), VD, VA); al = ab + bc + cd + da
+    lab = ''.join(dot(round(x, 1), round(y, 1)) + T(round(x+dx, 1), round(y+dy, 1), n) for (x, y), n, dx, dy in ((ab[0], 'A', -12, -2), (bc[0], 'B', 12, -4), (cd[0], 'C', 12, -4), (da[0], 'D', -10, 16)))
+    return '<path class="t" d="M' + 'L'.join(f'{x:.1f} {y:.1f}' for x, y in al) + 'z"/>' + _cv(ab, 'c') + _cv(bc) + _cv(cd, 'c') + _cv(da) + lab + T(round(ab[15][0]+12, 1), round(ab[15][1]-10, 1), 'T (hot), heat in', 'start', 'sm') + T(round(cd[12][0], 1), round(cd[12][1]+24, 1), 'T (cold), heat out', 'middle', 'sm')
+F['carnot'] = svg(400, 270, 'p–V diagram of a Carnot cycle', _carnot() + L(50, 240, 385, 240, '', 1) + L(50, 240, 50, 16, '', 1) + T(38, 24, 'p') + T(384, 258, 'V'))
+def _bb(T_, X, Y):
+    from math import exp
+    return [(X(l), Y(1e3/(l**5*(exp(14.388e3/(l*1e3*T_/1e3))-1)))) for l in [.25 + .03*i for i in range(110)]]
+def _bbc():
+    from math import exp
+    f = lambda l, T_: 1/(l**5*(exp(14388/(l*T_))-1)); m = f(2898/2000, 2000); X = lambda l: 46 + l*92; Y = lambda v: 226 - v/m*180; s = ''
+    for T_, n in ((2000, 'T₃'), (1750, 'T₂'), (1500, 'T₁')):
+        pk = 2898/T_; s += _cv([(X(.3+.03*i), Y(f(.3+.03*i, T_))) for i in range(112)], 'c') + T(round(X(pk)+4, 1), round(Y(f(pk, T_))-6, 1), n, 'start') + dot(round(X(pk), 1), round(Y(f(pk, T_)), 1))
+    s += P('M' + 'L'.join(f'{X(2898/T_):.1f} {Y(f(2898/T_, T_)):.1f}' for T_ in (2000, 1900, 1800, 1700, 1600, 1500, 1300)), 'd')
+    return s
+F['bbcurve'] = svg(420, 270, 'Energy distribution in black body radiation at three temperatures', _bbc() + L(46, 226, 405, 226, '', 1) + L(46, 226, 46, 16, '', 1) + T(400, 250, 'Wavelength λ', 'end', 'sm') + T(56, 22, 'Emissive power', 'start', 'sm') + T(300, 70, 'T₃ > T₂ > T₁'))
+F['ceamp'] = svg(460, 270, 'n-p-n transistor amplifier in common emitter mode',
+    C(220, 120, 24, 'w') + L(210, 104, 210, 136, 'b') + L(210, 112, 232, 98) + L(210, 128, 232, 142, '', 1) + T(186, 112, 'B', c='sm') + T(242, 96, 'C', 'start', 'sm') + T(242, 152, 'E', 'start', 'sm') + L(232, 98, 232, 60) + L(232, 60, 330, 60) + L(232, 142, 232, 220) + L(60, 220, 420, 220) + dot(232, 220)
+    + L(120, 120, 210, 120) + res(120, 120, 0) * 0 + C(70, 150, 13, 'w') + P('M62 150q4 -9 8 0t8 0') + T(48, 154, 'vᵢ', 'end') + L(70, 137, 70, 120) + L(70, 120, 120, 120) + L(70, 163, 70, 186) + L(60, 186, 80, 186) + L(65, 194, 75, 194, 'b') + L(70, 194, 70, 220) + T(88, 194, 'V (BB)', 'start', 'sm')
+    + res(330, 60, 50) + L(380, 60, 410, 60) + T(355, 42, 'R (L)', c='sm') + L(410, 60, 410, 128) + L(400, 128, 420, 128) + L(405, 136, 415, 136, 'b') + L(410, 136, 410, 220) + T(424, 136, 'V (CC)', 'start', 'sm') + dot(290, 60) + L(290, 60, 290, 96) + dot(290, 96) + T(290, 144, 'Output', c='sm') + T(290, 160, 'v₀', c='sm') + L(290, 180, 290, 220) + dot(290, 180) + dot(290, 220))

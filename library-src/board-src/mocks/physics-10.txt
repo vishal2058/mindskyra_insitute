@@ -1,0 +1,194 @@
+@M 1|A stone tied to a string is whirled in a vertical circle of radius 2.5 m. Its minimum speed at the highest point is (g = 10 m/s²)
+= 2.5 m/s ;; *5 m/s ;; 10 m/s ;; 11.2 m/s
+At the top the tension can be zero: $v=\sqrt{rg}=\sqrt{25}=5$ m/s
+@M 3|The molar specific heat at constant volume of an ideal monatomic gas is
+= R/2 ;; *3R/2 ;; 5R/2 ;; 7R/2
+A monatomic molecule has 3 degrees of freedom, so $C_V=\dfrac f2R=\dfrac{3R}2$.
+@M 4|The efficiency of a Carnot engine working between 600 K and 300 K is
+= 25% ;; 33% ;; *50% ;; 100%
+$\eta=1-\dfrac{T_C}{T_H}=1-\dfrac{300}{600}=0.5$
+@M 5|In linear SHM of amplitude A, the kinetic and potential energies are equal at a displacement of
+= A/4 ;; A/2 ;; *A/√2 ;; A
+$\dfrac12k(A^2-x^2)=\dfrac12kx^2\Rightarrow x=\dfrac A{\sqrt2}$
+@M 7|Two coherent sources give intensities I and 4I at a point. The maximum intensity possible there is
+= 3I ;; 5I ;; 8I ;; *9I
+$I_{max}=\left(\sqrt{I}+\sqrt{4I}\right)^2=(1+2)^2I=9I$
+@M 8|The work done in moving a charge of 5 C between two points on an equipotential surface is
+= *zero ;; 5 J ;; 1/5 J ;; infinite
+$W=q\Delta V$ and $\Delta V=0$ on an equipotential surface.
+@M 9|The sensitivity of a potentiometer can be increased by
+= increasing the potential gradient ;; *increasing the length of the wire ;; increasing the current in the wire ;; decreasing the length of the wire
+A longer wire gives a smaller potential gradient, so a small emf balances at a larger length.
+@M 10|The magnetic field well inside a long current-carrying solenoid does NOT depend on
+= the current ;; the number of turns per unit length ;; the medium inside it ;; *its radius
+$B=\mu nI$. The radius does not appear in the formula.
+@M 11|A material has a small positive magnetic susceptibility that decreases when the temperature rises. The material is
+= diamagnetic ;; *paramagnetic ;; ferromagnetic ;; a superconductor
+By Curie's law, $\chi\propto\dfrac1T$ for a paramagnetic material.
+@M 12|The core of a transformer is laminated to reduce the loss due to
+= hysteresis ;; flux leakage ;; *eddy currents ;; resistance of the windings
+The thin insulated sheets increase the resistance to the eddy currents.
+@1 2|Define the angle of contact.
+The angle between the **tangent to the free surface of the liquid** at the point of contact and the solid surface, measured **inside the liquid**.
+@1 3|Define emissivity.
+The ratio of the emissive power of a body to the emissive power of a perfect black body **at the same temperature**.
+@1 4|What is a quasi-static process?
+A process so slow that the system stays **in equilibrium** with its surroundings at every stage.
+@1 7|What is the resolving power of an optical instrument?
+Its ability to show **two close objects as separate**. It is the reciprocal of the limit of resolution.
+@1 6|What are beats?
+The periodic **rise and fall in the intensity of sound**, heard when two sound waves of slightly different frequencies and similar amplitudes superpose.
+@1 13|What is a wattless current?
+The current in a circuit in which the **average power consumed is zero**. It occurs in a pure inductor or a pure capacitor, where the phase difference is 90°.
+@1 15|Define the half-life of a radioactive element.
+The time in which **half of the nuclei** present at the start disintegrate.
+@1 8|State the SI unit of electric flux.
+**V m** (or N m²/C)
+@2 1|A solid sphere of mass 2 kg rolls without slipping at 3 m/s. Find its total kinetic energy.
+$E=\dfrac12Mv^2\left(1+\dfrac{K^2}{R^2}\right)$, and $\dfrac{K^2}{R^2}=\dfrac25$ for a solid sphere
+$E=\dfrac12\times2\times9\times\dfrac75$
+**12.6 J**
+@2 12|State any two energy losses in a transformer and how each is reduced.
+- **Resistance (copper) loss:** heating of the windings, $I^2R$. Thick copper wires are used.
+- **Eddy current loss:** heating of the core. A laminated core is used.
+- **Hysteresis loss:** energy spent in magnetising the core again and again. A soft iron or silicon steel core is used.
+- **Flux leakage:** the primary and secondary coils are wound one over the other.
+(Any two)
+@2 3|Distinguish between athermanous and diathermanous substances, with one example of each.
+<table><tr><th>Athermanous</th><th>Diathermanous</th></tr><tr><td>Do not let heat radiation pass through (t = 0)</td><td>Let heat radiation pass through (t ≠ 0)</td></tr><tr><td>They absorb the radiation and become hot</td><td>They are not heated much by the radiation</td></tr><tr><td>Example: wood, iron, water vapour</td><td>Example: rock salt, dry air, glass</td></tr></table>
+@2 4|Distinguish between a reversible process and an irreversible process.
+<table><tr><th>Reversible</th><th>Irreversible</th></tr><tr><td>Can be retraced through the same states, leaving no change in the surroundings</td><td>Cannot be retraced exactly</td></tr><tr><td>Very slow, with no friction or other loss of energy</td><td>Usually fast, with loss of energy by friction, etc.</td></tr><tr><td>Ideal. Example: a very slow isothermal expansion without friction</td><td>All natural processes. Example: free expansion of a gas</td></tr></table>
+@2 7|Unpolarised light of intensity I₀ passes through two polaroids whose transmission axes are at 30° to each other. Find the intensity of the light that comes out.
+After the first polaroid, $I_1=\dfrac{I_0}2$
+After the second, $I_2=I_1\cos^230°=\dfrac{I_0}2\times\dfrac34$
+**3I₀/8**
+@2 6|A wave is given by $y=0.04\sin2\pi\left(50t-\dfrac x{0.4}\right)$ in SI units. Find its amplitude, frequency, wavelength and speed.
+Compare with $y=A\sin2\pi\left(nt-\dfrac x\lambda\right)$.
+$A=0.04$ m, $n=50$ Hz, $\lambda=0.4$ m
+$v=n\lambda=50\times0.4=20$ m/s
+**0.04 m, 50 Hz, 0.4 m and 20 m/s**
+@2 9|A voltmeter of range 0–5 V has a resistance of 1000 Ω. How can its range be changed to 0–25 V?
+$n=\dfrac{25}5=5$
+$X=G(n-1)=1000\times4$
+**Connect 4000 Ω in series with it.**
+@2 10|Two long parallel wires carry currents in the same direction. What kind of force acts between them? Use it to define one ampere.
+**The force is attractive.** (For currents in opposite directions it is repulsive.)
+**One ampere** is the constant current which, flowing in each of two infinitely long, thin, parallel wires 1 m apart in vacuum, produces a force of $2\times10^{-7}$ N per metre of length between them.
+@2 13|Distinguish between series resonance and parallel resonance.
+<table><tr><th>Series resonance</th><th>Parallel resonance</th></tr><tr><td>Impedance is minimum (Z = R)</td><td>Impedance is maximum</td></tr><tr><td>Current is maximum</td><td>Current is minimum</td></tr><tr><td>Called an acceptor circuit; used to tune radio receivers</td><td>Called a rejector circuit; used in filters and transmitting circuits</td></tr></table>
+@2 15|What are isotopes, isobars and isotones? Give one example of each.
+- **Isotopes:** same Z, different A. Example: ${}^1_1\text{H},\,{}^2_1\text{H}$
+- **Isobars:** same A, different Z. Example: ${}^3_1\text{H},\,{}^3_2\text{He}$
+- **Isotones:** same number of neutrons, different Z. Example: ${}^3_1\text{H},\,{}^4_2\text{He}$ (2 neutrons each)
+@2 14|What is a photocell? State two uses.
+A photocell is a device that converts **light energy into electrical energy** by the photoelectric effect. It has a photosensitive emitter and a collector in an evacuated glass or quartz bulb.
+**Uses:** exposure meters of cameras, burglar alarms, automatic street lights, counting of objects on a belt (any two).
+@2 16|Distinguish between a half-wave rectifier and a full-wave rectifier.
+<table><tr><th>Half-wave</th><th>Full-wave</th></tr><tr><td>Uses one diode</td><td>Uses two diodes with a centre-tapped transformer</td></tr><tr><td>Only one half cycle gives an output</td><td>Both half cycles give an output</td></tr><tr><td>Ripple frequency = input frequency</td><td>Ripple frequency = 2 × input frequency</td></tr><tr><td>Maximum efficiency about 40.6%</td><td>Maximum efficiency about 81.2%</td></tr></table>
+@3 2|Derive an expression for the pressure at a depth h inside a liquid at rest. What is gauge pressure?
+Imagine a vertical cylinder of the liquid, of density $\rho$, area $A$ and height $h$, with its top at the free surface.
+Forces on it in the vertical direction:
+- $p_0A$ downwards, due to the atmosphere
+- its weight, $(Ah)\rho g$ downwards
+- $pA$ upwards, due to the liquid below
+It is in equilibrium: $pA=p_0A+Ah\rho g$
+**$p=p_0+h\rho g$**
+The pressure depends only on the depth and the density, and not on the area or shape of the vessel.
+**Gauge pressure** is the excess of the pressure over the atmospheric pressure: $p-p_0=h\rho g$.
+@3 2|Water flows through a horizontal pipe. At a place where the area is 40 cm², the speed is 2 m/s and the pressure is 1.5 × 10⁵ N/m². Find the speed and the pressure where the area is 10 cm². (ρ = 1000 kg/m³)
+Continuity: $v_2=\dfrac{A_1v_1}{A_2}=\dfrac{40\times2}{10}=8$ m/s
+Bernoulli (same level): $p_2=p_1-\dfrac12\rho(v_2^2-v_1^2)$
+$=1.5\times10^5-\dfrac12\times1000\times(64-4)=1.5\times10^5-0.3\times10^5$
+**8 m/s and 1.2 × 10⁵ N/m²**
+@3 3|The density of hydrogen at a pressure of 1.01 × 10⁵ N/m² is 0.09 kg/m³. Find (i) the rms speed of its molecules and (ii) the kinetic energy per unit volume of the gas.
+$p=\dfrac13\rho v_{rms}^2\Rightarrow v_{rms}=\sqrt{\dfrac{3p}\rho}$
+(i) $v_{rms}=\sqrt{\dfrac{3\times1.01\times10^5}{0.09}}=\sqrt{3.367\times10^6}=1835$ m/s
+(ii) Kinetic energy per unit volume $=\dfrac12\rho v_{rms}^2=\dfrac32p=1.5\times1.01\times10^5$
+**(i) ≈ 1835 m/s, (ii) 1.515 × 10⁵ J/m³**
+@3 4|Two moles of an ideal monatomic gas are heated at constant pressure from 300 K to 400 K. Find the work done by the gas, the change in its internal energy and the heat supplied. (R = 8.31 J/mol K)
+$W=p\Delta V=nR\Delta T=2\times8.31\times100=1662$ J
+$\Delta U=nC_V\Delta T=2\times\dfrac32\times8.31\times100=2493$ J
+$Q=\Delta U+W=2493+1662$
+**W = 1662 J, ΔU = 2493 J, Q = 4155 J**
+@3 7|Two coherent waves of equal amplitude and phase difference φ interfere. Show that the resultant intensity is I = 4I₀ cos²(φ/2). Hence find the conditions for maximum and minimum intensity.
+Let $E_1=E_0\sin\omega t$ and $E_2=E_0\sin(\omega t+\phi)$.
+$E=E_1+E_2=2E_0\cos\dfrac\phi2\,\sin\left(\omega t+\dfrac\phi2\right)$
+The resultant amplitude is $2E_0\cos\dfrac\phi2$. Intensity is proportional to the square of the amplitude. If each wave alone has intensity $I_0$:
+**$I=4I_0\cos^2\dfrac\phi2$**
+**Maximum**, $I=4I_0$: $\phi=0,2\pi,4\pi,\dots$ (path difference $n\lambda$)
+**Minimum**, $I=0$: $\phi=\pi,3\pi,5\pi,\dots$ (path difference $(2n-1)\dfrac\lambda2$)
+@3 6|A stationary wave is given by $y=4\sin\left(\dfrac{\pi x}{15}\right)\cos(96\pi t)$, with x and y in cm and t in s. Find (i) the amplitude, wavelength and frequency of the two component waves, (ii) their speed and (iii) the distance between successive nodes.
+Compare with $y=2A\sin\left(\dfrac{2\pi x}\lambda\right)\cos(2\pi nt)$.
+(i) $2A=4\Rightarrow A=2$ cm. $\dfrac{2\pi}\lambda=\dfrac\pi{15}\Rightarrow\lambda=30$ cm. $2\pi n=96\pi\Rightarrow n=48$ Hz.
+(ii) $v=n\lambda=48\times30=1440$ cm/s
+(iii) $\dfrac\lambda2=15$ cm
+**(i) 2 cm, 30 cm, 48 Hz, (ii) 14.4 m/s, (iii) 15 cm**
+@3 9|In a meter bridge, an unknown resistance X is in the left gap and R in the right gap. The null point is 40 cm from the left end. When 15 Ω is connected in series with X, the null point shifts to 60 cm. Find X and R.
+First case: $\dfrac XR=\dfrac{40}{60}=\dfrac23\quad$ (1)
+Second case: $\dfrac{X+15}R=\dfrac{60}{40}=\dfrac32\quad$ (2)
+(2) − (1): $\dfrac{15}R=\dfrac32-\dfrac23=\dfrac56\Rightarrow R=18\;\Omega$
+$X=\dfrac23\times18$
+**X = 12 Ω and R = 18 Ω**
+@3 10|Using the Biot–Savart law, derive the magnetic field at a distance R from an infinitely long straight wire carrying a current I.
+P is at a perpendicular distance $R$ from the wire. An element $dl$ is at a distance $l$ from the foot of the perpendicular and at a distance $r=\sqrt{l^2+R^2}$ from P. It makes an angle $\theta$ with $r$, and $\sin\theta=\dfrac Rr$.
+$dB=\dfrac{\mu_0}{4\pi}\dfrac{I\,dl\sin\theta}{r^2}=\dfrac{\mu_0I}{4\pi}\dfrac{R\,dl}{(l^2+R^2)^{3/2}}$
+The fields of all the elements at P are in the same direction, so they add up:
+$B=\dfrac{\mu_0IR}{4\pi}\displaystyle\int_{-\infty}^\infty\dfrac{dl}{(l^2+R^2)^{3/2}}$. The value of the integral is $\dfrac2{R^2}$.
+**$B=\dfrac{\mu_0I}{2\pi R}$**
+The direction is given by the right hand thumb rule. The field lines are circles around the wire.
+@3 13|A series circuit has $X_L$ = 40 Ω, $X_C$ = 25 Ω and R = 20 Ω. It is connected to a 220 V AC supply. Find the impedance, the rms current, the power factor and the average power.
+$Z=\sqrt{20^2+(40-25)^2}=\sqrt{400+225}=25\;\Omega$
+$I=\dfrac{220}{25}=8.8$ A
+$\cos\phi=\dfrac RZ=\dfrac{20}{25}=0.8$
+$P=E_{rms}I_{rms}\cos\phi=220\times8.8\times0.8$
+**25 Ω, 8.8 A, 0.8 and ≈ 1549 W**
+@3 15|A radioactive sample of 64 g reduces to 8 g in 24 days. Find its half-life, its decay constant and the mass left after 40 days.
+$\dfrac8{64}=\dfrac18=\left(\dfrac12\right)^3$, so 24 days = 3 half-lives and $T_{1/2}=8$ days
+$\lambda=\dfrac{0.693}8=0.0866$ per day
+40 days = 5 half-lives. Mass left $=\dfrac{64}{2^5}$
+**8 days, 0.0866 per day and 2 g**
+@3 14|State any three observations of the photoelectric effect that the wave theory of light could not explain. How does the photon theory explain each of them?
+<table><tr><th>Observation</th><th>Wave theory</th><th>Photon theory</th></tr><tr><td>There is a threshold frequency</td><td>Light of any frequency should work if it is bright enough</td><td>One photon must have at least the energy hν₀ = φ₀</td></tr><tr><td>Maximum kinetic energy does not depend on intensity</td><td>Brighter light should give faster electrons</td><td>One electron absorbs one photon, so the energy depends only on ν</td></tr><tr><td>Emission is instantaneous</td><td>Electrons should need time to collect energy</td><td>The whole energy of a photon is given in one collision</td></tr></table>
+@3 16|In a common emitter circuit, the collector current changes from 2 mA to 5 mA when the base current changes from 20 μA to 50 μA. Find β, α and the change in the emitter current.
+$\Delta I_C=3$ mA and $\Delta I_B=30$ μA $=0.03$ mA
+$\beta=\dfrac{\Delta I_C}{\Delta I_B}=\dfrac3{0.03}=100$
+$\alpha=\dfrac\beta{1+\beta}=\dfrac{100}{101}=0.99$
+$\Delta I_E=\Delta I_C+\Delta I_B=3.03$ mA
+**β = 100, α ≈ 0.99, Δ$I_E$ = 3.03 mA**
+@4 1|State the theorems of parallel and perpendicular axes. Using them, find the moment of inertia of a thin ring of mass M and radius R about (i) a diameter, (ii) a tangent in its plane and (iii) a tangent perpendicular to its plane.
+**Parallel axes:** the moment of inertia about any axis equals that about a parallel axis through the centre of mass, plus the product of the mass and the square of the distance between them: $I_o=I_c+Mh^2$.
+**Perpendicular axes:** for a plane lamina, the moment of inertia about an axis perpendicular to its plane equals the sum of those about two perpendicular axes in the plane that meet at the same point: $I_z=I_x+I_y$.
+For a ring about its own axis, $I_z=MR^2$.
+**(i) Diameter:** by symmetry $I_x=I_y=I_d$, so $2I_d=MR^2$ and **$I_d=\dfrac12MR^2$**
+**(ii) Tangent in the plane:** it is parallel to a diameter at a distance $R$. $I=\dfrac12MR^2+MR^2$, so **$I=\dfrac32MR^2$**
+**(iii) Tangent perpendicular to the plane:** it is parallel to the ring's own axis at a distance $R$. $I=MR^2+MR^2$, so **$I=2MR^2$**
+@4 5|Derive an expression for the period of a mass attached to a spring. Two springs of force constants 100 N/m and 300 N/m are joined (i) in parallel and (ii) in series, and carry a mass of 2 kg. Find the period in each case.
+A mass $m$ is attached to a light spring of force constant $k$. When it is displaced by $x$, the restoring force is $F=-kx$.
+$m\dfrac{d^2x}{dt^2}=-kx\Rightarrow\dfrac{d^2x}{dt^2}=-\dfrac kmx$
+Compare with $\dfrac{d^2x}{dt^2}=-\omega^2x$: $\;\omega=\sqrt{\dfrac km}$
+**$T=\dfrac{2\pi}\omega=2\pi\sqrt{\dfrac mk}$**
+**(i) Parallel:** $k_p=k_1+k_2=400$ N/m
+$T=2\times3.142\times\sqrt{\dfrac2{400}}=6.284\times0.0707$, so **T ≈ 0.44 s**
+**(ii) Series:** $k_s=\dfrac{k_1k_2}{k_1+k_2}=\dfrac{100\times300}{400}=75$ N/m
+$T=6.284\times\sqrt{\dfrac2{75}}=6.284\times0.1633$, so **T ≈ 1.03 s**
+@4 8|With a neat labelled diagram, explain the principle, construction and working of a Van de Graaff generator.
+**Principle:** charge given to the inside of a hollow conductor moves at once to its outer surface. Also, charge leaks from sharp points (corona discharge). So charge can be added again and again to build a very high potential.
+[[vandegraaff]]
+**Construction:** a large hollow metal dome stands on a tall insulating column. An insulating belt runs over two pulleys, one at the bottom and one inside the dome. A comb of sharp points near the lower pulley is connected to a high voltage source. An upper comb is joined to the inner side of the dome.
+**Working:**
+- The lower comb **sprays positive charge** on the moving belt.
+- The belt carries the charge up into the dome. The upper comb collects it, and it spreads over the **outer surface** of the dome.
+- As this continues, the charge and the potential $V=\dfrac{Q}{4\pi\varepsilon_0R}$ of the dome keep rising, up to a few million volts.
+The machine is kept in a steel tank of gas at high pressure to reduce leakage. It is used to accelerate charged particles.
+@4 11|Distinguish between diamagnetic, paramagnetic and ferromagnetic materials on any four points.
+<table><tr><th>Point</th><th>Diamagnetic</th><th>Paramagnetic</th><th>Ferromagnetic</th></tr><tr><td>In a magnetic field</td><td>Weakly repelled</td><td>Weakly attracted</td><td>Strongly attracted</td></tr><tr><td>Susceptibility χ</td><td>Small and negative</td><td>Small and positive</td><td>Large and positive</td></tr><tr><td>Relative permeability</td><td>Slightly less than 1</td><td>Slightly more than 1</td><td>Much more than 1</td></tr><tr><td>Net magnetic moment of an atom</td><td>Zero</td><td>Not zero, but randomly directed</td><td>Not zero, and aligned within domains</td></tr><tr><td>Effect of temperature</td><td>χ does not depend on T</td><td>χ ∝ 1/T (Curie's law)</td><td>Becomes paramagnetic above the Curie temperature</td></tr><tr><td>Examples</td><td>Bismuth, copper, water</td><td>Aluminium, platinum, oxygen</td><td>Iron, cobalt, nickel</td></tr></table>
+(Any four points)
+@4 12|A conducting rod of length l slides at a uniform speed v on two parallel rails joined by a resistance R, at right angles to a magnetic field B. Derive expressions for the induced emf, the current, the force needed and the power. Show that energy is conserved.
+In time $dt$ the rod moves a distance $v\,dt$, so the area of the circuit changes by $lv\,dt$.
+**Emf:** $|e|=\dfrac{d\phi}{dt}=\dfrac{B\,lv\,dt}{dt}$, so **$e=Blv$**
+**Current:** **$I=\dfrac eR=\dfrac{Blv}R$**
+**Force:** the field exerts a force $BIl$ on the rod, opposite to its motion (Lenz's law). To keep the speed uniform, an equal external force is needed:
+**$F=BIl=\dfrac{B^2l^2v}R$**
+**Mechanical power supplied:** $P=Fv$, so **$P=\dfrac{B^2l^2v^2}R$**
+**Electrical power dissipated:** $I^2R=\left(\dfrac{Blv}R\right)^2R=\dfrac{B^2l^2v^2}R$
+The two are equal. All the mechanical work done is converted into electrical energy, and then into heat. **Energy is conserved.**

@@ -1,0 +1,212 @@
+@M 4|The second law of thermodynamics deals with the transfer of
+= work done ;; *energy ;; momentum ;; mass
+It fixes the direction in which heat energy flows on its own: from a hotter body to a colder body.
+@M 7|Monochromatic light falls on a slit 0.2 mm wide. On a screen 3.5 m away, the first minimum is 9.1 mm from the centre of the central maximum. The wavelength of the light is
+= 2600 Å ;; 4000 Å ;; 4300 Å ;; *5200 Å
+$\lambda=\dfrac{ay}D=\dfrac{0.2\times10^{-3}\times9.1\times10^{-3}}{3.5}=5.2\times10^{-7}$ m
+@M 7|When unpolarised light passes through a polariser, its intensity
+= *decreases ;; increases ;; remains unchanged ;; depends on the orientation of the polariser
+Only the component along the polarising axis passes. The intensity becomes half, for every orientation of the polariser.
+@M 16|A photodiode is used in
+= a brake indicator ;; a regulated power supply ;; *an optocoupler ;; a logic gate
+In an optocoupler, light from an LED falls on a photodiode. This links two circuits without a direct electrical connection.
+@M 12|The total number of magnetic field lines passing normally through the plane of a coil is called the
+= displacement current ;; eddy current ;; self-inductance ;; *magnetic flux
+$\phi=BA\cos\theta$. Its SI unit is the weber.
+@M 15|The fraction of the nuclei of a radioactive element that disintegrates in one mean life is
+= $\dfrac1e$ ;; *$1-\dfrac1e$ ;; $e$ ;; $e-1$
+At $t=\tau=\dfrac1\lambda$, $N=N_0e^{-1}$. So the fraction disintegrated is $1-\dfrac1e\approx0.63$.
+@M 2|A flat glass plate of area 10 cm² moves with a uniform velocity of 1 cm/s over a liquid layer 2 mm thick. The velocity gradient in the layer is
+= 2 × 10⁻³ s⁻¹ ;; 0.01 s⁻¹ ;; *5 s⁻¹ ;; 500 s⁻¹
+$\dfrac{dv}{dx}=\dfrac{1\times10^{-2}}{2\times10^{-3}}=5$ s⁻¹
+@M 6|A string is fixed at one end and its other end is free. For a standing wave on it, the length of the string must be
+= *an odd integral multiple of λ/4 ;; an odd integral multiple of λ/2 ;; an odd integral multiple of λ ;; an even integral multiple of λ
+The fixed end is a node and the free end is an antinode, so $L=(2n-1)\dfrac\lambda4$.
+@M 3|Which of these is diathermanous?
+= *Dry air ;; Iron ;; Water vapour ;; Wood
+Dry air lets heat radiation pass through it. The other three absorb it.
+@M 5|Which of these is NOT a characteristic of simple harmonic motion?
+= Its acceleration is maximum at the extreme position ;; It is the projection of a uniform circular motion on a diameter ;; Its velocity is maximum at the mean position ;; *Its velocity–time graph is a straight line
+The velocity varies as a sine or cosine function of time, so the graph is a sine curve.
+@1 1|Why does a motorcyclist moving fast along a level curve lean more than a cyclist moving slowly along the same curve?
+The angle with the vertical is given by $\tan\theta=\dfrac{v^2}{rg}$. For the same $r$, **a greater speed needs a greater angle of leaning**.
+@1 16|In a common base connection the emitter current is 6.28 mA and the collector current is 6.20 mA. Find the DC current gain.
+$\alpha=\dfrac{I_C}{I_E}=\dfrac{6.20}{6.28}$
+**α ≈ 0.987**
+@1 5|A body of mass 0.5 kg performs SHM with amplitude 3 cm. The force constant is 10 N/m. Find its total energy.
+$E=\dfrac12kA^2=\dfrac12\times10\times(0.03)^2$
+**4.5 × 10⁻³ J**
+@1 15|Define the ionisation energy of an electron in an atom.
+The minimum energy needed to remove the electron completely from the atom in its ground state. For hydrogen it is **13.6 eV**.
+@1 10|State the relation between the tesla and the gauss.
+**1 tesla = 10⁴ gauss**
+@1 2|What is the hydrostatic paradox?
+The pressure at the bottom of vessels of different shapes is the same when the liquid is filled to the same height. **It does not depend on the shape of the vessel or the amount of liquid.**
+@1 4|Give an example of a process in which heat is added to an object without a change in its temperature.
+**Melting of ice at 0 °C** (or boiling of water at 100 °C). The heat is used to change the state.
+@1 13|In which part of an alternating current circuit is power dissipated?
+**Only in the resistance.** A pure inductor and a pure capacitor dissipate no power over a full cycle.
+@2 6|A pipe closed at one end can produce overtones at frequencies 640 Hz, 896 Hz and 1152 Hz. Calculate the fundamental frequency.
+A closed pipe gives only odd harmonics, so successive overtones differ by $2n$.
+$2n=896-640=256$ Hz, and $1152-896=256$ Hz
+$n=128$ Hz. Check: 640 = 5 × 128, 896 = 7 × 128, 1152 = 9 × 128, all odd multiples.
+**Fundamental frequency = 128 Hz**
+@2 13|An alternating emf is applied to a series combination of an inductor and a resistor of 100 Ω. The impedance of the circuit is 100√2 Ω. What is the phase difference between the emf and the current?
+$\cos\phi=\dfrac RZ=\dfrac{100}{100\sqrt2}=\dfrac1{\sqrt2}$
+**φ = 45° (π/4 rad)**, and the emf leads the current
+@2 3|The velocities of five molecules are 2, 3, 4, 5 and 6 m/s. Find their root mean square velocity.
+$v_{rms}=\sqrt{\dfrac{2^2+3^2+4^2+5^2+6^2}5}=\sqrt{\dfrac{90}5}=\sqrt{18}$
+**≈ 4.24 m/s**
+@2 14|Draw a neat labelled graph of photocurrent against accelerating potential, for a fixed intensity but different frequencies of incident light on the same emitter.
+[[pcfreq]]
+The saturation current is the same because the intensity is fixed. A higher frequency gives a larger stopping potential.
+@2 12|State the factors on which the magnetic coupling coefficient of two coils depends.
+- The **distance** between the two coils
+- Their **relative orientation**
+- The **core** on which they are wound (its permeability), and their shapes and sizes
+@2 9|Four resistances 4 Ω, 4 Ω, 4 Ω and 12 Ω form a Wheatstone network. Find the resistance which, connected across the 12 Ω resistance, will balance the network.
+For balance, the fourth arm must be $4\;\Omega$, because $\dfrac44=\dfrac44$.
+$\dfrac{12X}{12+X}=4\Rightarrow12X=48+4X\Rightarrow X=6$
+**6 Ω, in parallel with the 12 Ω resistance**
+@2 10|The wires that connect the battery of an automobile to its starting motor carry a current of 300 A for a short time. The wires are 70 cm long and 1.5 cm apart. Find the force per unit length between them.
+The wires are long compared with their separation, so $\dfrac Fl=\dfrac{\mu_0I_1I_2}{2\pi d}$
+$=\dfrac{2\times10^{-7}\times300\times300}{1.5\times10^{-2}}$
+**1.2 N/m, repulsive**, because the currents are in opposite directions
+@2 1|Express the kinetic energy of a rotating body in terms of its angular momentum.
+$E=\dfrac12I\omega^2$ and $L=I\omega$, so $\omega=\dfrac LI$
+$E=\dfrac12I\left(\dfrac LI\right)^2$
+**$E=\dfrac{L^2}{2I}$**
+@2 11|Obtain an expression for the orbital magnetic moment of an electron revolving around the nucleus of an atom.
+An electron of charge $e$ moves with speed $v$ in an orbit of radius $r$. Its period is $T=\dfrac{2\pi r}v$.
+Current $I=\dfrac eT=\dfrac{ev}{2\pi r}$
+Magnetic moment $m_{orb}=IA=\dfrac{ev}{2\pi r}\times\pi r^2$
+**$m_{orb}=\dfrac{evr}2$**. In terms of angular momentum, $m_{orb}=\dfrac e{2m_e}L$.
+@2 7|State the theories proposed to explain the nature of light.
+- **Newton's corpuscular theory:** light is a stream of tiny particles.
+- **Huygens' wave theory:** light travels as waves.
+- **Maxwell's electromagnetic theory:** light is an electromagnetic wave.
+- **Planck–Einstein quantum theory:** light consists of packets of energy called photons.
+@2 2|Define: (i) range of molecular attraction, (ii) sphere of influence.
+**Range of molecular attraction:** the maximum distance from a molecule up to which its molecular force is effective. It is about 10⁻⁹ m.
+**Sphere of influence:** an imaginary sphere with the molecule at its centre and radius equal to the range of molecular attraction.
+@2 4|Write a short note on the cyclic process.
+A process in which the system returns to its initial state after a series of changes.
+- Its p–V graph is a **closed loop**.
+- $\Delta U=0$, so $Q=W$.
+- The work done in one cycle equals the **area of the loop**. It is positive for a clockwise loop.
+@3 16|Explain the output characteristics of an n-p-n transistor in the common emitter configuration.
+The graph of collector current $I_C$ against collector–emitter voltage $V_{CE}$, at a constant base current $I_B$, is called the output characteristic.
+[[outchar]]
+- **Saturation region:** for small $V_{CE}$, $I_C$ rises quickly. Both junctions are forward biased.
+- **Active region:** $I_C$ is almost independent of $V_{CE}$ and depends on $I_B$. The transistor works here as an amplifier.
+- **Cut-off region:** when $I_B=0$, only a very small leakage current flows.
+Current gain in the active region: $\beta=\left(\dfrac{\Delta I_C}{\Delta I_B}\right)_{V_{CE}}$
+@3 8|Two capacitors C₁ and C₂ have capacitances in the ratio 1 : 2. Find the ratio of the potential differences that must be applied across their parallel and series combinations so that the energy stored is the same.
+Let $C_1=C$ and $C_2=2C$.
+$C_p=C+2C=3C,\quad C_s=\dfrac{C\times2C}{3C}=\dfrac{2C}3$
+Equal energy: $\dfrac12C_pV_p^2=\dfrac12C_sV_s^2$
+$\dfrac{V_p}{V_s}=\sqrt{\dfrac{C_s}{C_p}}=\sqrt{\dfrac{2C/3}{3C}}=\sqrt{\dfrac29}$
+**$V_p:V_s=\sqrt2:3$** (about 0.47 : 1)
+@3 11|The electron in a hydrogen atom moves at 2.3 × 10⁶ m/s in an orbit of radius 0.53 Å. Calculate the magnetic moment of the revolving electron.
+$m_{orb}=\dfrac{evr}2$
+$=\dfrac{1.6\times10^{-19}\times2.3\times10^6\times0.53\times10^{-10}}2$
+$=\dfrac{1.95\times10^{-23}}2$
+**≈ 9.75 × 10⁻²⁴ A m²**
+@3 14|The threshold frequency of a metal is 1.7 × 10¹⁵ Hz. When light of frequency 2.2 × 10¹⁵ Hz falls on it, the kinetic energy of the emitted photoelectrons is 3.3 × 10⁻¹⁹ J. Calculate Planck's constant.
+Einstein's equation: $K_{max}=h\nu-h\nu_0=h(\nu-\nu_0)$
+$h=\dfrac{3.3\times10^{-19}}{(2.2-1.7)\times10^{15}}=\dfrac{3.3\times10^{-19}}{0.5\times10^{15}}$
+**h = 6.6 × 10⁻³⁴ J s**
+@3 2|A capillary tube of radius 1 mm is dipped in mercury. The mercury inside the tube is 0.536 cm below the level outside. Find the angle of contact of mercury with glass. (T = 0.485 N/m, ρ = 13.6 × 10³ kg/m³)
+$h=\dfrac{2T\cos\theta}{r\rho g}\Rightarrow\cos\theta=\dfrac{hr\rho g}{2T}$, with $h=-0.536\times10^{-2}$ m
+$\cos\theta=\dfrac{-0.536\times10^{-2}\times10^{-3}\times13.6\times10^3\times9.8}{2\times0.485}=-0.7364$
+$\cos^{-1}(0.7364)\approx42°34'$, so $\theta=180°-42°34'$
+**θ ≈ 137°26′**
+@3 6|Two organ pipes, both open at both ends, are sounded together and 5 beats are heard per second. The shorter pipe is 0.25 m long. Find the length of the other pipe. (Speed of sound = 350 m/s, end correction at one end = 0.015 m for both pipes)
+Corrected length of the shorter pipe $=0.25+2\times0.015=0.28$ m
+$n_1=\dfrac v{2L_1}=\dfrac{350}{2\times0.28}=625$ Hz
+The longer pipe has the lower frequency: $n_2=625-5=620$ Hz
+$L_2=\dfrac{350}{2\times620}=0.2823$ m
+Actual length $=0.2823-0.03$
+**≈ 0.252 m**
+@3 4|Explain how a gas can be expanded at constant temperature.
+The gas is kept in a cylinder with **conducting walls**, in contact with a large heat reservoir at temperature T, and closed by a frictionless piston.
+- The load on the piston is reduced **very slowly**, in small steps. The gas expands a little each time and does work.
+- This work tends to cool the gas, but heat flows in at once from the reservoir and keeps the temperature at T.
+For an ideal gas $\Delta U=0$, so $Q=W=nRT\ln\dfrac{V_f}{V_i}$. All the heat taken in is converted into work. This is an **isothermal expansion**.
+@3 13|What is a choke coil? Explain why it is preferred to a resistance for controlling an alternating current.
+A choke coil is a coil of **large inductance and very small resistance**, wound on a laminated soft iron core.
+- It controls the current by its reactance $X_L=\omega L$: $\;I=\dfrac E{\sqrt{R^2+\omega^2L^2}}$
+- The average power is $P=E_{rms}I_{rms}\cos\phi$, with $\cos\phi=\dfrac R{\sqrt{R^2+\omega^2L^2}}\approx0$.
+So the current is reduced with almost **no loss of energy**. A resistance would waste energy as heat, $I^2R$. A choke is used with fluorescent tubes.
+It does not work for direct current, because then $X_L=0$.
+@3 10|State the advantages and limitations of a cyclotron.
+**Advantages**
+- It gives heavy charged particles a very high energy with a moderate voltage, by using it again and again.
+- It is compact, because the particles move in a spiral path.
+- The beams are used in nuclear research and to make radioisotopes for medicine.
+**Limitations**
+- It cannot accelerate **neutral particles** such as neutrons.
+- It is not suitable for **electrons**. Being very light, they soon reach speeds at which their mass increases, and they go out of step with the electric field.
+- At very high speeds, the increase in mass limits the energy of positive ions too.
+@3 8|Derive an expression for the potential energy of a system of two point charges.
+Two charges $q_1$ and $q_2$ are brought from infinity to points A and B, a distance $r$ apart.
+Bringing $q_1$ first needs no work, because there is no field: $W_1=0$.
+The potential at B due to $q_1$ is $V=\dfrac1{4\pi\varepsilon_0}\dfrac{q_1}r$
+The work done to bring $q_2$ to B is $W_2=q_2V=\dfrac1{4\pi\varepsilon_0}\dfrac{q_1q_2}r$
+The total work is stored as potential energy:
+**$U=\dfrac1{4\pi\varepsilon_0}\dfrac{q_1q_2}r$**
+U is positive for like charges and negative for unlike charges.
+@3 7|The path differences for bright and dark bands are nλ and (2n − 1)λ/2. Using these, obtain an expression for the band width.
+In a two-source arrangement with slit separation $d$ and screen distance $D$, the path difference at a distance $x$ from the centre is $\dfrac{xd}D$.
+**Bright bands:** $\dfrac{x_nd}D=n\lambda\Rightarrow x_n=\dfrac{n\lambda D}d$
+$W=x_{n+1}-x_n=\dfrac{\lambda D}d$
+**Dark bands:** $\dfrac{x_nd}D=(2n-1)\dfrac\lambda2\Rightarrow x_n=\dfrac{(2n-1)\lambda D}{2d}$
+$W=x_{n+1}-x_n=\dfrac{\lambda D}d$
+**Bright and dark bands have the same width, $W=\dfrac{\lambda D}d$.**
+@3 5|A particle in SHM has velocities v₁ and v₂ at distances x₁ and x₂ from the centre of its path. Show that its period is $T=2\pi\sqrt{\dfrac{x_2^2-x_1^2}{v_1^2-v_2^2}}$.
+For SHM, $v^2=\omega^2(A^2-x^2)$
+$v_1^2=\omega^2(A^2-x_1^2)$ and $v_2^2=\omega^2(A^2-x_2^2)$
+Subtracting, $v_1^2-v_2^2=\omega^2(x_2^2-x_1^2)$
+$\omega=\sqrt{\dfrac{v_1^2-v_2^2}{x_2^2-x_1^2}}$ and $T=\dfrac{2\pi}\omega$
+$T=2\pi\sqrt{\dfrac{x_2^2-x_1^2}{v_1^2-v_2^2}}$. Hence proved.
+@4 1|Derive an expression for the time period of a conical pendulum.
+A bob of mass $m$, tied to a string of length $L$, moves in a horizontal circle of radius $r$. The string makes an angle $\theta$ with the vertical.
+[[conical]]
+The forces on the bob are its weight $mg$ and the tension $T_0$.
+Vertical: $T_0\cos\theta=mg\quad$ (1)
+Horizontal: $T_0\sin\theta=mr\omega^2\quad$ (2)
+Dividing (2) by (1), $\tan\theta=\dfrac{r\omega^2}g\Rightarrow\omega^2=\dfrac{g\tan\theta}r$
+From the figure, $r=L\sin\theta$, so $\omega^2=\dfrac g{L\cos\theta}$
+Period $T=\dfrac{2\pi}\omega$
+**$T=2\pi\sqrt{\dfrac{L\cos\theta}g}=2\pi\sqrt{\dfrac hg}$**, where $h=L\cos\theta$ is the height of the cone
+@4 12|Obtain an expression for the energy density of a magnetic field.
+When the current in a coil of self-inductance $L$ grows, the source works against the induced emf $L\dfrac{dI}{dt}$.
+$dW=L\dfrac{dI}{dt}\cdot I\,dt=LI\,dI$
+$W=\displaystyle\int_0^ILI\,dI=\dfrac12LI^2$, stored as magnetic energy $U_B$
+For a long solenoid of length $l$, area $A$ and $n$ turns per unit length: $L=\mu_0n^2Al$ and $B=\mu_0nI$, so $I=\dfrac B{\mu_0n}$
+$U_B=\dfrac12\mu_0n^2Al\left(\dfrac B{\mu_0n}\right)^2=\dfrac{B^2}{2\mu_0}Al$
+The volume of the field is $Al$. Energy density $u_B=\dfrac{U_B}{Al}$
+**$u_B=\dfrac{B^2}{2\mu_0}$**
+@4 15|(a) Find x and y in the nuclear reaction ${}^{227}_{89}\text{Ac}\to{}^{211}_{82}\text{Pb}+x\left[{}^4_2\text{He}\right]+y\left[{}^{\;0}_{-1}e\right]$. (b) What is the binding energy of a nucleus?
+**(a)** Mass number: $227=211+4x\Rightarrow x=4$
+Atomic number: $89=82+2x-y=82+8-y\Rightarrow y=1$
+**x = 4 and y = 1**
+**(b)** The binding energy is the energy needed to separate a nucleus completely into its protons and neutrons. It equals the energy released when the nucleus is formed from them.
+The mass of a nucleus is less than the total mass of its nucleons. The difference is the mass defect: $\Delta M=Zm_p+(A-Z)m_n-M$
+**$E_B=\Delta M\,c^2$**
+@4 3|(a) Show that the average energy per molecule is proportional to the absolute temperature of the gas. (b) 2000 calories of radiant heat fall on a body. It absorbs 550 calories. Find the coefficient of emission of the body.
+**(a)** From kinetic theory, $pV=\dfrac13Nm\overline{v^2}=\dfrac23N\left(\dfrac12m\overline{v^2}\right)$
+For an ideal gas, $pV=Nk_BT$
+Equating, $\dfrac12m\overline{v^2}=\dfrac32k_BT$
+$k_B$ is a constant, so the **average energy per molecule ∝ T**.
+**(b)** Coefficient of absorption $a=\dfrac{550}{2000}=0.275$
+By Kirchhoff's law, $e=a$.
+**Coefficient of emission = 0.275**
+@4 9|(a) State the demerits of a potentiometer. (b) Draw a neat labelled diagram of a potentiometer used as a voltage divider. (c) A voltmeter has a range of 0–20 V and a resistance of 500 Ω. How can it be used to measure 0–200 V?
+**(a)** It is not portable, because the wire is long. It does not give a direct reading, so measurement takes time.
+**(b)**
+[[divider]]
+The output is $V=\dfrac lL\,V_0$, where $l$ is the length up to the jockey.
+**(c)** Full-scale current $I_g=\dfrac{20}{500}=0.04$ A
+$R=\dfrac V{I_g}-G=\dfrac{200}{0.04}-500=5000-500$
+**Connect 4500 Ω in series with the voltmeter.**

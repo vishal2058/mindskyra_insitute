@@ -1,0 +1,211 @@
+@M 1|A ring and a disc of the same radius roll down the same incline from rest, without slipping. The ratio of their speeds at the bottom (ring : disc) is
+= 1 : 1 ;; 2 : √3 ;; *√3 : 2 ;; 1 : √2
+$v=\sqrt{\dfrac{2gh}{1+K^2/R^2}}$. Ring: $v^2=gh$. Disc: $v^2=\dfrac43gh$. The ratio is $\sqrt{\dfrac34}$.
+@M 2|Water flows out of a small hole 5 m below the free surface of a large open tank. The speed of efflux is about
+= 4.9 m/s ;; *9.9 m/s ;; 19.6 m/s ;; 98 m/s
+$v=\sqrt{2gh}=\sqrt{2\times9.8\times5}=\sqrt{98}\approx9.9$ m/s
+@M 3|The absolute temperature of a black body is doubled. The wavelength of its maximum emission
+= is doubled ;; becomes 16 times ;; remains the same ;; *becomes half
+By Wien's law, $\lambda_{max}T=b$, so $\lambda_{max}\propto\dfrac1T$.
+@M 4|A gas absorbs 500 J of heat and does 200 J of work. The change in its internal energy is
+= *+300 J ;; −300 J ;; +700 J ;; +200 J
+$\Delta U=Q-W=500-200=300$ J
+@M 5|A mass on a spring has period T. The spring is cut into two equal halves and the same mass is hung from one half. The new period is
+= 2T ;; √2 T ;; *T/√2 ;; T/2
+Half the spring has force constant $2k$. $T'=2\pi\sqrt{\dfrac m{2k}}=\dfrac T{\sqrt2}$
+@M 6|Two waves of the same amplitude a and the same frequency superpose with a phase difference of 120°. The resultant amplitude is
+= 0 ;; *a ;; √2 a ;; 2a
+$A=2a\cos\dfrac\phi2=2a\cos60°=a$
+@M 8|Three equal capacitors are connected first in parallel and then in series. The ratio of the two equivalent capacitances is
+= 1 : 9 ;; 1 : 3 ;; 3 : 1 ;; *9 : 1
+$C_p=3C$ and $C_s=\dfrac C3$, so $\dfrac{C_p}{C_s}=9$.
+@M 12|The flux linked with a coil is φ = 5t² + 3t + 2 weber, with t in seconds. The magnitude of the emf induced at t = 2 s is
+= *23 V ;; 28 V ;; 20 V ;; 13 V
+$|e|=\dfrac{d\phi}{dt}=10t+3=23$ V
+@M 14|The momentum of a photon of wavelength 6.63 Å is
+= 10⁻³⁴ kg m/s ;; 10⁻²⁷ kg m/s ;; *10⁻²⁴ kg m/s ;; 10⁻¹⁹ kg m/s
+$p=\dfrac h\lambda=\dfrac{6.63\times10^{-34}}{6.63\times10^{-10}}=10^{-24}$ kg m/s
+@M 15|The half-life of a radioactive element is 10 days. The fraction that decays in 30 days is
+= 1/8 ;; *7/8 ;; 1/3 ;; 2/3
+30 days = 3 half-lives. Fraction left $=\dfrac1{2^3}=\dfrac18$, so $\dfrac78$ has decayed.
+@1 2|State Pascal's law.
+The pressure applied at any point of an enclosed fluid at rest is transmitted **equally and undiminished** to every point of the fluid and to the walls of the container.
+@1 3|How many degrees of freedom does a rigid diatomic molecule have?
+**5** (3 translational and 2 rotational)
+@1 5|What is meant by the phase of an SHM?
+The physical quantity that describes the **state of oscillation** (the position and direction of motion) of the particle at that instant. In $x=A\sin(\omega t+\phi)$ it is $(\omega t+\phi)$.
+@1 7|Define optical path length.
+The distance light would travel in vacuum in the time it takes to travel a distance $d$ in the medium. **Optical path = μd**
+@1 9|State Kirchhoff's current law.
+The algebraic sum of the currents at any junction of an electrical network is **zero**: $\sum I=0$.
+@1 13|What is the reactance of a capacitor for a direct current?
+**Infinite**, because $X_C=\dfrac1{2\pi fC}$ and $f=0$ for direct current
+@1 14|Define the photoelectric work function of a metal.
+The **minimum energy** needed to remove an electron from the surface of the metal: $\phi_0=h\nu_0$.
+@1 15|Define mass defect.
+The **difference** between the total mass of the free nucleons of a nucleus and the actual mass of the nucleus.
+@2 1|Distinguish between centripetal force and centrifugal force. (two points)
+<table><tr><th>Centripetal force</th><th>Centrifugal force</th></tr><tr><td>Acts towards the centre of the circle</td><td>Acts away from the centre</td></tr><tr><td>It is a real force, provided by tension, friction, gravitation, etc.</td><td>It is a pseudo force, seen only in the rotating (non-inertial) frame</td></tr></table>
+Both have the magnitude $\dfrac{mv^2}r$.
+@2 7|What are coherent sources? Why can two independent bulbs not act as coherent sources?
+Coherent sources emit waves of the same frequency with a **constant phase difference**.
+In a bulb, light comes from a very large number of atoms that emit at random. The phase difference between two bulbs changes about 10⁸ times a second, so no steady interference pattern is formed.
+@2 12|State Lenz's law. Explain how it follows from the conservation of energy.
+**Lenz's law:** the direction of the induced current is such that it opposes the change that produces it.
+When a magnet is pushed towards a coil, the coil repels it. Work must be done against this repulsion, and this work appears as electrical energy. If the coil helped the motion instead, energy would be created from nothing, which is impossible.
+@2 2|How does the viscosity of (i) liquids and (ii) gases change when the temperature rises? Give the reason.
+**(i) Liquids: it decreases.** The cohesive forces between the molecules become weaker.
+**(ii) Gases: it increases.** The molecules move faster and transfer more momentum between the layers.
+@2 3|Find the rms speed of nitrogen molecules at 27 °C. (Molar mass = 28 × 10⁻³ kg/mol)
+$v_{rms}=\sqrt{\dfrac{3RT}{M_0}}=\sqrt{\dfrac{3\times8.31\times300}{28\times10^{-3}}}=\sqrt{2.67\times10^5}$
+**≈ 517 m/s**
+@2 6|A sonometer wire 50 cm long vibrates at 256 Hz. The tension is made 4 times and the length is changed to 80 cm. Find the new frequency.
+$n=\dfrac1{2L}\sqrt{\dfrac Tm}$, so $\dfrac{n_2}{n_1}=\dfrac{L_1}{L_2}\sqrt{\dfrac{T_2}{T_1}}=\dfrac{50}{80}\times2=1.25$
+$n_2=1.25\times256$
+**320 Hz**
+@2 8|Two charges of +4 nC and −2 nC are 6 cm apart. Find the electric potential at the midpoint of the line joining them.
+Each charge is 0.03 m from the midpoint.
+$V=\dfrac1{4\pi\varepsilon_0}\cdot\dfrac{q_1+q_2}r=\dfrac{9\times10^9\times(4-2)\times10^{-9}}{0.03}$
+**600 V**
+@2 9|On a potentiometer wire, a cell of emf 1.5 V balances at 300 cm. A second cell balances at 240 cm. Find the emf of the second cell.
+$\dfrac{E_2}{E_1}=\dfrac{l_2}{l_1}=\dfrac{240}{300}=0.8$
+$E_2=0.8\times1.5$
+**1.2 V**
+@2 13|A pure inductor of 0.5 H is connected to a 220 V, 50 Hz supply. Find its reactance and the rms current.
+$X_L=2\pi fL=2\times3.142\times50\times0.5=157.1\;\Omega$
+$I_{rms}=\dfrac{220}{157.1}$
+**157.1 Ω and 1.4 A**
+@2 10|An electron moves at 2 × 10⁶ m/s at right angles to a magnetic field of 2 × 10⁻³ T. Find the radius of its path.
+$r=\dfrac{mv}{qB}=\dfrac{9.1\times10^{-31}\times2\times10^6}{1.6\times10^{-19}\times2\times10^{-3}}$
+**≈ 5.7 × 10⁻³ m (5.7 mm)**
+@2 11|The magnetic susceptibility of iron in a certain field is 499. Find its relative permeability and its permeability.
+$\mu_r=1+\chi=1+499=500$
+$\mu=\mu_r\mu_0=500\times4\times3.142\times10^{-7}$
+**$\mu_r$ = 500 and μ ≈ 6.28 × 10⁻⁴ Wb/A m**
+@2 16|In a transistor, why is (i) the emitter heavily doped and (ii) the base thin and lightly doped?
+**(i)** The emitter must supply a **large number of charge carriers**.
+**(ii)** Very few carriers then recombine in the base, so **most of them reach the collector**. The base current stays small and the current gain is high.
+@3 2|State the law of efflux. Derive the expression for the speed of efflux.
+**Torricelli's law:** the speed of efflux from a small hole at a depth $h$ below the free surface of a liquid equals the speed of a body falling freely through the height $h$.
+**Proof:** a wide open tank has a small hole at depth $h$. Apply Bernoulli's equation at the free surface and at the hole. Both are at atmospheric pressure $p_0$.
+$p_0+\dfrac12\rho v_1^2+\rho gh=p_0+\dfrac12\rho v^2$
+By continuity, $A_1v_1=Av$. As $A\ll A_1$, the surface falls very slowly and $v_1\approx0$.
+$\rho gh=\dfrac12\rho v^2$
+**$v=\sqrt{2gh}$**
+@3 3|State Wien's displacement law. The radiation from the Sun is most intense at 500 nm. Find the surface temperature of the Sun. At what wavelength does a star at 10,000 K emit most strongly? (b = 2.897 × 10⁻³ m K)
+**Wien's law:** the wavelength at which the emissive power of a black body is maximum is inversely proportional to its absolute temperature: $\lambda_{max}T=b$.
+Sun: $T=\dfrac{2.897\times10^{-3}}{500\times10^{-9}}=5794$ K
+Star: $\lambda_{max}=\dfrac{2.897\times10^{-3}}{10^4}=2.897\times10^{-7}$ m
+**Sun ≈ 5794 K, star ≈ 290 nm**
+@3 4|With a p–V diagram, describe the four steps of a Carnot cycle and state its efficiency.
+[[carnot]]
+- **A → B, isothermal expansion** at $T_H$: the gas absorbs heat $Q_H$ from the hot reservoir.
+- **B → C, adiabatic expansion:** the temperature falls from $T_H$ to $T_C$.
+- **C → D, isothermal compression** at $T_C$: the gas gives heat $Q_C$ to the cold reservoir.
+- **D → A, adiabatic compression:** the temperature rises back to $T_H$.
+The net work is the area ABCD.
+**$\eta=1-\dfrac{Q_C}{Q_H}=1-\dfrac{T_C}{T_H}$**
+@3 4|Air at 27 °C is compressed suddenly to 1/32 of its volume. Find its final temperature and the ratio of its final pressure to its initial pressure. (γ = 1.4)
+A sudden change is adiabatic. $T_1=300$ K and $\dfrac{V_1}{V_2}=32=2^5$
+$T_2=T_1\left(\dfrac{V_1}{V_2}\right)^{\gamma-1}=300\times(2^5)^{0.4}=300\times4=1200$ K
+$\dfrac{p_2}{p_1}=\left(\dfrac{V_1}{V_2}\right)^\gamma=(2^5)^{1.4}=2^7=128$
+**Temperature = 1200 K (927 °C), pressure ratio = 128**
+@3 5|Two SHMs of the same period act along the same line: $x_1=A_1\sin(\omega t+\phi_1)$ and $x_2=A_2\sin(\omega t+\phi_2)$. Obtain the amplitude and the initial phase of the resultant motion.
+$x=x_1+x_2=(A_1\cos\phi_1+A_2\cos\phi_2)\sin\omega t+(A_1\sin\phi_1+A_2\sin\phi_2)\cos\omega t$
+Let $R\cos\delta=A_1\cos\phi_1+A_2\cos\phi_2$ and $R\sin\delta=A_1\sin\phi_1+A_2\sin\phi_2$.
+Then $x=R\sin(\omega t+\delta)$, which is also an SHM of the same period.
+Squaring and adding:
+**$R=\sqrt{A_1^2+A_2^2+2A_1A_2\cos(\phi_1-\phi_2)}$**
+Dividing:
+**$\tan\delta=\dfrac{A_1\sin\phi_1+A_2\sin\phi_2}{A_1\cos\phi_1+A_2\cos\phi_2}$**
+@3 6|A pipe 34 cm long is open at both ends. Find its first three frequencies. What are the first three frequencies if one end is closed? (Speed of sound = 340 m/s, neglect the end correction)
+**Open pipe:** $n=\dfrac v{2L}=\dfrac{340}{2\times0.34}=500$ Hz. All harmonics are present.
+**500 Hz, 1000 Hz, 1500 Hz**
+**Closed pipe:** $n=\dfrac v{4L}=\dfrac{340}{4\times0.34}=250$ Hz. Only odd harmonics are present.
+**250 Hz, 750 Hz, 1250 Hz**
+@3 8|Derive an expression for the electric potential at a point due to an electric dipole.
+A dipole has charges $-q$ and $+q$ separated by $2l$. P is at a distance $r$ from its centre O, and OP makes an angle $\theta$ with the dipole axis. Let P be at $r_1$ from $+q$ and $r_2$ from $-q$.
+$V=\dfrac q{4\pi\varepsilon_0}\left(\dfrac1{r_1}-\dfrac1{r_2}\right)=\dfrac q{4\pi\varepsilon_0}\cdot\dfrac{r_2-r_1}{r_1r_2}$
+For a short dipole, $r\gg l$: $r_1\approx r-l\cos\theta$ and $r_2\approx r+l\cos\theta$
+So $r_2-r_1\approx2l\cos\theta$ and $r_1r_2\approx r^2$. The dipole moment is $p=2ql$.
+**$V=\dfrac1{4\pi\varepsilon_0}\dfrac{p\cos\theta}{r^2}$**
+On the axis, $V=\pm\dfrac1{4\pi\varepsilon_0}\dfrac p{r^2}$. On the equator, $V=0$.
+@3 9|Explain Kelvin's method to find the resistance of a galvanometer using a meter bridge.
+- The galvanometer of resistance $G$ is connected in the **left gap** and a known resistance $R$ in the **right gap** of the meter bridge.
+- The junction of the two gaps is connected **directly to the jockey**. No other galvanometer is used.
+- With the circuit closed, the galvanometer shows some deflection. The jockey is moved along the wire until the deflection is the **same whether the jockey touches the wire or not**.
+At this point D the bridge is balanced, because no current flows in the jockey branch. With $l_G$ and $l_R$ as the lengths of wire opposite $G$ and $R$:
+$\dfrac GR=\dfrac{l_G}{l_R}$, with $l_G+l_R=100$ cm
+**$G=R\left(\dfrac{l_G}{100-l_G}\right)$**
+It is called an equal deflection method.
+@3 11|State Curie's law. A paramagnetic salt has a magnetisation of 600 A/m in a field of 0.6 T at 300 K. Find its magnetisation in a field of 0.8 T at 240 K.
+**Curie's law:** the magnetisation of a paramagnetic material is directly proportional to the applied field and inversely proportional to its absolute temperature: $M=C\dfrac BT$.
+$\dfrac{M_2}{M_1}=\dfrac{B_2}{B_1}\times\dfrac{T_1}{T_2}=\dfrac{0.8}{0.6}\times\dfrac{300}{240}=\dfrac53$
+$M_2=600\times\dfrac53$
+**1000 A/m**
+@3 13|An alternating emf is applied to a pure capacitor. Show that the current leads the emf by π/2. How are the phasors of e and i drawn?
+Let $e=e_0\sin\omega t$. The charge on the capacitor is $q=Ce=Ce_0\sin\omega t$.
+$i=\dfrac{dq}{dt}=\omega Ce_0\cos\omega t=\dfrac{e_0}{1/\omega C}\sin\left(\omega t+\dfrac\pi2\right)$
+$i=i_0\sin\left(\omega t+\dfrac\pi2\right)$, with $i_0=\dfrac{e_0}{X_C}$ and $X_C=\dfrac1{\omega C}$
+**The current leads the emf by π/2.**
+**Phasors:** draw $e_0$ at an angle $\omega t$ with the X axis, and $i_0$ at 90° ahead of it (anticlockwise). Both rotate anticlockwise with angular speed $\omega$.
+@3 14|Light of wavelength 3000 Å falls on a metal of work function 2.2 eV. Find (i) the maximum kinetic energy of the photoelectrons, (ii) the stopping potential and (iii) the threshold wavelength.
+Photon energy $=\dfrac{hc}\lambda=\dfrac{6.63\times10^{-34}\times3\times10^8}{3\times10^{-7}}=6.63\times10^{-19}$ J $=4.14$ eV
+(i) $K_{max}=4.14-2.2=1.94$ eV
+(ii) $V_0=1.94$ V
+(iii) $\lambda_0=\dfrac{hc}{\phi_0}=\dfrac{1.989\times10^{-25}}{2.2\times1.6\times10^{-19}}=5.65\times10^{-7}$ m
+**(i) 1.94 eV, (ii) 1.94 V, (iii) 5650 Å**
+@3 16|Show how NOT, AND and OR gates can be obtained using only NAND gates.
+The output of a NAND gate is $Y=\overline{A\cdot B}$.
+- **NOT:** join both inputs. $Y=\overline{A\cdot A}=\overline A$
+- **AND:** a NAND gate followed by a NAND used as NOT. $Y=\overline{\overline{A\cdot B}}=A\cdot B$
+- **OR:** first invert A and B with two NAND gates, then feed them to a third NAND gate. $Y=\overline{\overline A\cdot\overline B}=A+B$ (De Morgan's theorem)
+So the NAND gate is called a **universal gate**.
+@4 1|A vehicle moves on a circular road banked at an angle θ. The coefficient of static friction is $\mu_s$. Derive expressions for (i) the minimum safe speed and (ii) the maximum safe speed.
+[[banking]]
+The forces are the weight $mg$, the normal reaction $N$ and the friction $f_s=\mu_sN$ along the road.
+**(i) Minimum speed.** The vehicle tends to slip down, so friction acts **up** the slope.
+$N\cos\theta+f_s\sin\theta=mg\quad$ and $\quad N\sin\theta-f_s\cos\theta=\dfrac{mv_{min}^2}r$
+Dividing, with $f_s=\mu_sN$:
+**$v_{min}=\sqrt{rg\left(\dfrac{\tan\theta-\mu_s}{1+\mu_s\tan\theta}\right)}$**
+**(ii) Maximum speed.** The vehicle tends to slip up, so friction acts **down** the slope.
+$N\cos\theta-f_s\sin\theta=mg\quad$ and $\quad N\sin\theta+f_s\cos\theta=\dfrac{mv_{max}^2}r$
+**$v_{max}=\sqrt{rg\left(\dfrac{\tan\theta+\mu_s}{1-\mu_s\tan\theta}\right)}$**
+With no friction, both become $v=\sqrt{rg\tan\theta}$.
+@4 7|Explain Fraunhofer diffraction at a single slit. Obtain the condition for minima and the width of the central maximum.
+A parallel beam of wavelength $\lambda$ falls normally on a slit of width $a$. A lens forms the pattern on a screen at a distance $D$.
+**Centre:** all the wavelets travel equal paths, so they meet in phase and give the bright **central maximum**.
+**Minima:** at an angle $\theta$, the path difference between the wavelets from the two edges is $a\sin\theta$. When $a\sin\theta=\lambda$, divide the slit into two halves. Each wavelet of the upper half has a partner in the lower half with a path difference $\dfrac\lambda2$, so they cancel in pairs.
+In general, **$a\sin\theta=n\lambda,\;n=1,2,3,\dots$**
+**Secondary maxima** lie roughly between the minima: $a\sin\theta\approx(2n+1)\dfrac\lambda2$. They are much fainter.
+**Width of the central maximum:** for small $\theta$, the first minimum is at $y=\dfrac{\lambda D}a$ on each side.
+**$W_c=\dfrac{2\lambda D}a$**, which is twice the width of the other bands
+@4 10|State Ampere's circuital law. Use it to derive the magnetic field inside a long solenoid. Find the field inside a solenoid with 500 turns per metre carrying 2 A.
+**Ampere's law:** the line integral of the magnetic field around any closed path equals $\mu_0$ times the net current enclosed: $\displaystyle\oint\vec B\cdot\vec{dl}=\mu_0I$.
+**Derivation:** a long solenoid has $n$ turns per unit length, each carrying a current $I$. Take a rectangular path abcd with side ab $=L$ inside, parallel to the axis, and cd outside.
+- Along ab: $\displaystyle\int\vec B\cdot\vec{dl}=BL$
+- Along bc and da: the field is perpendicular to the path (or zero), so the integral is 0.
+- Along cd: the field outside is almost zero, so the integral is 0.
+The path encloses $nL$ turns, so the current enclosed is $nLI$.
+$BL=\mu_0nLI$
+**$B=\mu_0nI$**
+**Numerical:** $B=4\times3.142\times10^{-7}\times500\times2$
+**≈ 1.26 × 10⁻³ T**
+@4 12|A coil of N turns and area A rotates with uniform angular velocity ω in a uniform magnetic field B. Derive an expression for the induced emf. Find the peak emf for N = 100, A = 0.05 m², B = 0.2 T and a frequency of 50 Hz.
+At $t=0$ let the plane of the coil be perpendicular to the field. After time $t$ the normal to the coil makes an angle $\theta=\omega t$ with the field.
+Flux linked with the coil: $\phi=NBA\cos\omega t$
+By Faraday's law, $e=-\dfrac{d\phi}{dt}=-NBA\dfrac d{dt}(\cos\omega t)$
+**$e=NBA\omega\sin\omega t=e_0\sin\omega t$**, with peak emf $e_0=NBA\omega$
+The emf changes sign every half turn, so it is an **alternating emf**. This is the principle of the AC generator.
+**Numerical:** $\omega=2\pi f=314.2$ rad/s
+$e_0=100\times0.2\times0.05\times314.2$
+**≈ 314 V**
+@4 15|What is binding energy per nucleon? State any two features of its variation with mass number. Find the binding energy and the binding energy per nucleon of the helium nucleus. ($m_p$ = 1.00728 u, $m_n$ = 1.00866 u, mass of He nucleus = 4.00151 u, 1 u = 931.5 MeV)
+**Binding energy per nucleon** is the binding energy of a nucleus divided by its mass number: $\dfrac{E_B}A$. It shows how stable the nucleus is.
+**Features of the curve:**
+- It is highest, about 8.8 MeV, near iron (A ≈ 56). These nuclei are the most stable.
+- It is lower for very light and very heavy nuclei. So energy is released in the fusion of light nuclei and the fission of heavy nuclei.
+**Helium:** $\Delta M=2(1.00728)+2(1.00866)-4.00151=4.03188-4.00151=0.03037$ u
+$E_B=0.03037\times931.5=28.29$ MeV
+$\dfrac{E_B}A=\dfrac{28.29}4$
+**28.3 MeV, and 7.07 MeV per nucleon**

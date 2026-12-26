@@ -322,7 +322,7 @@ def expected_page(S):
 {acts(url, f"Most expected Class 12 {nm} questions for HSC 2027, with answers. Free PDF.", f"/12th/share/{sid}-{EXP}-story.jpg", f"/12th/pdf/{pdf_name(sid, EXP)}")}</div>
 {bar([('all', f'All {len(B)}')] + [(kinds(S)[k][0], n) for k, n in btn(S) if k in ks])}
 <div class="wrap">{TOOLS}{sections(B, S, 0, True)}
-<nav class="nx" aria-label="More"><a class="n g" href="/12th/mock-tests/#{sid}"><span class="ic">{I["papers"]}</span><span><small>Next: test yourself</small><b>5 expected {nm} papers</b></span>{I["arrow"]}</a>{others}<a class="g solo" href="/12th/{sid}/"><small>Back to dashboard</small><b>All {nm} chapters</b></a></nav>{S["note"]}</div></main>"""
+<nav class="nx" aria-label="More"><a class="n g" href="/12th/mock-tests/#{sid}"><span class="ic">{I["papers"]}</span><span><small>Next: test yourself</small><b>{10 if nm == "Physics" else 5} expected {nm} papers</b></span>{I["arrow"]}</a>{others}<a class="g solo" href="/12th/{sid}/"><small>Back to dashboard</small><b>All {nm} chapters</b></a></nav>{S["note"]}</div></main>"""
     t = f'Most Expected {nm} Questions 2027, Class 12 HSC, with Answers'
     d = f'{len(B)} most repeated Class 12 {nm} questions for the Maharashtra HSC exam 2027, with point-wise answers. From the 2022–2026 board papers. Free PDF.'
     sch = [crumbs(items), {'@context': 'https://schema.org', '@type': 'LearningResource', 'name': f'Most expected Class 12 {nm} questions 2027', 'description': d, 'url': SITE + url, 'inLanguage': 'en-IN', 'educationalLevel': 'Class 12', 'learningResourceType': 'Question bank with solutions', 'isAccessibleForFree': True, 'dateModified': TODAY, 'publisher': ORG}]
@@ -342,7 +342,7 @@ def subject_page(S):
 {expected_list(S, 8, f"Most expected {nm} questions 2027", "Asked again and again since 2022.")}
 <section class="sec"><h2>Share {nm} with your class</h2><p>Send this page to your group.</p>{acts(url, f"Class 12 {nm}: all chapters, important questions with answers for HSC 2027. Free.", f"/12th/share/{sid}-story.jpg")}</section>
 <section class="sec"><h2>Paper pattern</h2><p>The {nm} theory paper is {80 if sid == "maths" else 70} marks in 3 hours.</p><div class="tw g"><table><thead><tr><th>Section</th><th>Questions</th><th>Marks</th></tr></thead><tbody>{"".join(f"<tr><td>{x}</td><td>{y}</td><td>{z}</td></tr>" for x, y, z in PATTERN[sid == "maths"])}</tbody></table></div></section>
-<nav class="nx" aria-label="More"><a class="n g" href="/12th/mock-tests/#{sid}"><span class="ic">{I["papers"]}</span><span><small>Next: test yourself</small><b>5 expected {nm} papers 2027</b></span>{I["arrow"]}</a><a class="g solo" href="/12th/"><small>Back to dashboard</small><b>Class 12 Board Hacks</b></a></nav>
+<nav class="nx" aria-label="More"><a class="n g" href="/12th/mock-tests/#{sid}"><span class="ic">{I["papers"]}</span><span><small>Next: test yourself</small><b>{10 if nm == "Physics" else 5} expected {nm} papers 2027</b></span>{I["arrow"]}</a><a class="g solo" href="/12th/"><small>Back to dashboard</small><b>Class 12 Board Hacks</b></a></nav>
 {f'<p class="note" style="margin-bottom:-14px">{S["src"]}</p>' if S["src"] else ""}{S["note"]}</div></main>"""
     t = f'Class 12 {nm} Important Questions 2027 with Answers | HSC Board'
     d = f'Class 12 {nm} important questions for HSC 2027: all {len(chs)} chapters, {S["A"]} Maharashtra Board questions with answers, step by step. Free PDFs.'
@@ -356,7 +356,7 @@ FAQ = [('Is Class 12 Board Hacks free?', 'Yes. Every chapter and every PDF is fr
 def hub(data):
     ALL = list(data.values()); url = '/12th/'; items = [('Home', '/'), ('Class 12 Board Hacks', url)]
     N, A = (sum(S[k] for S in ALL) for k in 'NA')
-    tiles = [(f'/12th/{S["sid"]}/', S['sid'], S['name'], f'{len(S["chs"])} chapters') for S in ALL] + [(f'/12th/physics/{EXP}.html', 'expected', 'Expected', '2027 questions'), ('/12th/mock-tests/', 'papers', 'Mock papers', '15 with solutions'), ('/mhtcet/', 'cet', 'MHT-CET', 'Free mock tests')]
+    tiles = [(f'/12th/{S["sid"]}/', S['sid'], S['name'], f'{len(S["chs"])} chapters') for S in ALL] + [(f'/12th/physics/{EXP}.html', 'expected', 'Expected', '2027 questions'), ('/12th/mock-tests/', 'papers', 'Mock papers', '20 with solutions'), ('/mhtcet/', 'cet', 'MHT-CET', 'Free mock tests')]
     idx = [[c['t'], c['url'], S['name'], f'{len(c["qs"])} questions'] for S in ALL for c in S['chs']]
     old = {'maths': 'math'}   # older links point to /12th/#math
     lists = ''.join(f'<div class="g" id="{old.get(S["sid"], S["sid"])}"><h3><a href="/12th/{S["sid"]}/">{S["name"]}</a></h3>' + ''.join(f'<a href="{c["url"]}">{c["i"]+1}. {E(c["t"])}</a>' for c in S['chs']) + '</div>' for S in ALL)

@@ -1,0 +1,222 @@
+@M 2|The excess pressure inside a soap bubble of radius 2 cm is (surface tension = 0.03 N/m)
+= 1.5 N/m² ;; 3 N/m² ;; *6 N/m² ;; 12 N/m²
+A bubble has two surfaces: $\Delta p=\dfrac{4T}r=\dfrac{4\times0.03}{0.02}=6$ N/m²
+@M 4|In an isochoric process, the heat supplied to a gas is used
+= only to do work ;; *only to increase its internal energy ;; partly for work and partly for internal energy ;; to keep its temperature constant
+The volume is constant, so $W=0$ and $Q=\Delta U$.
+@M 6|The third overtone of a pipe closed at one end is its
+= third harmonic ;; fourth harmonic ;; fifth harmonic ;; *seventh harmonic
+The pth overtone of a closed pipe is the $(2p+1)$th harmonic. For $p=3$ it is the 7th.
+@M 7|The refractive index of a glass is √3. Its polarising angle is
+= 30° ;; 45° ;; *60° ;; 90°
+By Brewster's law, $\tan i_B=\mu=\sqrt3$.
+@M 8|A hollow metal sphere of radius 5 cm is charged so that its surface potential is 10 V. The potential at its centre is
+= zero ;; 2 V ;; 5 V ;; *10 V
+The field inside is zero, so the potential is the same everywhere inside as on the surface.
+@M 9|A shunt lets only one-tenth of the total current pass through a galvanometer of resistance G. The shunt resistance is
+= *G/9 ;; G/10 ;; 9G ;; 10G
+$S=\dfrac{I_gG}{I-I_g}=\dfrac{0.1\,G}{0.9}=\dfrac G9$
+@M 10|A charged particle moves in a circle in a uniform magnetic field. If its speed is doubled and the field is halved, the radius becomes
+= half ;; the same ;; double ;; *four times
+$r=\dfrac{mv}{qB}$, so $r'=\dfrac{m(2v)}{q(B/2)}=4r$
+@M 11|The magnetic susceptibility of a perfect superconductor is
+= *−1 ;; 0 ;; +1 ;; infinite
+A superconductor is a perfect diamagnet. $B=0$ inside it, so $\mu_r=0$ and $\chi=-1$.
+@M 12|A coil of area 0.1 m² is in a uniform field of 0.5 T, with its plane parallel to the field. The magnetic flux through it is
+= 0.05 Wb ;; 5 Wb ;; 0.2 Wb ;; *zero
+The normal to the coil is at 90° to the field, so $\phi=BA\cos90°=0$.
+@M 15|The ratio of the angular momenta of an electron in the second and third Bohr orbits is
+= 4 : 9 ;; *2 : 3 ;; 3 : 2 ;; 9 : 4
+$L=\dfrac{nh}{2\pi}$, so $L\propto n$.
+@1 1|Define the radius of gyration of a body.
+The distance from the axis at which the whole mass of the body can be supposed to be concentrated, so that its moment of inertia stays the same: **$I=MK^2$**.
+@1 3|What is a perfect black body?
+A body that **absorbs all the radiant heat** falling on it, at all wavelengths. Its coefficient of absorption is 1.
+@1 16|Write the Boolean expression of a NAND gate.
+**$Y=\overline{A\cdot B}$**
+@1 4|How much work is done by an ideal gas in a free expansion?
+**Zero**, because the gas expands into vacuum against no external pressure
+@1 7|State Malus' law.
+When polarised light passes through an analyser, the transmitted intensity varies as the square of the cosine of the angle between the two transmission axes.
+**$I=I_0\cos^2\theta$**
+@1 12|Define one henry (self-inductance).
+The self-inductance of a coil in which an emf of **1 volt** is induced when the current changes at **1 ampere per second**.
+@1 8|Define one farad.
+The capacitance of a capacitor whose potential difference rises by **1 volt** when it is given a charge of **1 coulomb**.
+@1 11|Name two diamagnetic and two paramagnetic substances.
+**Diamagnetic:** copper, bismuth. **Paramagnetic:** aluminium, platinum.
+@2 2|State (i) Newton's law of viscosity and (ii) Stokes' law, with their formulas.
+**(i)** In streamline flow, the viscous force on a layer is directly proportional to its area and to the velocity gradient: $F=\eta A\dfrac{dv}{dx}$.
+**(ii)** The viscous force on a small sphere falling through a viscous medium is directly proportional to its radius, its velocity and the coefficient of viscosity: $F=6\pi\eta rv$.
+@2 3|A body receives 500 J of radiant heat. It reflects 150 J and absorbs 300 J. Find its coefficients of absorption, reflection and transmission.
+$a=\dfrac{300}{500}=0.6,\quad r=\dfrac{150}{500}=0.3$
+$a+r+t=1\Rightarrow t=1-0.9=0.1$
+**a = 0.6, r = 0.3, t = 0.1**
+@2 4|A refrigerator works like an ideal Carnot refrigerator between 250 K and 300 K. Find its coefficient of performance and the work needed to extract 1000 J of heat.
+$K=\dfrac{T_C}{T_H-T_C}=\dfrac{250}{50}=5$
+$W=\dfrac{Q_C}K=\dfrac{1000}5$
+**K = 5 and W = 200 J**
+@2 7|In Young's experiment in air the fringe width is 0.4 mm. Find the fringe width if the whole apparatus is immersed in water of refractive index 4/3.
+In water, $\lambda_w=\dfrac\lambda\mu$, and $W\propto\lambda$.
+$W_w=\dfrac W\mu=0.4\times\dfrac34$
+**0.3 mm**
+@2 12|A rod 0.5 m long slides at 4 m/s on two parallel rails, at right angles to a magnetic field of 0.3 T. The resistance of the circuit is 2 Ω. Find the induced current and the force needed to keep the rod moving uniformly.
+$e=Blv=0.3\times0.5\times4=0.6$ V
+$I=\dfrac eR=\dfrac{0.6}2=0.3$ A
+$F=BIl=0.3\times0.3\times0.5=0.045$ N
+**0.3 A and 0.045 N**
+@2 6|State any four characteristics of stationary waves.
+- Some points (nodes) are always at rest, and some points (antinodes) have maximum amplitude.
+- The distance between two successive nodes or two successive antinodes is $\dfrac\lambda2$.
+- All particles between two successive nodes vibrate in the same phase.
+- Energy is not transferred through the medium.
+@2 9|A potentiometer wire is 4 m long and has a resistance of 8 Ω. It is connected in series with a 12 Ω resistance and a 2 V cell of negligible internal resistance. Find the potential gradient.
+$I=\dfrac2{8+12}=0.1$ A
+Potential difference across the wire $=0.1\times8=0.8$ V
+$K=\dfrac{0.8}4$
+**0.2 V/m**
+@2 10|A straight wire 50 cm long carries 2 A in a uniform magnetic field of 0.4 T. It makes an angle of 30° with the field. Find the force on it.
+$F=BIl\sin\theta=0.4\times2\times0.5\times\sin30°$
+**0.2 N**, perpendicular to both the wire and the field
+@2 15|The half-life of radium is 1600 years. Find its decay constant (per year) and its mean life.
+$\lambda=\dfrac{0.693}{T_{1/2}}=\dfrac{0.693}{1600}=4.33\times10^{-4}$ per year
+$\tau=\dfrac1\lambda$
+**λ = 4.33 × 10⁻⁴ per year, mean life ≈ 2309 years**
+@2 13|A 10 μF capacitor is connected to a 220 V, 50 Hz supply. Find its reactance and the rms current.
+$X_C=\dfrac1{2\pi fC}=\dfrac1{2\times3.142\times50\times10^{-5}}=318.3\;\Omega$
+$I_{rms}=\dfrac{220}{318.3}$
+**318.3 Ω and 0.69 A**
+@2 5|State the laws of a simple pendulum.
+The period is $T=2\pi\sqrt{\dfrac Lg}$. For small amplitudes:
+- $T\propto\sqrt L$ (law of length)
+- $T\propto\dfrac1{\sqrt g}$ (law of acceleration due to gravity)
+- $T$ does **not** depend on the mass or material of the bob (law of mass).
+- $T$ does **not** depend on the amplitude (law of isochronism).
+@2 14|A cricket ball of mass 0.15 kg moves at 20 m/s. Find its de Broglie wavelength. Why is its wave nature not observed?
+$\lambda=\dfrac h{mv}=\dfrac{6.63\times10^{-34}}{0.15\times20}=2.21\times10^{-34}$ m
+This is far smaller than any slit or obstacle, even an atomic nucleus. So **no diffraction can be observed**.
+@3 1|Derive an expression for the moment of inertia of a thin uniform rod about an axis through its centre and perpendicular to its length. What is it about a parallel axis through one end?
+A rod of mass $M$ and length $L$ has mass per unit length $\lambda=\dfrac ML$. An element $dx$ at a distance $x$ from the centre has mass $dm=\dfrac ML\,dx$.
+$dI=x^2dm=\dfrac MLx^2dx$
+$I_c=\dfrac ML\displaystyle\int_{-L/2}^{L/2}x^2dx=\dfrac ML\left[\dfrac{x^3}3\right]_{-L/2}^{L/2}=\dfrac ML\cdot\dfrac{L^3}{12}$
+**$I_c=\dfrac{ML^2}{12}$**
+About one end, by the theorem of parallel axes with $h=\dfrac L2$: $I=\dfrac{ML^2}{12}+\dfrac{ML^2}4$
+**$I=\dfrac{ML^2}3$**
+@3 1|A disc of moment of inertia 0.5 kg m² rotates at 120 rpm. A second disc of moment of inertia 0.3 kg m², at rest, is dropped on it coaxially and both rotate together. Find the final speed in rpm and the loss of kinetic energy.
+Angular momentum is conserved: $I_1n_1=(I_1+I_2)n$
+$n=\dfrac{0.5\times120}{0.8}=75$ rpm
+$\omega_1=\dfrac{2\pi\times120}{60}=12.57$ rad/s and $\omega=\dfrac{2\pi\times75}{60}=7.855$ rad/s
+$E_1=\dfrac12\times0.5\times(12.57)^2=39.5$ J
+$E_2=\dfrac12\times0.8\times(7.855)^2=24.7$ J
+**75 rpm, and a loss of about 14.8 J**
+@3 4|State the first law of thermodynamics. Write its form for (i) isothermal, (ii) isochoric, (iii) isobaric and (iv) adiabatic processes of an ideal gas.
+**First law:** the heat supplied to a system equals the sum of the increase in its internal energy and the work done by it: $Q=\Delta U+W$.
+<table><tr><th>Process</th><th>Constant</th><th>First law</th></tr><tr><td>Isothermal</td><td>T (ΔU = 0)</td><td>Q = W</td></tr><tr><td>Isochoric</td><td>V (W = 0)</td><td>Q = ΔU</td></tr><tr><td>Isobaric</td><td>p</td><td>Q = ΔU + pΔV</td></tr><tr><td>Adiabatic</td><td>Q = 0</td><td>ΔU = −W</td></tr></table>
+@3 7|State Rayleigh's criterion for resolution. A telescope has an objective of diameter 2.44 m. Find its limit of resolution for light of 5000 Å. What is the smallest separation it can resolve on the Moon, 3.84 × 10⁸ m away?
+**Rayleigh's criterion:** two images are just resolved when the central maximum of one falls on the first minimum of the other.
+$d\theta=\dfrac{1.22\lambda}D=\dfrac{1.22\times5\times10^{-7}}{2.44}=2.5\times10^{-7}$ rad
+Separation $=2.5\times10^{-7}\times3.84\times10^8$
+**2.5 × 10⁻⁷ rad and 96 m**
+@3 12|Derive an expression for the self-inductance of a long solenoid. On what factors does it depend?
+A long solenoid has length $l$, area of cross-section $A$ and $n$ turns per unit length. The total number of turns is $N=nl$.
+When it carries a current $I$, the field inside is $B=\mu_0nI$.
+Flux linked $=N\phi=(nl)(BA)=\mu_0n^2AlI$
+By definition, $N\phi=LI$
+**$L=\mu_0n^2Al=\dfrac{\mu_0N^2A}l$**
+It depends on the number of turns, the area, the length and the permeability of the core. With a core, $L=\mu_0\mu_rn^2Al$.
+@3 6|Describe how the law of tension of a vibrating string is verified with a sonometer.
+**Law:** for a constant length and constant mass per unit length, $n\propto\sqrt T$.
+- The same wire is used, so $m$ is constant. The vibrating length $L$ between the bridges is kept constant.
+- A set of tuning forks of frequencies $n_1,n_2,n_3,\dots$ is taken.
+- A vibrating fork is held on the sonometer box. The tension is changed by adding weights until the paper rider at the centre of the wire is thrown off. The wire is then in unison with the fork.
+- This is repeated for each fork and the tensions $T_1,T_2,T_3,\dots$ are noted.
+It is found that $\dfrac{n_1}{\sqrt{T_1}}=\dfrac{n_2}{\sqrt{T_2}}=\dfrac{n_3}{\sqrt{T_3}}=$ constant.
+**So $n\propto\sqrt T$, which verifies the law.**
+@3 9|Explain the sum and difference method of comparing the emfs of two cells with a potentiometer.
+The two cells of emf $E_1$ and $E_2$ ($E_1>E_2$) are joined so that they can first assist and then oppose each other. The potential gradient $K$ is kept constant.
+**Assisting (sum):** the negative of one is joined to the positive of the other. The balancing length is $l_1$: $\;E_1+E_2=Kl_1$
+**Opposing (difference):** the two negatives are joined together. The balancing length is $l_2$: $\;E_1-E_2=Kl_2$
+Dividing, $\dfrac{E_1+E_2}{E_1-E_2}=\dfrac{l_1}{l_2}$
+By componendo and dividendo:
+**$\dfrac{E_1}{E_2}=\dfrac{l_1+l_2}{l_1-l_2}$**
+@3 10|Derive an expression for the torque on a rectangular coil carrying a current in a uniform magnetic field.
+A rectangular coil PQRS has $N$ turns, vertical sides of length $l$ and horizontal sides of length $b$. It carries a current $I$ in a horizontal field $B$. The normal to its plane makes an angle $\theta$ with the field.
+- The forces on the **horizontal sides** are equal, opposite and along the same line (the axis). They cancel.
+- Each **vertical side** is perpendicular to the field, so the force on it is $F=NIlB$. The two forces are equal and opposite but act along different lines, so they form a couple.
+Perpendicular distance between the two forces $=b\sin\theta$
+$\tau=F\times b\sin\theta=NIlB\,b\sin\theta$. The area is $A=lb$.
+**$\tau=NIAB\sin\theta$**
+It is maximum when the plane of the coil is parallel to the field ($\theta=90°$).
+@3 15|Find the energy needed to raise a hydrogen atom from its ground state to n = 3. What wavelength is emitted when the electron falls from n = 3 to n = 2? (R = 1.097 × 10⁷ m⁻¹)
+$E_n=-\dfrac{13.6}{n^2}$ eV, so $E_1=-13.6$ eV and $E_3=-1.51$ eV
+Energy needed $=-1.51+13.6=12.09$ eV
+$\dfrac1\lambda=R\left(\dfrac1{2^2}-\dfrac1{3^2}\right)=1.097\times10^7\times\dfrac5{36}=1.524\times10^6$
+$\lambda=6.563\times10^{-7}$ m
+**12.09 eV and 6563 Å** (the red Hα line of the Balmer series)
+@3 5|A particle performs SHM of amplitude 10 cm and period 4 s. Find its velocity and acceleration at 6 cm from the mean position. Find its maximum speed.
+$\omega=\dfrac{2\pi}T=\dfrac{3.142}2=1.571$ rad/s
+$v=\omega\sqrt{A^2-x^2}=1.571\times\sqrt{100-36}=1.571\times8=12.57$ cm/s
+$a=\omega^2x=(1.571)^2\times6=14.8$ cm/s², towards the mean position
+$v_{max}=\omega A=15.71$ cm/s
+**12.57 cm/s, 14.8 cm/s² and 15.71 cm/s**
+@3 11|Derive an expression for the potential energy of a magnetic dipole in a uniform magnetic field. Find the work needed to turn a magnet of moment 5 A m² from 0° to 180° in a field of 0.2 T.
+The torque on a dipole of moment $m$ at an angle $\theta$ to the field is $\tau=mB\sin\theta$.
+The work done by an external agent to rotate it slowly from $\theta_0$ to $\theta$ is
+$W=\displaystyle\int_{\theta_0}^\theta mB\sin\theta\,d\theta=mB(\cos\theta_0-\cos\theta)$
+Taking the potential energy as zero at $\theta_0=90°$:
+**$U=-mB\cos\theta=-\vec m\cdot\vec B$**
+It is minimum at 0° (stable) and maximum at 180° (unstable).
+**Numerical:** $W=mB(\cos0°-\cos180°)=2mB=2\times5\times0.2$
+**2 J**
+@3 14|Describe the Davisson and Germer experiment. What does it prove?
+- **Electron gun:** a heated tungsten filament gives electrons. They are accelerated through a known potential difference V and made into a narrow beam.
+- **Target:** the beam falls normally on a **nickel crystal**, whose atoms act like a diffraction grating.
+- **Detector:** a movable collector connected to a galvanometer measures the intensity of the scattered electrons at different angles. The whole set-up is in vacuum.
+**Observation:** a strong peak was found at a scattering angle of **50°** for an accelerating voltage of **54 V**.
+From diffraction, the wavelength came to 1.65 Å. From de Broglie's formula, $\lambda=\dfrac{12.27}{\sqrt{54}}=1.67$ Å. The two agree closely.
+**It proves the wave nature of electrons**, and so de Broglie's hypothesis.
+@4 2|State Bernoulli's principle. Explain how a Venturi tube is used to measure the speed of a fluid. State any two other applications of the principle.
+**Principle:** for the streamline flow of an ideal fluid, the sum of the pressure, the kinetic energy per unit volume and the potential energy per unit volume is constant: $p+\dfrac12\rho v^2+\rho gh=$ constant.
+**Venturi tube:** it is a horizontal tube with a wide part of area $A_1$ and a narrow throat of area $A_2$. The speeds there are $v_1$ and $v_2$.
+Continuity: $A_1v_1=A_2v_2\Rightarrow v_2=\dfrac{A_1}{A_2}v_1$
+Bernoulli (same level): $p_1-p_2=\dfrac12\rho(v_2^2-v_1^2)=\dfrac12\rho v_1^2\left[\left(\dfrac{A_1}{A_2}\right)^2-1\right]$
+Vertical tubes at the two parts show a height difference $h$ of the liquid, so $p_1-p_2=\rho gh$.
+**$v_1=\sqrt{\dfrac{2gh}{(A_1/A_2)^2-1}}$**
+**Other applications:** the lift on an aeroplane wing, the atomiser (sprayer), and the blowing off of roofs in a storm (any two).
+@4 3|Draw the spectral distribution curves of black body radiation at different temperatures. State their main features.
+[[bbcurve]]
+- At each temperature, the energy is **not distributed uniformly** among the wavelengths.
+- For a given temperature, the emissive power first increases with wavelength, reaches a maximum at $\lambda_{max}$ and then decreases.
+- As the temperature rises, $\lambda_{max}$ shifts towards **shorter** wavelengths. This is Wien's law, $\lambda_{max}T=b$.
+- At a higher temperature, the emissive power is greater at every wavelength.
+- The area under a curve gives the total energy radiated per unit area per second. It is proportional to $T^4$ (Stefan–Boltzmann law).
+@4 8|Using Gauss' law, derive the electric field due to an infinite plane sheet of charge. Hence find the field (i) between and (ii) outside two parallel sheets with equal and opposite charge densities.
+A thin infinite sheet has surface charge density $\sigma$. By symmetry, the field is perpendicular to the sheet and has the same value at equal distances on both sides.
+Take a closed cylinder that passes through the sheet at right angles, with end faces of area $A$ at equal distances.
+- Flux through the curved surface = 0, because the field is parallel to it.
+- Flux through the two end faces $=EA+EA=2EA$
+Charge enclosed $=\sigma A$. By Gauss' law, $2EA=\dfrac{\sigma A}{\varepsilon_0}$
+**$E=\dfrac\sigma{2\varepsilon_0}$**, which does not depend on the distance
+**Two sheets, +σ and −σ:**
+(i) Between them, both fields are in the same direction: $E=\dfrac\sigma{2\varepsilon_0}+\dfrac\sigma{2\varepsilon_0}$, so **$E=\dfrac\sigma{\varepsilon_0}$**
+(ii) Outside, the two fields are equal and opposite, so **$E=0$**
+@4 13|Explain electric oscillations in an LC circuit. Write the formula for their frequency. Find the frequency for L = 10 mH and C = 1 μF.
+A charged capacitor is connected across a pure inductor.
+- **Start:** all the energy is in the electric field of the capacitor: $\dfrac{q_0^2}{2C}$.
+- The capacitor discharges through the inductor. The current grows, and the energy moves to the magnetic field of the inductor. When $q=0$, the current is maximum and the energy is $\dfrac12Li_0^2$.
+- The inductor opposes the fall of current, so the current continues and charges the capacitor in the **opposite** direction. When the current is zero, all the energy is again in the capacitor.
+- The process then repeats in the reverse direction.
+So the charge and the current oscillate. If the resistance is zero, the oscillations continue with constant amplitude. With resistance they are damped.
+**$f=\dfrac1{2\pi\sqrt{LC}}$**
+**Numerical:** $\sqrt{LC}=\sqrt{10^{-2}\times10^{-6}}=10^{-4}$
+$f=\dfrac1{2\times3.142\times10^{-4}}$
+**≈ 1591 Hz**
+@4 16|With a neat circuit diagram, explain the working of an n-p-n transistor as an amplifier in the common emitter configuration.
+[[ceamp]]
+The emitter–base junction is forward biased by $V_{BB}$ and the collector–base junction is reverse biased by $V_{CC}$. The output is taken between the collector and the emitter, across the load $R_L$ circuit.
+$V_{CE}=V_{CC}-I_CR_L$
+- **Positive half cycle of the input:** the forward bias increases, so $I_B$ and $I_C$ increase. The drop $I_CR_L$ increases and $V_{CE}$ **falls**.
+- **Negative half cycle:** the forward bias decreases, so $I_C$ decreases and $V_{CE}$ **rises**.
+A small change in $I_B$ causes a large change in $I_C$: $\Delta I_C=\beta\,\Delta I_B$. So the output is an enlarged copy of the input.
+**The output is 180° out of phase with the input.**
+Voltage gain $A_V=\dfrac{\Delta V_{CE}}{\Delta V_{BE}}=-\beta\dfrac{R_L}{R_i}$, where $R_i$ is the input resistance.
