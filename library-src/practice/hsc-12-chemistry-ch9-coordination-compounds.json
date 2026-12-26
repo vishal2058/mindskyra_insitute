@@ -1,0 +1,1531 @@
+{
+ "chapter": "Coordination Compounds",
+ "math": true,
+ "total": 70,
+ "topics": [
+  {
+   "id": "basics",
+   "title": "Terms, Ligands & Coordination Number",
+   "notes": "<h4>Read a formula</h4><p>In $\\ce{K4[Fe(CN)6]}$: central ion $\\ce{Fe^2+}$, ligand $\\ce{CN-}$, coordination sphere $\\ce{[Fe(CN)6]^4-}$, counter ion $\\ce{K+}$, coordination number 6.</p><h4>Ligands</h4><table><tr><th>Type</th><th>Examples</th></tr><tr><td>Monodentate</td><td>$\\ce{NH3}$, $\\ce{H2O}$, $\\ce{Cl-}$, $\\ce{OH-}$, $\\ce{CN-}$, CO</td></tr><tr><td>Bidentate</td><td>en (ethylenediamine), $\\ce{C2O4^2-}$ (oxalate)</td></tr><tr><td>Hexadentate</td><td>$\\ce{EDTA^4-}$</td></tr><tr><td>Ambidentate</td><td>$\\ce{NO2-}$ (N or O), $\\ce{SCN-}$ (S or N)</td></tr></table>",
+   "formulas": [
+    [
+     "Coordination number",
+     "\\text{CN}=\\sum(\\text{number}\\times\\text{denticity})"
+    ],
+    [
+     "Oxidation state",
+     "x+\\sum(\\text{charge of ligands})=\\text{charge of sphere}"
+    ]
+   ],
+   "method": [
+    "Split off the counter ions to get the charge on the bracket.",
+    "Write each ligand's charge and denticity.",
+    "Solve for x (oxidation state) and add donor atoms (coordination number)."
+   ],
+   "tip": "en and oxalate count <b>twice</b>, EDTA counts <b>six</b>. This is the most common coordination number trap.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "Which of the following is a homoleptic complex?",
+     "o": [
+      "$\\ce{[Co(NH3)4Cl2]+}$",
+      "$\\ce{[Pt(NH3)2Cl2]}$",
+      "$\\ce{[Co(NH3)5Br]^2+}$",
+      "$\\ce{[Co(NH3)6]^3+}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Homoleptic: all ligands are of one kind. Heteroleptic: more than one kind of ligand.",
+      "formula": "",
+      "steps": [
+       "$\\ce{[Co(NH3)6]^3+}$ has only $\\ce{NH3}$ as ligand: homoleptic.",
+       "The others have $\\ce{NH3}$ together with $\\ce{Cl-}$ or $\\ce{Br-}$: heteroleptic."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E)",
+     "q": "Which of the following is a heteroleptic complex?",
+     "o": [
+      "$\\ce{[Cu(NH3)4]^2+}$",
+      "$\\ce{[Ni(CO)4]}$",
+      "$\\ce{[Co(NH3)4Cl2]+}$",
+      "$\\ce{[Fe(CN)6]^4-}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Homoleptic: all ligands are of one kind. Heteroleptic: more than one kind of ligand.",
+      "formula": "",
+      "steps": [
+       "$\\ce{[Co(NH3)4Cl2]+}$ has two kinds of ligand, $\\ce{NH3}$ and $\\ce{Cl-}$.",
+       "Each of the others has a single kind of ligand."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M)",
+     "q": "Which of the following is a hexadentate ligand?",
+     "o": [
+      "Oxalate ion",
+      "$\\ce{EDTA^4-}$",
+      "Ammonia",
+      "Ethylenediamine"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Denticity = number of donor atoms a ligand uses for one metal ion: mono (1), bi (2), hexa (6). An ambidentate ligand has two different donor atoms but uses only one at a time.",
+      "formula": "",
+      "steps": [
+       "EDTA⁴⁻ has 2 nitrogen and 4 oxygen donor atoms: 6 in all.",
+       "Ethylenediamine and oxalate are bidentate, ammonia is monodentate."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (M)",
+     "q": "Which of the following is a negative ligand?",
+     "o": [
+      "Ammonia",
+      "Oxalate",
+      "Carbon monoxide",
+      "Ethylenediamine"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Neutral ligands: $\\ce{H2O}$, $\\ce{NH3}$, CO, en. Anionic ligands: $\\ce{Cl-}$, $\\ce{CN-}$, $\\ce{OH-}$, $\\ce{C2O4^2-}$, $\\ce{NO2-}$. Cationic is rare: $\\ce{NO+}$.",
+      "formula": "",
+      "steps": [
+       "Oxalate is $\\ce{C2O4^2-}$, with charge −2.",
+       "$\\ce{NH3}$, CO and en are neutral molecules."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (E)",
+     "q": "Which of the following is an ambidentate ligand?",
+     "o": [
+      "$\\ce{SCN-}$",
+      "$\\ce{C2O4^2-}$",
+      "$\\ce{NH3}$",
+      "$\\ce{OH-}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Denticity = number of donor atoms a ligand uses for one metal ion: mono (1), bi (2), hexa (6). An ambidentate ligand has two different donor atoms but uses only one at a time.",
+      "formula": "",
+      "steps": [
+       "$\\ce{SCN-}$ can bond through S (thiocyanato) or through N (isothiocyanato), one at a time.",
+       "$\\ce{C2O4^2-}$ also has two donor atoms, but it uses both together: it is bidentate, not ambidentate."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (E)",
+     "q": "Which set contains NO ambidentate ligand?",
+     "o": [
+      "$\\ce{SCN-}$, $\\ce{H2O}$, CO",
+      "$\\ce{NH3}$, $\\ce{NO2-}$, $\\ce{SCN-}$",
+      "$\\ce{NH3}$, $\\ce{H2O}$, $\\ce{C2O4^2-}$",
+      "$\\ce{NO2-}$, $\\ce{NH3}$, $\\ce{Cl-}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Denticity = number of donor atoms a ligand uses for one metal ion: mono (1), bi (2), hexa (6). An ambidentate ligand has two different donor atoms but uses only one at a time.",
+      "formula": "",
+      "steps": [
+       "$\\ce{NO2-}$ (N or O) and $\\ce{SCN-}$ (S or N) are ambidentate.",
+       "Only the first set has neither of them."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (E)",
+     "q": "Which complex contains only neutral ligands?",
+     "o": [
+      "$\\ce{[Ni(CO)4]}$",
+      "$\\ce{[Fe(C2O4)3]^3-}$",
+      "$\\ce{[Ni(CN)4]^2-}$",
+      "$\\ce{[CoCl4]^2-}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Neutral ligands: $\\ce{H2O}$, $\\ce{NH3}$, CO, en. Anionic ligands: $\\ce{Cl-}$, $\\ce{CN-}$, $\\ce{OH-}$, $\\ce{C2O4^2-}$, $\\ce{NO2-}$. Cationic is rare: $\\ce{NO+}$.",
+      "formula": "",
+      "steps": [
+       "CO is a neutral molecule.",
+       "$\\ce{CN-}$, $\\ce{C2O4^2-}$ and $\\ce{Cl-}$ are anions."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (E)",
+     "q": "Which of the following is a neutral complex?",
+     "o": [
+      "$\\ce{[Co(NH3)6]Cl3}$",
+      "$\\ce{K4[Fe(CN)6]}$",
+      "$\\ce{[Co(NH3)3Cl3]}$",
+      "$\\ce{[Cu(NH3)4]SO4}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A neutral complex has zero charge on the coordination sphere, so it has no counter ion.",
+      "formula": "",
+      "steps": [
+       "$\\ce{[Co(NH3)3Cl3]}$: $+3+0+3(-1)=0$. No counter ion: neutral.",
+       "The others have counter ions $\\ce{Cl-}$, $\\ce{K+}$ or $\\ce{SO4^2-}$, so their spheres are charged."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (M)",
+     "q": "The coordination number of cobalt in $\\ce{[Co(en)3]^3+}$ is",
+     "o": [
+      "2",
+      "4",
+      "6",
+      "3"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Coordination number = total number of donor atoms joined to the metal = sum of (number of ligands × denticity).",
+      "formula": "$\\text{CN}=\\text{number of ligands}\\times\\text{denticity}$",
+      "steps": [
+       "en is $\\ce{H2N-CH2-CH2-NH2}$ with two donor N atoms: bidentate.",
+       "$\\text{CN}=3\\times2=6$"
+      ],
+      "trap": "3 is the number of ligands, not of donor atoms."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (M)",
+     "q": "The oxidation state of cobalt in $\\ce{[Co(NH3)6]^3+}$ is",
+     "o": [
+      "+6",
+      "+2",
+      "0",
+      "+3"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Oxidation state of the metal: let it be x. Then x + charges of ligands = charge on the coordination sphere.",
+      "formula": "",
+      "steps": [
+       "$\\ce{NH3}$ is neutral.",
+       "$x+6(0)=+3$, so $x=+3$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "The oxidation state of cobalt in $\\ce{[Co(NH3)5Br]SO4}$ is",
+     "o": [
+      "+3",
+      "+1",
+      "+4",
+      "+2"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Oxidation state of the metal: let it be x. Then x + charges of ligands = charge on the coordination sphere.",
+      "formula": "",
+      "steps": [
+       "The counter ion is $\\ce{SO4^2-}$, so the sphere has charge +2: $\\ce{[Co(NH3)5Br]^2+}$.",
+       "$x+5(0)+(-1)=+2$, so $x=+3$."
+      ],
+      "trap": "Do not forget the −1 of $\\ce{Br-}$ inside the bracket."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (M)",
+     "q": "The sum of the coordination number and the oxidation number of M in $\\ce{[M(en)2(C2O4)]Cl}$ is",
+     "o": [
+      "6",
+      "8",
+      "9",
+      "7"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Coordination number = total number of donor atoms joined to the metal = sum of (number of ligands × denticity).",
+      "formula": "",
+      "steps": [
+       "Coordination number: en is bidentate, oxalate is bidentate: $2\\times2+2=6$.",
+       "Counter ion $\\ce{Cl-}$, so the sphere is +1: $x+2(0)+(-2)=+1$, $x=+3$.",
+       "Sum $=6+3=9$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M)",
+     "q": "How many of these complexes contain only monodentate ligands? (a) $\\ce{[Ni(CN)4]^2-}$ (b) $\\ce{[AlF6]^3-}$ (c) $\\ce{[Cu(NH3)4]^2+}$ (d) $\\ce{[Al(C2O4)3]^3-}$",
+     "o": [
+      "4",
+      "2",
+      "3",
+      "1"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Denticity = number of donor atoms a ligand uses for one metal ion: mono (1), bi (2), hexa (6). An ambidentate ligand has two different donor atoms but uses only one at a time.",
+      "formula": "",
+      "steps": [
+       "$\\ce{CN-}$, $\\ce{F-}$ and $\\ce{NH3}$ are monodentate: a, b and c.",
+       "$\\ce{C2O4^2-}$ is bidentate: d is out. So 3 complexes."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (M)",
+     "q": "In potassium hexacyanoferrate(II), the central metal ion acts as",
+     "o": [
+      "a counter ion",
+      "a Lewis base",
+      "a Lewis acid",
+      "a ligand"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "In a complex the central metal ion accepts electron pairs (Lewis acid) and the ligands donate them (Lewis bases). Primary valency = oxidation state (ionisable). Secondary valency = coordination number (inside the bracket).",
+      "formula": "",
+      "steps": [
+       "$\\ce{Fe^2+}$ accepts lone pairs from six $\\ce{CN-}$ ions.",
+       "An electron-pair acceptor is a Lewis acid."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (E)",
+     "q": "The number of ligand donor atoms directly bonded to the metal ion in a complex is its",
+     "o": [
+      "coordination number",
+      "oxidation number",
+      "primary valency",
+      "effective atomic number"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Coordination number = total number of donor atoms joined to the metal = sum of (number of ligands × denticity).",
+      "formula": "",
+      "steps": [
+       "By definition, the number of donor atoms attached to the metal ion is the coordination number (Werner's secondary valency)."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M)",
+     "q": "How many electron pairs are used in forming the coordinate bonds of cisplatin, $\\ce{[Pt(NH3)2Cl2]}$?",
+     "o": [
+      "2",
+      "8",
+      "4",
+      "6"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Each coordinate bond is made by one lone pair from a donor atom.",
+      "formula": "",
+      "steps": [
+       "Four monodentate ligands: 2 $\\ce{NH3}$ + 2 $\\ce{Cl-}$.",
+       "4 donor atoms give 4 electron pairs (8 electrons)."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "Which ion in haemoglobin is responsible for the transport of oxygen?",
+     "o": [
+      "$\\ce{Co^3+}$",
+      "$\\ce{Mg^2+}$",
+      "$\\ce{Fe^2+}$",
+      "$\\ce{Fe^3+}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Many biological molecules are complexes: haemoglobin (Fe), chlorophyll (Mg), vitamin $\\ce{B12}$ (Co).",
+      "formula": "",
+      "steps": [
+       "Haemoglobin is a complex of $\\ce{Fe^2+}$ with a porphyrin ring. $\\ce{O2}$ binds to this ion.",
+       "$\\ce{Mg^2+}$ is in chlorophyll and Co in vitamin $\\ce{B12}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M)",
+     "q": "Which of the following is a hexadentate ligand?",
+     "o": [
+      "Tetraamminecopper(II) ion",
+      "Ethylenediamine",
+      "EDTA",
+      "Tetracyanonickelate ion"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Denticity = number of donor atoms a ligand uses for one metal ion: mono (1), bi (2), hexa (6). An ambidentate ligand has two different donor atoms but uses only one at a time.",
+      "formula": "",
+      "steps": [
+       "EDTA<sup>4−</sup> has six donor atoms (2 N and 4 O) that bind the metal at the same time — hexadentate.",
+       "Ethylenediamine is bidentate; the other two are complex ions, not ligands."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 27 Apr (E)",
+     "q": "How many moles of donor atoms are present in one mole of $\\ce{K4[Fe(CN)6]}$?",
+     "o": [
+      "10",
+      "12",
+      "6",
+      "4"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Coordination number = total number of donor atoms joined to the metal = sum of (number of ligands × denticity).",
+      "formula": "",
+      "steps": [
+       "Each $\\ce{CN-}$ donates through one atom (C): monodentate.",
+       "6 $\\ce{CN-}$ per formula unit give 6 donor atoms, so 1 mole has 6 moles of donor atoms."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 05 May (E)",
+     "q": "Which from following complexes contains anionic ligand?",
+     "o": [
+      "Tetraamminecopper (II) ion",
+      "Pentaammineaquacobalt (III) iodide",
+      "Tetracyanonickelate (II) ion",
+      "Pentacarbonyliron(0)"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Neutral ligands: $\\ce{H2O}$, $\\ce{NH3}$, CO, en. Anionic ligands: $\\ce{Cl-}$, $\\ce{CN-}$, $\\ce{OH-}$, $\\ce{C2O4^2-}$, $\\ce{NO2-}$. Cationic is rare: $\\ce{NO+}$.",
+      "formula": "",
+      "steps": [
+       "NH<sub>3</sub> (ammine), H<sub>2</sub>O (aqua) and CO (carbonyl) are neutral ligands.",
+       "CN<sup>−</sup> (cyano) is an anionic ligand, present in [Ni(CN)<sub>4</sub>]<sup>2−</sup>."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (M)",
+     "q": "Identify neutral sphere complex from following.",
+     "o": [
+      "Diamminedichloroplatinum(II)",
+      "Potassium hexacyanoferrate(III)",
+      "Pentaamminecobalt(III) sulphate",
+      "Potassium trioxalatoaluminate(III)"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Neutral ligands: $\\ce{H2O}$, $\\ce{NH3}$, CO, en. Anionic ligands: $\\ce{Cl-}$, $\\ce{CN-}$, $\\ce{OH-}$, $\\ce{C2O4^2-}$, $\\ce{NO2-}$. Cationic is rare: $\\ce{NO+}$.",
+      "formula": "",
+      "steps": [
+       "In [Pt(NH<sub>3</sub>)<sub>2</sub>Cl<sub>2</sub>]: Pt(+2) + 2(0) + 2(−1) = 0, so the coordination sphere is neutral.",
+       "[Co(NH<sub>3</sub>)<sub>5</sub>…]<sup>n+</sup> is cationic; [Al(C<sub>2</sub>O<sub>4</sub>)<sub>3</sub>]<sup>3−</sup> and [Fe(CN)<sub>6</sub>]<sup>3−</sup> are anionic."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2024 · 04 May (M)",
+     "q": "Identify a ligand having two donor atoms but uses a pair of electrons of either donor atom to form coordinate bond.",
+     "o": [
+      "Nitrito",
+      "Ethylenediamine",
+      "Sulphato",
+      "Aqua"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Denticity = number of donor atoms a ligand uses for one metal ion: mono (1), bi (2), hexa (6). An ambidentate ligand has two different donor atoms but uses only one at a time.",
+      "formula": "",
+      "steps": [
+       "Such a ligand is ambidentate.",
+       "NO<sub>2</sub><sup>−</sup> can bind through N (nitro) or through O (nitrito) — but only one at a time. Ethylenediamine uses both N atoms together (bidentate)."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2022 · 07 Aug (M)",
+     "q": "Identify a ligand with single donor atom from following.",
+     "o": [
+      "SCN<sup>−</sup>",
+      "OH<sup>−</sup>",
+      "NO<sub>2</sub><sup>−</sup>",
+      "(C<sub>2</sub>O<sub>4</sub>)<sup>2−</sup>"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Denticity = number of donor atoms a ligand uses for one metal ion: mono (1), bi (2), hexa (6). An ambidentate ligand has two different donor atoms but uses only one at a time.",
+      "formula": "",
+      "steps": [
+       "In OH<sup>−</sup> only the O atom can donate an electron pair.",
+       "NO<sub>2</sub><sup>−</sup> (N or O) and SCN<sup>−</sup> (S or N) have two possible donor atoms; oxalate has two O donors (bidentate)."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The coordination number of cobalt in [Co(en)<sub>3</sub>]<sup>3+</sup> is",
+     "o": [
+      "6",
+      "4",
+      "9",
+      "3"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Coordination number = total number of donor atoms joined to the metal = sum of (number of ligands × denticity).",
+      "formula": "",
+      "steps": [
+       "en (ethane-1,2-diamine) is bidentate.",
+       "$3\\times2 = 6$ donor atoms."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "naming",
+   "title": "IUPAC Names & EAN Rule",
+   "notes": "<h4>Naming rules</h4><ol><li>Cation first, then anion.</li><li>Inside the bracket: ligands in alphabetical order, then the metal, then its oxidation state in Roman numerals.</li><li>Anionic ligands end in -o or -ido (chlorido, cyanido, oxalato). Neutral: $\\ce{H2O}$ aqua, $\\ce{NH3}$ ammine, CO carbonyl.</li><li>Use bis, tris for ligands that already have a number word (en).</li><li>If the complex is an <b>anion</b>, the metal ends in -ate (ferrate, cuprate, platinate).</li></ol><h4>EAN of common complexes</h4><table><tr><th>Complex</th><th>Z − X + Y</th><th>Obeys?</th></tr><tr><td>$\\ce{[Fe(CN)6]^4-}$</td><td>26 − 2 + 12 = 36</td><td>Yes</td></tr><tr><td>$\\ce{[Fe(CN)6]^3-}$</td><td>26 − 3 + 12 = 35</td><td>No</td></tr><tr><td>$\\ce{[Co(NH3)6]^3+}$</td><td>27 − 3 + 12 = 36</td><td>Yes</td></tr><tr><td>$\\ce{[Cu(NH3)4]^2+}$</td><td>29 − 2 + 8 = 35</td><td>No</td></tr><tr><td>$\\ce{[Pt(NH3)6]^4+}$</td><td>78 − 4 + 12 = 86</td><td>Yes</td></tr></table>",
+   "formulas": [
+    [
+     "Effective atomic number",
+     "\\text{EAN}=Z-X+Y"
+    ],
+    [
+     "Y (electrons donated)",
+     "Y=2\\times\\text{coordination number}"
+    ]
+   ],
+   "method": [
+    "Find the oxidation state X.",
+    "Find the coordination number and double it to get Y.",
+    "$\\text{EAN}=Z-X+Y$. Compare with 36, 54, 86."
+   ],
+   "tip": "Atomic numbers you need: Cr 24, Mn 25, Fe 26, Co 27, Ni 28, Cu 29, Zn 30, Pd 46, Pt 78.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 20 Apr (M)",
+     "q": "The formula of bis(ethylenediamine)dithiocyanatoplatinum(IV) ion is",
+     "o": [
+      "$\\ce{[Pt(en)(SCN)2]^2+}$",
+      "$\\ce{[Pt(en)2(SCN)2]^4+}$",
+      "$\\ce{[Pt(en)2(SCN)2]^2+}$",
+      "$\\ce{[Pt(en)2(SCN)2]}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Oxidation state of the metal: let it be x. Then x + charges of ligands = charge on the coordination sphere.",
+      "formula": "",
+      "steps": [
+       "“bis(ethylenediamine)” = 2 en, “dithiocyanato” = 2 $\\ce{SCN-}$, Pt is +4.",
+       "Charge $=+4+2(0)+2(-1)=+2$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (M) | MHT-CET 2026 · 17 Apr (E)",
+     "q": "The EAN of copper (Z = 29) in $\\ce{[Cu(NH3)4]^2+}$ is",
+     "o": [
+      "$36$",
+      "$35$",
+      "$37$",
+      "$31$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "EAN = electrons on the metal ion + electrons donated by the ligands = $Z-X+Y$. A complex obeys the EAN rule if this equals the atomic number of the next noble gas (36, 54 or 86).",
+      "formula": "$\\text{EAN}=Z-X+Y$",
+      "steps": [
+       "Oxidation state of the metal in $\\ce{[Cu(NH3)4]^2+}$: $X=2$",
+       "Coordination number = 4, so electrons donated $Y=2\\times4=8$",
+       "$\\text{EAN}=29-2+8=35$ This is not 36, 54 or 86, so the EAN rule is not obeyed."
+      ],
+      "trap": "Count 2 electrons for every donor atom, not for every ligand."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (M)",
+     "q": "The EAN of chromium (Z = 24) in $\\ce{K3[Cr(C2O4)3]}$ is",
+     "o": [
+      "$27$",
+      "$36$",
+      "$33$",
+      "$34$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "EAN = electrons on the metal ion + electrons donated by the ligands = $Z-X+Y$. A complex obeys the EAN rule if this equals the atomic number of the next noble gas (36, 54 or 86).",
+      "formula": "$\\text{EAN}=Z-X+Y$",
+      "steps": [
+       "Oxidation state of the metal in $\\ce{[Cr(C2O4)3]^3-}$: $X=3$",
+       "Coordination number = 6, so electrons donated $Y=2\\times6=12$",
+       "$\\text{EAN}=24-3+12=33$ This is not 36, 54 or 86, so the EAN rule is not obeyed."
+      ],
+      "trap": "Count 2 electrons for every donor atom, not for every ligand."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (M)",
+     "q": "The EAN of palladium (Z = 46) in $\\ce{[Pd(NH3)6]^4+}$ is",
+     "o": [
+      "$55$",
+      "$58$",
+      "$54$",
+      "$48$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "EAN = electrons on the metal ion + electrons donated by the ligands = $Z-X+Y$. A complex obeys the EAN rule if this equals the atomic number of the next noble gas (36, 54 or 86).",
+      "formula": "$\\text{EAN}=Z-X+Y$",
+      "steps": [
+       "Oxidation state of the metal in $\\ce{[Pd(NH3)6]^4+}$: $X=4$",
+       "Coordination number = 6, so electrons donated $Y=2\\times6=12$",
+       "$\\text{EAN}=46-4+12=54$ This is the atomic number of a noble gas, so the rule is obeyed."
+      ],
+      "trap": "Count 2 electrons for every donor atom, not for every ligand."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E)",
+     "q": "The EAN of iron (Z = 26) in $\\ce{[Fe(CN)6]^3-}$ is",
+     "o": [
+      "$35$",
+      "$36$",
+      "$29$",
+      "$38$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "EAN = electrons on the metal ion + electrons donated by the ligands = $Z-X+Y$. A complex obeys the EAN rule if this equals the atomic number of the next noble gas (36, 54 or 86).",
+      "formula": "$\\text{EAN}=Z-X+Y$",
+      "steps": [
+       "Oxidation state of the metal in $\\ce{[Fe(CN)6]^3-}$: $X=3$",
+       "Coordination number = 6, so electrons donated $Y=2\\times6=12$",
+       "$\\text{EAN}=26-3+12=35$ This is not 36, 54 or 86, so the EAN rule is not obeyed."
+      ],
+      "trap": "Count 2 electrons for every donor atom, not for every ligand."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M)",
+     "q": "The EAN of iron (Z = 26) in $\\ce{[Fe(CO)5]}$ is",
+     "o": [
+      "$35$",
+      "$36$",
+      "$31$",
+      "$37$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "EAN = electrons on the metal ion + electrons donated by the ligands = $Z-X+Y$. A complex obeys the EAN rule if this equals the atomic number of the next noble gas (36, 54 or 86).",
+      "formula": "$\\text{EAN}=Z-X+Y$",
+      "steps": [
+       "Oxidation state of the metal in $\\ce{[Fe(CO)5]}$: $X=0$",
+       "Coordination number = 5, so electrons donated $Y=2\\times5=10$",
+       "$\\text{EAN}=26-0+10=36$ This is the atomic number of a noble gas, so the rule is obeyed."
+      ],
+      "trap": "Count 2 electrons for every donor atom, not for every ligand."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (M)",
+     "q": "The EAN of cobalt (Z = 27) in $\\ce{[Co(NH3)6]^3+}$ is",
+     "o": [
+      "$30$",
+      "$39$",
+      "$36$",
+      "$37$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "EAN = electrons on the metal ion + electrons donated by the ligands = $Z-X+Y$. A complex obeys the EAN rule if this equals the atomic number of the next noble gas (36, 54 or 86).",
+      "formula": "$\\text{EAN}=Z-X+Y$",
+      "steps": [
+       "Oxidation state of the metal in $\\ce{[Co(NH3)6]^3+}$: $X=3$",
+       "Coordination number = 6, so electrons donated $Y=2\\times6=12$",
+       "$\\text{EAN}=27-3+12=36$ This is the atomic number of a noble gas, so the rule is obeyed."
+      ],
+      "trap": "Count 2 electrons for every donor atom, not for every ligand."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "Which of the following does NOT obey the EAN rule? (Z: Fe 26, Co 27, Zn 30, Pt 78)",
+     "o": [
+      "$\\ce{[Co(NH3)6]^3+}$",
+      "$\\ce{[Fe(CN)6]^3-}$",
+      "$\\ce{[Fe(CN)6]^4-}$",
+      "$\\ce{[Pt(NH3)6]^4+}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "EAN = electrons on the metal ion + electrons donated by the ligands = $Z-X+Y$. A complex obeys the EAN rule if this equals the atomic number of the next noble gas (36, 54 or 86).",
+      "formula": "$\\text{EAN}=Z-X+Y$",
+      "steps": [
+       "$\\ce{[Fe(CN)6]^4-}$: $26-2+12=36$ (Kr). $\\ce{[Co(NH3)6]^3+}$: $27-3+12=36$ (Kr).",
+       "$\\ce{[Pt(NH3)6]^4+}$: $78-4+12=86$ (Rn).",
+       "$\\ce{[Fe(CN)6]^3-}$: $26-3+12=35$. Not a noble gas number."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 05 May (E)",
+     "q": "Which complex does not follow the EAN rule? (Z: Cu 29, Zn 30, Fe 26, Ni 28)",
+     "o": [
+      "$\\ce{[Cu(NH3)4]^2+}$",
+      "$\\ce{[Zn(NH3)4]^2+}$",
+      "$\\ce{[Ni(CO)4]}$",
+      "$\\ce{[Fe(CO)5]}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "EAN = electrons on the metal ion + electrons donated by the ligands = $Z-X+Y$. A complex obeys the EAN rule if this equals the atomic number of the next noble gas (36, 54 or 86).",
+      "formula": "$\\text{EAN}=Z-X+Y$",
+      "steps": [
+       "$\\ce{[Zn(NH3)4]^2+}$: $30-2+8=36$. $\\ce{[Fe(CO)5]}$: $26-0+10=36$. $\\ce{[Ni(CO)4]}$: $28-0+8=36$.",
+       "$\\ce{[Cu(NH3)4]^2+}$: $29-2+8=35$, so it does not follow the rule."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The IUPAC name of $\\ce{[Co(NH3)5Cl]Cl2}$ is",
+     "o": [
+      "chloridopentaamminecobaltate(III)",
+      "pentaamminetrichloridocobalt(III)",
+      "pentaamminechloridocobalt(III) chloride",
+      "pentaamminechloridocobalt(II) chloride"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Name the cation first, ligands in alphabetical order, then the metal with its oxidation state.",
+      "formula": "",
+      "steps": [
+       "Two $\\ce{Cl-}$ are outside, so the sphere is +2: $x-1=+2$, $x=+3$.",
+       "Ligands: ammine before chlorido. The complex is a cation, so the metal stays “cobalt”.",
+       "Name: pentaamminechloridocobalt(III) chloride."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The IUPAC name of K<sub>3</sub>[Fe(CN)<sub>6</sub>] is",
+     "o": [
+      "potassium hexacyanidoferrate(II)",
+      "potassium hexacyanidoferrate(III)",
+      "potassium hexacyanidoiron(III)",
+      "tripotassium hexacyanoiron(II)"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Name the cation first. If the complex is an anion, the metal name ends in -ate and its oxidation state is written in Roman numerals.",
+      "formula": "",
+      "steps": [
+       "Anionic complex → metal name ends in “-ate” (ferrate).",
+       "Charge: $3(+1) + x + 6(-1) = 0$ → Fe is +3."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The effective atomic number (EAN) of iron in [Fe(CN)<sub>6</sub>]<sup>4−</sup> is (Z of Fe = 26)",
+     "o": [
+      "36",
+      "35",
+      "34",
+      "37"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "EAN = electrons on the metal ion + electrons donated by the ligands = $Z-X+Y$. A complex obeys the EAN rule if this equals the atomic number of the next noble gas (36, 54 or 86).",
+      "formula": "",
+      "steps": [
+       "Fe is +2 here: $26 - 2 = 24$ electrons.",
+       "Six CN<sup>−</sup> donate 12: EAN $= 24 + 12 = 36$."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "isomerism",
+   "title": "Isomerism",
+   "notes": "<table><tr><th>Type</th><th>What changes</th><th>Example</th></tr><tr><td>Ionisation</td><td>Ligand and counter ion exchange places</td><td>$\\ce{[Co(NH3)5SO4]Br}$ and $\\ce{[Co(NH3)5Br]SO4}$</td></tr><tr><td>Linkage</td><td>Different donor atom of an ambidentate ligand</td><td>–$\\ce{NO2}$ and –ONO</td></tr><tr><td>Coordination</td><td>Ligands exchange between two complex ions</td><td>$\\ce{[Co(NH3)6][Cr(CN)6]}$ and $\\ce{[Cr(NH3)6][Co(CN)6]}$</td></tr><tr><td>Solvate (hydrate)</td><td>Water inside or outside the sphere</td><td>$\\ce{[Cr(H2O)6]Cl3}$ and $\\ce{[Cr(H2O)5Cl]Cl2.H2O}$</td></tr><tr><td>Geometrical</td><td>cis or trans</td><td>$\\ce{[Pt(NH3)2Cl2]}$</td></tr><tr><td>Optical</td><td>Mirror images</td><td>$\\ce{[Co(en)3]^3+}$, cis-$\\ce{[Co(en)2Cl2]+}$</td></tr></table>",
+   "formulas": [
+    [
+     "Shows cis–trans",
+     "\\text{MA}_2\\text{B}_2\\ (\\text{square planar}),\\ \\text{MA}_4\\text{B}_2\\ (\\text{octahedral})"
+    ],
+    [
+     "Never cis–trans",
+     "\\text{tetrahedral complexes}"
+    ]
+   ],
+   "method": [],
+   "tip": "Two complex ions in one formula → coordination. $\\ce{NO2-}$ or $\\ce{SCN-}$ → linkage. Water moving out → solvate.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "$\\ce{[Co(NH3)5SO4]Br}$ and $\\ce{[Co(NH3)5Br]SO4}$ are",
+     "o": [
+      "solvate isomers",
+      "coordination isomers",
+      "linkage isomers",
+      "ionisation isomers"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Same formula but different arrangement = isomers. Structural isomers differ in which atoms are joined; stereoisomers differ only in the arrangement in space.",
+      "formula": "",
+      "steps": [
+       "In the first, $\\ce{SO4^2-}$ is a ligand and $\\ce{Br-}$ is the counter ion. In the second they have exchanged places.",
+       "They give different ions in water ($\\ce{Br-}$ or $\\ce{SO4^2-}$), so they are ionisation isomers."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (M)",
+     "q": "$\\ce{[Co(NH3)6][Cr(CN)6]}$ and $\\ce{[Cr(NH3)6][Co(CN)6]}$ show",
+     "o": [
+      "ionisation isomerism",
+      "coordination isomerism",
+      "linkage isomerism",
+      "geometrical isomerism"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Same formula but different arrangement = isomers. Structural isomers differ in which atoms are joined; stereoisomers differ only in the arrangement in space.",
+      "formula": "",
+      "steps": [
+       "Both the cation and the anion are complex ions.",
+       "The ligands $\\ce{NH3}$ and $\\ce{CN-}$ are exchanged between the two metals: coordination isomerism."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "Which of the following can show linkage isomerism?",
+     "o": [
+      "$\\ce{[Cr(H2O)6]Cl3}$",
+      "$\\ce{[Co(NH3)5(NO2)]Cl2}$",
+      "$\\ce{[Co(NH3)5Cl]Cl2}$",
+      "$\\ce{[Co(NH3)6]Cl3}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Same formula but different arrangement = isomers. Structural isomers differ in which atoms are joined; stereoisomers differ only in the arrangement in space.",
+      "formula": "",
+      "steps": [
+       "Linkage isomerism needs an ambidentate ligand.",
+       "$\\ce{NO2-}$ can bond through N (nitro, yellow) or O (nitrito, red). $\\ce{Cl-}$, $\\ce{NH3}$ and $\\ce{H2O}$ have only one donor atom."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (M)",
+     "q": "$\\ce{[Co(NH3)5(NO2)]^2+}$ and $\\ce{[Co(NH3)5(ONO)]^2+}$ are examples of",
+     "o": [
+      "ionisation isomers",
+      "solvate isomers",
+      "linkage isomers",
+      "optical isomers"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Same formula but different arrangement = isomers. Structural isomers differ in which atoms are joined; stereoisomers differ only in the arrangement in space.",
+      "formula": "",
+      "steps": [
+       "The only difference is the donor atom of $\\ce{NO2-}$: N in the first, O in the second.",
+       "So they are linkage isomers."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "Which pair represents solvate isomers?",
+     "o": [
+      "$\\ce{[Cr(H2O)6]Cl3}$ and $\\ce{[Cr(H2O)5Cl]Cl2.H2O}$",
+      "cis- and trans-$\\ce{[Pt(NH3)2Cl2]}$",
+      "$\\ce{[Co(NH3)5SO4]Br}$ and $\\ce{[Co(NH3)5Br]SO4}$",
+      "$\\ce{[Co(NH3)6][Cr(CN)6]}$ and $\\ce{[Cr(NH3)6][Co(CN)6]}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Same formula but different arrangement = isomers. Structural isomers differ in which atoms are joined; stereoisomers differ only in the arrangement in space.",
+      "formula": "",
+      "steps": [
+       "In the first compound all 6 water molecules are ligands. In the second, one water is outside the sphere as water of crystallisation.",
+       "The place of the solvent (water) differs: solvate or hydrate isomers."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (E)",
+     "q": "The ionisation isomer of $\\ce{[Cr(H2O)4Cl(NO2)]Cl}$ is",
+     "o": [
+      "$\\ce{[Cr(H2O)4Cl2]NO2}$",
+      "$\\ce{[Cr(H2O)4Cl(ONO)]Cl}$",
+      "$\\ce{[Cr(H2O)4(NO2)2]Cl}$",
+      "$\\ce{[Cr(H2O)4Cl2](NO2)2}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Same formula but different arrangement = isomers. Structural isomers differ in which atoms are joined; stereoisomers differ only in the arrangement in space.",
+      "formula": "",
+      "steps": [
+       "Counter ion here is $\\ce{Cl-}$. Exchange it with the ligand $\\ce{NO2-}$.",
+       "Now both $\\ce{Cl-}$ are inside and $\\ce{NO2-}$ is outside: $\\ce{[Cr(H2O)4Cl2]NO2}$."
+      ],
+      "trap": "$\\ce{[Cr(H2O)4Cl(ONO)]Cl}$ is the <b>linkage</b> isomer."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (E)",
+     "q": "Which complex exhibits geometrical isomerism?",
+     "o": [
+      "$\\ce{[Pt(NH3)2Cl2]}$",
+      "$\\ce{[Co(NH3)6]^3+}$",
+      "$\\ce{[Ni(CO)4]}$",
+      "$\\ce{[Zn(NH3)4]^2+}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Geometrical (cis–trans) isomers need two like ligands that can be next to each other (cis) or opposite (trans): square planar $\\ce{MA2B2}$ and octahedral $\\ce{MA4B2}$, $\\ce{MA4BC}$.",
+      "formula": "",
+      "steps": [
+       "$\\ce{[Pt(NH3)2Cl2]}$ is square planar of type $\\ce{MA2B2}$: cis and trans forms exist.",
+       "$\\ce{[Ni(CO)4]}$ and $\\ce{[Zn(NH3)4]^2+}$ are tetrahedral, and $\\ce{[Co(NH3)6]^3+}$ has all ligands alike."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (E)",
+     "q": "How many geometrical isomers (diastereoisomers) does an octahedral complex $\\ce{MA4BC}$ have?",
+     "o": [
+      "4",
+      "2",
+      "3",
+      "1"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Geometrical (cis–trans) isomers need two like ligands that can be next to each other (cis) or opposite (trans): square planar $\\ce{MA2B2}$ and octahedral $\\ce{MA4B2}$, $\\ce{MA4BC}$.",
+      "formula": "",
+      "steps": [
+       "Look only at B and C, because the four A ligands are the same.",
+       "B and C can be next to each other (cis) or opposite (trans): 2 isomers."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 20 May (M)",
+     "q": "Which complex exhibits optical isomerism?",
+     "o": [
+      "$\\ce{[Co(en)3]^3+}$",
+      "$\\ce{[Pt(NH3)2Cl2]}$",
+      "$\\ce{[Co(NH3)6]^3+}$",
+      "$\\ce{[Ni(CN)4]^2-}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "A complex is optically active if it cannot be superimposed on its mirror image, that is, it has no plane of symmetry. Common case: octahedral complexes with two or three chelate rings.",
+      "formula": "",
+      "steps": [
+       "Three en rings around the metal are arranged like a propeller. It has no plane of symmetry.",
+       "Its mirror image cannot be placed on it, so d and l forms exist.",
+       "The others all have a plane of symmetry."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 May (E)",
+     "q": "Which complex exhibits geometrical isomerism?",
+     "o": [
+      "[Co(NH<sub>3</sub>)<sub>6</sub>]<sup>3+</sup>",
+      "[Ni(CN)<sub>4</sub>]<sup>2−</sup>",
+      "[CuCl<sub>4</sub>]<sup>2−</sup>",
+      "[PtCl<sub>2</sub>(NH<sub>3</sub>)<sub>2</sub>]"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Geometrical (cis–trans) isomers need two like ligands that can be next to each other (cis) or opposite (trans): square planar $\\ce{MA2B2}$ and octahedral $\\ce{MA4B2}$, $\\ce{MA4BC}$.",
+      "formula": "",
+      "steps": [
+       "Square planar complexes of the type MA<sub>2</sub>B<sub>2</sub> exist as cis and trans isomers.",
+       "[PtCl<sub>2</sub>(NH<sub>3</sub>)<sub>2</sub>] is square planar MA<sub>2</sub>B<sub>2</sub>; the others are homoleptic (MA<sub>6</sub>, MA<sub>4</sub>) and cannot show geometrical isomerism."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "The number of geometrical isomers of square planar [Pt(NH<sub>3</sub>)<sub>2</sub>Cl<sub>2</sub>] is",
+     "o": [
+      "1",
+      "4",
+      "2",
+      "3"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Geometrical (cis–trans) isomers need two like ligands that can be next to each other (cis) or opposite (trans): square planar $\\ce{MA2B2}$ and octahedral $\\ce{MA4B2}$, $\\ce{MA4BC}$.",
+      "formula": "",
+      "steps": [
+       "MA<sub>2</sub>B<sub>2</sub> square planar: cis and trans.",
+       "So 2 geometrical isomers."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "bonding",
+   "title": "Valence Bond Theory & Geometry",
+   "notes": "<table><tr><th>Complex</th><th>d electrons</th><th>Hybridisation</th><th>Geometry</th><th>Unpaired</th></tr><tr><td>$\\ce{[Co(NH3)6]^3+}$</td><td>$d^6$</td><td>$d^2sp^3$</td><td>Octahedral (inner)</td><td>0</td></tr><tr><td>$\\ce{[CoF6]^3-}$</td><td>$d^6$</td><td>$sp^3d^2$</td><td>Octahedral (outer)</td><td>4</td></tr><tr><td>$\\ce{[Ni(CN)4]^2-}$</td><td>$d^8$</td><td>$dsp^2$</td><td>Square planar</td><td>0</td></tr><tr><td>$\\ce{[NiCl4]^2-}$</td><td>$d^8$</td><td>$sp^3$</td><td>Tetrahedral</td><td>2</td></tr><tr><td>$\\ce{[Fe(CO)5]}$</td><td>$d^8$</td><td>$dsp^3$</td><td>Trigonal bipyramidal</td><td>0</td></tr></table>",
+   "formulas": [
+    [
+     "Magnetic moment",
+     "\\mu=\\sqrt{n(n+2)}\\ \\text{BM}"
+    ],
+    [
+     "Strong ligand (CN⁻, CO, NH₃ with Co³⁺)",
+     "\\text{electrons pair}\\Rightarrow\\text{inner orbital}"
+    ],
+    [
+     "Weak ligand (F⁻, Cl⁻, H₂O)",
+     "\\text{no pairing}\\Rightarrow\\text{outer orbital}"
+    ]
+   ],
+   "method": [
+    "Find the oxidation state and the number of d electrons.",
+    "Strong or weak ligand? Pair the electrons only for strong ligands.",
+    "Count empty orbitals needed (= coordination number) and name the hybridisation.",
+    "Count unpaired electrons for magnetism."
+   ],
+   "tip": "Coordination number 4: strong ligand with $d^8$ → square planar; weak ligand → tetrahedral.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 19 May (E)",
+     "q": "The geometry of $\\ce{[NiCl4]^2-}$ is",
+     "o": [
+      "octahedral",
+      "square planar",
+      "tetrahedral",
+      "trigonal bipyramidal"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Valence bond theory: the metal ion offers empty hybrid orbitals. $sp^3$ tetrahedral, $dsp^2$ square planar, $dsp^3$ trigonal bipyramidal, $d^2sp^3$ (inner) or $sp^3d^2$ (outer) octahedral.",
+      "formula": "",
+      "steps": [
+       "Ni is +2: $3d^8$, with 2 unpaired electrons.",
+       "$\\ce{Cl-}$ is a weak-field ligand, so the electrons do not pair and no 3d orbital becomes free.",
+       "One 4s and three 4p orbitals are used: $sp^3$, tetrahedral."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 19 Apr (M)",
+     "q": "The hybridisation of nickel in $\\ce{[NiCl4]^2-}$ is",
+     "o": [
+      "$sp^3$",
+      "$sp^3d^2$",
+      "$dsp^2$",
+      "$d^2sp^3$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Valence bond theory: the metal ion offers empty hybrid orbitals. $sp^3$ tetrahedral, $dsp^2$ square planar, $dsp^3$ trigonal bipyramidal, $d^2sp^3$ (inner) or $sp^3d^2$ (outer) octahedral.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Ni^2+}$ is $3d^8$ and $\\ce{Cl-}$ is weak: no pairing.",
+       "4 ligands need 4 empty orbitals: 4s + three 4p = $sp^3$. It is paramagnetic with 2 unpaired electrons."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 12 May (E)",
+     "q": "The geometry of $\\ce{[Ni(CN)4]^2-}$ is",
+     "o": [
+      "tetrahedral",
+      "trigonal bipyramidal",
+      "square planar",
+      "octahedral"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Valence bond theory: the metal ion offers empty hybrid orbitals. $sp^3$ tetrahedral, $dsp^2$ square planar, $dsp^3$ trigonal bipyramidal, $d^2sp^3$ (inner) or $sp^3d^2$ (outer) octahedral.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Ni^2+}$ is $3d^8$. $\\ce{CN-}$ is a strong-field ligand and pairs up the electrons.",
+       "One 3d orbital becomes empty. Orbitals used: one 3d + 4s + two 4p = $dsp^2$.",
+       "$dsp^2$ is square planar, and the complex is diamagnetic."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (E)",
+     "q": "The hybridisation of cobalt in $\\ce{[CoF6]^3-}$ is",
+     "o": [
+      "$sp^3d^2$",
+      "$sp^3$",
+      "$d^2sp^3$",
+      "$dsp^2$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Valence bond theory: the metal ion offers empty hybrid orbitals. $sp^3$ tetrahedral, $dsp^2$ square planar, $dsp^3$ trigonal bipyramidal, $d^2sp^3$ (inner) or $sp^3d^2$ (outer) octahedral.",
+      "formula": "",
+      "steps": [
+       "Co is +3: $3d^6$. $\\ce{F-}$ is a weak ligand, so the electrons are not paired.",
+       "No 3d orbital is free, so outer 4d orbitals are used: 4s + three 4p + two 4d = $sp^3d^2$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "The geometry of $\\ce{[CoF6]^3-}$ is",
+     "o": [
+      "square planar",
+      "tetrahedral",
+      "square pyramidal",
+      "octahedral"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Valence bond theory: the metal ion offers empty hybrid orbitals. $sp^3$ tetrahedral, $dsp^2$ square planar, $dsp^3$ trigonal bipyramidal, $d^2sp^3$ (inner) or $sp^3d^2$ (outer) octahedral.",
+      "formula": "",
+      "steps": [
+       "Coordination number = 6.",
+       "Six ligands around a metal ion are arranged at the corners of an octahedron ($sp^3d^2$)."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (M)",
+     "q": "The hybridisation and magnetic nature of $\\ce{[CoF6]^3-}$ are",
+     "o": [
+      "$sp^3d^2$ and diamagnetic",
+      "$d^2sp^3$ and diamagnetic",
+      "$d^2sp^3$ and paramagnetic",
+      "$sp^3d^2$ and paramagnetic"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Valence bond theory: the metal ion offers empty hybrid orbitals. $sp^3$ tetrahedral, $dsp^2$ square planar, $dsp^3$ trigonal bipyramidal, $d^2sp^3$ (inner) or $sp^3d^2$ (outer) octahedral.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Co^3+}$ $3d^6$ with weak $\\ce{F-}$: electrons stay as 1 pair + 4 unpaired.",
+       "Outer orbitals are used: $sp^3d^2$. Four unpaired electrons make it paramagnetic ($\\mu=4.9$ BM)."
+      ],
+      "trap": "$\\ce{[Co(NH3)6]^3+}$ is the diamagnetic $d^2sp^3$ case."
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (E)",
+     "q": "Which complex has four unpaired electrons?",
+     "o": [
+      "$\\ce{[Ni(CN)4]^2-}$",
+      "$\\ce{[CoF6]^3-}$",
+      "$\\ce{[Co(NH3)6]^3+}$",
+      "$\\ce{[Fe(CN)6]^4-}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Crystal field theory: ligands split the d orbitals. Strong-field ligands give a large gap (Δ), so electrons pair up (low spin). Weak-field ligands give a small gap, so electrons stay unpaired (high spin).",
+      "formula": "",
+      "steps": [
+       "$\\ce{[CoF6]^3-}$: $d^6$ with a weak ligand, 4 unpaired.",
+       "$\\ce{[Co(NH3)6]^3+}$ and $\\ce{[Fe(CN)6]^4-}$: $d^6$ with strong ligands, all paired. $\\ce{[Ni(CN)4]^2-}$: $d^8$, all paired."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 16 Apr (M)",
+     "q": "The number of unpaired electrons and the geometry of $\\ce{[Co(NH3)6]^3+}$ are",
+     "o": [
+      "4 and octahedral",
+      "0 and octahedral",
+      "2 and tetrahedral",
+      "0 and square planar"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Valence bond theory: the metal ion offers empty hybrid orbitals. $sp^3$ tetrahedral, $dsp^2$ square planar, $dsp^3$ trigonal bipyramidal, $d^2sp^3$ (inner) or $sp^3d^2$ (outer) octahedral.",
+      "formula": "",
+      "steps": [
+       "$\\ce{Co^3+}$ is $3d^6$. $\\ce{NH3}$ acts as a strong ligand with $\\ce{Co^3+}$, so the 6 electrons form 3 pairs.",
+       "Two 3d orbitals become free: $d^2sp^3$, octahedral, no unpaired electron."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (M)",
+     "q": "The hybridisation of the central metal in $\\ce{[Fe(CO)5]}$ is",
+     "o": [
+      "$d^2sp^3$",
+      "$sp^3$",
+      "$sp^3d$",
+      "$dsp^3$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Valence bond theory: the metal ion offers empty hybrid orbitals. $sp^3$ tetrahedral, $dsp^2$ square planar, $dsp^3$ trigonal bipyramidal, $d^2sp^3$ (inner) or $sp^3d^2$ (outer) octahedral.",
+      "formula": "",
+      "steps": [
+       "Fe is in the 0 state: 8 outer electrons. Strong CO pairs them all into four 3d orbitals.",
+       "One 3d orbital is free: 3d + 4s + three 4p = $dsp^3$, trigonal bipyramidal."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (E)",
+     "q": "Which statement about $\\ce{[Mn(CN)6]^3-}$ (Z of Mn = 25) is correct?",
+     "o": [
+      "It is diamagnetic",
+      "It is an outer-orbital complex with 4 unpaired electrons",
+      "It is an inner-orbital complex with 2 unpaired electrons",
+      "It is tetrahedral"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "Valence bond theory: the metal ion offers empty hybrid orbitals. $sp^3$ tetrahedral, $dsp^2$ square planar, $dsp^3$ trigonal bipyramidal, $d^2sp^3$ (inner) or $sp^3d^2$ (outer) octahedral.",
+      "formula": "",
+      "steps": [
+       "Mn is +3: $3d^4$.",
+       "Strong $\\ce{CN-}$ forces the 4 electrons into three 3d orbitals: one pair + 2 unpaired.",
+       "Two 3d orbitals are free: $d^2sp^3$, an inner-orbital octahedral complex, paramagnetic."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "Practice (CET pattern)",
+     "q": "[Ni(CN)<sub>4</sub>]<sup>2−</sup> is",
+     "o": [
+      "square planar and diamagnetic",
+      "square planar and paramagnetic",
+      "tetrahedral and paramagnetic",
+      "tetrahedral and diamagnetic"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Valence bond theory: the metal ion offers empty hybrid orbitals. $sp^3$ tetrahedral, $dsp^2$ square planar, $dsp^3$ trigonal bipyramidal, $d^2sp^3$ (inner) or $sp^3d^2$ (outer) octahedral.",
+      "formula": "",
+      "steps": [
+       "Ni<sup>2+</sup> is 3d<sup>8</sup>; strong-field CN<sup>−</sup> pairs the electrons.",
+       "One 3d orbital is free → dsp<sup>2</sup>, square planar, no unpaired electron."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "crystal",
+   "title": "Crystal Field Theory, Field Strength & Colour",
+   "notes": "<p>In an <b>octahedral</b> field the d orbitals split into lower $t_{2g}$ (3 orbitals) and higher $e_g$ (2 orbitals). In a <b>tetrahedral</b> field the order is reversed and the gap is smaller: $\\Delta_t=\\frac49\\Delta_o$.</p><ul><li>Δ &gt; P (pairing energy): low spin. Δ &lt; P: high spin.</li><li>Absorbs red → looks green. Absorbs orange → blue. Absorbs yellow → violet.</li></ul>",
+   "formulas": [
+    [
+     "Splitting relation",
+     "\\Delta_t=\\dfrac49\\,\\Delta_o"
+    ],
+    [
+     "Weak to strong",
+     "\\text{I}^-<\\text{Br}^-<\\text{Cl}^-<\\text{F}^-<\\text{H}_2\\text{O}<\\text{NH}_3<\\text{en}<\\text{CN}^-<\\text{CO}"
+    ]
+   ],
+   "method": [],
+   "tip": "Donor atom shortcut: halogens &lt; O &lt; N &lt; C. Halide ligands are weakest, carbon donors ($\\ce{CN-}$, CO) strongest.",
+   "qs": [
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (E)",
+     "q": "The correct increasing order of ligand field strength is",
+     "o": [
+      "$\\ce{H2O}$ &lt; $\\ce{Cl-}$ &lt; $\\ce{CN-}$ &lt; $\\ce{NH3}$",
+      "$\\ce{CN-}$ &lt; $\\ce{NH3}$ &lt; $\\ce{H2O}$ &lt; $\\ce{Cl-}$",
+      "$\\ce{NH3}$ &lt; $\\ce{Cl-}$ &lt; $\\ce{H2O}$ &lt; $\\ce{CN-}$",
+      "$\\ce{Cl-}$ &lt; $\\ce{H2O}$ &lt; $\\ce{NH3}$ &lt; $\\ce{CN-}$"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "Spectrochemical series: $\\ce{I-}$ &lt; $\\ce{Br-}$ &lt; $\\ce{Cl-}$ &lt; $\\ce{F-}$ &lt; $\\ce{OH-}$ &lt; $\\ce{C2O4^2-}$ &lt; $\\ce{H2O}$ &lt; $\\ce{NCS-}$ &lt; EDTA &lt; $\\ce{NH3}$ &lt; en &lt; $\\ce{CN-}$ &lt; CO.",
+      "formula": "",
+      "steps": [
+       "Donor atoms: Cl (halogen), O, N, C.",
+       "Strength rises as halogen &lt; O &lt; N &lt; C, so $\\ce{Cl-}$ &lt; $\\ce{H2O}$ &lt; $\\ce{NH3}$ &lt; $\\ce{CN-}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 18 Apr (M)",
+     "q": "Which ligand has the highest field strength?",
+     "o": [
+      "CO",
+      "$\\ce{H2O}$",
+      "$\\ce{F-}$",
+      "$\\ce{NH3}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Spectrochemical series: $\\ce{I-}$ &lt; $\\ce{Br-}$ &lt; $\\ce{Cl-}$ &lt; $\\ce{F-}$ &lt; $\\ce{OH-}$ &lt; $\\ce{C2O4^2-}$ &lt; $\\ce{H2O}$ &lt; $\\ce{NCS-}$ &lt; EDTA &lt; $\\ce{NH3}$ &lt; en &lt; $\\ce{CN-}$ &lt; CO.",
+      "formula": "",
+      "steps": [
+       "CO is at the strong end of the spectrochemical series.",
+       "Order here: $\\ce{F-}$ &lt; $\\ce{H2O}$ &lt; $\\ce{NH3}$ &lt; CO."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 17 Apr (E)",
+     "q": "Which ligand has the lowest field strength?",
+     "o": [
+      "$\\ce{Br-}$",
+      "$\\ce{OH-}$",
+      "$\\ce{NH3}$",
+      "$\\ce{F-}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Spectrochemical series: $\\ce{I-}$ &lt; $\\ce{Br-}$ &lt; $\\ce{Cl-}$ &lt; $\\ce{F-}$ &lt; $\\ce{OH-}$ &lt; $\\ce{C2O4^2-}$ &lt; $\\ce{H2O}$ &lt; $\\ce{NCS-}$ &lt; EDTA &lt; $\\ce{NH3}$ &lt; en &lt; $\\ce{CN-}$ &lt; CO.",
+      "formula": "",
+      "steps": [
+       "Among halides the field strength is $\\ce{I-}$ &lt; $\\ce{Br-}$ &lt; $\\ce{Cl-}$ &lt; $\\ce{F-}$.",
+       "$\\ce{F-}$, $\\ce{OH-}$ and $\\ce{NH3}$ are all stronger than $\\ce{Br-}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (E)",
+     "q": "Which ligand causes the greatest splitting of the d orbitals?",
+     "o": [
+      "$\\ce{CN-}$",
+      "$\\ce{H2O}$",
+      "$\\ce{Cl-}$",
+      "$\\ce{NH3}$"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Spectrochemical series: $\\ce{I-}$ &lt; $\\ce{Br-}$ &lt; $\\ce{Cl-}$ &lt; $\\ce{F-}$ &lt; $\\ce{OH-}$ &lt; $\\ce{C2O4^2-}$ &lt; $\\ce{H2O}$ &lt; $\\ce{NCS-}$ &lt; EDTA &lt; $\\ce{NH3}$ &lt; en &lt; $\\ce{CN-}$ &lt; CO.",
+      "formula": "",
+      "steps": [
+       "Greatest splitting means strongest field.",
+       "$\\ce{Cl-}$ &lt; $\\ce{H2O}$ &lt; $\\ce{NH3}$ &lt; $\\ce{CN-}$, so $\\ce{CN-}$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 Apr (E)",
+     "q": "Which complex has the highest number of unpaired electrons?",
+     "o": [
+      "$\\ce{[Fe(CN)6]^3-}$",
+      "$\\ce{[FeF6]^3-}$",
+      "$\\ce{[Co(NH3)6]^3+}$",
+      "$\\ce{[Ni(CN)4]^2-}$"
+     ],
+     "a": 1,
+     "exp": {
+      "concept": "Crystal field theory: ligands split the d orbitals. Strong-field ligands give a large gap (Δ), so electrons pair up (low spin). Weak-field ligands give a small gap, so electrons stay unpaired (high spin).",
+      "formula": "",
+      "steps": [
+       "$\\ce{[FeF6]^3-}$: $\\ce{Fe^3+}$ $d^5$, weak ligand, all 5 unpaired.",
+       "$\\ce{[Fe(CN)6]^3-}$: $d^5$, strong ligand, 1 unpaired. The other two have 0."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 13 Apr (M)",
+     "q": "Which comparison of the crystal field splitting $\\Delta_o$ is correct?",
+     "o": [
+      "$\\ce{[Co(H2O)6]^2+}$ &gt; $\\ce{[Co(H2O)6]^3+}$ and $\\ce{[Fe(H2O)6]^3+}$ &lt; $\\ce{[Fe(CN)6]^3-}$",
+      "$\\ce{[Co(H2O)6]^2+}$ &lt; $\\ce{[Co(H2O)6]^3+}$ and $\\ce{[Fe(H2O)6]^3+}$ &gt; $\\ce{[Fe(CN)6]^3-}$",
+      "$\\ce{[Co(H2O)6]^2+}$ &lt; $\\ce{[Co(H2O)6]^3+}$ and $\\ce{[Fe(H2O)6]^3+}$ &lt; $\\ce{[Fe(CN)6]^3-}$",
+      "$\\ce{[Co(H2O)6]^2+}$ &gt; $\\ce{[Co(H2O)6]^3+}$ and $\\ce{[Fe(H2O)6]^3+}$ &gt; $\\ce{[Fe(CN)6]^3-}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "The gap Δ increases with (i) a higher charge on the metal ion and (ii) a stronger-field ligand.",
+      "formula": "",
+      "steps": [
+       "Same ligand, different charge: $\\ce{Co^3+}$ attracts ligands more than $\\ce{Co^2+}$, so its $\\Delta_o$ is larger.",
+       "Same ion, different ligand: $\\ce{CN-}$ is stronger than $\\ce{H2O}$, so $\\ce{[Fe(CN)6]^3-}$ has the larger $\\Delta_o$."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 11 Apr (E)",
+     "q": "A coordination compound absorbs red light. The colour observed is",
+     "o": [
+      "red",
+      "yellow",
+      "green",
+      "blue"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A complex absorbs one colour and shows the complementary colour. The ligands around the metal decide which colour is absorbed.",
+      "formula": "",
+      "steps": [
+       "The colour seen is the complementary colour of the colour absorbed.",
+       "Red and green are complementary, so it looks green."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 15 May (M)",
+     "q": "An aqueous solution of cobalt(II) chloride is pink because of the ion",
+     "o": [
+      "$\\ce{[Co(OH)6]^4-}$",
+      "$\\ce{[Co(H2O)4]^2+}$",
+      "$\\ce{[Co(H2O)6]^2+}$",
+      "$\\ce{[CoCl4]^2-}$"
+     ],
+     "a": 2,
+     "exp": {
+      "concept": "A complex absorbs one colour and shows the complementary colour. The ligands around the metal decide which colour is absorbed.",
+      "formula": "",
+      "steps": [
+       "In water, $\\ce{Co^2+}$ is surrounded by six water molecules: $\\ce{[Co(H2O)6]^2+}$.",
+       "This octahedral complex is pink."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2026 · 14 May (M)",
+     "q": "Pink $\\ce{[Co(H2O)6]^2+}$ turns deep blue when concentrated HCl is added, because",
+     "o": [
+      "$\\ce{[Co(H2O)6]^3+}$ is formed",
+      "$\\ce{CoCl2}$ is precipitated",
+      "$\\ce{Co^2+}$ is oxidised to $\\ce{Co^3+}$",
+      "tetrahedral $\\ce{[CoCl4]^2-}$ is formed"
+     ],
+     "a": 3,
+     "exp": {
+      "concept": "A complex absorbs one colour and shows the complementary colour. The ligands around the metal decide which colour is absorbed.",
+      "formula": "",
+      "steps": [
+       "$\\ce{[Co(H2O)6]^2+ + 4Cl- <=> [CoCl4]^2- + 6H2O}$",
+       "The ligand changes from $\\ce{H2O}$ to $\\ce{Cl-}$ and the shape from octahedral to tetrahedral. The gap changes, so the absorbed light and the colour change. Cobalt stays +2."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 26 Apr (M)",
+     "q": "Which from following is a weak field ligand?",
+     "o": [
+      "F<sup>−</sup>",
+      "NH<sub>3</sub>",
+      "CO",
+      "EDTA"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Spectrochemical series: $\\ce{I-}$ &lt; $\\ce{Br-}$ &lt; $\\ce{Cl-}$ &lt; $\\ce{F-}$ &lt; $\\ce{OH-}$ &lt; $\\ce{C2O4^2-}$ &lt; $\\ce{H2O}$ &lt; $\\ce{NCS-}$ &lt; EDTA &lt; $\\ce{NH3}$ &lt; en &lt; $\\ce{CN-}$ &lt; CO.",
+      "formula": "",
+      "steps": [
+       "Spectrochemical series: I<sup>−</sup> < Br<sup>−</sup> < Cl<sup>−</sup> < F<sup>−</sup> < OH<sup>−</sup> < H<sub>2</sub>O < EDTA < NH<sub>3</sub> < en < CN<sup>−</sup> < CO.",
+       "F<sup>−</sup> lies at the weak-field end; NH<sub>3</sub>, EDTA and especially CO are stronger."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (M)",
+     "q": "Which among the following ligands has highest field strength?",
+     "o": [
+      "CO",
+      "OH<sup>−</sup>",
+      "C<sub>2</sub>O<sub>4</sub><sup>2−</sup>",
+      "H<sub>2</sub>O"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Spectrochemical series: $\\ce{I-}$ &lt; $\\ce{Br-}$ &lt; $\\ce{Cl-}$ &lt; $\\ce{F-}$ &lt; $\\ce{OH-}$ &lt; $\\ce{C2O4^2-}$ &lt; $\\ce{H2O}$ &lt; $\\ce{NCS-}$ &lt; EDTA &lt; $\\ce{NH3}$ &lt; en &lt; $\\ce{CN-}$ &lt; CO.",
+      "formula": "",
+      "steps": [
+       "Order of field strength: OH<sup>−</sup> < C<sub>2</sub>O<sub>4</sub><sup>2−</sup> < H<sub>2</sub>O < … < CO.",
+       "CO is a π-acceptor ligand and causes the largest d-orbital splitting."
+      ],
+      "trap": ""
+     }
+    },
+    {
+     "tag": "MHT-CET 2025 · 23 Apr (E)",
+     "q": "Identify a lowest field strength ligand from following.",
+     "o": [
+      "I<sup>−</sup>",
+      "en",
+      "CO",
+      "S<sup>2−</sup>"
+     ],
+     "a": 0,
+     "exp": {
+      "concept": "Spectrochemical series: $\\ce{I-}$ &lt; $\\ce{Br-}$ &lt; $\\ce{Cl-}$ &lt; $\\ce{F-}$ &lt; $\\ce{OH-}$ &lt; $\\ce{C2O4^2-}$ &lt; $\\ce{H2O}$ &lt; $\\ce{NCS-}$ &lt; EDTA &lt; $\\ce{NH3}$ &lt; en &lt; $\\ce{CN-}$ &lt; CO.",
+      "formula": "",
+      "steps": [
+       "Spectrochemical series begins I<sup>−</sup> < Br<sup>−</sup> < S<sup>2−</sup> < … and ends … en < CN<sup>−</sup> < CO.",
+       "I<sup>−</sup> causes the smallest splitting — the weakest field ligand."
+      ],
+      "trap": ""
+     }
+    }
+   ]
+  }
+ ]
+}

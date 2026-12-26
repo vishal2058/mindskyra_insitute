@@ -118,8 +118,8 @@ class Chapter:
             t['qs'].sort(key=key)
             out = []
             for tag, q, right, wrong, sol in t['qs']:
-                if q in seen:              # same question again: keep the first card and list the other session on it
-                    first = seen[q]; assert strip(first['o'][first['a']]) == strip(right), 'two answers for: ' + q
+                first = seen.get(q)         # same stem again: same answer -> one card listing both sessions; other options -> keep both
+                if first and (tag.startswith('Practice') or strip(first['o'][first['a']]) == strip(right)):
                     if not tag.startswith('Practice') and tag not in first['tag']: first['tag'] += ' | ' + tag
                     continue
                 opts = [right] + list(wrong); assert len(set(opts)) == 4, q
