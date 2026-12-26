@@ -270,8 +270,8 @@ def lpp(a):
         pts = sorted(set((round(x, 6), round(y, 6)) for x, y in pts))
         if len(pts) > 1: s += L(round(X(pts[0][0]), 1), round(Y(pts[0][1]), 1), round(X(pts[-1][0]), 1), round(Y(pts[-1][1]), 1), 'c')
     for c in corners.split(';'):
-        x, y = map(float, c.split(',')); g = lambda v: f'{v:g}'
-        lab = f'({g(x)}, {g(y)})'; s += dot(round(X(x), 1), round(Y(y), 1)) + (T(round(X(x), 1), 20+W+17, lab, c='sm') if y == 0 else T(round(X(x)+8, 1), round(Y(y)-6, 1), lab, 'start', 'sm'))
+        lf = c.startswith('<'); x, y = map(float, c.lstrip('<').split(',')); g = lambda v: f'{v:g}'
+        lab = f'({g(x)}, {g(y)})'; s += dot(round(X(x), 1), round(Y(y), 1)) + (T(round(X(x), 1), 20+W+17, lab, c='sm') if y == 0 else T(round(X(x)-9, 1), round(Y(y)+5, 1), lab, 'end', 'sm') if lf else T(round(X(x)+8, 1), round(Y(y)-6, 1), lab, 'start', 'sm'))
     return small(330, 20+W+26, s + T(40+W+22, 24+W, 'X') + T(28, 14, 'Y'), 'Graph of the feasible region')
 CALL.update(tt=tt, lpp=lpp)
 
@@ -291,7 +291,7 @@ def area(a):
     """shaded region:  xmin,xmax,ymin,ymax # top ; bottom ; extra curves (x* = vertical line) # from,to"""
     import math
     R_, cs, lim = a.split('#'); x0, x1, y0, y1 = map(float, R_.split(',')); p, q = (float(eval(v)) for v in lim.split(',')); u = min(230/(x1-x0), 210/(y1-y0)); W, H = u*(x1-x0), u*(y1-y0)
-    X = lambda x: 14 + u*(x-x0); Y = lambda y: 14 + H - u*(y-y0); env = dict(sqrt=lambda v: math.sqrt(max(v, 0)), x=0)
+    X = lambda x: 14 + u*(x-x0); Y = lambda y: 14 + H - u*(y-y0); env = dict(sqrt=lambda v: math.sqrt(max(v, 0)), sin=math.sin, x=0)
     f = lambda e, x: eval(e.split('@')[0], {}, {**env, 'x': x}); cs = cs.split(';'); N = 80; pts = [p + (q-p)*i/N for i in range(N+1)]
     d = [(X(x), Y(f(cs[0], x))) for x in pts] + [(X(x), Y(f(cs[1], x))) for x in reversed(pts)]
     s = '<path class="t" d="M' + 'L'.join(f'{i:.1f} {j:.1f}' for i, j in d) + 'z"/>' + L(round(X(x0), 1), round(Y(0), 1), round(X(x1)+6, 1), round(Y(0), 1), '', 1) + L(round(X(0), 1), round(Y(y0), 1), round(X(0), 1), round(Y(y1)-4, 1), '', 1)
@@ -351,3 +351,20 @@ F['ceamp'] = svg(460, 270, 'n-p-n transistor amplifier in common emitter mode',
     C(220, 120, 24, 'w') + L(210, 104, 210, 136, 'b') + L(210, 112, 232, 98) + L(210, 128, 232, 142, '', 1) + T(186, 112, 'B', c='sm') + T(242, 96, 'C', 'start', 'sm') + T(242, 152, 'E', 'start', 'sm') + L(232, 98, 232, 60) + L(232, 60, 330, 60) + L(232, 142, 232, 220) + L(60, 220, 420, 220) + dot(232, 220)
     + L(120, 120, 210, 120) + res(120, 120, 0) * 0 + C(70, 150, 13, 'w') + P('M62 150q4 -9 8 0t8 0') + T(48, 154, 'vᵢ', 'end') + L(70, 137, 70, 120) + L(70, 120, 120, 120) + L(70, 163, 70, 186) + L(60, 186, 80, 186) + L(65, 194, 75, 194, 'b') + L(70, 194, 70, 220) + T(88, 194, 'V (BB)', 'start', 'sm')
     + res(330, 60, 50) + L(380, 60, 410, 60) + T(355, 42, 'R (L)', c='sm') + L(410, 60, 410, 128) + L(400, 128, 420, 128) + L(405, 136, 415, 136, 'b') + L(410, 136, 410, 220) + T(424, 136, 'V (CC)', 'start', 'sm') + dot(290, 60) + L(290, 60, 290, 96) + dot(290, 96) + T(290, 144, 'Output', c='sm') + T(290, 160, 'v₀', c='sm') + L(290, 180, 290, 220) + dot(290, 180) + dot(290, 220))
+
+# ───────── Chemistry: expected papers 6 to 10 ─────────
+F['ea'] = svg(440, 280, 'Potential energy barrier, with and without a catalyst',
+    P('M60 170H100C160 170 160 50 215 50S280 215 330 215H385', 'c') + P('M100 170C165 170 165 108 215 108S282 215 330 215', 'd') + L(50, 240, 410, 240, '', 1) + L(50, 240, 50, 20, '', 1) + T(410, 262, 'Progress of reaction', 'end', 'sm') + T(58, 24, 'Potential energy', 'start', 'sm')
+    + T(82, 190, 'Reactants', c='sm') + T(360, 206, 'Products', c='sm') + L(100, 170, 290, 170, 'd') + T(215, 38, 'Activated complex', c='sm') + L(215, 168, 215, 116, '', 1) + T(222, 142, 'with catalyst', 'start', 'sm') + L(132, 168, 132, 52, '', 1) + L(125, 50, 205, 50, 'd') + T(126, 96, 'Eₐ without', 'end', 'sm') + T(126, 111, 'catalyst', 'end', 'sm'))
+F['cfo'] = svg(460, 250, 'Splitting of d orbitals in an octahedral field',
+    ''.join(L(24+22*i, 190, 42+22*i, 190, 'b') for i in range(5)) + ''.join(L(160+22*i, 130, 178+22*i, 130, 'b') for i in range(5)) + ''.join(L(316+24*i, 60, 336+24*i, 60, 'b') for i in range(2)) + ''.join(L(304+24*i, 172, 324+24*i, 172, 'b') for i in range(3))
+    + L(134, 190, 158, 130, 'd') + L(270, 130, 314, 60, 'd') + L(270, 130, 302, 172, 'd') + L(272, 130, 392, 130, 'd') + T(78, 210, 'Free metal ion', c='sm') + T(78, 226, '(equal energy)', c='sm') + T(214, 154, 'Average energy', c='sm') + T(214, 170, 'in ligand field', c='sm') + T(338, 44, 'e_g'.replace('_g', '<tspan dy="4" font-size="10">g</tspan>')) + T(339, 194, 't<tspan dy="4" font-size="10">2g</tspan>')
+    + L(400, 168, 400, 64, '', 1) + L(400, 64, 400, 168, '', 1) + T(410, 118, 'Δ<tspan dy="4" font-size="10">o</tspan>', 'start') + T(352, 88, '+0.6 Δ<tspan dy="4" font-size="10">o</tspan>', 'middle', 'sm') + T(350, 154, '−0.4 Δ<tspan dy="4" font-size="10">o</tspan>', 'middle', 'sm') + L(12, 230, 12, 24, '', 1) + T(20, 26, 'Energy', 'start', 'sm'))
+F['drycell'] = svg(420, 270, 'Dry cell (Leclanché cell)',
+    P('M110 60V240H230V60', 'b') + '<path class="t" d="M124 70H216V228H124z"/>' + '<path class="s w" d="M146 84H194V214H146z"/>' + R(160, 36, 20, 164, 'f') + R(154, 24, 32, 12, 'w') + L(110, 60, 158, 60) + L(182, 60, 230, 60)
+    + ''.join(L(x, y, 262, z) + T(266, z+4, t, 'start', 'sm') for x, y, z, t in ((186, 30, 30, 'Metal cap (+)'), (180, 70, 66, 'Graphite rod (cathode)'), (188, 120, 108, 'Paste of MnO₂ and carbon'), (208, 160, 150, 'Moist paste of NH₄Cl, ZnCl₂'), (230, 205, 200, 'Zinc container (anode, −)'))) + T(170, 60, '', c='sm'))
+F['daniell'] = svg(460, 290, 'Daniell cell',
+    ''.join(f'<path class="t" d="M{x} 170H{x+120}V250H{x}z"/>' + P(f'M{x} 120V250H{x+120}V120') for x in (60, 280)) + R(90, 90, 16, 130, 'f') + R(354, 90, 16, 130, 'f') + P('M150 215V100H310V215M166 215V116H294V215') + T(230, 90, 'Salt bridge', c='sm') + L(98, 90, 98, 40) + L(362, 90, 362, 40) + L(98, 40, 214, 40) + L(246, 40, 362, 40) + C(230, 40, 16, 'w') + T(230, 45, 'V')
+    + L(130, 28, 190, 28, '', 1) + T(160, 20, 'e⁻', c='sm') + T(84, 112, 'Zn', 'end') + T(378, 112, 'Cu', 'start') + T(84, 74, '−', 'end') + T(378, 74, '+', 'start') + T(120, 268, 'ZnSO₄ (1 M), anode', c='sm') + T(340, 268, 'CuSO₄ (1 M), cathode', c='sm'))
+def _sq(cx, a, t): return ''.join(L(round(cx+dx*.2, 1), round(80+dy*.2, 1), round(cx+dx*.8, 1), round(80+dy*.8, 1)) + T(cx+dx, 80+dy+5, l, 'end' if dx < 0 else 'start') for (dx, dy), l in zip(((-44, -40), (44, -40), (-44, 40), (44, 40)), a)) + T(cx, 85, 'Pt') + T(cx, 158, t, c='h')
+F['ptiso'] = svg(400, 170, 'cis and trans isomers of [Pt(NH₃)₂Cl₂]', _sq(105, ('H₃N', 'Cl', 'H₃N', 'Cl'), 'cis') + _sq(295, ('H₃N', 'Cl', 'Cl', 'NH₃'), 'trans'))

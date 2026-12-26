@@ -1,0 +1,206 @@
+@M 1|If $p$ is true and $q$ is false, which statement is true?
+= $p\to q$ ;; $p\leftrightarrow q$ ;; $\sim p\vee q$ ;; *$\sim q\wedge p$
+$\sim q$ is T and $p$ is T, so $\sim q\wedge p$ is T. The others are F.
+@M 3|The polar coordinates of the point $(-1,\sqrt3)$ are
+= $\left(2,\dfrac\pi3\right)$ ;; *$\left(2,\dfrac{2\pi}3\right)$ ;; $\left(2,\dfrac{5\pi}6\right)$ ;; $\left(4,\dfrac{2\pi}3\right)$
+$r=\sqrt{1+3}=2$, $\cos\theta=-\dfrac12$ and $\sin\theta=\dfrac{\sqrt3}2$, so $\theta$ is in the second quadrant.
+@M 5|If the vectors $2\hat i+q\hat j+3\hat k$ and $4\hat i-5\hat j+6\hat k$ are collinear, then $q$ is
+= *$-\dfrac52$ ;; $\dfrac52$ ;; $-10$ ;; $5$
+$\dfrac24=\dfrac q{-5}=\dfrac36\Rightarrow q=-\dfrac52$
+@M 8|If $y=\log(\sec x+\tan x)$, then $\dfrac{dy}{dx}$ is
+= $\tan x$ ;; *$\sec x$ ;; $\sec x\tan x$ ;; $\cos x$
+$\dfrac{\sec x\tan x+\sec^2x}{\sec x+\tan x}=\sec x$
+@M 9|The rate of change of the area of a circle with respect to its radius at $r=7$ cm is
+= $7\pi$ ;; $49\pi$ ;; *$14\pi$ ;; $28\pi$
+$\dfrac{dA}{dr}=2\pi r=14\pi$ (cm²/cm)
+@M 12|The area bounded by the curve $y=3x^2$, the X axis and the line $x=2$ is
+= *8 sq. units ;; 12 sq. units ;; 4 sq. units ;; 24 sq. units
+$\displaystyle\int_0^23x^2\,dx=\left[x^3\right]_0^2=8$
+@M 13|The integrating factor of $\dfrac{dy}{dx}+y\cot x=\cos x$ is
+= $\cos x$ ;; $\cot x$ ;; $\text{cosec}\,x$ ;; *$\sin x$
+$e^{\int\cot x\,dx}=e^{\log\sin x}=\sin x$
+@M 15|If $X\sim B(n,p)$ with $n=5$ and $P(X=2)=P(X=3)$, then $p$ is
+= $\dfrac13$ ;; $\dfrac14$ ;; *$\dfrac12$ ;; $\dfrac23$
+$10p^2q^3=10p^3q^2\Rightarrow q=p$, so $p=\dfrac12$.
+@1 5|If $\bar a$ is a unit vector and $(\bar x-\bar a)\cdot(\bar x+\bar a)=8$, find $|\bar x|$.
+$|\bar x|^2-1=8$, so **$|\bar x|=3$**
+@1 9|Find the slope of the tangent to the curve $y=\sin x$ at $x=0$.
+$\dfrac{dy}{dx}=\cos x$. At $x=0$ it is **1**.
+@1 11|Evaluate $\displaystyle\int_{-2}^2x^3\cos x\,dx$.
+The integrand is an odd function, so the value is **0**.
+@1 15|A binomial distribution has mean 5 and variance 4. Find the probability of success $p$.
+$q=\dfrac{npq}{np}=\dfrac45$, so **$p=\dfrac15$**
+@2 2|If $A=\begin{bmatrix}1&2\\2&3\end{bmatrix}$ and $AX=\begin{bmatrix}5\\8\end{bmatrix}$, find X using $A^{-1}$.
+$|A|=3-4=-1$, so $A^{-1}=-\begin{bmatrix}3&-2\\-2&1\end{bmatrix}=\begin{bmatrix}-3&2\\2&-1\end{bmatrix}$
+$X=A^{-1}\begin{bmatrix}5\\8\end{bmatrix}=\begin{bmatrix}-15+16\\10-8\end{bmatrix}$
+**$X=\begin{bmatrix}1\\2\end{bmatrix}$**
+@2 3|Find the principal solutions of $\sin x=-\dfrac12$.
+$\sin\dfrac\pi6=\dfrac12$. Sine is negative in the third and fourth quadrants.
+$x=\pi+\dfrac\pi6$ or $x=2\pi-\dfrac\pi6$
+**$\dfrac{7\pi}6$ and $\dfrac{11\pi}6$**
+@2 3|Evaluate $\sin\left[\cos^{-1}\left(\dfrac45\right)+\tan^{-1}\left(\dfrac5{12}\right)\right]$.
+Let $\cos A=\dfrac45$, so $\sin A=\dfrac35$. Let $\tan B=\dfrac5{12}$, so $\sin B=\dfrac5{13},\;\cos B=\dfrac{12}{13}$.
+$\sin(A+B)=\dfrac35\cdot\dfrac{12}{13}+\dfrac45\cdot\dfrac5{13}=\dfrac{36+20}{65}$
+**$\dfrac{56}{65}$**
+@2 5|The vectors $\bar a=3\hat i+\hat j-2\hat k$ and $\bar b=\hat i-3\hat j+4\hat k$ are the diagonals of a parallelogram. Find its area.
+$\bar a\times\bar b=\begin{vmatrix}\hat i&\hat j&\hat k\\3&1&-2\\1&-3&4\end{vmatrix}=-2\hat i-14\hat j-10\hat k$
+Magnitude $=\sqrt{4+196+100}=\sqrt{300}=10\sqrt3$. Area $=\dfrac12|\bar a\times\bar b|$
+**$5\sqrt3$ sq. units**
+@2 8|If $x^y=e^{x-y}$, show that $\dfrac{dy}{dx}=\dfrac{\log x}{(1+\log x)^2}$.
+Taking logarithms, $y\log x=x-y\Rightarrow y=\dfrac x{1+\log x}$
+$\dfrac{dy}{dx}=\dfrac{(1+\log x)-x\cdot\frac1x}{(1+\log x)^2}$
+**$=\dfrac{\log x}{(1+\log x)^2}$. Hence proved.**
+@2 8|Differentiate $\sin^2x$ with respect to $e^{\cos x}$.
+Let $u=\sin^2x$ and $v=e^{\cos x}$. $\dfrac{du}{dx}=2\sin x\cos x,\quad\dfrac{dv}{dx}=-\sin x\,e^{\cos x}$
+$\dfrac{du}{dv}=\dfrac{2\sin x\cos x}{-\sin x\,e^{\cos x}}$
+**$-2\cos x\,e^{-\cos x}$**
+@2 9|Find the equation of the normal to the curve $y=x^2-4x+5$ at the point (3, 2).
+$\dfrac{dy}{dx}=2x-4=2$ at $x=3$. The slope of the normal is $-\dfrac12$.
+$y-2=-\dfrac12(x-3)$
+**$x+2y-7=0$**
+@2 11|Evaluate $\displaystyle\int_0^{\pi/2}\frac{\cos x}{(1+\sin x)(2+\sin x)}\,dx$.
+Put $\sin x=t$: $\displaystyle\int_0^1\frac{dt}{(1+t)(2+t)}=\int_0^1\left(\frac1{1+t}-\frac1{2+t}\right)dt$
+$=\left[\log\dfrac{1+t}{2+t}\right]_0^1=\log\dfrac23-\log\dfrac12$
+**$\log\dfrac43$**
+@2 12|Find the area of the region bounded by the curve $x=y^2$, the Y axis and the lines $y=1$ and $y=3$.
+$A=\displaystyle\int_1^3x\,dy=\int_1^3y^2\,dy=\left[\dfrac{y^3}3\right]_1^3=\dfrac{27-1}3$
+**$\dfrac{26}3$ sq. units**
+@2 13|Solve $(1+x^2)\,dy=(1+y^2)\,dx$.
+$\dfrac{dy}{1+y^2}=\dfrac{dx}{1+x^2}$
+Integrating, **$\tan^{-1}y=\tan^{-1}x+c$**
+@2 14|A random variable X has the p.d.f. $f(x)=2x$ for $0<x<1$ and 0 otherwise. Find $P\left(\dfrac14<X<\dfrac34\right)$.
+$P=\displaystyle\int_{1/4}^{3/4}2x\,dx=\left[x^2\right]_{1/4}^{3/4}=\dfrac9{16}-\dfrac1{16}$
+**$\dfrac12$**
+@2 15|Two dice are thrown twice. If a total of 9 is a success, find the probability of exactly one success.
+A total of 9 comes from (3, 6), (4, 5), (5, 4), (6, 3): $p=\dfrac4{36}=\dfrac19,\;q=\dfrac89,\;n=2$
+$P(X=1)={}^2C_1\cdot\dfrac19\cdot\dfrac89$
+**$\dfrac{16}{81}$**
+@3 1|Express in symbolic form and write the negation in words: (i) "Ram studies hard and he passes." (ii) "If it rains, then the match is cancelled." (iii) "All natural numbers are integers."
+**(i)** $p$: Ram studies hard, $q$: he passes. Symbolic form: $p\wedge q$. Negation: $\sim p\vee\sim q$.
+**Ram does not study hard or he does not pass.**
+**(ii)** $p$: it rains, $q$: the match is cancelled. Symbolic form: $p\to q$. Negation: $p\wedge\sim q$.
+**It rains and the match is not cancelled.**
+**(iii)** Symbolic form: $\forall\,n\in N,\;n\in Z$. Negation: $\exists\,n\in N$ such that $n\notin Z$.
+**Some natural numbers are not integers.**
+@3 1|Simplify the statement pattern $(p\wedge q)\vee(\sim p\wedge q)\vee(p\wedge\sim q)$ using the laws of logic. Draw the simplified switching circuit.
+$\equiv[(p\vee\sim p)\wedge q]\vee(p\wedge\sim q)$ (distributive law)
+$\equiv(T\wedge q)\vee(p\wedge\sim q)\equiv q\vee(p\wedge\sim q)$ (complement and identity laws)
+$\equiv(q\vee p)\wedge(q\vee\sim q)\equiv(q\vee p)\wedge T$
+**$\equiv p\vee q$**
+The simplified circuit has $S_1$ and $S_2$ in parallel.
+[[ckt:S₁;S₂]]
+@3 4|Find the joint equation of the pair of lines through the origin, each of which makes an angle of 30° with the line $3x+2y=0$. Take $\tan30°=\dfrac1{\sqrt3}$.
+The slope of the given line is $-\dfrac32$. Let $m$ be the slope of a required line.
+$\dfrac1{\sqrt3}=\left|\dfrac{m+\frac32}{1-\frac32m}\right|=\left|\dfrac{2m+3}{2-3m}\right|$
+Squaring, $(2-3m)^2=3(2m+3)^2$
+$4-12m+9m^2=12m^2+36m+27\Rightarrow3m^2+48m+23=0$
+Put $m=\dfrac yx$ and multiply by $x^2$:
+**$23x^2+48xy+3y^2=0$**
+@3 4|If the slope of one of the lines $ax^2+2hxy+by^2=0$ is four times that of the other, show that $16h^2=25ab$.
+Let the slopes be $m$ and $4m$.
+$m+4m=-\dfrac{2h}b\Rightarrow m=-\dfrac{2h}{5b}$
+$m\cdot4m=\dfrac ab\Rightarrow4m^2=\dfrac ab$
+Substituting, $4\cdot\dfrac{4h^2}{25b^2}=\dfrac ab\Rightarrow16h^2=25ab$
+**Hence proved.**
+@3 5|Find the angles that the line joining the points A(1, 2, −1) and B$(2,\;2+\sqrt2,\;-2)$ makes with the coordinate axes. Verify that $\cos^2\alpha+\cos^2\beta+\cos^2\gamma=1$.
+$\overline{AB}=\hat i+\sqrt2\hat j-\hat k$, $|\overline{AB}|=\sqrt{1+2+1}=2$
+$\cos\alpha=\dfrac12,\quad\cos\beta=\dfrac{\sqrt2}2=\dfrac1{\sqrt2},\quad\cos\gamma=-\dfrac12$
+**$\alpha=60°,\;\beta=45°,\;\gamma=120°$**
+$\dfrac14+\dfrac12+\dfrac14=1$. **Verified.**
+@3 6|Find the shortest distance between the lines $\bar r=(\hat i+2\hat k)+\lambda(\hat i+\hat j-\hat k)$ and $\bar r=(3\hat i+\hat j)+\mu(2\hat i+\hat j+\hat k)$. Do the lines intersect?
+$\bar a_2-\bar a_1=2\hat i+\hat j-2\hat k$
+$\bar b_1\times\bar b_2=\begin{vmatrix}\hat i&\hat j&\hat k\\1&1&-1\\2&1&1\end{vmatrix}=2\hat i-3\hat j-\hat k$, with magnitude $\sqrt{4+9+1}=\sqrt{14}$
+$d=\left|\dfrac{(\bar a_2-\bar a_1)\cdot(\bar b_1\times\bar b_2)}{|\bar b_1\times\bar b_2|}\right|=\left|\dfrac{4-3+2}{\sqrt{14}}\right|$
+**$\dfrac3{\sqrt{14}}$ units. It is not zero, so the lines do not intersect.**
+@3 6|Find the equation of the plane passing through the line of intersection of the planes $x+y+z=6$ and $2x+3y+4z+5=0$, and through the point (1, 1, 1).
+The required plane is $(x+y+z-6)+\lambda(2x+3y+4z+5)=0$.
+It passes through (1, 1, 1): $(3-6)+\lambda(9+5)=0\Rightarrow\lambda=\dfrac3{14}$
+$14(x+y+z-6)+3(2x+3y+4z+5)=0$
+**$20x+23y+26z-69=0$**
+@3 8|If $y=\left(x+\sqrt{x^2+1}\right)^m$, show that $(x^2+1)\dfrac{d^2y}{dx^2}+x\dfrac{dy}{dx}=m^2y$.
+$\dfrac{dy}{dx}=m\left(x+\sqrt{x^2+1}\right)^{m-1}\left(1+\dfrac x{\sqrt{x^2+1}}\right)=\dfrac{m\left(x+\sqrt{x^2+1}\right)^m}{\sqrt{x^2+1}}=\dfrac{my}{\sqrt{x^2+1}}$
+Squaring, $(x^2+1)\left(\dfrac{dy}{dx}\right)^2=m^2y^2$
+Differentiating, $(x^2+1)\cdot2\dfrac{dy}{dx}\dfrac{d^2y}{dx^2}+2x\left(\dfrac{dy}{dx}\right)^2=2m^2y\dfrac{dy}{dx}$
+Dividing by $2\dfrac{dy}{dx}$: **$(x^2+1)\dfrac{d^2y}{dx^2}+x\dfrac{dy}{dx}=m^2y$**
+@3 10|Evaluate $\displaystyle\int\frac{5x+2}{\sqrt{x^2+2x+5}}\,dx$.
+$5x+2=\dfrac52(2x+2)-3$
+$I=\dfrac52\displaystyle\int\frac{2x+2}{\sqrt{x^2+2x+5}}\,dx-3\int\frac{dx}{\sqrt{(x+1)^2+2^2}}$
+**$I=5\sqrt{x^2+2x+5}-3\log\left|x+1+\sqrt{x^2+2x+5}\right|+c$**
+@3 10|Evaluate $\displaystyle\int\cos^3x\sqrt{\sin x}\,dx$.
+$\cos^3x\,dx=(1-\sin^2x)\cos x\,dx$. Put $\sin x=t$, so $\cos x\,dx=dt$.
+$I=\displaystyle\int(1-t^2)t^{1/2}\,dt=\int(t^{1/2}-t^{5/2})\,dt=\dfrac23t^{3/2}-\dfrac27t^{7/2}+c$
+**$\dfrac23(\sin x)^{3/2}-\dfrac27(\sin x)^{7/2}+c$**
+@3 11|Evaluate $\displaystyle\int_0^1x\,(1-x)^{10}\,dx$ using a property of definite integrals.
+Using $\displaystyle\int_0^af(x)\,dx=\int_0^af(a-x)\,dx$,
+$I=\displaystyle\int_0^1(1-x)\,x^{10}\,dx=\int_0^1(x^{10}-x^{11})\,dx$
+$=\left[\dfrac{x^{11}}{11}-\dfrac{x^{12}}{12}\right]_0^1=\dfrac1{11}-\dfrac1{12}$
+**$\dfrac1{132}$**
+@3 14|A player tosses two fair coins. He wins ₹10 if two heads appear, wins ₹4 if one head appears and loses ₹20 if no head appears. Let X be his gain. Find the probability distribution, the expected gain and the variance of X. Is the game fair?
+<table><tr><th>x</th><th>10</th><th>4</th><th>−20</th></tr><tr><td>P(x)</td><td>1/4</td><td>1/2</td><td>1/4</td></tr></table>
+$E(X)=\dfrac{10}4+\dfrac42-\dfrac{20}4=2.5+2-5=-0.5$
+$E(X^2)=\dfrac{100}4+\dfrac{16}2+\dfrac{400}4=25+8+100=133$
+Var(X) $=133-(-0.5)^2=132.75$
+**Expected gain = −₹0.50 and variance = 132.75. The game is not fair**, because E(X) is not zero.
+@4 2|Solve by the method of inversion: $x+y+z=6,\;x-y+z=2,\;2x+y-z=1$.
+$A=\begin{bmatrix}1&1&1\\1&-1&1\\2&1&-1\end{bmatrix}$, $X=\begin{bmatrix}x\\y\\z\end{bmatrix}$, $B=\begin{bmatrix}6\\2\\1\end{bmatrix}$
+$|A|=1(1-1)-1(-1-2)+1(1+2)=0+3+3=6$
+Cofactors: $A_{11}=0,\;A_{12}=3,\;A_{13}=3$; $\;A_{21}=2,\;A_{22}=-3,\;A_{23}=1$; $\;A_{31}=2,\;A_{32}=0,\;A_{33}=-2$
+$A^{-1}=\dfrac16\begin{bmatrix}0&2&2\\3&-3&0\\3&1&-2\end{bmatrix}$
+$X=A^{-1}B=\dfrac16\begin{bmatrix}0+4+2\\18-6+0\\18+2-2\end{bmatrix}=\dfrac16\begin{bmatrix}6\\12\\18\end{bmatrix}$
+**$x=1,\;y=2,\;z=3$**
+@4 3|In $\triangle ABC$, prove that $\cos\dfrac A2=\sqrt{\dfrac{s(s-a)}{bc}}$, where $2s=a+b+c$. Hence find $\cos\dfrac A2$ if $a=7,\;b=8,\;c=9$.
+$2\cos^2\dfrac A2=1+\cos A=1+\dfrac{b^2+c^2-a^2}{2bc}$
+$=\dfrac{(b+c)^2-a^2}{2bc}=\dfrac{(b+c+a)(b+c-a)}{2bc}$
+$a+b+c=2s$, so $b+c-a=2s-2a=2(s-a)$.
+$2\cos^2\dfrac A2=\dfrac{2s\cdot2(s-a)}{2bc}\Rightarrow\cos^2\dfrac A2=\dfrac{s(s-a)}{bc}$
+$\dfrac A2$ is acute, so the cosine is positive. **$\cos\dfrac A2=\sqrt{\dfrac{s(s-a)}{bc}}$**
+**Numerical:** $s=12$: $\cos\dfrac A2=\sqrt{\dfrac{12\times5}{8\times9}}=\sqrt{\dfrac56}$
+**$\cos\dfrac A2=\sqrt{\dfrac56}\approx0.913$**
+@4 5|Prove by the vector method that the line joining the midpoints of the non-parallel sides of a trapezium is parallel to the parallel sides, and its length is half the sum of their lengths.
+Let ABCD be a trapezium with AD ∥ BC. Let M and N be the midpoints of AB and DC. Let $\bar a,\bar b,\bar c,\bar d,\bar m,\bar n$ be the position vectors.
+$\bar m=\dfrac{\bar a+\bar b}2,\quad\bar n=\dfrac{\bar c+\bar d}2$
+$\overline{MN}=\bar n-\bar m=\dfrac{(\bar d-\bar a)+(\bar c-\bar b)}2=\dfrac12\left(\overline{AD}+\overline{BC}\right)\quad$ (1)
+$\overline{AD}$ and $\overline{BC}$ are parallel and in the same direction, so $\overline{BC}=k\,\overline{AD}$ with $k>0$.
+$\overline{MN}=\dfrac{1+k}2\,\overline{AD}$, a scalar multiple of $\overline{AD}$. **So MN ∥ AD ∥ BC.**
+Taking magnitudes in (1), and since the two vectors have the same direction, $|\overline{AD}+\overline{BC}|=|\overline{AD}|+|\overline{BC}|$.
+**$l(MN)=\dfrac12[\,l(AD)+l(BC)\,]$. Hence proved.**
+@4 6|Find the length and the foot of the perpendicular from the point P(1, 6, 3) to the line $\dfrac x1=\dfrac{y-1}2=\dfrac{z-2}3$. Also find the image of P in the line.
+Any point on the line is M$(\lambda,\;1+2\lambda,\;2+3\lambda)$.
+The direction ratios of PM are $\lambda-1,\;2\lambda-5,\;3\lambda-1$.
+PM is perpendicular to the line: $1(\lambda-1)+2(2\lambda-5)+3(3\lambda-1)=0$
+$14\lambda-14=0\Rightarrow\lambda=1$
+Foot of the perpendicular: M(1, 3, 5)
+$PM=\sqrt{0^2+(-3)^2+2^2}=\sqrt{13}$
+M is the midpoint of P and its image P′$(x,y,z)$: $x=2-1,\;y=6-6,\;z=10-3$
+**Foot (1, 3, 5), length $\sqrt{13}$ units, image (1, 0, 7)**
+@4 7|A factory makes two products A and B. Each unit of A needs 3 hours of cutting and 2 hours of finishing. Each unit of B needs 2 hours of cutting and 3 hours of finishing. At most 120 hours of cutting and 105 hours of finishing are available. The profit is ₹50 on A and ₹40 on B. Form the LPP and solve it graphically for maximum profit.
+Let $x$ units of A and $y$ units of B be made.
+Maximise $z=50x+40y$ subject to $3x+2y\le120,\;2x+3y\le105,\;x\ge0,\;y\ge0$.
+Solving $3x+2y=120$ and $2x+3y=105$: $x=30,\;y=15$.
+[[lpp:3,2,120,l;2,3,105,l#0,0;40,0;30,15;0,35#62]]
+<table><tr><th>Corner point</th><th>z = 50x + 40y</th></tr><tr><td>O(0, 0)</td><td>0</td></tr><tr><td>A(40, 0)</td><td>2000</td></tr><tr><td>B(30, 15)</td><td>2100</td></tr><tr><td>C(0, 35)</td><td>1400</td></tr></table>
+**Make 30 units of A and 15 units of B. The maximum profit is ₹2100.**
+@4 9|Show that the height of a closed right circular cylinder of given volume and minimum total surface area equals the diameter of its base.
+Let the radius be $r$ and the height $h$. The volume $V=\pi r^2h$ is constant, so $h=\dfrac V{\pi r^2}$.
+$S=2\pi r^2+2\pi rh=2\pi r^2+\dfrac{2V}r$
+$\dfrac{dS}{dr}=4\pi r-\dfrac{2V}{r^2}$. Put $\dfrac{dS}{dr}=0$: $V=2\pi r^3$
+$\dfrac{d^2S}{dr^2}=4\pi+\dfrac{4V}{r^3}>0$, so S is minimum.
+Then $\pi r^2h=2\pi r^3\Rightarrow h=2r$
+**The height equals the diameter of the base. Hence proved.**
+@4 10|Prove that $\displaystyle\int e^x[f(x)+f'(x)]\,dx=e^xf(x)+c$. Hence evaluate $\displaystyle\int e^x\left(\frac{1+x}{(2+x)^2}\right)dx$.
+**Proof:** $\displaystyle\int e^x[f(x)+f'(x)]\,dx=\int e^xf(x)\,dx+\int e^xf'(x)\,dx$
+Integrating the first integral by parts with $e^x$ as the second function:
+$\displaystyle\int e^xf(x)\,dx=f(x)e^x-\int f'(x)e^x\,dx$
+Adding, the two integrals of $e^xf'(x)$ cancel. **So the value is $e^xf(x)+c$.**
+**Evaluation:** $\dfrac{1+x}{(2+x)^2}=\dfrac{(2+x)-1}{(2+x)^2}=\dfrac1{2+x}-\dfrac1{(2+x)^2}$
+Here $f(x)=\dfrac1{2+x}$ and $f'(x)=-\dfrac1{(2+x)^2}$.
+**$\dfrac{e^x}{2+x}+c$**
+@4 13|Solve the differential equation $(x^2+y^2)\,dx-2xy\,dy=0$. Find the particular solution if $y=0$ when $x=1$.
+$\dfrac{dy}{dx}=\dfrac{x^2+y^2}{2xy}$. This is homogeneous. Put $y=vx$, so $\dfrac{dy}{dx}=v+x\dfrac{dv}{dx}$.
+$v+x\dfrac{dv}{dx}=\dfrac{1+v^2}{2v}\Rightarrow x\dfrac{dv}{dx}=\dfrac{1-v^2}{2v}$
+$\dfrac{2v}{1-v^2}dv=\dfrac{dx}x$
+Integrating, $-\log|1-v^2|=\log|x|+\log c_1\Rightarrow x(1-v^2)=c$
+$x\left(1-\dfrac{y^2}{x^2}\right)=c$
+**General solution: $x^2-y^2=cx$**
+At $x=1,\;y=0$: $c=1$
+**Particular solution: $x^2-y^2=x$**

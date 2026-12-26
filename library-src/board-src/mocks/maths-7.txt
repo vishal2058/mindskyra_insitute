@@ -1,0 +1,207 @@
+@M 2|If A is a square matrix of order 3 and $|A|=4$, then $|\text{adj}\,A|$ is
+= 4 ;; 12 ;; *16 ;; 64
+$|\text{adj}\,A|=|A|^{n-1}=4^2$
+@M 3|The number of principal solutions of $\tan\theta=-1$ in $[0,2\pi)$ is
+= 1 ;; *2 ;; 3 ;; 4
+They are $\dfrac{3\pi}4$ and $\dfrac{7\pi}4$.
+@M 4|The joint equation of the lines $x=0$ and $x+y=0$ is
+= *$x^2+xy=0$ ;; $x^2-xy=0$ ;; $xy+y^2=0$ ;; $x^2+y^2=0$
+$x(x+y)=0\Rightarrow x^2+xy=0$
+@M 5|If $\bar a,\;\bar b$ and $\bar a+\bar b$ are all unit vectors, the angle between $\bar a$ and $\bar b$ is
+= $\dfrac\pi3$ ;; $\dfrac\pi2$ ;; $\dfrac\pi6$ ;; *$\dfrac{2\pi}3$
+$1=1+1+2\cos\theta\Rightarrow\cos\theta=-\dfrac12$
+@M 6|The lines $\dfrac{x-1}2=\dfrac{y+1}3=\dfrac{z}{k}$ and $\dfrac{x}{3}=\dfrac{y-2}{-4}=\dfrac{z+1}{2}$ are perpendicular if $k$ is
+= −3 ;; 2 ;; *3 ;; 6
+$2(3)+3(-4)+k(2)=0\Rightarrow2k=6$
+@M 8|If $y=\tan^{-1}\left(\dfrac{2x}{1-x^2}\right)$, $|x|<1$, then $\dfrac{dy}{dx}$ is
+= $\dfrac1{1+x^2}$ ;; *$\dfrac2{1+x^2}$ ;; $\dfrac{-2}{1+x^2}$ ;; $\dfrac2{1-x^2}$
+Put $x=\tan\theta$. Then $y=\tan^{-1}(\tan2\theta)=2\tan^{-1}x$.
+@M 9|The slope of the normal to the curve $y=2x^2-3x$ at $x=1$ is
+= 1 ;; $\dfrac14$ ;; $-4$ ;; *$-1$
+$\dfrac{dy}{dx}=4x-3=1$ at $x=1$. The slope of the normal is $-\dfrac11$.
+@M 13|The general solution of $\dfrac{dy}{dx}=\dfrac yx$ is
+= *$y=cx$ ;; $xy=c$ ;; $x+y=c$ ;; $y=x+c$
+$\dfrac{dy}y=\dfrac{dx}x\Rightarrow\log y=\log x+\log c$
+@1 1|Write the negation of $p\to\sim q$.
+$\sim(p\to\sim q)\equiv$ **$p\wedge q$**
+@1 2|If $\begin{bmatrix}x&2\\3&6\end{bmatrix}$ is a singular matrix, find $x$.
+$6x-6=0$, so **$x=1$**
+@1 5|Find the magnitude of the vector $2\hat i-6\hat j+3\hat k$.
+$\sqrt{4+36+9}=$ **7**
+@1 6|Write the Cartesian equation of the plane that cuts intercepts 2, 3 and 4 on the coordinate axes.
+**$\dfrac x2+\dfrac y3+\dfrac z4=1$**
+@2 3|In $\triangle ABC$, if $a=7,\;b=5,\;c=8$, find the angle A and the area of the triangle.
+$\cos A=\dfrac{b^2+c^2-a^2}{2bc}=\dfrac{25+64-49}{80}=\dfrac12$, so $A=60°$.
+Area $=\dfrac12bc\sin A=\dfrac12\times5\times8\times\dfrac{\sqrt3}2$
+**$A=60°$ and area $=10\sqrt3$ sq. units**
+@2 3|Find the Cartesian coordinates of the point whose polar coordinates are $\left(4,\dfrac{2\pi}3\right)$.
+$x=4\cos\dfrac{2\pi}3=-2,\quad y=4\sin\dfrac{2\pi}3=2\sqrt3$
+**$(-2,\,2\sqrt3)$**
+@2 4|Show that the lines $x^2-4xy+y^2=0$ and the line $x+y=\sqrt6$ form an equilateral triangle, by finding the angle between the pair and the slope of the third line.
+For the pair, $a=1,\;h=-2,\;b=1$: $\tan\theta=\left|\dfrac{2\sqrt{4-1}}2\right|=\sqrt3$, so $\theta=60°$.
+The slopes of the pair satisfy $m^2-4m+1=0$, so $m=2\pm\sqrt3$. These are $\tan75°$ and $\tan15°$.
+The third line has slope $-1=\tan135°$. It makes 60° with each of them.
+**All the angles are 60°, so the triangle is equilateral.**
+@2 4|Find $k$ if the equation $kx^2+4xy+4y^2=0$ represents a pair of coincident lines.
+For coincident lines $h^2-ab=0$: $a=k,\;h=2,\;b=4$
+$4-4k=0$
+**$k=1$**
+@2 5|Find a unit vector perpendicular to both $\hat i+\hat j$ and $\hat j+\hat k$.
+$\begin{vmatrix}\hat i&\hat j&\hat k\\1&1&0\\0&1&1\end{vmatrix}=\hat i-\hat j+\hat k$, with magnitude $\sqrt3$
+**$\pm\dfrac1{\sqrt3}(\hat i-\hat j+\hat k)$**
+@2 6|Find the angle between the planes $\bar r\cdot(2\hat i+\hat j-\hat k)=3$ and $\bar r\cdot(\hat i+2\hat j+\hat k)=1$.
+$\cos\theta=\dfrac{|2(1)+1(2)+(-1)(1)|}{\sqrt6\sqrt6}=\dfrac36=\dfrac12$
+**$\theta=60°$**
+@2 6|Find the vector equation of the line passing through the point (3, −1, 2) and parallel to the vector $2\hat i+\hat j-3\hat k$. Does it pass through (5, 0, −1)?
+**$\bar r=(3\hat i-\hat j+2\hat k)+\lambda(2\hat i+\hat j-3\hat k)$**
+For (5, 0, −1): $3+2\lambda=5,\;-1+\lambda=0,\;2-3\lambda=-1$. Each gives $\lambda=1$.
+**Yes, it passes through the point.**
+@2 9|Find the values of $x$ for which $f(x)=2x^3-15x^2+36x+1$ is decreasing.
+$f'(x)=6x^2-30x+36=6(x-2)(x-3)$
+$f'(x)<0$ when $x$ lies between 2 and 3.
+**$2<x<3$**
+@2 9|Verify Rolle's theorem for $f(x)=x^3-4x$ on $[0,2]$.
+$f$ is a polynomial, so it is continuous on $[0,2]$ and differentiable on $(0,2)$.
+$f(0)=0$ and $f(2)=8-8=0$, so $f(0)=f(2)$.
+$f'(c)=3c^2-4=0\Rightarrow c=\dfrac2{\sqrt3}\approx1.15$, and it lies in $(0,2)$.
+**Rolle's theorem is verified.**
+@2 13|Verify that $y=a\cos x+b\sin x$ is a solution of $\dfrac{d^2y}{dx^2}+y=0$.
+$\dfrac{dy}{dx}=-a\sin x+b\cos x$
+$\dfrac{d^2y}{dx^2}=-a\cos x-b\sin x=-y$
+**$\dfrac{d^2y}{dx^2}+y=0$. Hence verified.**
+@2 14|The c.d.f. of X has the values $F(1)=0.2,\;F(2)=0.5,\;F(3)=0.9,\;F(4)=1$. Find the p.m.f. of X and $P(2\le X\le3)$.
+$P(1)=0.2,\;P(2)=0.5-0.2=0.3,\;P(3)=0.9-0.5=0.4,\;P(4)=1-0.9=0.1$
+$P(2\le X\le3)=0.3+0.4$
+**p.m.f.: 0.2, 0.3, 0.4, 0.1 for x = 1, 2, 3, 4. Probability = 0.7**
+@2 15|The mean and variance of a binomial distribution are 6 and 2. Find $n$ and $p$.
+$np=6,\;npq=2\Rightarrow q=\dfrac13,\;p=\dfrac23$
+$n=\dfrac6{2/3}$
+**$n=9,\;p=\dfrac23$**
+@3 1|Construct the switching circuit of $(p\wedge q)\vee(\sim p\wedge r)\vee(q\wedge r)$. When does the lamp glow if $r$ is false?
+Let $p$: switch $S_1$ is closed, $q$: switch $S_2$ is closed, $r$: switch $S_3$ is closed. $\sim p$ is the switch $S_1'$, which is open when $S_1$ is closed.
+[[ckt:S₁,S₂;S₁′,S₃;S₂,S₃]]
+If $r$ is false, the second and third branches are open. The expression becomes $p\wedge q$.
+**The lamp glows only when both $S_1$ and $S_2$ are closed.**
+@3 2|If $A=\begin{bmatrix}2&-1\\1&3\end{bmatrix}$, verify that $A(\text{adj}\,A)=(\text{adj}\,A)A=|A|I$.
+$|A|=6+1=7$
+Cofactors: $A_{11}=3,\;A_{12}=-1,\;A_{21}=1,\;A_{22}=2$, so $\text{adj}\,A=\begin{bmatrix}3&1\\-1&2\end{bmatrix}$
+$A(\text{adj}\,A)=\begin{bmatrix}6+1&2-2\\3-3&1+6\end{bmatrix}=\begin{bmatrix}7&0\\0&7\end{bmatrix}$
+$(\text{adj}\,A)A=\begin{bmatrix}6+1&-3+3\\-2+2&1+6\end{bmatrix}=\begin{bmatrix}7&0\\0&7\end{bmatrix}$
+**Both are equal to $7I=|A|I$. Hence verified.**
+@3 5|Show that the points A(2, −1, 0), B(−3, 0, 4), C(−1, −1, 4) and D(0, −5, 2) are not coplanar. Find the volume of the tetrahedron ABCD.
+$\overline{AB}=(-5,1,4),\;\overline{AC}=(-3,0,4),\;\overline{AD}=(-2,-4,2)$
+$[\overline{AB}\;\overline{AC}\;\overline{AD}]=\begin{vmatrix}-5&1&4\\-3&0&4\\-2&-4&2\end{vmatrix}$
+$=-5(0+16)-1(-6+8)+4(12-0)=-80-2+48=-34\ne0$
+**So the points are not coplanar.**
+Volume $=\dfrac16|-34|$
+**$\dfrac{17}3$ cu. units**
+@3 6|Find the point of intersection of the line $\dfrac{x-2}3=\dfrac{y+1}4=\dfrac{z-2}2$ with the plane $x-y+z=6$.
+Let each ratio be $\lambda$: $x=2+3\lambda,\;y=-1+4\lambda,\;z=2+2\lambda$
+Substituting, $(2+3\lambda)-(-1+4\lambda)+(2+2\lambda)=6$
+$5+\lambda=6\Rightarrow\lambda=1$
+**The point of intersection is (5, 3, 4).**
+@3 8|If $x=a(\theta-\sin\theta)$ and $y=a(1-\cos\theta)$, find $\dfrac{dy}{dx}$ and $\dfrac{d^2y}{dx^2}$ at $\theta=\dfrac\pi2$.
+$\dfrac{dx}{d\theta}=a(1-\cos\theta),\quad\dfrac{dy}{d\theta}=a\sin\theta$
+$\dfrac{dy}{dx}=\dfrac{\sin\theta}{1-\cos\theta}=\cot\dfrac\theta2$. At $\theta=\dfrac\pi2$ it is $\cot\dfrac\pi4=1$.
+$\dfrac{d^2y}{dx^2}=\dfrac d{d\theta}\left(\cot\dfrac\theta2\right)\cdot\dfrac{d\theta}{dx}=-\dfrac12\text{cosec}^2\dfrac\theta2\cdot\dfrac1{a(1-\cos\theta)}$
+At $\theta=\dfrac\pi2$: $-\dfrac12(2)\cdot\dfrac1a$
+**$\dfrac{dy}{dx}=1$ and $\dfrac{d^2y}{dx^2}=-\dfrac1a$**
+@3 9|A kite is flying at a constant height of 120 m. It moves horizontally at 5.2 m/s away from the boy who holds the string. Find the rate at which the string is being let out when its length is 130 m. (Take the string as straight.)
+Let $x$ m be the horizontal distance and $s$ m the length of the string: $s^2=x^2+120^2$.
+Differentiating with respect to $t$: $2s\dfrac{ds}{dt}=2x\dfrac{dx}{dt}\Rightarrow\dfrac{ds}{dt}=\dfrac xs\dfrac{dx}{dt}$
+When $s=130$: $x=\sqrt{130^2-120^2}=50$
+$\dfrac{ds}{dt}=\dfrac{50}{130}\times5.2$
+**2 m/s**
+@3 10|Evaluate $\displaystyle\int\frac{dx}{3+2\sin x}$.
+Put $\tan\dfrac x2=t$: $dx=\dfrac{2\,dt}{1+t^2},\;\sin x=\dfrac{2t}{1+t^2}$
+$I=\displaystyle\int\frac{2\,dt}{3(1+t^2)+4t}=\dfrac23\int\frac{dt}{t^2+\frac43t+1}=\dfrac23\int\frac{dt}{\left(t+\frac23\right)^2+\left(\frac{\sqrt5}3\right)^2}$
+$=\dfrac23\cdot\dfrac3{\sqrt5}\tan^{-1}\left(\dfrac{t+\frac23}{\frac{\sqrt5}3}\right)+c$
+**$\dfrac2{\sqrt5}\tan^{-1}\left(\dfrac{3\tan\frac x2+2}{\sqrt5}\right)+c$**
+@3 10|Evaluate $\displaystyle\int x^2e^{3x}\,dx$.
+Integrating by parts, $I=x^2\dfrac{e^{3x}}3-\displaystyle\int2x\cdot\dfrac{e^{3x}}3\,dx$
+$=\dfrac{x^2e^{3x}}3-\dfrac23\left[\dfrac{xe^{3x}}3-\displaystyle\int\dfrac{e^{3x}}3\,dx\right]$
+$=\dfrac{x^2e^{3x}}3-\dfrac{2xe^{3x}}9+\dfrac{2e^{3x}}{27}+c$
+**$\dfrac{e^{3x}}{27}(9x^2-6x+2)+c$**
+@3 11|Evaluate $\displaystyle\int_0^\pi\frac x{1+\sin x}\,dx$.
+Let $I$ be the integral. Using $\displaystyle\int_0^af(x)dx=\int_0^af(a-x)dx$: $\;I=\displaystyle\int_0^\pi\frac{\pi-x}{1+\sin x}\,dx$
+Adding, $2I=\pi\displaystyle\int_0^\pi\frac{dx}{1+\sin x}=\pi\int_0^\pi\frac{1-\sin x}{\cos^2x}\,dx=\pi\int_0^\pi(\sec^2x-\sec x\tan x)\,dx$
+$=\pi\big[\tan x-\sec x\big]_0^\pi=\pi[(0+1)-(0-1)]=2\pi$
+($\tan x-\sec x=-\dfrac{\cos x}{1+\sin x}$ is continuous on $[0,\pi]$.)
+**$I=\pi$**
+@3 11|Evaluate $\displaystyle\int_1^4\frac{dx}{\sqrt{x+5}-\sqrt{x}}$.
+Rationalising, $\dfrac1{\sqrt{x+5}-\sqrt x}=\dfrac{\sqrt{x+5}+\sqrt x}5$
+$I=\dfrac15\left[\dfrac23(x+5)^{3/2}+\dfrac23x^{3/2}\right]_1^4$
+$=\dfrac2{15}\left[(27+8)-(6\sqrt6+1)\right]$
+**$\dfrac2{15}(34-6\sqrt6)$**, that is $\dfrac4{15}(17-3\sqrt6)$
+@3 14|Two cards are drawn one after another with replacement from a pack of 52 cards. X is the number of aces. Find the probability distribution, mean and variance of X.
+$P(\text{ace})=\dfrac4{52}=\dfrac1{13}$
+$P(0)=\left(\dfrac{12}{13}\right)^2=\dfrac{144}{169},\quad P(1)=2\cdot\dfrac1{13}\cdot\dfrac{12}{13}=\dfrac{24}{169},\quad P(2)=\dfrac1{169}$
+Mean $=0+\dfrac{24}{169}+\dfrac2{169}=\dfrac{26}{169}=\dfrac2{13}$
+$E(X^2)=\dfrac{24}{169}+\dfrac4{169}=\dfrac{28}{169}$. Var(X) $=\dfrac{28}{169}-\dfrac4{169}$
+**Mean $=\dfrac2{13}$ and variance $=\dfrac{24}{169}$**
+@3 15|The probability that a person hits a target is $\dfrac34$. He fires 5 shots. Find the probability that he hits the target (i) exactly 3 times and (ii) at least 4 times.
+$X\sim B\left(5,\dfrac34\right)$, $q=\dfrac14$
+(i) $P(X=3)={}^5C_3\left(\dfrac34\right)^3\left(\dfrac14\right)^2=\dfrac{10\times27}{1024}=\dfrac{270}{1024}$
+(ii) $P(X\ge4)=5\left(\dfrac34\right)^4\left(\dfrac14\right)+\left(\dfrac34\right)^5=\dfrac{405+243}{1024}=\dfrac{648}{1024}$
+**(i) $\dfrac{135}{512}$, (ii) $\dfrac{81}{128}$**
+@4 1|(i) Using a truth table, prove that $p\vee(q\wedge r)\equiv(p\vee q)\wedge(p\vee r)$. (ii) Write the dual of $(p\wedge q)\vee T\equiv T$.
+**(i)**
+[[tt:pqr;q&r;p|(q&r);p|q;p|r;(p|q)&(p|r)]]
+The columns of $p\vee(q\wedge r)$ and $(p\vee q)\wedge(p\vee r)$ are identical.
+**So $p\vee(q\wedge r)\equiv(p\vee q)\wedge(p\vee r)$.** This is the distributive law.
+**(ii)** The dual is **$(p\vee q)\wedge F\equiv F$**.
+@4 3|State and prove the sine rule for a triangle ABC. Hence find $b$ if $A=45°,\;B=60°$ and $a=4\sqrt2$.
+**Sine rule:** in $\triangle ABC$, $\dfrac a{\sin A}=\dfrac b{\sin B}=\dfrac c{\sin C}$.
+**Proof:** place the triangle with A at the origin and AB along the positive X axis. Then B is $(c,0)$ and C is $(b\cos A,\;b\sin A)$.
+The height of C above AB is $b\sin A$. So the area is $\Delta=\dfrac12\times AB\times\text{height}=\dfrac12bc\sin A$.
+In the same way, by placing B and C at the origin in turn, $\Delta=\dfrac12ac\sin B$ and $\Delta=\dfrac12ab\sin C$.
+$\therefore\;\dfrac12bc\sin A=\dfrac12ac\sin B=\dfrac12ab\sin C$
+Dividing by $\dfrac12abc$: $\dfrac{\sin A}a=\dfrac{\sin B}b=\dfrac{\sin C}c$
+**$\therefore\;\dfrac a{\sin A}=\dfrac b{\sin B}=\dfrac c{\sin C}$**
+**Numerical:** $b=\dfrac{a\sin B}{\sin A}=4\sqrt2\times\dfrac{\sqrt3}2\times\sqrt2$
+**$b=4\sqrt3$**
+@4 5|If $\bar a$ and $\bar b$ are two non-zero, non-collinear vectors, prove that any vector $\bar r$ in their plane can be written uniquely as $\bar r=t_1\bar a+t_2\bar b$. Express $\bar r=5\hat i+7\hat j$ in terms of $\bar a=\hat i+2\hat j$ and $\bar b=\hat i+\hat j$.
+**Existence:** let $\bar a$ and $\bar b$ act along OA and OB, and let $\overline{OP}=\bar r$. Through P draw lines parallel to OB and OA, to meet the lines OA and OB at M and N. OMPN is a parallelogram.
+$\overline{OM}$ is collinear with $\bar a$, so $\overline{OM}=t_1\bar a$. $\overline{ON}$ is collinear with $\bar b$, so $\overline{ON}=t_2\bar b$.
+$\bar r=\overline{OM}+\overline{MP}=\overline{OM}+\overline{ON}=t_1\bar a+t_2\bar b$
+**Uniqueness:** suppose $\bar r=s_1\bar a+s_2\bar b$ also. Then $(t_1-s_1)\bar a+(t_2-s_2)\bar b=\bar0$.
+If $t_1\ne s_1$, then $\bar a=-\dfrac{t_2-s_2}{t_1-s_1}\bar b$, and $\bar a,\bar b$ would be collinear. This is a contradiction. So $t_1=s_1$, and in the same way $t_2=s_2$. **The expression is unique.**
+**Example:** $t_1+t_2=5$ and $2t_1+t_2=7$ give $t_1=2,\;t_2=3$.
+**$\bar r=2\bar a+3\bar b$**
+@4 7|Solve graphically: minimise $z=6x+4y$ subject to $x+y\ge5,\;3x+y\ge9,\;x\ge0,\;y\ge0$.
+Draw the lines $x+y=5$ and $3x+y=9$. They meet where $2x=4$, that is at (2, 3).
+[[lpp:1,1,5,g;3,1,9,g#5,0;2,3;0,9#11]]
+The feasible region is unbounded. Its corner points are A(5, 0), B(2, 3) and C(0, 9).
+<table><tr><th>Corner point</th><th>z = 6x + 4y</th></tr><tr><td>A(5, 0)</td><td>30</td></tr><tr><td>B(2, 3)</td><td>24</td></tr><tr><td>C(0, 9)</td><td>36</td></tr></table>
+The half plane $6x+4y<24$ has no point in common with the feasible region.
+**z is minimum at (2, 3), and the minimum value is 24.**
+@4 8|(i) If $y=f(x)$ is a differentiable function of $x$ and its inverse $x=f^{-1}(y)$ exists, prove that $\dfrac{dx}{dy}=\dfrac1{dy/dx}$, where $\dfrac{dy}{dx}\ne0$. (ii) Hence find $\dfrac d{dx}(\cos^{-1}x)$.
+**(i)** Let $\delta y$ be the change in $y$ for a small change $\delta x$ in $x$. For $\delta x,\delta y\ne0$, $\dfrac{\delta x}{\delta y}\times\dfrac{\delta y}{\delta x}=1$, so $\dfrac{\delta x}{\delta y}=\dfrac1{\delta y/\delta x}$.
+$f$ is differentiable, so it is continuous. As $\delta x\to0$, $\delta y\to0$, and also as $\delta y\to0$, $\delta x\to0$.
+$\displaystyle\lim_{\delta y\to0}\frac{\delta x}{\delta y}=\frac1{\displaystyle\lim_{\delta x\to0}\frac{\delta y}{\delta x}}=\frac1{dy/dx}$
+The limit on the right exists and is not zero. **$\therefore\;\dfrac{dx}{dy}=\dfrac1{dy/dx}$**
+**(ii)** Let $y=\cos^{-1}x$, so $x=\cos y$, $0<y<\pi$, and $\dfrac{dx}{dy}=-\sin y$.
+$\dfrac{dy}{dx}=\dfrac1{-\sin y}=-\dfrac1{\sqrt{1-\cos^2y}}$ ($\sin y>0$)
+**$\dfrac d{dx}(\cos^{-1}x)=-\dfrac1{\sqrt{1-x^2}},\;|x|<1$**
+@4 10|Prove that $\displaystyle\int\sqrt{a^2-x^2}\,dx=\frac x2\sqrt{a^2-x^2}+\frac{a^2}2\sin^{-1}\left(\frac xa\right)+c$. Hence evaluate $\displaystyle\int\sqrt{5+4x-x^2}\,dx$.
+Let $I=\displaystyle\int\sqrt{a^2-x^2}\cdot1\,dx$. Integrating by parts,
+$I=x\sqrt{a^2-x^2}-\displaystyle\int x\cdot\frac{-x}{\sqrt{a^2-x^2}}\,dx=x\sqrt{a^2-x^2}-\int\frac{(a^2-x^2)-a^2}{\sqrt{a^2-x^2}}\,dx$
+$=x\sqrt{a^2-x^2}-I+a^2\displaystyle\int\frac{dx}{\sqrt{a^2-x^2}}$
+$2I=x\sqrt{a^2-x^2}+a^2\sin^{-1}\left(\dfrac xa\right)+c_1$
+**$I=\dfrac x2\sqrt{a^2-x^2}+\dfrac{a^2}2\sin^{-1}\left(\dfrac xa\right)+c$**
+**Second part:** $5+4x-x^2=9-(x-2)^2=3^2-(x-2)^2$
+**$\dfrac{x-2}2\sqrt{5+4x-x^2}+\dfrac92\sin^{-1}\left(\dfrac{x-2}3\right)+c$**
+@4 12|Find the area of the region bounded by the curve $y=\sin x$, the X axis and the lines $x=0$ and $x=2\pi$.
+$\sin x\ge0$ on $[0,\pi]$ and $\sin x\le0$ on $[\pi,2\pi]$.
+[[area:-0.6,7,-1.5,1.5#sin(x)@0:6.283;0#0,6.28318]]
+$A=\displaystyle\int_0^\pi\sin x\,dx+\left|\int_\pi^{2\pi}\sin x\,dx\right|$
+$=\big[-\cos x\big]_0^\pi+\left|\big[-\cos x\big]_\pi^{2\pi}\right|$
+$=(1+1)+|-1-1|=2+2$
+**4 sq. units**
+@4 13|A body cools from 80 °C to 60 °C in 20 minutes in a room at 40 °C. Using Newton's law of cooling, find (i) its temperature after 40 minutes and (ii) the total time it takes to cool to 45 °C.
+Let θ be the temperature at time $t$. $\dfrac{d\theta}{dt}=-k(\theta-40)$
+$\dfrac{d\theta}{\theta-40}=-k\,dt\Rightarrow\log(\theta-40)=-kt+c\Rightarrow\theta-40=Ae^{-kt}$
+At $t=0$, $\theta=80$: $A=40$. At $t=20$, $\theta=60$: $20=40e^{-20k}\Rightarrow e^{-20k}=\dfrac12$
+At $t=40$: $\theta-40=40(e^{-20k})^2=40\times\dfrac14=10$, so $\theta=50$
+For θ = 45: $5=40e^{-kt}\Rightarrow e^{-kt}=\dfrac18=\left(\dfrac12\right)^3=(e^{-20k})^3=e^{-60k}$, so $t=60$
+**(i) 50 °C, (ii) 60 minutes**

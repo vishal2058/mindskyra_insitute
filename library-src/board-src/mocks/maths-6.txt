@@ -1,0 +1,199 @@
+@M 2|If $A=\begin{bmatrix}3&1\\5&2\end{bmatrix}$, then $A^{-1}$ is
+= *$\begin{bmatrix}2&-1\\-5&3\end{bmatrix}$ ;; $\begin{bmatrix}-2&1\\5&-3\end{bmatrix}$ ;; $\begin{bmatrix}3&-1\\-5&2\end{bmatrix}$ ;; $\begin{bmatrix}2&1\\5&3\end{bmatrix}$
+$|A|=6-5=1$, so $A^{-1}=\text{adj}\,A$.
+@M 3|The principal value of $\sin^{-1}\left(-\dfrac{\sqrt3}2\right)$ is
+= $\dfrac{2\pi}3$ ;; $\dfrac\pi3$ ;; $-\dfrac\pi6$ ;; *$-\dfrac\pi3$
+The principal value lies in $\left[-\dfrac\pi2,\dfrac\pi2\right]$ and $\sin\left(-\dfrac\pi3\right)=-\dfrac{\sqrt3}2$.
+@M 4|The lines $3x^2-kxy-3y^2=0$ are perpendicular to each other for
+= $k=3$ only ;; $k=0$ only ;; *all real values of $k$ ;; no value of $k$
+$a+b=3+(-3)=0$ for every $k$.
+@M 5|If $|\bar a|=3,\;|\bar b|=4$ and $\bar a\cdot\bar b=6$, the angle between $\bar a$ and $\bar b$ is
+= $\dfrac\pi6$ ;; *$\dfrac\pi3$ ;; $\dfrac\pi4$ ;; $\dfrac{2\pi}3$
+$\cos\theta=\dfrac6{3\times4}=\dfrac12$
+@M 6|The distance between the parallel planes $2x+y+2z=5$ and $2x+y+2z=14$ is
+= 9 ;; $\dfrac{19}3$ ;; 1 ;; *3
+Distance $=\dfrac{|14-5|}{\sqrt{4+1+4}}=\dfrac93=3$
+@M 9|The function $f(x)=x^2-6x+10$ is increasing for
+= $x<3$ ;; *$x>3$ ;; $x>-3$ ;; all $x$
+$f'(x)=2x-6>0$ when $x>3$.
+@M 13|The order and degree of $\left[1+\left(\dfrac{dy}{dx}\right)^2\right]^{3/2}=\dfrac{d^2y}{dx^2}$ are respectively
+= 1, 2 ;; 2, 1 ;; *2, 2 ;; 2, 3
+Squaring both sides, $\left[1+\left(\dfrac{dy}{dx}\right)^2\right]^3=\left(\dfrac{d^2y}{dx^2}\right)^2$.
+@M 15|If $X\sim B\left(8,\dfrac12\right)$, the standard deviation of X is
+= 2 ;; *$\sqrt2$ ;; 4 ;; $\dfrac1{\sqrt2}$
+Var(X) $=npq=8\times\dfrac12\times\dfrac12=2$
+@1 8|If $y=\log(\cos x)$, find $\dfrac{dy}{dx}$.
+$\dfrac{-\sin x}{\cos x}=$ **$-\tan x$**
+@1 9|State the condition for a function $f$ to have a maximum at $x=c$ by the second derivative test.
+**$f'(c)=0$ and $f''(c)<0$**
+@1 10|Evaluate $\displaystyle\int\frac1{\sqrt{9-x^2}}\,dx$.
+**$\sin^{-1}\left(\dfrac x3\right)+c$**
+@1 13|Write the integrating factor of $\dfrac{dy}{dx}+\dfrac yx=x^3$.
+$e^{\int\frac1xdx}=e^{\log x}=$ **$x$**
+@2 1|Write the converse and the contrapositive of the statement: "If a quadrilateral is a square, then its diagonals are equal."
+**Converse:** If the diagonals of a quadrilateral are equal, then it is a square.
+**Contrapositive:** If the diagonals of a quadrilateral are not equal, then it is not a square.
+@2 3|Find the general solution of $4\sin^2\theta=3$.
+$\sin^2\theta=\dfrac34=\sin^2\dfrac\pi3$
+**$\theta=n\pi\pm\dfrac\pi3,\;n\in Z$**
+@2 4|Find the separate equations of the lines represented by $6x^2-5xy-6y^2=0$.
+$6x^2-9xy+4xy-6y^2=0\Rightarrow3x(2x-3y)+2y(2x-3y)=0$
+$(2x-3y)(3x+2y)=0$
+**$2x-3y=0$ and $3x+2y=0$**
+@2 4|Find the value of $k$ if the slopes of the lines $3x^2+kxy+y^2=0$ differ by 2.
+$m_1+m_2=-k$ and $m_1m_2=3$
+$(m_1-m_2)^2=(m_1+m_2)^2-4m_1m_2\Rightarrow4=k^2-12$
+**$k=\pm4$**
+@2 6|Find the direction cosines of the line $\dfrac{x-1}2=\dfrac{3-y}{1}=\dfrac{z+4}{2}$.
+Write it as $\dfrac{x-1}2=\dfrac{y-3}{-1}=\dfrac{z+4}2$. The direction ratios are 2, −1, 2.
+$\sqrt{4+1+4}=3$
+**$\dfrac23,-\dfrac13,\dfrac23$** (or all signs reversed)
+@2 6|Find the distance of the point (2, 3, −5) from the plane $x+2y-2z=9$.
+$d=\left|\dfrac{2+2(3)-2(-5)-9}{\sqrt{1+4+4}}\right|=\left|\dfrac{18-9}3\right|$
+**3 units**
+@2 8|If $x=\sqrt{1+u^2}$ and $y=\log(1+u^2)$, find $\dfrac{dy}{dx}$.
+$\dfrac{dx}{du}=\dfrac u{\sqrt{1+u^2}},\quad\dfrac{dy}{du}=\dfrac{2u}{1+u^2}$
+$\dfrac{dy}{dx}=\dfrac{2u}{1+u^2}\times\dfrac{\sqrt{1+u^2}}u=\dfrac2{\sqrt{1+u^2}}$
+**$\dfrac{dy}{dx}=\dfrac2x$**
+@2 9|Find the approximate value of $\sqrt[3]{28}$.
+Let $f(x)=x^{1/3}$, $a=27$, $h=1$. $f'(x)=\dfrac1{3x^{2/3}}$, so $f'(27)=\dfrac1{27}$.
+$f(a+h)\approx f(a)+hf'(a)=3+\dfrac1{27}=3+0.0370$
+**≈ 3.037**
+@2 10|Evaluate $\displaystyle\int\frac{\sin(\log x)}x\,dx$.
+Put $\log x=t$, so $\dfrac1xdx=dt$. $\;I=\displaystyle\int\sin t\,dt=-\cos t+c$
+**$-\cos(\log x)+c$**
+@2 11|Evaluate $\displaystyle\int_0^1\frac{x}{1+x^4}\,dx$.
+Put $x^2=t$, so $x\,dx=\dfrac{dt}2$. When $x=0,1$, $t=0,1$.
+$I=\dfrac12\displaystyle\int_0^1\frac{dt}{1+t^2}=\dfrac12\big[\tan^{-1}t\big]_0^1$
+**$\dfrac\pi8$**
+@2 13|Form the differential equation whose general solution is $y=Ae^{2x}$, where A is an arbitrary constant.
+$\dfrac{dy}{dx}=2Ae^{2x}=2y$
+**$\dfrac{dy}{dx}-2y=0$**
+@2 14|A random variable X has $P(X=x)=\dfrac{x}{10}$ for $x=1,2,3,4$ and 0 otherwise. Find E(X).
+$E(X)=\sum x\,P(x)=\dfrac{1^2+2^2+3^2+4^2}{10}=\dfrac{30}{10}$
+**3**
+@3 1|Without using a truth table, show that $(p\vee q)\wedge(p\vee\sim q)\equiv p$.
+L.H.S. $\equiv(p\vee q)\wedge(p\vee\sim q)$
+$\equiv p\vee(q\wedge\sim q)$ (distributive law)
+$\equiv p\vee F$ (complement law)
+$\equiv p$ (identity law)
+**= R.H.S. Hence proved.**
+@3 1|Using a truth table, examine whether the statement pattern $(p\to q)\leftrightarrow(\sim p\vee q)$ is a tautology, a contradiction or a contingency.
+[[tt:pq;~p;p>>q;~p|q;(p>>q)^(~p|q)]]
+All the entries in the last column are T. The statement pattern is a **tautology**.
+@3 3|In $\triangle ABC$, prove that $(a-b)^2\cos^2\dfrac C2+(a+b)^2\sin^2\dfrac C2=c^2$.
+L.H.S. $=(a^2+b^2-2ab)\cos^2\dfrac C2+(a^2+b^2+2ab)\sin^2\dfrac C2$
+$=(a^2+b^2)\left(\cos^2\dfrac C2+\sin^2\dfrac C2\right)-2ab\left(\cos^2\dfrac C2-\sin^2\dfrac C2\right)$
+$=a^2+b^2-2ab\cos C$
+**$=c^2=$ R.H.S.** (cosine rule)
+@3 3|Prove that $2\tan^{-1}\left(\dfrac13\right)+\tan^{-1}\left(\dfrac17\right)=\dfrac\pi4$.
+$2\tan^{-1}\dfrac13=\tan^{-1}\left(\dfrac{\frac13+\frac13}{1-\frac19}\right)=\tan^{-1}\left(\dfrac23\times\dfrac98\right)=\tan^{-1}\dfrac34$
+L.H.S. $=\tan^{-1}\dfrac34+\tan^{-1}\dfrac17$. Here $\dfrac34\times\dfrac17<1$.
+$=\tan^{-1}\left(\dfrac{\frac34+\frac17}{1-\frac3{28}}\right)=\tan^{-1}\left(\dfrac{25/28}{25/28}\right)=\tan^{-1}1$
+**$=\dfrac\pi4=$ R.H.S.**
+@3 5|If $\bar a=\hat i+\hat j+\hat k$ and $\bar c=\hat j-\hat k$, find a vector $\bar b$ such that $\bar a\times\bar b=\bar c$ and $\bar a\cdot\bar b=3$.
+Let $\bar b=x\hat i+y\hat j+z\hat k$.
+$\bar a\times\bar b=(z-y)\hat i+(x-z)\hat j+(y-x)\hat k=\hat j-\hat k$
+So $z=y,\;x-z=1,\;y-x=-1$. This gives $x=z+1$ and $y=z$.
+$\bar a\cdot\bar b=x+y+z=3\Rightarrow3z+1=3\Rightarrow z=\dfrac23$
+$x=\dfrac53,\;y=\dfrac23$
+**$\bar b=\dfrac13(5\hat i+2\hat j+2\hat k)$**
+@3 5|Prove by the vector method that the angle in a semicircle is a right angle.
+Let O be the centre and AB a diameter. P is any other point on the circle. Take O as the origin.
+$\overline{OA}=\bar a,\;\overline{OB}=-\bar a,\;\overline{OP}=\bar p$, and $|\bar a|=|\bar p|=r$.
+$\overline{AP}=\bar p-\bar a$ and $\overline{BP}=\bar p+\bar a$
+$\overline{AP}\cdot\overline{BP}=(\bar p-\bar a)\cdot(\bar p+\bar a)=|\bar p|^2-|\bar a|^2=r^2-r^2=0$
+**So AP ⊥ BP, and ∠APB = 90°.**
+@3 8|If $y=x^x+x^{\sin x}$, find $\dfrac{dy}{dx}$ for $x>0$.
+Let $u=x^x$ and $v=x^{\sin x}$, so $\dfrac{dy}{dx}=\dfrac{du}{dx}+\dfrac{dv}{dx}$.
+$\log u=x\log x\Rightarrow\dfrac1u\dfrac{du}{dx}=1+\log x$
+$\log v=\sin x\log x\Rightarrow\dfrac1v\dfrac{dv}{dx}=\dfrac{\sin x}x+\cos x\log x$
+**$\dfrac{dy}{dx}=x^x(1+\log x)+x^{\sin x}\left(\dfrac{\sin x}x+\cos x\log x\right)$**
+@3 8|If $y=(\sin^{-1}x)^2$, prove that $(1-x^2)\dfrac{d^2y}{dx^2}-x\dfrac{dy}{dx}=2$.
+$\dfrac{dy}{dx}=\dfrac{2\sin^{-1}x}{\sqrt{1-x^2}}\Rightarrow\sqrt{1-x^2}\,\dfrac{dy}{dx}=2\sin^{-1}x$
+Squaring, $(1-x^2)\left(\dfrac{dy}{dx}\right)^2=4(\sin^{-1}x)^2=4y$
+Differentiating, $(1-x^2)\cdot2\dfrac{dy}{dx}\dfrac{d^2y}{dx^2}-2x\left(\dfrac{dy}{dx}\right)^2=4\dfrac{dy}{dx}$
+Dividing by $2\dfrac{dy}{dx}$,
+**$(1-x^2)\dfrac{d^2y}{dx^2}-x\dfrac{dy}{dx}=2$**
+@3 10|Evaluate $\displaystyle\int\frac{dx}{x^2+4x+13}$.
+$x^2+4x+13=(x+2)^2+9=(x+2)^2+3^2$
+$I=\displaystyle\int\frac{dx}{(x+2)^2+3^2}$
+**$\dfrac13\tan^{-1}\left(\dfrac{x+2}3\right)+c$**
+@3 13|Solve the differential equation $\dfrac{dy}{dx}=e^{x-y}+x^2e^{-y}$.
+$\dfrac{dy}{dx}=e^{-y}(e^x+x^2)$
+Separating the variables, $e^y\,dy=(e^x+x^2)\,dx$
+Integrating both sides:
+**$e^y=e^x+\dfrac{x^3}3+c$**
+@3 14|The p.d.f. of a continuous random variable X is $f(x)=k(4-x^2)$ for $-2\le x\le2$ and 0 otherwise. Find $k$ and $P(X>0)$.
+$\displaystyle\int_{-2}^2k(4-x^2)\,dx=1\Rightarrow2k\left[4x-\dfrac{x^3}3\right]_0^2=1$
+$2k\left(8-\dfrac83\right)=1\Rightarrow\dfrac{32k}3=1$
+$k=\dfrac3{32}$
+$P(X>0)=\dfrac3{32}\displaystyle\int_0^2(4-x^2)\,dx=\dfrac3{32}\times\dfrac{16}3$
+**$k=\dfrac3{32}$ and $P(X>0)=\dfrac12$**
+@3 15|In a district, 70% of the students pass a test. Four students are chosen at random. Find the probability that (i) all of them and (ii) at least three of them have passed.
+$X\sim B(4,0.7)$, $q=0.3$
+(i) $P(X=4)=(0.7)^4=0.2401$
+$P(X=3)={}^4C_3(0.7)^3(0.3)=4\times0.343\times0.3=0.4116$
+(ii) $P(X\ge3)=0.4116+0.2401=0.6517$
+**(i) 0.2401, (ii) 0.6517**
+@4 2|Find the inverse of $A=\begin{bmatrix}1&2&3\\1&1&5\\2&4&7\end{bmatrix}$ by the adjoint method.
+$|A|=1(7-20)-2(7-10)+3(4-2)=-13+6+6=-1\ne0$, so $A^{-1}$ exists.
+Cofactors:
+$A_{11}=-13,\;A_{12}=3,\;A_{13}=2$
+$A_{21}=-(14-12)=-2,\;A_{22}=7-6=1,\;A_{23}=-(4-4)=0$
+$A_{31}=10-3=7,\;A_{32}=-(5-3)=-2,\;A_{33}=1-2=-1$
+$\text{adj}\,A=\begin{bmatrix}-13&-2&7\\3&1&-2\\2&0&-1\end{bmatrix}$
+$A^{-1}=\dfrac1{|A|}\text{adj}\,A$
+**$A^{-1}=\begin{bmatrix}13&2&-7\\-3&-1&2\\-2&0&1\end{bmatrix}$**
+@4 5|Prove that the medians of a triangle are concurrent. Hence find the centroid of the triangle with vertices (2, −1, 3), (1, 4, 0) and (3, 3, 6).
+Let the position vectors of A, B, C be $\bar a,\bar b,\bar c$. Let D, E, F be the midpoints of BC, CA, AB.
+$\bar d=\dfrac{\bar b+\bar c}2,\quad\bar e=\dfrac{\bar c+\bar a}2,\quad\bar f=\dfrac{\bar a+\bar b}2$
+So $2\bar d+\bar a=2\bar e+\bar b=2\bar f+\bar c=\bar a+\bar b+\bar c$
+Dividing by 3: $\dfrac{2\bar d+\bar a}{2+1}=\dfrac{2\bar e+\bar b}{2+1}=\dfrac{2\bar f+\bar c}{2+1}=\dfrac{\bar a+\bar b+\bar c}3=\bar g$ (say)
+By the section formula, the point G($\bar g$) divides each of the medians AD, BE and CF internally in the ratio 2 : 1.
+**So all three medians pass through G. They are concurrent.**
+Centroid $=\left(\dfrac{2+1+3}3,\dfrac{-1+4+3}3,\dfrac{3+0+6}3\right)$
+**(2, 2, 3)**
+@4 6|Find the vector and Cartesian equations of the plane passing through the points A(1, 1, 0), B(1, 2, 1) and C(−2, 2, −1).
+$\overline{AB}=\hat j+\hat k,\quad\overline{AC}=-3\hat i+\hat j-\hat k$
+$\bar n=\overline{AB}\times\overline{AC}=\begin{vmatrix}\hat i&\hat j&\hat k\\0&1&1\\-3&1&-1\end{vmatrix}$
+$=\hat i(-1-1)-\hat j(0+3)+\hat k(0+3)=-2\hat i-3\hat j+3\hat k$
+$\bar r\cdot\bar n=\bar a\cdot\bar n$, and $\bar a\cdot\bar n=(\hat i+\hat j)\cdot(-2\hat i-3\hat j+3\hat k)=-5$
+**Vector equation:** **$\bar r\cdot(2\hat i+3\hat j-3\hat k)=5$**
+**Cartesian equation:** **$2x+3y-3z=5$**
+@4 7|Solve graphically: maximise $z=4x+3y$ subject to $x+y\le10,\;2x+y\le16,\;x\ge0,\;y\ge0$.
+Draw the lines $x+y=10$ and $2x+y=16$. They meet where $x=6,\;y=4$.
+[[lpp:1,1,10,l;2,1,16,l#0,0;8,0;6,4;0,10#17]]
+The corner points of the feasible region and the values of $z$:
+<table><tr><th>Corner point</th><th>z = 4x + 3y</th></tr><tr><td>O(0, 0)</td><td>0</td></tr><tr><td>A(8, 0)</td><td>32</td></tr><tr><td>B(6, 4)</td><td>36</td></tr><tr><td>C(0, 10)</td><td>30</td></tr></table>
+**z is maximum at (6, 4), and the maximum value is 36.**
+@4 9|An open box is to be made from a square sheet of side 18 cm by cutting equal squares from the corners and folding up the sides. Find the side of the square to be cut so that the volume is maximum. Find the maximum volume.
+Let the side of each square be $x$ cm, $0<x<9$.
+$V=x(18-2x)^2=4x(9-x)^2=4(x^3-18x^2+81x)$
+$\dfrac{dV}{dx}=4(3x^2-36x+81)=12(x-3)(x-9)$
+$\dfrac{dV}{dx}=0\Rightarrow x=3$ ($x=9$ is not possible)
+$\dfrac{d^2V}{dx^2}=12(2x-12)$. At $x=3$ it is $-72<0$, so V is maximum.
+$V=3(12)^2$
+**Side = 3 cm and maximum volume = 432 cm³**
+@4 10|Evaluate $\displaystyle\int\frac{x^2+1}{(x-1)(x-2)(x+3)}\,dx$.
+Let $\dfrac{x^2+1}{(x-1)(x-2)(x+3)}=\dfrac A{x-1}+\dfrac B{x-2}+\dfrac C{x+3}$
+$x^2+1=A(x-2)(x+3)+B(x-1)(x+3)+C(x-1)(x-2)$
+- $x=1$: $2=A(-1)(4)\Rightarrow A=-\dfrac12$
+- $x=2$: $5=B(1)(5)\Rightarrow B=1$
+- $x=-3$: $10=C(-4)(-5)\Rightarrow C=\dfrac12$
+**$I=-\dfrac12\log|x-1|+\log|x-2|+\dfrac12\log|x+3|+c$**
+@4 11|Prove that $\displaystyle\int_0^af(x)\,dx=\int_0^af(a-x)\,dx$. Hence evaluate $\displaystyle\int_0^{\pi/2}\frac{\sqrt{\sin x}}{\sqrt{\sin x}+\sqrt{\cos x}}\,dx$.
+**Proof:** in the R.H.S. put $a-x=t$, so $dx=-dt$. When $x=0,\;t=a$. When $x=a,\;t=0$.
+R.H.S. $=-\displaystyle\int_a^0f(t)\,dt=\int_0^af(t)\,dt=\int_0^af(x)\,dx=$ L.H.S.
+**Evaluation:** let $I=\displaystyle\int_0^{\pi/2}\frac{\sqrt{\sin x}}{\sqrt{\sin x}+\sqrt{\cos x}}\,dx\quad$ (1)
+Using the property, $I=\displaystyle\int_0^{\pi/2}\frac{\sqrt{\cos x}}{\sqrt{\cos x}+\sqrt{\sin x}}\,dx\quad$ (2)
+Adding, $2I=\displaystyle\int_0^{\pi/2}1\,dx=\dfrac\pi2$
+**$I=\dfrac\pi4$**
+@4 12|Find the area of the region bounded by the parabola $y^2=4x$ and the line $y=2x-4$.
+On the line, $x=\dfrac{y+4}2$. Substituting in $y^2=4x$: $y^2-2y-8=0\Rightarrow(y-4)(y+2)=0$
+The curves meet at (1, −2) and (4, 4).
+[[area:-0.8,5.5,-3.5,5#2*sqrt(x)@0:5.5;max(-2*sqrt(x),2*x-4)@0:4;-2*sqrt(x)@0:3;2*x-4@0.3:4.5#0,4]]
+Taking strips parallel to the X axis, from $y=-2$ to $y=4$:
+$A=\displaystyle\int_{-2}^4\left(\dfrac{y+4}2-\dfrac{y^2}4\right)dy=\left[\dfrac{y^2}4+2y-\dfrac{y^3}{12}\right]_{-2}^4$
+$=\left(4+8-\dfrac{16}3\right)-\left(1-4+\dfrac23\right)=\dfrac{20}3+\dfrac73$
+**9 sq. units**

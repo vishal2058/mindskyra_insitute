@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Expected 2027 board papers — PDF generator
-  Physics sets 6 to 10 are fresh expected questions, written in mocks/physics-6.txt … physics-10.txt (build only these with --fresh)
+  Sets 6 to 10 of every subject are fresh expected questions, written in mocks/<subject>-6.txt … -10.txt (build only these with --fresh, or --fresh chemistry)
   5 papers + 5 solution sets for each of Physics, Chemistry and Mathematics -> /12th/mock-tests/pdf/*.pdf  and the page /12th/mock-tests/
 
 Physics / Chemistry: questions are picked from board-src/<subject>/*.txt (most repeated first, balanced by chapter weightage), MCQs from the site's reviewed bank.
@@ -17,7 +17,9 @@ CHEM_EXAM = bb.SUBJECTS['chemistry']['exam']; MATH_EXAM = {'F26': 'Feb 2026', 'J
 MATHS = ['Mathematical Logic', 'Matrices', 'Trigonometric Functions', 'Pair of Straight Lines', 'Vectors', 'Line and Plane', 'Linear Programming', 'Differentiation', 'Applications of Derivatives', 'Indefinite Integration', 'Definite Integration', 'Application of Definite Integration', 'Differential Equations', 'Probability Distributions', 'Binomial Distribution']
 WEIGHT = {'physics': [c[3] for c in bb.SUBJECTS['physics']['chapters']], 'chemistry': [6, 7, 6, 8, 7, 6, 8, 8, 7, 7, 6, 8, 5, 5, 4, 4]}
 SETS = 5
-NSETS = {'physics': 10, 'chemistry': 5, 'maths': 5}   # papers on the web page
+NSETS = {'physics': 10, 'chemistry': 10, 'maths': 10}   # papers on the web pages
+# published chapter weightage with options, used for the fresh papers (sets 6 to 10)
+NEWW = {'physics': WEIGHT['physics'], 'chemistry': [5, 6, 6, 8, 7, 6, 8, 8, 7, 7, 6, 8, 4, 4, 4, 4], 'maths': [8, 6, 10, 6, 12, 10, 4, 9, 9, 10, 6, 4, 8, 5, 5]}
 STOP = set('which following what state define explain derive find show that with from write between expression evaluate frac dfrac left right displaystyle vector equation text distinguish draw neat labelled obtain prove'.split())
 
 def W_(s): return {w for w in re.sub(r'[^a-z0-9 ]', ' ', re.sub(r'<[^>]+>', ' ', s).lower()).split() if len(w) > 3 and w not in STOP}
@@ -98,19 +100,19 @@ def pick(sub):
         for s in ('mcq', 'vsa', 'B', 'C', 'D'): P[s].sort(key=lambda x: x['c'])
     return names, papers
 
-def fresh(no):
-    """Physics sets 6 to 10:  @M ch|question, then '= option ;; *correct ;; ...' and the solution;  @1 to @4 ch|question, then the answer"""
-    P = dict(mcq=[], vsa=[], B=[], C=[], D=[], load=[0]*16)
-    for ln in open(os.path.join(HERE, 'mocks', f'physics-{no}.txt'), encoding='utf-8').read().split('\n'):
+def fresh(sub, no):
+    """Sets 6 to 10:  @M ch|question, then '= option ;; *correct ;; ...' and the solution;  @1 to @4 ch|question, then the answer"""
+    P = dict(mcq=[], vsa=[], B=[], C=[], D=[], load=[0]*len(NEWW[sub]))
+    for ln in open(os.path.join(HERE, 'mocks', f'{sub}-{no}.txt'), encoding='utf-8').read().split('\n'):
         if ln.startswith('@'):
-            h, q = ln[1:].split('|', 1); m, c = h.split(); c = int(c)-1; P['load'][c] += 1 if m == 'M' else int(m)
+            h, q = ln[1:].split('|', 1); m, c = h.split(); c = int(c)-1; P['load'][c] += (2 if sub == 'maths' else 1) if m == 'M' else int(m)
             if m == 'M': cur = dict(c=c, q=bb.PU(q.strip()), s=[]); P['mcq'].append(cur)
             else: cur = dict(c=c, m=int(m), y=[], q=q.strip(), a=[]); P[{'1': 'vsa', '2': 'B', '3': 'C', '4': 'D'}[m]].append(dict(c=c, m=int(m), parts=[cur]))
         elif ln.startswith('= '):
             o = [x.strip() for x in ln[2:].split(';;')]; cur['a'] = next(i for i, x in enumerate(o) if x.startswith('*')); cur['o'] = [x.lstrip('*') for x in o]; assert len(o) == 4 and sum(x.startswith('*') for x in o) == 1, ln
         elif ln.strip(): cur['s' if 'o' in cur else 'a'].append(ln.strip())
-    assert [len(P[x]) for x in ('mcq', 'vsa', 'B', 'C', 'D')] == [10, 8, 12, 12, 5], no
-    if no != 6: assert P['load'] == WEIGHT['physics'], (no, P['load'])   # exactly the chapter weightage with options
+    assert [len(P[x]) for x in ('mcq', 'vsa', 'B', 'C', 'D')] == ([8, 4, 12, 12, 8] if sub == 'maths' else [10, 8, 12, 12, 5]), (sub, no, [len(P[x]) for x in ('mcq', 'vsa', 'B', 'C', 'D')])
+    if (sub, no) != ('physics', 6): assert P['load'] == NEWW[sub], (sub, no, P['load'])   # exactly the chapter weightage with options
     return P
 
 def maths():
@@ -141,7 +143,7 @@ h1{font:800 19pt/1.2 'Outfit',sans-serif;text-align:center;margin:5mm 0 1mm}.st{
 .qq{display:grid;grid-template-columns:13.5mm minmax(0,1fr) 9mm;margin:0 0 2.5mm;break-inside:avoid}.qq>i{font-style:normal;font-weight:700;white-space:nowrap}.sol .qx,.sol .yr{break-after:avoid}.sol .qx,.sol .yr,.an p,.an li{break-inside:avoid}.an{box-decoration-break:clone}.an p,.an li,.qx{orphans:3;widows:3}.an p:last-child{break-before:avoid}.qq>em{font-style:normal;text-align:right;font-weight:600}
 .pt{display:grid;grid-template-columns:7mm minmax(0,1fr) auto;gap:0 1mm;margin-top:1mm}.pt:first-child{margin-top:0}.pt>em{font-style:normal;color:var(--muted);font-size:9.5pt}
 .op{display:grid;grid-template-columns:1fr 1fr;gap:1mm 6mm;margin-top:1.2mm}.op.w4{grid-template-columns:repeat(4,auto);justify-content:space-between}.op.w1{grid-template-columns:1fr}
-.an{border-left:.7mm solid #d3c8f5;padding:0 0 0 4mm;margin:1.5mm 0 1mm;font-size:11pt}.an p{margin:0 0 1mm;padding:.5mm 0 .1mm}.an ul{margin:0 0 1.6mm;padding-left:5mm}.an li{margin:0 0 .8mm}.sol .qq{break-inside:auto;margin-bottom:5mm}.sol .qx{font-weight:600}
+.an{border-left:.7mm solid #d3c8f5;padding:0 0 0 4mm;margin:1.5mm 0 1mm;font-size:11pt}.an p{margin:0 0 1mm;padding:.5mm 0 .1mm}.an ul{margin:0 0 1.6mm;padding-left:5mm}.an li{margin:0 0 .8mm}.sol .qq{break-inside:auto;margin-bottom:5mm}.sol .qx{font-weight:600;padding-top:.9mm}
 .yr{font-size:9pt;color:var(--c);font-weight:600;margin-top:.5mm}
 .an table{width:auto;min-width:60%;border-collapse:collapse;font-size:10pt;margin:1mm 0 2mm;break-inside:avoid}.an th,.an td{border:.25mm solid var(--line);padding:1.2mm 2.5mm;text-align:left;vertical-align:top}.an th{background:var(--bg2)}.an .tt td,.an .tt th{text-align:center;white-space:normal}
 .bq-tw,.bq-rx,.an .katex-display{overflow:visible}.an .katex-display{margin:1.5mm 0;text-align:left}.an .katex-display>.katex{text-align:left}.katex{font-size:1.06em}
@@ -152,7 +154,7 @@ RN = ['i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix', 'x']
 INFO = {'physics': ('Physics', 70, bb.SUBJECTS['physics']['exam']), 'chemistry': ('Chemistry', 70, CHEM_EXAM), 'maths': ('Mathematics and Statistics', 80, MATH_EXAM)}
 def html_list(v): return ''.join(f'<p>{x}</p>' for x in (v if isinstance(v, list) else [v]))
 def paper(sub, no, names, P, sol):
-    FR = sub == 'physics' and no > 5
+    FR = no > 5
     nm, marks, X = INFO[sub]; M = sub == 'maths'; mm = 2 if M else 1; H = []
     ans = lambda q: '<div class="an">' + body(q['a']) + '</div>'
     yr = lambda q: f'<div class="yr">Asked in {", ".join(X[c] for c in q["y"])}</div>' if sol and q['y'] else ''
@@ -185,7 +187,9 @@ def paper(sub, no, names, P, sol):
     for s, t, m in (('B', 'Attempt any EIGHT of the following questions:', 2), ('C', 'Attempt any EIGHT of the following questions:', 3), ('D', f'Attempt any {"FIVE" if M else "THREE"} of the following questions:', 4)):
         k = 8 if s != 'D' else 5 if M else 3; H.append(f'<div class="sec">Section {s}</div><div class="ins"><span>{t}</span><span>[{k*m}]</span></div>')
         for x in P[s]: H.append(item(f'Q. {n}.', x, m)); n += 1
-    H.append('<p class="end">★ ★ ★</p><p class="nt"><b>MindSkyra® practice paper.</b> ' + ('Based on a college preliminary exam of 2026-27, reworded and solved by MindSkyra.' if FR and no == 6 else 'Fresh questions on the important topics of all 16 chapters, set to the chapter weightage of the Maharashtra HSC board paper.' if FR else 'Prepared from the pattern and repeated questions of the Maharashtra HSC board papers of 2022 to 2026.') + ' It is not an official board paper, and no one can guarantee the questions of the 2027 exam. Chapter-wise questions with answers: www.mindskyra.com/12th/ © 2026 MindSkyra Institute.</p>')
+    nt = ('<p class="nt"><b>MindSkyra® practice paper.</b> ' + ('Based on a college preliminary exam of 2026-27, reworded and solved by MindSkyra.' if (sub, no) == ('physics', 6) else 'Fresh questions on the important topics of all ' + str(len(names)) + ' chapters, set to the chapter weightage of the Maharashtra HSC board paper.' if FR else 'Prepared from the pattern and repeated questions of the Maharashtra HSC board papers of 2022 to 2026.') + ' It is not an official board paper, and no one can guarantee the questions of the 2027 exam. Chapter-wise questions with answers: www.mindskyra.com/12th/ © 2026 MindSkyra Institute.</p>')
+    if sol and FR: H.insert(2, nt)   # solutions: note under the title, so it never takes a page of its own
+    else: H.append('<p class="end">★ ★ ★</p>' + nt)
     return '\n'.join(H)
 
 def wrap(b, sol): return f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><link rel="stylesheet" href="file://{ROOT}/free-library/katex/katex.min.css"><style>{CSS}</style></head><body class="pp bq {"sol" if sol else ""}"><div class="wm"><img src="file://{ROOT}/assets/logo-mark.png"><b>MindSkyra®</b></div>{b}</body></html>'
@@ -193,10 +197,12 @@ def main():
     from playwright.sync_api import sync_playwright
     jobs = []; meta = {}; only = '--fresh' in sys.argv
     if only:
-        names = [c[0] for c in bb.SUBJECTS['physics']['chapters']]
-        for no in range(6, 11):
-            P = fresh(no); [jobs.append(('physics', no, sol, paper('physics', no, names, P, sol))) for sol in (0, 1)]
-            print('set', no, 'marks by chapter', P['load'], sum(P['load']))
+        want = [x for x in INFO if x in sys.argv] or list(INFO)
+        for sub in want:
+            names = MATHS if sub == 'maths' else [c[0] for c in bb.SUBJECTS[sub]['chapters']]
+            for no in range(6, 11):
+                P = fresh(sub, no); [jobs.append((sub, no, sol, paper(sub, no, names, P, sol))) for sol in (0, 1)]
+                print(sub, 'set', no, 'marks by chapter', P['load'], sum(P['load']))
     for sub in () if only else ('physics', 'chemistry', 'maths'):
         names, papers = maths() if sub == 'maths' else pick(sub)
         seen = [id(q) for P in papers for s in ('vsa', 'B', 'C', 'D') for x in P[s] for q in x['parts']]; assert len(seen) == len(set(seen))
@@ -225,31 +231,46 @@ def main():
     hub_only(); print(len(files), 'PDFs,', round(sum(v[1] for v in files.values())/1e6, 1), 'MB')
 
 def hub(files):
-    url = '/12th/mock-tests/'; items = [('Home', '/'), ('Class 12', '/12th/'), ('Mock papers 2027', url)]; kb = lambda f: f'{f[1]/1024:.0f} KB' if f[1] < 1e6 else f'{f[1]/1048576:.1f} MB'
-    I = bb.I; secs = ''
-    for sub, (nm, mk, _) in INFO.items():
-        row = lambda i, extra='': f'<li class="g"><b>{nm} set {i}</b><small>{extra or f"{mk} marks, 3 hours, {44 if sub == 'maths' else 47} questions"}</small><span><a class="dl p g" href="{url}pdf/{files[(sub, i, 0)][0]}" download>{I["dl"]}Paper<small>PDF, {kb(files[(sub, i, 0)])}</small></a><a class="dl g" href="{url}pdf/{files[(sub, i, 1)][0]}" download>{I["dl"]}Solutions<small>PDF, {kb(files[(sub, i, 1)])}</small></a></span></li>'
-        pat = "Section A 20, B 16, C 24 and D 20 marks, with choice in B, C and D." if sub == "maths" else "Section A 18, B 16, C 24 and D 12 marks, with choice in B, C and D."
-        secs += f'<section class="sec" id="{sub}">'
-        if sub == 'physics': secs += f'<h2>Physics: 5 new expected papers</h2><p>Newly written expected questions on the most important topics. Sets 7 to 10 cover all 16 chapters by the board weightage. Set 6 is based on a 2026-27 college preliminary exam.</p><ol class="mk">{"".join(row(i, "Based on a 2026-27 prelim, 47 questions" if i == 6 else "") for i in range(6, 11))}</ol></section><section class="sec" id="physics-pyq"><h2>Physics: 5 papers from repeated board questions</h2>'
-        else: secs += f'<h2>{nm}: 5 expected papers</h2>'
-        secs += f'<p>{pat}</p><ol class="mk">{"".join(row(i) for i in range(1, SETS+1))}</ol></section>'
-    tiles = ''.join(f'<a class="tile g" href="#{k}"><img src="/assets/board/{k}.svg" alt="" width="58" height="58"><b>{n}</b><small>{NSETS[k]} papers</small></a>' for k, n in (('physics', 'Physics'), ('chemistry', 'Chemistry'), ('maths', 'Maths')))
-    main = f'''<main><div class="wrap">{bb.crumb_html(items)}
+    """/12th/mock-tests/ (choose a subject) and one page for each subject with its 10 sets"""
+    url = '/12th/mock-tests/'; kb = lambda f: f'{f[1]/1024:.0f} KB' if f[1] < 1e6 else f'{f[1]/1048576:.1f} MB'; I = bb.I; SH = {'physics': 'Physics', 'chemistry': 'Chemistry', 'maths': 'Maths'}; tot = sum(NSETS.values())
+    tiles = lambda now='': ''.join(f'<a class="tile g" id="{k}" href="{url}{k}/"{" aria-current=page style=border-color:var(--c)" if k == now else ""}><img src="/assets/board/{k}.svg" alt="" width="58" height="58"><b>{n}</b><small>{NSETS[k]} papers</small></a>' for k, n in SH.items())
+    nav = lambda now='': f'<nav class="tiles" style="margin:0 0 18px" aria-label="Subjects">{tiles(now)}</nav>'
+    how = lambda k: f'<section class="sec"><h2>How to use these papers</h2><ol class="how"><li>Print a paper, or keep it open on another screen. Sit for the full 3 hours without breaks.</li><li>Use the choice in Sections B, C and D as you will in the exam.</li><li>Check your answers with the solutions PDF, and mark each step.</li><li>Revise weak chapters from {k}, then try the next set.</li></ol></section>'
+    note = '<p class="note">These are MindSkyra practice papers, not official board papers. “Expected” is based on the pattern, chapter weightage and important topics of the HSC papers. It does not mean that these questions will come in the 2027 exam. Found a mistake? <a href="https://wa.me/917058623898">Tell us on WhatsApp</a>.</p>'
+    ld = lambda t, d, u, subs: {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': t, 'description': d, 'url': SITE + u, 'publisher': bb.ORG, 'mainEntity': {'@type': 'ItemList', 'itemListElement': [{'@type': 'ListItem', 'position': n+1, 'name': f'{INFO[s][0]} Expected Paper 2027 Set {i}', 'url': f'{SITE}{url}pdf/{files[(s, i, 0)][0]}'} for n, (s, i) in enumerate((s, i) for s in subs for i in range(1, NSETS[s]+1))]}}
+    def write(path, h): os.makedirs(path, exist_ok=True); open(os.path.join(path, 'index.html'), 'w', encoding='utf-8').write(h)
+    # choose a subject
+    items = [('Home', '/'), ('Class 12', '/12th/'), ('Mock papers 2027', url)]; t = 'HSC Class 12 Expected Question Papers 2027 PDF with Solutions'
+    d = f'{tot} free expected question papers for the Maharashtra HSC Class 12 exam 2027: 10 each for Physics, Chemistry and Maths, with solutions in PDF.'
+    main = f"""<main><div class="wrap">{bb.crumb_html(items)}
 <div class="head"><div class="hi"><h1>Expected question papers 2027<small>Class 12 HSC Physics, Chemistry and Maths, with solutions</small></h1><img src="/assets/board/papers.svg" alt="" width="76" height="76"></div>
-<p>20 full mock papers in PDF, in the board pattern: 10 for Physics and 5 each for Chemistry and Maths. Free, no login.</p></div>
-<nav class="tiles" style="grid-template-columns:repeat(3,minmax(0,1fr));margin:0 0 18px" aria-label="Subjects">{tiles}</nav>
-{bb.acts(url, "20 expected Class 12 HSC papers for 2027 with solutions: Physics, Chemistry and Maths. Free PDF.", "/12th/share/class-12-story.jpg")}
-{secs}
-<section class="sec"><h2>How to use these papers</h2><ol class="how"><li>Print a paper, or keep it open on another screen. Sit for the full 3 hours without breaks.</li><li>Use the choice in Sections B, C and D as you will in the exam.</li><li>Check your answers with the solutions PDF, and mark each step.</li><li>Revise weak chapters from <a href="/12th/physics/">Physics</a>, <a href="/12th/chemistry/">Chemistry</a> and <a href="/12th/maths/">Maths</a>, then try the next set.</li></ol></section>
+<p>{tot} full mock papers in PDF, in the board pattern. Choose your subject. Free, no login.</p></div>
+{nav()}
+{bb.acts(url, f"{tot} expected Class 12 HSC papers for 2027 with solutions: Physics, Chemistry and Maths. Free PDF.", "/12th/share/class-12-story.jpg")}
+<section class="sec"><h2>What each subject has</h2><ol class="how"><li><b>Sets 1 to 5:</b> questions the board has repeated.</li><li><b>Sets 6 to 10:</b> new expected questions on the important topics of every chapter, by weightage.</li><li>Every set has a question paper and full solutions.</li></ol></section>
+{how('<a href="/12th/physics/">Physics</a>, <a href="/12th/chemistry/">Chemistry</a> and <a href="/12th/maths/">Maths</a>')}
 <nav class="nx" aria-label="More"><a class="n g" href="/12th/physics/{bb.EXP}.html"><span class="ic">{I["star"]}</span><span><small>Before you start</small><b>Most expected questions 2027</b></span>{I["arrow"]}</a><a class="g solo" href="/12th/"><small>Back to dashboard</small><b>Class 12 Board Hacks</b></a></nav>
-<p class="note">These are MindSkyra practice papers, not official board papers. “Expected” is based on the pattern, chapter weightage and repeated questions of the 2022 to 2026 HSC papers. It does not mean that these questions will come in the 2027 exam. The multiple choice questions of sets 1 to 5 come from MindSkyra’s reviewed MHT-CET question bank. Found a mistake? <a href="https://wa.me/917058623898">Tell us on WhatsApp</a>.</p></div></main>'''
-    t = 'HSC Class 12 Expected Question Papers 2027 PDF with Solutions'
-    d = '20 free expected question papers for the Maharashtra HSC Class 12 exam 2027: 10 for Physics, 5 each for Chemistry and Maths, with solutions in PDF.'
-    sch = [bb.crumbs(items), {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': t, 'description': d, 'url': SITE + url, 'publisher': bb.ORG, 'mainEntity': {'@type': 'ItemList', 'itemListElement': [{'@type': 'ListItem', 'position': n+1, 'name': f'{INFO[s][0]} Expected Paper 2027 Set {i}', 'url': f'{SITE}{url}pdf/{files[(s, i, 0)][0]}'} for n, (s, i) in enumerate((s, i) for s in INFO for i in range(1, NSETS[s]+1))]}}]
-    open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8').write(bb.page(t, d, SITE + url, main, sch))
+{note}</div></main>"""
+    write(OUT, bb.page(t, d, SITE + url, main, [bb.crumbs(items), ld(t, d, url, INFO)]))
+    # one page for each subject
+    for sub, (nm, mk, _) in INFO.items():
+        sh = SH[sub]; u = f'{url}{sub}/'; q = 44 if sub == 'maths' else 47; ch = len(NEWW[sub]); items = [('Home', '/'), ('Class 12', '/12th/'), ('Mock papers', url), (sh, u)]
+        row = lambda i: f'<li class="g"><b>{sh} set {i}</b><small>{"Based on a 2026-27 prelim, " if (sub, i) == ("physics", 6) else f"{mk} marks, 3 hours, "}{q} questions</small><span><a class="dl p g" href="{url}pdf/{files[(sub, i, 0)][0]}" download>{I["dl"]}Paper<small>PDF, {kb(files[(sub, i, 0)])}</small></a><a class="dl g" href="{url}pdf/{files[(sub, i, 1)][0]}" download>{I["dl"]}Solutions<small>PDF, {kb(files[(sub, i, 1)])}</small></a></span></li>'
+        t = f'HSC Class 12 {sh} Expected Question Papers 2027 PDF with Solutions'; d = f'10 free {nm} papers for the Maharashtra HSC Class 12 exam 2027, with solutions in PDF: 5 from repeated board questions and 5 with new expected questions.'
+        pat = 'Section A 20, B 16, C 24 and D 20 marks' if sub == 'maths' else 'Section A 18, B 16, C 24 and D 12 marks'; pre = ' Set 6 is based on a 2026-27 college preliminary exam. Sets 7 to 10 follow' if sub == 'physics' else ' They follow'
+        main = f"""<main><div class="wrap">{bb.crumb_html(items)}
+<div class="head"><div class="hi"><h1>{sh} expected papers 2027<small>10 full papers with solutions, Class 12 HSC</small></h1><img src="/assets/board/{sub}.svg" alt="" width="76" height="76"></div>
+<p>{mk} marks, 3 hours. {pat}, with choice in B, C and D. Free PDF, no login.</p></div>
+{nav(sub)}
+{bb.acts(u, f"10 expected Class 12 HSC {sh} papers for 2027 with solutions. Free PDF.", f"/12th/share/class-12-story.jpg")}
+<section class="sec" id="board"><h2>Sets 1 to 5: board repeated questions</h2><p>Questions and types that the board has repeated in the 2022 to 2026 papers.</p><ol class="mk">{"".join(row(i) for i in range(1, 6))}</ol></section>
+<section class="sec" id="expected" style="margin-top:40px;border-top:5px solid var(--c);padding-top:20px"><h2 style="font-size:clamp(25px,6vw,34px);color:var(--c)">Our expected questions start here</h2><p><b>Sets 6 to 10.</b> New questions written by MindSkyra on the important topics of all {ch} chapters.{pre} the board’s chapter weightage.</p><ol class="mk">{"".join(row(i) for i in range(6, 11))}</ol></section>
+{how(f'<a href="/12th/{sub}/">{sh} questions with answers</a>')}
+<nav class="nx" aria-label="More"><a class="n g" href="/12th/{sub}/{bb.EXP}.html"><span class="ic">{I["star"]}</span><span><small>Before you start</small><b>Most expected {sh} questions</b></span>{I["arrow"]}</a><a class="g solo" href="/12th/"><small>Back to dashboard</small><b>Class 12 Board Hacks</b></a></nav>
+{note}</div></main>"""
+        write(os.path.join(OUT, sub), bb.page(t, d, SITE + u, main, [bb.crumbs(items), ld(t, d, u, [sub])], key=url, sub=sub))
     sm = os.path.join(ROOT, 'sitemap.xml'); x = open(sm, encoding='utf-8').read(); x = re.sub(r'  <url><loc>[^<]*/12th/mock-tests/[^\n]*\n', '', x)
-    us = [(url, '0.95')] + [(f'{url}pdf/{v[0]}', '0.8') for k, v in files.items()]
+    us = [(url, '0.95')] + [(f'{url}{s}/', '0.95') for s in INFO] + [(f'{url}pdf/{v[0]}', '0.8') for k, v in files.items()]
     open(sm, 'w', encoding='utf-8').write(x.replace('</urlset>', ''.join(f'  <url><loc>{SITE}{u}</loc><lastmod>{bb.TODAY}</lastmod><priority>{p}</priority></url>\n' for u, p in us) + '</urlset>'))
 def hub_only():
     files = {}

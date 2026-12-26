@@ -1,0 +1,209 @@
+@M 3|In $\triangle ABC$, if $\dfrac{\cos A}a=\dfrac{\cos B}b=\dfrac{\cos C}c$, the triangle is
+= right-angled ;; *equilateral ;; right-angled isosceles ;; scalene
+By the sine rule, $\cot A=\cot B=\cot C$, so $A=B=C$.
+@M 4|If the angle between the lines $x^2-2pxy+y^2=0$ is 45°, then $p^2$ is
+= $\dfrac12$ ;; 1 ;; $\dfrac32$ ;; *2
+$\tan45°=\left|\dfrac{2\sqrt{p^2-1}}2\right|\Rightarrow p^2-1=1$
+@M 6|The direction ratios of the normal to the plane $\bar r\cdot(3\hat i-2\hat j+\hat k)=7$ are
+= *3, −2, 1 ;; 3, 2, 1 ;; −3, −2, 1 ;; 7, 7, 7
+In $\bar r\cdot\bar n=p$, the vector $\bar n$ is normal to the plane.
+@M 8|If $x=\cos t$ and $y=\sin t$, then $\dfrac{dy}{dx}$ at $t=\dfrac\pi4$ is
+= 1 ;; 0 ;; *−1 ;; $\sqrt2$
+$\dfrac{dy}{dx}=\dfrac{\cos t}{-\sin t}=-\cot t=-1$
+@M 10|$\displaystyle\int\frac{dx}{x+x\log x}$ is equal to
+= $\log x+c$ ;; $\log(x\log x)+c$ ;; $1+\log x+c$ ;; *$\log|1+\log x|+c$
+Put $1+\log x=t$, so $\dfrac{dx}x=dt$.
+@M 11|If $\displaystyle\int_0^k3x^2\,dx=27$, then $k$ is
+= 2 ;; *3 ;; 9 ;; $\sqrt3$
+$\left[x^3\right]_0^k=k^3=27$
+@M 13|The degree of $\left(\dfrac{d^2y}{dx^2}\right)^3+\left(\dfrac{dy}{dx}\right)^4=x$ is
+= 1 ;; 2 ;; *3 ;; 4
+The highest order derivative is $\dfrac{d^2y}{dx^2}$, and its power is 3.
+@M 14|If $P(X=x)=kx$ for $x=1,2,3,4,5$ is a p.m.f., then $k$ is
+= *$\dfrac1{15}$ ;; $\dfrac15$ ;; $\dfrac1{10}$ ;; $\dfrac1{25}$
+$k(1+2+3+4+5)=1$
+@1 1|Write the truth value of the statement: "3 is a prime number or 4 is an odd number."
+T ∨ F is **T**.
+@1 4|State the condition for the equation $ax^2+2hxy+by^2=0$ to represent real and distinct lines.
+**$h^2-ab>0$**
+@1 9|If $f(x)=x^2-2x$ satisfies the conditions of Rolle's theorem on $[0,2]$, find $c$.
+$2c-2=0$, so **$c=1$**
+@1 15|A fair coin is tossed 5 times. Find the probability of getting no head.
+$\left(\dfrac12\right)^5=$ **$\dfrac1{32}$**
+@2 3|Find the general solution of $\sin2\theta=\cos\theta$.
+$2\sin\theta\cos\theta-\cos\theta=0\Rightarrow\cos\theta(2\sin\theta-1)=0$
+$\cos\theta=0$ or $\sin\theta=\dfrac12=\sin\dfrac\pi6$
+**$\theta=(2n+1)\dfrac\pi2$ or $\theta=n\pi+(-1)^n\dfrac\pi6,\;n\in Z$**
+@2 5|Show that the points A(1, 2, 3), B(3, 5, 6) and C(7, 11, 12) are collinear. In what ratio does B divide AC?
+$\overline{AB}=2\hat i+3\hat j+3\hat k$ and $\overline{BC}=4\hat i+6\hat j+6\hat k=2\,\overline{AB}$
+The vectors are collinear and B is common, so **A, B and C are collinear**.
+$AB:BC=1:2$. **B divides AC internally in the ratio 1 : 2.**
+@2 6|Reduce the equation $6x-3y+2z=14$ to normal form. Find the length of the perpendicular from the origin to the plane.
+$\sqrt{36+9+4}=7$
+Dividing by 7: **$\dfrac67x-\dfrac37y+\dfrac27z=2$**
+**The length of the perpendicular is 2 units.**
+@2 6|Find the value of $\lambda$ if the line $\dfrac{x-2}3=\dfrac{y+4}\lambda=\dfrac{z-1}{2}$ is parallel to the plane $2x-4y+3z=5$.
+The line is perpendicular to the normal of the plane: $2(3)-4\lambda+3(2)=0$
+$12-4\lambda=0$
+**$\lambda=3$**
+@2 9|Find the approximate value of $e^{2.1}$. ($e^2=7.389$)
+$f(x)=e^x$, $a=2$, $h=0.1$. $f'(x)=e^x$, so $f'(2)=7.389$.
+$f(a+h)\approx f(a)+hf'(a)=7.389+0.7389$
+**≈ 8.128**
+@2 9|The position of a particle at time $t$ seconds is $s=t^3-6t^2+9t$ metres. Find the times at which it is at rest, and its acceleration at those times.
+$v=3t^2-12t+9=3(t-1)(t-3)=0\Rightarrow t=1,\;3$
+$a=6t-12$. At $t=1$, $a=-6$. At $t=3$, $a=6$.
+**At rest at t = 1 s and t = 3 s, with accelerations −6 m/s² and 6 m/s²**
+@2 10|Evaluate $\displaystyle\int\frac{dx}{1+\cos2x}$ and $\displaystyle\int\tan^2x\,dx$.
+$\displaystyle\int\frac{dx}{2\cos^2x}=\dfrac12\int\sec^2x\,dx=$ **$\dfrac12\tan x+c$**
+$\displaystyle\int(\sec^2x-1)\,dx=$ **$\tan x-x+c$**
+@2 13|Form the differential equation of the family of lines $y=mx+\dfrac4m$, where $m$ is an arbitrary constant.
+$\dfrac{dy}{dx}=m$. Substituting for $m$, $y=x\dfrac{dy}{dx}+\dfrac4{dy/dx}$
+**$x\left(\dfrac{dy}{dx}\right)^2-y\dfrac{dy}{dx}+4=0$**
+@2 13|Solve $\dfrac{dy}{dx}=(x+y)^2$ by putting $x+y=u$.
+$1+\dfrac{dy}{dx}=\dfrac{du}{dx}\Rightarrow\dfrac{du}{dx}=1+u^2$
+$\dfrac{du}{1+u^2}=dx\Rightarrow\tan^{-1}u=x+c$
+**$\tan^{-1}(x+y)=x+c$**
+@2 13|The number of bacteria in a culture doubles in 4 hours. The rate of growth is proportional to the number present. In how many hours will it become 8 times the original?
+$\dfrac{dN}{dt}=kN\Rightarrow N=N_0e^{kt}$. At $t=4$: $e^{4k}=2$.
+$8=2^3=(e^{4k})^3=e^{12k}$, so $t=12$.
+**12 hours**
+@2 15|In a binomial distribution with $n=6$, $9P(X=4)=P(X=2)$. Find $p$.
+$9\cdot15p^4q^2=15p^2q^4\Rightarrow9p^2=q^2\Rightarrow q=3p$
+$p+q=1\Rightarrow4p=1$
+**$p=\dfrac14$**
+@2 15|A die is thrown 180 times. X is the number of times a six appears. Find the mean and standard deviation of X.
+$n=180,\;p=\dfrac16,\;q=\dfrac56$. Mean $=np=30$
+Var(X) $=npq=25$
+**Mean = 30 and standard deviation = 5**
+@3 1|Using the laws of logic, prove that $\sim(p\vee q)\vee(\sim p\wedge q)\equiv\;\sim p$. State the law used at each step.
+L.H.S. $\equiv(\sim p\wedge\sim q)\vee(\sim p\wedge q)$ (De Morgan's law)
+$\equiv\;\sim p\wedge(\sim q\vee q)$ (distributive law)
+$\equiv\;\sim p\wedge T$ (complement law)
+$\equiv\;\sim p$ (identity law)
+**= R.H.S. Hence proved.**
+@3 2|If $A=\begin{bmatrix}2&3\\1&2\end{bmatrix}$ and $B=\begin{bmatrix}1&0\\3&1\end{bmatrix}$, verify that $(AB)^{-1}=B^{-1}A^{-1}$.
+$AB=\begin{bmatrix}2+9&3\\1+6&2\end{bmatrix}=\begin{bmatrix}11&3\\7&2\end{bmatrix}$, $|AB|=22-21=1$
+$(AB)^{-1}=\begin{bmatrix}2&-3\\-7&11\end{bmatrix}$
+$A^{-1}=\begin{bmatrix}2&-3\\-1&2\end{bmatrix}$ ($|A|=1$) and $B^{-1}=\begin{bmatrix}1&0\\-3&1\end{bmatrix}$ ($|B|=1$)
+$B^{-1}A^{-1}=\begin{bmatrix}2&-3\\-6-1&9+2\end{bmatrix}=\begin{bmatrix}2&-3\\-7&11\end{bmatrix}$
+**So $(AB)^{-1}=B^{-1}A^{-1}$. Hence verified.**
+@3 2|Two pens and three notebooks cost ₹130. Four pens and one notebook cost ₹110. Find the cost of each by the matrix method (reduction).
+Let a pen cost ₹$x$ and a notebook ₹$y$: $2x+3y=130,\;4x+y=110$
+$\begin{bmatrix}2&3\\4&1\end{bmatrix}\begin{bmatrix}x\\y\end{bmatrix}=\begin{bmatrix}130\\110\end{bmatrix}$
+$R_2\to R_2-2R_1$: $\begin{bmatrix}2&3\\0&-5\end{bmatrix}\begin{bmatrix}x\\y\end{bmatrix}=\begin{bmatrix}130\\-150\end{bmatrix}$
+$-5y=-150\Rightarrow y=30$. Then $2x+90=130\Rightarrow x=20$.
+**A pen costs ₹20 and a notebook costs ₹30.**
+@3 3|In $\triangle ABC$, prove that $\dfrac{\cos2A}{a^2}-\dfrac{\cos2B}{b^2}=\dfrac1{a^2}-\dfrac1{b^2}$.
+L.H.S. $=\dfrac{1-2\sin^2A}{a^2}-\dfrac{1-2\sin^2B}{b^2}$
+$=\dfrac1{a^2}-\dfrac1{b^2}-2\left(\dfrac{\sin^2A}{a^2}-\dfrac{\sin^2B}{b^2}\right)$
+By the sine rule, $\dfrac{\sin A}a=\dfrac{\sin B}b$, so the bracket is zero.
+**L.H.S. $=\dfrac1{a^2}-\dfrac1{b^2}=$ R.H.S.**
+@3 3|Solve $\tan^{-1}(x+1)+\tan^{-1}(x-1)=\tan^{-1}\left(\dfrac8{31}\right)$.
+$\dfrac{(x+1)+(x-1)}{1-(x^2-1)}=\dfrac8{31}\Rightarrow\dfrac{2x}{2-x^2}=\dfrac8{31}$
+$62x=16-8x^2\Rightarrow4x^2+31x-8=0\Rightarrow(4x-1)(x+8)=0$
+$x=\dfrac14$ or $x=-8$. For $x=-8$ both terms on the left are negative, but the right side is positive. It is rejected.
+**$x=\dfrac14$**
+@3 4|Find the joint equation of the lines through (1, −1), one of which is parallel to $x+2y=3$ and the other perpendicular to $3x-y=5$.
+**First line:** slope $-\dfrac12$. $\;y+1=-\dfrac12(x-1)\Rightarrow x+2y+1=0$
+**Second line:** the slope of $3x-y=5$ is 3, so the required slope is $-\dfrac13$. $\;y+1=-\dfrac13(x-1)\Rightarrow x+3y+2=0$
+Joint equation: $(x+2y+1)(x+3y+2)=0$
+**$x^2+5xy+6y^2+3x+7y+2=0$**
+@3 5|If $\bar a+\bar b+\bar c=\bar0$ and $|\bar a|=3,\;|\bar b|=5,\;|\bar c|=7$, find the angle between $\bar a$ and $\bar b$.
+$\bar a+\bar b=-\bar c\Rightarrow|\bar a+\bar b|^2=|\bar c|^2$
+$|\bar a|^2+|\bar b|^2+2\bar a\cdot\bar b=|\bar c|^2$
+$9+25+2(3)(5)\cos\theta=49\Rightarrow30\cos\theta=15$
+$\cos\theta=\dfrac12$
+**$\theta=60°$**
+@3 5|Find the volume of the parallelepiped whose coterminous edges are $\bar a=2\hat i-3\hat j+4\hat k,\;\bar b=\hat i+2\hat j-\hat k$ and $\bar c=3\hat i-\hat j+2\hat k$. For what value of $m$ are $\bar a,\;\bar b$ and $3\hat i-\hat j+m\hat k$ coplanar?
+$[\bar a\,\bar b\,\bar c]=\begin{vmatrix}2&-3&4\\1&2&-1\\3&-1&2\end{vmatrix}=2(4-1)+3(2+3)+4(-1-6)=6+15-28=-7$
+**Volume = 7 cu. units**
+With $m$ in place of 2: $2(2m-1)+3(m+3)+4(-7)=7m-21$
+Coplanar when $7m-21=0$: **$m=3$**
+@3 8|If $y=\dfrac{(x+1)^2\sqrt{x+2}}{(x+3)^3}$, find $\dfrac{dy}{dx}$ by logarithmic differentiation.
+$\log y=2\log(x+1)+\dfrac12\log(x+2)-3\log(x+3)$
+Differentiating, $\dfrac1y\dfrac{dy}{dx}=\dfrac2{x+1}+\dfrac1{2(x+2)}-\dfrac3{x+3}$
+**$\dfrac{dy}{dx}=\dfrac{(x+1)^2\sqrt{x+2}}{(x+3)^3}\left[\dfrac2{x+1}+\dfrac1{2(x+2)}-\dfrac3{x+3}\right]$**
+@3 10|Evaluate $\displaystyle\int\frac{3e^x+4}{2e^x+1}\,dx$.
+Let $3e^x+4=A(2e^x+1)+B\dfrac d{dx}(2e^x+1)=(2A+2B)e^x+A$
+Comparing, $A=4$ and $2A+2B=3\Rightarrow B=-\dfrac52$
+$I=4\displaystyle\int dx-\dfrac52\int\frac{2e^x}{2e^x+1}\,dx$
+**$4x-\dfrac52\log(2e^x+1)+c$**
+@3 10|Evaluate $\displaystyle\int\frac{dx}{\sin x+\sqrt3\cos x}$.
+$\sin x+\sqrt3\cos x=2\left(\dfrac12\sin x+\dfrac{\sqrt3}2\cos x\right)=2\sin\left(x+\dfrac\pi3\right)$
+$I=\dfrac12\displaystyle\int\text{cosec}\left(x+\dfrac\pi3\right)dx$
+**$\dfrac12\log\left|\text{cosec}\left(x+\dfrac\pi3\right)-\cot\left(x+\dfrac\pi3\right)\right|+c$**
+@3 14|The p.d.f. of X is $f(x)=k\,x(2-x)$ for $0<x<2$ and 0 otherwise. Find $k$, E(X) and the variance of X.
+$k\displaystyle\int_0^2(2x-x^2)\,dx=k\left(4-\dfrac83\right)=\dfrac{4k}3=1\Rightarrow k=\dfrac34$
+$E(X)=\dfrac34\displaystyle\int_0^2(2x^2-x^3)\,dx=\dfrac34\left(\dfrac{16}3-4\right)=\dfrac34\times\dfrac43=1$
+$E(X^2)=\dfrac34\displaystyle\int_0^2(2x^3-x^4)\,dx=\dfrac34\left(8-\dfrac{32}5\right)=\dfrac34\times\dfrac85=\dfrac65$
+Var(X) $=\dfrac65-1$
+**$k=\dfrac34$, E(X) = 1 and Var(X) $=\dfrac15$**
+@4 1|(i) Write the symbolic form of the circuit in which $S_1$ is in series with the parallel combination of $S_2$ and $S_1'$, and this whole arrangement is in parallel with $S_1'$ and $S_2$ in series. (ii) Simplify it. (iii) Verify with a truth table.
+Let $p$: $S_1$ is closed and $q$: $S_2$ is closed.
+**(i)** $[p\wedge(q\vee\sim p)]\vee(\sim p\wedge q)$
+**(ii)** $\equiv[(p\wedge q)\vee(p\wedge\sim p)]\vee(\sim p\wedge q)$ (distributive law)
+$\equiv[(p\wedge q)\vee F]\vee(\sim p\wedge q)$ (complement law)
+$\equiv(p\wedge q)\vee(\sim p\wedge q)$ (identity law)
+$\equiv(p\vee\sim p)\wedge q\equiv T\wedge q$
+**$\equiv q$.** The switch $S_2$ alone does the work of the whole circuit.
+**(iii)**
+[[tt:pq;q|~p;p&(q|~p);~p&q;(p&(q|~p))|(~p&q)]]
+The last column is the same as the column of $q$. **Verified.**
+@4 5|Prove by the vector method that the angle bisectors of a triangle are concurrent. Write the position vector of the incentre.
+Let the position vectors of A, B, C be $\bar a,\bar b,\bar c$. Let BC = $x$, CA = $y$, AB = $z$. Let AD, BE, CF be the internal bisectors of the angles A, B, C.
+D divides BC in the ratio AB : AC = $z:y$, so $\bar d=\dfrac{z\bar c+y\bar b}{z+y}\Rightarrow(y+z)\bar d=y\bar b+z\bar c$
+$\therefore\;(y+z)\bar d+x\bar a=x\bar a+y\bar b+z\bar c$
+In the same way, $(z+x)\bar e+y\bar b=(x+y)\bar f+z\bar c=x\bar a+y\bar b+z\bar c$
+Dividing by $x+y+z$:
+$\dfrac{(y+z)\bar d+x\bar a}{(y+z)+x}=\dfrac{(z+x)\bar e+y\bar b}{(z+x)+y}=\dfrac{(x+y)\bar f+z\bar c}{(x+y)+z}=\bar h$ (say)
+By the section formula, the point H($\bar h$) lies on AD, BE and CF.
+**So the angle bisectors are concurrent at the incentre, $\bar h=\dfrac{x\bar a+y\bar b+z\bar c}{x+y+z}$.**
+@4 6|Show that the lines $\dfrac{x+1}{-3}=\dfrac{y-3}2=\dfrac{z+2}1$ and $\dfrac x1=\dfrac{y-7}{-3}=\dfrac{z+7}2$ intersect. Find their point of intersection and the equation of the plane containing them.
+Points on the lines: $(-1-3\lambda,\;3+2\lambda,\;-2+\lambda)$ and $(\mu,\;7-3\mu,\;-7+2\mu)$
+$-1-3\lambda=\mu\quad$ (1), $\quad3+2\lambda=7-3\mu\quad$ (2)
+From (1) in (2): $3+2\lambda=7+3+9\lambda\Rightarrow\lambda=-1,\;\mu=2$
+z-coordinates: $-2-1=-3$ and $-7+4=-3$. They are equal, so **the lines intersect at (2, 1, −3)**.
+Normal: $\begin{vmatrix}\hat i&\hat j&\hat k\\-3&2&1\\1&-3&2\end{vmatrix}=7\hat i+7\hat j+7\hat k$. Direction ratios: 1, 1, 1.
+$1(x-2)+1(y-1)+1(z+3)=0$
+**Plane: $x+y+z=0$**
+@4 7|Solve graphically: maximise $z=5x+10y$ subject to $x+2y\le120,\;x+y\ge60,\;x-2y\ge0,\;x\ge0,\;y\ge0$. What is special about the solution?
+Lines: $x+2y=120$, $x+y=60$ and $x=2y$.
+$x+y=60$ and $x=2y$ meet at (40, 20). $x+2y=120$ and $x=2y$ meet at (60, 30).
+[[lpp:1,2,120,l;1,1,60,g;1,-2,0,g#60,0;120,0;60,30;<40,20#135]]
+<table><tr><th>Corner point</th><th>z = 5x + 10y</th></tr><tr><td>(60, 0)</td><td>300</td></tr><tr><td>(120, 0)</td><td>600</td></tr><tr><td>(60, 30)</td><td>600</td></tr><tr><td>(40, 20)</td><td>400</td></tr></table>
+**The maximum value is 600.** It occurs at two corner points, so it occurs at **every point of the segment** joining (120, 0) and (60, 30). The LPP has infinitely many optimal solutions.
+@4 8|(i) If $y=e^{ax}\sin bx$, prove that $\dfrac{d^2y}{dx^2}-2a\dfrac{dy}{dx}+(a^2+b^2)y=0$. (ii) Differentiate $\tan^{-1}\left(\dfrac{\cos x}{1+\sin x}\right)$ with respect to $x$.
+**(i)** $\dfrac{dy}{dx}=ae^{ax}\sin bx+be^{ax}\cos bx=ay+be^{ax}\cos bx\quad$ (1)
+$\dfrac{d^2y}{dx^2}=a\dfrac{dy}{dx}+abe^{ax}\cos bx-b^2e^{ax}\sin bx$
+From (1), $be^{ax}\cos bx=\dfrac{dy}{dx}-ay$. So
+$\dfrac{d^2y}{dx^2}=a\dfrac{dy}{dx}+a\left(\dfrac{dy}{dx}-ay\right)-b^2y$
+**$\therefore\;\dfrac{d^2y}{dx^2}-2a\dfrac{dy}{dx}+(a^2+b^2)y=0$**
+**(ii)** $\dfrac{\cos x}{1+\sin x}=\dfrac{\sin\left(\frac\pi2-x\right)}{1+\cos\left(\frac\pi2-x\right)}=\tan\left(\dfrac\pi4-\dfrac x2\right)$
+$y=\dfrac\pi4-\dfrac x2$
+**$\dfrac{dy}{dx}=-\dfrac12$**
+@4 9|A window has the shape of a rectangle with a semicircle on top. Its perimeter is 30 m. Find its dimensions so that it lets in the maximum light.
+Let the radius of the semicircle be $r$ m. The rectangle has width $2r$ and height $h$.
+Perimeter: $2r+2h+\pi r=30\Rightarrow2h=30-(\pi+2)r$
+Area: $A=2rh+\dfrac12\pi r^2=30r-(\pi+2)r^2+\dfrac12\pi r^2=30r-2r^2-\dfrac12\pi r^2$
+$\dfrac{dA}{dr}=30-4r-\pi r=0\Rightarrow r=\dfrac{30}{\pi+4}$
+$\dfrac{d^2A}{dr^2}=-(4+\pi)<0$, so the area is maximum.
+$2h=(\pi+4)r-(\pi+2)r=2r\Rightarrow h=r$
+**Width $=\dfrac{60}{\pi+4}$ m, height of the rectangle $=\dfrac{30}{\pi+4}$ m, radius $=\dfrac{30}{\pi+4}$ m**
+@4 11|Prove that $\displaystyle\int_0^{2a}f(x)\,dx=\int_0^af(x)\,dx+\int_0^af(2a-x)\,dx$. Hence evaluate $\displaystyle\int_0^\pi\sin^3x\,dx$.
+**Proof:** $\displaystyle\int_0^{2a}f(x)\,dx=\int_0^af(x)\,dx+\int_a^{2a}f(x)\,dx$
+In the second integral put $x=2a-t$, so $dx=-dt$. When $x=a,\;t=a$. When $x=2a,\;t=0$.
+$\displaystyle\int_a^{2a}f(x)\,dx=-\int_a^0f(2a-t)\,dt=\int_0^af(2a-t)\,dt=\int_0^af(2a-x)\,dx$
+**So the result is proved.**
+**Evaluation:** here $2a=\pi$, and $\sin^3(\pi-x)=\sin^3x$. So $I=2\displaystyle\int_0^{\pi/2}\sin^3x\,dx$
+$=2\displaystyle\int_0^{\pi/2}(1-\cos^2x)\sin x\,dx=2\left[-\cos x+\dfrac{\cos^3x}3\right]_0^{\pi/2}=2\left(1-\dfrac13\right)$
+**$\dfrac43$**
+@4 12|Find the area common to the circle $x^2+y^2=16$ and the parabola $y^2=6x$.
+Substituting, $x^2+6x-16=0\Rightarrow(x-2)(x+8)=0\Rightarrow x=2$ ($x\ge0$)
+The region is symmetrical about the X axis.
+[[area:-4.5,5,-4.5,4.5#sqrt(min(6*x,16-x*x))@0:4;-sqrt(min(6*x,16-x*x))@0:4;sqrt(16-x*x)@-4:4;-sqrt(16-x*x)@-4:4;sqrt(6*x)@0:3.3;-sqrt(6*x)@0:3.3#0,4]]
+$A=2\left[\displaystyle\int_0^2\sqrt6\sqrt x\,dx+\int_2^4\sqrt{16-x^2}\,dx\right]$
+$\displaystyle\int_0^2\sqrt6\sqrt x\,dx=\sqrt6\cdot\dfrac23\cdot2\sqrt2=\dfrac{8\sqrt3}3$
+$\displaystyle\int_2^4\sqrt{16-x^2}\,dx=\left[\dfrac x2\sqrt{16-x^2}+8\sin^{-1}\dfrac x4\right]_2^4=4\pi-2\sqrt3-\dfrac{4\pi}3=\dfrac{8\pi}3-2\sqrt3$
+$A=2\left[\dfrac{8\sqrt3}3-2\sqrt3+\dfrac{8\pi}3\right]=2\left[\dfrac{2\sqrt3}3+\dfrac{8\pi}3\right]$
+**$\dfrac43(4\pi+\sqrt3)$ sq. units**
