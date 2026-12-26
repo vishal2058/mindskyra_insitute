@@ -11,7 +11,7 @@ import glob, json, os, re, sys
 import build_board as bb
 from build_board import E, ROOT, SITE, SRC, HERE, esc_q, body, katex, EXAM
 OUT = os.path.join(ROOT, '12th', 'mock-tests'); PDF = os.path.join(OUT, 'pdf'); os.makedirs(PDF, exist_ok=True)
-CHEM_EXAM = bb.SUBJECTS['chemistry']['exam']; MATH_EXAM = {'F26': 'Feb 2026', 'J25': 'Jul 2025', 'F25': 'Feb 2025', 'J24': 'Jul 2024', 'F24': 'Mar 2024', 'J23': 'Jul 2023', 'F23': 'Mar 2023'}
+CHEM_EXAM = bb.SUBJECTS['chemistry']['exam']; MATH_EXAM = {'F26': 'Feb 2026', 'J25': 'Jul 2025', 'F25': 'Feb 2025', 'J24': 'Jul 2024', 'F24': 'Mar 2024', 'J23': 'Jul 2023', 'F23': 'Mar 2023', 'M22': 'Mar 2022'}
 MATHS = ['Mathematical Logic', 'Matrices', 'Trigonometric Functions', 'Pair of Straight Lines', 'Vectors', 'Line and Plane', 'Linear Programming', 'Differentiation', 'Applications of Derivatives', 'Indefinite Integration', 'Definite Integration', 'Application of Definite Integration', 'Differential Equations', 'Probability Distributions', 'Binomial Distribution']
 WEIGHT = {'physics': [c[3] for c in bb.SUBJECTS['physics']['chapters']], 'chemistry': [6, 7, 6, 8, 7, 6, 8, 8, 7, 7, 6, 8, 5, 5, 4, 4]}
 SETS = 5
@@ -125,7 +125,7 @@ h1{font:800 19pt/1.2 'Outfit',sans-serif;text-align:center;margin:5mm 0 1mm}.st{
 .op{display:grid;grid-template-columns:1fr 1fr;gap:1mm 6mm;margin-top:1.2mm}.op.w4{grid-template-columns:repeat(4,auto);justify-content:space-between}.op.w1{grid-template-columns:1fr}
 .an{border-left:.7mm solid #d3c8f5;padding:0 0 0 4mm;margin:1.5mm 0 1mm;font-size:11pt}.an p{margin:0 0 1.6mm}.an ul{margin:0 0 1.6mm;padding-left:5mm}.an li{margin:0 0 .8mm}.sol .qq{break-inside:auto;margin-bottom:5mm}.sol .qx{font-weight:600}
 .yr{font-size:9pt;color:var(--c);font-weight:600;margin-top:.5mm}
-.an table{width:auto;min-width:60%;border-collapse:collapse;font-size:10pt;margin:1mm 0 2mm;break-inside:avoid}.an th,.an td{border:.25mm solid var(--line);padding:1.2mm 2.5mm;text-align:left;vertical-align:top}.an th{background:var(--bg2)}.an .tt td,.an .tt th{text-align:center}
+.an table{width:auto;min-width:60%;border-collapse:collapse;font-size:10pt;margin:1mm 0 2mm;break-inside:avoid}.an th,.an td{border:.25mm solid var(--line);padding:1.2mm 2.5mm;text-align:left;vertical-align:top}.an th{background:var(--bg2)}.an .tt td,.an .tt th{text-align:center;white-space:normal}
 .bq-tw,.bq-rx,.an .katex-display{overflow:visible}.an .katex-display{margin:1.5mm 0;text-align:left}.an .katex-display>.katex{text-align:left}.katex{font-size:1.06em}
 .bq-fig,.bq-rx{break-inside:avoid;margin:1mm 0 2mm}.bq-fig svg{max-width:88mm!important}.bq-rx svg{max-width:100%}.bq-fig figcaption{font-size:9pt}
 .end{text-align:center;font-weight:700;margin:7mm 0 3mm}.nt{font-size:9pt;color:var(--muted);line-height:1.5;border-top:.3mm solid var(--line);padding-top:2.5mm}
@@ -216,7 +216,7 @@ def hub(files):
 <p>15 full mock papers for the Maharashtra HSC board exam, 5 for each subject, with solutions. They follow the board pattern and focus on questions the board has repeated. Free PDF download, no login.</p>
 <div class="jump"><a href="#physics">Physics</a><a href="#chemistry">Chemistry</a><a href="#maths">Mathematics</a></div></div></section>
 <div class="wrap">{secs}
-<section class="bq-sec"><h2>How to use these papers</h2><ol class="how"><li>Print a paper, or keep it open on another screen. Sit for the full 3 hours without breaks.</li><li>Use the choice in Sections B, C and D as you will in the exam.</li><li>Check your answers with the solutions PDF, and mark each step.</li><li>Revise weak chapters from <a href="/12th/physics/">Physics</a> and <a href="/12th/chemistry/">Chemistry</a> board questions, then try the next set.</li></ol></section>
+<section class="bq-sec"><h2>How to use these papers</h2><ol class="how"><li>Print a paper, or keep it open on another screen. Sit for the full 3 hours without breaks.</li><li>Use the choice in Sections B, C and D as you will in the exam.</li><li>Check your answers with the solutions PDF, and mark each step.</li><li>Revise weak chapters from <a href="/12th/physics/">Physics</a>, <a href="/12th/chemistry/">Chemistry</a> and <a href="/12th/maths/">Maths</a> board questions, then try the next set.</li></ol></section>
 <p class="bq-note">These are MindSkyra practice papers, not official board papers. “Expected” is based on the pattern and repeated questions of the 2022 to 2026 HSC papers. It does not mean that these questions will come in the 2027 exam. The multiple choice questions come from MindSkyra’s reviewed MHT-CET question bank. Found a mistake? <a href="https://wa.me/917058623898">Tell us on WhatsApp</a>.</p></div></main>'''
     t = 'HSC Class 12 Expected Question Papers 2027 PDF with Solutions: Physics, Chemistry, Maths | MindSkyra'
     d = 'Download 15 free expected question papers for Maharashtra HSC Class 12 board exam 2027: 5 each for Physics, Chemistry and Maths, with step-by-step solutions in PDF. No login.'

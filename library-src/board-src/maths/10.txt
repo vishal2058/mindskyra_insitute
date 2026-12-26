@@ -1,0 +1,153 @@
+@1 2|M22|If $\displaystyle\int\frac{dx}{4x^2-1}=A\log\left(\frac{2x-1}{2x+1}\right)+c$, find $A$.
+$\displaystyle\int\frac{dx}{(2x)^2-1^2}=\frac12\cdot\frac1{2(1)}\log\left(\frac{2x-1}{2x+1}\right)+c$
+**$A=\dfrac14$**
+
+@1 2|F23|Evaluate $\displaystyle\int\cos^3x\,dx$.
+$\cos3x=4\cos^3x-3\cos x\Rightarrow\cos^3x=\dfrac{\cos3x+3\cos x}4$
+**$\dfrac1{12}\sin3x+\dfrac34\sin x+c$**
+
+@1 2|F25|Evaluate $\displaystyle\int x^x(1+\log x)\,dx$.
+Put $x^x=t$. Then $x^x(1+\log x)\,dx=dt$.
+**$x^x+c$**
+
+@1 1|F26|Evaluate $\displaystyle\int\frac{2x}{1+x^2}\,dx$.
+**$\log(1+x^2)+c$**
+
+@1 1|J25|Evaluate $\displaystyle\int\frac1{\sqrt x}\,dx$.
+**$2\sqrt x+c$**
+
+@1 1|F23|Evaluate $\displaystyle\int\cot x\,dx$.
+**$\log|\sin x|+c$**
+
+@1 1|F24|Evaluate $\displaystyle\int\frac1{x^2+25}\,dx$.
+**$\dfrac15\tan^{-1}\left(\dfrac x5\right)+c$**
+
+@1 1|M22|If $f'(x)=x^{-1}$, find $f(x)$.
+**$f(x)=\log|x|+c$**
+
+@1 1|J23|Evaluate $\displaystyle\int\frac1{x\sqrt{\log x}}\,dx$.
+Put $\log x=t$, so $\dfrac{dx}x=dt$ and $\displaystyle\int t^{-1/2}dt=2\sqrt t$.
+**$2\sqrt{\log x}+c$**
+
+@1 1|J24|Evaluate $\displaystyle\int\frac{5^x}{3^x}\,dx$.
+$=\displaystyle\int\left(\frac53\right)^xdx=$ **$\dfrac{\left(\frac53\right)^x}{\log\left(\frac53\right)}+c$**
+
+@2 2|F25|Evaluate $\displaystyle\int x^9\sec^2(x^{10})\,dx$.
+Put $x^{10}=t$, so $x^9dx=\dfrac{dt}{10}$. $\;I=\dfrac1{10}\displaystyle\int\sec^2t\,dt$
+**$\dfrac{1}{10}\tan(x^{10})+c$**
+
+@2 2|F24|Evaluate $\displaystyle\int\log x\,dx$.
+Integrating by parts with $u=\log x$, $v=1$: $=x\log x-\displaystyle\int x\cdot\frac1x\,dx$
+**$x\log x-x+c$**
+
+@2 2|F25|Evaluate $\displaystyle\int\frac1{25-9x^2}\,dx$.
+$=\dfrac19\displaystyle\int\frac{dx}{\left(\frac53\right)^2-x^2}=\frac19\cdot\frac1{2\cdot\frac53}\log\left|\frac{\frac53+x}{\frac53-x}\right|+c$
+**$\dfrac1{30}\log\left|\dfrac{5+3x}{5-3x}\right|+c$**
+
+@2 2|J24|Evaluate $\displaystyle\int\frac{e^x(1+x)}{\sin^2(xe^x)}\,dx$.
+Put $xe^x=t$, so $e^x(1+x)dx=dt$. $I=\displaystyle\int\text{cosec}^2t\,dt$
+**$-\cot(xe^x)+c$**
+
+@2 2|F26|Evaluate $\displaystyle\int\sqrt{1+\sin2x}\,dx$, where $\sin x+\cos x>0$.
+$=\displaystyle\int\sqrt{(\sin x+\cos x)^2}\,dx=\int(\sin x+\cos x)\,dx$
+**$\sin x-\cos x+c$**
+
+@2 2|J23|Evaluate $\displaystyle\int\frac{3^x-4^x}{5^x}\,dx$.
+$=\displaystyle\int\left[\left(\frac35\right)^x-\left(\frac45\right)^x\right]dx$
+**$\dfrac{\left(\frac35\right)^x}{\log\frac35}-\dfrac{\left(\frac45\right)^x}{\log\frac45}+c$**
+
+@2 2|J25|Evaluate $\displaystyle\int\frac{dx}{x+x^{-10}}$.
+Multiply the numerator and denominator by $x^{10}$: $I=\displaystyle\int\frac{x^{10}}{x^{11}+1}dx$
+Put $x^{11}+1=t$, so $x^{10}dx=\dfrac{dt}{11}$.
+**$\dfrac1{11}\log|x^{11}+1|+c$**
+
+@3 3|F24|Prove that $\displaystyle\int\frac{dx}{a^2-x^2}=\frac1{2a}\log\left|\frac{a+x}{a-x}\right|+c$.
+$\dfrac1{a^2-x^2}=\dfrac1{(a-x)(a+x)}=\dfrac1{2a}\left[\dfrac1{a+x}+\dfrac1{a-x}\right]$
+$\displaystyle\int\frac{dx}{a^2-x^2}=\frac1{2a}\Big[\log|a+x|-\log|a-x|\Big]+c$
+$=\dfrac1{2a}\log\left|\dfrac{a+x}{a-x}\right|+c$. Hence proved.
+
+@3 4|J25|Prove that $\displaystyle\int\sqrt{a^2-x^2}\,dx=\frac x2\sqrt{a^2-x^2}+\frac{a^2}2\sin^{-1}\left(\frac xa\right)+c$.
+Let $I=\displaystyle\int\sqrt{a^2-x^2}\cdot1\,dx$. Integrating by parts,
+$I=x\sqrt{a^2-x^2}-\displaystyle\int x\cdot\frac{-x}{\sqrt{a^2-x^2}}dx=x\sqrt{a^2-x^2}+\int\frac{x^2}{\sqrt{a^2-x^2}}dx$
+$=x\sqrt{a^2-x^2}+\displaystyle\int\frac{a^2-(a^2-x^2)}{\sqrt{a^2-x^2}}dx$
+$=x\sqrt{a^2-x^2}+a^2\sin^{-1}\dfrac xa-I$
+$2I=x\sqrt{a^2-x^2}+a^2\sin^{-1}\dfrac xa+c_1$
+$$\therefore\;I=\frac x2\sqrt{a^2-x^2}+\frac{a^2}2\sin^{-1}\left(\frac xa\right)+c$$
+
+@3 4|M22|Prove that $\displaystyle\int uv\,dx=u\int v\,dx-\int\left(\frac{du}{dx}\int v\,dx\right)dx$. Hence evaluate $\displaystyle\int\log x\,dx$.
+**Proof:** let $\displaystyle\int v\,dx=w$, so $\dfrac{dw}{dx}=v$.
+$\dfrac d{dx}(uw)=u\dfrac{dw}{dx}+w\dfrac{du}{dx}=uv+w\dfrac{du}{dx}$
+Integrating, $uw=\displaystyle\int uv\,dx+\int w\frac{du}{dx}\,dx$
+$\therefore\;\displaystyle\int uv\,dx=u\int v\,dx-\int\left(\frac{du}{dx}\int v\,dx\right)dx$
+**Evaluation:** take $u=\log x$ and $v=1$.
+$\displaystyle\int\log x\cdot1\,dx=\log x\cdot x-\int\frac1x\cdot x\,dx$
+**$x\log x-x+c$**
+
+@3 4|J23|Prove that $\displaystyle\int\frac{dx}{x^2-a^2}=\frac1{2a}\log\left|\frac{x-a}{x+a}\right|+c$. Hence evaluate $\displaystyle\int\frac{dx}{x^2-3}$.
+**Proof:** $\dfrac1{x^2-a^2}=\dfrac1{(x-a)(x+a)}=\dfrac1{2a}\left[\dfrac1{x-a}-\dfrac1{x+a}\right]$
+Integrating, $\displaystyle\int\frac{dx}{x^2-a^2}=\frac1{2a}\big[\log|x-a|-\log|x+a|\big]+c=\frac1{2a}\log\left|\frac{x-a}{x+a}\right|+c$
+**Evaluation:** put $a=\sqrt3$.
+**$\dfrac1{2\sqrt3}\log\left|\dfrac{x-\sqrt3}{x+\sqrt3}\right|+c$**
+
+@4 3|F26|Evaluate $\displaystyle\int\frac{\sin x}{\sin3x}\,dx$.
+$=\displaystyle\int\frac{\sin x}{3\sin x-4\sin^3x}dx=\int\frac{dx}{3-4\sin^2x}$
+Dividing by $\cos^2x$ and putting $\tan x=t$: $\displaystyle\int\frac{\sec^2x\,dx}{3(1+\tan^2x)-4\tan^2x}=\int\frac{dt}{(\sqrt3)^2-t^2}$
+**$\dfrac1{2\sqrt3}\log\left|\dfrac{\sqrt3+\tan x}{\sqrt3-\tan x}\right|+c$**
+
+@4 3|J24,J25|Evaluate $\displaystyle\int\frac{\sin(x+a)}{\cos(x-b)}\,dx$.
+Write $x+a=(x-b)+(a+b)$.
+$I=\displaystyle\int\frac{\sin(x-b)\cos(a+b)+\cos(x-b)\sin(a+b)}{\cos(x-b)}dx$
+$=\cos(a+b)\displaystyle\int\tan(x-b)\,dx+\sin(a+b)\int dx$
+**$\cos(a+b)\log|\sec(x-b)|+x\sin(a+b)+c$**
+
+@4 3|F23|Evaluate $\displaystyle\int x\tan^{-1}x\,dx$.
+By parts with $u=\tan^{-1}x$: $I=\dfrac{x^2}2\tan^{-1}x-\dfrac12\displaystyle\int\frac{x^2}{1+x^2}dx$
+$=\dfrac{x^2}2\tan^{-1}x-\dfrac12\displaystyle\int\left(1-\frac1{1+x^2}\right)dx$
+**$\dfrac{x^2}2\tan^{-1}x-\dfrac x2+\dfrac12\tan^{-1}x+c$**
+
+@4 3|J23|Evaluate $\displaystyle\int\frac{e^x}{1+e^{-x}}\,dx$.
+$=\displaystyle\int\frac{e^x\cdot e^x}{e^x+1}dx$. Put $e^x=t$: $\displaystyle\int\frac t{t+1}dt=\int\left(1-\frac1{t+1}\right)dt=t-\log|t+1|+c$
+**$e^x-\log(e^x+1)+c$**
+
+@4 3|M22|Evaluate $\displaystyle\int\frac{dx}{2+\cos x-\sin x}$.
+Put $\tan\dfrac x2=t$: $dx=\dfrac{2\,dt}{1+t^2},\;\cos x=\dfrac{1-t^2}{1+t^2},\;\sin x=\dfrac{2t}{1+t^2}$
+$I=\displaystyle\int\frac{2\,dt}{2(1+t^2)+1-t^2-2t}=\int\frac{2\,dt}{t^2-2t+3}=2\int\frac{dt}{(t-1)^2+(\sqrt2)^2}$
+$=\dfrac2{\sqrt2}\tan^{-1}\left(\dfrac{t-1}{\sqrt2}\right)+c$
+**$\sqrt2\tan^{-1}\left(\dfrac{\tan\frac x2-1}{\sqrt2}\right)+c$**
+
+@4 3||Evaluate $\displaystyle\int\sec^3x\,dx$.
+$I=\displaystyle\int\sec x\cdot\sec^2x\,dx=\sec x\tan x-\int\sec x\tan^2x\,dx$
+$=\sec x\tan x-\displaystyle\int\sec^3x\,dx+\int\sec x\,dx$
+$2I=\sec x\tan x+\log|\sec x+\tan x|+c_1$
+**$I=\dfrac12\sec x\tan x+\dfrac12\log|\sec x+\tan x|+c$**
+
+@4 4|F26|Evaluate $\displaystyle\int\frac{3x^2+4x-5}{(x^2-1)(x+2)}\,dx$.
+Let $\dfrac{3x^2+4x-5}{(x-1)(x+1)(x+2)}=\dfrac A{x-1}+\dfrac B{x+1}+\dfrac C{x+2}$
+$x=1$: $2=A(2)(3)\Rightarrow A=\dfrac13$
+$x=-1$: $-6=B(-2)(1)\Rightarrow B=3$
+$x=-2$: $-1=C(-3)(-1)\Rightarrow C=-\dfrac13$
+**$\dfrac13\log|x-1|+3\log|x+1|-\dfrac13\log|x+2|+c$**
+
+@4 4|F24|Evaluate $\displaystyle\int\frac{5e^x}{(e^x+1)(e^{2x}+9)}\,dx$.
+Put $e^x=t$: $I=\displaystyle\int\frac{5\,dt}{(t+1)(t^2+9)}$. Let $\dfrac5{(t+1)(t^2+9)}=\dfrac A{t+1}+\dfrac{Bt+C}{t^2+9}$.
+$5=A(t^2+9)+(Bt+C)(t+1)$. $t=-1$: $A=\dfrac12$. Comparing $t^2$: $B=-\dfrac12$. Constant: $5=9A+C\Rightarrow C=\dfrac12$.
+$I=\dfrac12\log|t+1|-\dfrac14\log(t^2+9)+\dfrac12\cdot\dfrac13\tan^{-1}\dfrac t3+c$
+**$\dfrac12\log(e^x+1)-\dfrac14\log(e^{2x}+9)+\dfrac16\tan^{-1}\left(\dfrac{e^x}3\right)+c$**
+
+@4 4|F23|Evaluate $\displaystyle\int\frac{2x^2-3}{(x^2-5)(x^2+4)}\,dx$.
+Put $x^2=t$ only for partial fractions: $\dfrac{2t-3}{(t-5)(t+4)}=\dfrac A{t-5}+\dfrac B{t+4}$
+$t=5$: $7=9A\Rightarrow A=\dfrac79$. $\quad t=-4$: $-11=-9B\Rightarrow B=\dfrac{11}9$
+$I=\dfrac79\displaystyle\int\frac{dx}{x^2-(\sqrt5)^2}+\frac{11}9\int\frac{dx}{x^2+2^2}$
+**$\dfrac7{18\sqrt5}\log\left|\dfrac{x-\sqrt5}{x+\sqrt5}\right|+\dfrac{11}{18}\tan^{-1}\left(\dfrac x2\right)+c$**
+
+@4 4|J24|Evaluate $\displaystyle\int x^2\sin3x\,dx$.
+Integrating by parts, $I=x^2\left(-\dfrac{\cos3x}3\right)+\dfrac23\displaystyle\int x\cos3x\,dx$
+$\displaystyle\int x\cos3x\,dx=\frac{x\sin3x}3-\frac13\int\sin3x\,dx=\frac{x\sin3x}3+\frac{\cos3x}9$
+**$-\dfrac{x^2\cos3x}3+\dfrac{2x\sin3x}9+\dfrac{2\cos3x}{27}+c$**
+
+@4 4|F25|Evaluate $\displaystyle\int e^{\sin^{-1}x}\left[\frac{x+\sqrt{1-x^2}}{\sqrt{1-x^2}}\right]dx$.
+Put $\sin^{-1}x=t$. Then $x=\sin t,\;\sqrt{1-x^2}=\cos t$ and $\dfrac{dx}{\sqrt{1-x^2}}=dt$.
+$I=\displaystyle\int e^t(\sin t+\cos t)\,dt$
+This is $\displaystyle\int e^t[f(t)+f'(t)]\,dt=e^tf(t)+c$ with $f(t)=\sin t$.
+$I=e^t\sin t+c$
+**$x\,e^{\sin^{-1}x}+c$**

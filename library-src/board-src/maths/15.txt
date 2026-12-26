@@ -1,0 +1,78 @@
+@1 2|F24,F25|The mean of a binomial distribution is 18 and its variance is 12. Find $n$.
+$q=\dfrac{npq}{np}=\dfrac{12}{18}=\dfrac23,\;p=\dfrac13$. $\;n=\dfrac{18}{1/3}$
+**54**
+
+@1 2|F23|The p.m.f. of X is $P(x)={}^4C_x\left(\dfrac59\right)^x\left(\dfrac49\right)^{4-x}$, $x=0,1,2,3,4$. Find E(X).
+$X\sim B\left(4,\dfrac59\right)$ and $E(X)=np=4\times\dfrac59$
+**$\dfrac{20}9$**
+
+@1 2|J24|If $X\sim B(10,\,0.4)$, find E(X) and Var(X).
+$E(X)=np=10\times0.4,\quad\text{Var}(X)=npq=10\times0.4\times0.6$
+**4 and 2.4**
+
+@2 2|F26|Given $X\sim B(n,p)$ with $n=10$ and $E(X)=8$, find Var(X).
+$np=8\Rightarrow p=0.8,\;q=0.2$. Var(X) $=npq=8\times0.2$
+**1.6**
+
+@2 2|J25,M22|Let $X\sim B(n,p)$ with $E(X)=6$ and Var(X) $=4.2$. Find $n$ and $p$.
+$q=\dfrac{npq}{np}=\dfrac{4.2}6=0.7$, so $p=0.3$ and $n=\dfrac6{0.3}$
+**$n=20,\;p=0.3$**
+
+@2 2|J23|Let $X\sim B(n,p)$. If $p=0.6$ and $E(X)=6$, find $n$ and Var(X).
+$n=\dfrac6{0.6}=10$ and Var(X) $=npq=6\times0.4$
+**$n=10$, Var(X) $=2.4$**
+
+@2 2||State the conditions for Bernoulli trials.
+- Each trial has only two outcomes: success and failure.
+- The number of trials is finite.
+- The trials are independent.
+- The probability of success is the same in every trial.
+
+@4 3|F26|A pair of dice is thrown 4 times. If getting a doublet is a success, find the probability of two successes.
+$p=\dfrac6{36}=\dfrac16,\;q=\dfrac56,\;n=4$
+$P(X=2)={}^4C_2\left(\dfrac16\right)^2\left(\dfrac56\right)^2=6\times\dfrac{25}{1296}$
+**$\dfrac{25}{216}$**
+
+@4 3|F24|A die is thrown 6 times. If getting an odd number is a success, find the probability of exactly 5 successes.
+$p=\dfrac12,\;q=\dfrac12,\;n=6$
+$P(X=5)={}^6C_5\left(\dfrac12\right)^5\left(\dfrac12\right)=\dfrac6{64}$
+**$\dfrac3{32}$**
+
+@4 3|J23|10% of the eggs in a large lot are defective. Ten eggs are drawn at random with replacement. Find the probability of getting at least one defective egg.
+$n=10,\;p=\dfrac1{10},\;q=\dfrac9{10}$
+$P(X\ge1)=1-P(X=0)=1-{}^{10}C_0\left(\dfrac9{10}\right)^{10}$
+**$1-\left(\dfrac9{10}\right)^{10}$** (about 0.651)
+
+@4 3|F25|Five cards are drawn successively with replacement from a pack of 52 cards. Find the probability that (i) all five are spades and (ii) none is a spade.
+$n=5,\;p=\dfrac14,\;q=\dfrac34$
+**(i)** $P(X=5)=\left(\dfrac14\right)^5=$ **$\dfrac1{1024}$**
+**(ii)** $P(X=0)=\left(\dfrac34\right)^5=$ **$\dfrac{243}{1024}$**
+
+@4 3|J24|If $X\sim B(10,\,0.2)$, find (i) P(X = 1) and (ii) P(X ≥ 1).
+**(i)** ${}^{10}C_1(0.2)(0.8)^9=2(0.8)^9\approx$ **0.2684**
+**(ii)** $1-P(X=0)=1-(0.8)^{10}\approx$ **0.8926**
+
+@4 3|F23|A die is thrown 6 times. If getting an odd number is a success, find the probability of at least 5 successes.
+$n=6,\;p=q=\dfrac12$
+$P(X\ge5)=P(5)+P(6)=\left({}^6C_5+{}^6C_6\right)\left(\dfrac12\right)^6=\dfrac{6+1}{64}$
+**$\dfrac7{64}$**
+
+@4 3|M22|A fair coin is tossed 10 times. Find the probability of getting at most six heads.
+$n=10,\;p=q=\dfrac12$. Use $P(X\le6)=1-P(X\ge7)$.
+$P(X\ge7)=\dfrac{{}^{10}C_7+{}^{10}C_8+{}^{10}C_9+{}^{10}C_{10}}{2^{10}}=\dfrac{120+45+10+1}{1024}=\dfrac{176}{1024}=\dfrac{11}{64}$
+**$\dfrac{53}{64}$**
+
+@4 3|J25|A multiple choice examination has 5 questions with three options each. Find the probability that a student gets exactly four correct answers just by guessing.
+$n=5,\;p=\dfrac13,\;q=\dfrac23$
+$P(X=4)={}^5C_4\left(\dfrac13\right)^4\left(\dfrac23\right)=5\times\dfrac2{243}$
+**$\dfrac{10}{243}$**
+
+@4 3||The probability that a bulb produced by a factory will fuse within 200 days is 0.2. Find the probability that out of 4 bulbs (i) none and (ii) at least one will fuse within 200 days.
+$n=4,\;p=0.2,\;q=0.8$
+(i) $P(0)=(0.8)^4=0.4096$
+(ii) $P(X\ge1)=1-0.4096=0.5904$
+**(i) 0.4096, (ii) 0.5904**
+
+@4 3||The mean of a binomial distribution is 4 and its variance is 3. Find $P(X=0)$ in terms of powers.
+$q=\dfrac34,\;p=\dfrac14,\;n=\dfrac4{1/4}=16$
+**$P(X=0)=\left(\dfrac34\right)^{16}$**

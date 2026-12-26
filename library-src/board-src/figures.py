@@ -274,3 +274,38 @@ def lpp(a):
         lab = f'({g(x)}, {g(y)})'; s += dot(round(X(x), 1), round(Y(y), 1)) + (T(round(X(x), 1), 20+W+17, lab, c='sm') if y == 0 else T(round(X(x)+8, 1), round(Y(y)-6, 1), lab, 'start', 'sm'))
     return small(330, 20+W+26, s + T(40+W+22, 24+W, 'X') + T(28, 14, 'Y'), 'Graph of the feasible region')
 CALL.update(tt=tt, lpp=lpp)
+
+def ckt(a):
+    """switching circuit:  branches in parallel, switches in series:  S₁′,S₂;S₁,S₃′"""
+    br = [b.split(',') for b in a.split(';')]; n = max(map(len, br)); w = 70 + 92*n; x0, x1 = 34, 34 + 24 + 92*n; H = 50*len(br); s = ''
+    for i, b in enumerate(br):
+        y = 34 + 50*i; step = (x1 - x0)/len(b); x = x0
+        for k, sw in enumerate(b):
+            c = x0 + step*(k + .5); s += L(round(x, 1), y, round(c-16, 1), y) + dot(round(c-16, 1), y) + L(round(c-16, 1), y, round(c+13, 1), y-13) + dot(round(c+16, 1), y) + T(round(c, 1), y-17, sw); x = c + 16
+        s += L(round(x, 1), y, x1, y)
+    s += L(x0, 34, x0, 34 + 50*(len(br)-1)) + L(x1, 34, x1, 34 + 50*(len(br)-1)); m = 34 + 25*(len(br)-1); b = 34 + H + 6
+    s += L(x0, m, 14, m) + L(14, m, 14, b) + L(x1, m, x1+20, m) + L(x1+20, m, x1+20, b); c = (14 + x1 + 20)/2; lx, bx = round(c-34, 1), round(c+34, 1)
+    s += L(14, b, lx-10, b) + f'<circle class="l" cx="{lx}" cy="{b}" r="10" style="fill:none;stroke:currentColor;stroke-width:1.6"/>' + L(lx-7, b-7, lx+7, b+7) + L(lx-7, b+7, lx+7, b-7) + T(lx, b+27, 'Lamp L', c='sm') + L(lx+10, b, bx-4, b) + L(bx-4, b-11, bx-4, b+11) + L(bx+4, b-6, bx+4, b+6, 'b') + T(bx, b+27, 'Battery', c='sm') + L(bx+4, b, x1+20, b)
+    return small(round(x1 + 34), round(b + 36), s, 'Switching circuit')
+def area(a):
+    """shaded region:  xmin,xmax,ymin,ymax # top ; bottom ; extra curves (x* = vertical line) # from,to"""
+    import math
+    R_, cs, lim = a.split('#'); x0, x1, y0, y1 = map(float, R_.split(',')); p, q = (float(eval(v)) for v in lim.split(',')); u = min(230/(x1-x0), 210/(y1-y0)); W, H = u*(x1-x0), u*(y1-y0)
+    X = lambda x: 14 + u*(x-x0); Y = lambda y: 14 + H - u*(y-y0); env = dict(sqrt=lambda v: math.sqrt(max(v, 0)), x=0)
+    f = lambda e, x: eval(e.split('@')[0], {}, {**env, 'x': x}); cs = cs.split(';'); N = 80; pts = [p + (q-p)*i/N for i in range(N+1)]
+    d = [(X(x), Y(f(cs[0], x))) for x in pts] + [(X(x), Y(f(cs[1], x))) for x in reversed(pts)]
+    s = '<path class="t" d="M' + 'L'.join(f'{i:.1f} {j:.1f}' for i, j in d) + 'z"/>' + L(round(X(x0), 1), round(Y(0), 1), round(X(x1)+6, 1), round(Y(0), 1), '', 1) + L(round(X(0), 1), round(Y(y0), 1), round(X(0), 1), round(Y(y1)-4, 1), '', 1)
+    for e in cs:
+        if e == '0': continue
+        if e.startswith('x*='): v = float(e[3:]); s += L(round(X(v), 1), round(Y(y0), 1), round(X(v), 1), round(Y(y1), 1), 'c'); continue
+        dom = None
+        if '@' in e: e, dom = e.split('@'); dom = tuple(map(float, dom.split(':')))
+        l, r = dom or (x0, x1); seg = []; run = []
+        for i in range(161):
+            x = l + (r-l)*i/160; y = f(e, x)
+            if y0 <= y <= y1: run.append((X(x), Y(y)))
+            elif run: seg.append(run); run = []
+        for g in seg + [run]:
+            if len(g) > 1: s += '<path style="fill:none;stroke:currentColor;stroke-width:2" d="M' + 'L'.join(f'{i:.1f} {j:.1f}' for i, j in g) + '"/>'
+    return small(round(W + 44), round(H + 34), s + T(round(X(x1)+16, 1), round(Y(0)+5, 1), 'X') + T(round(X(0)-10, 1), 16, 'Y') + T(round(X(0)-8, 1), round(Y(0)+15, 1), 'O', c='sm'), 'Sketch of the shaded region')
+CALL.update(ckt=ckt, area=area)
