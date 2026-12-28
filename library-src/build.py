@@ -12,7 +12,8 @@ HOW TO ADD A NEW CHAPTER
   1. Write the notes as HTML in library-src/chapters/<name>.html (copy the gravitation file as a template).
   2. In library.json, on that chapter add: "file", "description", "keywords", "toc", "formulas", "dpp", "important".
   3. Run:  python3 library-src/build.py      (also refreshes sitemap.xml)
-  4. Commit & push — Vercel publishes automatically.
+  4. Run:  python3 library-src/board-src/build_mocks.py --hub  and  python3 library-src/seo.py   (sitemap and the pages without a builder)
+  5. Commit & push — Vercel publishes automatically.
 """
 import json, html, os, re, datetime
 from urllib.parse import quote
@@ -26,14 +27,15 @@ TODAY = datetime.date.today().isoformat()
 HIDDEN_CLASSES = {'ssc-class-10'}
 WA = '917058623898'
 E = html.escape
+fit = lambda n, *o: next((x for x in o if len(x) <= n), o[-1])   # the first wording that Google shows in full
 
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
          '<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">')
 FAVICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1450'/%3E"
            "%3Cpath d='M12 48 L24 16 L32 34 L40 16 L52 48 L44 48 L39 33 L32 48 L25 33 L20 48 Z' fill='%237c3aed'/%3E%3C/svg%3E")
 LOGO = '<img src="/assets/logo-mark-160.png" alt="MindSkyra Institute logo" width="44" height="44">'
-ORG = {"@type": "EducationalOrganization", "name": "MindSkyra Institute", "url": SITE + "/", "logo": SITE + "/assets/logo.png",
-       "address": {"@type": "PostalAddress", "addressLocality": "Uttam Nagar, Pune", "addressRegion": "Maharashtra", "addressCountry": "IN"}}
+ORG = {"@type": "EducationalOrganization", "@id": SITE + "/#org", "name": "MindSkyra Institute", "url": SITE + "/", "logo": SITE + "/assets/logo.png",
+       "address": {"@type": "PostalAddress", "addressLocality": "Uttam Nagar, Pune", "addressRegion": "Maharashtra", "postalCode": "411023", "addressCountry": "IN"}, "telephone": "+91-7058623898"}
 
 
 def page(title, desc, keywords, canonical, body, schemas, og_type='website', og_img=None, extra_head='', body_class=''):
@@ -65,7 +67,7 @@ def page(title, desc, keywords, canonical, body, schemas, og_type='website', og_
 <body class="{body_class}">
 <header class="top"><div class="wrap">
   <a class="lg" href="/">{LOGO}<span><b>MindSkyra</b><small>FREE LIBRARY</small></span></a>
-  <nav class="tn"><a href="/">Home</a><a href="/free-library.html">Free Library</a><a class="tn-c" href="/free-library/hsc-class-12-pcm.html">Class 12</a><a class="tn-c" href="/free-library/hsc-class-11-pcm.html">Class 11</a><button class="theme-t" type="button" onclick="toggleTheme()" aria-label="Switch between dark and light mode" title="Dark / light mode"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8 6 18M18 6l1.8-1.8"/></svg></button><a class="cta" href="/login.html?role=student">Student Login</a></nav>
+  <nav class="tn"><a href="/">Home</a><a href="/free-library.html">Free Library</a><a class="tn-c" href="/12th/">Board Hacks</a><a class="tn-c" href="/free-library/hsc-class-12-pcm.html">Class 12</a><a class="tn-c" href="/free-library/hsc-class-11-pcm.html">Class 11</a><button class="theme-t" type="button" onclick="toggleTheme()" aria-label="Switch between dark and light mode" title="Dark / light mode"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8 6 18M18 6l1.8-1.8"/></svg></button><a class="cta" href="/login.html?role=student">Student Login</a></nav>
 </div></header>
 <!-- print-only branding (shows in the downloaded PDF) -->
 <div class="pr-head" aria-hidden="true">{LOGO}<div><b>MindSkyra Institute</b><span>Learn · Practice · Excel — Free Library</span></div>
@@ -74,8 +76,8 @@ def page(title, desc, keywords, canonical, body, schemas, og_type='website', og_
 {body}
 <div class="pr-foot" aria-hidden="true"><b>MindSkyra Institute</b> · Uttam Nagar, Pune · {SITE.replace("https://", "")} · WhatsApp +91 70586 23898<br>Free notes, DPPs &amp; important questions for every chapter — visit our Free Library.</div>
 <footer><div class="wrap fgrid2">
-<div><b class="fh">MindSkyra Institute</b><p>Coaching classes for Class 7–12 (SSC, CBSE, HSC Science) with MHT-CET, JEE &amp; NEET preparation — Uttam Nagar, Pune, and online across India.</p></div>
-<div><b class="fh">Free Library</b><a href="/free-library/hsc-class-12-pcm.html">Class 12 Science (PCM)</a><a href="/free-library/hsc-class-11-pcm.html">Class 11 Science (PCM)</a><a href="/free-library.html">All classes</a></div>
+<div><b class="fh">MindSkyra Institute</b><p>Coaching classes for Class 7–12 (SSC, CBSE, HSC Science) with MHT-CET, JEE &amp; NEET preparation in Uttam Nagar, Pune, and online across Maharashtra and India.</p><a href="/coaching-classes-uttam-nagar-pune.html">Coaching classes in Uttam Nagar, Pune</a><a href="/best-coaching-institute-maharashtra.html">Choosing a coaching institute in Maharashtra</a></div>
+<div><b class="fh">Free Library</b><a href="/12th/">Class 12 Board Hacks</a><a href="/free-library/hsc-class-12-pcm.html">Class 12 Science (PCM)</a><a href="/free-library/hsc-class-11-pcm.html">Class 11 Science (PCM)</a><a href="/free-library.html">All classes</a></div>
 <div><b class="fh">Free mock tests</b><a href="/mhtcet/">MHT-CET Mock Tests</a><a href="/jee-main/">JEE Main Mock Tests</a><a href="/neet/">NEET Mock Test</a><a href="/tests/">All free tests</a></div>
 <div><b class="fh">Exam guides</b><a href="/mhtcet.html">MHT-CET Guide</a><a href="/jee.html">JEE Main Guide</a><a href="/#contact">Book a free demo</a><a href="https://wa.me/{WA}">WhatsApp us</a></div>
 </div><div class="wrap fcopy">© {datetime.date.today().year} MindSkyra Institute, Uttam Nagar, Pune · Free MHT-CET PYQs, notes &amp; formulas for Maharashtra Board students</div></footer>
@@ -230,7 +232,10 @@ def build_practice(c, s, ch, ready, idx):
     asked_chip = f'<span>{asked} exam appearances covered</span>' if asked > total and data.get('pyqs') is None else ''
     items = [('Home', SITE + '/'), ('Free Library', SITE + '/free-library.html'), (c['name'], SITE + f'/free-library/{c["slug"]}.html'),
              (f'{s["short"]} · Ch {ch["n"]} {ch["title"]}', url)]
-    title = f'{ch["title"]} MHT-CET PYQs with Solutions, Formulas & Topic-wise MCQs | {lvl} {s["short"]} Ch {ch["n"]} | MindSkyra'
+    _sub = 'Maths' if s['short'].startswith('Math') else s['short']
+    title = fit(65, f'{ch["title"]} MHT-CET PYQs with Solutions | {lvl} {_sub}', f'{ch["title"]} MHT-CET PYQs with Solutions, {lvl}', f'{ch["title"]} MHT-CET PYQs, {lvl}', f'{ch["title"]} MHT-CET PYQs')
+    _d = f'{n_pyq} {ch["title"]} MHT-CET PYQs with step-by-step solutions and formulas.'
+    seo_desc = fit(160, f'{_d} Maharashtra Board {lvl} {_sub}, chapter {ch["n"]}. Free, no login. By MindSkyra, Pune.', f'{_d} {lvl} {_sub}, chapter {ch["n"]}. Free, no login.', _d)
     toc = ''.join(f'<li><a href="#{t["id"]}"><span>{E(t["title"])}</span><small>0/{len(t["qs"])}</small></a></li>' for t in topics)
     toc += '<li><a href="#result"><span>Your result</span></a></li>'
     secs, qn = '', 0
@@ -347,7 +352,7 @@ def build_practice(c, s, ch, ready, idx):
     os.makedirs(os.path.dirname(out), exist_ok=True)
     body = mb.finish(body)
     katex_css = '<link rel="stylesheet" href="/free-library/katex/katex.min.css">\n' if mb.items else ''
-    open(out, 'w', encoding='utf-8').write(page(title, ch['description'], ch['keywords'], url, body, schemas, 'article', og,
+    open(out, 'w', encoding='utf-8').write(page(title, seo_desc, ch['keywords'], url, body, schemas, 'article', og,
                                                 katex_css + '<link rel="stylesheet" href="/free-library/practice.css">\n'
                                                 + ('<link rel="stylesheet" href="/free-library/solution.css">\n' if 'class="exp sol"' in body else ''), ('pq ' + c.get('theme', '')).strip()))
     urls.append((url, '0.8'))
@@ -365,7 +370,7 @@ for c in DATA['classes']:
             body_src = open(os.path.join(SRC, 'chapters', ch['file']), encoding='utf-8').read()
             url = chapter_url(c, s, ch)
             name = f'{ch["title"]} Class 10 Notes'
-            title = f'{ch["title"]} Class 10 Notes, DPP & Important Questions | Maharashtra Board {s["short"]} Chapter {ch["n"]} | MindSkyra'
+            title = f'{ch["title"]} Class 10 Notes, DPP & Important Questions'
             items = [('Home', SITE + '/'), ('Free Library', SITE + '/free-library.html'), (c['name'], SITE + f'/free-library/{c["slug"]}.html'),
                      (f'{s["short"]} · Ch {ch["n"]} {ch["title"]}', url)]
             toc = ''.join(f'<li><a href="#{i}">{E(t)}</a></li>' for i, t in ch.get('toc', []))
@@ -435,7 +440,7 @@ for c in DATA['classes']:
                                 "mainEntity": [{"@type": "Question", "name": x['q'], "acceptedAnswer": {"@type": "Answer", "text": x['a']}} for x in ch['important']]})
             out = os.path.join(ROOT, chapter_url(c, s, ch, False).lstrip('/'))
             os.makedirs(os.path.dirname(out), exist_ok=True)
-            open(out, 'w', encoding='utf-8').write(page(title, ch['description'], ch['keywords'], url, body, schemas, 'article', og))
+            open(out, 'w', encoding='utf-8').write(page(title, fit(160, ch['description'], f'{ch["title"]} Class 10 notes for Maharashtra Board SSC {s["short"]} chapter {ch["n"]}: solved numericals, DPP with answers and important questions. Free.'), ch['keywords'], url, body, schemas, 'article', og))
             urls.append((url, '0.8'))
             print('chapter  ', out.replace(ROOT, ''))
 
@@ -511,7 +516,9 @@ for c in DATA['classes']:
 # ───────── class pages ─────────
 def tests_box(c):
     if not c['slug'].startswith('hsc-'): return ''
-    return ('<a class="lx-help" href="/mhtcet/" style="text-decoration:none;color:inherit;margin:0 0 18px">'
+    return (('<a class="lx-help" href="/12th/" style="text-decoration:none;color:inherit;margin:0 0 18px">'
+             '<div><b>Class 12 Board Hacks for the HSC 2027 exam</b><p>Most expected questions, repeated questions and 10 practice papers each for Physics, Chemistry and Maths.</p></div>'
+             '<span class="lx-btn">Open Board Hacks</span></a>') if c['slug'] == 'hsc-class-12-pcm' else '') + ('<a class="lx-help" href="/mhtcet/" style="text-decoration:none;color:inherit;margin:0 0 18px">'
             '<div><b>MHT-CET 2027 full mock tests — free</b><p>2 full PCM papers (150 Qs, 200 marks) + 3 full PCM PYQ papers, with a chapter-wise report. No login.</p></div>'
             '<span class="lx-btn">Start a test</span></a>')
 
@@ -544,7 +551,7 @@ for c in DATA['classes']:
         prog = (f'<div class="lx-prog"><i style="width:{pct}%"></i></div><span class="lx-pl">{len(ready)} of {tot} chapters ready</span>' if tot else '<span class="lx-pl">Coming soon</span>')
         blocks += (f'<section class="lx-subj" id="{s["slug"]}"><div class="lx-sh"><span class="lx-si">{subj_icon(s)}</span><div><h2>{E(s["name"])}</h2>{prog}</div></div>'
                    f'<div class="lx-list">{rows}</div></section>')
-    title = c.get('page_title') or f'{c["name"]} Notes, DPP & Important Questions – All Subjects | Maharashtra Board | MindSkyra'
+    title = f'{st["short"]} MHT-CET PYQs with Solutions, Chapter-wise | HSC PCM' if c['slug'].startswith('hsc-') else f'{c["name"]} Notes, DPP & Important Questions | Maharashtra Board'
     idx_items = [x for x in ALL_INDEX if x['c'] == st['short']]
     body = f"""<section class="lx-hero" style="--c:{st['c']};--cs:{st['soft']}"><div class="wrap">{crumbs_html(items)}
 <div class="lx-hgrid"><div><span class="lx-badge">{E(st['tag'])} · {E(c["board"])}</span>
@@ -559,7 +566,7 @@ for c in DATA['classes']:
     schemas = [crumbs_schema(items), {"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "url": url, "description": c['blurb'], "publisher": ORG,
                                       "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "url": u} for i, (n, u) in enumerate(listed)]}}]
     open(os.path.join(ROOT, 'free-library', c['slug'] + '.html'), 'w', encoding='utf-8').write(
-        page(title, c['blurb'], c.get('keywords') or f'{c["name"].lower()} notes, {c["name"].lower()} maharashtra board notes, ssc class 10 science notes, ssc class 10 maths notes, class 10 dpp, class 10 important questions', url, body, schemas,
+        page(title, f'{total_pyq:,} MHT-CET PYQs with solutions and formulas for Maharashtra Board {st["short"]} Physics, Chemistry and Maths, chapter by chapter. Free, no login.' if total_pyq else c['blurb'], c.get('keywords') or f'{c["name"].lower()} notes, {c["name"].lower()} maharashtra board notes, ssc class 10 science notes, ssc class 10 maths notes, class 10 dpp, class 10 important questions', url, body, schemas,
              body_class=('lx ' + c.get('theme', '')).strip()))
     urls.append((url, '0.85'))
     print('class    ', '/free-library/' + c['slug'] + '.html')
@@ -568,7 +575,10 @@ for c in DATA['classes']:
 SOON = []   # Class 7–10 "coming soon" cards removed; the Free Library now shows Class 11 and 12 only
 entries = sorted([dict(c, live=True) for c in DATA['classes'] if c['slug'] not in HIDDEN_CLASSES], key=lambda c: -c['order'])
 HOME_INDEX = [x for x in ALL_INDEX if x['c'] not in {cstyle(c)['short'] for c in DATA['classes'] if c['slug'] in HIDDEN_CLASSES}]
-cls_cards = ''
+BH = json.load(open(os.path.join(SRC, 'board-src', 'summary.json'), encoding='utf-8'))   # numbers from board-src/build_board.py
+cls_cards = (f'<a class="lx-cls" href="/12th/" style="--c:#0b57e3;--cs:#e6f0ff"><div class="lx-ctop"><span class="lx-num">12</span><div><h3>Class 12 Board Hacks</h3><small>HSC board exam 2027 · Maharashtra State Board</small></div></div>'
+             f'<div class="lx-chips"><span class="on">{ICON["target"]}Most expected</span><span class="on">{ICON["check"]}Repeated questions</span><span class="on">{ICON["book"]}30 practice papers</span></div>'
+             f'<div class="lx-cfoot"><span><b>{sum(v["total"] for v in BH.values()):,}</b> board questions with answers</span><span class="lx-open">Open {ICON["arrow"]}</span></div></a>')
 for c in entries:
     st = cstyle(c)
     n_live = sum(1 for s_ in c['subjects'] for ch in s_['chapters'] if is_ready(ch))
@@ -589,13 +599,14 @@ exams = (f'<a class="lx-ex live" href="/mhtcet/" style="--c:#1d4ed8;--cs:#eaf1ff
          f'<h3>NEET Mock Test</h3><p>720-mark paper of real NEET 2020–2026 questions with timer, score and solutions.</p><div class="lx-exl"><span>Start test →</span></div></a>')
 guides = (f'<a class="lx-g" href="/mhtcet.html"><span>{ICON["compass"]}</span><div><b>MHT-CET Guide</b><small>Pattern, syllabus &amp; preparation</small></div></a>'
           f'<a class="lx-g" href="/jee.html"><span>{ICON["physics"]}</span><div><b>JEE Main Guide</b><small>Pattern, syllabus &amp; preparation</small></div></a>')
-steps = (f'<div><span>1</span><b>Pick your class</b><p>Class 12 or 11 — every subject in one place.</p></div>'
+steps = (f'<div><span>1</span><b>Pick Board Hacks or your class</b><p>Board exam or MHT-CET, every subject in one place.</p></div>'
          f'<div><span>2</span><b>Open a chapter</b><p>Short concepts and every formula you need.</p></div>'
          f'<div><span>3</span><b>Practise &amp; check instantly</b><p>Tap an answer — see if it’s right and why.</p></div>')
 FAQ = [
  ("Is the MindSkyra Free Library really free?", "Yes. Every chapter page — concepts, formulas and solved MHT-CET previous year questions — is free to use, with no login, no ads, no sign-up and no phone number."),
  ("Where are the JEE Main 2027 and NEET 2027 most expected questions?", "At /jee-main/most-expected-questions-2027.html and /neet/most-expected-questions-2027.html — high-probability questions from the most-asked chapters, each with a step-by-step solution, free and without login."),
  ("Which classes does the Free Library cover?", "HSC Class 12 Science (PCM) and HSC Class 11 Science (PCM) for the Maharashtra State Board."),
+ ("What is Class 12 Board Hacks?", "It is our free question bank for the Maharashtra HSC board exam 2027. Choose Physics, Chemistry or Maths to get most expected questions, repeated questions, 10 practice papers (5 PYQ sets and 5 expected sets) and every chapter with answers."),
  ("Where are the free mock tests?", "All tests are at /tests/: two full MHT-CET 2027 PCM mock papers (150 Qs, 200 marks) and three full PCM PYQ papers (150 real PYQs each) at /mhtcet/, JEE Main mock and PYQ tests at /jee-main/ and the NEET PYQ mock test at /neet/ — all free, without login."),
  ("Are these real MHT-CET previous year questions?", "MHT-CET is an online exam and official papers are not published. Our questions are rebuilt from student-reported papers of each session, tagged with the exam date and shift, and solved step by step by our teachers."),
  ("Does the site work in dark mode?", "Yes. Use the moon / sun button at the top of any Free Library page to switch between dark and light mode. Your choice is remembered on your device."),
@@ -604,17 +615,17 @@ FAQ = [
 faq_html = ''.join(f'<details class="iq"><summary>{E(q)}</summary><p>{E(a)}</p></details>' for q, a in FAQ)
 url = SITE + '/free-library.html'
 items = [('Home', SITE + '/'), ('Free Library', url)]
-desc = 'Free MHT-CET previous year questions with step-by-step solutions, formulas and chapter-wise notes for Maharashtra Board HSC Class 12 & 11 (PCM) — 100% free, no login, no phone number. By MindSkyra Institute, Uttam Nagar, Pune.'
+desc = 'Free Class 11 and 12 study material for Maharashtra Board: Board Hacks, repeated questions, HSC practice papers and MHT-CET PYQs with solutions. No login.'
 n_all = len(HOME_INDEX); q_all = sum(x['q'] for x in HOME_INDEX)
 body = f"""<section class="lx-hero home"><div class="wrap">{crumbs_html(items)}
 <div class="lx-hgrid"><div><span class="lx-badge">{ICON['heart']} Free for every student</span>
 <h1>Study smart, <span class="hl">for free.</span></h1>
-<p class="lead">Pick your class, then your subject, then the chapter — concepts, formulas and solved MHT-CET previous year questions for Maharashtra Board students, neatly arranged so you always know where to go next.</p>
+<p class="lead">Free study resources for Maharashtra Board Class 11 and 12: Class 12 Board Hacks with most expected and repeated questions, plus formulas and solved MHT-CET previous year questions for every chapter.</p>
 {search_box(HOME_INDEX, 'Search any chapter… e.g. Gravitation, Optics, Thermodynamics')}
 <div class="lx-stats"><a href="/tests/" style="text-decoration:none;color:inherit"><span>{ICON['target']}<b>Mock tests</b> MHT-CET · JEE · NEET</span></a><span>{ICON['book']}<b>{n_all}</b> chapters ready</span><span>{ICON['target']}<b>{q_all:,}</b> solved PYQs</span><span>{ICON['offline']}Works offline</span><span>{ICON['check']}No login</span></div></div>
 <div class="lx-art" aria-hidden="true"><div class="lx-orb o1">{ICON['physics']}</div><div class="lx-orb o2">{ICON['chemistry']}</div><div class="lx-orb o3">{ICON['maths']}</div><div class="lx-orb o4">{ICON['book']}</div><div class="lx-core">{LOGO}</div></div></div>
 </div></section>
-<section class="lx-sec"><div class="wrap"><div class="lx-head"><span class="lx-step">1</span><div><h2>Pick your class</h2><p>Everything for your class — subject by subject, chapter by chapter.</p></div></div>
+<section class="lx-sec"><div class="wrap"><div class="lx-head"><span class="lx-step">1</span><div><h2>Pick what you need</h2><p>Board Hacks for the Class 12 board exam, or Class 12 and Class 11 for MHT-CET.</p></div></div>
 <div class="lx-clsgrid">{cls_cards}</div></div></section>
 <section class="lx-sec tint"><div class="wrap"><div class="lx-head"><span class="lx-step">2</span><div><h2>Mock tests</h2><p>Full papers on the real exam pattern — free, no login. <a href="/tests/">See all tests →</a></p></div></div>
 <div class="lx-exgrid">{exams}</div></div></section>
@@ -627,13 +638,13 @@ home_schemas = [crumbs_schema(items),
                 {"@context": "https://schema.org", "@type": "WebSite", "name": "MindSkyra Institute", "alternateName": "MindSkyra Free Library", "url": SITE + "/", "inLanguage": "en-IN", "publisher": ORG},
                 {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]}]
 open(os.path.join(ROOT, 'free-library.html'), 'w', encoding='utf-8').write(
-    page('Free MHT-CET PYQs with Solutions, Formulas & Notes – Class 12 & 11 | MindSkyra Free Library, Pune', desc,
+    page('Free Study Resources for Class 11 & 12: HSC Board and MHT-CET', desc,
          'mht cet pyq chapter wise, mht cet previous year questions with solutions, free study material class 12 science, class 11 physics mcq, maharashtra board notes free, jee main pyq, neet pyq, best coaching classes in uttam nagar pune, mindskyra free library',
          url, body, home_schemas, 'website', SITE + '/free-library/og/free-library.jpg', body_class='lx'))
 print('library  ', '/free-library.html')
 
 # ───────── sitemap ─────────
-base = [(SITE + '/', '1.0'), (SITE + '/jee.html', '0.7'), (SITE + '/mhtcet.html', '0.7'), (SITE + '/jee-main/', '0.9'), (SITE + '/neet/', '0.9'), (SITE + '/neet/pyq-mock-test-1.html', '0.8'), (SITE + '/jee-main/pyq-mock-test-2.html', '0.8'), (SITE + '/jee-main/mock-test-1.html', '0.8'), (SITE + '/jee-main/most-expected-questions-2027.html', '0.9'), (SITE + '/neet/most-expected-questions-2027.html', '0.9'), (SITE + '/12th/', '0.9'), (SITE + '/10th/', '0.9'), (SITE + '/tests/', '0.9'), (SITE + '/mhtcet/', '0.95')] + [(SITE + f'/mhtcet/{x}.html', '0.85') for x in ('pyq-mock-test-1', 'pyq-mock-test-2', 'pyq-mock-test-3', 'expected-2027-mock-test-1', 'expected-2027-mock-test-2')]
+base = [(SITE + '/', '1.0'), (SITE + '/coaching-classes-uttam-nagar-pune.html', '0.95'), (SITE + '/best-coaching-institute-maharashtra.html', '0.9'), (SITE + '/jee.html', '0.7'), (SITE + '/mhtcet.html', '0.7'), (SITE + '/jee-main/', '0.9'), (SITE + '/neet/', '0.9'), (SITE + '/neet/pyq-mock-test-1.html', '0.8'), (SITE + '/jee-main/pyq-mock-test-2.html', '0.8'), (SITE + '/jee-main/mock-test-1.html', '0.8'), (SITE + '/jee-main/most-expected-questions-2027.html', '0.9'), (SITE + '/neet/most-expected-questions-2027.html', '0.9'), (SITE + '/12th/', '0.9'), (SITE + '/10th/', '0.9'), (SITE + '/tests/', '0.9'), (SITE + '/mhtcet/', '0.95')] + [(SITE + f'/mhtcet/{x}.html', '0.85') for x in ('pyq-mock-test-1', 'pyq-mock-test-2', 'pyq-mock-test-3', 'expected-2027-mock-test-1', 'expected-2027-mock-test-2')]
 # board question pages (made by board-src/build_board.py)
 for f in sorted(__import__('glob').glob(os.path.join(ROOT, '12th', '*', '*.html'))):
     u = f[len(ROOT):].replace(os.sep, '/')
@@ -680,6 +691,8 @@ L = ["# MindSkyra Institute", "",
      "## Main pages",
      f"- [Home – courses, results, faculty, fees, contact]({SITE}/)",
      f"- [Free Library – free MHT-CET PYQs, formulas & notes]({SITE}/free-library.html)",
+     f"- [Coaching classes in Uttam Nagar, Pune: classes, fees, weekly plan, results]({SITE}/coaching-classes-uttam-nagar-pune.html)",
+     f"- [How to choose a coaching institute in Maharashtra, and what MindSkyra offers online]({SITE}/best-coaching-institute-maharashtra.html)",
      f"- [MHT-CET syllabus & strategy]({SITE}/mhtcet.html)",
      f"- [JEE Main syllabus analysis]({SITE}/jee.html)",
      f"- [JEE Main mock tests & PYQ tests hub]({SITE}/jee-main/)",
@@ -689,6 +702,12 @@ L = ["# MindSkyra Institute", "",
      f"- [JEE Main 2027 full mock test 1 (300 marks, with solutions)]({SITE}/jee-main/mock-test-1.html)",
      f"- [JEE Main 2027 most expected questions with solutions]({SITE}/jee-main/most-expected-questions-2027.html)",
      f"- [NEET 2027 most expected questions with solutions]({SITE}/neet/most-expected-questions-2027.html)", ""]
+L += ["## Class 12 Board Hacks – Maharashtra HSC board exam 2027 (free, no login)", f"- [Class 12 Board Hacks: choose a subject]({SITE}/12th/)"]
+for k, v in BH.items():
+    n = {'physics': 'Physics', 'chemistry': 'Chemistry', 'maths': 'Maths'}[k]
+    L += [f"- [{n}: {v['total']} board questions with answers, chapter by chapter]({SITE}/12th/{k}/)", f"- [{n}: {v['expected']} most expected questions 2027]({SITE}/12th/{k}/most-expected-questions-2027.html)",
+          f"- [{n}: {v['repeated']} questions repeated in the 2022 to 2026 board papers]({SITE}/12th/{k}/repeated-questions.html)", f"- [{n}: 10 practice papers with solutions, 5 PYQ sets and 5 expected sets]({SITE}/12th/mock-tests/{k}/)"]
+L += [""]
 for c in sorted([c for c in DATA['classes'] if c['slug'] not in HIDDEN_CLASSES], key=lambda x: -x['order']):
     rows = [(s, ch) for s in c['subjects'] for ch in s['chapters'] if is_ready(ch)]
     if not rows: continue

@@ -2,11 +2,11 @@
    • Pages: network first, saved copy when offline (every page a student opens is kept for offline use)
    • CSS / JS / fonts / images: served from the saved copy, refreshed in the background
    • Never touches logins, Firebase or analytics */
-const VERSION = 'msk-v2';
+const VERSION = 'msk-v3';
 const PAGES = VERSION + '-pages';
 const ASSETS = VERSION + '-assets';
 const PRECACHE = [
-  '/', '/free-library.html', '/offline.html',
+  '/', '/free-library.html', '/12th/', '/offline.html',
   '/free-library/library.css', '/free-library/practice.css', '/free-library/practice.js',
   '/free-library/katex/katex.min.css', '/install.js',
   '/assets/logo-mark.png', '/assets/logo-mark-160.png', '/favicon-192x192.png'

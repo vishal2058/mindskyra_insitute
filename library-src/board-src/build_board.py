@@ -2,7 +2,8 @@
 """
 Board question bank — static page generator
   library-src/board-src/<subject>/<NN>.txt  ->  /12th/index.html, /12th/<subject>/index.html, /12th/<subject>/<chapter>.html
-                                                and /12th/<subject>/most-expected-questions-2027.html
+                                                /12th/<subject>/most-expected-questions-2027.html and /12th/<subject>/repeated-questions.html
+  Path for students:  Free Study Resources -> Class 12 Board Hacks -> subject -> 3 boxes (most expected, repeated, papers to practise) + chapters
   Look: free-library/glass.css · behaviour: free-library/glass.js (all 12th pages) and board-hub.js (search + admin PDFs on /12th/)
 
 One question:   @<type> <marks>|<exam codes>|<question>      type 1 = one mark, 2 = short answer, 3 = derivation / long, 4 = numerical
@@ -16,7 +17,7 @@ import datetime, html, json, os, re, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); SRC = os.path.dirname(HERE); ROOT = os.path.dirname(SRC)
 sys.path.insert(0, HERE)
 from figures import F as FIG, CALL
-SITE = 'https://www.mindskyra.com'; E = html.escape; TODAY = datetime.date.today().isoformat()
+SITE = 'https://www.mindskyra.com'; LOCAL = '/coaching-classes-uttam-nagar-pune.html'; STATE = '/best-coaching-institute-maharashtra.html'; E = html.escape; TODAY = datetime.date.today().isoformat()
 EXAM = {'F26': 'Feb 2026', 'J25': 'Jun 2025', 'F25': 'Feb 2025', 'J24': 'Jul 2024', 'F24': 'Feb 2024', 'J23': 'Jul 2023', 'F23': 'Feb 2023', 'M22': 'Mar 2022'}
 ORDER = list(EXAM)
 KIND = {'1': ('mcq', '1-mark questions', 'MCQs and very short answers, with the reason.'),
@@ -95,7 +96,7 @@ def plain(q):   # readable text for link lists and structured data
 
 WA = '917058623898'; LOGIN = '/login.html?role=student'
 def ico(d, w=2): return f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{d}</svg>'
-I = {'home': ico('<path d="M3.5 11 12 4l8.5 7M6 9.5V20h12V9.5M10 20v-5.5h4V20"/>'), 'arrow': ico('<path d="M5 12h14m-6-6 6 6-6 6"/>', 2.4), 'right': ico('<path d="m9 5 7 7-7 7"/>', 2.6).replace('<svg', '<svg class="arr"'),
+I = {'left': ico('<path d="M19 12H5m6-6-6 6 6 6"/>', 2.4), 'repeat': ico('<path d="M4 11a8 8 0 0 1 14-4.500L20 8.500M20 4v4.500h-4.500M20 13a8 8 0 0 1-14 4.500L4 15.500M4 20v-4.500h4.500"/>', 2.1), 'free': ico('<path d="M12 6.500C10 5 7 4.500 3.500 5v13.500c3.500-.5 6.500 0 8.500 1.500 2-1.500 5-2 8.500-1.500V5C17 4.500 14 5 12 6.500zM12 6.500V20"/>'), 'home': ico('<path d="M3.5 11 12 4l8.5 7M6 9.5V20h12V9.5M10 20v-5.5h4V20"/>'), 'arrow': ico('<path d="M5 12h14m-6-6 6 6-6 6"/>', 2.4), 'right': ico('<path d="m9 5 7 7-7 7"/>', 2.6).replace('<svg', '<svg class="arr"'),
      'search': ico('<circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/>', 2.2), 'dl': ico('<path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/>', 2.3), 'link': ico('<path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3A4.5 4.5 0 0 0 13 4.600l-1 1M14 10a4.5 4.5 0 0 0-6.4 0l-3 3A4.5 4.5 0 0 0 11 19.400l1-1"/>'),
      'ig': ico('<rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/>', 2.1), 'user': ico('<circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c1-4 4-6 7.5-6s6.5 2 7.5 6"/>', 2.1), 'share': ico('<circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="5.5" r="2.5"/><circle cx="18" cy="18.5" r="2.5"/><path d="m8.3 10.9 7.4-4.200M8.3 13.100l7.4 4.2"/>'),
      'star': ico('<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4"/><path d="M12 12h.01"/>', 2.1), 'papers': ico('<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M9 13h6M9 17h4"/>'),
@@ -188,21 +189,29 @@ def load():
             if len(rep) < 4: rep += [q for q in sorted(qs, key=lambda q: (-q['m'], q['no'])) if q not in rep and q['k'] in ('34' if 'kind' in S else '3') and q['y']][:4 - len(rep)]
             for q in rep[:7]: q['x'] = 1
             chs.append(dict(i=i, t=title, slug=slug, mk=mk, mko=mko, qs=qs, rep=rep[:7], url=f'/12th/{sid}/{slug}.html', g=ico(GLYPH[sid][i], 1.9)))
-        best = sorted(((q, c) for c in chs for q in c['qs'] if q['k'] in '234' and len(q['y']) > 1), key=lambda x: (-len(x[0]['y']), -x[0]['m'], x[1]['i']))[:40]
-        data[sid] = dict(S, sid=sid, chs=chs, best=best, N=sum(len(c['qs']) for c in chs), A=sum(bool(q['y']) for c in chs for q in c['qs']), D=sum(q['k'] == '3' for c in chs for q in c['qs']), M=sum(q['k'] == '4' for c in chs for q in c['qs']))
+        by = lambda x: (-len(x[0]['y']), -x[0]['m'], x[1]['i'])
+        best = sorted(((q, c) for c in chs for q in c['rep']), key=by)                        # most expected: the first questions to learn in every chapter
+        again = sorted(((q, c) for c in chs for q in c['qs'] if len(q['y']) > 1), key=by)     # repeated: asked in two or more papers
+        data[sid] = dict(S, sid=sid, chs=chs, best=best, again=again, N=sum(len(c['qs']) for c in chs), A=sum(bool(q['y']) for c in chs for q in c['qs']), D=sum(q['k'] == '3' for c in chs for q in c['qs']), M=sum(q['k'] == '4' for c in chs for q in c['qs']))
     return data
-EXP = 'most-expected-questions-2027'
+EXP = 'most-expected-questions-2027'; REP = 'repeated-questions'
 pdf_name = lambda sid, slug: f'mindskyra-class-12-{sid}-{slug}.pdf'
 
 fit = lambda n, *o: next((x for x in o if len(x) <= n), o[-1])   # first wording that Google shows in full
 
 # ---------- page parts ----------
-VER = '1'
-def page(title, desc, url, main, schemas, js='', key='', og='/assets/og-cover.jpg', sub='', extra_js='', kw=''):
+VER = '2'
+def page(title, desc, url, main, schemas, js='', key='', og='/assets/og-cover.jpg', sub='', extra_js='', kw='', brand='Class 12 Board Hacks', nav=None, foot=None):
     ld = ''.join('<script type="application/ld+json">%s</script>' % json.dumps(s, ensure_ascii=False).replace('</', '<\\/') for s in schemas)
-    ex = f'/12th/{sub or "physics"}/{EXP}.html'; path = url.replace(SITE, '')
+    path = url.replace(SITE, '')
     cur = lambda u: ' aria-current="page"' if (key or path) == u else ''
-    nav = [('/12th/', 'Dashboard', 'home'), ('/12th/physics/', 'Physics', 'physics'), ('/12th/chemistry/', 'Chemistry', 'chemistry'), ('/12th/maths/', 'Maths', 'maths'), (ex, 'Expected', 'star'), ('/12th/mock-tests/', 'Papers', 'papers')]
+    # (link, name in the top bar, name in the phone bar, icon). A subject page shows only that subject.
+    if nav: pass
+    elif sub: n = SUBJECTS[sub]['name']; nav = [('/', 'Home', 'Home', 'home'), ('/12th/', 'Class 12', '', ''), (f'/12th/{sub}/', n, n, sub), (f'/12th/{sub}/{EXP}.html', 'Most expected', 'Expected', 'star'), (f'/12th/{sub}/{REP}.html', 'Repeated', 'Repeated', 'repeat'), (f'/12th/mock-tests/{sub}/', 'Practice papers', 'Practice', 'papers')]
+    else: nav = [('/', 'Home', 'Home', 'home'), ('/free-library.html', 'Free Study Resources', 'Free study', 'free')] + [(f'/12th/{k}/', v['name'], v['name'], k) for k, v in SUBJECTS.items()]
+    if not foot:
+        foot = (f'<div><b>Class 12 {SUBJECTS[sub]["name"]}</b><a href="/12th/{sub}/">All chapters</a><a href="/12th/{sub}/{EXP}.html">Most expected questions 2027</a><a href="/12th/{sub}/{REP}.html">Repeated questions</a><a href="/12th/mock-tests/{sub}/">10 papers to practise</a></div>' if sub else
+                '<div><b>Class 12 Board Hacks</b>' + ''.join(f'<a href="/12th/{k}/">{v["name"]} important questions</a>' for k, v in SUBJECTS.items()) + '<a href="/12th/mock-tests/">Practice papers 2027</a></div>')
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -221,27 +230,30 @@ def page(title, desc, url, main, schemas, js='', key='', og='/assets/og-cover.jp
 </head>
 <body>
 <header class="top"><div class="wrap">
-<a class="lg" href="/"><img src="/assets/logo-mark-160.png" alt="MindSkyra Institute home" width="42" height="42"><span><b>MindSkyra</b><small>Class 12 Board Hacks</small></span></a>
-<nav class="tn" aria-label="Class 12">{"".join(f'<a href="{u}"{cur(u)}>{n}</a>' for u, n, _ in nav)}</nav>
+<a class="lg" href="/"><img src="/assets/logo-mark-160.png" alt="MindSkyra Institute home" width="42" height="42"><span><b>MindSkyra</b><small>{brand}</small></span></a>
+<nav class="tn" aria-label="Main">{"".join(f'<a href="{u}"{cur(u)}>{n}</a>' for u, n, _, _ in nav)}</nav>
 <button class="pill g theme-t" type="button" onclick="toggleTheme()" aria-label="Switch between day and night mode"><span class="d"><svg viewBox="0 0 24 24" fill="none" stroke="#f59a10" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.3" fill="#ffc23d"/><path d="M12 2v2M12 20v2M4.9 4.900l1.4 1.400M17.7 17.700l1.4 1.400M2 12h2M20 12h2M4.9 19.100l1.4-1.400M17.7 6.300l1.4-1.4"/></svg>Day</span><span class="n"><svg viewBox="0 0 24 24" fill="#ffd470" aria-hidden="true"><path d="M21 12.800A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.800z"/></svg>Night</span></button>
 <a class="pill g login" href="{LOGIN}" aria-label="Student login">{I["user"]}<span>Login</span></a>
 </div></header>
 {main}
 <footer><div class="wrap"><div class="fg">
-<div><b>MindSkyra Institute</b>Coaching for Class 7 to 12, MHT-CET, JEE and NEET. Uttam Nagar, Pune, and online across India.</div>
-<div><b>Class 12</b><a href="/12th/">Board Hacks dashboard</a><a href="/12th/physics/">Physics important questions</a><a href="/12th/chemistry/">Chemistry important questions</a><a href="/12th/maths/">Maths important questions</a><a href="/12th/mock-tests/">Expected papers 2027</a></div>
-<div><b>More</b><a href="/10th/">Class 10 Board Hacks</a><a href="/mhtcet/">MHT-CET mock tests</a><a href="/jee-main/">JEE Main mock tests</a><a href="/neet/">NEET mock test</a></div>
+<div><b>MindSkyra Institute</b>Coaching classes in Uttam Nagar, Pune for Class 7 to 12, MHT-CET, JEE and NEET. Online classes for all of Maharashtra and India.<a href="{LOCAL}">Coaching classes in Uttam Nagar, Pune</a><a href="{STATE}">Choosing a coaching institute in Maharashtra</a></div>
+{foot}
+<div><b>More</b><a href="/free-library.html">Free Study Resources</a><a href="/12th/">Class 12 Board Hacks</a><a href="/10th/">Class 10 Board Hacks</a><a href="/tests/">MHT-CET, JEE and NEET tests</a></div>
 <div><b>Contact</b><a href="/#contact">Book a free demo</a><a href="https://wa.me/{WA}">WhatsApp us</a><a href="{LOGIN}">Student login</a></div>
 </div><p class="fc">© 2026 MindSkyra Institute, Uttam Nagar, Pune</p></div></footer>
-<nav class="bn g" aria-label="Quick links">{"".join(f'<a href="{u}"{cur(u)}>{I[k]}{n}</a>' for u, n, k in nav[:5])}</nav>
+<nav class="bn g" aria-label="Quick links">{"".join(f'<a href="{u}"{cur(u)}>{I[k]}{n}</a>' for u, _, n, k in nav if n)}</nav>
 <script src="/free-library/glass.js?v={VER}" defer></script>{extra_js}{f'<script>{js}</script>' if js else ''}
 <script src="/install.js" defer></script>
 </body>
 </html>
 """
-ORG = {'@type': 'EducationalOrganization', 'name': 'MindSkyra Institute', 'url': SITE + '/', 'logo': SITE + '/assets/logo.png', 'address': {'@type': 'PostalAddress', 'addressLocality': 'Uttam Nagar, Pune', 'addressRegion': 'Maharashtra', 'addressCountry': 'IN'}}
+ORG = {'@type': 'EducationalOrganization', '@id': SITE + '/#org', 'name': 'MindSkyra Institute', 'url': SITE + '/', 'logo': SITE + '/assets/logo.png', 'telephone': '+91-7058623898', 'address': {'@type': 'PostalAddress', 'addressLocality': 'Uttam Nagar, Pune', 'addressRegion': 'Maharashtra', 'postalCode': '411023', 'addressCountry': 'IN'}}
 def crumbs(items): return {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': SITE + u} for i, (n, u) in enumerate(items)]}
-def crumb_html(items): return '<nav class="crumbs" aria-label="Breadcrumb">' + ' › '.join(f'<a href="{u}">{n}</a>' for n, u in items[:-1]) + f' › <span aria-current="page">{items[-1][0]}</span></nav>'
+def crumb_html(items):   # a clear way back (one step, and home), then the full path
+    n, u = items[-2]; home = f'<a class="pill g" href="/">{I["home"]}Home</a>' if u != '/' else ''
+    return f'<nav class="bk" aria-label="Go back"><a class="pill g" href="{u}">{I["left"]}Back to {n}</a>{home}</nav><nav class="crumbs" aria-label="Breadcrumb">' + ' › '.join(f'<a href="{u}">{n}</a>' for n, u in items[:-1]) + f' › <span aria-current="page">{items[-1][0]}</span></nav>'
+TOP = [('Home', '/'), ('Free Study Resources', '/free-library.html'), ('Class 12 Board Hacks', '/12th/')]
 def acts(url, text, story, pdf=''):
     from urllib.parse import quote
     full = SITE + url
@@ -277,7 +289,7 @@ def flash(qs, name, url, about):   # question and answer pairs that are plain te
     parts = [{'@type': 'Question', 'eduQuestionType': 'Flashcard', 'text': plain(q['q']), 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in parts if a]
     return [{'@context': 'https://schema.org', '@type': 'Quiz', 'name': name, 'url': SITE + url, 'about': {'@type': 'Thing', 'name': about}, 'educationalLevel': 'Class 12', 'educationalAlignment': [{'@type': 'AlignmentObject', 'alignmentType': 'educationalSubject', 'targetName': about}], 'hasPart': parts}] if parts else []
 NOTE_T = ('<p class="note">Year tags are for the Maharashtra Board HSC papers of %s. %sQuestions are reworded for clarity, so the printed paper may read slightly differently. All answers are written by MindSkyra. “Extra practice” questions are from the syllabus but were not in those papers. '
-          '“Most expected” is based on how often a question was repeated. It is a guide for revision, not a guarantee. Found a mistake? <a href="https://wa.me/917058623898">Tell us on WhatsApp</a>.</p>')
+          '“Most expected” is based on repeated and high-mark questions. It is a guide for revision, not a guarantee. Found a mistake? <a href="https://wa.me/917058623898">Tell us on WhatsApp</a>.</p>')
 def chapter_cards(S, cls='c3'):
     pl = lambda n, w: f'{n} {w}' + ('' if n == 1 else 's')
     def one(c):
@@ -291,7 +303,7 @@ def write(url, h):
 def chapter_page(S, c):
     sid, nm, qs, url, i = S['sid'], S['name'], c['qs'], c['url'], c['i']; chs = S['chs']; t = c['t']
     cnt = {k: sum(q['k'] == k for q in qs) for k in KIND}; asked = sum(bool(q['y']) for q in qs)
-    items = [('Home', '/'), ('Class 12', '/12th/'), (nm, f'/12th/{sid}/'), (E(t), url)]
+    items = TOP + [(nm, f'/12th/{sid}/'), (E(t), url)]
     li = ''.join(f'<li><a href="#{q["id"]}"><span>{q["qh"]}<small>{q["m"]} marks, {f"asked {len(q[chr(121)])} times" if len(q["y"]) > 1 else "asked in " + years(q["y"], S["exam"])}</small></span></a></li>' for q in c['rep'])
     pv = f'<a class="g{"" if i + 1 < len(chs) else " solo"}" href="{chs[i-1]["url"]}"><small>Previous chapter</small><b>{E(chs[i-1]["t"])}</b></a>' if i else ''
     nx = f'<a class="n g" href="{chs[i+1]["url"]}"><span class="ic">{chs[i+1]["g"]}</span><span><small>Next: chapter {i+2}</small><b>{E(chs[i+1]["t"])}</b></span>{I["arrow"]}</a>' if i + 1 < len(chs) else f'<a class="n g" href="/12th/{sid}/{EXP}.html"><span class="ic">{I["star"]}</span><span><small>All chapters done. Next:</small><b>Most expected {nm} questions 2027</b></span>{I["arrow"]}</a>'
@@ -307,63 +319,82 @@ def chapter_page(S, c):
 <section class="exp g"><div class="sh"><img src="/assets/board/expected.svg" alt="" width="46" height="46"><div><h2>Most expected in 2027</h2><p>Repeated and high-mark board questions. Prepare these first.</p></div></div><ol>{li}</ol></section></div>
 {bar(btns)}
 <div class="wrap">{TOOLS}{sections(qs, S, 0)}
-<nav class="nx" aria-label="Chapters">{nx}{pv}<a class="g{"" if i else " solo"}" href="/12th/{sid}/"><small>Back to dashboard</small><b>All {nm} chapters</b></a></nav>{more}{S["note"]}</div></main>"""
+<nav class="nx" aria-label="Chapters">{nx}{pv}<a class="g{"" if i else " solo"}" href="/12th/{sid}/"><small>Go back</small><b>All {nm} chapters</b></a></nav>{more}{S["note"]}</div></main>"""
     ti = fit(65, f'{t} Class 12 {nm} Important Questions 2027 with Answers', f'{t} Class 12 Important Questions 2027 with Answers', f'{t} Class 12 Important Questions 2027', f'{t}: Class 12 Questions 2027')
     sch = [crumbs([(n.replace('&#x27;', "'").replace('&amp;', '&'), u) for n, u in items]), {'@context': 'https://schema.org', '@type': 'LearningResource', 'name': f'{t}: Class 12 {nm} important questions with answers', 'description': d, 'url': SITE + url, 'image': f'{SITE}/12th/share/{sid}-{c["slug"]}.jpg', 'inLanguage': 'en-IN', 'educationalLevel': 'Class 12', 'learningResourceType': 'Question bank with solutions',
            'teaches': t, 'isAccessibleForFree': True, 'dateModified': TODAY, 'publisher': ORG, 'isPartOf': {'@type': 'CollectionPage', 'name': f'Class 12 {nm} important questions', 'url': f'{SITE}/12th/{sid}/'}}] + flash(qs, f'{t}: Class 12 {nm} questions and answers', url, f'{nm}: {t}')
     write(url, page(ti, d, SITE + url, main, sch, key=f'/12th/{sid}/', og=f'/12th/share/{sid}-{c["slug"]}.jpg', sub=sid))
 def expected_page(S):
-    sid, nm = S['sid'], S['name']; url = f'/12th/{sid}/{EXP}.html'; B = S['best']; items = [('Home', '/'), ('Class 12', '/12th/'), (nm, f'/12th/{sid}/'), ('Most expected 2027', url)]
-    four = sum(len(q['y']) > 2 for q, _ in B); ks = {q['k'] for q, _ in B}
-    others = ''.join(f'<a class="g" href="/12th/{o}/{EXP}.html"><small>Most expected 2027</small><b>{SUBJECTS[o]["name"]}</b></a>' for o in SUBJECTS if o != sid)
+    sid, nm = S['sid'], S['name']; url = f'/12th/{sid}/{EXP}.html'; B = S['best']; items = TOP + [(nm, f'/12th/{sid}/'), ('Most expected 2027', url)]
+    ks = {q['k'] for q, _ in B}
     main = f"""<main><div class="wrap">{crumb_html(items)}
 <div class="head"><div class="hi"><h1>Most expected {nm} questions 2027<small>Class 12 HSC, Maharashtra Board, with answers</small></h1><img src="/assets/board/expected.svg" alt="" width="70" height="70"></div>
-<p>The {len(B)} {nm} questions the board repeats most, from the 8 papers of March 2022 to February 2026. {four} of them came three or more times.</p></div>
+<p>{len(B)} {nm} questions to learn first, picked from all {len(S["chs"])} chapters. All of them came in board papers from March 2022 to February 2026: the repeated ones, and the high-mark ones.</p></div>
 {acts(url, f"Most expected Class 12 {nm} questions for HSC 2027, with answers. Free PDF.", f"/12th/share/{sid}-{EXP}-story.jpg", f"/12th/pdf/{pdf_name(sid, EXP)}")}</div>
 {bar([('all', f'All {len(B)}')] + [(kinds(S)[k][0], n) for k, n in btn(S) if k in ks])}
 <div class="wrap">{TOOLS}{sections(B, S, 0, True)}
-<nav class="nx" aria-label="More"><a class="n g" href="/12th/mock-tests/{sid}/"><span class="ic">{I["papers"]}</span><span><small>Next: test yourself</small><b>10 expected {nm} papers</b></span>{I["arrow"]}</a>{others}<a class="g solo" href="/12th/{sid}/"><small>Back to dashboard</small><b>All {nm} chapters</b></a></nav>{S["note"]}</div></main>"""
-    t = f'Most Expected {nm} Questions 2027, Class 12 HSC, with Answers'
-    d = f'{len(B)} most repeated Class 12 {nm} questions for the Maharashtra HSC exam 2027, with point-wise answers. From the 2022–2026 board papers. Free PDF.'
+<nav class="nx" aria-label="More"><a class="n g" href="/12th/mock-tests/{sid}/"><span class="ic">{I["papers"]}</span><span><small>Next: test yourself</small><b>10 {nm} papers to practise</b></span>{I["arrow"]}</a><a class="g" href="/12th/{sid}/{REP}.html"><small>Also learn</small><b>Repeated {nm} questions</b></a><a class="g" href="/12th/{sid}/"><small>Go back</small><b>All of {nm}</b></a></nav>{S["note"]}</div></main>"""
+    t = f'Most Expected {nm} Questions 2027 | Class 12 HSC Board'
+    d = f'{len(B)} most expected Class 12 {nm} questions for the Maharashtra HSC exam 2027, from every chapter, with answers. Based on 2022–2026 board papers. Free PDF.'
     sch = [crumbs(items), {'@context': 'https://schema.org', '@type': 'LearningResource', 'name': f'Most expected Class 12 {nm} questions 2027', 'description': d, 'url': SITE + url, 'inLanguage': 'en-IN', 'educationalLevel': 'Class 12', 'learningResourceType': 'Question bank with solutions', 'isAccessibleForFree': True, 'dateModified': TODAY, 'publisher': ORG}]
     write(url, page(t, d, SITE + url, main, sch, og=f'/12th/share/{sid}-{EXP}.jpg', sub=sid)); return url
-def expected_list(S, n, h, sub):
-    li = ''.join(f'<li><a href="{c["url"]}#{q["id"]}"><span>{q["qh"]}<small>{E(c["t"])}, asked {len(q["y"])} times</small></span></a></li>' for q, c in S['best'][:n])
-    return f'<section class="exp g"><div class="sh"><img src="/assets/board/expected.svg" alt="" width="46" height="46"><div><h2>{h}</h2><p>{sub}</p></div></div><ol>{li}</ol><a class="more" href="/12th/{S["sid"]}/{EXP}.html">See all {len(S["best"])} with answers {I["arrow"]}</a></section>'
+def repeated_page(S):
+    sid, nm = S['sid'], S['name']; url = f'/12th/{sid}/{REP}.html'; B = S['again']; items = TOP + [(nm, f'/12th/{sid}/'), ('Repeated questions', url)]
+    ks = {q['k'] for q, _ in B}; no = 0; out = ''; many = sum(len(q['y']) > 2 for q, _ in B)
+    for n in sorted({len(q['y']) for q, _ in B}, reverse=True):
+        g = [x for x in B if len(x[0]['y']) == n]
+        out += f'<section class="sec qsec" id="asked-{n}"><h2>Asked {n} times</h2><p>{len(g)} question{"s" if len(g) > 1 else ""} from the 8 board papers of 2022 to 2026.</p>'
+        for q, c in g: no += 1; out += qcard(q, S, no, f'r{no}', c)
+        out += '</section>'
+    main = f"""<main><div class="wrap">{crumb_html(items)}
+<div class="head"><div class="hi"><h1>Repeated {nm} questions<small>Class 12 HSC, Maharashtra Board, 2022 to 2026, with answers</small></h1><img src="/assets/board/repeated.svg" alt="" width="70" height="70"></div>
+<p>{len(B)} {nm} questions that the board asked in two or more papers. {many} of them came three or more times. The most repeated are first.</p></div>
+{acts(url, f"Repeated Class 12 {nm} board questions 2022 to 2026, with answers. Free PDF.", f"/12th/share/{sid}-{REP}-story.jpg", f"/12th/pdf/{pdf_name(sid, REP)}")}</div>
+{bar([('all', f'All {len(B)}')] + [(kinds(S)[k][0], n) for k, n in btn(S) if k in ks])}
+<div class="wrap">{TOOLS}{out}
+<nav class="nx" aria-label="More"><a class="n g" href="/12th/mock-tests/{sid}/"><span class="ic">{I["papers"]}</span><span><small>Next: test yourself</small><b>10 {nm} papers to practise</b></span>{I["arrow"]}</a><a class="g" href="/12th/{sid}/{EXP}.html"><small>Also learn</small><b>Most expected {nm} questions</b></a><a class="g" href="/12th/{sid}/"><small>Go back</small><b>All of {nm}</b></a></nav>{S["note"]}</div></main>"""
+    t = f'Most Repeated {nm} Questions, Class 12 HSC Board 2022–2026'
+    d = f'{len(B)} repeated Class 12 {nm} questions from Maharashtra HSC board papers 2022 to 2026, with years and point-wise answers. PYQ revision for 2027. Free PDF.'
+    sch = [crumbs(items), {'@context': 'https://schema.org', '@type': 'LearningResource', 'name': f'Repeated Class 12 {nm} board questions 2022 to 2026', 'description': d, 'url': SITE + url, 'inLanguage': 'en-IN', 'educationalLevel': 'Class 12', 'learningResourceType': 'Previous year questions with solutions', 'isAccessibleForFree': True, 'dateModified': TODAY, 'publisher': ORG}]
+    write(url, page(t, d, SITE + url, main, sch, og=f'/12th/share/{sid}-{REP}.jpg', sub=sid)); return url
+def three(S):   # the three boxes of a subject
+    sid = S['sid']
+    b = [(f'/12th/{sid}/{EXP}.html', 'expected', 'Most expected questions', f'{len(S["best"])} questions for 2027, from every chapter'), (f'/12th/{sid}/{REP}.html', 'repeated', 'Repeated questions', f'{len(S["again"])} questions asked in 2 or more board papers'),
+         (f'/12th/mock-tests/{sid}/', 'papers', 'Questions to practice', '10 full papers: 5 PYQ sets and 5 expected sets')]
+    return '<nav class="three" aria-label="' + S['name'] + '">' + ''.join(f'<a class="g" href="{u}"><img src="/assets/board/{i}.svg" alt="" width="66" height="66"><span><b>{n}</b><small>{x}</small></span>{I["right"]}</a>' for u, i, n, x in b) + '</nav>'
 PATTERN = ((('A', '10 MCQs and 8 very short answers, 1 mark each', 18), ('B', 'Any 8 of 12, 2 marks each', 16), ('C', 'Any 8 of 12, 3 marks each', 24), ('D', 'Any 3 of 5, 4 marks each', 12)),
            (('A', '8 MCQs of 2 marks each and 4 very short answers of 1 mark each', 20), ('B', 'Any 8 of 12, 2 marks each', 16), ('C', 'Any 8 of 12, 3 marks each', 24), ('D', 'Any 5 of 8, 4 marks each', 20)))
 def subject_page(S):
-    sid, nm = S['sid'], S['name']; url = f'/12th/{sid}/'; items = [('Home', '/'), ('Class 12', '/12th/'), (nm, url)]; chs = S['chs']
+    sid, nm = S['sid'], S['name']; url = f'/12th/{sid}/'; items = TOP + [(nm, url)]; chs = S['chs']
     main = f"""<main><div class="wrap">{crumb_html(items)}
 <div class="head"><div class="hi"><h1>Class 12 {nm}<small>Important questions with answers, all {len(chs)} chapters, HSC 2027</small></h1><img src="/assets/board/{sid}.svg" alt="" width="76" height="76"></div>
-<p>Tap a chapter. You get every board question with its answer, on one page.</p></div>
-<section aria-label="{nm} chapters">{chapter_cards(S)}</section>
+<p>Start with one of these three, or go chapter by chapter below. Free, no login.</p></div>
+{three(S)}
+<section class="sec" id="chapters"><h2>All {len(chs)} {nm} chapters</h2><p>Every board question of the chapter with its answer, on one page.</p>{chapter_cards(S)}</section>
 {overview("What you get in " + nm, round(100*S["A"]/S["N"]), [("Questions with answers", S["N"]), ("From board papers", S["A"]), (S["longbtn"], S["D"]), ((S["num"][0].upper() + S["num"][1:]) if "num" in S else "Solved numericals", S["M"])])}
-{expected_list(S, 8, f"Most expected {nm} questions 2027", "Asked again and again since 2022.")}
 <section class="sec"><h2>Share {nm} with your class</h2><p>Send this page to your group.</p>{acts(url, f"Class 12 {nm}: all chapters, important questions with answers for HSC 2027. Free.", f"/12th/share/{sid}-story.jpg")}</section>
 <section class="sec"><h2>Paper pattern</h2><p>The {nm} theory paper is {80 if sid == "maths" else 70} marks in 3 hours.</p><div class="tw g"><table><thead><tr><th>Section</th><th>Questions</th><th>Marks</th></tr></thead><tbody>{"".join(f"<tr><td>{x}</td><td>{y}</td><td>{z}</td></tr>" for x, y, z in PATTERN[sid == "maths"])}</tbody></table></div></section>
-<nav class="nx" aria-label="More"><a class="n g" href="/12th/mock-tests/{sid}/"><span class="ic">{I["papers"]}</span><span><small>Next: test yourself</small><b>10 expected {nm} papers 2027</b></span>{I["arrow"]}</a><a class="g solo" href="/12th/"><small>Back to dashboard</small><b>Class 12 Board Hacks</b></a></nav>
+<nav class="nx" aria-label="More"><a class="n g" href="/12th/mock-tests/{sid}/"><span class="ic">{I["papers"]}</span><span><small>Next: test yourself</small><b>10 {nm} papers to practise</b></span>{I["arrow"]}</a><a class="g solo" href="/12th/"><small>Go back</small><b>Class 12 Board Hacks</b></a></nav>
 {f'<p class="note" style="margin-bottom:-14px">{S["src"]}</p>' if S["src"] else ""}{S["note"]}</div></main>"""
-    t = f'Class 12 {nm} Important Questions 2027 with Answers | HSC Board'
+    t = f'Class 12 {nm} Important Questions 2027 with Answers, HSC'
     d = f'Class 12 {nm} important questions for HSC 2027: all {len(chs)} chapters, {S["A"]} Maharashtra Board questions with answers, step by step. Free PDFs.'
     sch = [crumbs(items), {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': t, 'description': d, 'url': SITE + url, 'publisher': ORG, 'mainEntity': {'@type': 'ItemList', 'itemListElement': [{'@type': 'ListItem', 'position': j + 1, 'name': c['t'], 'url': SITE + c['url']} for j, c in enumerate(chs)]}}]
     write(url, page(t, d, SITE + url, main, sch, og=f'/12th/share/{sid}.jpg', sub=sid)); return url
 FAQ = [('Is Class 12 Board Hacks free?', 'Yes. Every chapter and every PDF is free, with no login and no phone number.'),
        ('Which board is this for?', 'HSC Class 12 Science, Maharashtra State Board. Physics, Chemistry and Maths are ready now.'),
        ('What is inside each chapter?', 'Each chapter has the questions asked in the Maharashtra Board HSC papers from 2022 to 2026, with point-wise answers. Physics has derivations, diagrams and numericals, Chemistry has reactions and structures, and Maths has proofs, graphs and step-by-step solutions. Every chapter has a free PDF.'),
-       ('Will the expected questions come in the 2027 exam?', 'No one can promise that. These are the questions the board has repeated most since 2022, so they are the best place to start.'),
-       ('Where is MindSkyra Institute?', 'Uttam Nagar, Pune, near NDA Road. We teach Class 7 to 12 in the classroom, and online across India. WhatsApp +91 70586 23898 to book a free demo.')]
+       ('Will the expected questions come in the 2027 exam?', 'No one can promise that. They are repeated and high-mark questions from the 2022 to 2026 board papers, so they are a good place to start.'),
+       ('Where is MindSkyra Institute?', 'Uttam Nagar, Pune, near NDA Road. We teach Class 7 to 12 in the classroom for students of Uttam Nagar, Shivane, Warje, NDA Road and Kothrud, and online for students across Maharashtra and India. WhatsApp +91 70586 23898 to book a free demo.')]
 def hub(data):
-    ALL = list(data.values()); url = '/12th/'; items = [('Home', '/'), ('Class 12 Board Hacks', url)]
+    ALL = list(data.values()); url = '/12th/'; items = TOP
     N, A = (sum(S[k] for S in ALL) for k in 'NA')
-    tiles = [(f'/12th/{S["sid"]}/', S['sid'], S['name'], f'{len(S["chs"])} chapters') for S in ALL] + [(f'/12th/physics/{EXP}.html', 'expected', 'Expected', '2027 questions'), ('/12th/mock-tests/', 'papers', 'Mock papers', '30 with solutions'), ('/mhtcet/', 'cet', 'MHT-CET', 'Free mock tests')]
+    tiles = [(f'/12th/{S["sid"]}/', S['sid'], S['name'], f'{len(S["chs"])} chapters, 10 papers') for S in ALL]
     idx = [[c['t'], c['url'], S['name'], f'{len(c["qs"])} questions'] for S in ALL for c in S['chs']]
     old = {'maths': 'math'}   # older links point to /12th/#math
     lists = ''.join(f'<div class="g" id="{old.get(S["sid"], S["sid"])}"><h3><a href="/12th/{S["sid"]}/">{S["name"]}</a></h3>' + ''.join(f'<a href="{c["url"]}">{c["i"]+1}. {E(c["t"])}</a>' for c in S['chs']) + '</div>' for S in ALL)
     main = f"""<main><div class="wrap">{crumb_html(items)}
-<div class="head"><h1>Class 12 Board Hacks<small>HSC Science, Maharashtra Board, exam 2027</small></h1><p>Choose a subject, tap a chapter, and revise every board question with its answer.</p></div>
-<section class="ban"><img src="/assets/board/cap.svg" alt="" width="200" height="200"><p>Learn, practice, excel</p><h2>Most expected questions 2027</h2><div class="go">{"".join(f'<a href="/12th/{S["sid"]}/{EXP}.html">{S["name"]} {I["arrow"]}</a>' for S in ALL)}</div></section>
-<nav class="tiles" aria-label="Subjects">{"".join(f'<a class="tile g" href="{u}"><img src="/assets/board/{i}.svg" alt="" width="58" height="58"><b>{n}</b><small>{s}</small></a>' for u, i, n, s in tiles)}</nav>
+<div class="head"><h1>Class 12 Board Hacks<small>HSC Science, Maharashtra Board, exam 2027</small></h1><p>Choose your subject. Each one has most expected questions, repeated questions, 10 papers to practise, and every chapter with answers. Free, no login.</p></div>
+<nav class="tiles subj" aria-label="Subjects">{"".join(f'<a class="tile g" href="{u}"><img src="/assets/board/{i}.svg" alt="" width="58" height="58"><b>{n}</b><small>{s}</small></a>' for u, i, n, s in tiles)}</nav>
 <div class="find">{I["search"]}<input id="lxSearch" type="search" placeholder="Search a chapter" autocomplete="off" aria-label="Search Class 12 chapters"><div class="res" id="lxResults" hidden></div></div>
 {overview("Your 2027 question bank", round(100*A/N), [("Questions with answers", f"{N:,}")] + [(S["name"], S["N"]) for S in ALL])}
 <section class="sec"><h2>Share with your class</h2><p>Free for everyone, no login.</p>{acts(url, "Class 12 Board Hacks: Physics, Chemistry and Maths important questions with answers for HSC 2027. Free.", "/12th/share/class-12-story.jpg")}</section>
@@ -384,9 +415,9 @@ def main():
     data = load(); urls = []; summary = {}
     for sid, S in data.items():
         for c in S['chs']: chapter_page(S, c); urls.append((c['url'], '0.85'))
-        urls += [(subject_page(S), '0.95'), (expected_page(S), '0.95')]
-        summary[sid] = {'total': S['N'], 'asked': S['A'], 'deriv': S['D'], 'num': S['M'], 'expected': len(S['best']), 'chapters': [{'t': c['t'], 'u': c['url'], 'n': len(c['qs'])} for c in S['chs']]}
-        print(sid, S['N'], 'questions,', S['A'], 'from papers,', S['D'], 'long,', S['M'], 'numericals,', len(S['best']), 'expected')
+        urls += [(subject_page(S), '0.95'), (expected_page(S), '0.95'), (repeated_page(S), '0.95')]
+        summary[sid] = {'total': S['N'], 'asked': S['A'], 'deriv': S['D'], 'num': S['M'], 'expected': len(S['best']), 'repeated': len(S['again']), 'chapters': [{'t': c['t'], 'u': c['url'], 'n': len(c['qs'])} for c in S['chs']]}
+        print(sid, S['N'], 'questions,', S['A'], 'from papers,', S['D'], 'long,', S['M'], 'numericals,', len(S['best']), 'expected,', len(S['again']), 'repeated')
     hub(data)
     json.dump(summary, open(os.path.join(HERE, 'summary.json'), 'w'), indent=1)
     sm = os.path.join(ROOT, 'sitemap.xml'); x = open(sm, encoding='utf-8').read()
