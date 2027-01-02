@@ -5,11 +5,11 @@ Board Hacks – chapter PDFs and share pictures
   /12th/share/<page>.jpg       1200×630 preview (WhatsApp, Google, Facebook)
   /12th/share/<page>-story.jpg 1080×1920 Instagram story
 Run:  python3 library-src/board-src/build_share.py  then  python3 library-src/board-src/build_board.py  (puts the PDF sizes on the pages)
-      needs: pip install playwright, and Google Chrome.   Options: pdf | img  to build only one kind
+      needs: pip install playwright, and Google Chrome.   Options: pdf | img  to build only one kind; --only word,word  to build only files with a word in their name
 """
 import os, sys
 import build_board as bb
-from build_board import E, ROOT, KIND, EXP, years, pdf_name
+from build_board import E, ROOT, KIND, EXP, REP, years, pdf_name
 from build_mocks import CSS as BASE
 PDF = os.path.join(ROOT, '12th', 'pdf'); IMG = os.path.join(ROOT, '12th', 'share')
 FONT = f"@font-face{{font-family:'Plus Jakarta Sans';src:url(file://{ROOT}/assets/fonts/plus-jakarta-sans.woff2);font-weight:200 800}}"
@@ -53,15 +53,23 @@ def card(title, sub, icon, story, line):
 <div class="b" style="{'margin-top:auto' if story else 'margin-top:0'}"><span class="u">mindskyra.com/12th</span><span>Free, no login</span></div></div></body></html>"""
 def main():
     from playwright.sync_api import sync_playwright
-    data = bb.load(); do = sys.argv[1:] or ['pdf', 'img']; tot = 0
+    data = bb.load(); only = sys.argv[sys.argv.index('--only') + 1].split(',') if '--only' in sys.argv else ['']; do = [a for a in sys.argv[1:] if a in ('pdf', 'img')] or ['pdf', 'img']; tot = 0
     os.makedirs(PDF, exist_ok=True); os.makedirs(IMG, exist_ok=True); docs, cards = [], [('class-12', 'Class 12 Board Hacks', 'Physics, Chemistry and Maths important questions with answers, HSC 2027', 'cap', f'{sum(S["N"] for S in data.values()):,} questions with point-wise answers, chapter by chapter')]
     for sid, S in data.items():
         nm = S['name']
         for c in S['chs']:
             docs.append((pdf_name(sid, c['slug']), f'{c["t"]}: Class 12 {nm}', doc(S, c['t'], f'Class 12 {nm}, chapter {c["i"]+1}. Important questions with answers for HSC 2027', ([('Most expected in 2027', ['<ol style="margin:0 0 2mm;padding-left:10mm">' + ''.join(f'<li style="margin-bottom:1mm">{q["qh"]} <small style="color:#46527f">(Q. {q["no"]})</small></li>' for q in c['rep']) + '</ol>'])] + groups(c['qs'], S)))))
             cards.append((f'{sid}-{c["slug"]}', c['t'], f'Class 12 {nm} important questions with answers, HSC 2027', c['g'], f'{len(c["qs"])} questions with point-wise answers. Free PDF.'))
-        docs.append((pdf_name(sid, EXP), f'Most expected {nm} questions 2027', doc(S, f'Most expected {nm} questions 2027', f'Class 12 HSC, Maharashtra Board. {len(S["best"])} most repeated questions with answers', groups(S['best'], S, True))))
-        cards += [(sid, f'Class 12 {nm}', f'All {len(S["chs"])} chapters. Important questions with answers, HSC 2027', sid, f'{S["N"]} questions with point-wise answers. Free PDFs.'), (f'{sid}-{EXP}', f'Most expected {nm} questions 2027', 'Class 12 HSC board, with answers', 'expected', 'The questions the board repeats most. Free PDF.')]
+        docs.append((pdf_name(sid, EXP), f'Most expected {nm} questions 2027', doc(S, f'Most expected {nm} questions 2027', f'Class 12 HSC, Maharashtra Board. {len(S["best"])} questions from all chapters, with answers', groups(S['best'], S, True))))
+        again = []; no = 0
+        for n in sorted({len(q['y']) for q, _ in S['again']}, reverse=True):
+            g = []
+            for q, c in S['again']:
+                if len(q['y']) == n: no += 1; g.append(q_html(q, S, no, c['t']))
+            again.append((f'Asked {n} times', g))
+        docs.append((pdf_name(sid, REP), f'Repeated {nm} questions 2022 to 2026', doc(S, f'Repeated {nm} questions', f'Class 12 HSC, Maharashtra Board, 2022 to 2026. {no} questions with answers', again)))
+        cards += [(sid, f'Class 12 {nm}', f'All {len(S["chs"])} chapters. Important questions with answers, HSC 2027', sid, f'{S["N"]} questions with point-wise answers. Free PDFs.'), (f'{sid}-{EXP}', f'Most expected {nm} questions 2027', 'Class 12 HSC board, with answers', 'expected', 'Repeated and high-mark board questions from every chapter. Free PDF.'), (f'{sid}-{REP}', f'Repeated {nm} questions', 'Class 12 HSC board 2022 to 2026, with answers', 'repeated', f'{len(S["again"])} questions the board asked again. Free PDF.')]
+    docs = [d for d in docs if any(w in d[0] for w in only)]; cards = [c for c in cards if any(w in c[0] for w in only)]
     with sync_playwright() as p:
         b = p.chromium.launch(executable_path=os.environ.get('CHROME', '/usr/bin/google-chrome'), args=['--no-sandbox']); g = b.new_page(); tmp = '/tmp/msk-share.html'
         def show(h): open(tmp, 'w', encoding='utf-8').write(h); g.goto('file://' + tmp); g.evaluate('document.fonts.ready.then(()=>1)')

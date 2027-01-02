@@ -240,35 +240,35 @@ def hub(files):
     ld = lambda t, d, u, subs: {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': t, 'description': d, 'url': SITE + u, 'publisher': bb.ORG, 'mainEntity': {'@type': 'ItemList', 'itemListElement': [{'@type': 'ListItem', 'position': n+1, 'name': f'{INFO[s][0]} Expected Paper 2027 Set {i}', 'url': f'{SITE}{url}pdf/{files[(s, i, 0)][0]}'} for n, (s, i) in enumerate((s, i) for s in subs for i in range(1, NSETS[s]+1))]}}
     def write(path, h): os.makedirs(path, exist_ok=True); open(os.path.join(path, 'index.html'), 'w', encoding='utf-8').write(h)
     # choose a subject
-    items = [('Home', '/'), ('Class 12', '/12th/'), ('Mock papers 2027', url)]; t = 'HSC Class 12 Expected Question Papers 2027 PDF with Solutions'
+    items = bb.TOP + [('Practice papers', url)]; t = 'HSC Class 12 Expected Question Papers 2027 PDF with Solutions'
     d = f'{tot} free expected question papers for the Maharashtra HSC Class 12 exam 2027: 10 each for Physics, Chemistry and Maths, with solutions in PDF.'
     main = f"""<main><div class="wrap">{bb.crumb_html(items)}
 <div class="head"><div class="hi"><h1>Expected question papers 2027<small>Class 12 HSC Physics, Chemistry and Maths, with solutions</small></h1><img src="/assets/board/papers.svg" alt="" width="76" height="76"></div>
 <p>{tot} full mock papers in PDF, in the board pattern. Choose your subject. Free, no login.</p></div>
 {nav()}
 {bb.acts(url, f"{tot} expected Class 12 HSC papers for 2027 with solutions: Physics, Chemistry and Maths. Free PDF.", "/12th/share/class-12-story.jpg")}
-<section class="sec"><h2>What each subject has</h2><ol class="how"><li><b>Sets 1 to 5:</b> questions the board has repeated.</li><li><b>Sets 6 to 10:</b> new expected questions on the important topics of every chapter, by weightage.</li><li>Every set has a question paper and full solutions.</li></ol></section>
+<section class="sec"><h2>What each subject has</h2><ol class="how"><li><b>Sets 1 to 5, PYQ sets:</b> made from previous year board questions.</li><li><b>Sets 6 to 10:</b> new expected questions on the important topics of every chapter, by weightage.</li><li>Every set has a question paper and full solutions.</li></ol></section>
 {how('<a href="/12th/physics/">Physics</a>, <a href="/12th/chemistry/">Chemistry</a> and <a href="/12th/maths/">Maths</a>')}
-<nav class="nx" aria-label="More"><a class="n g" href="/12th/physics/{bb.EXP}.html"><span class="ic">{I["star"]}</span><span><small>Before you start</small><b>Most expected questions 2027</b></span>{I["arrow"]}</a><a class="g solo" href="/12th/"><small>Back to dashboard</small><b>Class 12 Board Hacks</b></a></nav>
+<nav class="nx" aria-label="More"><a class="g solo" href="/12th/"><small>Go back</small><b>Class 12 Board Hacks</b></a></nav>
 {note}</div></main>"""
     write(OUT, bb.page(t, d, SITE + url, main, [bb.crumbs(items), ld(t, d, url, INFO)]))
     # one page for each subject
     for sub, (nm, mk, _) in INFO.items():
-        sh = SH[sub]; u = f'{url}{sub}/'; q = 44 if sub == 'maths' else 47; ch = len(NEWW[sub]); items = [('Home', '/'), ('Class 12', '/12th/'), ('Mock papers', url), (sh, u)]
+        sh = SH[sub]; u = f'{url}{sub}/'; q = 44 if sub == 'maths' else 47; ch = len(NEWW[sub]); items = bb.TOP + [(sh, f'/12th/{sub}/'), ('Questions to practice', u)]
         row = lambda i: f'<li class="g"><b>{sh} set {i}</b><small>{"Based on a 2026-27 prelim, " if (sub, i) == ("physics", 6) else f"{mk} marks, 3 hours, "}{q} questions</small><span><a class="dl p g" href="{url}pdf/{files[(sub, i, 0)][0]}" download>{I["dl"]}Paper<small>PDF, {kb(files[(sub, i, 0)])}</small></a><a class="dl g" href="{url}pdf/{files[(sub, i, 1)][0]}" download>{I["dl"]}Solutions<small>PDF, {kb(files[(sub, i, 1)])}</small></a></span></li>'
-        t = f'HSC Class 12 {sh} Expected Question Papers 2027 PDF with Solutions'; d = f'10 free {nm} papers for the Maharashtra HSC Class 12 exam 2027, with solutions in PDF: 5 from repeated board questions and 5 with new expected questions.'
+        t = f'Class 12 {sh} Question Papers 2027 with Solutions PDF | HSC'; d = f'10 free {nm} papers for the Maharashtra HSC Class 12 exam 2027, with solutions in PDF: 5 PYQ sets and 5 sets of new expected questions.'
         pat = 'Section A 20, B 16, C 24 and D 20 marks' if sub == 'maths' else 'Section A 18, B 16, C 24 and D 12 marks'; pre = ' Set 6 is based on a 2026-27 college preliminary exam. Sets 7 to 10 follow' if sub == 'physics' else ' They follow'
         main = f"""<main><div class="wrap">{bb.crumb_html(items)}
-<div class="head"><div class="hi"><h1>{sh} expected papers 2027<small>10 full papers with solutions, Class 12 HSC</small></h1><img src="/assets/board/{sub}.svg" alt="" width="76" height="76"></div>
+<div class="head"><div class="hi"><h1>{sh} questions to practice<small>10 full papers with solutions, Class 12 HSC 2027</small></h1><img src="/assets/board/{sub}.svg" alt="" width="76" height="76"></div>
 <p>{mk} marks, 3 hours. {pat}, with choice in B, C and D. Free PDF, no login.</p></div>
-{nav(sub)}
+<nav class="tiles two" aria-label="{sh} papers"><a class="tile g" href="#board"><b>5 PYQ sets</b><small>Sets 1 to 5, previous year questions</small></a><a class="tile g" href="#expected"><b>5 expected sets</b><small>Sets 6 to 10, new questions for 2027</small></a></nav>
 {bb.acts(u, f"10 expected Class 12 HSC {sh} papers for 2027 with solutions. Free PDF.", f"/12th/share/class-12-story.jpg")}
-<section class="sec" id="board"><h2>Sets 1 to 5: board repeated questions</h2><p>Questions and types that the board has repeated in the 2022 to 2026 papers.</p><ol class="mk">{"".join(row(i) for i in range(1, 6))}</ol></section>
-<section class="sec" id="expected" style="margin-top:40px;border-top:5px solid var(--c);padding-top:20px"><h2 style="font-size:clamp(25px,6vw,34px);color:var(--c)">Our expected questions start here</h2><p><b>Sets 6 to 10.</b> New questions written by MindSkyra on the important topics of all {ch} chapters.{pre} the board’s chapter weightage.</p><ol class="mk">{"".join(row(i) for i in range(6, 11))}</ol></section>
+<section class="sec" id="board"><h2>5 PYQ sets</h2><p>Previous year questions in full papers. Nearly all the written questions came in the 2022 to 2026 board papers, and most MCQs are from past MHT-CET papers.</p><ol class="mk">{"".join(row(i) for i in range(1, 6))}</ol></section>
+<section class="sec" id="expected" style="margin-top:40px;border-top:5px solid var(--c);padding-top:20px"><h2 style="font-size:clamp(25px,6vw,34px);color:var(--c)">5 expected sets for 2027</h2><p><b>Sets 6 to 10.</b> New questions written by MindSkyra on the important topics of all {ch} chapters.{pre} the board’s chapter weightage.</p><ol class="mk">{"".join(row(i) for i in range(6, 11))}</ol></section>
 {how(f'<a href="/12th/{sub}/">{sh} questions with answers</a>')}
-<nav class="nx" aria-label="More"><a class="n g" href="/12th/{sub}/{bb.EXP}.html"><span class="ic">{I["star"]}</span><span><small>Before you start</small><b>Most expected {sh} questions</b></span>{I["arrow"]}</a><a class="g solo" href="/12th/"><small>Back to dashboard</small><b>Class 12 Board Hacks</b></a></nav>
+<nav class="nx" aria-label="More"><a class="n g" href="/12th/{sub}/{bb.EXP}.html"><span class="ic">{I["star"]}</span><span><small>Before you start</small><b>Most expected {sh} questions</b></span>{I["arrow"]}</a><a class="g solo" href="/12th/{sub}/"><small>Go back</small><b>All of {sh}</b></a></nav>
 {note}</div></main>"""
-        write(os.path.join(OUT, sub), bb.page(t, d, SITE + u, main, [bb.crumbs(items), ld(t, d, u, [sub])], key=url, sub=sub))
+        write(os.path.join(OUT, sub), bb.page(t, d, SITE + u, main, [bb.crumbs(items), ld(t, d, u, [sub])], sub=sub))
     sm = os.path.join(ROOT, 'sitemap.xml'); x = open(sm, encoding='utf-8').read(); x = re.sub(r'  <url><loc>[^<]*/12th/mock-tests/[^\n]*\n', '', x)
     us = [(url, '0.95')] + [(f'{url}{s}/', '0.95') for s in INFO] + [(f'{url}pdf/{v[0]}', '0.8') for k, v in files.items()]
     open(sm, 'w', encoding='utf-8').write(x.replace('</urlset>', ''.join(f'  <url><loc>{SITE}{u}</loc><lastmod>{bb.TODAY}</lastmod><priority>{p}</priority></url>\n' for u, p in us) + '</urlset>'))

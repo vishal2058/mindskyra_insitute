@@ -45,6 +45,14 @@ h1,h2,h3{color:var(--ink);font-weight:800;line-height:1.2;letter-spacing:-.02em;
 .tile{display:flex;flex-direction:column;align-items:center;gap:7px;padding:15px 6px 14px;text-align:center;border-radius:22px;transition:transform .15s}.tile img{width:58px;height:58px;filter:drop-shadow(0 6px 7px rgba(20,60,190,.28))}
 .tile b{font-size:15.5px;line-height:1.25;color:var(--ink);font-weight:700}.tile small{font-size:12.5px;line-height:1.35;color:var(--muted);font-weight:500}
 .tile:active,.chs a:active{transform:scale(.98)}.tile:hover,.chs a:hover{border-color:var(--c2)}
+/* way back: one step and home */
+.bk{display:flex;flex-wrap:wrap;gap:10px;padding:14px 0 0}.bk .pill{min-height:46px;padding:0 16px;font-size:15px}.bk svg{width:20px;height:20px;color:var(--c)}.bk a:hover{border-color:var(--c2)}.bk+.crumbs{padding-top:12px}
+@media(max-width:639px){.bk{flex-wrap:nowrap;gap:8px}.bk .pill{min-width:0;padding:0 13px;font-size:14px}.bk .pill+.pill{flex:none}.bk+.crumbs{display:none}}
+.tw td a{color:var(--c);text-decoration:underline;text-underline-offset:3px}
+/* the three boxes of a subject */
+.three{display:grid;gap:12px;margin:2px 0 6px}.three a{display:grid;grid-template-columns:66px minmax(0,1fr) 22px;gap:16px;align-items:center;padding:18px 16px;transition:transform .15s}.three a:hover{border-color:var(--c2)}.three a:active{transform:scale(.98)}
+.three img{width:66px;height:66px;filter:drop-shadow(0 6px 7px rgba(20,60,190,.28))}.three b{display:block;font-size:20px;font-weight:800;line-height:1.25;color:var(--ink);letter-spacing:-.01em}.three small{display:block;margin-top:4px;font-size:14.5px;line-height:1.45;color:var(--muted)}
+.tiles.two{grid-template-columns:1fr 1fr;margin:0 0 18px}.tiles.two .tile{justify-content:center;padding:16px 10px}.tiles.two b{font-size:18px}
 /* overview ring */
 .ov{padding:18px 20px;margin-top:16px}.ov h2{font-size:20px;margin-bottom:12px}.ov>div{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center}
 .ring{position:relative;width:128px;height:128px}.ring svg{width:100%;height:100%;transform:rotate(-90deg)}.ring circle{fill:none;stroke-width:11}.ring .r0{stroke:#c2dafd}.ring .r1{stroke:url(#rg);stroke-linecap:round}[data-theme=dark] .ring .r0{stroke:#1d3a86}
@@ -121,8 +129,22 @@ dialog.sheet{margin:auto auto 0;width:100%;max-width:460px;border:0;border-radiu
 .a{padding:4px 22px 16px 70px}.q>summary{padding:18px 22px}.q h3{font-size:18.5px}.nx{grid-template-columns:1fr 1fr 1.5fr}.nx .n{grid-column:auto;order:3}.nx .solo{grid-column:auto}.acts{grid-template-columns:1.7fr 1fr 1fr 1fr}.act.pdf{grid-column:auto}
 dialog.sheet{margin:auto;border-radius:28px}.ban{padding:32px 34px}.ban>img{right:26px}}
 @media(min-width:900px){.chs.c3{grid-template-columns:repeat(3,1fr)}.tn{display:flex}.bn{display:none}footer{padding-bottom:36px}.login{width:auto;padding:0 16px}.login span{display:inline}.tiles{grid-template-columns:repeat(6,1fr)}.tile{padding:20px 8px}.top .wrap{height:54px}.bar{top:70px}.toast{bottom:28px}.lg{margin-right:8px}.tn{margin-right:auto}}
+@media(min-width:900px){.tiles.subj{grid-template-columns:repeat(3,1fr);gap:18px}.tiles.subj .tile{padding:28px 12px}.tiles.subj img{width:88px;height:88px}.tiles.subj b{font-size:21px}.tiles.subj small{font-size:15px}.tiles.two{grid-template-columns:1fr 1fr}
+.three{grid-template-columns:repeat(3,1fr);gap:18px}.three a{grid-template-columns:1fr;justify-items:center;text-align:center;align-content:start;padding:28px 20px 24px}.three img{width:84px;height:84px}.three .arr{display:none}}
+@media(max-width:380px){.tiles.subj small{font-size:12px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-@media print{.top,.bar,.bn,.acts,.nx,.tools,footer,.qs,.v,.crumbs,.msk-inst{display:none!important}body::before{display:none}body{background:#fff}.q{break-inside:avoid-page;box-shadow:none;border-color:#bbb}}
+@media print{.bk,.top,.bar,.bn,.acts,.nx,.tools,footer,.qs,.v,.crumbs,.msk-inst{display:none!important}body::before{display:none}body{background:#fff}.q{break-inside:avoid-page;box-shadow:none;border-color:#bbb}}
 /* long equations continue on the next line, so the result is never cut off on a phone */
 .a .katex-display>.katex,.eq .katex{white-space:normal}.a .katex-display .base,.eq .base{margin:3px 0}.a .katex-display>.katex>.katex-html{white-space:normal}
 .tt td,.tt th{text-align:center!important}.tw .tt{white-space:nowrap}
+
+/* ---- same look as Free Study Resources: navy bar, white cards, gold accent ---- */
+:root{--ink:#0e1238;--text:#3b4066;--muted:#5d6288;--c:#37309c;--hc:#37309c;--c2:#37309c;--line:#dfe1ee;--bg:#f8f8fc;--bg2:#ecebfa;--page:#f4f5fa;--glass:#fff;--solid:#fff;--rim:#dfe1ee;--sh:0 1px 2px rgba(14,18,56,.05),0 10px 28px -18px rgba(14,18,56,.35);--blue:#37309c;--blue-sh:none;--nv:#0b0f33;--gd:#d8b25f}
+[data-theme=dark]{--ink:#f3f3ff;--text:#cdd0ec;--muted:#a2a7d0;--c:#b9b3ff;--hc:#b9b3ff;--c2:#b9b3ff;--line:#282d5c;--bg:#181d44;--bg2:#21265a;--page:#0a0d27;--glass:#131738;--solid:#131738;--rim:#282d5c;--sh:none;--blue:#4a42b8;--nv:#070a20}
+body::before,[data-theme=dark] body::before{background:var(--page)}
+.g,.q{border-width:1px}
+.top,[data-theme=dark] .top{background:var(--nv);border-bottom-color:#343a78;-webkit-backdrop-filter:none;backdrop-filter:none}.top .lg b{color:#fff}.top .lg small,.tn a{color:#c9cdec}.tn a:hover,[data-theme=dark] .tn a:hover{background:#151a4a;color:#fff}.tn a[aria-current],[data-theme=dark] .tn a[aria-current]{background:none;color:var(--gd)}.top .pill{background:#151a4a;border-color:#343a78;color:#fff;box-shadow:none}
+.bn,[data-theme=dark] .bn{background:var(--nv);border-color:#343a78}.bn a{color:#c9cdec}.bn a[aria-current]{background:var(--gd);color:#0b0f33}
+.nx .n small{color:#dcdaff}.nx .n{border-color:transparent}
+footer,[data-theme=dark] footer{background:var(--nv);color:#c9cdec;border-top:0}.fg b{color:#fff}.fg a:hover{color:var(--gd)}
+.bar,[data-theme=dark] .bar{background:var(--page)}
