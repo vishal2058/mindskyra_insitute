@@ -174,7 +174,7 @@ def class10():
 {faq(F)}</div>
 {open(os.path.join(HERE, '..', 'board-src', 'reader.html'), encoding='utf-8').read()}<script type="application/json" id="syll">{json.dumps(rows, ensure_ascii=False)}</script>"""
     title = 'Class 10 SSC Notes PDF, All Subjects, Maharashtra Board | Free'; desc = 'Free SSC Class 10 notes and DPPs for Maharashtra Board: Science 1, Science 2, Algebra, Geometry, English, Marathi, Hindi and Social Science. No login.'
-    page(url, title, desc, main, [crumbs(items), faq_schema(F)], '/10th/og.jpg', cur=url, js='<script src="/free-library/class10.js?v=1" defer></script>')
+    page(url, title, desc, main, [crumbs(items), faq_schema(F)], '/10th/og.jpg', cur=url, js='<script src="/free-library/class10.js?v=2" defer></script>')
 
 # ---------- first page ----------
 def hub():

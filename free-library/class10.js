@@ -3,7 +3,7 @@
   /* PDFs come live from the same Firebase database the admin panel manages */
   var PROJECT = 'pdf-learning-portal', KEY = 'AIzaSyDxDxI0dGvINdGDkQ0JlzpRAIFm38_PByQ';
   var BASE = 'https://firestore.googleapis.com/v1/projects/' + PROJECT + '/databases/(default)/documents/';
-  var CLASS = '10', CACHE = 'msk10_pdfs2', TTL = 3600e3;
+  var CLASS = '10', CACHE = 'msk10_pdfs3', TTL = 3600e3;
   var SUBJ = [
     { k: 'science-1', n: 'Science 1' }, { k: 'science-2', n: 'Science 2' }, { k: 'maths-1', n: 'Maths 1 (Algebra)' }, { k: 'maths-2', n: 'Maths 2 (Geometry)' },
     { k: 'english', n: 'English' }, { k: 'marathi', n: 'Marathi' }, { k: 'hindi', n: 'Hindi' }, { k: 'sst', n: 'Social Science' }
@@ -19,8 +19,10 @@
   /* The admin panel saves only "science" or "math". Put each PDF under part 1 or part 2: first by words in its title, then by chapter name. */
   var SYL = JSON.parse($('syll').textContent), flat = function (t) { return t.toLowerCase().replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, ' ').replace(/\b(of|the|and|in|to|part|class|10)\b/g, ' ').replace(/s\b/g, '').replace(/\s+/g, ' ').trim(); };
   function place(p) {
+    if (/^lang/.test(p.subject)) { var l = p.title.match(/english|marathi|hindi/i); if (l) p.subject = l[0].toLowerCase(); return p; }
     var k = /^math/.test(p.subject) ? 'maths' : /^sci/.test(p.subject) ? 'science' : ''; if (!k || /-[12]$/.test(p.subject)) return p;
     var t = p.title, part = '', m = t.match(k === 'science' ? /science(?:\s*(?:and|&)\s*technology)?[\s\-–:]*(?:part)?[\s\-–:]*(1|2|ii|i)\b/i : /math(?:s|ematics)?[\s\-–:]*(?:part)?[\s\-–:]*(1|2|ii|i)\b/i);
+    if (!m && !/organisms/i.test(t)) m = t.match(/\bpart[\s\-–:]*(1|2|ii|i)\b/i);   /* works when "science" is misspelled */
     if (m) part = /^(2|ii)$/i.test(m[1]) ? '2' : '1';
     else if (k === 'maths' && /algebra/i.test(t)) part = '1'; else if (k === 'maths' && /geometry/i.test(t) && !/co-?\s?ordinate/i.test(t)) part = '2';
     if (!part) { var f = ' ' + flat(t) + ' ', best = 0; Object.keys(SYL).forEach(function (s) { if (s.indexOf(k) !== 0) return; SYL[s].forEach(function (c) { var w = flat(c); if (f.indexOf(' ' + w + ' ') > -1 && w.length > best) { best = w.length; part = s.charAt(k.length + 1); } }); }); }
