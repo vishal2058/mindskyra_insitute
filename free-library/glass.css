@@ -137,3 +137,14 @@ dialog.sheet{margin:auto;border-radius:28px}.ban{padding:32px 34px}.ban>img{righ
 /* long equations continue on the next line, so the result is never cut off on a phone */
 .a .katex-display>.katex,.eq .katex{white-space:normal}.a .katex-display .base,.eq .base{margin:3px 0}.a .katex-display>.katex>.katex-html{white-space:normal}
 .tt td,.tt th{text-align:center!important}.tw .tt{white-space:nowrap}
+
+/* ---- same look as Free Study Resources: navy bar, white cards, gold accent ---- */
+:root{--ink:#0e1238;--text:#3b4066;--muted:#5d6288;--c:#37309c;--hc:#37309c;--c2:#37309c;--line:#dfe1ee;--bg:#f8f8fc;--bg2:#ecebfa;--page:#f4f5fa;--glass:#fff;--solid:#fff;--rim:#dfe1ee;--sh:0 1px 2px rgba(14,18,56,.05),0 10px 28px -18px rgba(14,18,56,.35);--blue:#37309c;--blue-sh:none;--nv:#0b0f33;--gd:#d8b25f}
+[data-theme=dark]{--ink:#f3f3ff;--text:#cdd0ec;--muted:#a2a7d0;--c:#b9b3ff;--hc:#b9b3ff;--c2:#b9b3ff;--line:#282d5c;--bg:#181d44;--bg2:#21265a;--page:#0a0d27;--glass:#131738;--solid:#131738;--rim:#282d5c;--sh:none;--blue:#4a42b8;--nv:#070a20}
+body::before,[data-theme=dark] body::before{background:var(--page)}
+.g,.q{border-width:1px}
+.top,[data-theme=dark] .top{background:var(--nv);border-bottom-color:#343a78;-webkit-backdrop-filter:none;backdrop-filter:none}.top .lg b{color:#fff}.top .lg small,.tn a{color:#c9cdec}.tn a:hover,[data-theme=dark] .tn a:hover{background:#151a4a;color:#fff}.tn a[aria-current],[data-theme=dark] .tn a[aria-current]{background:none;color:var(--gd)}.top .pill{background:#151a4a;border-color:#343a78;color:#fff;box-shadow:none}
+.bn,[data-theme=dark] .bn{background:var(--nv);border-color:#343a78}.bn a{color:#c9cdec}.bn a[aria-current]{background:var(--gd);color:#0b0f33}
+.nx .n small{color:#dcdaff}.nx .n{border-color:transparent}
+footer,[data-theme=dark] footer{background:var(--nv);color:#c9cdec;border-top:0}.fg b{color:#fff}.fg a:hover{color:var(--gd)}
+.bar,[data-theme=dark] .bar{background:var(--page)}

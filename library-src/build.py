@@ -716,3 +716,7 @@ for c in sorted([c for c in DATA['classes'] if c['slug'] not in HIDDEN_CLASSES],
     L += [""]
 open(os.path.join(ROOT, 'llms.txt'), 'w', encoding='utf-8').write('\n'.join(L))
 print('llms.txt  /llms.txt')
+
+# the first, class and subject pages come from study-src, so write them again
+import subprocess, sys
+subprocess.run([sys.executable, os.path.join(ROOT, 'library-src', 'study-src', 'build_study.py')], check=True)

@@ -6,7 +6,8 @@ const VERSION = 'msk-v3';
 const PAGES = VERSION + '-pages';
 const ASSETS = VERSION + '-assets';
 const PRECACHE = [
-  '/', '/free-library.html', '/12th/', '/offline.html',
+  '/', '/free-library.html', '/12th/', '/11th/', '/10th/', '/offline.html',
+  '/free-library/study.css?v=1', '/free-library/study.js?v=1', '/assets/fonts/bodoni-moda.woff2',
   '/free-library/library.css', '/free-library/practice.css', '/free-library/practice.js',
   '/free-library/katex/katex.min.css', '/install.js',
   '/assets/logo-mark.png', '/assets/logo-mark-160.png', '/favicon-192x192.png'

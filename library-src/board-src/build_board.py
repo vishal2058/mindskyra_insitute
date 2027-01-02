@@ -425,4 +425,7 @@ def main():
     x = re.sub(r'(<loc>[^<]*/12th/</loc><lastmod>)[^<]*', r'\g<1>' + TODAY, x)
     x = x.replace('</urlset>', ''.join(f'  <url><loc>{SITE}{u}</loc><lastmod>{TODAY}</lastmod><priority>{p}</priority></url>\n' for u, p in urls) + '</urlset>')
     open(sm, 'w', encoding='utf-8').write(x)
-if __name__ == '__main__': main()
+if __name__ == '__main__':
+    main()
+    # the class and subject pages come from study-src, so write them again
+    import subprocess, sys; subprocess.run([sys.executable, os.path.join(HERE, '..', 'study-src', 'build_study.py')], check=True)

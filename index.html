@@ -731,7 +731,7 @@ footer a:hover{color:#fff}
   .prog-wrap{grid-template-columns:1fr}
   .admit{min-height:220px}
 }
-/* room for the Board Hacks menu: this button repeats the Study Resources menu link */
+/* this button repeats the Free Study Resources menu, so it shows only on wide screens */
 @media(min-width:1101px) and (max-width:1700px){.nav-cta .btn-primary{display:none}}
 @media(min-width:1101px) and (max-width:1340px){.menu>li>a,.menu>li>button{padding:10px 8px;font-size:14.5px}.nav{gap:12px}}
 @media(min-width:1101px) and (max-width:1220px){.menu>li>a,.menu>li>button{padding:10px 4px;font-size:13.5px}}
@@ -900,22 +900,12 @@ footer a:hover{color:#fff}
             <li><a href="/neet/"><svg><use href="#i-flask"/></svg><span>NEET Mock Test<small>Free · 720 marks · 2020–2026 PYQs</small></span></a></li>
             <li><a href="/tests/"><svg><use href="#i-test"/></svg><span>All free tests<small>No login · no phone number</small></span></a></li>
           </ul></li>
-        <li><button aria-haspopup="true">Board Hacks <svg class="dd"><use href="#i-chev"/></svg></button>
+        <li><button aria-haspopup="true">Free Study Resources <svg class="dd"><use href="#i-chev"/></svg></button>
           <ul class="sub">
-            <li><a href="/12th/"><svg><use href="#i-cap"/></svg><span>Board Hacks – Class 12<small>HSC Science · board questions &amp; answers</small></span></a></li>
-            <li><a href="/12th/physics/"><svg><use href="#i-atom"/></svg><span>Class 12 Physics<small>Board questions with answers</small></span></a></li>
-            <li><a href="/12th/chemistry/"><svg><use href="#i-flask"/></svg><span>Class 12 Chemistry<small>Board questions with answers</small></span></a></li>
-            <li><a href="/12th/maths/"><svg><use href="#i-chart"/></svg><span>Class 12 Maths<small>Board questions with answers</small></span></a></li>
-            <li><a href="/12th/mock-tests/"><svg><use href="#i-target"/></svg><span>Expected Papers 2027<small>Physics, Chemistry, Maths · PDF</small></span></a></li>
-            <li><a href="/10th/"><svg><use href="#i-book"/></svg><span>Board Hacks – Class 10<small>SSC · free notes for all subjects</small></span></a></li>
-          </ul></li>
-        <li><button aria-haspopup="true">Study Resources <svg class="dd"><use href="#i-chev"/></svg></button>
-          <ul class="sub">
-            <li><a href="/free-library.html"><svg><use href="#i-book"/></svg><span>Free Study Resources<small>Everything in one place</small></span></a></li>
-            <li><a href="/12th/"><svg><use href="#i-target"/></svg><span>Class 12 Board Hacks<small>Expected, repeated and practice papers</small></span></a></li>
-            <li><a href="/free-library/hsc-class-12-pcm.html"><svg><use href="#i-cap"/></svg><span>Class 12 Science (PCM)<small>Physics · Chemistry · Maths</small></span></a></li>
-            <li><a href="/free-library/hsc-class-11-pcm.html"><svg><use href="#i-cap"/></svg><span>Class 11 Science (PCM)<small>Physics · Chemistry · Maths</small></span></a></li>
-            <li><a href="login.html"><svg><use href="#i-paper"/></svg><span>Board Papers &amp; Tests<small>Students of MindSkyra</small></span></a></li>
+            <li><a href="/12th/"><svg><use href="#i-cap"/></svg><span>Class 12<small>Chapters, board mocks, most expected</small></span></a></li>
+            <li><a href="/11th/"><svg><use href="#i-book"/></svg><span>Class 11<small>Physics, Chemistry, Maths chapters</small></span></a></li>
+            <li><a href="/10th/"><svg><use href="#i-flask"/></svg><span>Class 10<small>Science 1 and 2, Maths, languages</small></span></a></li>
+            <li><a href="/free-library.html"><svg><use href="#i-target"/></svg><span>See all<small>Every class and test in one place</small></span></a></li>
           </ul></li>
         <li><a href="#results">Results</a></li>
         <li><a href="#about">About Us</a></li>
@@ -964,25 +954,13 @@ footer a:hover{color:#fff}
         <a href="/tests/">All free tests</a>
       </div>
     </details>
-    <details class="dr-acc">
-      <summary class="dr-a"><span class="di"><svg><use href="#i-target"/></svg></span>Board Hacks <small style="color:#16a34a;margin-left:6px">Free</small><svg class="dd"><use href="#i-chev"/></svg></summary>
+    <details class="dr-acc" open>
+      <summary class="dr-a"><span class="di"><svg><use href="#i-book"/></svg></span>Free Study Resources<svg class="dd"><use href="#i-chev"/></svg></summary>
       <div class="dr-sub">
-        <a href="/12th/">Class 12 Board Hacks <small>HSC</small></a>
-        <a href="/12th/physics/">Class 12 Physics questions <small>New</small></a>
-        <a href="/12th/chemistry/">Class 12 Chemistry questions <small>New</small></a>
-        <a href="/12th/maths/">Class 12 Maths questions <small>New</small></a>
-        <a href="/12th/mock-tests/">Expected Papers 2027 PDF <small>New</small></a>
-        <a href="/10th/">Class 10 Board Hacks <small>SSC</small></a>
-      </div>
-    </details>
-    <details class="dr-acc">
-      <summary class="dr-a"><span class="di"><svg><use href="#i-book"/></svg></span>Study Resources<svg class="dd"><use href="#i-chev"/></svg></summary>
-      <div class="dr-sub">
-        <a href="/free-library.html">Free Study Resources</a>
-        <a href="/12th/">Class 12 Board Hacks <small>HSC</small></a>
-        <a href="/free-library/hsc-class-12-pcm.html">Class 12 Science (PCM)</a>
-        <a href="/free-library/hsc-class-11-pcm.html">Class 11 Science (PCM)</a>
-        <a href="login.html">Board Papers &amp; Tests</a>
+        <a href="/12th/">Class 12</a>
+        <a href="/11th/">Class 11</a>
+        <a href="/10th/">Class 10</a>
+        <a href="/free-library.html">See all</a>
       </div>
     </details>
     <a class="dr-a" href="#" data-install hidden onclick="mskInstall();return false"><span class="di"><img src="/assets/logo-mark-160.png" alt="" width="20" height="20" style="width:20px;height:20px"></span>Install MindSkyra App</a>
@@ -1371,66 +1349,29 @@ footer a:hover{color:#fff}
   </div>
 </section>
 
-<!-- ═════ BOARD HACKS (Class 12 + Class 10) — same blue glass look as the /12th/ dashboard ═════ -->
+<!-- ═════ FREE STUDY RESOURCES: choose a class ═════ -->
 <style>
-.bhx{max-width:1040px;margin:0 auto;padding:clamp(16px,3.4vw,34px);border-radius:34px;color:#25306b;border:1.5px solid #fff;background:radial-gradient(560px 380px at 100% 0,#8fc1ff,transparent 70%),radial-gradient(520px 340px at 0 40%,#fff,transparent 70%),radial-gradient(620px 420px at 100% 100%,#8dbaff,transparent 70%),#d6e7ff;box-shadow:0 26px 60px -28px rgba(10,70,210,.55)}
-.bhx a{color:inherit}
-.bhx-g{border:1.5px solid rgba(255,255,255,.95);background:linear-gradient(155deg,rgba(255,255,255,.9),rgba(255,255,255,.52) 55%,rgba(222,236,255,.7));box-shadow:inset 0 1.5px 0 #fff,inset 0 -7px 14px -6px rgba(94,155,255,.38),0 10px 24px -10px rgba(20,80,210,.34)}
-.bhx-m{position:relative;display:block;border-radius:28px;padding:24px 24px 26px;color:#fff!important;border:1.5px solid rgba(255,255,255,.55);background:radial-gradient(70% 120% at 96% 10%,#5cc3ff 0,transparent 60%),linear-gradient(135deg,#0a48dc,#1674ff 55%,#35a4ff);box-shadow:inset 0 1.5px 0 rgba(255,255,255,.55),inset 0 -8px 16px -8px rgba(0,20,130,.6),0 14px 28px -12px rgba(10,80,230,.7)}
-.bhx-m>img{position:absolute;right:10px;top:-22px;width:clamp(124px,25vw,210px);height:auto}
-.bhx-m b{display:block;max-width:62%;font-family:'Outfit',sans-serif;font-size:clamp(25px,4.6vw,38px);font-weight:800;line-height:1.12}
-.bhx-m span{display:block;max-width:60%;margin:8px 0 18px;font-size:15.5px;line-height:1.5}
-.bhx-m i{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:99px;background:#fff;color:#0a3fc4;font-style:normal;font-weight:700}.bhx-m i svg{width:18px;height:18px}
-.bhx-t{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0}
-.bhx-t a{display:flex;flex-direction:column;align-items:center;gap:6px;padding:18px 8px 16px;border-radius:22px;text-align:center}
-.bhx-t b,.bhx-x b{font-family:'Outfit',sans-serif;font-size:18px;font-weight:700;line-height:1.25;color:#0a1464}.bhx-t span,.bhx-x span{font-size:14px;line-height:1.4;color:#43518a}
-.bhx-x{display:grid;grid-template-columns:54px minmax(0,1fr) 22px;gap:14px;align-items:center;padding:14px 18px;border-radius:22px}.bhx-x>i{display:grid;place-items:center;height:54px;border-radius:17px;background:linear-gradient(135deg,#0a48dc,#35a4ff);color:#fff;font:800 24px 'Outfit',sans-serif}.bhx-x b,.bhx-x span span{display:block}.bhx-x>svg{width:22px;height:22px;color:#0b57e3}
-.bhx a:focus-visible{outline:3px solid #ffb400;outline-offset:3px}.bhx-t a:hover,.bhx-x:hover{border-color:#1f86ff}
-@media(max-width:680px){.bhx{border-radius:28px;padding:34px 12px 12px}.bhx-t{gap:10px}.bhx-t a{padding:14px 4px}.bhx-t b{font-size:16px}.bhx-t span{font-size:13px}.bhx-m{padding:22px 18px}}
+@font-face{font-family:'Bodoni Moda';src:url(/assets/fonts/bodoni-moda.woff2) format('woff2');font-weight:400 900;font-display:swap}
+.sr{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.sr-d{display:grid;grid-template-columns:1fr auto;grid-template-rows:1fr auto auto;gap:4px 16px;min-height:280px;padding:28px;border-radius:18px;border:1px solid #343a78;background:#0b0f33;color:#c9cdec;transition:border-color .2s}
+.sr-d:hover{border-color:#d8b25f}.sr-d:focus-visible{outline:3px solid #d8b25f;outline-offset:3px}
+.sr-d span{grid-column:1/3;font:600 140px/1 'Bodoni Moda',Georgia,serif;letter-spacing:-.03em;color:#d8b25f}
+.sr-d b{color:#fff;font-size:23px;line-height:1.25}.sr-d small{font-size:15px;line-height:1.5}.sr-d svg{grid-column:2;grid-row:2/4;align-self:center;width:28px;height:28px;color:#d8b25f}
+.sr-t{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;justify-content:center;margin-top:28px}.sr-t a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:12px;border:1px solid #cfd2e6;background:#fff;color:#0e1238;font-weight:700}.sr-t a:hover{border-color:#37309c}
+@media(max-width:860px){.sr{grid-template-columns:1fr;gap:14px}.sr-d{grid-template-columns:96px minmax(0,1fr) auto;grid-template-rows:auto auto;min-height:0;padding:18px 20px 18px 16px}.sr-d span{grid-column:1;grid-row:1/3;font-size:72px;text-align:center;align-self:center}.sr-d b{grid-column:2;align-self:end;font-size:20px}.sr-d small{grid-column:2}.sr-d svg{grid-column:3;grid-row:1/3;width:22px;height:22px}}
 </style>
-<section id="board-hack">
-  <div class="wrap">
-    <div class="sec-head center rv">
-      <span class="eyebrow">Free for every student</span>
-      <h2>Board <span class="u">Hacks</span></h2>
-      <p>Tap your subject to get most expected questions, repeated questions and 10 practice papers for the 2027 board exam. No login needed.</p>
-    </div>
-    <div class="bhx rv">
-      <a class="bhx-m" href="/12th/"><img src="/assets/board/cap.svg" alt="" width="200" height="200" loading="lazy"><b>Class 12 Board Hacks</b><span>1,117 Physics, Chemistry and Maths questions with point-wise answers and free PDFs.</span><i>Open dashboard <svg aria-hidden="true"><use href="#i-arrow"/></svg></i></a>
-      <div class="bhx-t">
-        <a class="bhx-g" href="/12th/physics/"><img src="/assets/board/physics.svg" alt="" width="60" height="60" loading="lazy"><b>Physics</b><span>16 chapters, 10 papers</span></a>
-        <a class="bhx-g" href="/12th/chemistry/"><img src="/assets/board/chemistry.svg" alt="" width="60" height="60" loading="lazy"><b>Chemistry</b><span>16 chapters, 10 papers</span></a>
-        <a class="bhx-g" href="/12th/maths/"><img src="/assets/board/maths.svg" alt="" width="60" height="60" loading="lazy"><b>Maths</b><span>15 chapters, 10 papers</span></a>
-      </div>
-      <a class="bhx-x bhx-g" href="/10th/"><i aria-hidden="true">10</i><span><b>Class 10 Board Hacks</b><span>SSC notes for Maths, Science, languages and Social Science</span></span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
-    </div>
-  </div>
-</section>
-
-<!-- ═════ FREE LIBRARY ═════ -->
 <section id="library" class="alt">
   <div class="wrap">
     <div class="sec-head center rv">
-      <span class="eyebrow">Free Resources</span>
-      <h2>Free Learning <span class="u">Library</span></h2>
-      <p>Guides, papers and practice material — free for every student.</p>
+      <h2>Free Study Resources</h2>
+      <p>Choose your class. Everything is free, with no login.</p>
     </div>
-    <div class="lib-grid">
-      <a class="lib rv feat" href="/12th/"><span class="free">NEW · FREE</span><div class="ic"><svg><use href="#i-target"/></svg></div><h3>Class 12 Board Hacks · HSC 2027</h3><p>Most expected questions, repeated questions and 10 practice papers each for Physics, Chemistry and Maths, with answers. No login. <b style="color:var(--violet)">Open →</b></p></a>
-      <a class="lib rv feat" href="/10th/"><span class="free">NEW · FREE</span><div class="ic"><svg><use href="#i-target"/></svg></div><h3>10th Board Hack · SSC Class 10 Notes</h3><p>Chapter-wise PDF notes for Maths, Science, English, Marathi, Hindi &amp; Social Science — read full screen, no login. <b style="color:var(--violet)">Start studying →</b></p></a>
-      <a class="lib rv feat" href="/free-library/hsc-class-12-pcm.html"><span class="free">NEW</span><div class="ic"><svg><use href="#i-test"/></svg></div><h3>Class 12 PCM · MHT-CET PYQs</h3><p>Formulas &amp; solved PYQs — Physics &amp; Maths (Part 1 &amp; 2) live</p></a>
-      <a class="lib rv feat c11" href="/free-library/hsc-class-11-pcm.html"><span class="free">NEW</span><div class="ic"><svg><use href="#i-test"/></svg></div><h3>Class 11 PCM · MHT-CET PYQs</h3><p>Motion, Laws of Motion, Gravitation &amp; more — solved PYQs</p></a>
-      <a class="lib rv feat" href="/jee-main/"><span class="free">FREE · LIVE</span><div class="ic"><svg><use href="#i-atom"/></svg></div><h3>JEE Main Mock Tests &amp; PYQs</h3><p>Full-length 300-mark JEE Main mock test plus a PYQ test of real JEE Main 2021–2026 questions — instant score, year-wise analysis and full solutions. <b style="color:var(--violet)">Start a test →</b></p></a>
-      <a class="lib rv feat" href="/neet/"><span class="free">FREE · LIVE</span><div class="ic"><svg><use href="#i-flask"/></svg></div><h3>NEET PYQ Mock Test (720 Marks)</h3><p>Full NEET paper of 180 real previous-year questions from NEET 2020–2026 — timer, +4/−1 marking, score out of 720 and full solutions. <b style="color:var(--violet)">Start the test →</b></p></a>
-      <a class="lib rv feat" href="/mhtcet/"><span class="free">NEW · FREE</span><div class="ic"><svg><use href="#i-target"/></svg></div><h3>MHT-CET 2027 Full Mock Tests</h3><p>2 full PCM papers (150 Qs, 200 marks) built on 6 years of PYQ analysis + 3 full PCM PYQ papers, with a downloadable chapter-wise report. No login. <b style="color:var(--violet)">Start →</b></p></a>
-      <a class="lib rv feat" href="/jee-main/most-expected-questions-2027.html"><span class="free">NEW · FREE</span><div class="ic"><svg><use href="#i-atom"/></svg></div><h3>JEE Main 2027 Most Expected Questions</h3><p>High-weightage chapter questions — real PYQs 2021–2026 plus 2027-pattern questions, each with a full solution. No login. <b style="color:var(--violet)">Open →</b></p></a>
-      <a class="lib rv feat" href="/neet/most-expected-questions-2027.html"><span class="free">NEW · FREE</span><div class="ic"><svg><use href="#i-flask"/></svg></div><h3>NEET 2027 Most Expected Questions</h3><p>High-yield NEET PYQs 2020–2026 from the most-asked chapters, each with a full solution. No login. <b style="color:var(--violet)">Open →</b></p></a>
-      <a class="lib rv" href="login.html"><span class="free">FREE</span><div class="ic"><svg><use href="#i-paper"/></svg></div><h3>Board Papers</h3><p>Previous years' SSC, HSC &amp; CBSE</p></a>
-      <a class="lib rv" href="/free-library/hsc-class-12-pcm/physics-rotational-dynamics.html"><span class="free">FREE</span><div class="ic"><svg><use href="#i-test"/></svg></div><h3>Practice Tests</h3><p>Chapter-wise MCQs · instant answers</p></a>
-      <a class="lib rv" href="login.html"><span class="free">FREE</span><div class="ic"><svg><use href="#i-book"/></svg></div><h3>Formula Sheets</h3><p>Physics, Chemistry, Maths</p></a>
-      <a class="lib rv" href="login.html"><span class="free">FREE</span><div class="ic"><svg><use href="#i-cal"/></svg></div><h3>Study Planner</h3><p>Board exam countdown</p></a>
+    <div class="sr rv" id="board-hack">
+      <a class="sr-d" href="/12th/"><span aria-hidden="true">12</span><b>Class 12</b><small>Chapters, board mocks and most expected questions.</small><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="sr-d" href="/11th/"><span aria-hidden="true">11</span><b>Class 11</b><small>Physics, Chemistry, Maths. Every chapter with solved questions.</small><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="sr-d" href="/10th/"><span aria-hidden="true">10</span><b>Class 10</b><small>Science 1 and 2, Maths, languages, Social Science. Notes and DPPs.</small><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </div>
-    <div style="text-align:center;margin-top:30px" class="rv"><a class="btn btn-primary" href="/free-library.html">Explore the Free Library <svg><use href="#i-arrow"/></svg></a></div>
+    <div class="sr-t rv"><b>Entrance exam tests</b><a href="/mhtcet/">MHT-CET</a><a href="/jee-main/">JEE Main</a><a href="/neet/">NEET</a></div>
   </div>
 </section>
 
