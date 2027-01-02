@@ -28,10 +28,9 @@ P = {
  'neet/index.html': ('Free NEET Mock Test 2027: 720 Marks, PYQs with Solutions', 'Free NEET PYQ mock test online: 180 real questions from 2020 to 2026, 720 marks, timer, +4/−1 marking, instant score, analysis and full solutions.', None),
  'neet/pyq-mock-test-1.html': ('NEET PYQ Mock Test 1: 720 Marks, 2020–2026, with Solutions', 'Free NEET mock test of 180 previous year questions, 2020 to 2026. 720 marks, 3 hours, instant score, chapter-wise and year-wise analysis, solutions.', None),
  'neet/most-expected-questions-2027.html': ('NEET 2027 Most Expected Questions with Solutions', 'NEET 2027 most expected questions in Physics, Chemistry, Botany and Zoology, from real PYQs of 2020 to 2026, with solutions. Free, no login.', None),
- '10th/index.html': ('Class 10 SSC Notes PDF, All Subjects | 10th Board Hack', 'Free SSC Class 10 notes PDF for Maharashtra Board: Maths, Science, English, Marathi, Hindi and Social Science. No login. By MindSkyra, Uttam Nagar, Pune.', None),
 }
 A, B = '<!-- seo.py -->', '<!-- /seo.py -->'
-LINE = f'{A}<p class="msk-local noprint" style="margin:14px auto;padding:0 16px;max-width:900px;text-align:center;font-size:14px;line-height:1.9"><a href="/" style="text-decoration:underline">Home</a> · MindSkyra Institute, Uttam Nagar, Pune: <a href="/coaching-classes-uttam-nagar-pune.html" style="text-decoration:underline">coaching classes for Class 7 to 12</a> · <a href="/best-coaching-institute-maharashtra.html" style="text-decoration:underline">online for Maharashtra</a> · <a href="/12th/" style="text-decoration:underline">Class 12 Board Hacks</a></p>{B}'
+LINE = ''   # the visible section now comes from seo_local.py
 def one(f, t, d, crumb):
     p = os.path.join(ROOT, f); s = open(p, encoding='utf-8').read(); assert len(t) <= 65 and 100 <= len(d) <= 160, (f, len(t), len(d))
     s = re.sub(re.escape(A) + '.*?' + re.escape(B), '', s, flags=re.S)
@@ -51,3 +50,4 @@ def one(f, t, d, crumb):
     open(p, 'w', encoding='utf-8').write(h + b)
 for f, v in P.items(): one(f, *v)
 print(len(P), 'pages')
+import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import seo_local; seo_local.main()

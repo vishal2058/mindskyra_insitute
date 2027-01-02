@@ -219,3 +219,4 @@ def relink():   # chapter pages lead back to the new class and subject pages
 if __name__ == '__main__':
     for s in BOARD: subject12(s)
     class12(); class11(); class10(); hub(); sitemap(); relink()
+    import sys; sys.path.insert(0, os.path.join(ROOT, 'library-src')); import seo_local; seo_local.main()   # address and class section on every page
