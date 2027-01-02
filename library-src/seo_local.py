@@ -66,4 +66,5 @@ def main():
     F = [os.path.relpath(p, ROOT) for p in glob.glob(ROOT + '/**/*.html', recursive=True)]
     F = [f for f in F if not f.startswith('library-src') and f not in SKIP]
     print('local details on', len(F), 'pages,', sum(one(f) for f in F), 'changed')
+    import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import seo_chapters; seo_chapters.main()
 if __name__ == '__main__': main()

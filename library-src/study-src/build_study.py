@@ -114,9 +114,9 @@ def subject12(sid):
     title = re.search(r'<title>(.*?)</title>', rd(url + 'index.html'))[1]; desc = re.search(r'name="description" content="(.*?)"', rd(url + 'index.html'))[1]
     title, desc = html.unescape(title), html.unescape(desc)
     others = [(SUB[s].replace('Mathematics', 'Maths'), f'/12th/{s}/') for s in BOARD]
-    main = band(items, nm, 'Class 12, Maharashtra Board. Choose what you want to study.', switch(others, url, 'Class 12 subjects'), cls=' sub') + f"""<div class="wrap">
+    main = band(items, 'Class 12 ' + nm, 'Important questions with answers, board mock papers and MHT-CET PYQs for the Maharashtra Board.', switch(others, url, 'Class 12 subjects'), cls=' sub') + f"""<div class="wrap">
 <div class="tabs" role="tablist" aria-label="{nm}">{tab('chapters', 'ch', 'Chapters', f'{len(chs)} chapters')}{tab('board-mocks', 'mock', 'Board Mocks', f'{len(M)} papers + solutions')}{tab('most-expected', 'exp', 'Most Expected', f'{B["expected"]} questions')}</div>
-<section class="sec panel" id="chapters" role="tabpanel" aria-labelledby="t-chapters"><h2>{nm} chapter by chapter</h2><p>For each chapter, open board exam questions with answers, or MHT-CET questions with formulas and solutions.</p>{grouped(chs, row)}</section>
+<section class="sec panel" id="chapters" role="tabpanel" aria-labelledby="t-chapters"><h2>Class 12 {nm} chapters: important questions</h2><p>For each chapter, open board exam questions with answers, or MHT-CET questions with formulas and solutions.</p>{grouped(chs, row)}</section>
 <section class="sec panel" id="board-mocks" role="tabpanel" aria-labelledby="t-board-mocks"><h2>{len(M)} {nm} board mock papers</h2><p>Full papers on the HSC pattern. Solve the paper first, then check the solutions.</p>
 <h3>Papers 1 to 5: questions from past papers</h3><div class="rows">{"".join(paper(n) for n in M if n < 6)}</div>
 <h3>Papers 6 to {M[-1]}: new expected questions for 2027</h3><div class="rows">{"".join(paper(n) for n in M if n > 5)}</div></section>
@@ -135,7 +135,7 @@ def class12():
     cards = ''.join(subject_card(s, f'/12th/{s}/', f'{len(b["chapters"])} chapters, {len(MOCKS[s])} board mocks, {b["expected"]} most expected questions') for s, b in BOARD.items())
     if 'biology' not in BOARD: cards += subject_card('biology', '', 'Chapters, board mocks and most expected questions', False)
     idx = [[c['t'], c['u'], SUB[s], 'board questions'] for s, b in BOARD.items() for c in b['chapters']] + [[c['t'], c['u'], SUB[s], 'MHT-CET questions'] for s, L in CET12.items() for c in L]
-    main = band(items, 'Class 12', 'HSC Science, Maharashtra Board. Choose your subject.', switch(CLS, url, 'Classes')) + f"""<div class="wrap">
+    main = band(items, 'Class 12 Science', 'HSC Maharashtra Board study material for 2027. Choose your subject.', switch(CLS, url, 'Classes')) + f"""<div class="wrap">
 <section class="sec"><h2>Subjects</h2><div class="cards">{cards}</div></section>
 <div class="find">{I['find']}<input id="lxSearch" type="search" placeholder="Search a Class 12 chapter" autocomplete="off" aria-label="Search Class 12 chapters"><div class="res" id="lxResults" hidden></div></div>
 <div id="pdfs"></div>{faq(F)}</div>
@@ -150,15 +150,15 @@ def class11():
     url = '/11th/'; items = [HOME, HUB, C11]; q = sum(c['q'] for L in CET11.values() for c in L)
     cards = ''.join(subject_card(s, f'/11th/{s}/', f'{len(L)} chapters, {sum(c["q"] for c in L)} solved questions').replace(' id=math', '') for s, L in CET11.items())
     if 'biology' not in CET11: cards += subject_card('biology', '', 'Chapter-wise questions', False)
-    main = band(items, 'Class 11', 'Science, Maharashtra Board. Choose your subject.', switch(CLS, url, 'Classes')) + f'<div class="wrap"><section class="sec"><h2>Subjects</h2><div class="cards">{cards}</div></section></div>'
+    main = band(items, 'Class 11 Science', 'Maharashtra Board study material. Choose your subject.', switch(CLS, url, 'Classes')) + f'<div class="wrap"><section class="sec"><h2>Subjects</h2><div class="cards">{cards}</div></section></div>'
     title = 'Class 11 Science Study Material, Maharashtra Board | Free'; desc = f'Free Class 11 Science study material for Maharashtra Board: Physics, Chemistry and Maths chapters with formulas and {q:,} solved MHT-CET questions. No login.'
     page(url, title, desc, main, [crumbs(items), collection(title, desc, url, [(SUB[s], f'/11th/{s}/') for s in CET11])], '/free-library/og/free-library.jpg', cur=url)
     others = [(SUB[s].replace('Mathematics', 'Maths'), f'/11th/{s}/') for s in CET11]
     for s, L in CET11.items():
         nm, u = SUB[s], f'/11th/{s}/'; it = items + [(nm, u)]
         row = lambda i, c: f'<a class="row" href="{c["u"]}"><span class="n">{i+1}</span><span><b>{E(c["t"])}</b><small>Formulas and {c["q"]} solved questions</small></span>{I["go"]}</a>'
-        main = band(it, nm, 'Class 11, Maharashtra Board. Choose a chapter.', switch(others, u, 'Class 11 subjects')) + f'<div class="wrap"><section class="sec"><h2>{len(L)} {nm} chapters</h2><p>Each chapter has short concepts, every formula and MHT-CET previous year questions with solutions.</p>{grouped(L, row)}</section></div>'
-        title = f'Class 11 {nm} Chapters: Formulas and MHT-CET PYQs | Free'; desc = f'All {len(L)} Class 11 {nm} chapters for Maharashtra Board with concepts, formulas and {sum(c["q"] for c in L)} solved MHT-CET previous year questions. Free, no login.'
+        main = band(it, 'Class 11 ' + nm, 'Formulas and MHT-CET PYQs with solutions for the Maharashtra Board. Choose a chapter.', switch(others, u, 'Class 11 subjects')) + f'<div class="wrap"><section class="sec"><h2>{len(L)} {nm} chapters</h2><p>Each chapter has short concepts, every formula and MHT-CET previous year questions with solutions.</p>{grouped(L, row)}</section></div>'
+        title = f'Class 11 {nm.replace("Mathematics", "Maths")} Chapters: Formulas and MHT-CET PYQs | Free'; desc = f'All {len(L)} Class 11 {nm} chapters for Maharashtra Board with concepts, formulas and {sum(c["q"] for c in L)} solved MHT-CET previous year questions. Free, no login.'
         page(u, title, desc, main, [crumbs(it), collection(title, desc, u, [(c['t'], c['u']) for c in L])], f'/free-library/og/hsc-class-11-pcm-{OG11[s]}.jpg', cur=url)
 
 # ---------- Class 10: PDFs come live from the admin panel ----------
@@ -167,7 +167,7 @@ def class10():
     F = [('Is Class 10 material free?', 'Yes. Every PDF is free to read, with no login, no sign-up and no phone number.'),
          ('Which board is this for?', 'SSC Class 10, Maharashtra State Board: Science 1, Science 2, Maths 1 (Algebra), Maths 2 (Geometry), English, Marathi, Hindi and Social Science.'),
          ('How do I read a PDF full screen?', 'Tap a chapter and it opens inside the page. Tap the button at the top right for full screen. Use the arrows to go to the next chapter.')]
-    main = band(items, 'Class 10', 'SSC, Maharashtra Board. Choose a subject, then tap a chapter to read.', switch(CLS, url, 'Classes')) + f"""<div class="wrap">
+    main = band(items, 'Class 10 SSC', 'Notes, practice papers and PYQs for the Maharashtra Board. Choose a subject, then tap to read.', switch(CLS, url, 'Classes')) + f"""<div class="wrap">
 <section class="sec"><h2>Subjects</h2><div class="subs" id="tabs" role="group" aria-label="Class 10 subjects"></div></section>
 <section class="sec" id="body" aria-live="polite"><div class="rows"><div class="skel"></div><div class="skel"></div><div class="skel"></div></div></section>
 <div class="find">{I['find']}<input id="lxSearch" type="search" placeholder="Search a Class 10 chapter" autocomplete="off" aria-label="Search Class 10 chapters"><div class="res" id="lxResults" hidden></div></div>
